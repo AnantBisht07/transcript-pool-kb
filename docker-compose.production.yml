@@ -1,0 +1,81 @@
+x-production-app-environment: &production-app-environment
+  ARGQ_ENVIRONMENT: ${ARGQ_ENVIRONMENT:-production}
+  ARGQ_API_PREFIX: ${ARGQ_API_PREFIX:-/api}
+  ARGQ_DATABASE_URL: ${ARGQ_DATABASE_URL:-postgresql+psycopg://postgres:postgres@postgres:5432/agentic_rag}
+  ARGQ_QDRANT_URL: ${ARGQ_QDRANT_URL:-http://qdrant:6333}
+  ARGQ_QDRANT_COLLECTION_NAME: ${ARGQ_QDRANT_COLLECTION_NAME:-transcript_chunks}
+  ARGQ_CELERY_BROKER_URL: ${ARGQ_CELERY_BROKER_URL:-redis://redis:6379/0}
+  ARGQ_CELERY_RESULT_BACKEND: ${ARGQ_CELERY_RESULT_BACKEND:-redis://redis:6379/1}
+  ARGQ_CELERY_QUEUE_NAME: ${ARGQ_CELERY_QUEUE_NAME:-question_generation}
+  ARGQ_CELERY_TASK_ALWAYS_EAGER: ${ARGQ_CELERY_TASK_ALWAYS_EAGER:-false}
+  ARGQ_CELERY_TASK_EAGER_PROPAGATES: ${ARGQ_CELERY_TASK_EAGER_PROPAGATES:-true}
+  ARGQ_GENERATION_PROVIDER_URL: ${ARGQ_GENERATION_PROVIDER_URL}
+  ARGQ_GENERATION_PROVIDER_HEALTH_URL: ${ARGQ_GENERATION_PROVIDER_HEALTH_URL}
+  ARGQ_GENERATION_MODEL_NAME: ${ARGQ_GENERATION_MODEL_NAME:-qwen-instruct}
+  ARGQ_EMBEDDING_PROVIDER_URL: ${ARGQ_EMBEDDING_PROVIDER_URL}
+  ARGQ_EMBEDDING_PROVIDER_HEALTH_URL: ${ARGQ_EMBEDDING_PROVIDER_HEALTH_URL}
+  ARGQ_EMBEDDING_MODEL_NAME: ${ARGQ_EMBEDDING_MODEL_NAME:-bge-m3}
+  ARGQ_RERANKER_PROVIDER_URL: ${ARGQ_RERANKER_PROVIDER_URL}
+  ARGQ_RERANKER_PROVIDER_HEALTH_URL: ${ARGQ_RERANKER_PROVIDER_HEALTH_URL}
+  ARGQ_RERANKER_MODEL_NAME: ${ARGQ_RERANKER_MODEL_NAME:-bge-reranker}
+  ARGQ_EXPORT_DIRECTORY: ${ARGQ_EXPORT_DIRECTORY:-/app/exports}
+  ARGQ_PROVIDER_HEALTH_TIMEOUT_SECONDS: ${ARGQ_PROVIDER_HEALTH_TIMEOUT_SECONDS:-5}
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command:
+      - sh
+      - -c
+      - alembic upgrade head && uvicorn agentic_rag_question_generation.apps.api:app --host 0.0.0.0 --port 8000
+    environment: *production-app-environment
+    depends_on:
+      - postgres
+      - qdrant
+      - redis
+    ports:
+      - "${API_HOST_PORT:-8000}:8000"
+    restart: unless-stopped
+
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command:
+      - celery
+      - -A
+      - agentic_rag_question_generation.apps.worker:worker_app
+      - worker
+      - --loglevel=INFO
+    environment: *production-app-environment
+    depends_on:
+      - postgres
+      - qdrant
+      - redis
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-agentic_rag}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+    volumes:
+      - postgres-production-data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:v1.9.5
+    volumes:
+      - qdrant-production-data:/qdrant/storage
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+
+volumes:
+  postgres-production-data:
+  qdrant-production-data:

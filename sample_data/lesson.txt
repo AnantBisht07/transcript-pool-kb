@@ -1,0 +1,5 @@
+Balanced trees keep lookup time predictable for large datasets.
+Rotations restore balance after insertions and deletions.
+Balanced binary search trees preserve ordering while limiting path growth.
+Inorder traversal still visits data in sorted order after rotations.
+Rebalancing helps search, insert, and delete operations stay fast.

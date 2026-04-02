@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg
+
+# Environment
+.env
+.env.production
+
+# IDE
+.vscode/
+.idea/
+.vs/
+.sublime-project
+.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+*.swp
+*.swo
+*~
+
+# Build
+dist/
+build/
+
+# Generated outputs
+exports/
+
+# Database
+*.sqlite
+*.db
