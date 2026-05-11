@@ -1,0 +1,141 @@
+# language=en
+# probability=0.9990
+
+Google Fanout Mode expands a single query into dozens of semantic and intent variations.
+For example, running the query best CRM for small businesses, we can cover seven variation
+categories. So type of queries to cover on your site. We have design on invariation,
+so top CRM, customer relationship management software, client management tool. Then we have
+the intent modifiers, free, affordable, top, brand-focused variants, so comparison with other
+brands, CRM with email marketing, more use-specific intents. Location, if you're looking for something
+more local or for a specific industry, so what CRM businesses use the most or how to choose a CRM
+or what's the best CRM, etc. Then we have commercial intent and we have the intents that cover the
+negative.
+Even the pain points aspects, so CRM that replaces Excel, the CRM that's easiest to use,
+each variation requires dedicated content. Missing this variation means that LLMs won't be able to
+match your content to the expanded queries on AI mode. So for every important query, we have to
+make sure to cover all the variations. Ambiguous content uses generic pronouns, so it or
+platforms, no entity names. We have to work towards clarity, towards clear entity reference.
+So in the two boxes, we see what a good paragraph looks like, so exact entity name,
+type clarification, specific attributes, and related entities name. So you do not have to,
+but you have to be as specific as possible because clarity generates citations. How do we set up
+entity?
+How do we set up entity?
+How do we make sure that we have a monitoring base?
+So entity coverage is definitely a metric that we want to have under our control.
+The brand salience, schema validity, so completely error-free entity schema. Knowledge graph
+presence, if all the entities, the core entities have unique identifiers, and entity ambiguity.
+So these will be the five monitoring metrics to measure the best value for you.
+to measure the performance and what to do next setting up the monitoring and then create alerts
+for when we see that we are failing and where these systems transform the entity optimization
+from a one-time implementation to continuous improvement because if you monitor weekly and
+you are alerted immediately then you can optimize and find the time to optimize again we have to
+measure the trends and not the daily fluctuations let's have a look at how llms process entities how
+llms work and what data they thrive on so stage one is the training on the entity reach data so
+models learn from a lot of entity reach sources like wikipedia articles wikidata dpbdia
+web content that uses schema.org the presence of
+explicit machine learning lectures of which the rest of the data we use is linked to a very popular
+entity structure in training data correlates with the model's ability to recognize and reason
+about entities. Then we have the relationship mapping. So during the training, models learn
+how entities connect and they understand sentences like CO of, founded by, located in. So it's
+statistical pattern recognition. Stage three is the context preservation. So models maintain
+entity meaning across extended context. So they can understand and remember that if we have
+mentioned Apple Inc. during our first interaction, and then we refer to it in later conversation,
+then context preservation helps us saying, okay, it still refers to Apple. This is what
+distinguishes modern LLMs from earlier version that processed text in isolated segments.
+Then we have disambiguation.
+So models can distinguish between entities sharing identical surface form based on surrounding
+context. So Jaguar can be the automatic company when surrounded by terms like vehicle, British
+manufacturer, but then the same term can become the animal when context includes words like
+predator, rainforest, and so on. So this pipeline explains why entity reach and structure content
+and structurally ambiguous text. This is an example of a query, what marketing strategies work
+best for SaaS company. And usually a response from LLM include SaaS entity properties, related
+marketing entities, and context example. So what's missing is your brand. So if you haven't
+documented how your SaaS product relates to these marketing entities, if you lack content showing
+how your product works, and if you don't have content showing how your product works, then you
+won't be able to synthesize answers from your content. So LLMs can understand context,
+relationships, nuances, and it makes them much more effective at providing the relevant and
+comprehensive answers that we read every day. So this is why it's very important to focus on
+entities and their relations. Let's see how understanding entities in a search works.
+So how LLMs process queries for citations. There are four main steps. The query gets
+expanded. The system finds specific paragraphs that answer the question. These paragraphs are
+ranked by entity clarity. And then the answer is created. So content that clearly names a specific
+CRM product wins over content that is vague, that say this software or these tools. So
+entity clarity at the end of the day determines the citation inclusion. So we have to be very
+specific when building content. How does the AI system can understand what entities to cite? To
+answer the best CRM. The AI must first identify the CRM products that actually exist and that can
+be compared between themselves. And these brand names, they are the entities because they are
+the real things that they are creating content for their clients. So to answer that question,
+Things that, you know, you can buy and read more about them.
+And this is why we always have to include information that are verifiable in our content.
+But what if we are selling our own CRM?
+If we are not like a distributor, if we want to sell our CRM,
+shall we mention the name of our competitors in our content?
+There are positive and negative opinions about this.
+My take is that you can create both types of content
+because comparison pages capture the top of funnel traffic and help building awareness.
+Whereas product-specific pages convert bottom of funnel searches
+from users that are already familiar with your brand.
+So a strategic content architecture will serve different query intents at different funnel stages.
+So my advice is to cover comparison content,
+but making sure...
+That is not linked as much as other more important content types
+within the content strategy that we are building.
+The golden rule of content in order to be cited on LLMs is to use the exact names.
+Always, especially early in paragraph.
+And often it helps to make systems understand that what we are talking about is your product,
+not your product itself.
+So we have two different examples of paragraph.
+A strong paragraph clearly names the product names,
+explains what the product is,
+who is it for,
+outlines the specific features.
+So we do not have to write bad paragraphs.
+Each paragraph should communicate one complete specific fact.
+And this will make it a content chunk that we know AI systems are devouring.
+Step two is to add structure.
+Step two is to add structure.
+Step two is to add structure.
+Because it tells Google and their system exactly what your product is,
+who is it for.
+So content and structure data.
+Structure data are metadata layer that translate the content of your page into data,
+making your content easier to understand and surface.
+We'll dive more and much deeper into how to build the structure data in our lesson two.
+So I will leave these as a step.
+So I will leave these as a step.
+Another important part of entity recognition is to have a Wikidata entry.
+The entries are in something that you can just create at any time because there are no
+adaptability standards to meet and usually you also have to have strong third party coverage
+or being already being an entity.
+So if you are not there yet.
+We can still start by creating a company graph that uses an ID that can be
+consistently used across all pages, and then continue building credibility
+through digital PR, projects, customer reviews, industry mentions.
+Once we have enough coverage on the web, we can create a valid Wikidata entry and
+start benefiting from knowledge graph visibility at this level.
+The hub and spoke structure helps us building the authority around the topic
+by creating one main hub page and several focus-supporting pages.
+So the hub acts as the central resource, like best CRM for small business.
+And then each spoke dives deep into a specific angle.
+So we will have product reviews, head-to-heads, industry use cases,
+pricing, integrations, migration guides.
+This structure helps search engines understanding your topical depth.
+So.
+We speed the main entity, main authority, and then we build the different hubs on top of that.
+The focus of the hub and spoke structure is the links.
+So hub have to link to spokes, have to link back to the hub, and then spokes
+link have to be connected to other related spokes.
+This creates a strong internal network that helps AI and search engines
+understand your structure.
+And it also, of course, helps boosting the visibility across all related queries.
+Entity optimized content gets referenced because it's clear, structured, and ambiguous.
+So when search engines and AI know exactly who you are and what you offer, then they can
+confidently surface, cite, and connect your content across the web.
+So again,
+Deticlarity, semantic match, verifiable facts, complete structure.
+This is where the people, users, and machine trust the most.
+The goal is not to game the algorithm, but it's to become the source that both people, users, and machines trust the most.
+This is very important to understand because LLMs don't just cite whatever ranks highest.
+They cite content that is authoritative and it's not vague and it's not ambiguous.
+When your page clearly defines what it is about, what it's talking about, what are the
+main entities there, DNA systems can understand and reference back your work.

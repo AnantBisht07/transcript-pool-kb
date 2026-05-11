@@ -1,0 +1,367 @@
+# language=en
+# probability=0.8999
+
+by the end of this video i'm going to show you how to build an app as a complete beginner and
+by beginner i don't mean any technical language or anything like that i mean someone who's never
+wrote line of code in their life they probably never even used these ai tools before and you
+may have only used chat gpt but i promise you you're going to have a live working app that's
+going to be published and out there for people to use by the end of this video so just show you
+an example this is an app i built earlier a little bit like art tank here's what i made earlier
+but this is a spanish pronunciation app so you can literally speak into this thing like this
+okay so what this app basically does is you pronounce something in spanish it's a spanish
+tutor it rates every word your pronunciation on it it then gives you an explanation in spanish
+and in english and even gives you lessons and different modules to do and i built this thing
+in about 20 minutes probably about 20-30 minutes and i did it without writing a single line of
+code i'm going to show you how you can do exactly the same so the first thing we need to do and what
+i like to do is speak to chat gpt so i will usually
+go to chat gpt i then use this voice function here and i'll outline my idea for an app so i'm
+going to do it on my phone to show you and we're going to be using core code to use this don't
+worry if you don't know what that is i'm going to show you in a minute but i'm just going to
+mention this for chat gpt so it knows how to structure the problem that i want hi chat gpt
+i want to create a spanish tutor app so basically i will speak in spanish to it like the voice
+interface where i'm speaking to you now it will rate my pronunciation of the word each word that
+i say in spanish it will then give me an audio reply in spanish and in english and the app will
+also have different lessons and stuff so it'll have a course section where it'll teach me different
+words it'll be a voice or audio first app so i want you to give me the prompt for this that i
+can build inside cloud code and then that's going to give me a prompt inside the chat and this was
+the chat i actually used so i went a little bit back and forth adding features and you can do
+this whatever idea you want and it basically said to me you need a few core functions so you need
+the api which is just a way that chat gpt can speak to different apps so don't get too caught up
+with the meaning api and it also needs to be able to connect to something called a phonetic alphabet
+a phonetic alphabet is how we break words down so it'd be like oh la ah like that's the worst
+explanation possible but basically it can compare how we pronounce something to the spanish phonetic
+alphabet and see if we pronounced it correct so they were the features it come up with and it also
+come up with a learning section which i mentioned whereas basically we can just you know spitball
+into it give it our own words whatever we want but we can also have a section where it's going
+and it's going to correct our pronunciation on it so give me the outline and this is what i end up
+coming with and don't worry if this looks a bit like weird to you or anything i just asked it to
+give it in a markdown format which is basically just a way of structuring it if you imagine like
+bullet points so it's easier for ai to understand you don't need to know more markdown you literally
+just say to chat gpt give me the prompt in markdown structure and this is because the
+claw code app that we're going to use in a minute likes it in this structure so give me this app
+basically with the outline of the entire thing now next what we need to do
+we're going to use something called clawed code to build this up now this is not 100 crucial but
+this is definitely the best thing out there for building apps and you don't need to know code or
+anything for this you can speak to it like you speak in the chat gbt and this is going to write
+all the code for you and build a perfect app so in order to get clawed it is a paid service i think
+it's about 20 pound a month for the basic plan and that is by far enough to actually build this app
+so the free version doesn't include clawed code which is what we're going to use to build this app
+you've got clawed if you imagine it's like chat gbt use on your laptop use on your phone
+and you've got clawed code which is something that we use inside the laptop in an app that's built
+for your either windows computer or your mac and it's called terminal which i'm going to show you
+in a minute but don't get lost trust me super simple so you're going to need this pro subscription
+here at least which is 17 a month so definitely worth it going to build apps it's absolutely not
+in the grand scheme of things so you're going to go to this website to get it so it's clawed.com
+and the first thing we need to do is install node.js now node.js don't let this confuse you
+anything it's just a language that this software uses to run it's just a form of like coding
+language but you don't need to know it we just need to have it installed as a package on our
+computer so we click on that link you're going to press download and then you're going to have
+it on your computer it might ask you to install it something but you would let you just click on it
+and install this thing then once you've got that downloaded you're going to copy this command here
+and if you're on a mac you're going to go to an app called terminal
+and i think it's it might be called terminal as well on a windows computer but i'm not too sure
+so you're going to go to terminal and then you're going to copy and paste this command here
+and then you might have some errors come up like this now i already have this installed
+but if you don't have this installed it still might come up with errors so all you would do
+is you're going to copy these errors like that and then you're going to go back to
+claude which you'll now have a subscription for so we just go to claude and claude is
+basically going to tell you exactly what to do so this cuts out any need for understanding
+what these errors are because that can look quite technical and don't get scared at this right now
+this might scare you because it looks a bit like codey and you know it looks like a difficult thing
+to do or i promise you once you get past this point there's no coding or anything and we use
+you know ai to actually read all this thing for us we don't need to understand
+what any of this means at all but we're going to go to claude i'm going to say
+i'm trying to install claude code on my terminal and it's coming up with these errors and you're
+going to paste in what it's showing you in your terminal and it's going to tell you the next step
+to install this thing which is absolutely brilliant because i don't know what that means
+you won't know what that means but this thing knows perfectly what you need to do mine's already
+installed so this can be a little bit different but what it's going to tell you to do is you
+would literally just copy these you paste them into here you run it it might come with another
+error so then you paste the next thing and then you'll know when it's being launched because it'll
+come up with something that looks like this so you'll see a screen that looks like this now this
+isn't a different platform it's in cursor but this same screen here this is the same screen that you're
+going to need to install so you're going to go to cursor and you're going to install this on your
+mac or on your windows computer and if you imagine this is just a way that we can look at what it's
+building a little bit easier so this little terminal box here is going to show up in your
+terminal here and it'll say welcome to claude it might ask you to do your login details you
+might need to log in it'll just redirect you to the web page but then this is installed and that's
+all that matters now once you've got that installed you will then need to go to the app called cursor so
+it's actually quite difficult to look at because it's quite small you can't really see the files
+or anything in it so what cursor does is it opens up this interface for us on a computer where we
+can see everything that the ai is building inside here and we can also ask questions with it like
+we're speaking to chat gpt here so this is like we can switch between gpt5 all these different ai
+models and llms to ask questions about what it's building but mainly we're going to be using claude
+code to build it so i'm going to show you how to do that so once you've installed claude so i'm
+going to x out of this and click on build and then you'll see that it's now installed so i'm
+going to quit this so we can start from fresh you're going to open up the app and then we're
+going to go to file and then once you've installed the app it might show you a screen which is like
+it's going to take you through steps through questions you also say create new folder so
+you're going to go new folder and you're going to call it app test and then once we do that
+it's going we're going to open it and it's going to open you up a fresh page and your cursor page
+is going to look like this now what we need to do here is we're going to scroll up to the top here
+where it says terminal we're going to go new terminal sometimes when you first install
+cursor it's going to ask you to install claude again on this terminal but if you just installed
+it then it should show up so all you need to do is type claude and then press enter and this is
+going to run it for you if it says error nothing works for you you're just going to do this process
+again with claude code so you're going to take this command you're going to copy it in here like
+that you're going to press run it's going to give you these errors you're going to put that back in
+claude say what's the error you're going to copy and paste the answers that it gives you and then
+this thing's going to run so for me i'm just going to press claude because i already have it installed
+i'm going to press yes proceed and then this thing is ready to go now if you imagine this box
+is a bit like speaking to chat gbt but when we speak to this thing this is going to build an app
+for us inside cursor and now simply all we need to do is go and get the prompt that chat gbt give
+us before so here's my pre-made prompt that i've created with chat gbt i'm going to copy this in
+to claude and you'll have whatever app you want to use but basically this app i said i want it to
+look like the voice interface for chat gbt so if you ever use voice mode i want it to look like a
+bit like that
+and it's going to have the feature of being able to score a pronunciation out of 100
+so we're going to copy and paste this prompt we're going to go to this bar inside cursor i'm going to
+paste it it's going to come up like this you won't see the text which is quite useful it just
+says how many lines you copy and paste in rather than showing you a huge problem that you have to
+scroll through we're going to press enter and we're going to let this thing run in the background
+now while this is running i'm going to show you how we actually save this thing properly
+or how we actually get this thing live so next we need to create a github account now
+if you imagine github is a bit like google drive for apps or for code to put it that way so we'll
+let that run and you will what i would recommend as well when this comes up with these bash commands
+like this these are just like press yes to proceed just always press the yes don't ask
+again otherwise it's going to keep asking you every two seconds i'm just going to press yes
+enter and you will need to check on this because it's going to come up with a few of these so
+you'll just need to go back onto it and press enter to keep it running but while that's going
+in the background we're going to go to something called github now with github you can just sign
+up with your email address so when you do sign up with your google email and then we're going to
+create a new repository so you'll see this button you can go to new and we're going to call this app
+test like we did with the folder on cursor i'm going to create the repository we're going to
+leave everything as it is and this is like our google drive for the code essentially
+now once we've made that we're going to have a url here so i'm going to need this later so keep
+this page open this url we literally just drop this into cursor and say save all this code to
+github so we've got this code just in a google drive essentially live on the internet where we
+can access this even if we're not on our computer now we're going to go back to this because it's
+going to allow us it's going to ask for us to just keep pressing yes to actually proceed and
+build this thing so i'm going to let this thing run you know on yours you would just keep pressing
+yes yes yes until this thing is built so when it's built i'm going to come back to you so i'm
+going to pause the video and we'll check in on the scene when it's done so it's finished building
+the app now and what we can do is just press command and click on this or if you don't know
+that you can literally just press type in here open up and it's going to open it inside your
+browser for you so i'm just going to press command and i'm going to click on this where it says local
+host because it's on a local server and it's built this thing absolutely perfectly so this is
+insane and we can even test this out again so hola donde estas
+and that thing is ready to go now comes the next step so we're going to show you how to get this
+on a local server which means you can only use this thing on your personal computer no one else
+can access this so what we need to do now is push this code to github so before i want to show you
+how to sign up to github we're going to use that link in a second but first off just while we're
+in cursor i'm going to do a quick explanation because i don't want this to confuse you or
+anything it's super simple i swear to god once you use this a couple times it'll become so easy
+to it's just like using the texting app on your phone this i barely ever use but you can ask
+the token so bear in mind with core code you can only ask around 45 messages a day with the 20
+pound a month plan or 17 a month plan so be selected make sure you're asking the right
+questions don't waste your tokens but we can ask unlimited questions in this bar here so use this
+one to build the code if you're not sure you want to ask a question about how to prompt better use
+this bar on the side here you don't need to do anything with these but when it writes the code
+these are like the folders that it saves each part of the code into you don't need to do anything
+this is just visually so we can see that it's creating these folders and it's saving the code
+to our computer to that folder that we called app test earlier now we need to put this code
+in github so we can access this not just from our personal computer but we can access this
+anywhere so we're going to go back to github i'm going to get rid of all these tabs as well and
+when we made the repositories we press new new repository which i showed you before it's going
+to give you this url so we're going to say we're going to drop this in here and we're going to say
+to cloud we're going to say push all the code to this github repo which is short for repository
+now there is a command to actually do this but i can't remember what it was it's something super
+simple like slash github or something but we're just going to press we're going to we're just
+going to do this manually to keep this simple so you don't have to remember any shortcuts or
+commands we're just going to push all this code to the github repo it's going to do that now so
+it's going to save it all to this github repository that we called app test now we need
+to do the last step which is run the github repository and we're going to run the github
+vercel now vercel imagine it's like a domain website this is where we host the app this is
+where it gives us a public url url meaning like website address that we can give to other people
+so they can go and have a little play around with this app and use this app also one last thing
+before we do this with this cell i did need to mention is if you're building an app like this
+that we and you can press yes on this by the way but we're building an app like this requires
+um access to a chat gbt or google model or anything like that you're going to need an api
+key so
+but I used OpenAI for this.
+I haven't shown it in the video
+because it would expose my API key.
+But all you do to get an API key
+is you go to platform.openai, this one here.
+You're going to go to API key section here
+and you will need to put a little bit of credit
+on your account.
+You know, I put like $10 on this about a year ago
+and I've still not gone through it
+and I've built multiple apps.
+So honestly, just put five, $10 on it.
+And then you're going to press create new API key.
+And then it's going to give you a long code like this.
+You can't see it all.
+You're just going to name it app test,
+take the code and you literally just drop it
+into cloud code.
+You just paste it in and say, use this API key.
+As simple as that.
+Now we're just going to proceed with this.
+You're going to have to do this yourself.
+You're going to proceed.
+It's going to push this all to GitHub now.
+Now let's go and make our Vercel account.
+So we go to Vercel.
+Now to sign up for Vercel, I'm already logged in,
+but I'm just going to log out to show you.
+You just want to sign up with your GitHub account.
+So it gives you the option when you're on the homepage here
+to continue with GitHub.
+Now, because we've just made the GitHub account,
+if we sign up with our GitHub account to Vercel,
+this makes things so much easier.
+It just connects everything together,
+but I'm just going to log back in.
+So once you're logged into Vercel, you're going to see this.
+So you're going to go to projects like here at the top here.
+So it'll say your name.
+And because our GitHub is connected to Vercel,
+you're going to see this folder that we just made in GitHub
+with all the code in.
+So it's going to make sure that this has push.
+You have to keep pressing yes on cloud.
+It's the only thing you have to do.
+You know, it's not too much to keep pressing enter
+and you get a whole lot out of it.
+So you're going to see this.
+So we're going to go to import.
+So we're going to import this into Vercel from GitHub.
+Super simple.
+It does it all for you.
+We're going to keep it as app test.
+We're going to leave these as they are
+and we're going to press deploy.
+And then because this is all connected,
+that is pretty much it.
+So this is live,
+but if your GitHub account and Vercel aren't connected,
+all we can do to connect them is we can go to our icon
+in the top here.
+We can go to account settings.
+We're going to go down to tokens like this
+and then we're going to create a new token.
+So it's going to leave it.
+We're going to call the token app test.
+We're going to leave the scope as full account
+and then the expiration date doesn't matter.
+I like to leave mine on 30 days.
+It's going to give you a code.
+You're going to copy and paste that code
+and then you're just going to paste it in here
+and then it's going to connect everything up for you automatically.
+Simple as that.
+And in Vercel,
+we now have a website address
+where we can actually view this app that we've just built.
+So let's have a little look.
+We go into my projects here.
+We're going to press view
+and we should be able to use that app
+that I've just built before.
+So let's have a little look.
+So we go to this section
+where it says deployments.
+We go to this one,
+which is the latest one.
+If we just click on this here,
+we can go and visit,
+click the link
+and we have our thing working here
+and ready to go.
+So your app is now published.
+Now, this is saying failed
+because the issue here
+and it's the absolute last step,
+I promise,
+is because we used an API key,
+which is like,
+imagine like your password.
+This needs to be kept secret.
+So for the last thing,
+we need to go to settings
+and then we need to go to this section here
+that says environment variables.
+Now,
+environment variables,
+you imagine that this is like a folder
+where we can hide our passwords
+and we need that password to run the app.
+So what we would do
+is we'd go to get our API key from OpenAI.
+We paste it in here
+and then paste the name of it as well.
+And then we would just save this
+and we can just say to Claude as well,
+you will reference the API key
+from the EMV,
+which stands for environment folder
+inside Vercel.
+And this is going to know then
+in order to use,
+or speak to a large language model
+or chat GPT or whatever you're using,
+it's going to reference that key
+to get access to it inside the Vercel app.
+And the reason for this is because
+you don't want everyone having your access
+to your OpenAI key
+because this is like having everyone
+knowing your password.
+So you want to keep that secret.
+And when you're deploying this live,
+anyone can use this.
+So therefore there is extra security measures,
+which is hiding your API key.
+So you can either ask Cursor to say,
+you know,
+put this in a local environment,
+but when you deploy it,
+the best way to do it,
+if you're using Vercel,
+is go to settings,
+go to environment variables
+and put your API key in here.
+Tell Cursor to reference this API key
+and you're going to have a live working app
+that's ready to go.
+And it is as simple as that.
+So to summarize,
+you're going to install Cursor.
+You're going to go up here.
+You're going to press terminal,
+new terminal.
+You're going to put your Claude command in,
+mpx claude.
+You're going to,
+if you get any errors,
+copy and paste it into Claude,
+say what do I need to do next?
+It's going to give you the command.
+Put that in until Claude is running.
+It might ask you to log in.
+You're then going to,
+you're going to go to chat GPT.
+You can even use Claude to do this.
+Write, speak to it.
+Ask it the idea for the app you want to build.
+It's going to give you the whole prompt to build it.
+Paste this into Cursor.
+Keep pressing enter
+when it tells you to press yes.
+Then you're going to go to GitHub,
+create a new repository,
+get the URL,
+put it in Cursor.
+It's going to connect it to your GitHub
+and then you're going to go to Vercel.
+You're going to go to your tokens,
+create new token.
+You're going to put it in
+and then this is all going to be connected
+and you're going to have a live URL
+with your live app on.
+So I hope this video was useful
+and I'll see you guys
+in the next one.

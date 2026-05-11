@@ -1,0 +1,340 @@
+# language=en
+# probability=0.9980
+
+I'm trying to collaborate with a few other really outstanding AI builders that I know of,
+where they will try to bring some exclusive content to our community.
+The first one I'm collaborating with is EchoHive.
+And if you don't know EchoHive, he's running an AI YouTube channel,
+and he showcases a ton of very interesting large-language model applications,
+as well as AI coding workflows.
+And this is the first content he's going to bring to our community,
+which is where he used Cursor and O1 Mini model
+to build a data scientist and join a KGO data scientist competition.
+And the agent he built with O1 Mini model was able to compete with other real human data scientists.
+This is a great example of showcasing how a thinking model like O1 and O1 Mini
+is going to dramatically change some complex reasoning tasks.
+So please enjoy this video and comment below,
+let me know if you enjoy this type of collaboration or not.
+Thank you.
+It's training, so you train on train, not CSV.
+So it has 14 columns, and I test it on test, see how well you perform.
+Train has 8,700 passengers records.
+This is for 300 passengers records.
+And sample submission is how to submit.
+Because once you figure this out,
+you can submit it to the Spaceship Titanic challenge
+and see how it ranks in the data board.
+So we would have to download,
+train.csv, download that,
+this.csv, download that,
+and grab these, create a new folder,
+Spaceship Titanic,
+this CSV is here.
+Okay.
+So as you can see, these are the columns.
+See, this column, cabin, I think, is a bit complicated
+because cabin has a bunch of information included in a single cell.
+This problem needs to be,
+opened up.
+But we're not going to,
+we're hoping O1 is going to do that.
+Because there's information in here that needs to be extracted.
+This is which side of the spaceship, port side or something.
+It has information about the positioning of the passengers,
+but it's all combined.
+It's a bit of an added challenge.
+So let's do O1, ML, scientist, pi.
+That's good.
+Let's go to open AI docs,
+reasoning.
+Let's grab this.
+Let's come here.
+Let's paste this here for now.
+Because I think we need to add additional,
+let's say, let's say additional info.
+So we can't describe here is,
+let's say here is additional info about this data.
+Check.
+Let's say here is additional info about this data.
+So that will be,
+I think,
+you know,
+maybe a little bit of a challenge.
+Instead of spelling it out,
+we can actually maybe copy this code data.
+So let's copy the general explanation,
+alternate dimension.
+Let's copy this.
+Let's put that in there.
+And also information about the datasets too,
+because this explains what each column is,
+what that information about columns.
+So this is all we need, really.
+We want to build a mal-scientist, which writes excellent Python, solving
+difficult data challenges.
+Here is the model we're using, which will be generating the code.
+This is the way to solve the challenge.
+But here at the example code, instruct the model to return the code in full.
+Let's say that.
+Read train, read the first, let's say 10 rows of train.csv, including the labels
+and insert it into the user message along with the information and additional
+code.
+And the score info dot tx, do not use system message, do not use system message.
+Okay, let's just begin with this.
+This should be trying to solve 10 rows of train.csv, so it reads it dynamically.
+So here is, you're an expert at mal-scientist.
+You're tasked to write excellent Python code to solve a difficult data challenge.
+Additional info.
+Here's the first 10 rows.
+Based on this information, load and process data, perform exploratory analysis, engineer
+relevant features, select and train, evaluate the model's performance, make predictions
+on the test set.
+Yeah, let's say files are train dot csv and test dot csv.
+Okay, let's just accept this.
+We can files are train dot csv, test dot csv.
+Let's use, at this point, I realize once you get some code going, maybe it's better to
+continue with chat, because you can just quickly apply.
+Extract the code from triple-pytho and triple-backtxt and save it to solution dot pun.
+See, it's instant.
+Should be instant apply.
+See, it applied it.
+Let's run this one time.
+Print statements.
+Add print statements with term color indicating the phases of.
+You should also print the reasoning tokens.
+We can find that here.
+Let's grab this and print it here.
+So let's run this.
+See what happens.
+Oh, we need a library, Seaborn.
+Every time before installing a library, I do this pip install Seaborn.
+So I do it properly.
+So I don't install some malware.
+Always do that check.
+You can check it at pypy.org.
+Let's install Seaborn.
+Seaborn is great.
+Seaborn is a very beautiful.
+Plotting library.
+It's really nice looking.
+Okay, let's, let's run it.
+Oh, here.
+All right.
+But we want the final accuracy.
+It's created all sorts of, oh, and it ran into an error.
+Okay.
+So try to fix this one by one ourselves.
+It's not going to be productive.
+At this point, we wanted to, let's add additional instructions.
+Prepare the submission file in the required format.
+Make the predictions on the test set and clearly print, let's say, print to accuracy.
+Evaluate, clearly print the accuracy every so often.
+We save the progress report and the final accuracy to a file called progress report, but JSON.
+So we can read it from it.
+But the way I was thinking, since we're going to use sub process, you can read the terminal outputs from there.
+So maybe it's better to read it from a file or read it from terminal because terminal can contain a lot of other
+stuff.
+Okay.
+We want to run the scientists generated code with sub process and pass in any terminal errors or outputs back to it along.
+So, all right.
+With sub process and keep track of the terminal errors and outputs, then we want to.
+Pass the previous code it has written along with the terminal outputs, whether error or regular.
+Back to the model so that we can fix errors and try to improve the solution, right?
+Try to improve the solution.
+But, uh, let's say, what are the iterations variable called top.
+So we can't.
+Find how many.
+That's it.
+It gets the time to use sub processes when chat stops instant applying.
+Perhaps maybe let's say it's still instant applying except so it's going to go for three iterations.
+Execute run when sub process runs is difficult to read the outputs of the sub process.
+So that's why I actually, maybe it was a good idea to write it to progress report.
+So we can actually click on that file and rate it execution feedback.
+It's going to read the previous code.
+It's going to check out the std out and errors.
+It hasn't included the previous code.
+So it's in clinton previous here as well.
+Yeah.
+Because we want to pass the previous code.
+The results.
+Let's test this list of now it's executing generated code.
+That takes over passing in.
+So it's going to generate a code, write it, but it's also going to pass that code back to itself along with any terminal output.
+Along with any execution errors and it's going to, it's going to get new code.
+Oh, it's going to append to the messages.
+It shouldn't append actually, because that's going to cost additional tokens.
+I just realized that we'll fix it, but it's going to write code, run it, look at the results and then try again, essentially as many times as we specify.
+Does that make sense?
+But we don't want to add it to this messages because on the messages list is going to grow, which is fine.
+But.
+Since we are already given the previous code, I don't think we need to keep track of a messages list.
+So let's say instead of offending messages list, let's make a new call with each iteration with a proper feedback, just to save tokens.
+Let's just say that.
+Okay.
+Yeah.
+If it's the first iteration, it's going to just send the initial prompt, if it's the second iteration or more.
+It's going to send this messages, the initial prompt, the code it wrote and the feedback, which is terminal output plus any errors.
+Now that this should work.
+Look at this validation accuracy is 0.80 right away.
+It actually worked this time, this solution, we can actually just copy this.
+So we keep it.
+If you want it to review, it's actually got 0.80 would put us already.
+Okay.
+What is the 0.80?
+0.8067.
+0.8067 already puts us right here.
+We would be 154.
+How many submissions?
+Out of 2000 submissions.
+Second to first go there.
+It wrote the iteration to error.
+Okay.
+So it run iteration two, got an error.
+Now it moved on to iteration three, which is the final iteration as specified, as we specify three iterations.
+So it's going to try to both try to fix errors.
+And try to improve, we can read it's reasoning, missing values, validation, accuracy, approval, printed progress report, prove the code and accuracy based on the following execution result.
+We just need to make sure that execution results are say are here.
+So this is what it's printing.
+They're hoping that this is being passed on.
+The best way to check it would be to run it with debug mode and hover over this C or print.
+Okay.
+It generated now it's executing.
+Remember we had an error.
+We fixed it.
+This is the new solution.
+Now it's running that.
+So currently it's overriding it, but we can say to save them.
+So look in one solution to talk.
+Yeah.
+It is in no way because you have to manually dismiss these or we can.
+Yeah.
+So you got an error.
+Save.
+Okay.
+Run.
+Let's do this run a new iteration.
+These moved to the old solution and the progress report too.
+Older solutions folder create if it doesn't, if not exist while enumerating time, except now let's run this 10 times or let's say 20 times.
+You can immediately cancel it and let's delete these because our fingers, you see, I'm not being very rigorous.
+I'm pretty sure all of the initial prompt is red.
+I'm assuming all of these are read correctly.
+I'm pretty sure they are.
+Okay.
+Let's do this.
+Let's close this.
+If you kill the terminal, it'll kill the, you see, if you close the terminal with X, it won't stop the progress of the script, but if you kill it, then it will, because let's give it that instruction.
+See here, we are saying close validation.
+Let's say do not use any plots.
+Let's just say that without using any plots.
+Let's say you can print any, for any analysis or information necessary as this.
+Okay.
+Passed back to you for next iteration.
+True.
+Prove to come.
+It ran into an error.
+You know what?
+Okay.
+Let's delete these older solutions.
+We just, we need to make sure that we are passing the label names.
+We are not repeating it.
+Train data to string index false.
+Okay.
+Let's print this because I think that's why if it doesn't get the labels, that's why maybe we're running into all those errors.
+Okay.
+Let's just quickly see if the debugger, because these CSVs have the labels, it needs to know this.
+Okay.
+It is giving it.
+Okay.
+Fine.
+Now it's just making mistakes.
+I suppose.
+Needle files with pipe error.
+Let's say error for a Python code.
+Let's say pay specific attention to column names.
+At this point, you just cross your fingers.
+Obviously this message can be improved.
+Okay.
+Let's just see what happens.
+Oh no, we are using preview.
+O1 Mini is a bit better at coding.
+Believe it or not, it says in OpenAI's stats they published.
+And so that's that.
+So the original O1 is a beast, but the O1 preview is a snapshot of it and is not so great at coding.
+Perhaps it's better at like actual reasoning.
+So another caveat is that whatever packages this is using, you need to have it pre-installed.
+For example, for this is using scikit-learn.
+I already have it installed.
+It may decide to use PyTorch.
+Just have those pre-installed ahead of time.
+Compare the solution three and four.
+Make sure they are different.
+Okay, good.
+So it's actually making changes.
+So if you want to compare the contents of two files, you just select both, like three and four and right click and compare selected.
+And I'll show you the differences.
+You can also specify.
+Here, which libraries it should use if you want it.
+But I'm excited.
+I wasn't able to get a single one running.
+I don't.
+Yeah, because we're only passing the one previous solution.
+So when creating solution two, it knows this was the first solution.
+This was the prior solution.
+When creating three, it knows two was the solution.
+So we're not keeping an entire history, but just one history.
+Maybe let's do this.
+Save all.
+Execution outputs to a TXT file.
+TXT because it's easier to read, not solution.
+Sorry, this one.
+Make sure I'm just making sure it's referring to the right file.
+I see at least we can fix one problem.
+Make sure you use UTF-8 encoding when reading, not reading, I guess, when writing files.
+Because if you look, search here, it's writing to file someplace.
+And it's not.
+It's not.
+It's not using UTF-8 encoding.
+Logging.
+Okay.
+Let's instruct it not to use logging.
+Because if you use logging, then it's no longer going to print to terminal.
+Do not use logging.
+Instead, print the information necessary.
+One of the problem might be that we, since we, here we say improve the code and accuracy, it's not only trying to fix errors, but it's also, remember that the code, it was just writing more and more code.
+Maybe that's what causing the error.
+Because instead of, maybe you should just fix the error first, fix the errors, let's say, if there are any errors, please fix them first before trying to improve the accuracy of, improve the code and accuracy.
+This actually run it.
+Because it should first fix its error.
+Oh, okay.
+Actually got a progress report, but it got null for test accuracy.
+Sorry.
+Close this.
+Run this.
+The new instructions.
+Stratified k-fold random force classifier gradient boosting classifier.
+Oh, man.
+Wait.
+Oh, do we work?
+Oh, this grid search re validation accuracy is 0.8117.
+This grid search re accuracy 0.8117.
+If you were to assume that is it, 0.8117 puts it to 51st position.
+1 of 2.
+Sorry, look, we got 0.801.
+So it's pretty, so cross validation gives us 0.8066 and we got 0.801.
+So it's pretty close because they probably have a separate set of, maybe submit.
+We are probably, they have another validation set.
+I think I'll call this a success.
+Do you agree that at least one of them ran, generated progress report and generated?
+Yeah.
+Okay.
+Submissions.
+I wish we were in top.
+10.
+That would have been real success.
+Okay.
+All right.
+So we've done that in real time.
+Oh.
+And we're almost there.
+Amazing that that a futurology isn't true at the beginning of the session.
+Oh yeah, cool.

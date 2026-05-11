@@ -1,0 +1,85 @@
+# language=en
+# probability=0.9995
+
+All right. So up until this point, we have our foundation down for building in
+cloud code. Now we're going to plan our first real app. Okay. So what I want to do
+is create an AI image generator, much in the way of this kind of nano banana wrapper
+inside of Higgs field. So you can see this is the Higgs field nano banana generator, right?
+And so we're using the nano banana pro model. It allows you to select an aspect ratio. It allows
+you to select a 4k, 2k and 1k resolution. And which is cool. You can generate four images
+at a time and you can include multiple reference images. So why don't we try to get close to a
+version of this? Now, when I'm vibe coding like a full featured app, and I already have a kind of
+working,
+working version of what I want to recreate, right? So we're basically recreating this Higgs
+field feature. What I like to do actually, before I start in cloud code is I like to just vibe
+chat with Claude. All right. And so what I mean by this is what I'm going to do is I'm going to
+go back to Higgs field. I'm going to just take a screenshot here of the Higgs field UI UI and
+the nano banana inputs here. So I'm just going to basically copy a screenshot of the UI to my
+clipboard. I'm in Claude chats and I'll explain kind of why I'm going to do this. So before we
+start vibe coding with Claude code, I want to just go back and forth with Claude chat. So we
+can kind of talk through what might be needed to recreate this app. Okay. So I'm literally just
+going to talk to Claude chat. I'm going to go back and forth with Claude chat. So I'm going to
+Hey, so I want to vibe code a app that is a nano banana image generator. So it's basically
+going to be a wrapper for nano banana pro. And I want it to look and operate very similar to how
+it works in Higgs field. So attached is an image of Higgs field, their nano banana feature. So you
+can see, I'm going to go back and forth with Claude chat. I'm going to go back and forth with
+Claude chat. So I want to talk to Claude chat. So if you want to just go all the way to the
+end, you can see all of the different design elements. You can see how the four images come
+into play when the images are done and importantly at the bottom, you can see all of the inputs and
+how you actually generate the image, right? So you can obviously type in a prompt and you can
+upload up to, I believe 14 reference images with their API. And you have all of this control over
+resolution and you can request the number of images and then there's that nice green button
+to generate the images. So I effectively want to recreate this. Now I'm using Claude code
+to help me out. Where I need your help is just going back and forth on the ideation
+and I need your help kind of flagging any things that I need to look out for in any context we need
+to provide Claude code. All right, so that is what I would call vibe coding. I literally just
+did that off the top of my head and we're just going to go back and forth with Claude to flesh
+out the idea. Let's call it that, right? I prefer to do this in chat. It's much faster than doing
+this in Claude code and we'll be able to go back and forth with chat. And so number one, what it's
+saying is what API do we want to use to actually generate
+the images. So it's recommending the foul API, but I don't want to use that. I'm going to use
+the actual native Google API, which I'll show you in a second here. It's saying a couple of things
+to watch out for over here. Now, a lot of this is around the foul API, which is just a, an image
+aggregator. And, but again, we're not using foul. So this is really not relevant. It's saying the
+stack that I'd recommend for Claude code.
+So it's giving us like the, the tech stack that it recommends and what it would give Claude code
+as context. So the first thing that I want to change back and forth is the API. So let me
+actually just pull it up real quick. So all I did in Google is that I searched for Gemini API
+docs. Okay. And so Gemini API is how you can kind of talk to Google, both in terms of their
+text models, just generating text, but also their
+video models and also their image models. Right. So I'm just going to click into this.
+So I know this page looks a little intimidating, but if we scroll down here to core capabilities,
+right, these are all of the things you can do with Google's tools. Think about it that way,
+right? We can use regular Gemini chat to generate text. We can use Google V E O three to generate
+images if we want, but what we're after here is images.
+Right. We want to generate images. So under core capabilities, I'm on image and then image
+generation. Now there are a bunch of things on this page that I do not understand, right? I'm
+not a coder. I'm not a developer, but I know that this is the documentation for generating
+images with Google's nano banana. So what I can actually do is you see this button that says
+copy page as a markdown. I'm just going to copy this entire page to my computer. I'm going to
+copy this entire page to my computer. I'm going to copy this entire page to my computer. I'm going to
+go back to the clipboard. I'm going to go back to Claude chat and I'm going to say, actually, I do
+not want to use the foul AI API. I want to use the native Google nano banana API. So here are
+those documents below. I'm just going to paste in those docs. This and Claude will attach it here
+as this giant, giant attachment. And that's fine because Claude will be able to parse all of this
+and then update the plan. So again, we can kind of just vibe code back and forth. So it's saying,
+all right, this changes things significantly. It makes it a lot cleaner. So it's going to update
+this based on the API docs. And what I'm going to do is just, just kind of scan this to see if
+there's anything that stands out. So you can see it's talking about API key handling needs a back
+end proxy. I don't really even know what that means, but it does.
+So I'm going to go back to the clipboard and I'm going to say, okay, this is going to be an internal tool only and we're not going to be exposing anything to customers or anything like that. So let me just update Claude. All right. One thing that I should mention is when Claude code helps me build out this app, it's going to be internal tooling only. So we're not, we're not trying to get customers. We don't need billing. We don't need user. We don't need authentication.
+At all. This is strictly for internal purposes and we'll send that off and it might change how Claude chat comes back. You can see it's going to simplify things a lot. It's going to eliminate some of the requirements. And this is why we go back and forth, right? Things we might not have thought of at the beginning. And it's significantly faster to do this just in the chat. Now it's asking a follow up here question about editing the images. I'm just going to do
+this single shot only. We'll keep it basic for now. So I'm going to select that. Then it's saying, how do you want to handle generating multiple images? I'm going to say you decide what's best. Send that off. And one other thing that we need to mention to Claude after this is where we want to host it. Now there's many different options for hosting. So before it builds this out, I'm actually going to stop it mid generation.
+And say one other thing that I forgot to mention is where we're going to host this app. So for this build, I want it to be able to import the project into replet, meaning Claude code is going to build out the actual code. And when it's finished, I'm going to take a zip file of our project and I'm going to bring it into my replet account. And so the app needs to be fully functioning inside of our project.
+So if you need to do some research on the internet on how replet structures their apps, please do that. And I'll send that off. And again, I was talking about hosting. There's different hosting options and we can get into different options. The only reason that I like, at least for this community, putting these apps on replet is because if you want to make a change later on, you can do that.
+You can do it directly through the replet app, which in my opinion makes things much easier. So you can see Claude is going to go search the web, look at the requirements, right? Because replet has kind of a specific way that they want their apps built. And now Claude is going to create kind of a spec document that we can go into Claude code. So we're not starting from scratch. And now you can see Claude has spun up this
+very, very detailed spec for the app that we want to build. Now, again, I don't even understand half of this, but this is a great starting point and significantly easier than starting from scratch. So what I can do is I'm just going to copy this spec and now it's where I'm going to go into Claude code, right? So that back and forth is really, really important when you're building out a full app.
+Now, what I need to do in Claude code is select the project folder. So again, I have a new project on my desktop, a new folder. So I'm just going to go navigate to that folder and you can see it's this Claude course Higgs field clone, right? And so now this is empty and I'm just going to click on open, right? So now Claude code is coding in our project. Now, one other helpful thing that we really haven't touched on is this mobile app.
+Claude right here. We talked about this a little bit where you can ask Claude to ask permission before making changes. You can auto accept edits, which is when you're in full vibe coding mode, but there's also plan mode. And this is helpful at the beginning, again, of a larger project. And I'll show you why I'm just going to turn this on right now. And I'm just going to paste in that giant spec document that Claude gave us. I'm going to send it off. Trust the workspace. So Claude code
+is going to take this spec doc and it's going to in plan mode, come up with a plan and we can review the plan if we want and we can make changes to the plan if we want. But this is basically, again, when you're starting a new project, that's a full fledged app or a full fledged tool. I do recommend starting in plan mode. So let's allow Claude code to get to work, read our file, read our document and come up with a plan.
+So Claude is asking to search the web, but we can allow this, of course. All right. So that took, I don't know, it took at least four to five minutes, I'll be honest. But you can see Claude has a plan here. Let's see if we can open this up. So this is plan mode. All right. So it took our nice prompt and it's going to tell us what it's going to build. Now, look, we're vibe coding. And so we're not going to change much if any of this. Now, one thing that I do want to look at is
+the API. So I just know that 2.5, it's looking at different API models for Nano Banana. I just want to be clear with it, which I'll follow up that we only want to use Nano Banana Pro, right? We don't want to use an outdated version of Nano Banana. That wouldn't make any sense. That's probably the only thing that I'm going to change. At least right now, we can always go back and
+forth. But I just want to show you plan mode. Now, let me just go back to Gemini here. And if we scroll down, we can see actually Nano Banana 2 just released. So what we don't want is this older model, which was in that plan. I'm going to stick with Nano Banana Pro. I mean, it's very on par with Nano Banana 2. So I'm just going to copy this. I'm going to go back to Claude. And I'm going to say, all right, the plan looks good. But this is the only
+endpoint that we want to use with Nano Banana Pro. And I'm just going to paste that in like that. So hopefully it understands that we don't want that older version of Nano Banana Pro. So it's saying, all right, got it. Single model only. This simplifies things quite a bit. So it's going to update the plan right now. All right. So I'm going to stop the video here and just continue it in the next video so it doesn't get too long. But now we've gotten through plan mode. So in this video, you obviously saw how we kind of vibe chat back and forth with Claude, come up with an initial plan, give that to Claude, and then we're going to go back to Gemini.
+Claude code to come up with the official plan and now you can see Claude has automatically
+changed from plan mode to ask permission mode so I'm going to end this video here and then we'll

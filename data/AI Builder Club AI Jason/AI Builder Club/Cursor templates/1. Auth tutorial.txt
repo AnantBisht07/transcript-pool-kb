@@ -1,0 +1,142 @@
+# language=en
+# probability=0.9985
+
+So I got quite a few guys asking about how to implement authentication and Stripe payments
+with Cursor or Windows Serve. Even though there was some documentation has been mentioned before
+in previous video, looks like some package has been outdated or the prompt there wasn't really
+good. So I'm going to just make a quick video to showcase how can you build user authentications
+as well as Stripe payments. And we're going to start with authentication first this week.
+So for the user authentication, I'm going to use a third-party platform that just
+focuses on user management. And they will handle all the authentication, different type of login,
+like Google, Microsoft, mobile phone login. So you don't need to worry any of them. And if you
+prefer, you can actually use Superbase to build your own auth. It does take a bit more work and
+you need to build out all sorts of different type of authentication yourself. So I would normally go
+with Clark. But the problem with Clark is that they kind of recently updated their package version
+and a lot of syntax has been changed. And if you're using Cursor or Windows Serve, one problem
+you're having is that you're not able to build your own authentication. So you need to build
+your own authentication. So the reason why I'm going to show you how to build your own authentication
+is that Cloud 3.5 only knows previous versions. You just keep using the wrong model or function
+that cause a lot of problems. So I'm going to show you a new problem today that's going to
+hopefully take away all those errors. So the process to build Auth feature with Clark will
+take three steps. Firstly, we will need to build a login signup page. So we have full control and
+normally we'll build a navigation component as well. So that can show the signup or login button
+if the user is not signed in and after signing can show the profile icon. And we need to wrap
+the whole app up. So we're going to build a login signup page. And we're going to build a login signup
+icon. And we're going to build a login signup icon. And we're going to build a login signup icon. And we're
+going to build a login signup under Clark provider, which will allow you to integrate with
+Clark. And after that, we will need to implement middleware to protect certain routes that you only
+want sign in user to use. And the way to work is that it's basically whenever your user has a
+request, like click on button or try to visit a certain page URL, it will go through this middleware
+logic, where you can write logic like if the user is logged in, they continue what he's trying to
+do. If it's not logged in, then redirect to signup page. And it can be more specific, like if
+the login and user pricing tier is premium versus pro, they can have different behavior. And this
+is a quick example of middleware.ts look like. This is a file you're putting into the root of
+your Next.js project. It has this middleware function where it can try to check a specific
+condition. And if the, let's say, user token didn't exist, redirect them to login page.
+Otherwise, next response.next, which means just continue for what they requested. This might sound
+a bit complicated, but I have a PRD prompt that you can use to set it up for the user.
+So hopefully it's going to make it a lot easier. And in the end, we're actually going to create a
+database of all the users you have in Superbase. And at this point, you hopefully already know
+what Superbase is. Basically, it's an open source platform that allows you to build a whole backend,
+like database and storage. It's a really great alternative to Firebase. And what we want to do
+is that you want to create a user table here, where it can log each user, which pricing tier
+they are on, and also their Stripe customer ID, Stripe subscription ID later for you to integrate
+with Stripe payments.
+So that's pretty much it. Let's get started. Let's firstly set up a quick web app that we can use
+to showcase how do you build authentication feature. So I'm going to create a new report.
+Let's say AuthTest. Let's go to Replicate, see what kind of interesting model we can use.
+Okay, so there's one model done by FOFR, which is a really popular creator on Replicate.
+So it's basically a text-to-video generator model. It'll be quite cool if you can use this
+to build some sort of Sora Replicate. Yeah, so let's try this.
+So I'll firstly try to set up a Next.js project with Chassian, which is a UI library. So I can copy
+this and open the project folder in WinServ. In the terminal, I'm going to do this npx-chassian-latest
+initial. And I will do y to set up a new project, name just be MyApp. The style, I'll just choose
+all the default ones. Okay, and then I'll do cd MyApp. And let's also add a few Chassian
+components that we probably are going to use, like button, card, input, and dialog. Okay, great.
+So the project has been set up. And the next thing I want to do is write a quick requirement
+doc for what do we want WinServ to implement. So I'm going to create a folder, instruction,
+and I'm going to create a markdown file called project-setup.md. So I'm going to pull up the
+template, the PRD template that we have been using so far, which inside this classroom, we have a
+how-to-write-cursor doc. And I'm going to paste in here as example, a starting point for the project
+overview. I'll just say I'm building a text-to-video AI web app where users can give a prompt and
+receive a video response. And for the core functionality, just put something very basic. User can give
+a prompt in text area and click generate video button. We will send prompt to model host on Replicate
+and receive a video response back. We will display the video to the user, and there should be a loading
+state while the video is being generated. And then we will also want to provide docs. So I'll go to
+Replicate.
+And click on Node.js and literally just copy paste this whole thing into doc here. I will give a title
+here, doc for how to use Replicate AI model. And below that, I will add this important rules to
+follow. So at default, the document above, there are a few things that we should probably use like
+doing the Replicate.wait to wait for the video to finish. And also response is in array. So making
+sure to actually get the results back in the right form. And that's pretty much it. I actually
+don't need to put any current file structures since it is reading the code base.
+And for the rest, I can honestly just keep it the same. Those are just generic scenario that I found
+WinServ or Cursor can often make wrong decisions. So I'm going to open the Cascade, which is basically
+WinServ's Cursor Composer. And I'm going to say how we build the app based on this project setup
+instruction that I gave and the Next.js project already set up in my app folder. So click enter.
+So first, I try to run the reader code and start install Replicate model. And also, I'm going to
+run the reader code and start install Replicate model. And also, I try to run the reader code and start install Replicate model. And also, I
+need to create .env.local file to store the credentials. So I'm going to do .env.local. And here, this
+is where you're gonna just show this and then put Replicate API token into the .env.local file.
+Okay, sometimes that WinServ might have error like this, and just for some reason fail to save the
+file directly. So all we need to do just go to the page.tsx and replace it. And let's try to run
+npm run dev as well but i will reject here because i kind of prefer to run in my own terminal okay
+so we got this and just for testing purpose i will copy exactly the same prompt here so it seems
+general result but the video is not running properly and what i found is quite useful is
+that in this case instead of just asking to fix it i would say still the same issue let's try to add
+debugging info logging and figure out what is the issue so i basically ask it to generate more
+logging to understand which step actually went wrong and maybe even print the api response so
+that it can parse it publicly okay so now we have more debugging information or just paste in
+and let's try again okay cool so the app is pretty much working we can obviously make this app look
+better but that's not the point today so i'm going to just keep this as it is let's start
+building it
+out the authentication so i'm going to just quickly do a commit so initial project setup
+and now let's actually build out the authentication as quick recap we'll basically do the three steps
+once build our ui and integrate with clock then we will build the logic for middleware head
+to making sure user can't really generate video before they log in and in the end we're going to
+sync all the user profile data and to do that in the instructions folder i will create a new file
+called os.md and i actually do have a prompt that i use quite often for building authentication
+feature inside this file i already break down into kind of three steps we discussed before building
+a ui add a production layer which is middleware and then implement profile management to save all
+the information to superbase so i will include this instruction file in the school classroom
+there will be a cursor or windsor prompt templates i'll put this under the user authentication prompt
+so i'll open a new cascade window
+and then say i've already set up a next.js project in my app folder now let's build os
+functionalities based on os.md let's firstly do 1.1 there are a couple reasons why i asked it to
+do just one step at a time one is that this doc is quite long so when i ask it to do everything
+it definitely won't be able to feed the whole context as part of prompt and secondly in this
+functionality there are a lot of things have been changed for clark compared with the knowledge that
+cloud 3.5 was trained on so it tend to really use the wrong functionality
+it's wrong module wrong package all the time and that caused a lot of problem and the best way i
+found is just asked to do at one set of times so you can read all the notes and code example that
+i give to it okay and i will also ask you to do the next step and then let's implement that bar
+at top okay so the last step yes let's do 1.4 and as it is generating the last step code i will
+go to clark and let's set up a project i'm creating a new project called let's say sora
+1.0 and you can copy paste this credential here and put it into the.env.local all right so
+this first part should be done we can go to the application and if i refresh you can see that at
+top there is a nav bar and there is a sign in button if i click on that it takes me to this
+sign in model and i can sign in and after sign in it will just show me the profile so that's pretty
+good the last part that i need to do is that i need to ask you to implement some logic about
+which content to get and this is where the step two coming where we're going to add this middle
+file to ask if a user is not signed in then redirect them to the sign in page great so now
+say now let's do step two we're asking it to implement the weird logic you know accept all
+so now if i go back to the app and while i log in it will automatically take me to the sign in page
+i try again it will always take me to this page but after i sign in
+then it will take me back to this home page and i can start prompts the app to
+generate video so that's pretty much it the last part is that we want to actually connect to super
+base so there are a few things we need to do firstly let's set up a super base database but
+let's go to super base and create a new project i'll call it uh sora replica give it a password
+and then we can copy and paste it into the app and then we can copy and paste it into the app
+public super base url and the service key which this is url and this service row is a key we want
+to copy paste in you can go to project setting api and get those information so i'll go to dot env
+and copy the url in as well as the service key then we also want to create a table so i will go
+to sql and copy paste code code that we have here and run and now if you go to table editor you
+should see a new profile table is created here all right then now let's say i've already created a
+files table in super base now let's do 3.1 so it will install the super base package here
+and then let's do 3.2 and then 3.3 cool now i think most of them should be already done we
+should already build the integration with super base so now if i go to our app i will log out
+and then sign in so after sign in i will go to super base and now you can see this user has been
+and the data has been synced to superbase with the email and at the for the free pi and default
+free pricing tier and later on we integrate stripe we will also fill in the stripe customer id and
+stripe subscription id so this is an example of how you can set up authentication i will
+also produce a tutorial of how can you build stripe integration too

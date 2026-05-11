@@ -1,0 +1,36 @@
+# language=en
+# probability=0.9990
+
+This is how to use Google Gemini to analyze the YouTube video
+to find a solution to a specific node in the tutorial.
+So let's say you are doing the HeyGenClone personal brand, right?
+And click the full YouTube video right here.
+Find the section in the video that you're having trouble with.
+So we're doing the authentication for the create video node.
+That's where we're having trouble.
+It's at around 1723.
+All right.
+As you can see, authorization failed.
+Around this node, what we're going to do is in the troubleshooting section right here,
+number three, copy this.
+Okay, copy this whole thing, we'll see.
+And then go to Google Gemini.
+I'm going to add a link here as well.
+So you can click on Google Gemini.
+Once you're on Google Gemini, paste that in right there.
+Okay, this is essentially going to tell Gemini to help you through the YouTube video.
+Then come to the YouTube video, copy the link, paste that in right there.
+Now, if you press shift enter, you can go down a few lines and then just say,
+I need help at 1723 in the video.
+I'm having trouble setting up the authentication for the create video node.
+You can tell it what node you're having trouble.
+With what your problem is, and where it is in the video.
+All right.
+And then just hit enter.
+It's going to connect to YouTube.
+And as you can see, it's going to walk you through exactly what it is.
+How to do it under gen API, where to find the token, turn it on and paste the copy API token into the
+credential should set up, save the credential.
+And it's going to walk you through.
+Okay.
+So that is how you can use Gemini to walk through fixing any issues in the entire workflow from the YouTube video.

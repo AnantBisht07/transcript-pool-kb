@@ -1,0 +1,121 @@
+# language=en
+# probability=0.9995
+
+Welcome to the VO3 prompt guide.
+So in this guide, we're going to walk through how to reverse engineer
+to create the best prompts possible for VO3 AI-generated videos.
+So here I have an example prompt in the school that you can copy if you want.
+So I'm just going to copy this.
+This is a prompt that I came to after a lot of experimentation.
+And what you're going to realize is that for prompting,
+whether you use like agent system prompts,
+whether you're doing VO3, it doesn't matter.
+It requires a lot of testing.
+You perfect what you need.
+So I'm just going to copy this and come over to Google Flow.
+You can go to Google Flow with this link right here.
+And this is actually what I got right here after I put in this prompt.
+So I'll just play this video.
+They found me again, HHF.
+They never quit, do they?
+Okay, so there's a few things that are important for VO3 prompts
+and AI-generated prompts in general.
+If we look at the start,
+the first sentence is extremely important.
+We're describing the character, what's happening,
+and the kind of camera movement, right?
+You want to get that very, very clear to the AI in the first sentence.
+So an ultra-wide selfie stick video, that's the camera,
+Bigfoot in the forest, right?
+We're also describing the background.
+And then we're saying a wobbling selfie stick with realistic handheld shake.
+Because in this particular example,
+I found that...
+That was important to specify.
+And that's also why I specified at the end to specify like multiple times,
+because otherwise it wouldn't be very realistic
+or it'd be floating or something weird.
+So that's important to specify a few times, right?
+So you describe it in general,
+like all the main details in the first sentence.
+And then right here, up until about here,
+this is what's actually going on in the video.
+And then at the end, we have time of day.
+We've got audio.
+We've got what's going on in the background,
+what that looks like.
+And then we have selfie stick, realistic handheld shake
+to emphasize that,
+that the AI remembers that that's actually important.
+So now that we're happy with that prompt that we have for VO3,
+I'm going to come into Gemini and I'm going to say,
+write me a prompt that will analyze the details of my own example of a VO3 prompt.
+And then I can use the prompt to generate a new VO3 prompt,
+based on what it learned from my example.
+What that means is we're basically looking for,
+I'm going to run this.
+We're looking for a prompt we can use
+where we can give it an example of a VO3 prompt,
+which is going to be this.
+It's going to learn from that, copy that structure,
+and then we can say, make it into a stormtrooper.
+And it's going to copy the same structure
+so that we're getting a consistent result that works.
+Okay?
+So let's see what we got here.
+We're going to copy this.
+Okay?
+Paste that in there.
+See, this is telling it,
+you are an expert prompt engineer specializing in VO3.
+Example input format.
+Is that?
+Yes.
+Example input format.
+That's what it's telling us.
+Okay.
+So now if we copy this,
+paste the prompt right there,
+and now we say,
+generate this,
+but for a stormtrooper.
+New VO3 prompt.
+And there you go.
+As you can see,
+a gritty first-person ultra-wide selfie stick video
+from the perspective of a stormtrooper.
+Right?
+It's going through.
+It's going to do the exact same thing.
+And it's going to walk through all the details.
+As you can see, time of day, audio, background,
+camera movement, negative prompt,
+all the different elements from this prompt right here
+so that we can get our consistent prompt.
+All right.
+So I've pasted that into Google VO3.
+So let's watch that.
+They're still on me.
+Imperial persistence, right?
+Yes.
+Okay.
+They're still on me.
+That's pretty awesome.
+So what you might be thinking is,
+well, why wouldn't I just copy this,
+paste it into Google Gemini and say,
+write me this before a stormtrooper.
+That can work too.
+But the reason we're getting it to write us a detailed prompt
+that we get a detailed one in return
+is so that it's just more specific and it's more accurate.
+So that's why we do a reverse engineering technique
+where we make sure that,
+it gets all the little details of this
+so that the next video is very, very accurate.
+So that's how you can reverse engineer
+successful VO3 prompts to create new scenes
+that are similar and more consistent
+for a bunch of different characters
+and make sure that your prompts are accurate
+to what you want for any AI video generator.

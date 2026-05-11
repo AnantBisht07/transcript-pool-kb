@@ -1,0 +1,16 @@
+# language=en
+# probability=0.9990
+
+Let's discuss URLs that are unknown to Google.
+So when you go to the URL inspection tool, sometimes you may see URLs that aren't known
+to Google.
+And there are two causes of that.
+First, Google didn't discover a page either through links or by sitemaps.
+And there could be also a Google bug.
+And if these URLs are important, then you need to ensure that they are included in sitemaps
+and then there are links pointing to these URLs.
+It can happen that it's a Google bug.
+I've seen Google bugs multiple times.
+So you need to ensure that Google treats that page as well.
+That's important.
+And then you can use request indexing feature to make sure that it gets indexed.

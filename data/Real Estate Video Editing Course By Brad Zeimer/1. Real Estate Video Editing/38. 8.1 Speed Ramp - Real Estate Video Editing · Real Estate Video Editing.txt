@@ -1,0 +1,77 @@
+# language=en
+# probability=0.9995
+
+all right now that you've got your color grading done it's time to start doing our adjustment
+layers if you added them in earlier you can just enable them turn them back on that's fine but this
+is where i actually like to do a lot of the adjustment layers because if i do this in the
+opposite order the rendering in davinci for some reason is not going to recognize if you don't
+change anything on the adjustment clip above the changes on the clip under won't necessarily always
+render or it'll render like every other frame it'll have all these weird glitching going on
+and it's it's really strange so you can avoid this by waiting until this point to start adding
+in your adjustment clips because without doing that you have to kind of like work in this like
+bottom up mentality because if you don't do that you run into those issues so going into our
+adjustment clips now i'm actually going to start with our speed ramps our speed ramps all get some
+adjustment clips added to them and we have these in our project templates so when you use our
+project template you're going to have our preset adjustment clips for these already built in
+to it so you can use those so we're going to go it's in the fx folder so if you click on fx you
+have zoom in one zoom in two zoom out one zoom out two now for our speed ramps we're either
+zooming in or resuming out it's pretty straightforward and then there's the first
+clip and there's a second clip so if we take that knowledge and we go all right we're zooming in
+here boom let's use this we're going to go and grab zoom in one we're going to put it over our first
+speed ramp now i'm going to adjust this clip right here so it's lined up exactly frame exact you want
+to frame exact and what we're going to do i'm actually i put this on the wrong channel i'm going
+to put this back up into adjustment one layer so what this is i'm going to turn it off
+and what this is going to do is right now we have a pretty hard cut
+just goes like that now if we turn this on what's happening is towards the end
+we start actually zooming in a little bit more so if we look at this last frame we turn the
+adjustment clip on and off we're actually adding in some
+post-processing zoom here with the adjustment clip now when we try take the zoom in two
+we're going to put it over the second clip right here
+make sure that's all lined up yeah it is cool and then we're going to adjust that so that it's
+actually lined up with a clip and now what's happening is our next frame right here if you
+look at this we're actually adding a little bit of extra like effect to it so if we watch this
+and we zoom in our dome it makes that it makes that a little bit smoother so right here i'm
+going to click on this turn this on and off okay so it's not changing anything by turning that on
+and off so i can know that it's not going to adjust our change anything with our alignment
+you might see this and realize that i haven't finished color grading yet that's okay i'm just
+going over some of the stuff i'm going to turn all this stuff off come back to it and get everything
+fixed so that's going to make our speed ramp just ever so slightly more smooth and the same process
+with zoom out and zoom out to zoom out one and zoom out two oh yeah we've got another zoom in
+right here right there so let's go ahead and bring in zoom in one like that and zoom in two
+like that
+so uh let's go ahead and push these back up to our adjustment layer here
+so like watching
+let's watch this with this off
+there's a kind of a hard cut right here especially because
+our clip of the drone doesn't actually go up to the building there's kind of a hard cut between
+this frame and this frame but when we add in these adjustment layers here we add in these
+little effects it makes it a lot smoother we're getting a lot closer do you see how
+much closer we're getting to that building
+we're getting closer into that so it's feel it's filling the frame more so it's giving us a more
+of a scene
+less transition to be able to go right into it so there we go cool so that's how we do these effects
+now if you're doing multiple speed ramps so say you have a speed ramp where it goes fast
+and then slow in the middle and then what i like to do sometimes it'll zoom into a room
+it'll slow down right in the middle of the room and then it'll speed up again into another speed
+ramp now if you're doing that where you have multiples it'll probably look something like
+this where you've got zoom in one zoom in two and then you're going to take zoom in one say if i'm
+going to continue zooming in i'm going to go ahead and do this and stack it on top just like this
+so that at the end so we would do that at the end of this clip you'll probably notice it start
+to zoom in again so you see how it zooms in there so that's how you would do that you would
+just start stacking them same if you're doing like a boomerang say you're speed ramping in
+and then like pulling back out like that you would just take your zoom out one
+and you would just put it above right there and just stack it so if you've got multiple
+speed ramps all in the same clip that's okay just start stacking those effects and that's going to
+help your speed ramps look a lot more smooth now one thing to notice when we're going through here
+and this prevented me from using these for a long time my editor worked on this and i didn't love
+how they looked when you're watching it back you'll almost see like these ridges in the sky
+or or just kind of like around i don't know how to explain it other than like
+you'll see some right there right there here you can see all these ridges and they're just all
+these circular ridges and it looks not great so for a long time i actually didn't use these because
+i didn't like how that looked turns out when you export it it's not there so don't worry
+about it it's just an artifact of using davinci apparently it's just you know how it decides to
+work i don't know man so just keep an eye on that so when you see those ridges don't be alarmed
+don't think oh i can't use this because it's doing all this weird stuff when you actually
+export it it won't be
+there so feel free to use them all you want and yeah that's it that's it for
+these adjustment layers so let's go on to the deli zoom

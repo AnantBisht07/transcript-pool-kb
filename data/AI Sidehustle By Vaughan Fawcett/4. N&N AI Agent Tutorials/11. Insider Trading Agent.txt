@@ -1,0 +1,148 @@
+# language=en
+# probability=0.9995
+
+So I've just built this insider trading agent. So basically what it does is it analyzes any
+potential insider trade. So in the US, companies or CEOs of big companies have to declare whether
+they're selling or buying huge amounts of stock, and they report this as a form for filing. So what
+this agent does, it scans for any insider transactions, scans what the position is of
+the person making the trade, how much they're buying or selling, what company it is, and any
+other relevant data. It then outputs a full report over Telegram. So we'll just run this
+thing and I'll show you exactly what it does. And then I'm going to show you exactly how to build
+this thing from scratch. I'm not going to leave anything out. You're going to have this full
+workflow by the end of this video, ready to use and ready to go. So this is what the report looks
+like. So there's an insider trading report, 12th of November, summary, net activity, analysis,
+interpretation, and then it's going to give you all the companies. So we can see here Exxon
+Mobile Corporation sold $447 million. We've got some more. Kumail Nile sold. And basically it
+gives you the top five insider trading positions for the day. So you can potentially look into
+it and it might be a good opportunity to actually go and place some trades yourself.
+So it outputs this full report over email and it also gives you a shorter report over Telegram
+that looks like this, where essentially it's going to give you the top five positions for
+the day. So let's just get into building this thing. And the thing is as well, this information
+is actually public, but you're just not going to be able to find it because these guys do not want
+you to know these trade positions that they're placing because you can then go and capitalize
+on these positions yourself. And this agent also gives you huge insight into what is actually going
+on with the market as well. Because when CEOs and company executives are placing huge trades like
+this, they have some knowledge that we don't know about. They have some certain confidence or they're
+not too confident they might be selling. And that really signals that there's something big going
+on, which could be a huge opportunity for you. So this is going to be a super simple build as
+well. It does involve some code nodes, but don't worry. These actually make the build so much
+easier because people get scared when they hear the word code, but a code node allows us to
+essentially put loads of nodes into one and we just get chat GPT or Claude to actually write
+the code for it. So it's not an issue. So let's get into building this thing. So let's get into
+building this thing. So let's get into building this thing. So let's get into building this thing.
+But the first node is going to be a scheduled triggers. So this is going to be triggered
+daily. So this is going to send us a report daily, or we can also send it whenever we click
+the automation, it'll send it as well. So we're going to do on schedule. I'm going to do one
+days. And then the next node is going to be an edit fields node or edit field set node. And all
+this is doing is telling the workflow when it's triggered, go to this website, which we're going
+to give an API key for in a second. And you're going to grab this data from this day. And this
+is what you're looking for essentially. So the first one is going to be FinHub
+API key. And we're going to leave this as string. Now, this is how you get your API key. And this
+is free as well. So you're going to go to FinHub. And then you're going to go to once you sign up
+for an account, you'll get an API key like this. And we're just going to copy and paste this. I'm
+going to regenerate this afterwards. So there's no point stealing it. I'm going to regenerate this
+as soon as I post the video. So I'm just going to copy this, we're going to put this in here,
+and you're going to do the same with your API key. But then going to add another field. Now,
+this is going to be significant threshold. So this is going to be a number value. So the minimum
+transaction value is going to be a number value. So this is going to be a number value. So the
+you're going to be looking at is going to be 50,000. So that just make sure that's our number,
+we're going to add another field. And this is going to be when we actually want it to grab
+the data from. So we're just going to put from and then capital D date. And you can just paste
+this in. So I'll open the box, you can take a screenshot, but basically just saying, you know,
+grab everything from the last seven days. And the reason I chose seven days is because, you know,
+there's there's not too frequent insider trading activities going on. So we do want to actually
+grab a little bit of data from the last seven days, because it's going to give us a bigger
+picture of things. And then the next one is going to be to date. So this tells us, you know,
+until when. So it's going to be today. So it's going to backtrack seven days until today. And
+then you can put this piece of JSON in, which looks like that to take a screenshot. And I'm
+just going to call this workflow configuration just like that. So the next node we're going to
+add is a code node. So this next code node, we're going to call process and filter transaction. So
+basically what the code is doing in this node, I'm going to give you exact code for this, it's just
+categorizing the top five insider trading positions for the day by transaction volume, you know,
+the change in transactions, how much they're buying or selling, basically just categorizes
+the data for us. So we're going to call this code node, we're going to call this code node,
+to make sure that we're only getting the best results because we've got a huge amount of data
+coming through from the last seven days. It might be loads of transactions that gone on, but we only
+want the top five best positions. And just to quickly show you, you know, what it's actually
+looking at. These are the sort of transactions that it's grabbing. So without this workflow,
+we would have to manually sort of scan through all these and do the maths and figure out which
+are the best ones, but this does all this for us. So we can see, you know, what company it is,
+the change in price, the trade type, a purchase or a sell, the price, the quantity. And we can
+also see the position of the price. So we can see the price, the price, the quantity, the quantity,
+as well. So the insider trader name, so we've got David Charles A or the CTO, David Lawrence
+Churchill. So we can see their exact position. So this agent knows all this data and he's going to
+do it all automatically for you. So then this is the exact code that you're going to put into
+this node. So I'll show you that's lines one to 27, take a screenshot. Then we do 27 to 53.
+Then we go 53 to 79. And then we'll do, and then we've got 80 to 105. So that's the
+full position. And then we've got the exact code that you're going to put into this node.
+So we've got the full bit of code to put into there. But if you did just want this template
+built already, I'll leave a link to my school community. We can get the full template ready
+to download, but I don't want to pull it down. I want to show you how to actually build this
+thing yourself. And if you want that at the end, you know, go for it, but you're going to have
+this full workflow fully built, and you're going to have built it by the end of this, or at least
+you can see exactly how to do it. If you did just want to go for the template. So next we're going
+to add another code node. Now this is just to essentially clean the data up. It's going to
+enrich the data. So we're going to call this one, enrich transaction details. So basically what this
+node is for is going to figure out if there's any news around this pair, what industry is, how big
+the company is. So it's just going to grab extra data to actually make sure it's making a good
+decision on the top five insider trading positions that it's going to output to us. So this enriches
+the data that we've grabbed from the SEC website and gives us position, company size, and any
+related news articles or new sentiment that's going on around this trade. So the piece of code
+we're going to put into this part is this, and I'll give you the full code as well. So it's 40
+lines. So it's one to 27.
+And then there's the rest of it there. So in two parts. And again, we're going to call this
+enrich transaction details. It's important that we name these. If you want it to work exactly with
+this code, make sure you name it the same as me as well. So then we're going to add another code
+node and we're going to call this one, analyze and generate reports. So this just puts all the
+data into one neat report that is going to then output to us on email and on Telegram. So this
+just cleans everything up. Told you guys, this was a super simple build. And by the way, all the
+code in this, I've never, I've not wrote any of this code myself. I got chat to you, but Tita
+made it for me and it works perfectly. So this is the code you're going to put in. So I'll open
+this up so you can take a look at it. So that's one to 27. That is 27 to 53. And then we got 53
+to 77. Then we do, and then 77 to 101 and then 101 to 126. And then we can do 26, 126 to 152
+and got 152 to 178.
+And then we do the same thing.
+We just got that last little bit. So take some screenshots of that or, you know, alternatively,
+you don't want to do that. Just go and chat to you and ask it to write it for you. But you might
+need to do a little bit of back and forth with it. So that's the analyze and generate report
+node. And now we're getting close to the end. So now we just need to actually create the nodes
+that are going to send this to us as an alert. So we're going to add another code node. Now,
+this is going to format the message to make it fit into Telegram. So Telegram is a 5,000
+character limits. We've got to make sure that it's actually going to appear in Telegram the
+way we like it, just like this, where you've got this like sort of summary, which is nice and
+clean. You know, you know exactly what's going on from that summary. So we want it to present it
+like that. So that's all this node is doing, just formatting it for us. So we're going to call this
+format Telegram message. And then this is the code we're going to put in. So it's just 33
+lines. So it's 1 to 27. And then there's the second part there. So take a screenshot. And
+I'm just going to move this here like that. And then we're just going to add a send a text
+message node with Telegram. So we're going to type Telegram. Send a text message. There we go.
+And then your chat ID, you can find this inside.
+When you do the
+bot file of the chat and you make your bot inside Telegram, you can get your chat ID from there. I'm
+not going to show you how to do this. Loads of tutorials on it. I've showed you in other videos.
+But basically, I know mine off by heart. So I'm just going to paste that in now. And you can put
+this as an expression, but I'm just going to hard code it in. So that's done. And now we need
+to add the bit that's going to send us an email with the full report on. So we're going to add
+another code node. And this just formats the email in a longer form analysis. So Telegram gives you
+alert. The email gives you the full analysis. So we're going to call this format email message.
+And then this is the code you're going to put in. So take a screenshot. That's one to 27, 27 to 47,
+47 to 71, 71 to 95. So take some screenshots, get your gbt to extract it and you're good to go. So
+that is the email formatted. Now we need to disconnect that from there. This is going to
+be connected to the analyze and generate report node. Now we just have one more to go. Now,
+this is the Gmail send an email node. So we're going to do
+send a message and then we're going to put my email in here. You'd obviously put your email in.
+And then the way we've written the code and the code nodes, you're going to put the subject as
+this. So json.alert. I also take a screenshot of that. That is it there. And we want the email to
+be in text. And then the message is going to be called json.message because this is just how we've
+written it in the code that I've given you. And then that is it. So let's just test this thing out
+and see if it works. Okay. So we're coming into an error. Let's have a look. Chat not found. So I
+was connected to the wrong telegram account. Let's try that again. There we go. So we'll execute the
+full workflow again. So show you that it works. We should see an output. So let's check my email.
+So let's check the email. There we go. We've got the full report here and let's check telegram.
+And there we go. As simple as that. So you now have an agent that's going to show you exactly
+what the insiders CEOs on Wall Street guys are actually trading and don't want you to see.
+And this thing is going to do it for you automatically. So I hope you enjoyed this
+build. And if you do just want the template ready to download, join the school,
+the community below, and you can even jump on one-to-one coaching calls with me. I can
+help you with any of your builds and also comment below. There's any videos or any
+agents that you want me to build and I'll make them for you guys. So see you guys in the next one.

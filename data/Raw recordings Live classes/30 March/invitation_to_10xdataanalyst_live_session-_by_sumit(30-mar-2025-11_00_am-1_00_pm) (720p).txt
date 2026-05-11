@@ -1,0 +1,1794 @@
+# language=en
+# probability=0.3811
+
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+going to wait for a few minutes guys let's just wait for everyone to connect then we're going to
+start like in uh three four minutes maybe if anyone is having any questions meanwhile you
+can put it in the chat i'll try to answer
+you
+as anyone has any questions from the previous class
+we will be will it be same way we will log in sql actual environment means actual working place
+so when it is when it is asking uh are we going to log into sql in the same manner like we did
+using workbench when is the again workbench is a graphical user interface for you to work
+in a place when it is a graphical user interface for you to work in a place when it is a graphical
+user interface for you to work in a place when it is a graphical user interface for you to work
+you're working with sql if it depends on organization some of the organizations might
+not be using mysql so our core here is to learn sql and the commands are going to be same and
+there are multiple ways to log in this is one of the way and you might you you basically need
+need the username which you already have in the server so that is the two important things
+let me just quickly share one of the slides with you
+and also you can connect sql with any programming languages as well that is the flexibility mysql
+mysql provides or sql provides you can connect it so there are multiple ways but the basic core
+is you should be focusing on the language more how sql works so let me just quickly share one of the
+we already saw some of the things of the
+how it works we have already set up the environment we have already seen how workbench
+looks like how you're going to run your commands just play around with it don't worry about if
+something is going to happen or not just run your commands whatever you feel uh is going to work
+you're going to see how it works so let me just quickly share one of the things of the
+how can we open yesterday's query uh mayhole you can open the yes yesterday's file by clicking on
+file option that is there in my sql click on open sql script and you can open a sql script
+yes and see any questions
+we'll explore databases get to know what data types are
+what keys are mainly we will discuss the keys in the later section as well but we'll discuss
+majorly about constraints today constraints is also going to be what we are discussing
+you've already seen guys uh what uh my sql it's is
+i closed it yesterday i can't open it
+i closed it yesterday i can't open it
+i closed it yesterday i can't open it
+i'll tell you how you can open it you don't need it to be honest if that is closed
+it's just the commands that you gave yesterday you will not need it today
+it's an open source relational database management system that is what we saw
+it's widely used for web applications online transactions data analysis all sort of things
+was anyone able to download my sql for mac uh mollick is saying it does not work for him
+mollick i'll recommend you to connect with our team okay so uh there is a link which i shared
+yesterday book it out there and
+so there is a link which i shared yesterday book it out there and
+connect with us
+connect with us
+connect with us will help
+will help
+will help it's open source free to use no nothing to
+it's open source free to use no nothing to
+it's open source free to use no nothing to pay
+pay
+pay uh it's reliability is prove it's proven
+uh it's reliability is prove it's proven
+uh it's reliability is prove it's proven stability for handling high volume
+stability for handling high volume
+stability for handling high volume applications it's again it can handle like
+applications it's again it can handle like
+applications it's again it can handle like large data sets
+large data sets
+large data sets integration it can be easily integrated
+integration it can be easily integrated
+integration it can be easily integrated with popular web technologies for creating
+with popular web technologies for creating
+new products you can easily integrate it with programming languages as well so something that
+is also there you can easily connect this with python we already saw what sql server was code
+database management system stores and manages all your data this you need we downloaded these two
+things and workbench provides a visual interface for interacting with the sql server we saw this
+yesterday okay let me just quickly share the workbench this is what we did yesterday guys
+uh most of you are connected i think we will start now
+and if you want to open the file that you downloaded yesterday so click on file
+you will be able to see open sql script
+we are opening a sql file
+sql script open it and select the file that was
+given to you you'll be able to get it on the mysql environment
+any other questions guys shall we start
+uh pratibha is saying why we are not able to see yesterday's file again
+pratibha click on file open sql script
+and
+open your file you didn't save it no worries your databases would be there
+but file will not might not be there so let me share it again with you guys
+this is the file from yesterday you can you can download it from the chat right now
+you
+can download it from the chat right now
+so
+so
+so
+so
+what's the purpose of information we can see in the action output
+what's the purpose of information we can see in the action output
+the action output actually tell tells you when the command was executed when a particular command
+or query was executed what was it able to execute successfully or not for red tick means red cross
+means it was not able to execute green means it was able to execute successfully it also shows
+you messages how many rows were affected and is there any error or not it will show you an error
+message my recommendation is always read the errors that is going to improve a lot of things
+how how to make sure that we can open file every day while launching you have to open it sometimes
+it closes save your file uh you don't need this file so i'll i'll not be even i can i'm going to
+close this file so i'll not need this to be honest i'll open another one new one so i'll be working
+on a new file how do you delete error messages on the output i'll tell you we
+you can click on the output and it will show you the error messages
+you can click on the output and it will show you the error messages and it will show you the error messages
+at the error history we'll discuss that
+in the messages will that show the exact location affected rows
+no it is not going to show the exact location probably but it will tell you
+how many rows were affected and how much time it took
+all right guys so let's focus here and let's start with
+today's session and let me know if you're ready guys type yes in the
+chat if you all are ready so i'm going to begin now yes everyone is ready guys
+please share the file okay this is the file from yesterday i'll share it again
+great guys great so let's begin uh today we'll be discussing about let's
+first of all let's start with the first step and that is let's start with the first step
+all we created a database yesterday and the next thing we need to do is select the database for
+selecting the database what we did was use and i'll just zoom in so you can see use and write
+the name of the database that i want to use let's use one to 10x this will select one to 10x you can
+see it is highlighted here there is another shortcut that you can use you can also double
+click so for for example i can double click this one to select this one i can double click this one
+to select this one now what is the purpose of selecting i'll tell you in the next step i'm going
+to create a table and if i don't select a database uh i need to select the database in which i want
+that table to be created i want all that operations to happen in that particular database
+that is why that is the reason i am selecting these databases so you can double click like
+this double click here double click here when you are double clicking actually you
+are running this command only but it's just short some of the shortcuts so
+you need to know the commands also because sometimes you will have to connect a sql with
+some other environment that will not have this option for you to double click there
+then you'll have to write the command separately
+okay so i'm going to select one to 10x again i've selected it for those who don't have the
+one to 10x obviously what you need to do is create database then give the name of the database create
+database space one to 10x and run that
+the next thing i'm supposed to do is i'll create a table inside it we can create multiple tables
+but i'll show you just one and you can create multiple tables if you want to create a table
+you'll use a ddl command again create command and then give the create table command actually so
+you give create table and then you give the name of the table so it's good to have since this is
+one to 10x it's good to have a student's table wherein i'll have try to have all your
+informations just like we discussed yesterday
+let's have uh create table students then you will open a parenthesis again guys
+it does not matter if i write it like this if i write it in the next line
+so you can write anywhere you want so uh it's it's fine so completely fine wherever you want
+to write if you want to write the complete one command in one line that is also fine if you want
+to write the command in multiple lines that is also fine but you should have some readability
+there okay so create table students then i'll open the parenthesis this thing is called as a
+parenthesis this is opening parenthesis when i open it i'll close it also but somewhere down
+the line so i'll have the some things that i need to create a table what all things do i need to
+create a table right now it is showing error message because the command is not complete
+don't worry about it we need attributes correctly
+we need columns let's have the first column to be student id so s id uh every special character
+used word what if don't leave a space no space should be there so if you keep it like this then
+it is wrong give a space because you jatin you might already be having the database so create
+database from yesterday's file will not work yes after students i have opened a parenthesis this
+is a parenthesis so i have done a opening parenthesis i'll close this down the line
+you can give a space i think it won't
+be a problem. So SID is there. What do you think SID should be? Kalpana is saying for
+me it's frozen. What is frozen? Don't worry Kalpana, just focus here for now. You can
+practice again. For those who are able to follow along guys, listen to me. For those
+who are able to follow along in this lecture, it's well and good. For those who are not
+able to follow along, who are having any errors, who is having anything, we will discuss towards
+the end of the class. Try to follow along. If you are not able to, please use the recordings
+and try to do that later on. Kalpana, just try to follow along. We will discuss that
+later on.
+So I'll have SID. Then I need to have the data type of the column. And the data type
+is going to be integer, which suggests that it is going to be a numerical column. Comma.
+What do I need? Do we need more columns guys? Shall we add more columns? Yes. Yes, let's
+add the name column. And you see name is a keyword here. So whenever I have keyword,
+I try to avoid writing them directly because it can cause problems. Sometimes
+it might, not sometimes it might. So I'm going to keep it in back tick.
+Ernest is asking, must ID be in integer? Yes, because sometimes you're going to access it
+as integer value. But again, depending on the situation, if you're regularly accessing
+it, it needs to be an integer.
+Now name I have kept in back tick because it was a keyword here, and don't worry what
+keyword is this.
+how did i know that it is a keyword first of all guys you will tell me
+yes it changes to blue these are some little hints so i'm going to keep it in back tip
+and the data type of it is a sequence of characters so to have sequence of characters
+you'll use bar cap and in this you'll give the size how much size or how many number of
+characters do you want to accommodate it let's give uh 150 this this is going to have up to 150
+characters you need to mention the size this is mandatory they might more back tick name also
+i did not get your question how to identify
+where you want to put back tickets where there are keywords you can put all you can put here also i
+mean uh you can put it here also you can put it here also you can put it here also in the name
+of the table so it's basically wherever you have table names column names there you're going to use
+so i'm not going to because i usually just want to make it a little quick so
+wherever it is necessary i'll use it
+yeah i also have the error because we have not completed the query yet don't worry you see
+this cross at line number five because the query is not completed once we complete it will not
+happen let's have a comma and let's go into next line again you can write it in one line
+you can write it in multiple lines up to you next column so comma is basically telling me
+next column is going to come so if you want to keep adding columns keep putting commas and keep
+adding columns let's have the next column to be h
+let's have emails emails email is going to do where care let's have age only
+and which is going to be let's say integer comma let's have email also guys email where care
+and i'm going to let's keep it 100 i don't want any more columns i'm done this was the last column
+and so put a semicolon separate the queries by semicolon always this is a separate query
+selecting a database
+and this is a separate query i'll just write a comment here creating a table this is a comment
+right i hope you know what comments are now i'm going to write since this is my last column
+okay so for those who need the meeting link this is the meeting link
+so if you don't have any more columns simply just close the parenthesis i have closed the parenthesis
+okay now my command is complete and what do i do when my query is complete
+what do i do i put a semicolon and when my query is complete
+what do i do i put the semicolon and then set the last column is completed and then put the last column so that's the point for this evidence
+to indicate it is complete before running it guys put a semicolon okay now i'll just select
+this complete thing and you see that there is no error there is no cross and now everything
+looks fine so i'm going to select all of this and run it with the first run option or i can
+come here and press ctrl and enter that is the shortcut up to you whatever however you want to
+run it i usually do the shortcut now i can see at the bottom the last line the data the table
+was successfully created no rows were affected obviously there is no row in it so zero rows
+affected but i have created the layout of the table this is the basic structure of the table
+now let me refresh you can't see it in the tables right now but let me refresh
+now if i click on the drop
+down you can see this table if you single click on this table just single click on the students
+table here you will see the layout here this is the layout right you see the table name is
+students you see the columns you see their data types very good information here on the left
+hand side of the panel so this information is important for me to look at the data again and
+again to know the column names to know the data types i can quickly look from here
+now
+my table is created my table structure is ready
+but i don't have any data set inside it i don't have any rows in the data
+so the next step would be i'll be populating this table
+i'll be entering data inside this table right
+mehul is asking what's where care where care mehul is variable character length
+so it is used for text data you are telling how many characters you want in
+your column and 150 is the size of it like so for text data always you use
+where care when the data when the text size is huge try to use a different data
+type I'll tell you about that but these are data types data types are the type
+of value a particular thing holds okay now now let's populate the table which
+command do we use to populate the table DDL or DML and which DML if you
+remember specifically DML I said it we use insert we use DML and we use insert
+so how do you use insert now guess what if I try to one quick question what if I
+try to run the
+this command again what will happen quickly tell me
+will it throw any error will it run successfully
+it will throw an error this table already exists let me show you that
+table student already exists so it is not going to create it so don't run it
+twice okay if you run it once your job is done
+now let's populate it let's put data inside it by writing insert into
+insert into what
+insert into what
+the table name so what is the table name students
+then you give values
+insert into table name students values what are the values values will be given in the
+form of tuples in the form of parenthesis like this okay like this now tell me what
+should be the first value in this the id of the student so let's enter one what should
+be the next value the name so always remember the name the text data and the date data the
+date format data which is again date is a different data type in sql which you will
+see whenever you have date data type and whenever you have text data type you will always keep
+it in single quotes or double quotes remember this thing so since i want to put a date or
+text data sorry
+so i'll put it in single quotes up to you whether you want to use single audible so
+let's enter the first name let's enter here uh malik patel
+and put comma now multiple values i'm going to put what is the third column for which
+i want to put the value
+age let's put the age 28 comma don't leave anything because it's going to give an error
+if you leave anything
+anything empty you have to enter all the things
+the next thing is email let's enter email ml at the rate gmail.com
+now do you guys want more rows in this table
+or not yes if you don't want more rows you complete this you run this but we want more
+so i'll not complete this you can keep it as the same amount of rows here so it's going
+the query i'll put a comma i'll come to the next line again you can write it in one line
+no no does not matter but i'll enter another uh value so let's put two and the two would be let's
+put uh let's put the age i'll not put c i'm never going to put age like this because it's
+a numerical value you don't put numerical values like this okay since these are text values i'll
+just use uh the double quote or single quote this is not back tick very different from back
+tick i want let's have one more row let's have the third row as earnest
+and let's have your age to be 25
+and since my query
+is complete now i don't want any more rows i'm not going to put any comma here just like since
+our columns are complete i'll just close uh the parenthesis is closed so i'll just put a
+semicolon here the command is complete now now this is a separate query guys this one is a
+separate query i'm going to just select it run it with the first run option or i can press
+control enter make sure whenever you're pressing control enter you are on to the current query your
+cursor is on the current query but i'm going to make it easy a little easy for you i'll select it
+run it with the first turn option okay so you can see three rows are affected records three
+duplicate zero there is no warning in the message if you see here
+and we are done let me where we are going to see the data i'll come back to how we can see the data
+but the data is inserted for now the query has successfully run
+how to connect database
+to workbench uh you selected jathan you selected by using use one to 10x
+whatever the name of the database is
+for now we are creating databases
+okay now uh i'll show you the
+table but before showing you the table i want to show other things to you
+i want to show you all the databases i want to show you all the tables
+then i'll show the complete table i'll show the data inside the table so there's a command called
+a show show databases let's run this this command will show you the list of all the databases that i
+have and my size is a little small you don't need to change it but let's run this this command will show you the list of all the databases that i have
+and my size is a little small you don't need to change it but let let me see i'll just quickly
+change it so you guys can see so i think i should go to preferences
+and i'll go to font here somewhere i'll see fonts here and the result grid i'll just increase the
+size of the result grid let's make it maybe 16 and let's see what happens
+okay you can see the size has now increased i've done this so you can you can better read the
+results you can see the table i have increased the size of the fonts that are going to the result
+that is going to appear here this is the result grid where you can see the results
+and show databases will show you all the databases and how will i see all the tables
+for those who want to increase their sizes guys go to edit uh go to preferences
+and you will see the font option here somewhere again i
+miss missing it fonts here it is fonts and colors
+this is a result set grid make the size as 16 or whatever you like
+okay
+let's
+now how do we see all the tables
+it will automatically open when you run the command show databases
+how do i see all the tables how do i show you all the tables
+show databases is for seeing the tables you have show
+tables for seeing all the table names so obviously in the current database we only
+have one table so that is why i'm going to see only one table tables you see the tables
+in one to 10x it's only one
+okay now i can see the tables like this show
+table show databases now let me tell you how you can see your actual table where you
+will see all the data the column names and everything so there is a very important command
+that you're going to use a lot of times that is called a select okay so show tables and
+show databases is to see the name the list of all the databases and to see the list of
+all the tables and obviously this will show you the list of all the tables of the tables
+the database you are currently in so we are in one to 10x currently that is why it is only showing
+the students table
+now i want to show you the complete table wherein you will show see the rows of the
+students table see the complete table itself for that i'm going to use a select command
+size can be increased by going to edit by going to preferences
+by going to preferences by going to fonts and colors and there's a result grid you
+can change the size to 16.
+now i want to see the complete table so i'll use select command this is for selecting information
+selecting table itself this is the single most used command that you're going to use
+a lot of times this is for fetching data
+okay i'm going to write for fetching select is used for
+fetching data
+so i'm just going to fetch the data by writing select now after select you give asterisk
+basically after select you write the columns that you want to select but
+if you want to select all the columns you will give asterisk asterisk denotes all columns
+so i'm selecting all columns from from where i'm selecting all the columns
+which table refer to the names okay refer don't say just table
+i'm going to select all from students
+that's it i'm done complete this query let's select
+it let's just run it so we got this table right we got all the information that we had in this table
+and we are able to see all the column names which are here name age email all the things we are able
+to see what if i don't want to see all the columns i don't want to show emails of my learners and
+their ids i just want to select the name of the learner and obviously it's a keyword so i'm again
+going to go with bat tech symbol guys i'm selecting the name comma do you want any other
+columns yes let's have one more if you don't want any other column let's let me show you just one
+select name from students this is just selecting one column let's select the name and the range
+so comma is going to separate multiple you can select multiple columns also by writing comma and
+then giving names of the columns again i can write it like this also i can write it like this also
+so it's up to you how you
+want to write it to make the readability better if you want to
+like let me select this and if you want to like beautify this do you see this broom option this
+is going to beautify and format it properly so let's click on this and this has correctly
+formatted and beautified it so it's like more readable now now they have become capital
+again why their capital is they want to separate the uh keywords from the other things that is why
+sql has automatically capitalized the keywords but it is not necessary
+it's a good practice but not necessary
+jatin don't worry just focus here uh whatever is gone guys if you have missed the create table
+that is fine we'll come back towards the end and then you can follow along okay i'll just come down
+here this is how you can select any column
+this is how you can select any column
+this is how you can select any column
+this is how you can select any column
+this is how you can select any column
+if you want to select the complete table itself guys make sure you use this command
+select all and also you can adjust the size of this if you want to like reduce or increase this
+you can do that
+select all and also you can adjust the size of this if you want to like reduce or increase this
+how come age did not show up let me run it i did not run it sorry let me run it so you'll see the
+age also and also it depends on the order so if i give like this age comma then i'll give the name
+then i'll see the order as different okay so age has now come first and then name and
+don't worry my original table is not changing guys my original table is still same i'm just
+taking a copy of the data from there i'm just showing you the results nothing is happening to
+the original table and you tell me what is what is the thing that you're missing on
+forget about show tables is just to show you the table name
+all the table names let me run this this shows you all the table names then select command is
+used for selecting the columns or selecting the data itself so select asterisk this is
+this symbol is called as asterisk let me write a comment here this is asterisk
+that's the risk this is used to select all the columns okay and if i put if i want to select all
+the columns it basically means that i want to select all the columns so i can just select all the
+columns so i can just select all the columns so i can just select all the columns so i can just
+i'm just selecting the complete table itself
+i'm just selecting the complete table itself
+and then you write from from where you are
+and then you write from from where you are
+and then you write from from where you are selecting the tables and then you write the
+selecting the tables and then you write the
+selecting the tables and then you write the name of the table
+and if you don't want to select all the
+and if you don't want to select all the columns obviously let's say i want to
+columns obviously let's say i want to
+columns obviously let's say i want to select only a few selected columns
+select only a few selected columns
+select only a few selected columns you write the name of those columns
+you write the name of those columns
+you write the name of those columns instead of aster here
+instead of aster here
+so i want age i want name and so on and then you tell from where you are selecting these
+information so i'm selecting the age column i'm selecting the name column from students table
+okay
+let me write this comment at the top so you know that this is for this one
+so
+got any questions guys any questions
+okay
+so you try creating your databases your own databases your own
+uh set up try to set up a e-commerce database wherein you will have the information about the
+products all sort of things so we have created our own database we have created our own table
+obviously it has much more less rows
+male is asking we have used asterisk but this
+in in the next you are using specific columns so male let's say we have 30 columns in my table
+obviously it not all the times i want to look at all the 30 columns i want to look at only two or
+three or maybe five columns then i don't write asterisk i write the names of those particular
+columns okay
+could you show how we can use sscare
+if i query to select columns from students whereas the file is saved with lowercase will it recognize
+yes it will recognize uh it's case insensitive so let me show the
+asterisk again select asterisk from the name of the table is students
+and then let's run it so it's giving me the complete table in the same order
+so
+okay obviously the data sets that we will have in real life and we will also use some of the
+database they're going to have multiple columns when age was used what changed in columns nothing
+was changed nothing was changed it's just the order how you are selecting it how do you run it
+i press ctrl and enter which is a shortcut
+okay
+so end your queries with semicolon just press ctrl enter which is a shortcut to run
+make sure the cursor is on the current query if you don't get it correctly just select the
+query that you want to run and run it with the first button that is here right here the flash
+symbol that you see clear guys
+at this level of the command can i add additional columns to the layout
+after using the broom the first letter came capital yes it actually
+uh may hold it
+actually tries to beautify it and it separates the keywords from the other names that is right
+as capitalized so it does not matter
+yes you can select any column that you want again i can write the command let's say select
+let's say i want the email only so i'll just select the email since i don't want any other
+column i'll not put comma here guys otherwise if i want more columns i'll just keep on putting
+commas but after the last column name you don't put comma so i'll just select the email from
+students let's see all the email ids of the students so these are the emails i hope you can
+see the table guys the result grid this is the table so i'm just fetching the information from
+my database and i'm not making any changes here so it's the most important step you should be able
+to fetch information then only you can do things on it right
+is it clear up till this point guys yes or no
+okay now ernest yes tell me if there is any question directly write it okay
+on a larger file it will be saving time to fix it so i'm just going to write it okay
+on a larger file it will be saving time to fix it so i'm just going to write it okay
+now how many of you know how many of this is available and passed under a in our library
+group of aquí
+for example i've just saved the hotter term take it out thinner term it's up to you
+yeah careful
+so i'm just gonna say something on a whole list of columns guys knowing that i have time
+to do something i'm not going to do itpaid so but three lists one and through three lists
+next thing otherwise if you get distracted in the previous one the next you will miss on to that
+i'll show you the command once okay but don't uh try to do that
+if you miss on one thing that is fine just go to the next one
+but can i add additional columns to the layout at this level yes aj safe is asking good question
+uh aj safe is asking can he add more columns to the table
+wherever at this particular level that we are so we have already created a
+table we have already inserted some data set can we add more columns
+what command do you think we are going to use to add more columns are we changing the
+structure of the table shall we use a ddl command or shall we use a dml command
+if you want to don't
+know update is not done update is dml fully so i'll use a ddl command that command is called as
+alter table and i'll show you how we can do that alter table we are just making some alterations
+in the structure of the table and which table are we altering guys students
+what alteration do you want to do you can do multiple
+alterations remember to this table what first of all tell me what all alterations can you perform
+you can add a column definitely very good what else you can do you can delete a column
+that is also possible
+you can rename a column that is also possible
+yes you can in so jatin is saying increase the var cap so it means you can
+modify the data type of the existing column so you can also modify the data types that is also
+possible add more data again adding data is something which is not ddl you are not changing
+the structure you are adding just more rows and what command do we use for adding rows insert
+again we'll use insert so adding more data is not going to come into this it's a dml command
+so alter table let's add a column so i'll write add column and then if i do this is this fine
+or shall i tell something else
+obviously i need the name of the column and i need one more thing what is that
+the data type so i need two things i need the name of the column
+i need its data type so let's add the address column which is going to be the house address
+of the learner and let's add it as varchar or let's add uh let's do one thing let's add
+date of joining doj on what date a particular learner joined doj and what is the data type
+what should be the data type
+date of joining
+date correct it's going to be date at what particular date a learner joined so let's
+make a date
+let's just run it i think it is sufficient do you want to do all any other alteration
+guys do you want to add another column
+i'll not run it let's add country also okay molly is saying
+let's add country so comma since i am adding another column so add columns
+and country
+and
+what what the data type should be what should be the data varchar let's have up to hundred
+any other alterations guys you want any other alterations
+adding columns do you want to uh will not add any more columns will
+do any other alteration do you want to do it you want to rename a column
+yes let's rename a column no
+okay so i'm just going to run this command we can i'll show you in a different command but
+again i can do it in the same query also i can do it again by writing so let's say it comes to
+my mind i want to rename it but i'll not do it right now i can do it in a different query also
+so let's just select this and run this so you can see the command is successfully run now i'm not
+sure whether the data is added or not how do i check whether i have the columns added or not
+how do i do it i see the complete table by using the select again correct
+select all from
+no that is not going to work mihul is saying let's just do it like this add column doj
+country varchar no you have to tell what you are doing so
+that's something which is not in the syntax you can write all of this in one line but uh you have
+tell again add column add column that is something you have to write again so you can see doj is
+added country is added and the data is null right now it does not have any information obviously
+because we have not added any information okay can we add a column at a specific position
+definitely you can classy that's uh if good question classy is asking can we add it at a
+different position
+yes you can do that add column sorry now you have to run alter table again alter table
+add column alter table then the name of the table students
+and what do you want to do you want to uh add a column at a specific position so add column
+what is the name of the column let's add
+fees okay let's add fees and then
+you tell before or after which column you want to place it so let's say after
+uh let's add it at which position let's add it between name and age
+so after which column after the name column so again name is a keyword i'm going to keep it in
+back oh we do not enter the data let's have it as uh integer for now but again we should use decimal
+i'll tell about decimal later on
+let's put a semicolon and let's just run this
+done let's again run this command to see the results so here it is
+uh on the same line i have a small homework for you
+since after writing the keyword after i can add it anywhere i want
+but what if i want to add it in the beginning in the starting of the table then you can't write a
+write after what after what we are going to write so small homework add a column
+in the before does not work i guess it used to work previously
+pull the uh but i don't think it works now so just check if it works or not so say the correct
+that is correct i guess so homework is add a column in the starting position
+okay now what if i want to delete a column okay so i'm going to delete a few columns
+that i've added so again alter table students and what i'm doing is drop column
+which column i want to drop let's drop fees and just put a semicolon now
+now
+you don't need to tell the data type now since you are just deleting it we're not creating so
+don't need to tell the data type just tell the column name and let's run it so again it has
+run successfully i'm going to run this command again to show you the table itself so it's gone
+okay
+here guys yes or no what if delete is used instead of drop no delete is not going to use
+whenever you are just deleting a column or changing the structure you use a drop command
+if you remember from yesterday's command or yesterday's class drop is a ddl command
+delete is a dml command delete is used for only deleting rows not for deleting column
+complete columns and all
+so jatin is asking can we add some call data in the doj in the date of joining
+so good question how do we do that guys when we are saying let's add some values in the doj
+are we adding a row are we insert shall we use the insert command here yes or no
+insert is used always to
+add a new row okay so whenever you want to insert a new row add a new row then only you will use
+insert so insert is for adding a new row are we adding a new row no we are not adding a new row
+what are we doing we are editing or modifying the existing row
+so for
+modifying the existing row already this is now an existing row this one
+or maybe this one now we will use a update command okay so update
+so let me update it let me show you how we can do it
+for now uh before before we do update you need to know about where clause but
+we'll come back to that but for now let's write update which table you want to update
+students then you set the value of the particular column which columns value you want to set
+doj what do you want to set it as let's give that now since it is a date
+uh check the action output mayhole and see if that command was executed or not so let's give that
+not and we'll we'll see it towards the end okay don't worry so i'm going to set the doj as let's
+also you need to mention it in the correct format i think the date format for the
+data type let's just confirm it once in sql it's going to be year month and date so yy
+four times y mm and dd let me show you that
+let me take you to the other screen here where i have the data types
+so these are the types of data we can have we can have integers we can have
+floats character text data again can change hint is for
+accounting items number of products decimal is for precise values price
+again how decimal zodiac is applied receivables and how of the data columments are
+is used look at this example it defines a price with up to five digits total and
+two decimal places so for example if I give like this
+this will this file will be in your elements don't worry about this so let's
+say I I'll just update your so if he's column then I'll show you how decimal
+works then we have care where care text text is used for a long text or a
+paragraph like a blog post okay then we have date we have date time also that
+includes time stamp also and date is used for storing dates I think it has
+the format okay so why why mm DD is the format in which you enter the correct
+dates year month and date so let's go back to the
+mysql
+so I'll just share this file also towards the end don't worry for those
+who want to access this and this will be there in your elements also so I'm going
+to set the DOJ as let's say twenty twenty five zero two and eleven
+so remember guys DOJ is a date that is why I have kept it in single quotes make
+sure you use single or double quotes for dates for text data like this put a
+semicolon and just run it let's see what happens it gave me an error you are
+using a safe mode so I'm currently in a safe mode that is some technical detail
+so I can't update it without using the where clause I'll say where so I'll set
+it for a particular
+student only where the SID is equal to one so it will only update for SID one okay let's
+run it okay you're using safe mode okay the problem is we're not using a key column here
+and we are trying to update the values let's not do it for now we need to have a key column
+a primary key then only it will update for now you if you run this query without a key
+column it will not work for some of you it might work for those the safe update mode
+is not on but again this is the query which you are going to use again this is
+for updating the existing row so this is a DML command so for some of you guys
+again if you run this it will work for some of you if you don't if this does
+not work it's okay so I'm not going to go into that right now
+that's fine for some of you your safe mode might not be on there's a setting you have to turn that
+off will it update all the rows with this data yes it is going to update all the rows with this data
+if you don't mention specifically where you want to do it
+I'll have to check this setting I think I'm not sure so I'll just google it quickly you can just
+google quickly how to turn off the safe mode and that will give the answer but
+again it's not a big deal so you can do it try it after turning it off okay now this is how you
+can update it the next is renaming a column so again I'll just come back to the alter again
+which is a DDL command so let's rename a column so alter table since we want to change the
+structure again let me just have a quick look at the table how it looks like
+so also you guys can see this little shortcut here when I hover my mouse over students table
+let me show you the files this is the file I am just using alter so again guys I'll come back
+to select again and again to show you so if you miss on something just select it and come to the
+next part so if you see the students table here let me just single click and show you this highlighted
+part there's a small icon the third
+icon that appears which is the shortcut to select this particular table let me click on this it will
+open a new window and just select the table that's it let's click it so just showing me the table
+itself it's a shortcut to see the table so sometimes I might click on this to see the table
+so you can see here now some of you might be wondering what is this one two 10x and dot
+students so the correct way of selecting a table is always select the data name a database name
+then dot then the table name but since I have already selected the database so I did don't need
+to write this uh when I'm running the commands but this way you will particularly tell that from this
+database select this table even if you have not selected a database then also it is going to
+select it from this particular database so that is one thing a small uh detail so yeah this is the
+table and this is the doj
+country let's try to rename a column and let's try to change doj to date of joining so alter table now
+you can see I have come to a new file but I'll try to not write this in this since I'll be sharing
+this file with you so I'm going to write it in this file only alter table and which table I'm
+trying to alter students what alteration I'm going to do rename column what column do I
+want to rename doj to what new name I want to give to what is the new name I want to give it date of
+joining now some of you might be wondering can we give spaces in the column name yes you can but
+then you have to use this backtick symbol again otherwise you won't be able to give
+data joining
+column doj to date of joining that's it I guess let's just run it
+so I think it is successfully run let me show you what are the changes
+so you can see the column name now
+okay try avoiding the spaces in the column name try to put underscores in the column name when you
+have multiple words
+something stand Curry
+to
+fashion
+the link should be I right now I don't have it but definitely connect with our team once
+they'll help you in the installation process so sit with our team they'll help you get it
+installed in the session and uh you'll be easily able to download it so
+okay any questions up till this point
+okay you guys you yang you can reach out to us using this particular link let me share
+and when i want to like whenever you are booking your doubt sessions guys do one thing always try
+to mention the topic on which you want your doubt to be there so it helps our team to prepare in
+advance uh
+for what particular thing you're looking for let's say you want installation help
+so right i want installation on mac this helps to prepare in the advance
+for the team so this is the link you can use this particular link to book any session with us
+so if anyone is also having any troubles with installation or any other topic that you learned
+in the class you did not you did not follow it properly you missed on it you are getting errors
+in your program anything guys anything connect with us
+with sql workbench i have to check the uh the version of it so it might be an old version also
+so what next i'm going to do is let's quickly take a
+uh one minute of break guys and i'll just have some water and let me know if you have any doubts
+you can have some water anyone if you want to take a break just take a one or two minutes break okay
+you
+Could you show us how to add column once again? Okay. This is the command.
+If you don't want to add at a particular position, so you can remove this thing.
+If you want to add it a specific location, mention this.
+Okay, let's let's begin again, guys.
+okay let's
+now talk
+about
+is there
+anything wrong
+with this
+add column
+doj
+uh
+you alter
+table students
+add column
+doj
+comma date
+add column
+country
+where care
+hundred
+no nothing
+is wrong
+it's still
+giving you
+error
+probably
+just check
+for your
+table
+mule
+and
+it's
+because you
+might already
+have a
+column
+so if
+you're going
+to add
+a column
+which is
+already there
+so it is
+going to
+throw an
+error
+since you
+can't have
+two columns
+with the
+same name
+read the
+error
+what error
+is saying
+it's
+probably
+because of
+this
+you can't
+have two
+columns
+with same
+name
+look at
+your table
+does it
+already have
+it
+if not
+try to
+add a
+new
+column
+with a
+new
+name
+actually
+if the
+names
+are same
+it is
+going to
+throw error
+because
+two columns
+can't have
+same
+name
+it does
+not
+so
+I'll just
+quickly
+check it
+guys
+I'll just
+quickly
+promote
+to you
+here
+duplicate
+column
+that is
+what it
+is saying
+error
+is duplicate
+column
+name
+DOJ
+it means
+you are
+trying to
+add DOJ
+again
+so probably
+that is
+the error
+so
+I'm not
+going to
+have you
+since it's
+the same
+error
+so let's
+not discuss
+it it's
+basically
+already have
+the DOJ
+column
+look at
+your table
+it already
+has that
+column
+try to
+add a
+new column
+with a
+new name
+then it
+will happen
+okay
+so the
+error is
+pretty much
+self
+exploratory
+error is
+duplicate
+column
+name DOJ
+it means
+we are
+trying to
+add a
+column
+which is
+already
+there
+can we
+add the
+column
+name in
+the original
+syntax which
+we created
+to create
+the table
+no
+Jatin
+Jatin
+is asking
+can we
+add columns
+in the
+create table
+command
+create table
+is for
+creating a
+table not
+modifying it
+if you
+want to
+change the
+structure of
+the table
+the command
+is alter
+table
+okay
+so let
+me write
+it here
+alter
+table
+for
+changing
+the
+layout
+of the
+table
+okay
+layout includes
+do we need to
+write add
+command every
+time we are
+adding multiple
+new fields
+yes add
+column you
+have to write
+every time
+a small
+homework for
+you again
+rename the
+table itself
+okay
+you have
+renamed the
+columns now
+I want you
+to rename
+the table
+itself
+now this
+is a very small
+table we have
+created this is a
+very small
+database we have
+created we are
+just playing
+around we'll
+be sharing
+more tables
+with a little
+larger values
+so we can
+play around
+with that
+so I'm
+going to
+delete this
+table for
+now so
+I'm going to
+delete the
+table then I'm
+going to
+delete the
+database itself
+so I'm
+going to
+delete the
+database
+everything in
+the database
+will be gone
+all the
+tables will
+be gone
+so I'm
+not going
+to show
+you by
+deleting the
+database first
+I'm going
+to start
+by deleting
+rows then
+I'll delete
+the complete
+table itself
+then I'll
+delete the
+database
+itself so
+that is
+what I'll
+do now
+to delete
+all the
+rows you
+have to
+write again
+I think
+delete might
+not work
+because of
+the safe
+mode but
+let's
+try delete
+then from
+from where
+I want to
+delete
+delete
+from where
+from students
+now if I
+just run
+this command
+it will
+delete all
+the rows
+ok but
+if you
+want to
+delete a
+specific row
+you have
+to apply
+a filter
+for this
+we will
+have a
+separate
+class
+in which
+we'll
+talk about
+data filtering
+we'll talk
+about using
+where clause
+how to use
+it what
+is data
+filter
+and what
+are conditional
+operators all
+of these
+things will
+talk in a
+different
+class so
+if I want
+to delete
+a specific
+row I'll
+tell where
+the age
+is let's
+say 28
+let's run
+it again
+because of
+the safe
+mode it
+is not
+working for
+me so
+let's just
+try to
+remove this
+and let's
+see if this
+works this
+also does
+not work
+because of
+the safe
+mode but
+this is how
+you delete
+all the
+rows if I
+don't mention
+the where
+condition it
+will delete
+all the
+rows ok
+so because
+of the safe
+mode it
+is not
+currently
+working safe
+mode is
+basically it
+does not
+allow you
+to delete
+or update
+without a
+primary key
+I don't
+have a
+primary key
+right now
+in the
+data that
+is the
+reason
+now next
+thing is
+I'll just
+delete the
+complete
+table itself
+so I'll
+write a
+drop command
+for
+deleting
+table
+and
+database
+so I'll
+write drop
+table which
+table I
+want to
+delete
+so you can
+see table is
+gone table is
+deleted complete
+table gone
+all the
+structure
+everything is
+gone
+suppose if
+you delete
+something by
+mistake can
+you undo
+it unfortunately
+unfortunately
+not but it
+is possible
+with the
+help of
+the
+command
+so it's
+not something
+you want
+you have
+like
+you have
+in the
+curriculum
+but you
+can make
+the changes
+you can
+roll back
+the changes
+but again you
+have to commit
+your changes
+you have to
+save your
+changes
+permanently
+you have to
+roll back
+to a
+particular
+state so
+it's like
+the hair
+I'm committing so I want to move back to that particular state so you have to roll back so it's a different set of commands
+it's called
+as
+transaction
+control
+language
+TCL
+it's part of
+TCL
+which
+controls these
+transactions
+that's
+grant and
+revoke and
+commit is also
+there I guess so
+yeah
+what is the
+abbreviation of
+DDL
+Jatin DDL
+data definition
+language
+wherein we
+define structures
+we create
+tables
+DML is data
+manipulation
+we are just playing around with rows
+we are changing
+making any change in the data we are updating rows so we are
+specifically talking
+rows
+we are updating rows we are deleting rows we are adding rows so
+that is a part of
+data manipulation language we talked about it in yesterday's class
+so drop table is going to be a DDL command
+that's a we are just changing the structure actually we are just getting rid of the structure itself
+so it's gone now
+how would you delete a
+database
+obviously
+drop
+database
+and the name of the database
+one to the next
+can we make SID to primary key using alter keyword
+definitely Akash
+that's something that is possible
+another small homework guys I'll have it in the alter here
+change the data type
+of an existing column
+no need to worry about what primary key is right now we'll have a separate discussion about
+it's just a unique number
+that identifies your data for now
+it's just a number like IDs 1234 it's just a unique number for identifying a data
+your ID can be there student ID enrollment ID these kind of numbers are primary keys
+we'll discuss about it later
+can you create a different file for the homework okay let's
+you can figure it out in this file only I'll just put it in the other file if you want
+but let's just keep it in this file only you can just go through this file and read it from it
+I'm just marking them by HW so you are able to recognize this is your
+okay
+now I have deleted the database database also I have deleted the table also that's also wrong
+now the next thing I want to talk about is
+constraints
+so
+what what does constraints mean in English
+HW is your homework guys which you are supposed to try at your home
+okay
+wherever I have mentioned HW that is basically your homework
+this is also your homework
+now tell me what does constraints mean in English
+what do you understand when I say constraints
+in general not looking at SQL nothing
+constraints mean some lied amount of things
+exists of that kind of data
+you can look at most things
+for example
+I mean
+for example
+let's take plants
+let's say
+for example
+we are going to look at interested plants
+so if we said
+if we make a plant
+what does that hide
+so all of these things are kind of
+separate
+but
+this is about
+apa
+is this
+that from
+constraint is restrictions you apply it means bounding you from yes bounding you from doing
+something applying a certain condition applying a certain restriction so there are certain
+restrictions you can apply on to the table and on to the columns while you are creating
+a table so at the time of table creation you can apply a certain constraints let me talk
+about what all constraints you can apply so i'll just create the database again and
+i'll just show you the process again so create database yes it can be used for validation
+also create database and let's create one root nx again next would be use it so use
+one root nx next command is going to say it's a series of steps creating a database using
+it
+now going so i have now selected it basically you can see it if i refresh i'll see it here
+i'll create a table here constraints are applied while at the time of table creation so create
+table students
+and there are a few constraints let's talk about these constraints and i'll come back
+to it
+to it
+so there are the rules enforce on the columns of a table they ensure the integrity of the
+data that is why sql is very good it maintains data integrity you can verify certain things
+you can apply certain rules that you want on to the data itself so that is why it's
+like very good first constraint is not null and let's say the data i think is not null
+but i don't want to think of it as something like that because i have already created
+I apply this constraint not null to a particular column.
+It means then that column can't be null.
+So, the user have to enter the value for that column.
+Otherwise, user will not be able to enter any value.
+Error will be coming.
+So, it will say, you have applied a not null constraint.
+Please provide a value.
+Something like that.
+So, if I want a user to provide me value for a particular column, he must provide it.
+Then I'll put a not null constraint.
+So, this column can't be null.
+This column cannot have null values inside it.
+Okay.
+For example, let's have customer name.
+If I want, let's say, I don't want any customer to leave the name column empty.
+I want every customer to enter the name.
+So, I'll apply a particular constraint.
+I'll say this column is not null.
+So, they have to enter their name.
+Okay.
+I'll show you these.
+Don't worry.
+The next is unique.
+Obviously, as the name is suggesting, unique constraint actually makes the column as unique.
+So, that column is going to always have the unique values.
+All the values in the column are going to be unique.
+Like for the case of email addresses, for the case of phone numbers, you use it.
+So, the user does not enter duplicate values in this column.
+Or maybe the user names.
+In the case of user names, any IDs, you make them unique.
+So, all the values are different.
+Again, if you make the column unique, can we have null values in that column?
+If a column is unique, will that column allow null values?
+That will allow.
+That will allow null values.
+Because you have not mentioned.
+Anything about null.
+You have just mentioned about unique.
+You are just saying that the value should be unique.
+Null is allowed.
+Null.
+And null can be there multiple times.
+Not only one time.
+That is not a value.
+So, it can have null values multiple.
+But all the values that are going to be there, they are going to be separate.
+They are going to be different.
+So, that I don't clash it.
+No emails are the same.
+Now, what's primary key?
+So, I am going to leave this for now.
+This is also a constraint.
+But I am specifically.
+Leaving this.
+We will discuss about it more.
+In the upcoming lectures also.
+So, let's just not talk about it for a second.
+Let's just leave foreign key and primary key.
+These are the two keys I am leaving for now guys.
+But we will discuss them.
+Check.
+The next constraint is check.
+What does check do?
+It ensures that all the values.
+In a column.
+Satisfy a specified value.
+Under the constraint condition that you have mentioned.
+Let's say.
+When you want your.
+You to restrict the age range.
+Let's say you want to ensure all the values are above 18.
+In the age column.
+I don't want anyone who is a minor or below 18.
+I don't want anyone in the data set.
+So, I will be applying a check constraint.
+That the age should be more than 18.
+Right.
+So, I have applied a check that.
+Check that the age.
+In this column is more than 18.
+I can also apply a check that.
+The values are not negative.
+So, all the values are greater than 0.
+I can apply a check that.
+Value is between 0 to 10 only.
+So, it makes sure that.
+If anyone is entering those values.
+It will throw an error.
+Out of the range.
+Or if anyone is not entering the correct.
+Expected values.
+In this particular check.
+Okay.
+We will see that also.
+Default.
+It provides a default value for a column.
+When no value is specified.
+For example, let's say.
+Right now.
+We have a country column.
+And.
+If no one is entering their countries.
+I want the default country to be.
+Maybe let's say.
+US or India.
+Or anything else.
+UK.
+In that case.
+I am applying a default constraint.
+If nothing is going to happen.
+Use this particular default value.
+So, I have given a default value.
+Okay.
+Let's see it in practical.
+And these constraints are always applied at the time of table creation.
+And what if.
+You forgot to add.
+These constraints at the time of table creation.
+Then what.
+What will you do guys?
+Let me see.
+Okay.
+Alder table?
+And.
+Very good guys.
+If you forgot something.
+And your table is created.
+Your structure is ready.
+We are going to change the structure.
+And how do you change the structure?
+You change the structure with the help of alter command.
+Very good.
+So, let's create the table.
+Create table students.
+SID.
+And let's make the SID as unique.
+can i apply two constraints also okay let's let me first tell the data type in
+and then after give a space and unique can i apply more than one constraint also to the
+column yes you can so i'm going to make this column as unique and not null
+so basically it means this column is going to have all the values as unique
+and it is not going to have any null value so i want everyone to enter their ids
+let's have the second column
+what was the second column name so let's have my
+uh where care so i'm going to put the size now 100 or 50 let's 150 and let's put a constraint of
+just not null here so i'll make sure that everyone is entering their names
+and the next was age
+so i'm going to put the size now 100 or 50 and let's put a constraint of
+which was integer i'll make sure that everyone's age is check
+so
+check that age is greater than 18
+i've applied a check constraint here
+okay check that age column is always more than 18 this is a greater than symbol okay
+what if the age is 18 it's going to be true or false
+what if someone enters 18
+is it going to allow it it's going to be false guys
+think about it 18 is greater than 18 am i true is the statement i'm telling you is this true
+i'm saying 18 is greater than 18
+no it is not so it will be false it should be greater than and equal to so let's put equal to
+it means if it's greater also then also if it is equal then also big so check that it is greater
+than or equal to 18 the next column was email so i want to make sure that email column is
+100 in size and uh let's make it unique so i want it to be unique all the way around so i'm going to
+put all the values to be unique no no same values can come here
+okay let's do one more thing let's
+make it auto increment
+so if you want you can also make it auto increment which means you don't have to enter
+the values now it will keep on increasing automatically since uh the id is where the
+care it will start from default from one i guess and it will keep on increasing
+yang varkar means a variable character length
+the id is not varkar so it's integer but it is
+start by default by one and keep on going ahead
+by increasing by one okay i think let's have these many
+columns only so no more comma put a semicolon run it table is created let me
+show you how the table looks like right now there's no data inside it so
+let me show you this is what the table looks like
+let me show you the structure of the table also
+so i am going to describe the table for you so describe
+which table I'm going to describe true density
+table this is the structure
+of the table again uh auto increments come into extra it's not a constraint uh it's some some
+sometimes i think it can come under constraint also but it comes under the extra category so
+it can be you can consider this a constraint also so if you see here you have the layout
+this is the complete layout of the table you have the sid you have the fields these are the column
+names these are the data types these are the null values whether null values allowed or not in this
+column no not allowed not allowed yes allowed yes allowed key this is a unique key and if you notice
+here in the first column we see pri primary key did we make the first column as primary
+key guys at any moment i'll discuss what primary key is but did we make it
+no we did not for making a column as primary you have to write primary key but it automatically
+became primary key uh i'll tell you what why it has become like this uh the reason is
+so i'll just discuss a little about primary key foreign key will come
+later on in the picture so let me just quickly go to escalator
+key so let me define what a primary key is for you a primary key is
+uniquely
+any column that is unique and nortunal that is primary
+so for primary key for a column to be a primary key it has to be unique and normal
+you predict
+the column became a primary key but why what is primary key actually let's suppose you have
+a data which looks like this student uh name is there let's say we have mollick
+we have in which course is enrolled in let's say is enrolled in the ai program so ai
+and let's say uh is supposed to complete it by 2025 and let's say mollick there's a different
+mollick there can be two mollicks in the data uh if you have not applied unique constraint
+and we have another mollick who is enrolled in the same program is supposed to pass again by 25
+now there would be multiple tables connected with each other and
+let's suppose uh this mollick has now been passed and he's moved into the next year
+maybe and he's passed out or maybe he's done his ai course we want to remove this from the data
+so i am not sure which of the mollick is this is this this one or if is this one this is not
+uniquely identifying the data for me this is calling causing data redundancy data redundancy
+is duplicacy of the data to reduce data redundancy i use a primary key i need something i need a
+number or anything which can basically help me identify this data uniquely so i know which
+mollick is which okay basically for that reason i need a primary key so primary key is a column
+first of all that column has to be unique otherwise there's no point for example let's say
+say i have a primary key and it's like id and which is 2 2 again so this is 2 2 again and it's
+no point to make this as primary key so i'm not going to make this as primary key so for a column
+to be a primary key it has to be unique so it has to be different values second it has to be not null
+otherwise let's say if this is also null this is also null again there is no unique identifier here
+okay so i need to have unique and not null column then only it can be a primary key so i need to have
+let's say student id 1 2 now i can identify okay one was this and two was this so primary key in a
+column in a column is a in a table is a column listen to me carefully primary key in a table
+is a column which uniquely identifies the data for you
+that is what student id is doing for me it is uniquely identifying the data for me
+it is helping me uniquely identifying the data and i have to write primary key then only it will
+become the primary key and if you write not null and unique then also it will become for a primary
+key column there is one condition it has to be not null it has to be unique any questions here
+email can be
+primary key jatin is saying email column can be primary key is this right in case what do you think
+let me know
+Stupid
+as it does not have constraints it is up to us
+It's up to us
+if you want to make it not null we can make it
+I am just asking can we make email id
+as our primary key in the data
+is it possible
+can it uniquely identify data for me
+yes e-mails are obviously unique identifiers
+so email id класс as our customer is going to require standard email identification so they can make these people unique identity picks for me so email id is unique so email id is unique identifiers so email id is unique so there needs a good ranking
+so email id does not require additional email for you
+id can be a primary key but we don't use email ids since they're long and they have text data
+usually we use ids like numbers that is why everywhere you go maybe you go to a hospital
+you'll see patient id you'll go to uh you'll make a purchase you'll see purchase id
+so you'll see numbers usually and numbers you uniquely uh have some sense also like if i say
+patient id 100 so it has some sense it has some order to it email ids does not have order to it
+we don't use them as ids but it can be used
+if you have multiple null and unique then what good question suresh is asking what if i i make
+multiple columns as unique and not null uh you mean not null right suresh
+i think you have written if you have multiple null and unique so i think you mean not null
+so suresh is asking basically what if i have more than one column and i mentioned it as not null and
+unique so i'm not sure to be honest right now but you only have one primary key in the data set
+so i think it is going to make the first column as the primary key for the first one and not going
+to have the second as the primary key but obviously unique and not null condition will be applied to
+that particular column
+just check it once try to create a table and check it
+so guys always whenever you have these questions try to implement them yourself and see what happens
+this is the best way of learning can we add constraints after creation of the table
+i did not drop my students table can i write the same command create and
+yes you can do that uh so using alter table command kalpana you will be able to do it
+let's check if if we can do it right now
+kalpana is saying uh she's not deleted any of the tables can we add it after i have created a table
+but i think it's a difficult process to add all the constraints let's see i'm going to let me just
+have a look at the table first okay uh and i already have the structure so i don't need to look
+so let's make the age as unique oh not make it unique but let's make the age as unique
+but rather
+make the email as not null then we'll know what happens okay it's already unique let's make it
+not null so i think i'll write alter table uh students and what we are doing is add constraint
+since we are adding a constraint what constraint we are adding is uh email is the one column that
+in which we are adding the constraint
+and
+we want to add
+not null to it let's see if this works
+it's showing me error clearly there's a syntax mistake it means i'm not writing something
+properly so let's do one thing
+whenever i need help like this guys uh
+you also follow please the same things okay so i'm going to do one
+i'm going to open chat gpt for now
+do that
+okay
+let me run it
+i'll just change that
+okay
+let me share the other screen with you
+yes ramya you can have a composite uh primary key which is a combination of multiple columns okay that is a composite key but for
+interview can we open uh chat gpt uh depends uh on the interview now times are changing again
+people are understanding that uh code how you code is changing but my personal recommendation
+would be learn things fundamentally learn how they fundamentally work try to get it into your
+but don't memorize everything don't uh like uh remember everything but
+try to use chat gpt while you're learning a lot of times not just to do things okay it's my purpose
+should not be just to solve this particular problem if i'm working that is my purpose like
+if i'm solving a particular problem that would be my purpose my purpose is not solving a particular
+problem my purpose is as a learner to learn a new thing so that is for you
+and let's say so we'll give the same prompt in the same manner so i want to add a constraint
+to an already existing table
+students so i'm going to keep the name in like uh any double quotes or single quotes
+whatever i like to separate it
+and i want to add a constraint to an already existing table students and the
+email column is where care 150 or 100 let's say
+which is which already has
+a unique yes it already has a unique constraint
+i want
+it to have a not null constraint
+okay let's see
+oh we should also mention we are using my sql i think that would be better
+so it's already asking me just to confirm which specific database you are using we're using my
+sql because syntax might be a little different in all of them not too much but a little
+my bad i think we clicked on deep search they don't use deep search deep search is actually going to
+do research for you and it might take a lot of time so
+Yeah, that's something you should avoid using so let me read on it
+Okay, it has already started so I think just I have to just give me a second I have to
+Open another
+Chart let me open a new chart
+And since I'm doing a coding task what I can do is I can also have the
+reasoning model to be there, so if you see you have multiple options to choose the model and
+if you see this is the
+Reasoning models you have so I can use o3 mini high in this one
+Which is very good at coding, but obviously this is not a very big coding task
+It's something which will already be there on the internet. I want to use something from already existing things
+So that is some something I want to do so I let it be at 4o
+This is the prompt I am using my sequel let me just mention this also
+Okay, so alter table modify column email worker
+And I think this is this was not a difficult solution, but remember guys now. We know the fundamentals then we are moving on to it
+It should not be like directly go to it
+You you you should directly go to it, but once you've learned something initially I won't recommend that
+Definitely it saves a lot of time for you go for it, but first your major focus should be on learning fundamentals
+If you miss on that
+Still you will be able to do good. I'm not saying you won't be
+With the LLM tools, but if you focus on these
+Fundamentals well your learning will go well, so let's say alter table students modify column email and it's done this
+So it gave me a warning duplicate index
+Email duplicate is this deprecated and will be disallowed in future release
+So it's something you chat GPD is giving me something which is
+Deprecated deprecated means removed I can see in the warning. It's maybe it's removed or going to be removed
+This is deprecated and will be disallowed. It's it's removed and will be disallowed in some time, but right now it's working
+So you can also even copy this error message take it back to let me just copy this quickly copy row and
+Let me just take it back quickly to chat GPD and tell that this is
+The particular warning. I'm getting it's warning is something like which worked, but it is suggesting you not to do that
+So I got this morning. I have just put it in the chat GPD directly
+It's saying my SQL already has a unique index on the email column when you modify the column my SQL try to create a second unique index
+It might be
+Because
+Of the okay, so we already have unique. So the warning was because we already had unique. Maybe let's try this one. Also
+and
+You have to do a lot of back and forth. But again, trust me guys these LM tools have become too good now
+so
+Try inculcating them now it is working fine
+Okay
+Unique was already there. So you know, we need not mention it
+Let's see what is the structure looking like now. So I'm going to describe the table again. So let's run this command
+So you can see email is now not well and unique but it's not mentioning as primary key
+Since it's made the primary case the first column only it's just showing unique and not well, but again it is going to act as a primary key also but the primary key we are using is this one which we will later on used to connect with other tables also
+So
+Okay
+So
+Any questions
+Okay, you want the prompt? Let me just share the prompt
+And
+Tell you a couple of things about mentioning prompts
+Try to be as detailed as possible. Don't
+expect it to give you correct answer if you're not given the full details okay
+also try to mention everything in multiple lines try to be as detailed as
+possible give it a role act as a professional teacher and teach me this
+particular topic act as experience data science teacher who has who has great
+experience and teach me this particular topic this is what you're supposed to do
+with prompting let me just share this particular file with you so i'm going to
+save it again save sql script as don't leave the class yet guys i'll be sharing
+it with you in the chat box
+let me know if you have any questions also guys i'll share one link where if you had
+any doubt
+that were remained unanswered in the class try to use take use of that and
+also you'll get a feedback link after this
+class don't forget to provide the feedbacks for how your classes are going
+on this is the only way we know if your classes are going on well if you are
+enjoying your classes if you're not enjoying your classes
+what if uh nick is asking what if we have multiple combinations of unique columns what's
+the best way to set the primary key it's usually uh you write primary key as the keyword
+so you write primary key to set the key primary key but you select the integer ids student
+id uh maybe patient id maybe product id maybe purchase id these are the things you use as
+numerical numbers you use as
+and also guys i did did not show you the part wherein
+the auto increment is there the
+yeah i'll share that the
+other things are there so i'll show you that part also and you can even try it let me show
+you like
+how that works before that i'm going to i have already shared the file with you you guys can
+download it and open it in your environment can a primary key be alphanumeric definitely it can be
+so i think you can do one thing it's a small homework for you try to
+add values and see if these constraints work for you or not for example let me try to insert
+into
+students
+and let's do one thing let's give values and let's make the first value as one
+the name as i'll use the correct name let's say sumit umar is my name and let's make the age
+less than 18 for now 11. let's see if it takes it or not email i'm going to give it correct blah blah
+blah
+and i think we are done yeah so let's just remove this comma put a semicolon let's run it so see i'm
+getting an error when i run this query check constraints couldn't check one is violated
+so i had a check constraint if you remember that constraint is violated here so let's remove this
+let's make it uh 22 now let's run it now it is working okay now we already know that uh
+we already know the constraint we will can paste the constraint in Player Momentsto control function
+in this tab so i can just just bring the constraint in convey on this component i
+just going to create the constraint I would be dashing into
+this column is autoincrement so we need not provide values for this
+this column is autoincrement so we need not provide values for this
+so what i can do is let me show you the content first
+this is the content and for uh don't worry this is not a row
+that is being showed in the board so for the next pat że
+should it خود in the board so for the next inserts it into i am going to mention always add in input while changing the number of requests을
+going to mention in which specific columns i am entering the values so let's give insert
+into let's say i'll not enter the sid uh so i'll just take these columns let's i'm going to take
+the name and i'm going to take the age and i'm going to take the email and then values
+no need to mention the sid now give the name give the age give the email that's it so the name is
+abc the age is 34 which is correct email is this this is okay let's run it
+again it has run but let me show you the content
+because it was auto increment you don't need to mention it it will increase automatic
+okay but since you were not uh mentioning the value for this now you'll have to use this format
+in which particular column you are trying to enter the values so just try to go through it
+let me share the file again guys please uh this is the file
+so let me save it again and so don't download it guys i'm going to delete it for a second
+and i'm going to share it again since i did not save it now it is saved
+this is the file you can download it from here
+and
+let me share the other file also that i the slides that i used
+it should be already there in your elements but i'll just reshare them
+so those who are on mobile phone won't be able to download this so those who are connected to
+computer can only download this i guess
+there's any questions you guys have
+all right guys thank you so much for joining again uh good bye everyone and i'll see you guys
+next week till then have a great week enjoy your day and keep doing good case yes elizabeth
+yes let me know
+yes let me
+let me give you a new texas
+specifically
+how many weeks this
+uh so we'll have a like around i think this is going to be around for
+four weeks we're going to have this in total
+thank you guys if if anyone has only doubts you can stay otherwise you guys can drop and
+let me share one link where you can book your doubts if there is any doubt go to
+this particular link and uh let us know what is the problem that you are facing
+you can simplify that
+if you're not able to download and use the server
+then it's not going to be a good idea if your server is not downloaded a yang either you have two
+option uh you can uh
+you can use uh apache server i think
+you can use uh apache server i think
+you can use uh apache server i think
+uh that is called xam yes elizabeth i'm coming to you xampp this one you can download and
+this will work this should work for if for those the server is not working for for those
+uh it's good i don't need to download it so we'll download xampp it should work
+great
+okay elizabeth uh i've given you access you can talk okay thank you thank you hey hey
+i'm fine thank you um good afternoon
+from here okay um please is um it's not necessarily related to the class now because
+yeah thanks for the wonderful session it was um enlightening but there's something
+remember yesterday i was saying that i wanted you to um i wanted i've been sending email to support
+and i've not been getting any responses i don't know if you remember and then you give me your
+email yes your email has reached to me
+um
+so the team is looking into that elizabeth probably will uh will need some time to look
+into it and uh the team is going to take some time and going to be uh responding back to you so
+don't worry about it sorry excuse me i got their responses i did see it but there's something i
+wanted to bring to the class because i want to be sure if i'm the only one or maybe i didn't hear
+because i've attended all the live sessions from the beginning of this class so i'm going to be
+taking some time so i'm not going to be seeing the body last way my opponent bro yeah she's
+uh cannot come by
+would that be so
+later
+um
+啊
+okay
+wow
+okay
+okay
+oh
+okay
+okay
+okay
+okay
+they gave me the policy right which wasn't shared at the beginning when i first joined again uh i
+think elizabeth right i this is not the correct time to be able to discuss this no but but it's
+unfortunate that there's nobody we can speak to because no it's it's not like that connect to the
+support team connect to the uh connect with our team definitely they don't have any phone number
+uh if you visit our website i think phone number is there also and also
+they're not picking the ones that have called all the numbers i just definitely raise your
+concern with the concern team i'm going to uh raise that and probably you you will be getting
+someone uh will be connecting with you in this week only so don't worry about it uh but i don't
+think this is the correct platform and time to discuss it
+you
+know because there is no other platform that's why
+don't worry about i i really apologize for it if that happened and you will be connected with
+somebody don't worry about i would really appreciate it please yes don't worry about it
+elizabeth for sure thank you thank you
+all right guys anyone has any other questions how can i open the file you sent marcus go
+to the
+file option in uh let me show you how you can do that sorry one more thing and could
+you share the slide from yesterday yeah let me let me do that just one second
+i think you would also be able to uh
+get the content
+on the lms but let me check it quickly
+this slide should be already there on your lms
+so
+so these are the files from yesterday
+yes i have just shared these slides from uh yesterday you guys can download it from the
+chat section it should already be there on the lms also and yeah let me show marcus quickly
+i think the time is already over but let me show you quickly how you can open the file that i've
+shared so just go to file option on the workbench click on open sql script and then you will have the
+from your download section let's say that this was the file that i've shared
+and it will open like this i can keep on running commands one by one to see what happens
+definitely some of the commands might not work due to the order in which you run them
+all right guys thank you so much for connecting i'll see you guys next
+week till then have good time enjoy your week keep learning bye

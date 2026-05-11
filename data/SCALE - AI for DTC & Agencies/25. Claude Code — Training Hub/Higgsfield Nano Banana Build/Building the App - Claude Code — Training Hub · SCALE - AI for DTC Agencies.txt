@@ -1,0 +1,209 @@
+# language=en
+# probability=0.9995
+
+All right, we're back. I just hit record immediately after ending the previous video.
+So now Claude is going to start working on the project.
+Now, one thing that I obviously recommend doing is changing this ask permissions to auto accept edits.
+It'll work through this much faster.
+Again, if there are issues, and there will be, we can vibe code through them together.
+We can vibe code and make changes that we want.
+But when Claude is building out, especially at the beginning of the project, we want to keep this auto accept edits on.
+Otherwise, you're going to be hitting approve, approve, approve 100 times.
+All right, so Claude is still working. It's been working, I don't know, probably for five minutes, right?
+I'm not going to pretend this is a 30-second process.
+It's building a full app from scratch.
+I'm just going along. I'm accepting any time it needs permission to create a file or a folder.
+But otherwise, Claude is...
+It's working on its own.
+It's saying that the build succeeded.
+All right, let me start the dev server.
+So what it's going to do now is kind of take a screenshot of the app, right?
+The UI is working. I can see the dark theme.
+So it's effectively reviewing its work.
+It's spun up a window automatically.
+Let me just minimize this over here.
+So it spun this page up by itself so we can preview this.
+So I like to kind of just drag and drop.
+Drag this and let's go kind of half and half right now.
+Now, Claude is not done, right?
+It's kind of identifying issues around the spacing.
+So let's let it finish up with the version one.
+We can take a look at it.
+We can play around with it and we can make changes.
+All right, so Claude is done.
+Again, that probably took, I don't know, end to end less than 10 minutes.
+Everything is verified.
+The app renders correctly and the UI shows a black background.
+We did not even use the Higgs filter.
+We did not even use the Higgs field screenshot actually when I sent this to Claude Code.
+And it did a pretty good job.
+Now, we could approach this a couple of different ways.
+We could work on the UI first or we could work on the functionality.
+Let's work on the UI just a little bit.
+So let's go back to Higgs field.
+And again, it was my mistake not pasting that initial screenshot.
+So I'm going to just take a screenshot like this.
+I'm going to paste this in.
+Go back to Claude.
+Paste that in.
+All right, this looks pretty good.
+I've attached the actual Higgs field UI in the screenshot.
+Yours is pretty close.
+But I just want you to notice if there's any differences that we should implement.
+Now, let's fire that off.
+And again, it did a really good job here, I think.
+But it's probably going to identify maybe an area or two that it could change.
+Now, this prompt box I can see is very small.
+If we go back to Higgs field, you can type into this.
+And you can type paragraphs.
+And this box will expand.
+Now, let's see if Claude identifies anything.
+So it's looking at a couple of different fixes here.
+It's going to update that.
+And let me just say, let me go back to Higgs field.
+And then I'll say another thing with Higgs field in the prompt box.
+Ours looks, I don't know, a little small.
+When you type a long prompt,
+into Higgs field, the box expands upwards.
+So what I'm going to do is actually go to one of these images.
+I'm going to copy the prompt, go back, paste in the prompt.
+And that's what I mean, like this.
+See how the box gets bigger?
+So again, let me send that screenshot off to Claude.
+So we can just look at what I'm referring to instead of trying to guess.
+So I'm going to attach that image to my prompt.
+And let's just send that off.
+It's still working, but it'll make these changes one at a time.
+And again, let's kind of narrow this now even a little bit more
+so we can get a better look at our app,
+which looks pretty good so far.
+So you can see it's saying, hey, I can see in the Higgs field screenshot,
+the prompt area expands upward to accommodate the text.
+Let me update the generate button to be taller
+and then convert the prompt that auto grows.
+All right, so you can see it made those changes.
+It's, again, taking a screenshot of the app itself.
+To verify that the changes look good.
+I think it looks pretty good.
+So it's going to verify that the build still works.
+And then we can actually test the functionality.
+All right, so Claude has finished making those changes.
+And now what we can do is actually test this app.
+So let's just make sure these dropdowns work.
+So let's test an image.
+Let's go 9 by 16.
+Let's try to do 2K.
+Let's just test two images at once.
+I think it's using the prompt that was in my screenshot from Higgs field.
+The generate button is a little too boxy,
+but that's a minor complaint.
+Let's just test the API.
+Now, there's a good chance that it's not going to work
+because, as I was just about to say,
+I have not set my Gemini API key.
+So when we're just testing in Claude code,
+we can tell it.
+And actually, let's just ask it.
+Actually, I forgot to give you my Gemini API key.
+Which you did not flag.
+I'm trying to test this right now on the dev server.
+And we need the Gemini API key.
+So what's the best way to get it into the project right now?
+And let's just send that off.
+You know, truthfully, I normally will just paste it in the chat.
+It might ask me to create a file, which it is.
+Good point.
+The simplest approach is a file.
+So yes, it's saying paste your key here,
+and I'll create the file for you.
+So let me try to do that off screen.
+So right above this text up here,
+I'm not going to show it.
+I paste it in my Gemini API key.
+So it set the key for me.
+Then it asked me if it wanted to restart the server.
+And I said, hey, please restart the server for me.
+So it did that, right?
+So it said server restarted with your API key loaded.
+And here are all of the changes that we made.
+So it's saying you should be able to type a prompt
+and hit generate now to test it end to end.
+Now it removed the prompt that we had in there.
+So let me just go grab it from Higgs field.
+All right, so we're back.
+Now when I paste that key in,
+what we'll notice here is actually I can't.
+I actually can't see the full prompt.
+So again, this is a big part of vibe coding.
+You're going to debug issues,
+and you can see that generate box looks terrible.
+So before we test it, I do want to fix this.
+So I'm going to copy this over, go back.
+Hey, so I just put in a really long prompt in the box,
+and there's a couple of issues.
+Number one, I can't actually scroll up to the top
+to see the beginning of the prompt.
+So it looks like this text box.
+You can't scroll up and down.
+Number two, you'll see the generate button looks really bad.
+It kind of stretched out vertically.
+And let me go back to Higgs field.
+And again, I'll take another screenshot just of the prompt box
+so it can kind of mimic this.
+So let me copy that, go back, paste it,
+and I'll say in the second image attached,
+you can see how the Higgs field button handles having a longer prompt.
+So I know we should be actually testing the functionality,
+but this UI is bugging me.
+So let's see if Claude can fix this.
+So you can see it's identified the specific issues,
+and now it's going to implement a fix.
+Now you can see it's fixing it.
+It's previewing it, and now it looks significantly better.
+So you can see we have a longer prompt in here.
+The generate button looks a lot better.
+And I went back and put in that actual Higgs field prompt.
+So you can see the box now scrolls up and down.
+We have our generate button.
+All right, why don't we actually test it with an image?
+Let's do two images.
+We won't use a reference image yet.
+Let's see if our API key actually works.
+Moment of truth here.
+Let's just get some images on the screen.
+All right, so we can see it is rendering,
+or it's at least showing us
+that it's rendering.
+So that's a good sign.
+It should hopefully mean that it's sending our request
+to the Gemini API.
+Now the moment of truth, of course,
+will be if we get the images back.
+So for the aspect ratio,
+I left this on one by one square,
+requesting two images.
+All right, it works.
+Look, we have our images.
+I can click in to the images.
+This is definitely NanoBanana Pro.
+We can see how good the text on the screen is.
+Let me try to open up.
+This one, really good results there.
+Again, I can click in.
+Does this download button work?
+Oh, it's trying to download it to my computer.
+And there is the downloaded image.
+All right, so we can click into the images.
+We can actually download the images.
+So for a V1 right now,
+this is looking pretty good.
+Why don't we continue in a next video
+to try to refine this a little bit more.
+But,
+we just created
+a Higgs Field NanoBanana Pro clone
+in cloud code, completely vibe coding.
+But again, let's go one more video at least
+to try to test some other features
+and see if there's any other things
+that we can do here.

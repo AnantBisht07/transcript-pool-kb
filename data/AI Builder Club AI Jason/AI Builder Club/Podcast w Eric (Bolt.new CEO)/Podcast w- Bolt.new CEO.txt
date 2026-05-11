@@ -1,0 +1,1212 @@
+# language=en
+# probability=0.9995
+
+So today we are very lucky to have Eric Simons, who is the founder and CEO of StatBlitz, which is a company that built Bolt.new.
+If you don't know what Bolt.new is, it is probably the most popular and hot AI coding tool for the past weeks that everyone is learning at the moment.
+And we already saw people building some really sophisticated and creative stuff in production using Bolt.new.
+So it is super interesting to dive into the StatBlitz journey with Eric and for hundreds of thousands of people who are learning how to coding with AI, who are going through some practical best practice to unleash the full power of Bolt.new.
+So, yeah, thanks so much for joining us today, Eric.
+Yeah, thanks for having me. Excited to chat about everything Bolt and making web apps and et cetera.
+One thing I'm actually quite curious is because Bolt.new, to me, feels like a classic overnight.
+I remember, like, you guys launched at 4th of October, which is two weeks ago, and I started seeing some people post on Twitter.
+Back then, I remember, okay, here we go, another AI coding editor.
+But I just keep seeing people posting it until I go try the platform.
+And back then, I was actually preparing a video on how to use Cursor, build some kind of, like, Reddit analytics platform.
+I was spending three hours to build that platform.
+And I just, okay, put the same prompt into Bolt.new, and, like, literally one shot, it worked.
+And I was like, holy shit.
+Okay.
+You are risking.
+To be honest, I actually didn't know about StackBlitz before this.
+And it looks like you guys actually already built a whole bunch of kind of cloud ID infrastructure.
+It's not like a new company you guys just started.
+Would you mind talk us through what was your journey look like of iterating the product towards where it is now?
+Oh, totally.
+Yeah.
+It's definitely, it's been an overnight success story, seven years in the making.
+So StackBlitz, so actually I started StackBlitz with one of my childhood best friends.
+He and I grew up in the suburb of Chicago together.
+We learned how to code together.
+And he and I had been building software, just whether it's like businesses or ideas since we were like 13.
+And so we just built the building stuff ever since.
+And so back in 20, I think it was like 2016, at the very end of 2016, we had the realization that like browsers had gotten really powerful.
+And so when you go and use like Figma or Google docs, et cetera, these productivity use cases have actually come to the browser.
+You don't have to download word.
+You don't have to download Photoshop.
+Like.
+You know, the Figma and Google docs and these other things have done that, but there wasn't really anything like that for development.
+And the stuff that was out at that time, there's stuff for cloud nine, which is like the original cloud IDE.
+That was that model that they use, which is basically when you go to them, there has to be like a cloud VM that gets provisioned.
+So usually you have to put your credit card in to pay for these things.
+It ends up being really slow.
+The latency sucks because every keystroke you're putting in gets streamed to a server and has to compute and stream back.
+So it's like worse in every way than your own local environment.
+But the general idea is.
+Like super cool.
+Okay.
+What if, what if you could just remove setting up dev environments as a thing?
+Because that would be, that's a biggest barrier to entry.
+Like when my co-founder Albert and I were learning how to code at 13, but people are learning how to do software, dev and just professional developers setting up code bases and actually getting everything running is like a huge hustle.
+So if you can actually boot that in a browser instantly, that would be a game changer.
+And when you look at Google docs and Figma, like the key enabling breakthrough that had made those possible where that browsers had become really powerful and had.
+New APIs that let those applications like exist.
+So in the case like Figma, for example, like WebAssembly and WebGL were, it wouldn't be possible to build Figma without those.
+And right when Figma was starting was when those APIs landed.
+And so we saw the same opportunity with dev environments where instead of running them on a cloud VM, which is what cloud nine we've been doing with is how code spaces works is how replet where this is how everyone still does it today.
+Even instead of spam with VM, if you can actually run an entire operating system in the browser.
+In your browser tab, using your CPU, your memory.
+That's huge because it's instant.
+There's no VM to spin up in the cloud.
+It's extremely secure.
+It can't break outside of the browser security sandbox.
+You don't have to pay by the minute to use it.
+It's using your whatever your electricity bill is this month or whatever.
+And it's crazy fast because there's no latency.
+It's less latency than local host.
+Cause you're never leaving the browser.
+So that was the key moment that led us to go and create stack splits.
+And that technology we ended up creating was called web containers.
+So it's like.
+Basically.
+They put web assembly based micro operating system, the boots in your browser.
+And so that, that became pretty popular with developers.
+People are doing like web development.
+I think probably about 3 million developers a month that use stack blitz.com just before bolt.
+And so it was, but it was something that was like power.
+It was like a, almost a power user tool.
+And we had some people using it to learn how to code and that sort of thing.
+And then back with the AI kind of revolution that's happened here.
+Since chat came out, whenever we, it was obvious to us that as these
+LMS got better at writing code, the, there, there'll probably be a very
+interesting type of product you could build that would make merge the
+technology of web container with, with AI.
+And that the problem is that the models that were coming out up until about
+three or four months ago, just weren't great at writing code that would work.
+Cause it, this, none of this works unless they, I can spit out code.
+So back like three, four months ago, we got, we got a sneak peek.
+It's the new models that have come out in particular.
+Anthropic has released.
+They saw it at three, five, which has just been a game changer for writing code.
+And, and so we, we had taken the idea.
+We actually had come up with the idea for bolt earlier in the year.
+We tried making it with some of the other models around the market.
+Just wasn't good enough.
+And this we put on the shelf.
+And then when we saw the latest stuff from Anthropic, we put together a demo.
+Bolt didn't exist like 90 days ago.
+This it did was not hit.
+It was a pretty fast ramp time for us to build the thing, but the early demos we
+built, we were like, wow, this is a game changer and put it together just pretty rapid time.
+I'm wanting to get the thing to market.
+And so, yeah.
+And then October 3rd, we announced the thing and it's just, the growth has been insane.
+I've launched a handful of things over the years.
+I've never seen anything like this as far as just adoption and customers signing up and et cetera.
+Like it's just, it's been crazy to stay on top of for we're like a 20 person team.
+So it's just, just, it has been, it's been unbelievable.
+Yeah.
+The uptake.
+So anyway, so we're pretty stoked on it, but yeah, so that's kind of the origins of this thing.
+That's awesome.
+I actually didn't know that.
+So.
+When I run StackBlitz, it's actually not calling a VM, but actually using my own computer's kind of hardware.
+Yep.
+So you can actually disconnect your internet and keep on coding in StackBlitz and in bold, if you're not going to keep the prompting requires internet connection, but like the dev environment, you can actually keep running that coding in it without internet.
+Cause it's running entirely on your device, like spinning up commands in the terminal, et cetera.
+But that's, I think that's a huge part of, and then from our, like the reason we built WebContainer was that.
+We.
+Had a lot of conviction that taking this approach of putting it in the browser would lead to a much better end user experience where it's, it's fast.
+It's in the same way that the opening of Figma is like way more magical and fast than opening a Photoshop file.
+Right.
+Because it's the download anything just puts instantly it's shareable.
+And that's true.
+Like that was a huge bet.
+It was, it took us like three years building that, the core technology and it, we didn't know if it would work until two and a half years into it.
+And, but it does.
+Yeah.
+That's a whole store in itself.
+Cause it was like.
+There's like a whole bunch of twists and turns where the thing almost died or we were didn't think it could work.
+But, but the, you know, that's like when you use bolt that I think it's, that's really what makes the experience powerful is like, one, you don't have to put in a credit card to use it.
+Right.
+Because the, we're not paying anything to run the VM.
+We're only paying for the AI inference, right.
+Which we have to limit some amount, but like, it's crazy, mind blowing to just go and type something in and then it just gets to work.
+It's executed, it's installing dependencies for you, et cetera.
+And the only way you can do that is, is, and have it be that fast.
+Is with this sort of approach.
+So it's actually like a really key ingredient of why has nothing else like this existed to date?
+That we're the only company that spent the past seven years building a web assembly, micro operating system that you can build in your browser, et cetera.
+So it takes a lot of time to build that sort of technology out.
+And so we just happened to be at the right place at the right time, integrating these things together.
+And just to clarify, cause many people might view both stack place and maybe rapid look similar.
+But.
+Behind the things that are different, because I think assume rappers do using VM versus you guys running on the local machine, right?
+Yeah.
+We're, we are the only, there might be a, I don't know if there's like kind of smaller stuff out there that's somewhat similar, but of any of the typical things you're looking at, we're the only product that actually is in a client side compute when you're actually running the dev environments and whatnot.
+And the surefire way to test that is do I have to log in or put in a credit card to use this?
+Am I getting metered?
+Am I getting metered on how many minutes I'm using in the pro cause that's a lot of these other things.
+It's like they, you like get a code space that they charge you by the minute for how much you're using it.
+They charge you by the month for the storage you use, cause they have to have VMs right there.
+And say they replicate those, something similar.
+And so stack, what's is the best plan has the best offering on the planet unlimited CPU time.
+Yeah, that's it.
+You can use as much as you want.
+Yeah.
+That's actually interesting.
+Cause now like later in future, if open source mode became better and better, then I assume it's actually pretty easy for, for you guys to have.
+Yeah.
+Like running local model for that as well, which is something that others would be very difficult to do.
+I would imagine.
+Yeah, totally.
+I think Chrome is experimenting with putting some of the Gemini models, like directly into Chrome itself.
+There's like a window.ai method that they're adding, which is like super cool stuff.
+And for a lot of things, it's like having inference done locally is great, right?
+There's, but the zero latency would work offline it's for end users.
+Cause for us, it's, we have to price our, with Bolt, Bolt's pricing is entirely, it really just
+an equation of, okay, how much does it cost for us to rent API access from Anthropic or open AI or whatever.
+And so if we can actually offload that stuff to the client, that's if you give us a dollar, we could do so much more with it.
+If we're able to not have to go in camera queries to these API inference providers.
+And I think I'm actually very curious as startup person is like, you guys just blow up so quickly after the launch.
+I believe in all the Twitter is it's like more than 1 million message in just seven, seven days.
+It's crazy.
+It's crazy.
+Like what, what actually happened?
+Is it like you guys just put on the product hunt and things just organically happens or what led to this overnight kind of blow up?
+Yeah, we have one, one person who works in marketing who leads our marketing team.
+Like we don't have the marketing team, by the way, it's like mostly developer relations led and that sort of thing.
+But we, all we did was we made a tweet thread, like there's not a blog post.
+Like even if you go to bolt.new, like the little, Hey, announcing bolt.new, there's a link to the tweet.
+There's no blog post and there's no docs.
+There's no press release.
+Like there was nothing right.
+And but that, what we did is in that tweet thread is we really did our best to capture, um, Hey, why is this thing cool?
+Like, why is this different?
+Cause to your point, you were saying like when it was first announced, you saw it, then you're like, okay, another one of these things.
+Cause there's a ton of them.
+And that was our concern going into it.
+It was like, how does that, how do we make it clear why this is different?
+Cause we, we felt like it was, we're like, this feels different than other stuff out there in a pretty meaningful.
+Yeah.
+And maybe we're biased and we made it, but we want to certainly want to do, we want to do our best shot of like telling the story of this.
+So I think one is just the most important part is like the product itself.
+When you try it, the first prompt you put in, people tend to agree that it's like pretty magic.
+It's like a, wow, this is different than anything that exists out there.
+So that's the, you know, you can't have, you know, what's happened with Bolden in the, the adoption, kind of the viral, the day over day growth or whatever that we're seeing on the thing without that.
+I think an important part is the storytelling around it.
+And that's something that we've gotten.
+I think pretty good at, like we have nice kind of animated video GIFs or GIFs or whatever, where it shows you like the kind of key things like, Hey, this is why, you know, meeting people where their expectations are.
+Like, Hey, if you've tried these other things, they're great.
+It would be pretty nice if they could like actually run backend and edit backend and deploy them.
+And so anyway, so I think that was like a pretty, a very intentional decision on our part had no idea that it would lead to this.
+And it was wild.
+Cause like the, the graphs of usually it's the typical startup launch is like a one day thing.
+It crashes and it takes a ton of time to graph it.
+And in the case of Bolden, it was like day one happened.
+We're like, wow, that was a good amount of traffic.
+And then we came in the next day and, and then, and it was 50% higher than before.
+And we were like, oh shit, like this.
+And then the next day after that was 50% over that.
+And we were like, okay, this is serious.
+And so we were just slamming into the rate limits of our AI providers.
+And so we were like calling them, raise the rate limit.
+And it was, and that happened for like four or five, until they, you know, we finally are on a different tier of plans.
+Yeah.
+To keep the thing online or whatever.
+Yeah.
+So it's kind of, it's been an interesting launch cause it was, it's just the, we exceeded the first day traffic almost immediately.
+And that's how, and it was, yeah, it's been a whirlwind cause like we were completely unprepared for the amount of adoption we got.
+And so the team has just been just burning them in that oil, just trying to keep up with keeping the thing running, getting this folks support, like if they're running into issues and stuff and et cetera.
+And our team's done just an unbelievable job.
+Cause I think we've had, I don't know.
+A couple hundred thousand people in two weeks use the thing, if not more at this point.
+So it's 20 people just like supporting that is, is really hard.
+Yeah.
+I would say it's, it's been a whirlwind.
+I guess the way that I view it is we spent seven years building up this really awesome technology for running dev environments in a browser.
+And it's, we did this, I think we found the killer use case for it.
+And so it's, we're seeing almost an accelerated pull forward of traction because it's, it's not like we're starting where we were five or six years ago.
+It's we're starting.
+It's pretty far down the trailhead.
+Yeah.
+What I feel as well is that you guys spent a lot of time on the product itself to make the market for itself.
+Cause I remember when V zero was launched, which is still kind of revolution back then, but the first version really sucks and didn't deliver as much stuff.
+But you guys first version is like really good into our results.
+And one question I do have is that when I just to do one shot, prompting with bolt on you is better than like when I try a cursor, a composer or
+other.
+Kind of platform.
+What was the secret?
+So like why it is better when I do like a one shot prompting for building the project in both on you, if you can help unpack that part and maybe some other interesting, you guys try to lead to better, I say, without that would be super awesome.
+Oh, yeah.
+I think it's it's a really good question.
+It's I think it's a mixture of multiple things.
+I think one is that the problem that cursor has to solve is fundamentally different.
+Like curse, you can open up any code base.
+Like you could open up like a COBOL code base.
+From like 1980 in cursor.
+And it's like cursor, help me write COBOL on it.
+It'll do it faster.
+Yeah.
+But then like a more practical example is developers at enterprise companies open their code base in cursor.
+You're expecting cursor to be able to like understands all of the prod files in your project and stuff.
+And for it to be really useful, it could be a monster size code base.
+So, and it could be any language.
+So the kind of the issue is it's a very, to make a generic, a generically good AI.
+Tool or agent or whatever is super hard.
+It's super, super hard.
+Cause every company has their own setups in their own tooling.
+And, and then that documentation is not today.
+There's not really a standard of how you feed that to an LLM and the context windows of LLMs are small.
+So it's it's good for working on maybe the files you have open.
+And, but it's like outside of that, it's hard.
+And then the cursor teams do a really good job of tackling against that problem.
+But it's not something that it's not something that strikes me that you can solve.
+In a short period of time, or maybe even a medium one, but they're doing the right and the good and hard work though, of chipping away and making it better and better in the case of bold and stack blitz, we're very unabashedly focused on like web development workloads.
+Like we're not, the purpose of bolt is not like, Hey, come here to migrate the Java app from 2000 into C-plus and then into rust.
+I guess it's just like, that's just not at all what we're trying to do.
+And so we've been able to really tailor like our system prompt and process.
+Pre-filling the context with like how to actually do build web applications integrated in a way with web containers where you can get a consistent bi-directional communication for errors and debugging and, and et cetera.
+And so it provides that really magical, super smooth experience that would just be really hard to do in a local environment because you can have anything installed, anything can go wrong.
+And it's just a very hard problem when you don't have tight control over the entire operating system from top to bottom.
+So I think that is, so maybe the shorter way of explaining it is because we built an entire OS from the ground up, it gives us a huge advantage in providing a very consistent experience for someone, whether it's an AI controlling it or a human, a very consistent experience of when certain types of errors happen, we know exactly where and why.
+And, and even when the AI is trying to control the file system, we can, you know, we understand what's happening in a way that, traditional OS might be a little bit harder.
+So anyways, I think it's a mixture of those things, but I think that's having a very focused use case.
+And I think that's probably why this helps a ton in narrowing that path to be amazing.
+Sure.
+And that makes a lot of sense.
+So is the other idea.
+We're betting on kind of general platform that can do maybe iOS app, web app, all sorts of different things.
+But because you guys have been focusing on web application and they can streamline the whole process and give a lot more context about when things are happening.
+And that, the actually, in that case, it is fair to say we can trust both on you to be.
+Position themselves.
+To be like that.
+some of the best web application AI.
+Right, definitely that.
+And I think with maybe the asterisk
+of things like React Native or NativeScript,
+like today, actually on Bolt,
+you can actually make a native iOS app
+using NativeScript.
+And like on your phone,
+you can actually like having Bolt in your browser,
+like tell you about what you want.
+It's like updating live on your phone and stuff.
+Same thing's going to be happening for React Native soon here,
+not to ruin the surprise for when that happens.
+But yeah, with the asterisk of that,
+you'll be able to ship native iOS and Android apps.
+And I think NativeScript even supports
+Mac and stuff like that.
+But yeah, generally speaking, web development,
+native apps that are not crazy or something,
+anything that React Native can do.
+Yeah, StackBits or Bolt is going to be
+unabashedly focused on just the best flows for that.
+Yeah, that makes a lot of sense.
+The other question I have is,
+what kind of technical challenge
+that if Resolve can really bring even more people
+to be able to build this application easily?
+Because now you can still have some kind of
+speed bump when you're building
+this whole production level application.
+I'd say some of the mainstay was probably
+there's like the AI layer,
+which is I think larger context windows,
+better models, all that sort of stuff.
+Just generally, that's like the tide that raises all boats.
+I think outside of that,
+I think interesting thing that we've found is,
+so just so far in the past couple of weeks of feedback,
+solving some of the hardest problems
+of actually user experience was.
+Where, for example, like I was mentioning before,
+we've instrumented web container at every layer,
+like the runtime layer,
+at the process layer, et cetera,
+which allows us to pull out errors
+and show them to the end user and go,
+hey, we think there's an issue.
+Do you want Bolt to try and fix this?
+And one of the cool things about Bolt is that
+because you don't even have to know how to code
+to come here and like type in a prompt.
+Like I had my mom the other day tried it,
+and she like made a website about her
+and her nursing days or something.
+And she had no idea how to code, right?
+She deployed it.
+She has a deployed Netlify Europe.
+It's like a resume from the 70s or something.
+But the problem is like when you run into an error,
+it's like someone that doesn't have
+depth of technical experience,
+they see this thing that says,
+hey, there was an error that happened.
+Should we fix it?
+They're like, yeah, totally fix it.
+And then what happens if the AI is wrong?
+What if the AI can't fix it, right?
+And so that's basically what ends up happening
+is people are just hitting the fix it button
+over and over again.
+And that costs money.
+Like it costs, like we're hitting the same inference endpoint
+is basically what it would take to send a new chat message.
+And so you do that at times,
+you like burn through all of your tokens.
+And so there's, I think that there's a lot of
+unexplored user experience challenges here.
+Because when you look at the existing domain of products
+like cursor or whatever,
+these are targeted at developers.
+Like it's targeted at people that know how to debug.
+They generally have a very high proficiency
+in writing software.
+Bolt is, and I think like V0 has been in this category,
+but as well, V0 has been just purely UI.
+So they also haven't had to deal with as much of this issue.
+Bolt is in the middle ground,
+this amazing middle ground where you can build real stuff
+without knowing how to code.
+But also when things go wrong, what then?
+So I think that's, there's a whole class of UX research
+that has to happen here.
+And like our UX design folks are on it
+and they have some super cool ideas.
+I think we actually shared a couple,
+like some of the stuff that's in flight
+on Twitter this week.
+But basically it's like, how do you enable the end user
+to better control the AI?
+Especially folks that are not familiar
+with how to write web applications, et cetera.
+And it even applies to people who are software developers.
+So I think that's a huge thing.
+And I think that's a huge thing.
+And I think it's a huge thing for the AI as well.
+I think it's a huge thing for the AI as well.
+I think it's a huge thing for the AI as well.
+And I think it's a huge thing for the AI as well.
+Because the thing is when the AI has written 99%
+of the code in this thing,
+it's like, oh, hey, I have to take over and debug it.
+It's like, if I just hand you a repo,
+hey, there's a bug, can you help me?
+Don't figure it out.
+Sure, I'm going to have to,
+I guess I have to go dig in and figure out what's going on.
+So anyway, so it's like, how do you prevent errors from happening?
+How do we like augment the AI's ability to solve them
+Yeah, that's super interesting.
+I probably started with GitHub CodePilot,
+the first generation, and that's cool,
+but still talking at developers.
+What's really cool about both on you is that you really
+opened up this consumer market who didn't know how to code
+and they have totally different expectation
+and previous knowledge.
+That's super fascinating.
+Yeah, we keen to dive into the kind of like the UX problem
+you guys have as well later.
+But that's actually probably a pretty good segue.
+A lot of audience I know,
+they are also, you know, they're like,
+people just new to start learning about coding.
+And I know they probably still some best practice.
+People don't know how to tame the boat, don't you?
+Well enough to get the result they want.
+I saw how you got best person to show the in and out
+and all tips and tricks about what's the best way
+to use both on you.
+Would you remind me,
+take us through a build live kind of session
+to just like how to use both on you,
+create a cool project, even deploy it like online.
+Yeah, let's do it.
+Yeah, let's do it.
+Let me go ahead and pull up my screen here.
+And I,
+I hopefully I'm the best person on my end.
+And so my engineers are probably gonna be like,
+dude, why did you do that?
+You can totally do this for everybody.
+That's the interesting thing too,
+is it's I'll show you some of the stuff
+that myself and team have picked up with.
+The thing with like the term like prompt engineering
+is this is all new and every model is gonna be different.
+So this is we're using Sonnet 3.5 under the hood.
+Every model has, there's new tricks and stuff
+that kind of people invent and whatever
+to make them work better or whatever have you.
+So it's a moving target, but at least for Bullet,
+I can show you guys some of the stuff that's pretty cool.
+For example, let's, I don't know,
+something that might be fun to make,
+let's say make a bouncing ball.
+And so one thing I see a lot of people,
+if you're coming here to just have fun,
+you put in some short thing, that's totally fine.
+If you wanna make something real though,
+this is not enough context, right?
+This is, it'll take a stab at it.
+But the second you hit enter,
+you're burning tokens on the AI.
+Like you're burning money.
+That, that thing's getting to work on,
+it's interpretation of this.
+We actually have this like feature here
+called the prompt enhancer.
+So you actually just go in and click this.
+It'll actually send your thing to the AI.
+And then it'll actually, yeah.
+And so it actually helps to provide context.
+Say if I wanna change anything in here, I can.
+And this actually sounds like pretty good.
+If let's say the first draft that makes some change,
+can I like enhance again,
+that I let it to even iterate further
+based on the new feedback or new things I add in?
+Yeah, so you're saying like, if you like,
+oh, you're saying like, if you have the prompt,
+that's a good question.
+Can you, are you saying,
+can I hit enhance prompt again?
+Yeah, yeah, pretty much.
+Let's find out.
+I actually, I don't know the answer to that question.
+And if the answer is no,
+I feel like it should be yes, actually.
+If you modify the prompt,
+I think you should be able to hit
+the enhance prompt button again.
+Yeah, I'll be able to do it until this thing's done,
+but really cool idea.
+I actually, I like that a lot.
+So let's see.
+Then I'll make it 3D.
+Let's see what this thing does.
+Enhance the prompt.
+Oh, here's the perfect, the show errors, you can,
+okay, let's see.
+Oh, it is not defined.
+All right, we'll let this thing take a crack.
+So let me see if I can actually,
+and then have it spin slowly.
+Let's see if we can hit prompts.
+Oh, the answer is yes.
+The answer is yes, it can do it, it can do it.
+Okay, so let's go ahead and fix this.
+So this magically, so yeah, caught these errors.
+So sometimes the, it won't work zero shot,
+and that's okay.
+And then it thinks it knows how to fix this.
+And this, one thing too is sometimes like,
+sometimes it just gets off to a bad start.
+So hopefully it fixes it.
+And when it doesn't, oftentimes I'll just throw out
+this project and just start over.
+I'll just be like, okay, let me just go back.
+But okay, you know, she can take out a bouncing ball.
+Nice.
+And so yeah, pretty cool.
+Oh, look at that.
+We can change the ball size.
+Initial velocity.
+Something's coming in hot.
+Yeah.
+This is super cool.
+That's awesome.
+What's cool about, oh yeah, go ahead.
+Sorry, just one question.
+I noticed for the arrows that you got,
+you just click on the fix it button.
+There are situations like after I click twice,
+it's still stuck there.
+Do you have any suggestion like what to do
+in this type of situation?
+Yeah, good question.
+And so I think in those scenarios,
+like currently what I would recommend is going
+and taking the errors that are happening.
+I think it's, if you have the development skills,
+go in because here's the nice thing about, again,
+StackBlitz all runs in your browser, right?
+So when things go wrong, even on the backend,
+they will show up in Chrome DevTools, right?
+Oh.
+So you see what's happening.
+If a request is failing or whatever,
+I go and actually refresh this.
+And you can inspect everything that's
+happening for all full stack, front end to back.
+So for example, let me go ahead and I will actually
+change for the sake of this demo.
+I'm going to go and kill this.
+And let me go ahead and just, let's see, for dev,
+I'm going to create a, I'm going to say touch run.js.
+I think that's it.
+console will be the directory inside my browser console.
+That's cool.
+Yeah, exactly.
+So if I actually, if I say node run.js, it says hello.
+And actually, let me like throw, oh, you're actually,
+let me check gibberish.
+There's like a function that doesn't exist.
+You should see, let's see.
+You see the error here.
+I got, I did, I'm doing a poor job on this.
+Actually, so maybe let me throw a debugger real quick
+because I think that will do what I want.
+Why is it not doing that?
+Hitting the break point.
+Maybe I'm not doing something correctly.
+Oh, that's probably why.
+Save.
+It's because it's never gotten to the debugger.
+So anyways, so just to give you an idea, right?
+Let me, so this is obviously very simple,
+but this is actually, so like you can actually go in
+and you can put a debugger,
+step through it in Chrome DevTools.
+So if I wanted to put a console.log load here, hit save.
+So if I were to run this script again,
+you can see the console.log there.
+I can step here.
+And this hasn't actually gone into the console yet
+because we are debugging it, run it.
+And now it actually resolves and you can see it there.
+Anyway, so that my recommendation is basically
+the kind of the value of StackBlitz.
+And when people would use stackblitz.com,
+this is like one of the best parts of StackBlitz
+is that you can use Chrome DevTools
+to debug your entire stack.
+And so what we want to do is actually merge
+some of that stuff just seamlessly into bold.
+And so like tapping into the DevTools protocol
+and just gain that level of access
+will probably help us auto debug stuff.
+But anyways, that's one of the cool things about it.
+So when you run into a lot of errors,
+it's like a good time to stop, maybe Google the error.
+And one thing I often do is just copy and paste
+the code just directly.
+If I find like some docs or something for whatever,
+this thing is using what Matter.js,
+I don't know what this is,
+but I might go to the Matter.js website,
+copy the docs and be like, here's this page from there.
+Does this help?
+Hit send.
+Oh yeah, okay.
+So that's-
+Let's say doc link here, is it?
+But that's bold.new directly script that doc
+and get context.
+Oh, like from like kind of cursor style, you mean?
+Like for example, in the example we met,
+I got an error with matter.js
+and then I probably I need to go to doc
+and then can I just chunk in the doc URL,
+put it here?
+And ask, hey, this is a doc, help me like debug this.
+Yeah, really good question.
+We don't, at this point we do like,
+if you paste the URL in here,
+we don't go and retrieve it for you on your behalf.
+That's a hundred percent something though
+that we're gonna be adding for this exact reason.
+Hey, here's like some links.
+Can you just go pull them
+and see if that helps or whatever.
+In this case, it's like,
+we might go and grab something from the documentation
+and okay, copy and paste the same, blah, blah, blah.
+And like, but again, the future,
+I think just automatically pulling in
+and stuff like that is cool.
+Yeah.
+And so if I want to deploy this,
+so that's one of the other, I think,
+unique things about Bolt is that not only is it like,
+we have this like working project,
+as you can see, I can actually edit the code too.
+Like I, this is not just some simple HTML JavaScript thing.
+This is a full demo.
+We can install dependencies,
+whether it's AI doing it or us,
+but we can also deploy this to production too.
+So I don't hit the deploy button.
+It'll go ahead and kick this off.
+Oh, interesting.
+Just a message to the chat.
+I thought you were taking me to somewhere else.
+No, yeah, that's,
+it's pretty cool.
+So you don't even have to be logged in to Netlify to do this.
+We, they actually have this API that they built
+that we have plugged into where they will just,
+we can just upload files to them.
+They'll host them.
+And if you want to claim your site to your Netlify account,
+you just click that link.
+And then you can actually put a,
+you can point a domain at this, if you so wanted.
+So if you take a look at this,
+say a real Netlify app that I can send to you,
+send my friends, whatever,
+and we can play around with the size of the ball.
+It's pretty neat.
+That's cool.
+And for people who are not familiar with Netlify,
+can you explain about what it is and how you get,
+what kind of integration you guys did with that?
+Yeah, totally.
+So yeah, Netlify is a,
+it's a way to host a website, basically.
+It's a pretty popular solution.
+You can host a static website,
+sites with serverless functions, et cetera.
+The cases and stuff Bolt is making,
+it's like right now we just only support static.
+We're gonna support server side stuff
+probably pretty soon here.
+But yeah, it's pretty simple.
+I can actually, so if I click this claim link,
+I think if you click this and you're not logged in,
+it'll ask you to log in,
+but you go here and it says,
+hey, do you want to add this to your dashboard,
+this project?
+I click, yep.
+I do want that.
+And that somewhere in this list, it should show up.
+But let's see, what's this thing called?
+Nelodus.
+I don't know why it's not showing up there.
+Maybe I added to something else.
+I have to, it might've added to another account of mine
+or something.
+But anyway, so you can actually claim it
+to your Netlify account.
+But then what's cool is you can go into domains.
+You can actually add a domain,
+point it at that deployed URL or whatever.
+And so like this site that we're looking at over here,
+yeah, this can act, you can have it hosted
+and then keep deploying to it.
+And so it's like actually like a real thing.
+You can send a function.
+Yeah.
+It's amazing it worked.
+Because in my experience,
+every time when I tried to deploy something,
+maybe use Vercel, always you have some errors
+and this one, it looks like it just worked,
+which is amazing.
+Yeah, totally.
+And it's going to keep getting better too.
+And you're going to be able to do
+more and more complicated things.
+Like even today you can integrate like Supabase or Firebase
+for database and authentication and whatnot.
+But that's some of the next stuff we're going to be
+adding in is actually like when you are in,
+prompting this thing.
+If you say, Hey, I want to have a backend
+or authentication,
+Bolt will just say, okay, great.
+Do you want to use Firebase for that?
+Or Supabase?
+You just click one of them.
+We OAuth with it.
+We can spin up a Firebase or Supabase on your behalf.
+And then just all the way from front to back,
+like even like buying a domain,
+like the dream here is you just come to Bolt and it's,
+Hey, I have an idea for a cooking website.
+And it's great.
+Do you have a name yet?
+No.
+Here's five options.
+Do you like any of them?
+I like number one.
+Great.
+Here's the different domain names we could go by.
+Which one?
+Hey, these look cool.
+Yeah. Number three. Cool.
+Cookingcookingisawesome.com is now your site.
+Here's the, and now we're gonna write the code.
+You know, so that's, that's, it sounds nuts,
+but that's, we're probably gonna,
+we shouldn't have that by a month or two.
+That's awesome.
+That's awesome.
+So it'll be pretty wild, I think,
+when we get to that point.
+So just even, I hate having to set up DNS manual.
+It's just like buying a domain,
+saying I have the DNS, saying I'm hosting.
+So it's, man, imagine if you could just not do that.
+If you have that,
+I'd literally use that to set up a domain.
+Same.
+Especially for like simple stacks,
+like my personal website or whatever,
+and like something that's,
+like a doc site.
+There's so many things that are just like,
+I don't care.
+Like just go and make it,
+go and set up a repo for me.
+And so I think that's like for,
+that's what I'm personally excited about for Bolt is,
+man, I think there's gonna be one people
+who are experienced in building web apps.
+I think they're just gonna be building a heck of a lot more
+of them with real domains and stuff, it's gotta show.
+People that don't have a lot of experience
+in building web apps are gonna be able to build
+a ton of web apps.
+So like in the same way that Photoshop,
+before Photoshop, like making sophisticated images digitally,
+it was like really hard, like good ones.
+It was really, yeah.
+A lot of time.
+Photoshop came out, that changed everything.
+And so I think that we're gonna see,
+I think we're already starting to see that
+just within two weeks that Bolt has been online.
+There's just people that are,
+we've already had production apps
+that have been launched on product time and stuff.
+And yeah.
+That's awesome.
+People are using, which is mind blowing to me, I am.
+Yeah, and that's really cool.
+And because since you guys are Target's
+previously non-technical people,
+then there are a lot of unique features
+that start making sense for you guys to introduce.
+And there's also Common Broker.
+I personally found,
+I do AI coding once,
+but how do you set up backend database?
+So you mentioned that you guys were doing direct,
+like integration with Superbase.
+And is that something already there or it'll be coming up?
+Yeah, so today you can actually,
+you can go and say, add Superbase to this project
+and it'll go and do it.
+And the thing, what you have to do is it'll say,
+okay, now go in the Superbase dashboard,
+set up this table and set up this relation
+between these things.
+So there's some manual steps that you typically have to do.
+And so the Superbase folks,
+they actually sent us this API that we're gonna integrate
+where you just go off your Superbase account.
+We can create a database automatically for you.
+We can go and set up the different rows,
+the authentication, blah, blah, blah, programmatically.
+So Bolt will basically have programmatic access
+to your Superbase account, so to speak, or whatever.
+You can create databases, configure them,
+set up relations, set up authentication,
+set up this, set up that.
+And so when you tell it to do things,
+it's not just, oh, now go to your Superbase dashboard.
+It's already modifying the code,
+but then half the battle
+is also going into superbase.com
+and doing all of these different things.
+And so we want Bolt to be like a one-stop shop,
+not just for like Superbase too, by the way,
+but like Stripe, like accepting money.
+Hey, I want to charge people for an online course I made.
+Great, yeah.
+OAuth or Stripe account, great.
+We've got keys spun up, we've got a plan spun up for it.
+And that's, cause that's, yeah, it's all tedious stuff.
+I don't need to step through 10 screens to do that.
+But these AI models are totally capable of doing that, right?
+It's like, look.
+Yeah.
+There are like just the common components,
+like user auth, payment,
+those things that just happen for every single project.
+And currently, actually with my cursor workflow,
+I try to keep a prompt specific for, let's say, auth.
+So I just use that prompt every time,
+but I still need to go to different platforms set up.
+But yeah, the flow you mentioned makes a ton of sense
+if we have that.
+The other part I found like quite difficult to do
+with others is also the ability
+to understand the project structure.
+Especially when I try to add a new feature
+to existing project.
+That's like really hard.
+I wonder, since you guys build a whole OS,
+does the bold.new have some understanding
+about the file structure already when I do that?
+Or do I need to prompt it specifically to get it right?
+Yeah, so it's pretty good.
+And I think when you get to really large applications,
+the current setup we have doesn't scale crazy well
+cause we're holding a lot of your project
+in the context window.
+And I think when you get to really,
+really big stuff, you have to start getting creative about,
+okay, how is the AI selectively access stuff?
+And we have a lot of work in progress on this.
+But again, the nice thing about what StackBlitz
+and what Bolt is tailored for here is building websites.
+And I think, especially when you're starting something new,
+there's not all of this stuff that typically, again,
+when you're looking at a typical repo,
+you're gonna pull down, crack open, et cetera,
+especially if it's one that's been around for a long time.
+They're huge.
+They're absolutely huge.
+And they just accrue a lot of stuff that's custom
+and not documented.
+And you can avoid a lot of the pain of that
+when you're starting from a really fresh,
+greenfield baseboard.
+And so it tends to be a lot smaller
+and you can keep the context window filled
+with context that's relevant,
+but not so much that it's just gonna overload
+the component thousand token window or whatever.
+But yeah, so I think that's,
+and the integration with Web Container,
+it makes it pretty special
+because that's one of the issues.
+I mean, even on any local environment,
+the reason they're so hard to set up
+is because every operating system is different.
+And even just different versions of things
+will break in ways where you're like,
+10 links deep in Stack Overflow.
+I finally found the thing.
+Why I can't brew install Node.js or whatever.
+It's like, AIs are good, but it's so hard
+because traditional operating systems are so variable.
+And I think that's a huge part of the reason
+why it feels just so slippery and like magic
+compared to other stuff that's out there.
+Yeah, exactly.
+I think I've been building agent
+for past few months as well.
+I think one thing to get agent working
+is like you have the right sandbox environment for them
+to get real-time feedback so that they can improve.
+And so this makes total sense.
+Another question I often got from people is like,
+when they're using Bolt.new,
+can they like explore the project they just created
+on Bolt.new so that they can put it somewhere else?
+Absolutely, yeah.
+And this is an absolute oversight on our part.
+And so I should mention Bolt.new,
+I might've said this already, but if I did,
+Bolt.new didn't exist 90 days ago.
+This is, we have just been,
+I guess we called the company Stacklet for good reason.
+Like we can move pretty quick on building stuff.
+There's a lot of very obvious things that are missing.
+Like right now, like one of the ones
+that is probably the number one feature
+is we don't store the chat history.
+We store all the files and stuff that are maybe like
+to cut corners to get out to launch.
+We were like, who cares about the chat history?
+Like what matters is the files.
+But it turns out people like chat.
+They're like, what happened?
+It's all gone.
+It's here.
+The thing you made, that's the,
+we're landing that I think like next week
+is the current target.
+But hey, sorry, to answer your question.
+Yeah, so downloading or exporting 100%.
+This has actually been a feature in Stacklets
+for seven years.
+So you can just click open in Stacklets
+and then you can either just push this to GitHub
+or you can download a zip of the project
+and then save the files.
+Anyone who's not familiar with Stacklets,
+which most people using Bolt had never heard of Stacklet
+before, this icon,
+hopefully by the time that everyone is seeing this
+or hearing this, that should be probably up here.
+There's absolutely no technical reason
+why the download zip button can't also exist here.
+It's simply an oversight on our part.
+But I think in general,
+we're gonna have a share exporting options sort of thing.
+And then if you wanna download it, push it to Git.
+That's another cool thing.
+We're actually be integrating Git directly into this.
+Like today you can actually,
+let's see, what would be like a Git repo.
+So if I go to github.com slash,
+let's see, go to like Vue.
+This is like a,
+this is the doc site for Vue.js, just like a library.
+But you can actually import repos today into Bolt.
+All you have to do is just type bolt.new
+and then in front of the GitHub URL,
+it'll automatically just clone in the repo.
+Yeah, yeah, super cool.
+Like super, super cool.
+Like a lot of fun.
+It only works for like small to medium sized repos.
+So hopefully this demo works here.
+Oh my God, people have been reporting this error.
+People have been reporting this error
+for the past day and we're like,
+we can't reproduce it.
+We finally found it.
+So that demo didn't work.
+But anyway, so that should work
+and now we get to go fix it.
+But so you can currently clone your repos
+like in a very beta obvious way.
+And then, but what's cool is you're gonna actually
+be able to create repos, commit to them
+just directly from Bolt.
+And so you'll be able to just say,
+okay, cool, push this again.
+It'll make a commit message, push it, whatever.
+Yeah.
+Yeah.
+That's really cool.
+Yeah, the GitHub one, I can imagine,
+I can just go to bolt.new slash my GitHub repo
+and then look at code and create a landing page for me.
+Deploy it.
+So it'll be much easier for me
+to promote my personal project.
+That's cool.
+Totally.
+Totally.
+Awesome.
+One thing I feel like Bolt versus other one
+is that Bolt is taking the steel wheel
+when you try to boost things versus others.
+Like humans do the center, they just co-pilot
+versus you guys are like autopilot.
+But previous time I was wondering,
+is there a way for me to take over if I want?
+Because currently like creating files,
+things like that still not really.
+I guess the best practice would be,
+I need to open in the stack list to do that, right?
+In this case, if I want to take over.
+Yeah, totally.
+Totally.
+I think our intention is,
+so our intention really for this is,
+I think there's something
+magic about chat being the kind of the first interface
+that you're using,
+but what's cool is we intentionally had this set up
+so you can actually do a traditional IDE sort of view
+with this like your file editor terminal
+and then the preview.
+And we're going to be expanding on this a lot where,
+you know, if you look at the open sub and stack with,
+so you're looking at the stack with editor side by side
+with this thing,
+obviously this looks much more like a normal IDE
+and whatever have you.
+But yeah, so this is a kind of more stripped down
+basic version of it.
+You can, in here, you can totally edit, right?
+So if I want to go into this file
+and I imagine this is the background,
+the background image, so if I say this is blue.
+Oh, that's the, yeah, that's the background of the page.
+So I can go and just make changes.
+And the cool thing is the AI is aware of these changes.
+So if I were to like go back to the chat and be like,
+what color is the background?
+It'll just say blue, because it knows.
+So it's aware of anything that I do.
+So I can take over, et cetera.
+I think there's some basic things we're missing.
+Like right now, I don't think you can like right click
+to like create files and folders.
+That's obvious stuff that we're,
+that's coming pretty shortly.
+But the idea is we, we actually want Bolt to be like,
+you kind of, the kind of, one of the selling points
+from that tweet I mentioned earlier was
+basically prompt when you want
+and code when you don't want to.
+And I think that's a pretty powerful thing
+because often, sometimes it's just faster to write code.
+I want to flip through background colors.
+Why am I going to go burn through a million tokens
+and be like, okay, now make the background red.
+Now make it blue.
+So I can just go in here and change it to say
+maybe pink or whatever.
+And so it's just faster.
+If you know how to code,
+amazing, do it.
+And the idea with StackBlitz,
+being able to open in StackBlitz is
+you get even more power with this thing.
+And any changes you make in StackBlitz by the way
+are automatically synced.
+So if I were like,
+if I go ahead and make some changes in here
+and I say, hopefully this, this works while we're live here.
+So if I say the background color is orange.
+So this is actually, this actually caught this and said,
+oh, okay, wait a second.
+This, you edited this over in Bolt.
+What should we do?
+Should I fork this?
+So I'm going to say save anyway.
+And so now when I go back to Bolt and I hit refresh,
+this is like bi-directionally synced.
+So it's actually just gonna go in the latest
+that we just did in StackBlitz.
+So anyway, so yeah,
+you can choose what you want to do today.
+If you need something that's a bit more powerful,
+you can go to StackBlitz.
+If you, this layout works,
+you can stay directly in Bolt.
+We're gonna be making this even more powerful
+because to me, it's,
+I flipping you over into a completely different webpage.
+I think our goal is to merge these things.
+We flip within the product
+whether you want advanced editing
+versus kind of lightweight stuff.
+Yeah. That makes a sense.
+Awesome.
+That's a lot of good stuff coming up.
+And I guess one,
+last question from my side is that,
+it's very interesting you guys have opened up
+this new market of non-developers now building,
+bringing their idea alive.
+A lot of question I personally got is that
+they were asking,
+okay, how deep should I learn now?
+Do you need to care about which framework?
+Do I need to go deep into a specific route
+or I don't need to learn that at all?
+What kind of skills that you feel like
+will be still useful
+for people who are just getting started to learn
+and be able to create production-ready application
+with Bolt?
+Yeah, totally.
+I think if someone's,
+and I think a lot of it is probably the person's ambition
+because I think,
+and coming back to the Photoshop example,
+folks that are passionate about being on the cutting edge
+of design and like digital design and et cetera,
+it's been more relevant than ever to continue going deep
+and understanding the fundamentals of design
+and what makes great design down to the pixel
+and really honing the craft of that.
+I think the same applies for engineering.
+If your ambition is I really want to be a software engineer,
+and I really want to understand how it works
+and better debug it and really crank out stuff
+that's operational on what you can do,
+learning the code, going deep, 100% the right move.
+For the Photoshop thing, I'm the guy
+who knows enough Photoshop to be dangerous,
+not someone who's a good designer.
+But I use Photoshop to make buttons and images and whatever
+because my goal is to make products or make a business
+or make a wedding invitation or something.
+And so I think for folks like that,
+I think the answer is learn enough to be dangerous, right?
+Learn enough to really be effective
+at punching out web applications.
+And to some degree, that's understanding the tools,
+that's understanding the framework,
+but it doesn't have to be at this really crazy deep level.
+It's often like going and Googling error codes
+and just in a high level understanding,
+how does this thing work?
+And the nice thing with LLMs is you can ask them anything.
+It's a personal tutor.
+So in bold, you can say, okay, I don't understand
+this concept in this framework, what does this mean?
+And it'll tell you.
+And if it doesn't, oh, I'm not familiar with that,
+you should like paste in the docs and it'll be like,
+oh, okay, this is what that means.
+So I think it's like, you can get a quick high level
+of what's going on here and be incredibly effective.
+And it's one of these things where the more you invest,
+the more effective you will become.
+And so anyway, it's been short.
+It's I think still relevant to learn stuff,
+but I think you can go 10 times farther now
+than you would have been able to
+prior to a couple of months ago.
+And then I think that's, if that means that you can achieve
+what you're trying to build, great.
+I don't think there's no need necessarily
+for you to go any deeper than that.
+But if you have bigger ambitions
+around what you're trying to build,
+then you can go deeper,
+but it's still gonna be a lot shorter of a ramp,
+I think that would be a few months ago.
+Yeah, that makes a lot of sense.
+It's like for those non-technical domain expert,
+previously, you will need to learn those technical skills,
+then you build something.
+Now you can actually do backwards.
+You create something and then you can learn backwards,
+actually ask AI to learn bit by bit.
+That makes sense.
+Awesome, thanks a lot much for sharing
+all this.
+The journey and the best practice, Eric,
+this is super, super useful.
+In the end, if people want to learn more
+or get updates about Bolt.new,
+where should people go find it?
+Yeah, I think you're just going to Bolt.new itself,
+or that's one of the nice things, by the way,
+about having a product that's got the name,
+the URL in it.
+It's like, where do you go?
+You go to Bolt.new.
+But yeah, we're pretty,
+Twitter's kind of been become our megaphone
+for everything we're working on.
+Go check on our x.com slash stackblitz,
+posting from there.
+And then my handle's
+x.com is 40.
+But yeah, I think those are the main places.
+And from there, we've got a Discord you can go to
+and et cetera.
+But yeah, that's where we're posting
+all the latest stuff.
+And I'll see you in the next one.
+Bye.
+Bye.

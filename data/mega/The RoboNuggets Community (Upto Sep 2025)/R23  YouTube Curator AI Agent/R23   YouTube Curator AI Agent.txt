@@ -1,0 +1,265 @@
+# language=en
+# probability=0.9980
+
+i just built an infinite content ideas machine in n8m and i'm sharing it to everyone because this
+ai system curates the best youtube videos that you can copy daily and you can build it too without a
+single line of code because what this ai agent does is you give it any keyword in your niche
+it scours the whole of youtube for videos uploaded in the past week then from those hundreds of
+videos you can see there's 510 it filters out the bad ones copies the good ones into a google sheet
+for your weekly inspiration then takes the best videos from that already curated list and it sends
+it to me over its slack along with what the video is about why that video is performing and most
+importantly how i can make it my own and that's all automated every day if you want to and in this
+video i'll teach you the simplest way to do this without writing any single line of code and i'm
+confident that anyone fromBoardshortsome.com advanced certification instantly vulnerables
+any background can create this if you just invest time to learn about AI in the next few minutes.
+So watch till the end. By the way, if you're new here, my name is Jay, and it is my sole mission
+to make AI easy to understand for anyone who wants to learn it, especially if you want to
+make a living from this wave. In fact, to make this as easy as possible, what I've done is to
+collate all of the resources and prompts you need in this lesson in this page, which you can access
+in the link by the video description, with an important callout for this blueprint file,
+because if you download that and import it in the no-code tool that we will be using,
+then it will create for you that same automation, which will save you tons of time in just setting
+it up. Okay, let's dip into this. So there's basically three parts to this automation.
+The first part is basically this top row where we'll be getting details of the videos that we
+will be scouring YouTube for.
+The second row here basically appends all of those good videos into your Google Sheet list,
+and then filters that further for the outliers, only the top videos in that cohort.
+And finally, part three is getting our AI agent to recommend a video idea to us based on that top
+video and send it to Slack or any messaging app that you use frequently. And the very first thing
+that you want to do is to get the top videos that you want to send to your Google Sheet list.
+So you can get the top videos that you want to send to your Google Sheet list, and then you can
+go to n8n.io, which if in case you're not aware what that is, it's basically a no-code automation
+tool, which is similar to Zapier or Make.com, if you're familiar with those tools. But quite
+recently, as in just a few weeks ago, it has actually surpassed the search demand already for
+both Zapier and Make combined, because of how easy it is to set up and just the amount of AI
+integrations that you can do with n8n. So go to n8n.io, click Get Started. And once you get to the
+homepage, just
+click on Create Workflow here at the top right. And if you look at our n in mine here, basically,
+we'll be setting up five modules very quickly. And the very first one is a trigger, which is
+basically the command on how the automation will start. So for our use case, we'll just select
+this Schedule Trigger node. And then if you see this, there's a pretty simple config here. What
+I like to do is set it to run on a weekly basis. And then we can just leave this as is, depending
+on what you need. And then just click on Test Step to make sure that works. And you can see,
+it returned to you the time right now, which is what it's using to check if the trigger should
+be run. And the next module is, of course, YouTube, because that's where we will be getting
+our information. And what you would want to select is this Get Many Videos action, because
+that will basically allow you to search for a keyword and then get all of the videos in YouTube's
+database that satisfies your conditions. So if you just double click that, the very first thing
+that you need to do is to connect n8n to your YouTube.
+And you can see I already have that here. And I'll actually go through it because some people
+may find this complex, but it's quite easy to set up. You just need to click on a few things. And
+if you just start with creating a new credential, you will see that it's looking for a client ID
+and client secret. And to get that, if I just go to our community page here, I've already linked
+out this URL, which you can just click. And this documentation by n8n actually goes through how
+to create a Google Cloud account. First, you click on that. And once you're logged in, just make sure
+to click on Console. And this is basically the space where you can set up a lot of the connections.
+And essentially, there's just a few simple steps that you need to do. The first one is for you to
+create a project within that space. So just click on this area and then click on New Project. So
+let's create a new one here and then just go ahead and click Create and just make sure that you are
+switched to that project by clicking here and then navigating to your project by clicking
+there so that you just ensure that the credentials you're setting up are in the right project.
+So that's good. The next thing to do is to go to Navigation, APIs and Services and click on
+Library. And here, Google has a lot of APIs. Obviously, we'll be getting the one for YouTube
+and select YouTube Data API V3, which is basically the API that allows you to crawl YouTube's database.
+So click on Enable. And now you have YouTube enabled for your project. Now, the last few
+things to do is
+to go to APIs and Services once again, and now click on OAuth Consent Screen. And this is just
+something you need to do once so that you can configure this project to enable OAuth. So click
+Get Started. For the app name, provide N8n there. And then just select the most relevant user support
+email, most likely yours. And then under Audience, click on External. Click on Next. And then again,
+for email address, just provide your contact information there and click on Finish. And then
+once you're here, you just need to add
+N8n under Branding and look for Authorized Domains and click on Add Domain. And in N8n's
+documentation, it asks us to add n8n.cloud. So I'll just copy that n8n.cloud. Click on Add Domain
+and click on Save. So the last thing you want to set up is to set up your credentials. Just click
+on Create Credentials here. Select OAuth Client ID. And then for the application type, select
+Web Application. And then just give it a name. And under
+Authorized Redirect URL, you would want to add a value here, which you can get from N8n. And in
+this YouTube setup screen, you can just click on this to copy it and paste it here and click on
+Create. And now it has provided you with this Client ID and Client Secret, which you should
+keep to yourself. And then you can just copy that over to N8n within these relevant fields. And
+before you click Sign in with Google, just go back to your Google Cloud console and under the OAuth
+Consent screen,
+just click on Audience and make sure to have this app published. So click on that and confirm. And
+if you go back to n8n now, you can use this Sign in with Google feature. And in the pop-up, since
+it's your app, just click on Advance if this shows to you and go to n8n.cloud. Provide the credentials
+and click on Continue. And there you go. It has provided you with the confirmation that it is
+successful. So click away on that. And now you have your credential that has been successfully set up.
+And you can just click on OK. And now you can see that it has finally been set up. So this is
+a very good way to test this out. Just a few tweaks to the attributes here. Later by the end,
+we'll toggle this on to return all of the results of the search. But for now to save a bit on
+memory, let's just set it to something like 10 entries. So that we'll only get a result of 10 for
+every search result we do. And then for the filter, you just want to provide a published after filter.
+And if you go back to our community page,
+under the YouTube filter date,
+basically does is it gets for you a date that is seven days ago which today is february 17 you can
+see it's returning to me february 10 so we'll be getting all the videos published after that date
+and then another filter would be this query which is basically your search keyword so for now i'll
+put in n8n but if you have a different niche go ahead and type in like your specific niche here
+and it will return you the videos that are relevant to you and then under options you just
+have an option here for the sorting order which is good so that we can sort by relevance and under
+save search you can set it to moderate so that you can filter out some undesirable results all right
+so if you click on test step you can now see an output here on the right which we'll go through
+in a bit but just to step back and quickly explain how n8n works because this is quite
+fundamental because every node in n8n is pretty much structured this way where you have the input
+meaning a node nodes are grounded to each other and then you have a left Isso and right S préf.
+all the attributes that get passed onto this node here on the left side you have the configuration
+which is the one you just set up for youtube here at the center in the green area and then you have
+the output out here on the right edge of the screen so this is pretty standard with n8n and
+it's quite confusing in the beginning but honestly it's much simpler when viewed in this framework
+so if i go back to our example for this youtube node you can see the input here is coming from
+that scheduled trigger node that we first set up and then you have the configuration for youtube
+that when you click on test step provided you with this output that provided 10 items because
+we filtered for 10 and then if you scroll to the right you can see that there is some video
+information here like what the youtube title is a snippet of what the description is and a few
+other
+, important information but what is missing if you can see is there are no metrics around views
+comments how many likes and all that good stuff so that is what we will be getting in this next node
+which is basically going to be an http request so click on that and as you build the automation
+you can see the inputs here neatly being passed forward by n8n which is great and for this config
+keep the method to get for the url
+if you go back to the community page you can just copy this url for that http request and paste it
+here and then just toggle send query parameters so under the queries here we'll be sending three
+parameters so just make sure there's three there and then we'll name them as key which is going to
+be your api key or password for youtube one that's named part which is the sections that we'll be
+getting from youtube for the video details and one called id which is the specific video id that's
+unique to every video and if you go back to the community page you can see that we have a lot of
+options and this would be done once we get those three information so the very first one is to get
+this key so this api key if you just go back to your google cloud console and then make sure
+you're in the project that you are operating in and under apis and services click on credentials
+again and now you'll create a credential here but select api key and with that click of a button it
+now has provided you your api key which again you should keep to yourself but just copy that to
+clipboard and paste it into your api key and that's it for this video today i hope you enjoyed this video and i'll see you in the next one bye bye bye
+here and then if i scroll down under part you just want to type in snippet and statistics
+which are some defined values from youtube's api and under id what you want to put here is under
+schema in this input window expand this youtube section and look for the video id that looks
+something like this string so drag that across into value and you're done you can now test this
+step click on that and you can see it provided you with the 10 videos that you got from before once
+again but this time if you scroll down data that you got all the way to the bottom you now have
+some statistics like how many views this video got so far how many likes how many comments etc
+so that's done and now you can click away and that's good but what's actually missing are some
+of the metrics that are quite important to assess a video's performance which if we just go through
+our end in mind sheet here that we're about to fill up we have here these three values
+the like rate which is basically the amount of likes divided
+by the views as a percentage you have the comment rate which is the comments divided by the views
+as a percentage again and the views per hour because obviously these are published in
+different days and so by dividing the views based on how long they've been live so far
+then you'll be able to compare them in a much more fair way so how do you get this information
+and the way you do that is to just add a fourth node here and look for code and then set this mode
+for each item and under this javascript section if you go back to our community page
+you can just type this out or copy it and paste that in there and what this basically does
+in a nutshell is it contains a javascript that calculates for you the like rate the comment rate
+and the views per hour and then returns them into a table so if i click on test step now
+it once again provided me with those 10 videos but provided a pretty good
+data table with the title of the video the url of that video when it's published the views likes
+comments as well as these specific metrics which are important to assess which ones are good and
+that's done so just click away so now the last thing to set up is an if node where you will
+basically set three filters which you can just amend depending on what you feel is relevant
+for your niche but just drag in from this code node the like rate the comment rate
+and the views and then set this filter to is greater than for the three of them and then
+just provide this with some numbers based on what you observe depending on how many
+videos you want filtered or not so for me i've set it as these values and then click on convert
+ties when required and then click on test step so now you can see these values where
+there are four items out of the ten which satisfied our filter and six which did not and
+in n8n
+it has provided that view as well so now we will click on this plus icon under true
+so that we can extend it for our next section which is all about adding it to our google sheets
+data so just click on that and then click on append row and sheet and here to set it up
+you just need to set up your credential and this one's quite simple just click on create
+new credential and sign in with google and that will allow you to integrate directly with google
+sheets
+for you to be able to select the document from this list you first need to create it
+so if you just head back to our community page and then click on this link it will take you
+to this google sheet template which you can just copy by clicking on file and click on make a copy
+and once you have that copied onto your google drive you'll be able to select that from your
+list in my case it would be this one and then under sheet just select sheet one and then for
+each column you just need to map them to the relevant fields which should be quite easy because
+you have them cleanly laid out here in your latest node anyway so just drag them across
+published ad goes to here views goes to here likes goes there comments like right comment
+and there you go so now there are a few remaining pieces here
+which is this id column and that's just the video id that you can find if you remember
+under http request and then this id just drag that across and then if you scroll down to the
+bottom you have this video description which you can again find under that http request drag that
+across and then this added date is basically the date that this automation has added this
+row into your google sheet so what you would want to put there is an expression that will
+return today's date and if you go back to our community page there is a piece of javascript
+there that you can just copy and put it here and you can see it is returning today's date as an
+example there so now if i click on test step what this has now done is provided you four items
+which are the ones that we filtered as good videos and now if i go back to my sheet
+n8n has now filled out those videos for me so now i have four really great performing videos
+in the past week filtered amongst the dozens upon dozens of videos that you can find on youtube so
+now that alone is already valuable because now you can just look at these videos and assess
+if they are videos that you'd like to take inspiration from but if you go to our final
+automation here you can see we have a section where we take it a step further and you have
+your ai agent get the best performing videos from that good video cohort and actually provide you
+with some insights around how you can make it your own as well as potential enhancements
+to the video in question so to do that there's just a few more nodes to set up
+but let's just quickly clean this up and then set up our next node which is
+another google sheet one specifically this get row function and this is quite simple just choose
+that same document that you are working with for me it's this google sheet and then that same sheet
+again and then under filter just add a filter for your column called added date and then for
+the value you want this to return today's date which again you can just get from this string and
+put it there and make sure to set it as an expression and you can see it's returning today's
+date as an example
+so test that step and you can see it returns 16 items which should not be the case because what
+i forgot to set is under settings have it execute only once because we do need to read that google
+sheet only once to return the four rows that's contained in that sheet if you just click on test
+step again so now you have the latest values here on n8n you can now add another filter
+so another if node and then this time we'll only filter for only the
+top videos and this is once again is an optional step if you don't want to get dozens of slack
+messages in my case what i like to do is to set the like rate into an even greater amount so that
+i only get the one that it's really performing the best something like 5.5 convert types when
+required click on test step and then you'll see that only one of the four satisfy that stricter
+filter while the other three
+that like rate that i set so now what do we do with this remaining one item so if you just
+extend that and look for a basic llm chain this is now where we will call for our ai agent
+to summarize for us the top performing video and how we can potentially be inspired from that
+so now to set this up just change this source for prompt to define below and under this text
+just switch it to expression and then if you go back to our community you can just copy
+this source for prompt here and paste it there and basically that just feeds your llm chain with
+the youtube video's title the description what's the url what's the like rate and what was the date
+for today which is all obtained from this if node and then we also want to give it some guidance
+obviously we want to do with that information so if you just add a prompt here and under system you
+can just copy what i have here or edit it to what you need and then before pasting just change that
+and paste it there and then if you click this and open this up you can see it's basically a prompt
+that is guiding it on what to do with that information and post it on slack or the
+messaging app of your choice in this format which we'll illustrate in a bit and before we do a test
+step just click away into your automation here and what you need to do to be able to run this
+is to add a model which n8n is giving you a lot of options here for now let's just use open ai
+since that's the one that's most popular and then connect your cadet
+shell here which if you haven't done that before just click on create a new credential
+and all you need is this api key which if you don't have that yet just go to this url and sign
+up within open ai if you haven't yet and just click on create new secret key and that should
+provide you with the key that you can just paste into here and then from the model just select
+whichever is most relevant 40 mini is pretty cost effective so let's leave it at that so now you
+have a chat model that supports that and if i double click on this basic llm chain again and
+click on test step what it's now doing is capturing all these inputs and your prompt here
+and using this guidance it has now provided an output if i click on this off an analysis of
+the top performing video which is now ready to be sent to slack so now that is the final module
+that we can set up if i just hit on slack and then look for send a message connect your credential
+under slack which is just a single sign-on by clicking on the connect my account and then under
+send message just select channel and under channel select the one that you would like the
+message to be sent to and under message text you just need to drag this there and click on test
+step so now it's successful and if i go back to slack you can see that it provided me with
+the top performing video for the week and a message summarizing what it's about
+why this video works from its analysis some potential enhancements that one can do
+how i can make it my own giving me that constant stream of inspiration for future videos
+and there you go this is now done so now all that's left to do if you click on save and then
+click on this bin icon to delete the current execution data to go back to this youtube module
+so just double click that and now you would want to return all so now if we run this workflow you
+can see it's now searching all of youtube for the keywords we were looking for it returned to us
+492 items of which
+of those are good videos depending on the engagement metrics that they have and among
+those 36 items we found three that are actually top performing and for those three items our chat
+model is now summarizing them so that it can send it to slack and provide us with good summaries
+that we can take inspiration from every week so you can see i have a new one here which is
+not even in english because our ai agent is multilingual it was able to translate
+that to us to english which you wouldn't have been able to find out yourself but now i know
+that apparently there's an n8n and whatsapp automation that people are finding valuable
+based on the outlier like rate that it's experiencing right now and don't forget to
+just turn on this workflow by clicking on activate and now every week based on the schedule you set
+this workflow will run for you in the background and there you go if you enjoyed that lesson
+give a shout out in the community and post your progress under the positive focus discussion
+category so that more people can be inspired with taking these classes
+and let me know in the pinned post if you're having any trouble or what other automations
+you would like us to cover see you guys next time thank you

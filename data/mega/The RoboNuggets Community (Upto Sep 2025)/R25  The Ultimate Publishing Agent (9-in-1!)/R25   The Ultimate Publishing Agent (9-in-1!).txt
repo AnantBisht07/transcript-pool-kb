@@ -1,0 +1,406 @@
+# language=en
+# probability=0.9980
+
+i just built this n8n auto publishing system that takes any video and publish it to all nine of the
+social media platforms every day or even every hour and sharing it to those who need it because
+in the previous lesson we just showed how to create these pov videos that are getting tens
+of millions of views automatically through ai and no code so now we will take those videos that we
+created and publish it to every social channel imaginable to increase your reach i'll also teach
+how to use this great ai tool that is the only one in the market that i know that integrates to
+these nine social media channels so easily and no you don't have to pay 149 a month or 299 like in
+other platforms because blotato the tool we'll use has a generous free trial that you can try out to
+see if it's for you and if you stick to the end i'll also share how you can get an exclusive code
+that will let you save on costs so what you can do is set up this workflow once and let it do the
+rest of the work for you
+when it comes to publishing posts as you watch your followers grow because how it works is that
+you just provided your videos through this google sheet template it grabs those videos from that
+google sheet sets up your configuration in blotato so that it can post to all of your
+social media channels simultaneously and you can see with that one run of our automation we were
+able to post on tiktok on youtube in instagram in facebook on twitter and even on linkedin treads
+and it even allows you to
+post images on pinterest and blue sky and what's great is since we're using no code tools anyone
+can do it even if you're a complete beginner all you literally need to know is just how to drag and
+drop things and you're set and learning about ai automation is also one of the best uses of your
+time given the demand for it which you can clearly see if you just type it in google trends so invest
+the next few minutes or so learning about automation today and stick around until the
+end because this might just be one of the most crucial skills that you will need to get started
+with the automation tool that you will ever learn by the way if you're new here my name is jay and
+it is my one mission to make ai and automation easy to learn for anyone who wants to especially
+if you want to make a living from this wave in fact to make this as easy as possible i have
+collated all of the resources and prompts you need for this lesson in this page in our community with
+a specific call out for this blueprint file which you can download and import to the tool that we are
+using and it will create that automation for you with the help of this tool and it will be able to
+create that automation for you with the help of this tool and it will create that automation for you with
+without having to lift a finger okay let's dig into this so the framework of what we'll set up
+is actually very simple and already illustrated by the workflow that we'll be doing you'll
+basically have the input section which captures the videos that you're planning to publish
+you have the config section which sets up lotato's access to your social accounts and finally the
+output which is your end in mind which is to have your videos or posts be published to the channels
+of your choice
+and the tool that we'll be setting up for this workflow is called n8n which if you just go to our
+community and click here that will take you to n8n's page that will allow you to get a free trial
+and if in case you're not familiar yet with n8n it's basically a no code automation tool
+similar to zapier or make.com if you've heard of those tools before but you can see if you
+just type it in google trends it has experienced quite a surge in popularity and demand recently
+just because of how easy it is to set up workflows with this tool so it's probably
+a good time to learn it and to invest some of your time to mastering this new no code tool
+so once you've signed up to n8n just click on create workflow to start here at the top right
+and if you double click this top left side you can just name it with whatever that you want and
+for the first step you need to set up a trigger and basically a trigger in n8n is what triggers
+the whole workflow and for us we can just set it as this schedule trigger option and if you click
+that there's some scheduling options here which is self-descriptive but we'll leave that for now
+which basically says for it to be triggered once a day at midnight so click away and then if you
+click on plus you can set up your next node which would be your google sheet node and within google
+sheet the action that you want to get is this get rows in sheet action and here you can see
+basically n8n's node configuration page which if you're new to n8n is probably worth stepping back
+just to give you an overview of how it works and it's pretty simple because it actually follows
+a pretty similar design of working which is the same one that we use in our framework so for every
+node it will always have an input which are basically values or attributes or even files
+sometimes that it gets from a previous node you have the configuration of that node itself
+and this one varies a bit for each module and you have the output which is a window that shows
+using that input and with this configuration of the node this is the output that it is now
+passing on to the next node and if you go back to our
+google sheets node it pretty much has the same design of working and for each node if it's an
+external application there's just a step to connect your credentials to it thankfully with
+google sheets it's quite easy because if you just click on create new credential any and actually
+has a sign in with google button here which if you just follow through then that should connect
+to your google sheets quite easily and for the rest of these attributes you of course would
+need a google sheet to connect it to so you can devise your own template for this one but if
+you're part of the community and you just click this it will take you to a template
+which is the same as the previous lessons so if you want to understand all those columns you can
+just go and watch that video here on my channel but for our use case this is just a good template
+to use to learn this automation because what's important here would be the videos that you want
+to publish which is cleanly listed in this column so once you copy that into your google drive or
+create a template for yourself you can just search for that document here for my case it would be this
+one and just choose the tab within that google sheet in my case it would be sheet 1 and then you
+can add a filter which is looking for this column in particular called publishing and set that to for
+publishing and what that will basically do if we go back to our google sheet is it will take
+the first row in our sheet that has this column called publishing set as this value for publishing
+and that's just useful because then if you change these manually to skip then you'll be able to
+skip that video and not post it to your channel and then the final step that you just want to
+add here is under options add in return only first matching row and toggle the option to skip
+that on and then just click on test step and you can see here in the output that it got this first
+id which is the cleopatra video and more importantly this final output column which shows
+the mp4 file that we'll be publishing to our social media channels and just to point out where
+that is that is basically this row right here from our google sheet template so with that done just
+click away so that is the input section now done so next we'll set up the config areas and the tool
+that we'll use is a new one called blue potato and that's just a little bit of a
+video to show what it looks like and what it's going to look like in a while and we're going to
+see how it does the same thing on the other side so the blue potato is fairly new so not a lot of
+people know about it yet but blotato is really useful because number one it has the most social
+channels you can connect to that i've ever seen it has nine and later you'll see how easy it is
+to connect to those channels as well and the person behind blotato is actually sabrina ramanov
+in this social media field already.
+And Sabrina has also provided a discount code,
+which you can use after your free trial.
+So stick to the end if you want to know how to get that.
+So yeah, Blotato is fairly new.
+So there's not a lot of tutorials yet on how to use it.
+But in the next few minutes,
+we will make it as easy as possible to set it up.
+Now, the next step is for us to set up
+our Blotato configuration, which will be just two nodes.
+And the first one will be an edit fields node.
+So you can just search for that.
+And what we can just do is rename this to set Blotato IDs,
+just to be clear on what it does,
+and change the mode to JSON.
+We basically have a window here
+to put in a JSON configuration.
+And if you look at our final end in my automation here,
+it's this node right here, which if I open,
+the JSON within that is actually showing
+those nine social media channels
+and these string of numbers,
+which correspond to my account IDs.
+So what this will basically tell
+Blotato is that it's going to be
+Blotato to do is if you want to post to Instagram,
+it will post to this specific account,
+which corresponds to my channel.
+If we want to post to TikTok,
+it will post it using this TikTok account ID,
+which corresponds again to my specific TikTok channel.
+So if you go back to our community and scroll down,
+you can actually find this template already,
+which you can just copy and put into that field.
+And it will already have that template,
+which you can just paste into this section.
+So if you click on test step, what that basically
+outputs is it provides any end with specific numerical values
+for each of your channels,
+which would correspond to your account IDs.
+Now, obviously, the big question is,
+how do you get these numbers in the first place?
+And for us to do that,
+we'll just need to head to Blotato.com
+with a link to sign up just in the video description as well.
+And once you've logged in,
+what you want to do is go to your settings over here.
+And if you scroll down,
+you can see that there's an option here
+to log into your individual social accounts quite easily.
+And this is a very easy way to do that.
+This is what's great about Blotato,
+because it's actually so easy to log into each of your social media channels.
+If I click log in with Instagram, for example,
+it just redirects you to a single sign on page.
+Once you've logged in,
+you'll be able to set up your account that easily,
+which is much easier because in other tools,
+you actually have to get through a lot of hoops
+just to connect your account to their platform,
+like getting a client ID or client secret,
+which is not that simple, especially for beginners.
+So at least with Blotato, I tried with all of them,
+and it was a breeze.
+And once you connect it to your channels,
+and again, you don't have to do all nine.
+You can do only the ones that are relevant to you if you need it to.
+And this automation will still work.
+You now have this option to copy your account ID,
+which if we go back to our set Blotato ID node,
+that's basically what you need to port over.
+So for Instagram, just copy this in and place that there.
+For YouTube, just copy that in, place that there.
+And then we'll just be doing this for each one of your social platforms.
+So once you copy those in,
+then Blotato now knows which account to post.
+But just two specific call-outs here.
+You might notice that Facebook has a specific Facebook page ID attribute here.
+And that's important because apart from linking to your account,
+it's also linked to your Facebook page.
+And in Blotato, what's great is that Facebook page,
+which mine is called Test Brand, is already included here.
+So I just copy that page ID and I place it here.
+And now my Facebook is all set up.
+Now for Pinterest, it's the same thing.
+You have an account ID here,
+you need a board ID,
+which currently the platform doesn't show that from this window.
+So I'll come back to this once we get to Pinterest,
+if in case it's something that you want to set up.
+But for now, you now have your account IDs all set up there.
+And if you click on Test Step,
+N8n has now captured those values as dynamic attributes,
+which you can pass on to the succeeding nodes.
+Now the last step in our config for Blotato's access is done via this HTTP request node.
+And we can name that to Ready Video in Blotato.
+And make sure to rename this,
+because it will just make your life easier,
+not just by remembering what the node is about,
+but also for passing dynamic values since N8n works from this title
+to understand where to get its inputs from.
+But for here, just set this method to Post,
+because we'll be posting a request to Blotato.
+And under this URL, we'll just paste their Blotato's URL,
+which if you go back to the community,
+I've pasted the link there, which you can just copy and paste here.
+And what you would want to do is toggle this Send Headers as On.
+And under the name, just type in Blotato API.
+And it's important to make sure it's typed in exactly,
+with the hyphens and with the capitalizations properly formatted.
+And you can just copy it from the community just to make sure it's correct.
+For the value there, we'll get back to that in a bit.
+But the last thing to set up here is you want to toggle Send Body as On,
+and we want to keep the body content type as JSON.
+And for this one, set it as URL.
+And for the value, what you would want to pass on to this node
+is this final output coming from our Google Sheets.
+So…
+drag that across, you can see that it's coming from our Google Sheets, specifically that URL
+which contains our mp4 file. So this is now all set up. But before we hit test step, we of course
+need to provide the API key here for Bluetato to accept our request. And if you go back to Bluetato
+settings, then you'll be able to scroll down here and under API access, just copy your API key and
+paste it here. So an API key is like your password, so don't share this around with everyone. For me,
+for example, I'll be resetting this after this tutorial. But with that done, you can now click
+test step. And what that basically did is upload your video file that you want to post into Bluetato's
+servers, which is why it provided you with an output of a URL. And what's important to check
+is to see if it properly got uploaded. And you can check that just by copying this URL and opening
+an incognito window.
+By typing in Ctrl Shift N or under here at the top right. And if you paste the URL here, you should
+be able to watch your video that you want to post. And that's just a good sense check, because
+if it opens in an incognito window, then that means that this file is free to be used by our
+succeeding nodes, which is important because if it's restricted, or if the file is missing,
+then there's nothing to pass through to the next nodes. So that is the config section now done.
+So now the exciting part of setting up these social media channels and the actual publishing to
+each of them. Now this may look intimidating because there's nine of these. But the good
+news is once you set up one node here, you can pretty much just copy paste it to create the
+other social media channels. And again, if you don't need blue sky or Pinterest, for example,
+you don't need to set them up. And you'll still be able to run this workflow smoothly.
+And to start with, let's set up Instagram, what you can just do is select this node that you've
+created, and just copy it, Ctrl C and hit Ctrl V, and then drag this plus icon over to that node.
+And that's useful because a lot of the specs within this HTTP request node will be keeping.
+So if you double click that, just rename that to Instagram so that you know exactly
+what's inside here. And the good news is everything here remains the same. The only
+change that you need to make under the body section under specify body, change it to using
+JSON. And you can see it's going to wait for a JSON configuration here. And if you go back to
+our community, there's a nice clean JSON file that you can just copy or type in, if you want to
+and put that within this field. But before doing so, just make sure to toggle to expression so
+that the formatting remains and copy that in. So now if you just expand that, you can see it's a
+pretty simple request where we're asking Blue Taro to target our Instagram social account to
+pose there and the content that we want the platform to be able to use. So we're going to
+look a little bit deeper at what we actually want the platform to post. So on the left hand side,
+we have what we call the caption, which means what you want to place in the influencer's
+feed. And this is the caption for that feed. And what you're asking our advertiser to post
+is this text, which is the caption in this platform, which is Instagram. And this media
+URL, which is our video in this case, and in which account is basically provided in this account ID.
+And you can see those are green text, because they're dynamic values. So if you look at the
+result, this is actually what any N will be passing on to Potato. So this text here is
+coming from our Google Sheets under the caption column, which in any N is available. But in this
+n8n is available here and in google sheets is available in this column just to recap and under
+media url you can see this is the familiar url that we got from the previous node when we uploaded
+our video to blotato and then this account id is our instagram account id that we set up in the
+preceding node as well so now you have a nice clean post request to send to blotato to post
+that to your account and this is also why the names are important because you can see this
+expression in particular points to the set blotato ids node so if for example you didn't rename that
+you can see that the link is broken but that's okay you can either rename that node or just
+delete this and go ahead and drag the relevant id in which case instagram within that double quotes
+and you'll be able to set it up again so that is perfect so now this is all set up so if you just
+click on the link and then you can see that the link is broken and you can see that the link is
+you can see that there is an error here which if you unpack it it says a status code of 400
+which basically means that it has to do with our inputs so upon checking it i realized that this
+url needs to be changed from media to posts and if you need that exactly i just put that in our
+community here so just copy that in and just paste that url there and now if i click on test step
+a successful result will give you this post submission id
+and if i click on test step it will give you this post submission id and if i click on test step
+and if we go back to blotato under published posts you can see that this post was created just a
+minute ago and you can see in my test instagram it was posted successfully which is great now
+before we proceed further if in case you're getting this post submission id but you find
+that your video is not publishing a good way to troubleshoot is just head to this remix tab within
+the blotato platform and try posting your video here manually through this add post function
+it will actually give you the error within your video and it will give you the error that you
+can't post a video because with all these social media channels remember that they have some specs
+of let's say video resolutions that they accept in tiktok for example you can't really post a video
+that is small in size like less than 300 pixels in height or width so when i was first trying this
+out i was able to validate that through this remix area and it told me that the video format
+is unsupported by tiktok but if in case you're still having trouble i've also included in the
+community the link to their api document and i've also included the link to their video format
+so that you can get support with your questions on this specific platform because remember blotato
+is fairly new and the pro of that is you get in on it early before everyone else but obviously
+because they're still building out the platform and their api feature is relatively new the error
+codes that get passed on to you back as the user to troubleshoot may not yet still be fully set up
+so just keep that in mind but anyway that is a success that we now have set up instagram
+and i'm going to give you a video out of five more that every Państwo Mirenej Проjeker daily
+profits can destruction and i need you here in brazil to seem you know from the Caribbean
+where the pandemic has given us global news and i can assume that you did BG content copyright
+extensions of mine trying to πο,screen a video in rarely squeeze this debt as i turned my iPhone way up in history to get money for
+their video playback that i talked about the other thing
+for those of you who wouldn't expect it probably never see but I do as a video that there are over...
+so if someone has a video you don't get in contact with a video feed in also would use this technology
+and under the content, we provided this specific video on which YouTube channel is basically this
+account ID that we've already set up in the past. The only extra things that you can see here are
+stuff like privacy status. Currently, I've set it as unlisted, but if you change that to public,
+then it will automatically make your video public for every publishing, and you can check the final
+JSON that will be posted to Blotato here at the right. So now if we click on test step, you can
+see that I got a post submission ID once again. If we return to Blotato's published posts, there's
+now a new YouTube line there, which if you click on that, you can see it published in my test account
+here. So now YouTube is already done. By the way, a reminder to make sure you always click on save
+just so that your workflow is saved as you create it. Now to set up TikTok, let's just copy that
+latest note that we created and paste it there, connect it once again, and if you double click on
+that, you can just change this to TikTok rename, and again, everything
+here remains the same, except for this JSON area, which if you go back to our community under TikTok,
+you can just copy that in and paste it here, and if you expand that, again, it's the same format,
+but now you have these specific attributes to TikTok, which you can just explore on your own.
+The call-up that I wanted to mention is you have this field, is AI generated, which is set as true,
+but if in case the video that you're going to post is actually not AI generated, you can just
+change that to false, and that would work as expected. But for our case, since these are
+for the POV faceless videos, we can have that set as true. So if you click away, click on test step,
+again, you get a post submission ID, you go back to your published post in Bluedato, and you can
+see that TikTok was posted right here, which was properly posted in our TikTok channel. So there,
+you can see where we're going with this. It's pretty much the same pattern for the rest of
+the platforms, so I'll just illustrate them one by one, but feel free to skip ahead if in case
+the remaining platforms are not as relevant to you. But just to finish,
+we can change up our Facebook one. You can just copy that, and link that to that node.
+And if I double click, and now change that to Facebook, and under the community, you
+have this easy to copy paste config for Facebook, and just paste it here. Do a quick inspection,
+and you can see it's getting your page ID, getting the caption and the media URL, so that's
+looking good. So if I click on test step, it's now provided my post submission ID again.
+You can confirm it posted to this Facebook test page that I've set up.
+i click that you can confirm that it has been published now the next one is threads so just
+copy that in link it to the previous node double click that and rename it accordingly everything
+remains the same copy the config over at our community paste that here do a quick double check
+that it is resulting correctly click again on test step get the post submission id refresh your
+published posts that one took some time but it's now posted here which is now posted over at treads
+the next one is now twitter so just copy that over and link it properly to the originating node
+and just rename that accordingly copy the json over at our community paste it here
+do a quick check and click on test step that succeeded and you can see it posted at our
+twitter profile here now there's just last three social channels remaining
+so if you just copy that link that again to the original node this one would be for linkedin so
+rename that accordingly just copy the configuration in our community and paste that here do a quick
+check you can see this one is now posting to linkedin click on test step you can see in
+our publish post that's been posted and if i click that you can see it it's now posted to
+our linkedin profile here as well second to the last one would be blue sky so just copy that in
+that's connected and rename that to blue sky again copy this in from our community
+paste that over and if you look at this what's unique about blue sky
+is that it actually doesn't accept video files at the moment it only accepts images and text
+so if i click on test step here even if it gives me a publish id which it just did it's actually
+not going to post that because of this specific platform's rules at the moment so this is where
+those api docs is useful which i also link in our community so to illustrate this i'll actually just
+use an image for now which in our google sheets template i just added here for illustration and
+if i open that image it basically has the robo nuggets icon in there so now when i rerun that
+workflow you can see i was able to upload that image in blue data which is given in this url
+and if i look at the blue sky expression the media url it's pointing to
+is now that specific image and it gave me a post submission ID here and you can see that content
+posted now in blue sky so now for the last one would be Pinterest so just copy that in and
+connect that there and if I double click this and rename it as Pinterest you can just copy the JSON
+from our community for Pinterest and paste that there and if you open this you can see it's pretty
+simple except for the board ID which we would need to get and unfortunately in Pinterest they
+don't provide you the board ID that easily because it's a back-end ID that they don't publish for
+users generally but there is a workaround so if you go to your board do a right click and click
+on inspect just head to network and if you reload the Pinterest tab just type in under filter boards
+resource
+and for the
+one that's
+that appears just go ahead and click that just expand this a bit and for that whole response
+just go ahead and click ctrl a to copy that whole thing and then ctrl c to copy it and with that
+copied what you want to do is to go to gemini.google.com paste that in and if you scroll back
+to the top give it a prompt like this one which again you can find just in our community if you
+just want to copy that in and now if i submit this google gemini will give you the board id
+and by the way the reason why we do this in gemini and not chat gpt is because their context window
+is actually much longer at least for the free version so that is generally more available for
+users so now with that board id just go ahead and copy that in and what you want to do is to include
+it in your set lotato id node so if you just double click that just drop that into this pinterest
+board id section make sure there are no trailing spaces and now you just need to rerun this
+automation for you to test it out and then you can go ahead and copy that in and now you just
+need to rerun that and then you can go ahead and paste that in and now you just need to rerun that
+out and if in case you don't want to publish again to these other channels what you can just do is to
+do a right click on them and click on deactivate and it will skip those nodes to do that for
+multiple nodes just hold shift and highlight all of the nodes that you want to turn off and then do
+a right click and click on deactivate and now only pinterest remains and if we test that and open
+pinterest you can see in our post expression that we were able to pass on the board id we were able to
+pass on the other relevant parts here and we got a post submission id which if we go back to our
+published posts in blotato there is now a link here which if you click we can confirm that our
+image has now been published and by the way in pinterest at least from my testing videos don't
+seem to be accepted as well so just take note of that that images are the only ones that pinterest
+accepts at the moment for this automation and there you go you now have these nine social platforms
+fully set up and ready to go so let's go ahead and go ahead and go ahead and go ahead and go ahead and go ahead
+and go ahead and go ahead and go ahead and go ahead and go ahead and go ahead and go ahead and go ahead
+and now the last thing that you need to do is in our google sheets tracker once you have posted
+this specific row and image or video you of course would want to set this status from for publishing
+into done because if you don't do that the automation will just continuously get this
+row at infinitum but of course you don't want to do that manually you want the automation to do that
+for you so what you want to do is to extend this originating node again and add a new node there
+again for google sheets but this time we will be updating a row in that sheet and your credentials
+here are all set up so just we select the template that you were working with for me it's
+this one select the sheet now it is fetching the columns and here it's basically asking which row
+should i update and the answer to that is we'll ask n8n to find the id of the row that we were
+working with so you can just drag that from
+google sheets into here and you can see we're working on row nine at the moment and you basically
+want n8n to update this column called publishing to done so now if you click on test step it
+succeeded and you can see that that was changed automatically by the workflow so now if you just
+organize this a bit and again if you activate this by holding on shift doing a right click
+and activating all of them
+you now have your workflow fully set up that if we just click on test you can see it will get the
+video from your google sheet it will set up your configuration in blotato and also upload the video
+there and then it is now posting it to nine social platforms simultaneously and finally
+updating google sheets so that that row is done and if you go back to our published post you can
+see that video was simultaneously posted to our different social media platforms just a few seconds
+you're now able to complete the output section of that automation and you now have that workflow
+that can get any video published to nine social media channels simultaneously all using one
+platform so if you like this lesson give a shout over at the community maybe share a progress post
+over at the positive focus discussion category just so that other members can be inspired as
+well with taking this course and exclusive to our community members I've also included in the post
+at the bottom of this lesson a discount code that will get you 30 off for life in blotato so make
+sure that if in case you decide to sign up with that service you use that code so that
+you can get some savings that's it for now see you guys next time thank you

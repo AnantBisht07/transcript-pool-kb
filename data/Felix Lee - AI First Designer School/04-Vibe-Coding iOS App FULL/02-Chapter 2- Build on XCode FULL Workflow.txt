@@ -1,0 +1,195 @@
+# language=en
+# probability=0.9995
+
+Hi, welcome back to chapter two.
+This is an incredible chapter.
+It's the most exciting one, and it's a huge chapter.
+But don't worry, I'm here to break it down for you.
+And in this chapter, we will begin building our first project on Xcode using Cloud Code workflows.
+Now, as we have talked about in chapter one on how do you create your first Xcode project
+and open it on Cursor, I will do a little bit of recap.
+But before we jump into the entire demo, here's what we're going to go through today.
+We're going to open the project from Xcode and going into Cursor, opening Cloud Code.
+We're going to continue the workflow of how we usually vibe code.
+So we want to first have a plan, execute a plan, and validate.
+The whole execution.
+And last but not least, run it on a simulator.
+So today, of course, we're going to use a sample prompt that I've already created using Cloud AI.
+And this is really about building an app called what we call Breathe.
+It's a breathing app, helps you calm you down.
+And the goal here is to try to build this on Xcode as simple as possible.
+And I'm going to walk you through how you can do that.
+And so, of course, while we're doing that,
+you can also try it on your own.
+Now, let's first of all copy the prompt and let us go to Cursor.
+So we already have a project on Xcode named Breathe.
+And we have already created that.
+And so what we're going to do is to open the same unit directory here.
+We're going to directly open it.
+And what we're going to do is that we will now be opening up our Cloud Code.
+So.
+As usual, Command J if you are on Macbook, you should be on Macbook, by the way.
+And we will start doing this now.
+And I'll say, create a plan for me.
+First, don't execute.
+So I'm going to insert.
+So basically what I'm doing here is that with the full prompt of, you know,
+creating this app called Breathe,
+I'm telling it to create a plan.
+For me, first, before I execute it.
+Now the pros and cons of course, is that you can always execute it, but it's going
+to take up a lot of context window and your coding agent might start to hallucinate.
+The best thing is to always come up with a plan, put it in a markdown file and execute it.
+That is always the best way to do it.
+Now, if you have not learned context engineering yet, please take the context
+engineering course that I've created.
+And I think you will benefit a lot from that.
+So let's go back to Cursor.
+Perfect.
+So now Cloud Code has given us a plan.
+As you can see, this is phase three.
+We have phase four, interaction design, and it gives us file by file.
+So what I'm trying to ask it is what phase should I implement first, all together to save context window for highest quality output.
+Please then make this into a plan on a markdown.
+I'm going to create a plan and go for it.
+Cloud Code is making the plan and finalizing the plan.
+I want to come back to, you know, the FigJam and share with you guys, you know, the three steps that are really important.
+So what would a step that we're at right now is the plan first step, right?
+And this is really all about making all these prompts into a plan.
+So to produce the highest quality output.
+Now the topic is.
+So let's talk a little bit about this plan.
+Um, it's, it's really consisting of design philosophies, um, you know, uh, sort of the design of it, that the, the effect, the visuals and the whole entire interaction, right?
+And even animations.
+If we go back to our cursor, it will now write out the implementation plan for us in just a bit.
+It should be ready.
+Perfect.
+The implementation plan is now ready.
+So it is telling us that we should now set up in batch one, two,
+and three.
+So if we look at the plan here, it will give us the exact same thing.
+So do you have batch one, as you can see, batch two, batch three, right?
+So now we will do the way that context engineers usually do, uh, when they write code, which is let's clear these things first.
+So we're going to clear context and what we're going to do is to copy the path of here and we will say,
+I'm going to implement plan.
+Um, and what we'll do is that we will ask for it to implement just batch one, just batch one first.
+So it will begin now, vibe coding batch one.
+Um, and we'll slowly move all the way down to two and three, and we will test it on Xcode.
+So we have our phase one and batch one things ready for manual verification.
+And it's telling us.
+That to perform the manual verification, we have to go to Xcode and verify that it builds without errors.
+So what I'm going to do is come to Xcode and as you can see, a lot of things are already built here.
+So we have all these things already ready.
+Um, you know, I believe there's a lot more things.
+So what we're going to do is to just play it right now.
+So it's actually building and it says build successful, right?
+So it's installed briefed, um, on iPhone 17 pro.
+So it says it's good.
+Um, and I'm going to say it's good now.
+So it's, it says, confirm the models and everything.
+It's good.
+Now let's proceed to batch two.
+So now we have verified that batch one is working.
+We will move on to batch two.
+Perfect.
+Batch two went way more perfect than I've thought it is ready for manual verification.
+Everything is created.
+So.
+Now we will open Xcode, verify the project can be built.
+Um, check the Swift X, uh, Swift UI preview for breathing up renders correctly.
+Um, and that everything is showing.
+So we're going to go back to Xcode.
+Um, we will have different, yeah, like breeding ops and you know, many different things.
+So what we're going to do is we're going to play, um, the entire project.
+So now.
+It's launching, right?
+So the build succeeded.
+Um, and we will go back here and we will say that the build has succeeded.
+Now, I just want to show all of you that, you know, it has been, is showing here on our simulator.
+So that means that everything seems to be working.
+So I'm going to tell that tell cursor that it is working.
+It is working.
+Now proceed to batch three.
+This is perfect.
+We have batch three now completed and it is saying that all implementation is now done.
+So what we're going to do is go back to Xcode and we will now play the latest changes.
+So we will now go ahead and build the latest change.
+It has succeeded.
+So we will just refresh this.
+Perfect.
+So now what I'm seeing is that it has launched the simulator, as you can see, it is running.
+On my iPhone 17 pro simulator and I can click on it, it is working perfect.
+And so I want to check if this is the intended behavior.
+And so tap the screen, stop breathing, verify the op, you know, expense, inhale four seconds, hold for four seconds and contract for six seconds.
+Oh, that is very, very specific.
+So we're just going to see it.
+So it is.
+Seems to.
+To be working.
+And it's holding and it is contracting.
+This is perfect.
+So let's just say I want to add a new feature and say, um, you know, include random motivation quotes that changes every time it expands.
+And contracts, right?
+So I'm going to, I'm going to say this.
+I say, I want to add a feature where there is a random inspirational quote every time it expands and contracts also a button to set how long I want to do this breathing exercise.
+Okay.
+So now I'm going to make iteration two and let's see how that works.
+Okay.
+So now Claude code is in planning mode.
+So it's going to ask us, so it says, when should quotes appear during the breathing cycle?
+Right?
+So I'm going to say, inhale, exhale, reset button, of course, other countdown, and I'm going to submit.
+So it's going to create a plan and it will proceed to implement just a bit.
+So I've just told Claude code to implement the plan with the latest changes, the inspirational quote, the timer.
+And it tells me that, you know, it will implement a plan and it's stuck to by reading the.
+Stink files.
+So that it knows how exactly to translate all this back to Xcode after it built.
+So now Claude code has mentioned that has succeeded and here's a summary of everything.
+So it quotes a horizontal pill with the countdown and the timers and everything else.
+And what it's trying to tell me now is that I can actually open the project in Xcode and run it.
+On the simulator.
+So let's try it out right now.
+So we have a simulator, we open up the Xcode and let me just run it on Xcode first.
+So it's going to replace the old code reinstall.
+As you can see, it's building up right here.
+Okay.
+You succeed.
+It is installing and then it's launching brief app again on the simulator with the new code.
+Perfect.
+We now see.
+We now see that the simulator is open.
+Great.
+So it seems like it's, you know, showing the timer.
+So I'm going to go for one minute or something.
+Going to click on this.
+Oh, Lego thoughts that don't make you strong.
+And as you can see, the timer is now showing.
+So this, this is great, you know, and I'm going to see what this is for.
+So we have everything, but you know, it's interesting because it doesn't seem to be centered aligned.
+So what I'm going to tell it is I will go back.
+Okay.
+This is a great quote.
+The present moment is viewed with joy and happiness.
+So I'm going to go back to cursor and I will say, this is amazing, but the components.
+I'm not centered aligned on the screen.
+Now, if you want it to be even more accurate.
+So what I would do is to go to race one and take a screenshot.
+I'm going to put it here and I'm going to give it the exact, um, image to fix.
+Perfect.
+So now it's saying that the view has succeeded and everything should now be centered aligned.
+So I'm going to go Xcode again.
+I'm going to rebuild it.
+So it's going to be building and it's going to open up the simulator and it's going to be reinstalling as well.
+So let's wait for it.
+Okay.
+This is perfect.
+So everything seems to be centered aligned.
+I click on three minutes.
+It's starting.
+As you can see, it's very beautiful.
+So we have our first ever vibe coded iOS app built on Xcode directly.
+And the next chapter we will talk about how do we actually move this into beta testing?
+Right?
+Uh, which is which Apple calls it test flight in the next chapter.
+We will be going through that.
+Thank you.

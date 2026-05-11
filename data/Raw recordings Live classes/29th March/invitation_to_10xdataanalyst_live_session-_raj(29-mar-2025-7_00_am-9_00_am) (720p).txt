@@ -1,0 +1,1979 @@
+# language=en
+# probability=0.3750
+
+you
+you
+welcome everyone we'll wait for a few minutes for everyone to join
+good morning everyone
+you
+you
+you
+hey everyone i haven't started yet i'm waiting for everyone to join
+so let's wait for a couple of minutes and then you can get started
+i hope everyone can see my screen and hear me anyone please confirm in the chat
+awesome
+let's start in a few minutes
+you
+you
+morning delica
+you
+you
+you
+we'll start in a minute
+all right so let's get started guys welcome everyone good morning i'm raj i'll be your
+instructor for today and a bit about myself i'm a data science professional with experience in
+building large-scale personalization systems i specialize in designing end-to-end data
+solutions and i'm a data science professional with experience in building large-scale personalization
+systems ranging from etl to pipe etl pipelines to large scale recommender systems so that's a bit
+that's a bit about me and i would encourage everyone today to keep the session interactive
+so i have the chat window open like throughout the session so please feel free to drop your
+questions i'll be checking the chat periodically and addressing questions along the way and if i
+miss any question i don't worry we'll have a q and a segment towards the end where you can ask
+me anything related to this
+discussion so let's get started today's topic is mastering tableau the cornerstone of modern
+business intelligence so you all must have heard of tableau power bi look these are dashboarding
+tools and like all are like uh like intuitively similar like and uh but tableau is more than like
+you know power bi or local and they are more than just a charting tool so it's a comprehensive
+platform for
+data demand insights so think of tableau as a dashboard in the car like where we see uh speed
+fuel engine all that it basically summarizes and visualizes all the vital data in a way that's
+easy to interpret uh also uh like the most asked question like when you're starting with
+you know learning a dashboarding tool uh where people often struggle with this question like
+should we
+uh start with tableau power bi or looker so let's just look at google trends for this
+and let's explore maybe let's select united states here and then let's look at this so
+i'm interested in tableau and power bi
+and let's say look here
+so these are all our dashboarding tools and let's see the search trend for this
+and since lausanne code and if you see right uh for tableau and power bi like for tableau like
+got popularity after 2009 and it has like now tableau and power bi like mostly used and look
+at as well
+so these are the three popular tools and maybe
+like once you start learning one of these like this of them are intuitively similar and that's like
+a couple of changes where you know like some buttons will be different and you'll figure it
+out like once you know one of these so we'll be uh exploring tableau today and uh let's move on to
+the next slide and to any point if you have any questions please feel free to drop in drop in any
+chat
+so uh
+the learning outcomes for today's sessions right so we have three main goals for uh like today's
+session so basically understanding the fundamentals of business intelligence and its applications
+navigating tableau public topic public is basically an interface where you can connect
+to different data sources and prep data for analysis create interactive dashboards to
+communicate insights effectively and by the end of this class you should be able to import a small
+data set into tableau visualize it and you know share it with anyone so that's the that will be
+the learning outcome for today so setting the goals for today's class now fact check right
+uh so a quick anecdote right uh basically uh humans like us remember pictures or charts about
+sixty thousand times faster than the ronin
+numbers so that's why data visualization is really important human brain naturally
+gravitate towards the visual tools over text or numbers and we'll see today like how that is
+important uh moving on so let's look at this right this is uh raw data where we have uh
+some text and numeric information about laptops smartphones tablets basically the revenue
+generated from laptop smartphones let's say it's an e-commerce company
+which are selling these products and these are their like revenues and in depth like dump some
+raw data it can be overwhelming or unintuitive in this raw format and by just looking at the
+raw numbers it's hard to spot like you know what is the trend in sales or what are the potential
+growth opportunities so this is like how a raw data for electronics store annual sales data or
+maybe e-commerce uh platform will look like when you just dump the raw data
+and like it's very intuitive so now let's visualize the raw data right and let's see
+how quickly you can spot in this bar chart uh like which uh which product had the highest sale
+so if you see smartphone had the highest hill by just looking at it which was not very
+intuitive when we looked at the raw data so like i would uh like there's a question for everyone
+like you know which format do you prefer like the raw data one uh while decision making like
+let's say you are a ceo of this electronic store so which format would you prefer whether the raw
+data one or visual representation you can just you know like type in your answer with a uh one or
+two like one is raw one and second is the visualization one okay awesome so most of the
+folks prefer visualization one um so that's what like the ceo of the company you know will want the
+visual summary
+company has a lot of other important things to do so time is money for a ceo of the company so they
+need these insights quickly not just raw numbers so that's why visually visualization is really
+important and moving on so let's understand what is business intelligence so business intelligence
+is basically you know collecting processing and presenting data for informed decisions
+so if you if you look at this uh bar chart right uh if we like look at this bar chart we know like
+smartphone sales are higher compared to laptop tablet smartwatch so maybe we maybe we want to
+look at you know like how can we increase the sales for smartwatch and tv because these are
+like lower sales so these are some kind of strategic decisions you can just look at you
+know by looking at your dashboards visualization so that's what we can do with the business
+intelligence and think of
+you know
+business intelligence you know compared to a telescope so it helps us see data driven patterns
+that are otherwise invisible such as you know hidden correlations in a customer behavior
+which you will see when we do some some exercises today as part of you know building visualization
+in tableau so moving on so what is business intelligence right it's process of analyzing
+business information helps to make data driven decision uses various tools and technologies
+so
+uh highlight is that you know it's basically in bi you can combine multiple data sources clean them
+and you know use visual or analytics to extract meaningful insights for example that uh you can
+think of a retailer that merges point of sale data with online e-commerce data to see if in-store
+promotions are increasing online sales as well so that's one example where you can merge two
+data sets and you know like figure out something using visual or analytics to extract meaningful
+data so that's a visualized vision or a dashboard so that's business intelligence now rule of bi in
+modern decision making so uh making informed decision based on data rather than intuition so
+most of the times you know businesses make uh uh their business decisions like using intuition
+but bi enables businesses you know making informed decision based on data
+and you know like you can think of the amazon you know like users pass sales data weather patterns
+and social media trends
+to predict and stop the right inventory.
+That's how they ensure
+they don't run out of popular items
+like at any point of time.
+So that's the role of BI
+in modern business decision making.
+Just quickly check the chart
+if there are any questions so far.
+All right.
+So moving on.
+So how business intelligence
+is helping industries worldwide.
+So I've listed some examples
+in different industries.
+So if you see healthcare, right?
+Like it has patient data,
+predictive modeling.
+In finance, we have fraud detection.
+In retail, we have customer personalization.
+So let's take examples.
+You know, a hospital might use
+business intelligence
+to identify high risk patients early
+by analyzing their admissions data
+and patient's history in a dashboard.
+So in a hospital,
+when you go and admit yourself,
+they have your admission data
+and maybe they can build a, you know,
+business business dashboard
+on top of your admission data
+and identify high risk patients
+and, you know, prioritize them
+using a dashboard.
+That's one of the use cases.
+Likewise, we have listed
+other use cases in different industries.
+Now, what is like business intelligence tools?
+So BI tools streamline this process
+of data collection, cleaning, analysis
+and sharing results.
+So using a tool like Tableau
+or Power BI,
+think of a marketing manager, right?
+Which can quickly see which campaigns
+needs the best return on investment
+without waiting for a data team.
+So a marketing manager, you know,
+if they have an access to a business intelligence
+dashboard like Tableau or Power BI,
+they don't have to, you know,
+go to their team to ask questions.
+They can, you know, just see the dashboard
+where the data is being streamed live
+and they can make informed decision based on the data
+without going to data team to analyze the data.
+So that's really powerful for any marketing manager.
+in a company.
+Now, over your BI tools.
+So basically, how these tools automate data analysis,
+you know, turn complex numbers into understandable charts
+and dashboards.
+Think of this as, you know,
+instead of manually crunching your Excel numbers,
+let's say your beta in Excel, right?
+And what we usually do is, you know,
+we open our Excel, crunch some numbers in Excel,
+and you know, make sense of our data.
+Let's say, you know,
+you can schedule a BI tool update a live dashboard
+with every morning with fresh data.
+So let's say you are a company
+where you receive fresh data every day,
+and you have a BI tool already
+where you can connect your data,
+or maybe your Excel where live data comes in every day.
+And your BI tool is scheduled to, you know,
+update that live dashboard.
+So you don't have to crunch Excel numbers every day.
+You can just go and look at your BI tool
+and make some informed decisions.
+So that's probably what we have like, you know,
+of like business intelligence tools and yeah so power bi tools in the market we just discussed
+tableau power bi lucre flickview is also one of them uh business tools bi tool based on their
+specific needs and requirements so let's say you know like this question often comes up you know
+like which tool should i learn like if i join this company that might be using power bi if i
+join another company that might be using tableau so like we saw the trends tableau is like tableau
+power bi the most popular but based on your organization like let's say your organization
+is heavily integrated with microsoft stuff so you might pick power bi because power bi is their
+product and if you need data visualizations robust data visualization and varied data sources
+in that case tableau might be the best so yeah that's how like these are the popular tools in
+the market bi tools and tableau is the most preferred bi tools by enterprise
+you
+because you know it stands out for user friendliness powerful and wide data source
+integration we will see that when we do some hands-on exercises today and many fortune 500
+companies use tableau because new hires can quickly learn it you don't need to know coding
+to learn tableau we'll see that today it's more of a drag and drop thing and it handles large
+data sets efficiently so that's why it's the most preferred a brief history of tableau so it was
+like founded in 2003 by computer scientists at stanford university and it went ipo in 2013 and
+later on it was acquired by salesforce in 2019 so it's a salesforce company now so our original
+idea was to you know like with tableau was to create a tool that you know even non-programmers
+could use effectively hence the you know drag and drop interface which we'll see today in the
+workshop next is y tableau so it's user friendly
+minimal coding with drag and drop powerful visuals a wide array of chart types like
+you can select any chart type maps scatter plots pre-maps you can do real-time analysis you can
+connect to live databases it provides integration with various data sources such as sql server
+aws gcp salesforce etc and you will see we'll we'll use an excel excel today but you can use
+any of these to connect your data and you know build uh
+uh dashboards on top of it so any questions so far uh if anyone has any questions i know we're
+covering a bit of theory but if you have any questions any kind of question feel free to ask
+in the chat and drop in the chat i'll try to answer all right so um let's move forward i see
+question in chat is this ppd available in lms uh okay i'll i'll make it i'll we'll share it like
+it should be available but i have to check with the team
+so we'll be sharing this with you after the class
+i'll drop in the pdf maybe later in the chat yeah
+awesome yeah it's available in the lms someone just confirmed so you can check in your elements
+awesome moving on
+there's another version this tableau is a
+free version yeah we'll cover that uh wait for some time we'll cover that
+so getting started with tableau public so someone just asked it's tableau free version
+so uh we'll be using tableau public tableau has like different kind different products
+some of which are being used by enterprise but we'll be using tableau public which is
+the free version which is perfect for students like us for learning with public data sets so
+let's say if you are new you know you can practice with some sample data sets like superstore data set
+without needing a paid license you just download this tablet public free version and you know start
+using it and maybe use some data set from kaggle and you know visualize it in the tablet so yeah
+it's tablet public is free but the other products are like they have free trial and but this is
+completely free family public so moving on yeah so this is the installation guide uh basically
+uh what we are what we require is windows 10 or later if you are using a windows and if you're
+on mac os you need 10.15 or later 2gb ram minimum is required if you have 8gb plus ram it's
+recommended and you need 1.5 gb free disk space minimum to run the tablet public on your machine
+so i hope like everyone can follow today with on their machines
+so yeah this is uh this is a site where you can you know go and download
+the tablet public so i'll share this in the minute i'm logged in so i'll just show you
+how it looks like when you open this so yeah this is how it looks like i'm just sharing this link
+in the chat my request if you want to follow along
+download this
+use this link and once you once you open this
+once you open this you will come to a screen like this
+and if you click on create right there is something called download tablet desktop
+publication so you have to click on this
+And I've already done this.
+So I've already downloaded my version,
+but I'll show you like what are the steps.
+So let's say I use this and I am a personal user
+and you select your country and click on download the app.
+So it shows you multiple options.
+So thank you for downloading WDX public edition.
+If a download doesn't begin automatically,
+try again for Mac.
+So I have a Mac Intel based on which machine you're using.
+If you're using Windows, click on Windows to download.
+If you're using Apple Silicon, click on Apple Silicon.
+If you're using Mac Intel, click on this.
+So it will download.
+If you click on this, it will download and install it.
+And once you click on that installer,
+it will prompt you to do some steps,
+which will cover that.
+But first, can you...
+So someone just mentioned in the chat
+that they've already downloaded.
+You know, you don't need to install it again.
+So just click on the...
+So Weber mentioned that.
+Can you please show again how to download?
+Okay, sure.
+So if you go to the link,
+I have the second link I've shared in the chat.
+This is the link.
+I'll share it again.
+So once you open this,
+you'll have to click on the create
+and click on the second option,
+which is download WDX public edition.
+Once you click on that,
+you will come to a page like this,
+which is asking for some personal information.
+And it's basically to connect
+to create your tablet public account,
+where later you will be able to share your dashboard
+digitalization online where others can see as well.
+So it's for that purpose only.
+They are not storing their data.
+So you can just enter this.
+For rule, you can select personal user or student.
+So I am selecting personal user.
+Then once you have filled this information,
+just click on download the app
+and you will see something like this.
+A pop-up like this.
+And you can, you know,
+click on any of these.
+Based on the type of machine you are using.
+If you're using a Mac Intel,
+click on Mac Intel,
+Mac, Apple Silicon,
+click on this and Windows,
+if you're using this.
+So once you click this,
+let's say I click on Mac Intel,
+it will start downloading and install it.
+We'll take some time.
+So I would recommend everyone to,
+you know,
+like, please do install it so that you can follow along
+when we are doing the exercise in the class.
+So let me just click.
+So once you're downloaded this,
+it will, you will see something like this,
+it's tablypublic.dmg for a Mac and for Windows,
+it will install it will look like something else,
+but yeah, this is the download would look like.
+And now let me just show you what we have to do
+after you're done downloading.
+So open that installer.
+So in a minute,
+I'm going to show you how to do that.
+So I'm going to show you how to do that.
+So I'm going to show you how to do that.
+So I'm going to show you how to do that.
+Yeah.
+So once you click on that,
+install it,
+you will on Mac,
+you will see something like this and I can double click on
+this.
+And since I've already downloaded this,
+you will,
+it will prompt me some steps,
+which I will not do,
+but you can try and,
+you know,
+like this,
+follow the steps and,
+you know,
+install the tablet.
+And if you're facing errors,
+please feel free to put it in the chart.
+I'll help you with that.
+So I'll give you all some time,
+you know,
+let's say five minutes to install it.
+It you'll have to go through some steps.
+Downloading might take some time.
+So let's keep everyone like five minutes and let's have the
+tablet installed so that we can do some practice hands-on
+exercises today.
+If you're dropping,
+dropping your questions,
+you kept facing any difficulty.
+Let me show you how it will look like when you start
+installing it.
+So you will see something like this,
+installed tablet public,
+and this is a basically license agreement,
+and you can click on continue,
+continue,
+and you can agree to the license agreement and click on
+install.
+I've already installed it and you can just add your password and install.
+The software.
+So finally you can close this and basically also I'll just move
+it to Ben because I've already installed it and you can pin
+this tablet in your minute.
+Yeah.
+So you can pin this once you've installed it's tablet public on your
+desktop or anywhere where you feel comfortable.
+So yeah.
+Please let me know if you're able to download or in
+facing any difficulty,
+happy to help.
+Can folks confirm like I've downloaded already so that we can move
+forward.
+This is apply with yes or no in the chart.
+Awesome.
+And there's more than a download.
+What does the screen look like?
+So Sebastian is asking,
+what does this thing look like after downloading a tablet?
+Okay.
+So once you've downloaded a tablet,
+you will,
+once you open it,
+it will look like something like this.
+This is how it will look like once you open the tablet extra public
+edition.
+It doesn't answer your question.
+So Washington,
+are you seeing something like this once you've downloaded?
+So all of us have to come to the screen in this session to be
+able to practice the exercise for today.
+So I would request everyone to download it and,
+you know,
+like,
+let me know,
+like,
+if they're able to awesome.
+So Washington is able to download.
+That's me.
+Awesome.
+How are others doing in the class?
+Are you able to follow the recent errors?
+Difficulties?
+Please let me know in the chart.
+Happy to help.
+So I see three people have downloaded so far.
+Guys is really important.
+Like the tomorrow session.
+We'll we're going to cover tablet again.
+So it's very important to have this downloaded and,
+you know,
+get it,
+get started today.
+So everybody's asking,
+can I use online version?
+Yeah,
+we can use online version,
+but as long as you're not giving any sensitive data,
+you're okay to use it.
+Yeah,
+please go ahead and use it.
+So Monday pissing,
+it's not happening.
+It's blank screen.
+Okay.
+So Monday,
+can you confirm?
+Like on which machine you are trying to install this?
+Can you guys please confirm?
+Did you download the tablet public clicked on the desktop?
+Public Edition image?
+Okay,
+group.
+I sing after downloading.
+I've registered Anthony's turn.
+Yeah,
+you actually sing.
+I did download,
+but it shows learn videos.
+Okay,
+so,
+uh,
+you're sure.
+Can you confirm whether you clicked on the download public and from there,
+you downloaded it?
+Okay.
+Can you do a screenshot in the chart?
+What are you seeing?
+Like,
+I don't understand.
+Learn is something I see here,
+but once you open it,
+update downloading,
+you look something like this.
+Learn something.
+I see that.
+Let me learn tableau.
+Is there something you'll see?
+So once you have installed,
+once you've downloaded it,
+click on the installer,
+follow the steps,
+agree to all the license agreements,
+and it will prompt you only once a month,
+and then search for tableau.
+So Kalika is saying,
+I'm so sorry.
+However,
+I got the tablet except trial installed on the laptop.
+Yes,
+you can use it,
+but I like the trial one will,
+uh,
+I think it's 40 in this trial,
+but I would recommend after the class,
+use it.
+And I'm hoping the steps are similar,
+like in the,
+both the versions.
+So if you see say anything different,
+let me know,
+but I would recommend,
+you know,
+install this one.
+It should be similar.
+I'm not used the other version trial version.
+It should be similar.
+I think there'll be more capabilities in the desktop trial version.
+My greatest thing,
+feeling will feel and will follow the session.
+Okay.
+Margaret.
+And also guys,
+if you're not able to follow,
+download it right now,
+I'm going to move forward because,
+you know,
+we have a,
+we have a,
+uh,
+support,
+uh,
+sessions where you can,
+you know,
+books,
+a book session,
+then,
+you know,
+uh,
+follow along,
+but I want like most of you to,
+you know,
+like able to follow until here.
+So as you mean,
+like most of us are able to follow.
+So do we need to activate the account?
+Yes.
+I think you will receive an email and you have to click on that to activate your account.
+Yes.
+You would argue,
+right?
+Do activate your account.
+Grab falling here,
+uh,
+like falling in the email from your inbox.
+Yeah.
+So anyone,
+uh,
+facing any other other areas other than this?
+Awesome.
+So,
+yeah.
+So,
+uh,
+like it's,
+uh,
+checked,
+right.
+Uh,
+it says basically,
+you know,
+you have to complete this registration form,
+uh,
+download the installer and installation begin downloading.
+And then once you have downloaded it,
+run the installer,
+locate the downloaded file,
+double-click to run the installer.
+And if prompted,
+allow them sort of to make changes to your device,
+then follow the installation wizard,
+like in windows or Mac,
+click next to proceed through each step.
+And then once you have downloaded it,
+you can run the installation.
+And then once you have done that,
+you can run the installation.
+So,
+uh,
+to proceed through each step,
+I said the license agreement,
+choose installation location.
+You can just choose default,
+click install to begin the installation process,
+and then launch tablet public.
+When installation is complete,
+click finish and it should launch automatically.
+And it should look like something like this.
+So yeah,
+this is the installation part and this is how your screen start.
+People look like.
+So any other errors guys,
+please let me know.
+Cameron says,
+I'm late to join in my apology.
+I will download whatever it is.
+I will receive that email.
+Yeah,
+we should be able to follow Cameron.
+Okay.
+Yeah,
+she's done.
+Awesome.
+Just in the interest of time,
+I'm going to move forward and get started.
+When the rest of the exercises plan for today,
+feel free to drop in like the errors you're facing was still struggling.
+I'll try to answer.
+In between and yeah,
+let's move.
+So next is workspace,
+right?
+Once you've downloaded this,
+this will look like something like this.
+I'm going to cover like what each of these look,
+what each of these things mean,
+and this is your connect and the workspace and data pain,
+very new,
+which lists all the fields in your data and your data sources.
+And there will be analytics pain,
+drag and drop analytics,
+analytical objects.
+There will be a sheets tab,
+which is where you can,
+you know,
+put your individual visualizations.
+We're going to use cheats are mostly today.
+That's something that's something we spoke of the class today.
+Dash.
+We have a dashboard tab,
+basically combining multiple visualizations.
+And then there's a story tab,
+you know,
+create a narrative with your visualizations.
+So think of data as something,
+you know,
+where all your fields will reside.
+So let's say you upload some data set from Excel,
+which you're going to do today.
+In data pain,
+all your,
+you can see all your fields from the data and analytics pain will have,
+you know,
+predictions,
+reference lines.
+That's not the scope of today's class,
+but just letting you know,
+like,
+what does that mean?
+And think of sheets as your individual charts and dashboards is basically,
+you know,
+canvas where multiple charts can be put together and stories as basically a
+guided flow that narrates your data insights.
+So we're going to cover sheets tab only today,
+but you can build a dashboard.
+Story that will be,
+that will be part of later on in the modules.
+So moving on.
+Yeah.
+Then you can connect to multiple data sources.
+We'll connect to local files,
+Excel,
+CSV.
+You can connect your Google sheets.
+If you're going to Google sheets last,
+maybe you can,
+you know,
+just connect your Google sheet and analyze the data in your Google sheet.
+You can use any web data connector.
+You can for understanding data source page,
+uh,
+uh,
+live connections.
+For example,
+let's say,
+uh,
+if you are aware of Google analytics and let's say you want to build a
+live report from Google analytics,
+you can use a web data connector to continuously update your metrics and
+basically build a report on top of Google analytics data.
+So that's,
+that's where your web data connector are useful.
+So that's one application,
+uh,
+moving on.
+So,
+yeah,
+these are some,
+uh,
+data types and,
+uh,
+the things are covered,
+right?
+Uh,
+we have,
+uh,
+in,
+if you open this tab,
+you text a public edition,
+it shows you multiple options.
+So you can,
+uh,
+connect to a Microsoft Excel file,
+text file,
+decent file,
+PDF file,
+spatial file,
+or statistical file.
+And if you want to connect to a server,
+let's say some data connector,
+you can look to all data,
+Google drive for data on any other data connector.
+So this is what basically means.
+And today we're going to work with,
+uh,
+just the Excel.
+So I'm going to show you how to connect to Excel.
+Just click on this.
+And this is our default screen.
+So these are some public data types,
+which is basically dimensions,
+which you will see in blue.
+When we,
+I'll show you later on,
+like when we start uploading our data set,
+and it's basically the categorical data.
+I have a,
+okay.
+Please zoom in your tab,
+please.
+Okay.
+Sure.
+I'll do that later.
+When I'm switching to,
+I believe,
+are you not able to see it?
+See it clearly.
+I didn't want to smaller,
+right?
+Yeah.
+Unfortunately,
+I'm not able to zoom in on the tablet.
+It's an application.
+I can do it in a browser,
+but yeah,
+I'll visually,
+I'll,
+I'll explain what I'm clicking on,
+but I think it should be better when I,
+we,
+when we enter the dashboard,
+the main parts of the dashboard,
+but I'll just like,
+it's just like one options.
+Okay.
+So we have multiple data types.
+One is dimensions,
+but it's basically categorical data.
+And you will see,
+when we start building on dashboards,
+it will be in blue and measures,
+basically numerical data.
+You will see them in green when you agree to the assets.
+And we will see data and date and time,
+which is especially your type with built in hierarchies.
+Then we'll have geographical fields.
+Let's say state,
+or city that will be marked as green.
+And then we have the speed and continuous field.
+So we have some question.
+Let's look at it.
+I don't have Microsoft office in my laptop.
+How can I do Excel data?
+So you don't need Microsoft Excel or Google sheets to do that.
+We will be sharing.
+I'll be sharing a link for you to download the data
+and it will download the Excel file
+and you can just upload it directly to tablet.
+You don't need to have Microsoft office for this.
+So you're good with that.
+If you don't have it in your local,
+you don't need to.
+You don't need it for this exercise.
+Let's be awesome.
+It was a good question.
+So yeah.
+So basically,
+this is how tableau once you upload a data set.
+This is how tableau automatically organizes fields
+into dimensions and measures.
+It's basically categorical and numerical data.
+So, and it also happens sometimes,
+you know, tableau,
+mystically identify.
+So how does tableau identify whether it's a dimension or measure?
+It has some inbuilt process.
+It looks at your data.
+It selects a data column.
+It's looking at all the columns of the data
+and identify whether it's a dimension and measure.
+And we'll see like how it looks like in the tableau.
+But it's a let's say it's mistakenly.
+It can mistakenly identify some field.
+Basically, it's let's say it's a numeric field,
+but it identified it as text.
+So the tableau provides an option to switch the data type
+to basically numerically.
+So you can do that.
+So we can see,
+we'll see how to do that in the class today.
+Moving on.
+So yeah, dimensions, dimensions are blue
+and represent qualitative data
+and basically name the string dimension industry,
+which is string and write description to be string.
+And these are typically appears blue in the W.
+So a dimension might be, you know,
+let's say product category in RKL.
+In our example, electronics, let's say.
+So that is basically dimension.
+And let's say for example,
+you're filtering a bar chart to show only electronic items.
+So you can filter by string basically product category.
+And I see we have a question.
+Okay, no question.
+Okay, I downloaded public awesome.
+So yeah, these are dimensions.
+Then what are measures, right?
+So measures are green.
+And these can be aggregated using any of the functions available.
+Some you can do a sum on the measures.
+These are all fields,
+but measures are numerical data,
+which can be aggregated using some average min,
+max functions.
+So for example, employees, continuous numerical data,
+you can sum the number of employees.
+You can sum the revenue,
+which is also numerical measure expenses for a company,
+which is also continuous numerical measures.
+Maybe you want to sum expenses for all the years
+and let's say profit rate,
+which is also a numerical,
+continuous numerical measure.
+You can sum it, average it,
+find min, max, all that you can do that.
+These are called measures.
+And let's say you want to,
+if you basically want to sum sales amount
+for whichever dimension you have put in,
+let's say region wise,
+you want to know like what is the expenses, profit.
+You can also do that.
+So that's what measures is.
+Now, date and time, right?
+So W recognizes date hierarchies automatically,
+whether it's year,
+quarter, month, day.
+If you, let's say create a line chart of sales over time,
+you can drill down from year to quarter
+to see seasonal trends in your data.
+So that's all you can,
+that date and time is another data type.
+Then geographic fields.
+We'll also see one exercise based on geographic fields
+in our data today.
+Data we're going to work today.
+It can recognize the field.
+For example, you have a state field.
+It will recognize that as geographic field,
+and it will place, basically tab will place each row,
+in a map.
+But if you start analyzing that field basically.
+So here we have given an example, state of city.
+So geographical rule, state, province,
+that's what it will assign it.
+Tab will assign it and city, it will assign city.
+Then we have discrete versus continuous fields.
+We just discussed this,
+like discrete will be in blue fields,
+which is basically dimensions
+and continuous, which is basically measures,
+will be in green fields.
+So discrete fields represent distinct separate values,
+blue pins and tab include ID, year founded,
+potentially any field you want to treat
+as separate categories.
+And continuous field represent a continuous range of values.
+Green fields would include most of the numerical measures,
+like revenue, expenses, profit, growth percent.
+So yeah, these are discrete and continuous fields in tablet.
+Any questions so far, guys?
+Whatever we discussed, any questions so far in this?
+And we'll see, we'll do some exercise.
+So we'll see how it would look like in the tab.
+And I'm just covering some critical concepts.
+Okay, so there are no questions so far.
+I'll move on.
+So yeah, you can do basic data preparation techniques
+in Tableau.
+I would recommend, you know,
+do your data cleaning outside of Tableau.
+Always you can do some basic data cleaning,
+but like if your data is not clean
+and it requires heavy data cleaning,
+I would not recommend doing it in Tableau.
+While some basic data cleaning, you can do.
+So renaming fields, you can do in Tableau.
+Change data types, create calculated fields,
+and basically opening and binning data.
+All of this can do.
+For example, let's say you have data, right?
+For profit, sales, for a company.
+So you might want to create a profit margin.
+And let's say you want to create a new calculated field,
+like profit by sales, multiplied by 100,
+which is your profit margin.
+So you can create kind of these fields in your, basically,
+in your, basically, your data.
+So that's something you can do.
+And time for hands-on exercises now.
+So we have this data set for today,
+which we're going to work with.
+It says start-up data.
+I'll share this link in the chat.
+I would recommend every one of you to download this.
+Just go to the link address.
+I'll post it in the chat.
+Let me know if you can access this.
+And you should be able to,
+you should be able to see something like this,
+copy of start-up data.
+Is everyone able to follow this link?
+Awesome.
+Thanks, Kamran.
+Awesome.
+So, so let's, let's look at it like, you know,
+in different column names we have for this data set.
+Once.
+So basically it, it's a startup data, as you can see,
+as she mentioned, like startup data,
+and it's really sort of key fields.
+Like, you know, it has, you know, company name,
+which is the company name description,
+ID is basically unique identifier for each company.
+Industry is basically a big sector or industry of the company belongs to.
+And some description,
+basically description of the company's production services.
+And it has some revenue column for this on 15 revenue expenses.
+So that's really, really important for us.
+So that's really, really important for us.
+We can, we can see the benefits of product analysis,
+and the benefits of the service, etc. So, so that, so, so there's, so that, so they, so that, so that, so that, so that, so that's, so that's really, really important for us.
+expenses, profit, good percentage like that.
+So if you're already on the sheet,
+here is the next step.
+Okay, I see a lot of yeses in the chat.
+So I think all of you are here.
+So click on file and click on download
+and just click on Microsoft XLX file.
+Go to file, go to download and click on Microsoft XLX.
+It will download the startup data on your local machine.
+So let me know if you're able to download the dataset.
+And I'll see you in the next video.
+Bye.
+Bye.
+Yeah, am I audible now?
+Awesome.
+Sorry about that, guys.
+Sorry about that.
+Yeah, so Subhashini says,
+can we not make a copy of the file?
+I don't know whether you are allowed to make a copy.
+You can always download it.
+You can make a copy also, but you have to work with,
+it's a view only mode.
+So I don't know if you'll be able to make the copy,
+but we need this file on your local.
+If you're using Tableau desktop,
+we will be uploading the dataset.
+Joseph says, can you repeat please?
+Okay.
+So once you download this, click on file,
+click on download and click on Microsoft XL.
+So you have all of you have to download this file.
+If you're using Tableau desktop public version,
+which you have just downloaded,
+because we need this file locally on your computer,
+because we'll be uploading this dataset
+to the Tableau public software now.
+So we need this locally.
+do you make a copy
+this will remain on cloud so that
+will not work for us
+will you be able to work with
+the exercises today
+okay Afshan says they've downloaded
+how about everyone else in the class
+okay
+Rita says yes
+okay I'm assuming
+everyone will be able to download
+so moving on
+now this is our
+I see someone
+in the chat yes
+all of you downloaded
+awesome guys
+so this is our first
+exercise
+for today
+and I hope you can
+see my screen
+so it says let's start
+by creating your first data visualization
+and it says revenue growth
+by industry in
+2023
+15%
+and it is
+we have listed some steps
+for you to be able to follow
+but before that
+we discussed
+about
+tabloos
+this one
+and you will see something
+in tabloos
+icon like this
+if you click on this
+if you have downloaded software
+if you click on this
+it allows you to switch between
+you know your home page
+and the workspace page
+so just click on it
+and see if you are able to do this
+and also there are some
+links I would like to share
+one minute
+okay I'm looking at the chart
+can you please repeat again
+can you please repeat again
+okay so what I wanted
+was you to download the data
+in your local and
+once you click on
+this icon right
+if you see the tab view icon
+in the software
+you can click on this so this is your home page
+if you have created some visual
+you will see some visualization here
+right now it's empty because we have just downloaded it
+but once you start working on something
+it will appear here so for me
+I have not done something earlier so
+it is empty but
+and for you also it should be empty
+but this is your home page and if you want to
+dive into you know creating your first
+visualization or sheet chart
+click on this this will bring you to
+a pane like this
+are you able to do this
+is everyone able to follow
+awesome
+awesome
+awesome
+and again if you want to go back to the home page
+you'll have to come here so let's
+our first step is you know
+to connect to a data source
+so we will do that from here
+and then we'll go inside
+creating a visualization
+so let's do our first step if you have downloaded
+the file and we all
+know that you know it's a xlx file
+which is microsoft xl
+so let's click on this and you
+will see a copy of startup data
+dot xlxs
+you have downloaded the file locally
+so for me it shows in downloads
+it could be different from you where you
+have downloaded the file so locate that
+and click open
+so once you do that
+it will take some time
+it says processing my query
+and you will it will bring you to screen
+like this
+which is your uh worksheet tab basic
+workspace
+and again if you see this uh i can write
+if you want to go back you can go come here
+if you go inside you will see something like this
+so is everyone able to follow until here
+tamil says can you please share excel file again
+okay sure so
+here here you go tamil just follow click on this
+download the excel file and upload it
+okay
+okay rsa is done
+awesome so i'm gonna uh move to next slide which was we have to create a
+so i'm gonna uh move to next slide which was we have to create a
+first data visualization but before that you know let's
+now since you've downloaded the data let's understand each of the things we
+discussed right data types and all everything
+let's cover that so rupa is asking how to open the editor
+okay so if you click on this icon right
+once you once you open the software it you will see an icon like this you screen
+like this click on microsoft excel select your data file and open it once
+you click on open it will
+directly open the editor or if it if it is hasn't opened just click on this
+and you should be able to see your data here if you have already uploaded data
+reverse is i can't see the screen
+okay after the download page which download page you are referring to rupa
+the data download or the tableau desktop version download
+okay search for tableau on your local on your local machine
+and open it and once you click on open you will see something like this
+how about everyone else in the class
+alberta says uh hello please will be able to practice later yes you should be
+able to practice it later
+we'll have the videos recorded so you can follow along with the video later
+that's you can that's something you can do the viva says done uploading the excel
+file how many of you are able to you know
+upload the excel file in the tableau please respond with yes or
+no joseph says i cannot follow i will have
+to do this later on repeat sure joseph do it in your own time just
+see how we're doing it today and we have a recorded video you can
+follow follow along later with the video it should be doable it's
+very easy
+sami says i'll watch it to explain during the week that's all right sami
+take your time okay i see lots of yeses and how can
+alberta says how can i download the links
+so i've shared all the links in the chart
+and we have the links also hyperlinked in the
+presentation slides so you will have access to all the links if you refer the
+slides you can download from there later on
+so all the links are hyperlinked in the slides refer the slides later
+awesome so let's uh deep dive into our data
+so once you click on the this i can write like like i said you can switch
+between the workspace and the uh workspace and the home page
+this is your home page right now there is no visualizing there is no any pages
+here because we have not done anything yet if you click on it you will see some
+it says financial data so you can rename your data here by clicking on it
+let's say i want to call it just financial data
+like you can rename it and you will see it is a connection which is basically
+copy of startup data and it is coming from microsoft excel
+so if you see here there are if you see in the bottom
+there is data source we are in the data source right now
+and we are seeing or you're not able to see my screen
+screen
+it so i'm sharing my screen right oh i think you are seeing the
+can can someone please confirm are you able to see my tableau desktop screen or
+uh you all can see the tablet desktop screen right awesome
+so uh i'm moving on i don't know like why i'm not able to see but i think most of the folks
+in the chart are saying yes so i'll move on uh yeah so once you have a potato data it will show
+the data source that you know these are the connections and you can add multiple data
+sources it will show where it has come from so right now it says uh microsoft excel you can
+import your data from google drive you can import data from any web connector like we discussed
+so all the data sources will show up here and then we talked about you know sheets dashboard
+and story so these are if you click on this you can add new worksheet the new dashboard or new
+story today we're going to cover just these just the worksheet so i have the sheet one open so i'm
+going to go to the top of the database and we can add these three types of data which are
+the skills meals as well and you can see these are the techniques and the training for people
+who use this so so the first one is the escape and i want to show you this as well but before
+that let's go to the data so once you upload your data it automatically uh categorizes your data
+into different data types so if you see here right ash abc what does this mean right it's financial
+data it's ids one two three four five six and if you click on it it says it's a number so tableau
+uploaded so you can at any time you know if you see that the data type is not correct whether it
+should be numeric string you can change the data type i'll show that later but yeah this is how it
+will look like now it is showing all the data types uh here like this is the real type of all
+the fields so you can inspect from here and you can see some sample data which is uploaded so
+just a quick overview of your data how it looks like after you upload it and if something went
+wrong maybe you have to clean your data and then upload it so you have to do a bit of data cleaning
+previously before even uploading it but basic data meaning you can do inside the tableau that's
+what i recommend and let's move on to sheet one so once you click on sheet one this is your uh i
+see a message in the okay yeah so once you click on sheet one you will see something like this
+you have the uh this table
+column here and it's within the data and it shows financial data this is our financial data which
+we uploaded and it has analytics pin i will not cover this today but just for you to know like
+these are there then we have pages filters marks uh we will see like when we start using these in
+the exercises uh we have columns rows we have all different show me chart types and it we have
+them drop fields here so let's start building our first exercises exercises
+which is uh basically uh your uh revenue growth by industry in 1015 percent right so what it says
+is drag industry to the column shelf so let's do that let's see where the industry is this is our
+industry and once you click on this right you have to click on this and drag it once you start
+dragging it you will see this all the red icons right like it has selected all this so you can
+drag it in any of these but what what we are recommending is the column that we have selected
+drag it into the industry and let's see what happens right so industry is basically a company's
+industry so this is how it looks like right now and what is the next step drag 2015 growth
+percentage to the rose shell so this is our column shelf and this is our rose shelf so what
+is the what what is we have to drag to the rose shell first because it's getting growth percent
+so let's drag that this is that between root percent and we can drag it here so even before
+that right we discussed
+something which was you know blue and green blue is basically our dimensions and green is
+major so you see all the measures that have come here after we have put it at data so these are all
+numerical data and anything which was categorical has come here in the blue and this is that
+categorical data and these are dimensions basically so we have added columns uh like we mentioned
+here in the revenue growth by industry we want to visualize so this is basically revenue 2015 growth
+percentage and this is all the industries and we can see the revenue growth so are is are all of
+you able to follow until here if any doubts please feel free to add in chat
+so this is the first visualization and i want all of you to be able to build this
+awesome so uh one question that would come to my mind is right like why did i say you know uh drag to
+column or column means x-axis and row means y-axis subhasini is asking that so we'll come to that
+uh but yeah like columns right now if you put something in column it will come
+like here in x-axis and and if we can change that also that's what i'm going to come to
+so you can also move this up and industry down this is another way of visualizing visualizing
+this so it depends on how you want your data to be visualized whether you want it vertically
+horizontally or vertically or vertically or vertically or vertically or vertically or vertically or
+horizontally you can do that so and also there's an option to switch it so in this instead of
+dragging i can just do this this is an option where you can basically switch the rows and
+columns just click it you can see like vertically and horizontally how it would look like
+so how about everyone else like able to follow until here
+awesome
+so yeah so what do you notice like when we created this we have created a visualization
+and say sheet one here so what we wanted to visualize the revenue growth by industry in 2015
+so you can also click on this and you know rename it so revenue growth
+by industry in 2015 in percentage let's say apply okay so you can
+you know give chart titles like this and it has already given this is industry these are the
+industries and this is growth percentage so basically what do you notice by looking at this
+graph which industry has the highest growth rate so can you please answer it in the chat all of you
+by looking at this visualization id service yeah thanks weber what about others does it make sense
+awesome so we just saw that you know like the power of visualizing our data
+if we just looked at that excel excel spreadsheet we would not be able to figure this out
+but just you know visualizing this a simple chart we're able to see like come like driver first
+inside from the data this is really powerful and i see a question from the android how would you
+find rows and columns please okay so andre we had we wanted to visualize revenue growth by industry
+in 2015
+that we need industry and the growth revenue growth so we have these two columns
+with this is you you will find this on the left side in the data
+in the data pane and you will see all the columns listed here we discussed that there are two types
+of data dimensions and measures all the measures which is basically continuous data numerical data
+will be marked in green and anything which is categorical is in blue which is dimensions
+and you will see you know that uh we needed industry so industry is here and 2015 growth
+percentages here so what i did was took industry from here and put it dragged it here in the columns
+pane i'll just remove this because i've dragged it two times now industry here and similarly you
+will have to drag this revenue here and it will automatically aggregate that by industry so you've
+seen that and seen that right we uh dragged it 2015 revenue
+and dragged it here it automatically aggregated by the index that's what we wanted to visualize as
+well so measures it can automatically do the aggregation and it did by some but we can change
+it to average we can find min max all that so hopefully everyone is able to follow until here
+if you are facing any errors please let me know anything you want to ask so far any questions
+i'm going to move on to the next exercise so any question guys i see a lot of your people
+are able to follow and derive their first insight from the visualization really happy to see that
+okay i'm moving on to the next one i see a new message it's clear thanks rupa
+so uh rashmi is asking what is filtered okay we'll come to filters uh but i'm gonna uh you
+know it's like slowly move from fundamentals to advance
+we'll be using filter we have an exercise for which will use filter but i want you to you know
+basically grab the basic fundamentals and you basically get you familiar with uh you know these
+pains what are these columns rows so we have just done our first slide i'll i'm gonna come to
+filter so afshan is asking how to edit the table name okay let's say this is your financial data
+and you can you know like rename this right click on this and rename this so you can call it anyway
+let's say i want to call it startup data so you can just click on
+this and rename it startup data that's how you can do yes you can choose hp uh from different
+type of graphs on the right side and i'll show you one of the graphs which you will choose from
+there in one of the exercises awesome good questions guys keep them coming uh let's move on
+yeah so next is uh let's try let's try to find some insights out of it we our visualization
+two is revenue versus profit scatter plot so let's figure out how we'll do this right
+and this is our first visualization so you can also you know uh rename your sheets like
+let's say this was revenue growth by industry it's very similar to if you have used google sheet
+there are like multiple sheets in similar to excel as well just rename it so that you know you
+can navigate between the sheet tabs easily so this just has your revenue growth by industry
+so i'll rename it to you know something like this so it's like interior you know what it is
+like when you're looking like that instead of just giving it sheet one sheet two this is always
+better awesome so let's uh so now we have our visualization two for that you i want all of you
+to click on this new worksheet which is basically adding another sheet and this is our sheet two so
+what is our sheet two is basically visualization two which is revenue versus profit so let's rename
+this as revenue versus profit awesome so let's see uh what do we need to uh let's see find out
+a trend for profit right and we have to create a scatter plot i'm sure all of you are aware of
+what is a starter plot but how do we uh plot revenue and profit so we see multiple columns
+here right uh 2015 profit revenue 14 profit revenue we can do any of that and i see some
+message in the chart let me just check that okay so yeah so we see multiple columns for
+revenue and profit so we can either uh plot revenue profit for 2013 14 15 and we'll just do
+one of them and see how the scatter plot will come so again like you can we have to do this like we
+will take profit from here and drag it to the columns and we need for 2015 revenue as well
+so let's do this and we see there's a one point and what we i see this you know like it has uh
+created a scatter plot but we just we just see a one point here and it has basically aggregated all
+the profit for 2015 which is basically some of this and some of remaining because it's a major
+a tableau automatically applies aggregation on top of it i just want to understand if you are
+able to follow until here so yashvi is asking what goes in rows it can go either way like it
+depends on how you want to visualize it you can put revenue in rows or column up to you
+and you can always you know switch this like you can give
+you use this button to switch it so whatever you prefer just use that at the end of the day you
+want to make sense of your data using this visualization that's all we need to do so
+hp says repeat plus what we take in the row and column awesome sure so if you look at the
+visualization tool we need to plot revenue versus profit right and we need to find out the trend for
+the profit so first we have to plot to get a plot for revenue and profit and we see the lot of columns
+we have to plot for revenue and profit so we have 2013 profit column we have revenue column let's
+look at your data source right first instead of this
+let's look at a data source and let's look at the revenue and profit columns first what
+are the revenue and profit columns so we have name industry description year founded employees state
+city metro area and 2015 revenue and expenses for 2015.
+profit for 2015 and growth percentage for 2015. then we have revenue expenses profit growth
+percentage for 2014 and revenue expenses and profit for 2013. so we have all these columns
+and there is not like one column for revenue and profit we have we have given it year wise
+so we have what we are doing is we are just doing for one year likewise you can you know畫 it for
+different days. So what I've done is, you know, taking the 2015 profit into the columns,
+just take it from here and drag it here. I've already dragged it and then take revenue from
+here and here. So how many of you are able to come this far? Any doubts?
+I am seeing a different graph. Armstrong is saying I'm seeing a different graph. Okay,
+can you please explain what are you seeing? Are you not seeing this scatterplot? If you're
+not seeing a scatterplot, just go to show me and click on this. This is a scatterplot.
+Just click on this, it should be the recommended one.
+So Rashmi.
+Okay.
+You can do with the raw data set. But if your analysis required some cleaning, I would recommend
+you not do the cleaning outside of tableau. In tableau, you will see in that module, which are
+there, or like, you know, some basic cleaning. Like I said, you know, if you want to add new
+fields based on the existing fields, or maybe you know, do some manipulation, you can do all that.
+But cleaning is something I recommend doing outside but this is raw data for us. So Armstrong
+is saying my screen is
+different from yours. Okay. Can you please share what do you see on your screen? Are you not seeing
+this graph? Like I don't not think there's some sum of profit revenue profit. Instead of drag and drop
+is there any other way to add the fields in the rows and columns. So this is very intuitive. There
+is that's why like any known program, someone from non programming background can do this. But I
+think you can do some scripting as well. But we'll that's very advanced for like this class.
+Alexander wants to know if you can do this without aligning
+with the data?
+To answer a question, Sebastian. So Armstrong, are you able to follow? I think as any one able to come
+to the screen?
+Do you see a one point? Okay.
+and waiting for others as well. Awesome. So I think, uh, uh, Armstrong, if you're not
+able to follow, we can even, uh, follow up later. Uh, try, try this out later. Some is
+not showing on the profit. Okay. Do you see a profit like in, in the green, in your data
+pin? Awesome. So when you drag it, it should automatically come, uh, maybe, you know, just
+remove it like this. So let's click on this, uh, and, you know, remove it and drop it again.
+So again, uh, you know, like, uh, take the profit 2015 profit and drop it here again.
+What file name we gave to sheet one?
+HP is asking. So you can give it any name. The sheet when I gave the revenue growth by
+industry, whatever works for you based on the visualization one. So the visualization one was
+revenue growth by industry. That's what I named it. This one we are plotting is revenue versus
+profit. So that's what I named the street to revenue versus profit. So you can give any name,
+like whatever you think intuitively is correct. So the reason we see one, uh, one point in the
+scatterplot was because we are aggregating everything. So, so to do, to, to, to, to, to,
+to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to, to,
+to get all the points. What we have to do is click on the analysis and right now it shows
+aggregated measures. Checked down. So by default, it, it is checked on by default. So we have
+to uncheck it to see all the points because we will in this case, we just want to do revenue
+and grow a profit scatterplot and not aggregate. Sorry. So if you just do that, you will see
+scatterplot like this, right? And if you are aware of, you know,
+uh relationships between the data and if you have read about the uh scatter plot previously
+what scatter plot does is it reveals relationships so what it shows is revenue for 2015 and revenue
+for profit for 2015 on y-axis so let's say so if you see this if you see the scatter plot right
+this basically shows how uh the revenue and profit are highly correlated because these are
+very dense and if like it had been like uh separated so then shown that you know these
+are not correlated so intuitively if you think right as your uh revenue increases profit also
+increases for a company so this makes sense for me but and the scatter plot also shows that you
+know revenue and profit are highly correlated and what else you wanted to plot right let's try to
+find out the uh trend for profit so how do we do that right so what is the trend for
+profit
+one limit so we can just show we can add a color basically to show different industries so you can
+see if a particular industry appears more profitable than lower revenues so this is a
+basically a revenue and profit scatter plot and the psc although we saw the trend this is a trend
+that you know these are highly correlated and that's what we made sense of this graph
+now moving on to next visualization but before
+this
+that i want to just make sure that all of you were able to follow until here
+any question guys
+so i see some questions in the chat uh scatter plot can you
+please show again short i'll maybe i'll do it again uh just let me do that first um thumbnail for you
+and so i'm going to remove this again remove this if someone was not able to follow you can just
+try it again so what we are doing is moving the profit to columns 2015 profit to columns and 2015
+revenue to rows okay awesome uh let me do that again let me just try this again i'm just going to
+load this in here hold on a second okay so that will do it again so once i'm done here i'll just
+because in the first run, you will not see that. So in analysis, I have to click on aggregate.
+So by default in analysis, you must be seeing this aggregated measures checked out. So when you do it
+for the first time, 2015 revenue profit here and drag the revenue in the rows, you will see some
+of these and you will see one point on the scatterplot, which is something we don't want
+because we want to in a scatterplot, we want to see the relationship and we need, we don't want
+to basically plot the aggregated data. You need to click on the analysis Tamil and uncheck the
+aggregated measures and you will see all the points. And this shows high correlation between
+profit and revenue for 2015. So I hope you are able to follow and Rupa is asking how to choose
+scatterplot. So when you have, when you're basically moved, I moved this, it already
+recommended me a scatterplot. It's not coming for you. You can just go here in the show me section
+and choose a plot you want. So, uh, I'm already checked on scatterplot. So that's how you can
+select W automatically recommends you a chart based on the data. You basically want to visualize
+and Subashini says my scatterplot looks like this. Is this okay? Uh, let me open this.
+It doesn't look okay to me. Are you plotting 2015 data?
+Looks a bit different from what we have. Subashini says yes. Okay. Uh, not sure. Like, uh, she's
+saying that PA she's 15 data. Okay. Can you please check? Uh, if you are mine look like this,
+you're actually your looks. Okay. It's very similar to what I have, but Subashini is a bit
+different. So maybe Subashini try it again. And, you know, like, um, let me know, like,
+if you see that again, and we will try to take that up later in during the UNA segment,
+they'll just want to cover the, uh, other, uh, visualizations they want to do. It's going to
+take some time.
+So happy to take that, like, look at it again towards the Q and a segment,
+but I would recommend, you know, try it again and see if that doesn't come up. We'll look into it.
+So I'm moving on to the, uh, next one.
+See some things in chat.
+Okay. So, uh, visualization three is top 10 companies by revenue. And what we have to do here
+is, uh, we have given all the steps and I really want you to follow this, but what ideas to
+basically visualize top 10 companies by revenue, right? And if you think top 10, basically we want
+to filter our data for top 10, right? So someone asked, someone asked previously how, what is this
+filter thing? So we're going to use that in this exercise. So, but let's, let's first do this. Right?
+Let's drag company name to the row shelf. So, but before that we need to, since it's a new
+visualization, we need to add a new sheet. And what is it? Top 10 companies by revenue. So let's
+rename this top 10 companies by revenue. And we will see something like this on the title of the
+chart. And first step is drop company names to the row shelf. Okay. So where is the company name?
+I don't see it in the measures.
+Because company name is categorical. So it should be in dimensions. And what is, I don't see company
+name. I see name, but what is name, right? So let's go to data source and check what is name,
+right? So we have all these fields and name, and this should be the company name, but we can just
+confirm it from the data. So yeah, name, name column is basically the company name. And if you
+also remember, we had a description field. You can also check that it says company name.
+And if you just go here and check the description field, what is the description? So this is
+basically description about the company and this is industry and this is the company name. So we
+need to drag this. So that's something we know now. Now let's drag to the row shelf, right?
+Was it row? Yeah. So let's drag name to the row shelf. Okay. We see something like this.
+That's all right. These are all the companies you see.
+I see something is in the chart. Let's look at it first.
+Can you add another field in the table and can you show us to please? Okay.
+Rashmi is asking, can you add another field in the table? I don't understand your question.
+Oh, you're saying that you want to basically add another field to data. We'll do that. Just wait.
+We have some exercises planned and we'll come to that.
+So we have this. So we just drag the company name.
+One minute.
+Yeah, which is the company name to the row shelf. Now we have to drag the 2015 revenue
+because it says top 10 companies by revenue and for revenue, we know like there are multiple
+columns since we are working with 2015 data, let's continue working with 2015 data for revenue.
+Okay.
+And let's drag this.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+2015 revenue to the column shelf like we said right so this is how it will look like now
+click on the sort button to sort in descending order of revenue okay so what is the sort
+button and you can find the sort button here this is basically you can just sort your data
+in descending order it says descending now you can sort in ascending and if you want
+the data to look like how it was originally just double click or click on it again it
+will come to this how it was in the raw data so you can sort from here and there's another
+option if you see these two options this is basically ascending order let's click on it
+it is ascending order and if you want to sort your data in descending order then click on
+this so there are three options how you can sort your data either click on this button
+which is ascending click on this button which is for descending it shows a tool type sort
+descent sorted descending by some of the different revenue with name
+and you can sort from here also so first time you click ascending order second time
+it's raw data third time descending coming back to the original phone so our third step
+was we have to sort it into the descending order so i'll just click on this and you know
+these are the we have sorted the companies by revenue and these are the top companies
+now next step is next step is to get the top 10 companies by revenue so we have sorted
+already the companies by in for revenue and descending order we have to just subset this
+or filter this data for top 10 companies so let's see how we can do that in tableau okay
+so right click on the company name pill and select filter so what we have to do we have
+to filter for the company name we have to click right click and you know select filter
+so are you is everyone able to follow until here just a quick check
+i see uess okay yes she said just to pause here sure yeah
+how to reduce size of chart okay we'll cover that in the later classes but idea is to you
+know get in for this scope of this classes to get you familiar with the fundamentals
+of tableau so we'll do that but we will come to those questions later in the follow-up
+classes
+okay
+let's just try to understand the make sense of this data and see, and get
+familiar with the tablet environment.
+That's the scope for the class today.
+Armstrong says, how did you get to the filter?
+Okay, sure.
+So if, if everyone is able to follow until here, now we have to, now we
+know what we have to do is get 10 top 10 companies by revenue.
+So we have sorted the revenue in descending order, and now we have all the companies.
+Now you have to get the top 10.
+So we have to filter on top 10 companies.
+So just play right.
+Click on the name name, which is company name and click on the
+first option, which says filter.
+So you clicked on filter.
+You will see a pop-up like this.
+Armstrong, are you able to follow?
+And how about everyone in the class?
+I see only a few people saying yes.
+In the chat.
+Is everyone there?
+Everyone following awesome.
+Awesome guys.
+So next step is we have to get the top 10 companies.
+So if you see there are multiple options, general wildcard condition, top, but top
+10, we have to click on top and just click on buy field and it says top 10.
+You can even do five and enter a new value, but for our use case, it's a
+we have to only get top 10 companies and 2015 revenue summer.
+So we have to get top 10 by some of 2015 revenue.
+So that's what we want.
+You can click on apply and say, okay, so it's, it has given me top 10 companies.
+So is everyone able to follow until here?
+Awesome.
+So, uh,
+these, let's say, you know, like an executive at a company wants to see what
+are the top 10 companies by revenue or what are the top 10 products by revenue?
+You can just, you know, have a slot ever chart ready like this, and you can just
+look at this daily, but the, you know, the categories, but when you were categories
+are beating, uh, in, in real time, or let's say, if you notice, you know, a
+big revenue drop from nine to 10 company, this might be a little bit talking point
+for a strategy, you know, like why is that?
+Why is that gap so large between 10th and 11th or 19 10th?
+So, yeah, you can do this.
+So we covered filter also.
+So once I added filter, you see this filter pin name has come.
+So we, it's, it shows basically we are filtering this chart by name.
+So you will see all the filters coming here.
+Armstrong says I cannot get the filter.
+Sure.
+Let's do it again, guys.
+Um, I'm going to remove the filter.
+Cool.
+Let's let's also see how you can remove the filter again.
+When you click on name, you can just click remove and just remove this field also.
+And I'll remove this also.
+So I'm going to start again.
+So first drag company names to the rules.
+I hope everyone knows name is the name company.
+So we are dragging this to the room.
+Okay.
+Next is we have to drag 2015 revenue to the.
+Um,
+column shelf.
+So let's do that.
+And you will see some of 2015 revenue.
+I hope everyone is able to get to something like this.
+And Armstrong mentioned that he's not able to get the filter.
+So Armstrong, uh, click on right.
+Click on name in this, in this pain and the name button, right.
+Click and click on filter.
+Are you able to do that?
+Can you please confirm in the chart?
+Okay.
+Margaret says, yes.
+What about you?
+Armstrong?
+Awesome.
+So next step is, uh, click on.
+So we see multiple pins here, like multiple tabs, general white card condition top, and we see multiple.
+Okay.
+Okay.
+So we see multiple fields, like top, none, top by field or top by formula in our use case, we need top by field.
+We need top 10 companies by revenue in 2015.
+So it says top 10, and you can also change this to, you know, top five, top 11 for our use case.
+We need only top 10.
+So top 10 by 2015 revenue.
+Some that's what we need.
+So you need to first click on apply and it will filter your data and you need to click on.
+Okay.
+So these are the top 10 companies by revenue in 2015.
+So Rashmi says, thanks a lot, Raj.
+You made this filter so clear and easy way because I was struggling with that today.
+I understand the easy way we used to do directly dragging and filter.
+Yeah.
+Thanks.
+Rashmi.
+Glad you liked my teaching style.
+Awesome.
+So, yeah, uh, this is, uh, really helpful.
+You know, anyone who is getting started, uh, from like non coding background is
+drag and drop thing is really easy.
+And, you know, you can start making insights of data by just doing drag, drag and drop,
+and, you know, start building visualization, draw some insights from this.
+And like, you can see right in this visualization, we now can see the top revenue making
+companies doing a certain, a lot of Mizuna interquery link.
+And these are, this can be your insight, right?
+For, if you want to share this insight, like these are the, these were the top five companies.
+By revenue in 2015 shared, but this, this is a good summary for a executive at a company
+who is analyzing this data.
+Awesome.
+So this is visualization three and we have two more visualizations, but if you have any
+other questions related to this topic, feel free to put in the chat and we're going to
+start with the, uh, next to visualization, any questions guys, I know most of you are
+able to follow, but if any other.
+Question comes pops up in your mind, you let me know.
+Awesome.
+Okay.
+So let's move on.
+So, uh, next visualization is, um, revenue growth versus company age.
+So let's do the first step.
+First, we need a new, uh, sheet.
+So let's click on new sheet.
+What would we name it?
+Revenue growth versus company age.
+You can rename it anything.
+But.
+I'm just going with the title in my slides.
+So revenue growth, whatever makes sense to you, just name it company company age.
+Awesome.
+And, uh, I know, I know like just someone just asked, right.
+I want to see how can I add a new column in the data.
+So we'll see that in this exercise.
+So we have to basically revenue growth, right?
+Let's look at a data first.
+So these are the, uh, these are the columns and we need, what we need is, uh, we need
+revenue growth and company age, right?
+So we know revenue, uh, revenue column are there for 2015, 14, 13, but do we have a company
+age?
+So we have ID name, industry description, year founded.
+So we have company year founded.
+Do we have company age in our data?
+Uh, I don't see any column, right?
+Which has company age.
+So we might need to add a new column, but let's think about how we can derive it.
+So company age can be calculated from today to, if you subtract from today's what year is today and what year the company was founded, you will get the company age in years.
+So that's what we're going to do.
+So we'll create a calculated field called company age.
+We'll right click in the data pane and select the select, create a calculated field and enter the formula, which we just discussed 2015 minus year.
+Function.
+So since our reference date is, you know, 2015 for analysis, we are using 2015 and getting the company age from 2015.
+So this is our formula.
+We're going to use to calculate the, uh, come calculate field, which is basically company age.
+So let's see how we can do that.
+Right?
+So I'm going, uh, into my revenue growth versus company age.
+And what does it say?
+Right?
+Click in the data pane and select, create calculates me.
+So if you come here.
+In the, uh, in the data pane, this is a data pin right click here, and you will see multiple options.
+The first option is create calculated field.
+Let's click on that and you can, you know, give the name of the new column here.
+So for me, it's company and how are we defining this company age?
+So let's call it company age, and here you can define the formula basically, which we just discussed, which is 2015 minus.
+We have to subtract it from which column.
+If you just leave it like this, it will start showing you like there's an error because I have not completed my formula.
+So any column you want to subtract it from, which is basically ear, it is automatically giving me a recommendation ear founded.
+Yes, I'll select that.
+And this is how a new column will be added.
+So how many of you are able to follow until here?
+Any doubts?
+Okay, HP says, repeat last step, uh, yes, she was saying, if you pause here, we can try.
+Yes.
+I'm taking a pause.
+Please take, please take your time.
+And I'm going to repeat this step again.
+So guys, this is your data pane and a right click on the data pane, and you will see fields, uh, pop up like this and create click on create calculated field.
+Once you click on this, you will see a screen like this.
+Okay.
+And it says calculation ones, which is basically asking your new field name, which is company C O M P a N Y company age.
+And here you have to give your formula.
+The formula we just discussed 2015 minus add square brackets.
+And what was the field here?
+Found it.
+So when, so once you, once you type in here, it will give you the recommendation.
+Just click on that.
+And because while typing, you may, you know, run into some.
+Errors, it will give you the exact name.
+So just click on that.
+Uh, otherwise you can type it also, but you know, sometimes you can make mistakes like, you know, ear found it.
+So it will show something like this.
+So when you use the right column name, it will appear in orange.
+So you don't have to, you don't, you can put spaces, but my recommendation is when you type here, you will see a recommendation like this, click on that and the field will automatically appear.
+You will not run into these areas where you have to put in spaces yourself.
+So you're going to.
+All that.
+Yes, she says, sorry.
+Uh, okay.
+Are you not able to follow your shoe?
+You don't need space for that.
+So just, I don't have space in the data pane to right click.
+Okay.
+So, uh, do you not see, or you can click, you can click on anywhere, like where there is no field, right?
+So just below the measures, just below the measures, you can just write.
+Click issue.
+Are you working on tablet online or on the desktop version?
+Does anyone else facing the same issue?
+Rashmi says, uh, okay.
+Yes, we can do it now.
+Awesome.
+Awesome guys.
+So let me add it again.
+Again, this company age can right click anywhere on the data pane.
+Even I didn't have space.
+Okay.
+So, so, uh, so Subashini, uh, so Rashmi has recommended just minimize the screen and you should be able to do that.
+So Washington, he says that can I take anywhere in the data pane and even I didn't have space.
+Okay.
+Okay.
+So super Subashini is also working now and 2015 minus a square bracket and right start typing here and you will see a pop-up like this double-click on this and this is your formula 2015 minus year founded.
+Uh, now guys, uh, click on apply and see, you will see a field like this has come up in the data pane company age.
+And after that.
+It also says calculation is valid, which means there was, it didn't, it didn't run into any errors and you just click on.
+Okay.
+Now let's go back to data source and see if there is a new field added here.
+So we see a new company, new field company age.
+So it is added and it is also showing the calculation, calculate basically.
+And if I go here, it shows company age nine years, six years old, two years old, three years old.
+So we have successfully added a new column in that data.
+Now let's go back to our visualization.
+So what we wanted to plot was, uh, now it says, uh, revenue growth versus company age, but it says drag company age to the column shelf.
+Okay.
+How do we drag it?
+We just double is a drag the company edge here and where it will drag us through shelf, right?
+Uh, no column shelf.
+So columns we have taken and now next step is drag.
+2015.
+Growth percentage to the roasting.
+So this is 2015 growth percentage, and you can just drag it to the roast shelf.
+So are you able to follow until here?
+Guys, these ping in the chat.
+Awesome.
+Awesome.
+So next step is change.
+The, uh, Mark type to circle.
+Okay.
+So you will see, there is a mark pain also, which has, you know, color size, label, detail, tool, tip shape.
+So what it says is, you know, uh, change the mark type to circle, which is basically this rate.
+So good.
+So you can select from the pin circle.
+Now something like this will come up, right?
+It's again, you know, it's aggregated because both are.
+Measures.
+So it's pieces repeat what we took in row and column, please.
+So in column, uh, we took 2015 growth percentage.
+We took it and, you know, drag it here and for, and, and in the columns, we took company age with the field.
+We just calculated, right?
+We just took it from here and dragged it into the columns.
+Pain.
+So that's what we did.
+HP.
+And now what we have to do is go to the max pin and select from dog drum, drop down the circle.
+So this is how it will look like in your data.
+Basically we are getting circle here.
+That's what we did.
+Now, moving on to the next step, drag the company name to the detail mark, right?
+And, uh, basically here is the, uh, company name.
+Where is the company name here in the dimensions?
+And we have to drag it to the detail mark.
+So if you see this as detailed, this is tool tip color size label for this, I would recommend, you know, like there
+are.
+And if you read these dogs, I will just add it in the chat.
+I'm not going to cover each of these things in the class because I want to cover as many as I can.
+And this will make sense to you, but I would recommend, you know, read this, uh, documentation, basically getting started dogs for W and, you know, we'll get familiar.
+What is dimension fields, major fields, calculated fields, and we may not be using all of them right now, but if you're not able to understand anything.
+I think just go and refer this.
+So coming back, uh, drag the company name to detail mark.
+So what is the company name here?
+And we have to drag it to the detail mark so you can drag it into color size label.
+We just need it in the detail mark.
+Now we have done this.
+Okay.
+What's next?
+Uh, then drag industry to the color mark, right?
+So what is industry industry is this it's again, a dimension now drag it and it bring it.
+To the color mark.
+So why are we doing this?
+Let's say add all members.
+So we have added all members.
+So what, what we are doing is basically we have, we are looking at revenue growth by company age and by industry is color coded.
+So that's what we have done so far.
+I see everyone able to follow until here.
+Awesome.
+Awesome.
+Awesome.
+I see a couple of uses.
+Nice.
+Okay.
+She says, cannot, can you repeat nine Armstrong?
+Can you repeat?
+Sure.
+So let's remove this.
+They're moving everything.
+So.
+First step is we have to calculate the, Oh no, this is, yeah, this is the one.
+So we have already calculated the new, uh, basically field goal company age.
+That's done.
+I hope all of you are able to follow until that.
+And we drag company age to the column shelf.
+It will come like this and what else you wanted growth percentage.
+So drag the 2015 growth percentage here, and you will see something like this.
+And in, and in marks, go to the dropdown and click on circle.
+So it will come, come something like this is something related to this.
+And now what we have, what you have to do is drag, uh, change the mark type to circle.
+And after that drag company name to the detail mark.
+So in the marks pane, we have color size, label, detail, and tool tip.
+What we have to do is drag the company name.
+Company name is basically name and you drag it.
+You can drag it to any of these options.
+Just drag it to.
+The detail map is we have done, and you see something like this.
+And this is a scatter plot for company age and growth percentage.
+So, so Washington will cover these, uh, uh, this is just for visualizing the revenue
+growth by company age and should, should be able to see patterns like ear wise, like,
+like, and I will explain that once we, you know, like come to like, uh, make sense of
+this visualization, I'll come to that.
+So let's wait for some time.
+Then this, we have name and drag industry to the color map.
+So industry similarly to the color map.
+So, and click on add all members.
+And now if you see this is company age company, which is one year old, and this
+is the revenue growth and it's calculated and it is also color coded then revenue,
+uh, the company, which is two years.
+And if you click on each of these, right, you will see industry name of the company.
+What was the growth percentage?
+And it's.
+This was two years old.
+So that's what we are seeing here.
+And this is what, something we wanted to make sense of, because we wanted to see, is there
+a relationship between companies age and revenue growth?
+But that, so to answer your question, so Washington, this is why we are using detail map,
+basically in name, because we want to visualize like this.
+So, uh, we have, uh, how many of you are able to follow until here?
+Any doubts, errors?
+I see.
+So we have a lot of things that we want to show you.
+So if you click on this.
+The only thing I left is adding a trend line by right clicking on the chart and selecting
+an art trend line.
+Awesome.
+So we need to add a trend line.
+And how do we all the trend line?
+Just right.
+Click on your chart, right?
+Click on the chart and you will see something like trend lines.
+It's just click on short trend lines.
+So what, what it is doing right now, it's, it's creating a trend line.
+All the.
+one, we just need one trend line, which shows the relationship between company
+agent growth, 2015 growth percentage.
+So again, what you have to do is click here on go to trend lines and no one
+minute, I think you have to show trend lines.
+Yeah, I did all the trend lines.
+Yeah.
+So once you're here, you have added a trend line, click on any trend line and
+edit all trend lines.
+And then, you know, just remove this, allow a trend line for color, because
+right now what it is doing is it is doing for all the industries.
+We just need one trend line for companies agent growth percentage.
+So if you do this and click, okay, you will get a trend line like this.
+So what it is basically.
+Okay.
+I'll rush me walk through this again, but let's just look at the
+visualization and try to make sense of it.
+So basically I unchecked and, you know, basically allowed only one trend line.
+So which basically, you know, gives us the best line fit for this entire
+scatterplot and which results in, you know, the single black line you see.
+And it's basically a slightly negative trend, which indicated on average older
+companies, if you see this as company age.
+The company, which is one year old, two year old, three year old, and, you know, up
+to 17 year old, right.
+It says basically trend line shows app on average, older companies show a bit slower
+growth because this is growth percentage and then younger companies in the data set.
+In other words, you know, each additional year since founding correlated with small
+decrease in growth metrics.
+So growth metric goes down as, as the company's getting older, that's what we can
+derive an insight from this visualization.
+And you can also intuitively think, you know, like startups, right.
+Which are founded recently, like one year old, two year old will have higher growth rates
+compared to companies, which are more established, which may see smaller or
+speedier growth.
+So that's what we wanted to show this like by this visualization.
+So, yeah, that's what we see is small decrease in the trend line.
+So that's how it is helpful.
+And I'm going to do this again, guys, but before that, how many of you were able to follow until here?
+I'm going to do this again, guys, but before that, how many of you were able to follow until here?
+I'm going to do this again, guys, but before that, how many of you were able to follow until here?
+We were, say it's good for now.
+How about others in the class?
+You service saying, if you're doing this for company, uh, will they give you instructions
+of what they want to see, or will you just decide on what you want to interpret?
+Interpret.
+Yeah.
+So like, you know, like if you're, let's say you are working in a company and you want to
+analyze your data, you usually have some starting points, right.
+Um, let's say, um, so when.
+You do exploited data analysis, right.
+You want to visualize some things to see, like derive some insights out of it.
+And this is exactly what you are doing with the raw data.
+So you come up with, you know, these are the things I want to visualize without even, you
+know, getting deep into the data, doing any coding.
+So this is something you should do like basically intuitively.
+What else, what are the things which are important to the businesses?
+What are the metrics which are important and show scatter plots, bar plots based on what
+makes sense more.
+So that's how you.
+Would start.
+No company will give you instructions on that.
+So it's your job to figure out what to visualize, or maybe if you're working with a client, then
+they want, you know, a dashboard like this.
+So sometimes they will give instructions, but ideally you should be the one, you know,
+telling them these are the things we can plot.
+What, what do you, what does that make sense?
+So you send a proposal first, you know, these are the metrics you want to show, and you will
+have a discussion with the client and they will finalize like, okay, these are the things we
+need on the dashboard.
+Then you start building it and start putting it in dashboard.
+Finally, today we are just looking at the sheets, but like individual visualizations, but these all can be put
+together in a dashboard, which is generally the requirements from a client.
+So we have already, already like five minutes left for the class.
+I am going to open the Q and a segment now and stop here.
+I think we've covered four visualizations.
+If you have access to, uh, you have access to PPT in the LMS, just try out the fifth one.
+Okay.
+It's very easy.
+We have covered most of the things, so there's nothing new.
+It just says, says, show me if there are any doubts, we can cover it in the tomorrow's class, but I would recommend
+you like, you know, try out the visualization files.
+Yeah.
+So I'm going to open the stage for the, uh, questions, uh, drop your questions in the chat.
+I'll address them one by one.
+And if you still have any further doubts and want to discuss specific challenges, I'm going to share this, uh,
+Calendly link.
+Which you can use to, you know, uh, set up one-on-one sessions and I'll just share this in the chat.
+So feel free to book a slot if you're facing any difficulties.
+Yeah.
+And additionally, you will receive a feedback form in your LMS after this class.
+So take a moment to fill it out.
+Your feedback helps us to, you know, uh, basically improve our future sessions.
+And understand how to best support you in your learning journey.
+So, yeah, I'm open to questions now.
+Feel free to ask in the chat.
+Thank you, Sammy.
+Thanks.
+So Washington, uh, happy say send a dataset link, uh, happy, uh, if you have access to the LMS, you will see the slides.
+Slides have these, uh, data set link, hyperlinked, just lick it, flick, flick from there.
+And if you will be ready, directed to the dataset.
+Thanks option.
+So, uh, someone is saying I'm getting very high age above 2000.
+Are you subtracting from 2015?
+You have to make sure your formula is correct.
+And I would recommend, you know, just follow a lot.
+So, uh, if you are watching the video later on, you should be able to figure it out.
+Maybe you did not add any, uh, square brackets.
+You may have missed out on something like that.
+That's what I saw.
+Like there's, I didn't see any company.
+If you see something like that for a couple of them, that could be an outlier.
+So we'll have to inspect the data for that.
+What is the PPD in LMS Alberta is asking.
+So Alberta, I was presenting a presentation today.
+And that for that we have, uh, will be available in LMS.
+So you can, so some people were asking that, you know, they wanted a link to the data set.
+It is hyperlinked on that, uh, basically, uh, slide that at 10, a one to 10 X startup data.
+So you can click on that.
+It will be directed at Google sheet.
+You can download from there.
+I need to access the video today.
+Please.
+Thank you.
+You can access the video later on.
+It would be available for you in the LMS.
+I guess.
+Would you please?
+Share the calendar link.
+Uh, Rupa, I think you can reach out to the, uh, one to 10 X supporting for that.
+Where is the field maps option in the show me tab for the next task.
+Okay.
+So, uh, if you go to the show me tab, there are a couple of maps available.
+Just click on that.
+And that is your map basically.
+So Washington thanks, Alberta.
+Thanks Malik.
+And if you're not able to figure it out, we can, you know, spend some time in tomorrow's class, you just covered that last visualization and some will, you find it useful.
+Uh, what was the link you shared?
+My PC got disconnected.
+Uh, the link I shared was to data sets and it is hyperlinked in the PPT.
+So you can just click from PPT and, you know, uh, check that.
+Yes, we, you should be able to, you should be able to access the calendar invite.
+Uh, I think, um,
+Time is same, but you should confirm with the, uh, one to 10 export or supporting.
+Any other questions guys, or we can just wrap up the session.
+Okay.
+So thank you so much for your active participation and engagement today, guys.
+I truly appreciate your time.
+And.
+And I look forward to seeing you in the tomorrow's session.
+So happy thing.
+What is the assignment?
+So we have, uh, one visualization left.
+Maybe you can give it a try in your free time.
+And it's not, maybe we'll try to cover it tomorrow.
+Yeah, it was the visualization five in the PPT.
+So you can refer that and, you know, give it a shot.
+Awesome.
+You can get the data set from the PPT.
+Link is hyperlinked in.
+The PPT.
+So you can just check from there.
+Awesome.
+Awesome guys.
+Uh, just an interest of time.
+I'm wrapping up.
+We'll see you tomorrow.
+Thank you.
+Everyone.

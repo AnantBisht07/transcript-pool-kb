@@ -1,0 +1,166 @@
+# language=zh
+# probability=0.9683
+
+好了,我们先解释一下,首先学了一些基本的
+你应该大概知道什么是frontend,什么是backend
+frontend有什么?有HTML,就是一个网站结构
+CSS,让网站更好看,还有JavaScript,加一些互动性的功能
+现在我们如果加互动性功能,直接用JavaScript的framework
+一是用react,一是用view
+我就喜欢用view的,因为我觉得它写得简单一点
+但其实现在是没所谓的,因为都是AI写的
+所以也没所谓,只不过我是比较熟悉view的
+我们其实第一个点很简单,就是这些这么简单的webapp
+checkbox的话,我们可以叫它做一个简单的一页的page
+用view3的framework,view就出到第三代
+我纯粹跟你说,用view3的framework
+直接CDN,directly on the page,就是什么意思呢?
+因为其实如果做这些的framework
+有什么分别呢?
+有什么方法可以做呢?
+一是可以装很多东西,有node package那些
+一是就直接简单的html,就这样轮着这个framework就可以了
+什么html轮着framework呢?
+如果在programming的角度,其实就是这一句
+就是把script轮下来
+一个很简单的落法,就是做一些简单的app非常好用
+所以我就用这个方法
+然后用try win css,就是这个比较出名的cssframework
+就是让你做layout做得快一点
+它做layout一开始,它已经pre-build了很多不同的components
+给你,就可以直接拿来用
+现在的LM通常都是train,就是这些cssframework train得很好
+所以我就直接叫它用这个
+然后后面都是解释这个checkbox做什么
+然后就用open router的API
+用这个model
+用launch streaming mode,为什么我会知道是launch streaming mode呢?
+其实就是因为我做之前,我都看一看
+这个open router的documentation
+看一看是什么
+接着之后我们就
+API就叫它hardcode到in a variable
+那我就可以改
+为什么要这样做呢?
+因为我想跟你说,其实我们这样写出来
+第一个program这样写出来呢
+是不安全的
+为什么不安全呢?
+那我们首先呢
+你要想想,其实这个program在做什么呢?
+其实它,我们很快地高估那些code
+一开始这堆是它用的script
+或者用trivin,用vue3等等的script
+中间就是那个结构的HTML
+那个checkbox的结构
+这里是check with AI
+这里是check with deep sea,check with v3
+就是这些东西,行不行?
+是它的结构来的
+那最后呢,你看到有个button
+这个button就是这个
+add kick,这里就是当它一按的时候
+就会行这些这样的功能
+这是一个功能来的
+那我们先不要理什么功能
+那下面呢,其实这个style呢
+就是那些layout
+那你再look下去就是这些script
+就是这些java script来的
+那java script呢,现在就是用了vue的写法
+那用vue就可以call它的API了,行不行?
+那call这些API呢?
+刚才我想说什么呢?
+为什么这个是不安全的写法?
+因为,因为什么呢?
+那个API key就是放在frontend里
+那,就是什么意思呢?
+就是其实这个网站,如果你是live了的话
+被人用的嘛,被人用的话会怎样?
+被人用的话呢,就是那些人呢
+是会download了frontend这些code的
+因为frontend其实就是个browser
+去renderfrontend的program
+那理论上它会download这些code的
+当它download了这些code呢
+其实它rightclick,vue paste source
+就是frontend这些code来的
+那其实呢,你会看到呢
+哇,大大一条API key里
+是不是很不安全呢?
+那所以呢,我就是说
+这个是不安全的写法来的
+但是因为我们第一次试做呢
+不要紧了,就是我们自己用而已嘛
+那我们没所谓的
+那但是我就是说呢
+如果你做这些API call
+牵涉到你的API key的
+那有一个很大的原则就是
+这一堆的API call不会在frontend里做
+不会在frontend里做
+会在backend里做
+我frontend要做的就是
+按这个按钮,然后call
+我可能自己写的一条API
+然后是一个backend的API
+然后在backend里呢
+就会去做这个callopenrouter的动作
+因为backend的code呢
+就在server里走
+那所以呢
+人家就看不到你的那些key了
+这个是一个很重要的概念来的
+就是那些security的概念
+那这些high level的概念呢
+我会在做不同的AI应用
+慢慢慢慢sum出来给你们
+那我们呢
+刚才都看了那些code
+那我也看一看openrouter的API
+那其实呢
+其实现在大部分人
+大部分的AI的应用
+都是跟openAI的standard的
+其实呢
+我就希望你看得明白
+多少少这些这样的documentation
+所以呢
+我想想都是再补多几个
+programming的概念给你
+那我会补四个programming的概念的
+那之前我有一个AI crash course
+其实都是有讲这四个概念的
+那就是
+那就是这个variables
+functions
+if else array object
+和json data
+那很短的
+每一个的
+即是每一个的介绍呢
+我想都是十分钟以内
+再加一段youtube片
+那这四个concept呢
+我觉得呢
+我想想下呢
+你都是要学完先
+那我就可以呢
+即是解释得更加彻底给你听
+是
+那所以呢
+就
+我们再去片
+补多这四个的
+再看完这四个概念
+那如果你本身懂的
+你本身写过少少program
+或者是
+本身已经学过这个course
+看过就不用看了
+那如果没看过呢
+你就看回这四个概念
+variables
+functions
+if else array object
+行不行

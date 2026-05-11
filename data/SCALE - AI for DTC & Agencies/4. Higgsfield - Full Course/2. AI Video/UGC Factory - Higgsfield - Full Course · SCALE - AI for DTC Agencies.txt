@@ -1,0 +1,100 @@
+# language=en
+# probability=0.9995
+
+Hey, in this Higgs field training, I want to show you their UGC video builder.
+So you can create UGC style videos right inside of Higgs field with kind of a guided path, right?
+They have an app for this.
+I will say the one that I built in our community with Airtable and N8N is a lot better in my opinion, but this is a Higgs field course.
+So let's go through this tool.
+So I'm going to go to video at the top and you can see they're calling it the UGC factory.
+So let's click into there.
+And again, this is kind of a guided path where you provide, you know, an image of a character, potentially a product as well.
+And the audio, what do you want it to speak?
+And it will use Google VO three to create the video.
+So the first thing you want to do is select.
+A template, which is really, you know, kind of a setting, right?
+So general selfie, why don't we do, let's just stick with general for now.
+And again, you can choose the model down here right now.
+It's it's Google VO three and Google VO three fast.
+I'll stick with Google VO three.
+I'm going to keep seven 20 selected and click on next.
+Now here is where you can upload an avatar.
+Okay.
+And a product here's the avatar box.
+Here's the optional product box.
+So why don't we test both just for the heck of it?
+So I'm going to upload an avatar and then a product.
+All right.
+So I'm uploading my avatar right now.
+And then for the product, let's stick with this prime energy drink.
+So obviously we want to see if Higgs fields can handle her holding the prime drink, and then we'll give it an action in some text to read.
+All right.
+So Higgs field is going to prompt us here.
+To combine the image, meaning that she will be holding the image, right?
+And when you feed a reference image into Google VO three, just broadly speaking, and you want your character to be holding a product, you should generate that image first, right?
+Of the character holding the product.
+So it looks like Higgs field is going to generate a couple of variations for us.
+All right.
+So you can see, we've got our four images here.
+Let's zoom in a little bit and these do look pretty good, I must say.
+So I think the.
+The first one looks the most natural, her kind of holding that product.
+So now we'll hit next.
+Now let's describe an action.
+I don't want her to open the drink.
+I don't want her to sip the drink.
+I just want her to hold it in front of the camera.
+She is holding the drink in front of the camera, but she does not open the drink.
+She does not drink the drink.
+She does not manipulate the drink in any way.
+And this is just overall guidance.
+When you're trying to do AI video with a product, especially a consumable product, you don't want the AI.
+To try to have your avatar consuming the product or even opening the product or manipulating the product because it's not going to come out.
+Well, all right.
+So that's our action.
+Let's click next.
+Now this is the speech, right?
+What do we want her to say?
+So this is VO three, right?
+So we're, we have up to eight seconds.
+I'm just going to go off the top of my head.
+I love this prime energy drink.
+It's my favorite drink.
+When I need a boost of energy, I found it on Tik TOK shop.
+All right.
+So I think she should be.
+Yeah.
+I think she should be able to get out all of those words in eight seconds.
+Then we're going to click on next.
+Now the voice type here.
+So first we have voice type.
+You can see we've got whispers, rough voice, harsh voice, soft and clear.
+I'm going to stick with auto.
+Then we have emotion.
+Okay.
+So how your character should sound and feel, I'm going to say excited in, you know, Higgs field is just giving us a UI for the backend prompt.
+This is effectively what it's doing.
+It's taking our inputs and then generating the prompt on the back end, using our input language.
+I'm going to have her speak English, American English.
+So you can select that here.
+Let's go next.
+And then a background sound.
+I don't really want a background sound because she's inside.
+So let's click on generate is going to cost 58 credits.
+All right.
+So let's fire that off and wait for it to generate.
+All right.
+So we can see that video come in.
+Let me just turn my volume up real quick.
+Well, I love this prime energy drink.
+It's my favorite drink.
+When I need a boost of energy, I found it on Tik TOK shop.
+All right.
+Pretty good.
+I think that workflow was actually very smooth for the Higgs field UGC builder.
+So the VO three quality is solid.
+I do think the product fidelity with VO three, when the character is already holding the image in the reference image is very, very good.
+It's definitely better than Sora two right now, in my opinion.
+So I think this came.
+Came out well, I think the workflow in Higgs field is pretty smooth.
+So if you do have a Higgs field subscription, give it a shot.

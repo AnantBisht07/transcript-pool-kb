@@ -1,0 +1,90 @@
+# language=en
+# probability=0.9995
+
+Now when you're opening up DaVinci, you're going to want to create your project and there's a
+couple ways you can kind of shortcut this step and we're actually providing one of them for you. So
+we use something called a project template. Now this is a really fancy way of just saying it's
+a project that's completely blank. All we do is when you open up DaVinci, you have your option
+to create your project and it'll have like the untitled project or whatever. But what we have
+is we have another project that we've labeled project template and it has a couple things.
+It has our folder structure already in it. It has a couple of our sound effects libraries already in
+it for the one that we use internally. Maybe it has some text templates. We mentioned briefly
+about adjustment clips and how you can use those multiple times. So we've got some adjustment clips
+already in there. We've got some of the tools that we're constantly using and having to reuse and
+reuse over and over again. Those are already in the project so that when we just copy and paste
+that project template, we've already got that stuff all ready to go. We don't have to do any
+craziness with snap.
+Captions or any of the different other weird setup stuff that we have to do because it's all
+already in the project. So when you open it up, you can see here I've got a title called project
+template. So what you're going to do is you're just going to copy it, paste it and rename the
+file before you open it and that is literally it. That's all a template is. It's nothing fancy. It's
+just a project that you're just copying over and over and over again. Now you do want to be careful
+not to overwrite that. If you actually open up the template and start doing stuff in it,
+it's going to mess you up down the road.
+So just make sure that you keep that template free from edits or any extra stuff and you just
+copy and paste it constantly. It's a great way to actually get all the stuff ready and moving into
+your edit really quickly. Now I want to go over a couple of the details that we're talking about
+within our project, specifically with our timeline because we want to make sure that this is set up
+properly because if we don't do this properly, we're going to have some problems. Now there's a
+couple of stuff that we want to set up properly to make sure that everything's going to work with
+the stuff that you're going to be talking about in this course. So some of our color spaces,
+some of our extra workarounds.
+Timeline, some of the best practices. So let's dive into it a little bit. We're in our project
+settings. If you don't know how to open up your project settings after you've got your project
+already, you know, open and stuff, there's a little gear icon in the bottom right. You can go
+ahead and click that and you've got all of these settings going on right here. This is what I'm
+talking about. So number one, we're going to be setting our timeline resolution to 4k. It's just
+the preset one in there. I don't change the vertical resolution. I keep that here. Even if
+you're doing a vertical project, we have a vertical timeline for that. So you don't really
+need to change your project settings. So keep this the way that it is. Don't mess with this.
+Even if it is vertical, it can cause some issues when you do stuff later. So just keep it the way
+it is. And the next thing that I want to highlight here is that we actually do a frame rate of 30
+frames per second. Again, we talked about NTSC versus PAL. Depending on what region of the
+world, this will either be 25 or 30. For us in North America, we operate on either 24, 30,
+or 60 frames. We like to do all of our projects in 30 frames per second.
+And for that being on Instagram, it's locked down to 30 frames per second. And so if we export at 30
+frames per second, we're going to be in a much better position for having really smooth motion
+and a really cinematic experience on there without having any of that kind of like frame stuttering
+with having mismatched frames. So we do 30 frames per second. So keep that on there. The next thing
+is that we're going to go to the color management tab. And there's a couple things that we want to
+change here. First of all, on our top thing here, we want to make sure that our color science is set
+and not YRGB color managed. This is going to be necessary. Without diving into too much detail,
+our workflow that we're using, we need to not use the color management profile. However, there are
+some workflows that require it. So just pay attention when you're doing this. This is one
+of the things that can really screw up stuff down the road. A couple other thing here, we're
+going to have our DaVinci WG intermediate, our wide gamut intermediate. That's what we're setting
+our timeline color space to. And then our output color space is rec 709 scene. This is a new update
+to 709 scene. So just real quick, just make sure that you've got that set properly. And now finally,
+the last thing that we need to get set up properly is our lookup tables. If you go down here to 3D
+lookup table interpolation, make sure you have that set to tetrahedral. Don't ask me why. I don't
+know. It's what a certain LUT requires us to have it in. So just make sure that you have it that.
+And when we go over that in the color part, everything will work properly. If it's not
+working properly, double check this because that might be throwing it off. Now that we've got
+our timeline here, we're going to go ahead and add a new color. And then what I like to do is I
+like to actually go through and organize my footage. So there's a couple of ways you can do
+this. You can do this in a folder method, or you can do this on the timeline method. So what are
+those? If you watched the lesson where I talked about the cut page or the edit page and doing
+stacked timelines, you can actually have multiple timelines where you're dragging clips from each
+timeline onto your timeline. So what that looks like is if you grab another timeline here, again, we
+have this set up because we've got our display tech stacked timelines.
+We're going to go ahead and add another timeline row below here. And you can create a new timeline
+here and bring in all of your shots that are grouped together, like your kitchen shots or
+your bedroom shots or your bathroom shots and do stuff that way. I'm not going to do that for this
+project, but just know that is something that we are kind of experimenting with right now. And
+we're really liking the way that the workflow feels. For simplicity's sake, I'm just going to
+go through and look at some of the folders that we already have going on. Right now, we have all of
+our different formats. We've got it split up to agent dialogue, agent miscellaneous, daytime and
+nighttime. This is a super basic organization structure. But what you can also do is organize
+by room and go each room, kitchen, bedroom, bathroom, like I said earlier, and just do bins
+instead of the individual timelines. So let's go ahead and do kitchen. I like to start with
+the easily recognizable spaces. We're going to scrub through here and grab all of the kitchen
+stuff. So that looks like it's facing towards the kitchen. So grab that, put it in the kitchen.
+Here. Now this one's a little bit different, right? Because it can be the kitchen or it can be
+the living room. So I like to think about what is the subject? How am I going to use this? What
+I might use this as, I might bring this all the way as a reverse speed ramp into the kitchen. So
+I think I'm going to use this as a kitchen shot. So I'll grab that. This one is definitely a living
+room. That one's definitely kitchen. So what you can do is go ahead and go through all of this
+stuff, all of the files. I'm not going to make you do this. I'm going to go ahead and go through
+it. You will watch me organize all of this stuff, but you can create all the folders for all the
+different rooms. It's going to make your edit a lot smoother in the long run, or you can go
+and try it and do the timeline method.

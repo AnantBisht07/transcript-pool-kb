@@ -1,0 +1,127 @@
+# language=en
+# probability=0.9995
+
+to cursor ai we actually want to plan a little bit produce a simple product requirements doc
+if you're a product manager you probably know what i'm talking about cursor ai works a lot better
+if you define the requirements very clearly if you ask it to do both creative thinking to figure
+out what kind of requirements are as well as implementing the code quite often it won't
+deliver exactly what you need and to do that i will show you my thinking process of how to produce
+this prd as well there are some ai generate ui platform like galio which you can use to get some
+inspirations to understand what key components exist in this app that you might miss for example
+i can go to text to ui choose mobile and give description a mobile app for students to take
+a photo of exam or math questions and get ai to provide answer and click on generate and then it
+will spit out a few different screens to confirm if they cover what you want talk about a camera
+capture screen and then image preview and confirm
+information screen to ensure the image capture is correct then it will show a screen for question
+analysis and then answer display screen as well as screen to display the detail solution and history
+and archive so this kind of give you a good sense about what are the key screens or pages that we
+need to implement you can also give feedback as well answer display screen and the detail solution
+screen together into a chat ui and generate now you can see i generate all the screens that i need
+like a
+photo taking screen the confirmation screen the processing screen as well as the answer screen
+and they provide a way for you to open in figma as well if you want to iterate based on that i
+found it mainly good for some kind of inspirations the actual ui quality provides kind of not that
+great i think we can get some inspiration from those existing applications that has been proven
+pretty popular in terms of ux directly it has this main ui where i can switch between different
+subjects but we can start with just math and then i can take photo where it will
+give me this little dragon area for defining the binding box and i can confirm or going back
+and if i confirm it it will spit out answer for me so this is pretty good examples i'll just take
+a few different screenshots use this as base to write down the requirements before we do that i
+want to firstly set up a x project which is the thing we're going to use to set up an ios app
+so if you haven't downloaded xcode you can go to app store to download xcode for free
+and then we will click on this create new project button
+and for team if you already have an ai developer account you can choose the ai developer account
+you have otherwise you can keep it on for now then i will create a folder okay so now you can
+see this project has been set up the way ios app structure is that you have this kind of main
+folder but also test and ui test folder which you can ignore for now you can try to click on the
+button on top left corner to preview the app as well which will bring up this simulator this app
+won't have anything yet, only hello world, we define here.
+And after that, this is where we will start actually working on our application.
+And first, we want to write down very detailed product requirement documents.
+And I will firstly create a folder called instructions, and then create
+a new file called instructions-md.
+And normally I would start from something like this.
+So I will have project overview, what are the project we try to build, and then
+break it down into very detailed core functionality, as well as the
+requirements for each functionality.
+And in the end, I will include some documentations for the package
+or API service that we are using.
+We are building an iOS app to help students take a photo of math question
+and get AI to answer the question.
+The key folder is in AITutor slash AITutor.
+The main file is in this AITutor apps dot Swift, which is
+something that I created already.
+And for this project, I write down four core functionalities.
+I need a home screen that has camera open right away.
+So first screen of the app should open up.
+At the top, there should be a text displaying, take a picture of your
+homework, and there should be a button.
+At the bottom, to take a photo.
+After photo, it should take the image review and confirmation screen, where
+users should be able to kind of drag and drop to crop image.
+They have a confirmation button to send image to the AI model.
+We have AI tutoring, answering question UI, as well as history UI.
+I'm going to include some kind of documentations as well.
+For a code example of open structured output, as well as how
+to send image to open AI model.
+Those are just examples I got from the open AI documentations.
+This is pretty good.
+You can start with this right away.
+Also go to cloud to flash out more detail for documentation, making
+sure it is more friendly to the cursor.
+So I will paste in the original first version of documentation I write.
+Structure my project files.
+Try to keep it as clean as possible.
+If you have a lot of different files and dependencies, it is a bit more struggling.
+So I wanted to generate a file structure cursor where to put which file.
+And what's really good is that you see the clouds, they are flashing out the
+file structure that I can use to actually guide the cursor.
+Here, probably a bit more instructions should be inside another AI tutors root
+folder, but update that for me, which is great.
+Next, I wanted to rewrite documentation a little bit to add in
+more details that I might be missing.
+So I would say, help me write a detailed implementation guide that any iOS
+developer can understand without ambiguities, that the documentation
+should give an overview about the purpose of application, the doc
+should include file structures.
+The doc should be based on the original instruction I give you grouped by
+core functionality and its pages with detailed instruction for each part, explaining
+core functionality and high-level architecture of each file.
+Each one should be numbered so I can refer back easily.
+And doc should be clean to the point, only include information that is necessary.
+Map back to the file structure defined earlier.
+And you can review to see if any part is a bit weird.
+It says GPT-4 vision model.
+So I will give it additional instruction.
+Please adjust documentation and making sure GPT model always use the specific
+model that support open AI structure output.
+Make explicit note to tell the developer.
+Okay.
+Developers about this.
+Yes, please generate the doc for me.
+Okay, cool.
+So now I can copy this doc over.
+Should be pretty clear without much ambiguities.
+And also put a three mockups and screenshots that we took
+earlier to use that reference.
+And the last part, which was kind of optional, but nice to have, you can
+also create a file called doc cursor.
+This is where you can put some additional instructions, almost
+like system prompt for cursor.
+If you go to settings.
+There will be, there's a section called rules for AI.
+So whatever you put in here will be the rules given to cursor across all the
+projects, if you turn this on will be project specific rules.
+And in this one, I can go to cursor.directory and I'm going to search for
+Swift, they'll basically have this kind of system prompt that you can include.
+Theoretically should improve the performance a little bit.
+It's a bit hard to say how much did it improve.
+No clear reason why not doing this.
+So I'm going to copy paste the documents in, and the only other thing is that the
+folder name here is not.
+Not exactly correct.
+I'm going to remove the dash line here.
+Otherwise it will create a file in the wrong place.
+Okay.
+So now I think everything is ready.
+We can start getting cursor to build out.

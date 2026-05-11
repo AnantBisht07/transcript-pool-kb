@@ -1,0 +1,699 @@
+# language=en
+# probability=0.9995
+
+So imagine having four legendary hedge fund managers at your fingertips that are able to
+analyze your portfolio. So I built this quant hedge fund agent and by the end of this video
+you're going to have exactly the same thing because I'm going to show you how to build this
+thing from scratch. I'm not going to leave anything out. So I'm going to do a quick demo of it, show
+you exactly how it works and then we're going to build this thing from scratch. So basically you
+interface with this thing or you speech this thing on telegram. You would send like one of
+five commands I think it is. So you can get it to add to portfolios. You just put slash portfolio
+then you put the stock symbol and it adds it to your super base database so you can keep track of
+you know your investment portfolio. And then once you've added it to the database you can just put
+slash analyze or slash risk and you can just get an analysis on your portfolio. And you're going to
+get this from you know four different angles as well like you know Bill Ackman looks for activists
+opportunities. Warren Buffett looks for value investing. Ray Dalio looking for like macro
+economic events. Then you've got Calumet.
+kathy wood who's innovation and growth focused as well and then it spits out this report to you
+on telegram so i'll show you what that looks like in a sec um so basically what you would do is you
+go in telegram like say for example you can add this portfolio so you'd put slash portfolio put
+the stock symbol and then put the quantity like that and then this is going to add it to your
+portfolio so i've already added it i've sent that command um so i'm not going to do it again because
+it'll error so i've already added this but that's how you would add a symbol you'd put slash
+portfolio apple or whatever your symbol is and then the quantity so i'm just going to press
+analyze so we're going to get this thing to analyze for us and it's going to analyze what
+did it say to my database already so let's have a look so let's press analyze and let's see what
+this thing does so what it's doing here is it sees the commands it's saying analyze so it knows to
+go to these nodes and these basically grab market data so you know get commodity data from polygon
+and i think it's called massive now they've changed the name but this grabs like stock data
+this grabs any crypto data this grabs any international data and this
+is a stock data and this grabs any crypto data and this grabs any international data
+news api that we perform new sentiment analysis with as well and then it runs it through the
+agent so these are obviously you're trained with the personality so bill ackman you're an activist
+investor founder of persian square confident analytical focus and then it basically has
+you know information on their trading strategy and it does this for all four of the agents and
+then after that it will run it through this quant analysis as part of this it runs a sharp ratio
+risk assessment and some other stuff as well basically what hedge fund does and then gives
+this to you on telegram that might take a little while to come through
+so we'll just check that in a second but let's actually get into building this thing from scratch
+so first off we are going to go with telegram trigger so we can actually speak this thing on
+telegram because that's the easiest way to just sort of you know speak to it so put it on number
+one and then the next one is a edit fields node now this is so the ai can figure out what command
+they're actually putting in so we report you know i'd analyze risk uh portfolio and this is just
+basically gonna pick out which one it actually is so we can give it to the agent next we're gonna do
+a little mapping add a field and this is gonna be command and you're just gonna put this so i'll
+open the box just take a screenshot we're gonna another one and this one is gonna be telegram id
+and this is gonna be a number and then you're gonna put this in for that which basically just
+it's an expression for the um it's basically whatever account you're coming in it can sort
+of handle that so let's add another one this one's gonna be left as a string there's gonna
+be username and then we're gonna put this in so take a screenshot
+that and then the last one is going to be a string as well so this is going to be args and
+you're going to put that and you're also going to toggle on this include other input fields as well
+just so we can handle anything if we you know slightly spell it wrong or anything like that
+so next we're going to add a switch node so this is so it knows depending on what command we give
+it which route to actually go down because each of them have their own branch if you imagine on a
+tree so each command is connected to one of the branches that it runs down we're going to call
+it so we're going to put for routing rules we're going to put this json in so let's put expression
+i'm going to leave that as equal to and then we're going to put the slash start
+then we're going to add another written rule and this is going to be json command
+is equal to slash help so these are basically what we're programming into it now are just
+all the commands that we speak to it through so as i was telling you before whether we want
+to just get whether we just want to add something to the portfolio to save to the database whether
+you want to analyze something whether you want it to give us a risk assessment of it
+rebalance the portfolio whatever we can put all our commands in here and we can change these
+words to whatever we want if you just you know simply want don't want the slash or something
+like that you can put it to whatever you want but these are the commands that i'm using for this
+build and then we've got the portfolio commands this is how to add the stock i'm just going to
+copy this from up here oh this here and then we have risk so let's do um slash race and we are
+going to add the analyze one as well so let's put that in here slash
+analyze with a z for you american guys it's not what we spell over here but then we're going to
+add this one which is a little different so make sure you copy that right this one says json.args
+as equal to and we're going to leave that empty um and then we're just going to test this so far
+so let's try it so we're going to go with now i've just got this connected to the same um telegram
+bot just for this so we're going to go with this one so we're going to go with this one so we're
+going to do it so we need to go with the other of these
+so we have some stuff we could run that is different we're going to had his pass
+now
+and what we need to do is give it a call now simple
+so then the first one is just going to be the send help message so we're going to use telegram
+and we're going to do send a text message and this is basically just going to send the user
+a message on how to get started what the commands are with the bot which you'll see in a second so
+we'll add the text in this is what it says so it says ai hedge fund command start welcome portfolio
+symbol so basically just tells you how to use this thing and tells you you know what crypto
+what commodities whatever you can trade with it just a welcome message so we're going to call
+this i'm going to call this send help message one i'm going to put this as the telegram account
+i'm actually using and then i will add my chat id in later so this will come through so if i
+execute this last node we should get chat id come through i want to output one which is this one so
+let's see we can actually just grab the id from here so the best way to get this id is just go
+back so basically you go to the telegram trigger node go down
+to the telegram trigger node and then you go to the telegram trigger node and then you go to
+where it says chat id just copy this number here and put it in here and then that should work so
+let's test that or you know the alternative to this as well you can just use this command but
+i've just sort of hard-coded my telegram id into it um so we'll go with the json actually
+so we execute that so it seems to be working doesn't seem to be actually sending anything
+to this yet so we need troubleshoot we will i think that's because we didn't actually port the
+start command did we no we didn't so that's why
+it's not triggering it so we're going to put this here and then we're going to do the next one
+i did actually forget to mention as well if you don't know how to connect your telegram basically
+you know with your credentials here just click this little edit go to the documentation that
+they show you for telegram but you basically use this and then you're going to go to um botfather
+so i'll just show you quickly you should probably know how to do this already but you would search
+slash botfather and then it's going to take you through the process get that api key off it and
+then you just paste it in and connect your telegram account so a summary this is what i'm going to do
+this thing just directs you you know what your command is going to do so you put in portfolio
+it's going to save your portfolio you're putting help it's going to send you a help message how
+to use it if you do analyze it's going to trigger the agents that have the http request to grab data
+from different websites and if you do risk it's going to do a risk assessment on your portfolio
+as well so we've got that one added now let's add the branch that's going to save um that's
+going to save your stock that you import on telegram to your portfolio which is going to
+be a database on superbase so the first thing we're going to do is pass um we're going to
+pass a command so we're going go with edit fields i'm going to add a field and it's going to be
+a telegram id so it's going to be telegram underscore id it can be underscore id and
+then we're going to put this in and it's going to be a number because your telegram id is just a
+number then you're going to add another one and this is going to want to be items and this is
+going to be an array it's going to be a few things and so we're going to put this value in like that
+and we're going to queue this and then if you've got training or so let's say a 12 and the상이 sabia
+On this and include other like that include all the input fields as well leave that on and then this one is ready to go
+I'm just gonna call this one past portfolio input one. So we've got the help the first branch
+That's that command now. Now. We just need to add a code node
+Now this is just to split the words up and basically figure out, you know, what it's actually looking for in the portfolio
+So we're just gonna paste this in so you can take a screenshot of that. I'm gonna call this a split portfolio items one
+Then we're gonna add
+Then we're gonna add the super base node. So we're gonna actually add a database to this
+We're gonna do over this we're gonna do create row because we're actually adding something to the beta base
+So we're gonna put mine's already connected. You don't have to do this. You basically need your host
+I'm not gonna expose that but there's loads of videos on how to connect your super basic counter any and same thing
+You know look at your super base
+You're gonna get an API key off them basically and you just put it in there
+So I'm gonna show you how to do that when you make your super account you get like a secret service role
+Key, you're just gonna put that in here and then I'll connect your account for you
+But basically in super base now super base is just like a fancy database website
+But all you would do is you go to you be in the home page go home
+And then you're gonna create a new project. So you're gonna go to this main here
+So you're gonna go to this section here if you don't have a project in this it'll just say new project you press new project
+You're gonna call this, you know hedge fund or whatever and then once you've set it up, you'll have a little table
+And you're gonna call this portfolios
+Are you gonna call it?
+portfolio snapshots as well you can just ask chat gpt to give you an sql command which is like a
+little like cheat code which will just make these databases for you but you can just manually go in
+and create these columns as well so it's you know telegram id symbol quantity updated art created
+art um but basically what this superbase allows you to do as well an sql command as you imagine
+it's like a shortcut to view something in the database and you can also use it to build columns
+in the database as well so with superbase that's a feature we can do so we can just like you know
+look up a certain row and using this sql editor but i'm not going to go too deep into superbase
+today because this isn't a superbase tutorial but basically make your table in here and then once
+it's in here you're going to select it so ours is going to be called portfolios and then we're just
+going to find define below which fields to send so it's going to be integer telegraph so it's
+going to be telegram id and then you're going to put this so we can actually execute the last
+well we haven't put that command so we're going to do it the hard way and we're going to call this
+by the way save portfolio to superbase1
+add another field and it's going to be symbol i'm just going to put this json symbol i'm going
+to add another one and this is going to be quantity because we need we basically need
+to know what's the symbol and what's the quantity so that's all we need to add to the database
+um so we're going to add that and we're going to put this as json quantity and then that is
+everything for that node so now we just need to send confirmation on telegram that the
+symbol with input has been actually added to our database we're going to do telegram we're going to
+do send a text message and we're going to go to the past portfolio command here um so we're going
+to run this actually so i'm just going to turn this on so it's production ready and it will
+um so i need to add my telegram account first so let's check let's actually we'll go to telegram
+trigger so let's see if it lets us run it now no okay so let's execute it and we're going to
+execute it a step a sec and we're going to put a command in which is going to be um so we're just
+going to test this we're going to put slash portfolio i'm going to add a new a new stock
+which will be tsla for tesla and i'm going to put quantity 50 let's see if this thing works
+okay so it's not going to the past current so maybe we've connected this to the wrong one
+let's try this again and then we'll execute it and see if this works so we're just going to
+we've got the commands lined up with the right one so i think there's a bit of a guessing game
+so it seems to be this one but there's nothing coming through to this let's execute so we came
+into a little error i forgot to put this convert types on where required uh in the command reader
+so this looks like it's working now so we're going to try it again with the portfolio so we
+need to disconnect telegram first um and then so we'll go back to telegram i'm going to do this
+portfolio tesla 50 and see if this gets saved to the database hopefully it should this time
+let's have a look
+boom there we go and now we have some data pulling through that we can add to the telegram
+so it wasn't connected so that's awkward uh okay now this is working now i know this has got an
+error this is because it already exists in my database but for you this will come up green i
+promise um and then for the telegram we're just going to add as this text it's going to be a fixed
+um text and say portfolio saved use portfolio to view your holdings and use ai analysis so
+that section is done now you're gonna have to show us how to do that so we're going to
+just move this it's already in the database so now we are going to add the next branch you know
+and just to prove to you guys you can see it's already in here and we already have 100 in
+quantity so it's confusing it saying you know add 50 um but it's saying you already have 100
+in your portfolio so that's fine so what we're going to do now is going to add another branch
+and this is going to be a lookup for super base let's add a node and it's a super base do get a
+row i'm going to and we're going to do get
+and we're going to row then get and then we're going to do portfolios and we're going to add
+some conditions here so we're going to call this so this one is going to be the telegram again and
+we're going to put this as the value and then we're going to add another condition the next
+one is going to be and then we're going to do an add a condition which is return any let's go to
+settings use custom schema let's turn that off row get these settings um
+always output data and then we're going to execute this one so we'll delete that okay so
+that's all we need to put for that one and we're just going to call this we're going to connect
+here we might need to change this connection in a minute i'm going to call this get portfolio
+super base so it's going to look up the portfolio then next we're going to add a code node
+it's going to be called um debug debug the portfolio um and we're going to put the code
+this is going to be the code to take a screenshot of this i'm going to call this org portfolio query
+one and then we're just going to do an if node and it's going to be check if portfolio exists
+we're going to call this check if portfolio exists and we're going to do we're going to drop this
+piece of json in and we're going to do it is number is greater than like that i'm just going
+to leave that zero and then if that's true we're going to send a message on telegram we're going to
+do telegram
+send the text message put some of the right telegram account chat id go with that again
+we can just type the number in or we can just i already know what it is because i built this
+before but you could put your number in there then the text now this is what we're going to put
+for the text let's take a screenshot of this if you want um let's open that up for you and then
+we're going to do another send text message we're going to do another telegram send message and
+this is if we don't receive anything that it's not going to send anything so we're going to
+put um text is going to be empty portfolio message you're going to put your chat id again
+in here you can just put the number or the json that i'm putting here which i'm just copying from
+the old workflow for the sake of keeping things quicker and then you're just going to put this
+and it's going to be a fixed expression because it's going to be the same message you can send
+yeah if it's if there's nothing in there um so we've got the true we've got the false
+so now let's actually build the analyze tree so this is the
+command that's actually going to analyze the stock that's in your portfolio so we're going to do
+add it's going to be a super base and we're going to do load portfolio analysis so it's going to be
+a get row it changes to get many and this is just reminding me actually we have made a mistake
+so just to clarify this one here the save portfolio to super base should look like this
+so it's going to have row get portfolios then it's going to have this then that json then symbol and
+then that json the quantity and then it's going to look like that in this section here this is going
+to be a get row get many we're going to have portfolios and we're going to call this load
+portfolio analysis one and we're going to select return all like that we're going to leave it as
+build manually any filter i'm going to add a filter and it's going to be telegram id equals
+json telegram id just like that and then that is it for this one so next we're going to add
+another code node i'm going to call this one calculate portfolio metrics so this is just a
+basically do like i'm going to calculate how much in there you know any analysis or anything like
+that it's going to calculate some figures on that as well so this is the code you're going to put in
+for it so take feel free to take a screenshot that is lines 1 to 26 and that is 9 to 33.
+so we pasted that in then we're going to add another code node and then we're going to call
+this quantitative analysis node now this is where it becomes the quant agent this is where it's
+going to come from so that this is the code so the quant agent this is the code so this is the code
+that's going to be used to calculate any figures like theînexee or the classes of figures like
+you're going to put in here we're just going to be adding that code i'm going to call it
+or you can say like this so let's take film ratio risk assessment many of the quantitative
+like hedge fund figures that they would use so let's have a look at this code
+um so this is the code you're going to put it so basically it's got here like total position stock
+account crypto account volatility uh risk level correlation score diversification benefit so i was going to copy this code i've already written for you and i did actually use i think it was clawed to write this so i didn't write this myself so please take screen shot 1-27 let's do 27-53 53
+To 80 and then let's do
+80
+206 okay, there's quite a lot of code there. So I
+Might just put this in a Google Doc below the video for you
+But there's the last bit as well if you want to screenshot that
+But you can just ask ChatGPT to write this as well
+So now we're gonna add the one more code now, which is a fetch market data node
+So this is just basically so it can figure out what it's actually looking for to send to the HTTP request
+Which you're gonna, you know contact these websites get the data from these websites
+But it needs to know what symbol is actually looking up. So we're gonna call this fetch market data and
+Then this is the code you're gonna put in for it. So scrolls there
+That's the end of it six few screenshots and leave them settings as they are now
+We need to come get some API keys to grab this data from the websites
+so I'm just gonna copy and paste these in because this would take me a long while the video probably be about two
+Hours, but I'm gonna show you exactly how to do it still so I'm gonna need one two, three, four five HTTP requests
+So that is these the HTTP request like that. Now. The first one I use is from polygon
+So I'm gonna take my API key out quickly
+So the first one as you can see here
+It's gonna grab any commodity data and you're gonna leave this as get that is going to be the exact URL
+So take a screenshot that and copy it. You're gonna have your API key and then you're gonna put it in here
+I've just took mine out but you would get your API key from polygon like this
+I think they called massive
+Now, so yeah
+They've changed their name to massive make a free account with them
+Once you log into your dashboard be able to see your API key
+He's gonna paste it in this section here and then that one's good to go and obviously name it get commodity data
+And then we're just gonna connect this to the fetch market data like that. And then the next one again
+This is polygon, but it has a slightly different URL. So take a screenshot of that
+You're gonna call this one get stock data from polygon and then you're gonna leave it
+You're gonna send query parameters
+You're gonna give it this piece of JSON and which basically just tells the symbol
+So use so then the next one this is again from polygon, but it's got a slightly different URL
+So take a screenshot that and this is doing it for Apple right now
+But once you wind it up, we can't change this to an expression
+So it'll take any symbol that you put in and then you're going to send a query parameter
+It's gonna be tickers and then you're gonna put this piece of JSON in so take a screenshot and then after that
+You're gonna put a query parameter for API key. Make sure the K's got a capital and obviously I've taught my API key out
+I'm gonna have one more field which is adjusted and then the value
+Is going to be true and then just make sure you've got it called get stock data from polygon
+I'm gonna wire that up and then we are gonna add the next one
+So the next one again is from polygon but this time it's looking for tickers. It's gonna be market
+tickers
+I'm gonna call this get international stock data. So this one's gonna allow you to look at commodities or stocks
+Or anything from a different country as well, so I was gonna toggle on Senkou use this obviously takes reach out that that's what the exact URL
+You're gonna use then the query prompt is going to be market
+the value is going to be stocks and i'm going to add another one which is active then true and then
+another one which is limit and then 100 and then you're going to put your api key in which i've
+took out here same api because we just got from polygon here and then this thing will work so i'm
+going to put my api key now and cut out so let's get that one wired up then we're going to do the
+so this one then grabs um crypto data from queen gecko so this one is free i don't think it requires
+api key um so what you're going to put for this you're going to put this url i'm going to send
+query parameters and then we're going to put ids all lowercase you're going to put this piece of
+json in take a screenshot and then you're going to put vs underscore currencies usd and then we're
+going to add a little time parameter so include the 24 hour change just like that put true
+and then we're going to put the time parameter so include the 24 hour change just like that
+then you're going to add num parameter which is include underscore market underscore cap
+and then put the value as true so these are just you know metrics that we want to grab
+from the crypto website they're going to help us with our analysis and then that is it so we can
+delete that one i'm going to connect that up so that that is queen gecko so you can just copy that
+directly it doesn't require your api key i don't think let me double check no i don't think i've
+got my api key in that and then the last one is so we can perform new sentiment analysis now
+i'm going to show you the website for this i'm going to take my api key out
+so i'm going to you're going to call this get news from news api one and this is the website
+so i'm going to show you now so it's called news api.org completely free sign up you get a free api
+key and then this will grab all the popular articles that we're looking for that we're
+looking for from the last 24 hours so we're going to add a query parameter i'm going to put q and
+then you're going to copy this piece of json and then you're going to copy this piece of json and
+into it so it's just going to grab any news articles to do with the symbol that we're looking
+at and then you're going to put your api key and i've took mine out here then we're going to add
+another query parameter which is going to be sought by with a capital b and then you can
+publish that with a capital a then page size so this is you know how many we actually want to look
+at so we don't we just want to leave this as 10 and then language obviously we've got it in english
+so that's it so now we have all our market data nodes connected so these going to grab the data
+that we need to make this analysis or feed this data to the agents which are going to come next
+but in order to get all these data sources together we now need to merge them together so
+we now need to add a merge node now later on so there's five inputs we can see we've got five
+http requests we're going to change this to five and then we're just going to connect these all up
+now at later stage we may need to actually make sure these are wired to the right inputs um because
+we've got a feeling that they aren't right now so we're just going to connect them like this so far
+and if this works
+good if not we'll troubleshoot it together because that's an important thing of building agents like
+this especially complex agents like this you want to be able to troubleshoot them because they do
+just randomly break sometimes and you need to know how to fix them basically um so we're just
+going to put that like that then we've now got all this data but now we need to actually do a
+little bit of code to actually merge it all together or aggregate it into one data set that
+the agents can read because otherwise we've got five separate ones so it's going to add a aggregate
+like that
+so we're going to add another code node and we're going to call this aggregate market data and then
+we're going to paste this bit of javascript into it that again i use chat gpt to make that i use
+chat gpt to make so this is the javascript so i'll scroll through it so you can take a screenshot
+that's the first bit to 27 we got 27 to 47
+so i'll scroll through take a screenshot use that oh you know you can't be bothered taking screenshots
+i will leave the link to my community below where you can get into my school community basically i
+do you know live calls weekly calls where you can just jump on and ask me anything i can help you
+build these things and you will actually get the full template ready to build ready to just
+download so you don't need to set any of this up yourself and but ultimately you know the communities
+for where you can get help from me to actually you know build whatever you want and actually learn
+actually learn how to build these things
+So I'll leave the link below if you want to join that but let's get back into it
+So we've got the aggregate marketer data node. We're going to connect this up now
+And now we get to the fun bits and now we're gonna actually add the agents we're gonna use the AI
+Agents, we're going to copy and paste these four times can we need four agents? So we do command C command B command B
+You're on V and these are going to be our hedge fund managers
+So let's connect these let's line these all up
+So now we're actually going to give it the person we're going to give these agents a personality of the hedge fund managers
+We're looking at to actually analyze this thing. So we call this Cathie Wood agent one. We're going to do define below
+And then the prompt user message is basically
+How it's going to handle the day is it showing up read right now and poor what we actually wanted to do
+It's you want to calculate portfolio my metrics and it's gonna give us all the market data
+So when the data comes through it look like this this from the old agent, but we'll be able to see you know
+Analyze this portfolio positions the assets the breakdowns
+So we can see all the data inside
+Then we're gonna add a system message now, this is where we give it the actual personality and investing style of Cathie Wood
+So we're gonna put this prompt
+In here and I'll show you what it says. It basically just says
+Some reason well, let me open the full thing, but you're a Cathie Wood founder of our invest analyze portfolios through disruptive
+innovation lens exponential growth technologies
+Geonomics blockchain robotics future your visionary conviction driven focus future focus output must be in 150 200 words now
+You can go as in-depth as you want with these agents
+But I just obviously built the shell for you and then obviously do what you have do what you want with these things improve
+To make them better
+But this is you know, the bare bones of it that's gonna give you a full analysis in the style of Cathie Wood
+So that agent is done
+We're gonna give it a chat model and a memory now. So we're gonna use chat GPT and we're gonna go for 40 mini
+We'll go for 4.1 mini. We'll leave it as that
+And then we're gonna connect her up so she's gonna be the first agent and then the next one is gonna be the bill
+I can agent so I'm just gonna call this bill a quinn agent one and do the fine below again and then the prompt
+that we put in the user message is gonna be the same for all these agents and then we're gonna add another system message this
+One is going to give it the bill a quinn personality. So you're bill a quinn and activist investor founder of Pershing Square
+Analyze portfolios high conviction concentrate position quality business pricing and catalyst driven opportunities again analyze this in 150 200 words marks
+So that one's done. So now we're gonna add the Warren Buffett agents
+We're gonna call this Warren Buffett agent and to be on it would have been better to actually copy and paste some
+While I had the user prompting because it's the same for all of them
+But oh well to put this in and add a system message again, and this is gonna be Warren Buffett's personality
+So you're Warren Buffett analyze portfolio to invest in principles business quality competitive advantage intrinsic value versus market price
+Long-term wealth creation and again in 150 200 words. No, we just have one more agent
+So let's connect these or bill Ackman and we need to give him a chat model as well
+So we can we're gonna go with open AI for one mini. It's fine. We give that to Warren Buffett as well
+Now the last agent this is going to be Ray Dalio. Let's call it Ray Dalio one
+I'm gonna do define below give it the same data to work with
+So this is what it's going to use to actually do its analysis on and add the system message
+You're gonna give it the Ray Dalio personality. So you are Ray Dalio analyze macro risk grows inflation combinations risk balance diversification
+portfolio resilience across different regimes
+Correlation analysis. I think you get the point. Give him a chat model now
+I will clean this up before I had to run it
+Because it looks quite messy right now
+But we're just trying to do this as fast as we can without missing anything else. So let's drag that there drag that there now
+We need another merger because we have four different outputs that we need to put into one data set
+So we're gonna do a merge node and it's gonna have four merge
+Inputs before I'm gonna connect these up. So now we just need to add another code node
+Now this is essentially just a formatted for telegram because telegram has a 4,000 character limit I believe so what this code basically does it?
+Just splits a message up into parts. So it doesn't hit that limit
+So it does send us like four or five different messages depending on how long it is
+And so take a screenshot of this or scroll through it
+Again, you can ask chat to you to write this for you, but it just gives you each person's analysis sort of splits out
+So that's that I'm gonna call this format analysis output one
+Then we are gonna add a split message into parts when you split out. I'm gonna leave this as message
+Parts cuz this what it says in the code. It says message
+Parts like that with a capital P. No other fields leave that as it is. And then we are gonna add a telegram node
+So when you telegram I'm gonna do is send a text message
+We're gonna have our chat ID here like that
+You can just do it like that and then the text is just gonna be JSON don't message like this
+No, just make sure it's on the right account. I'm gonna call this send analysis to telegram one
+I'm gonna leave that as none. So now we have done the analysis branch. So it's looking pretty good already
+So we now have
+Three more branches to go. So I promise you these are a lot quicker
+So I'm gonna add another one on three here and this is gonna be a super base one again
+And this is gonna be a get row and basically this one is gonna be for the risk command
+So we're gonna call this low portfolio for risk and do table name portfolios. This is gonna be get many
+I'm gonna return all and I'm gonna add a filter which is telegram
+ID and then we're just gonna port that it equals and we're gonna put this bit adjacent like that
+So when we put the risk command in?
+It's going to load our portfolio from superbase
+I'm gonna put this down here and then the next one we just need a code node
+now this code node is basically just a piece of code to do the maths to calculate the risk of our ABS
+Total portfolio. So how our commodities are split between different asset classes or whatever. So we're gonna call this
+Calculate risk matrix and then you're gonna put this piece of code in which basically just calculates your
+diversifications, you can see your portfolio break down stock trip their commodity positions concentration asset clusters
+So I did get
+activity to write this as well take a screenshot that's 1 to 27 27 to 53 and then the last bit
+so it just calculates all your risk metrics for you and then we're going to need a telegram node
+to output this to us on telegram so i'm going to do telegram i'm going to do send a text message
+i'm going to call this send risk assessment one the chat id is going to be jason telegram id and
+then the text is going to be this and then we just have one more branch to go i know we have
+two more branches to go sorry i thought we nearly done this is a big build so next one oh no so i
+made a mistake this router is wrong we do only have five and i've got six on this so i'll have
+to change that in a minute so we have one more to go so let's add the last one so this is going to
+be send a telegram message so i'm going to do telegram send a text message and this is going
+to be the message so basically it just tells them how to use this thing so welcome to the ai hedge
+fund book uh get expert get expert portfolio analysis from four legendary investors and then
+it just tells you the commands how to
+actually use this thing i'm going to call this send welcome message one like that and then the
+chat id is going to be this and we are done so i'm just going to basically just make this look a bit
+neater make sure all the wires are connected so we'll just test this thing so we'll go on telegram
+and press let's go with analyze because it's already connected to my database so i already
+have it in there so i don't need to add it but yours will be fresh so you'll need to do the
+command the slash portfolio then add it but let's test this thing so it seems like we've got these
+items so let's figure this out ah okay so we need to rename these outputs we're going to call this
+one start slash start and then this is going to help us actually line the wires up so that's the
+issue we're coming up with we're going to call this help and then we can figure out actually
+which wire these actually need to be connected to we'll call this portfolio rename output we'll
+call this risk and now we know exactly which ones to connect it to call this analyze and then
+we'll leave that as it is so this just handles any other commands i believe but we'll rename
+it anyway too we'll leave that as is so let's figure where we've wrongly connected these to
+the start so that's the send start message so that's the send help message so let's make sure
+that's connected to help which it's not so that is the help one so we're just going to disconnect
+all these and then actually connect them properly so disconnect that disconnect that so the start
+one should go down here to the start welcome message uh send welcome message we've got help
+that should go up here to send help we've got portfolio um so that should be that one check
+your portfolio is this risk that's going to go to you to the risk assessment then analyze is going
+to go to this one and then i think we are good so i think that is all our connections ah okay so
+we've missed ones this this last one that must be past portfolio so that's arg so let's add that
+there test it again and now this should work i
+if not it might be because we got these ones connected wrong but let's test it out again
+so let's try analyze and if this works then it's gonna be very good so let's just try
+let's just try inputting a symbol again so let's try apple
+and just see if this thing works on scratch let's press execute that one needs to be connected there
+and i think they should work now so it's just a wiring issue so let's try it again right so we
+copy this command so it's good that you see me troubleshoot as well because this is important
+um otherwise you know it never works first time to be honest you need to see me do this um
+send it let's execute okay finally got them connected properly so it's working to save
+the portfolio so now we can try the analyze command this should work so we press analyze
+execute and no so the analyze one is number six one of these is wrong so that one should be
+portfolio that one should be analyzed let's test this now
+well let's try again one more time right so i finally got it right so i just had to play around
+with these i basically was connecting for some reason on the analyze is coming out instead of
+analyze command it's coming out in output five so all i did was connect output five to the analyze
+node and now it's working but now we're coming across another error and it's because i took my
+api key out before so you guys couldn't steal it so i'm gonna put that in quickly so i so i've just
+put my api key in now so let's execute this and then we can execute this merge node and this should
+work
+perfect and now let's run it again so we're gonna do analyze and this should run the entire
+workflow now so if we do analyze we should see this run until we come into another hopefully
+we do because we can actually we can actually fix something so this is because merge the aggregate
+node is run one through run try that see if that seems to work it's gonna call this
+split uh message parts as well okay let's test it again one more time i promise you
+it can be very janky sometimes these things so let's test it execute workflow basically this
+takes well but i know at least it's working though so it's going to take a little while
+to load so we just let these run through so i'll pause the video sec and then once they've loaded
+we'll go in and check it okay so we are getting an error in the former analysis output now so
+let's fix this now you're gonna get errors like this so i'm gonna show you how to troubleshoot it
+so first up we take the arrow it's giving us i'm going to go to claude and basically i just
+dropped the error in and it gave me a new piece of code to put in so i dropped the error and i'm
+I dropped the error, so I'll do that.
+I'll just show you what I did.
+So I dropped the error,
+and then I also copy and paste the code that wasn't working.
+You won't have this, so I'm just going to give you the fixed one,
+and then it gives me this new piece of code.
+So I'm just going to try this out.
+So we're going to take the code.
+In fact, that'll show you fully.
+So we'll do it again.
+So we're going to say that's the error.
+Here's the code.
+We're going to let it run.
+What I'm also going to do and what I like to do
+is I press these three dots, I download.
+I've just downloaded this entire workflow,
+and then I like to upload it to Claude,
+and it'll actually understand the issue that we're experiencing a lot better.
+So it seems to have found the issue.
+It says, run one for each item mode.
+Best solution, change to run once for all items mode.
+So I think we have a mode that is wrong here.
+So we go in here, run once for all items.
+Change this to run once for each item.
+Test it.
+No.
+Okay, let's put this new code,
+and then it'll just give us and see if this works.
+Hopefully it does.
+And we don't seem to be getting run once for all items.
+Okay, so we're getting nothing out of it still.
+Run it.
+Let's do analyze.
+Now, this is tedious.
+I will pin this result now because I actually forgot to pin it.
+So instead of running these API calls, we can just pin this one here.
+Okay, so we're getting this error.
+So it's given me, I've just put the error through Claude code again.
+So it's given me this.
+Let's try this.
+Hopefully it works.
+Okay, this is only available in run once for all items.
+Let's try that.
+Okay, so we're still getting this error.
+So what I'm going to do is we're going to screenshot this just as it is.
+I'm going to give it to Claude.
+We're going to give it this screenshot that we just screenshot.
+And this can help it understand.
+So this should be, it's a recent quick screenshot.
+I'm still getting this error.
+And this is funny because this, you know, this works in another workflow.
+I've got a duplicate of this workflow and it works completely fine.
+But for some reason, when you try and rebuild it, it'll break.
+That's just NAM for you.
+And that's why it's good to have expert guidance.
+If you do need help with this, please let me know.
+You can join the school committee and jump on a call with me and I can run you through this.
+But I'm going to show you how to troubleshoot on your own first.
+So we just copy paste the code in.
+Give it a screenshot.
+Get a screenshot of the error.
+Hopefully it fixes it this time.
+So I'll catch up with you in a sec.
+So it seems to come back with an issue.
+It's saying, I see the issue.
+You're using items.json in the run once for all items you need to use.
+First something JSON.
+So I don't know exactly what this means, but it's giving me the fix.
+So let's try this one.
+Let's see if it works.
+Hopefully praying.
+Come on.
+And we might.
+No.
+Okay.
+It's okay.
+I'll say now I'm getting this error.
+Now this is important that you see this because this is how I'd actually fix things.
+This, I just accidentally removed chat from something.
+So let's add that back on actually.
+I think I've just took off the ending.
+Ah, the node doesn't matter.
+You're looking at your work.
+The nodes have a one at the end.
+Okay.
+So let's try it like this.
+Should work.
+Come on.
+There we go.
+That's what we want.
+Um, so that's working.
+Let's try this one.
+Execute the split method.
+Okay.
+Wasn't found in any imports.
+So now we fix this one with that code.
+So we're getting the outputs now.
+We can see under these.
+Okay.
+We can see each of the answers and different agents.
+But now the message doesn't seem to be splitting.
+So let's try, let's try and execute this and see if this actually works.
+Let's press execute and it's getting no output.
+So there's something wrong here.
+Um, so let's figure this out together.
+So the split mess, but I'm not sure we actually need this.
+Let's see if this just works.
+We can execute this.
+No.
+Okay.
+So we do need that.
+So let's command Zed, bring that back.
+But now it's going to say, you know, the split message part, we're getting no output.
+So it's going to say, that's the Claude.
+I'm going to say at the split message node, I'm guessing no, no output.
+So let's try that.
+Um, we're going to just all play with the workplace.
+So I downloaded it before.
+So let's go back and download the workflow.
+So right in the last one, I'll get there.
+I'm going to upload the workplace as a full understanding.
+So that's what played file.
+And then it's going to be this quant hedge fund.
+Yes.
+But in the split message, no data is.
+Being returned.
+Okay.
+So it seems to think the option was that we named it wrong.
+So we were using code from my old workflow where it was called message.
+And I was putting message parts in this section.
+So we've just changed the message.
+And when I'll get an output, so I'm going to check telegram and see if this thing
+actually works in a second.
+So, okay.
+Telegram IDs are on quick fix with us.
+Hard code it.
+We'll get rid of that.
+We'll find the telegram trigger node.
+Um, and then we will just grab the, um, ID from there.
+So let's find telegram telegram.
+And then we go down to chat and then copy this number here.
+And this should hopefully make the fingers crossed.
+Let's try.
+Okay.
+That's not working.
+Chat ID.
+That's right.
+Message is too long.
+Okay.
+So we're still getting the message too long.
+So something's not right here.
+We're now getting message too long in the telegram.
+It's saying message is too long in the telegram node.
+Now you guys probably think I'm a retard for taking pictures and you probably think, oh, you
+could just fix that that quick, but this is the way I like to do it because a lot of you
+might be watching this and you might not know how to build on these things.
+I want you to know I'm the same as you.
+I could not build on these things a few months ago, but with the help of chat GPT, I've been
+able to do this and build these complex things.
+And it's, there's honestly, the answers are out there.
+No matter what you struggling with, no matter what troubleshooting you're doing, you can
+find the answer through these LMS.
+Although it might take a few goes cause they're not the smartest as they can be.
+They're only getting smarter.
+So tell me to try this new piece of code again.
+So let's try this.
+Add a code node.
+Okay.
+So is it?
+Tell me to actually change the agent this time.
+So I'm going to add a code node in between this instead.
+So let's do add code.
+And it's telling me to put this code node in.
+So let's try it.
+I see a little, it's so weird and it, and this is why, you know, you do need someone
+to help you sometimes because you know, something will work in one chat.
+As soon as you export it or try it again in different chat, it doesn't work.
+So see this execute something.
+Okay.
+So it's give us two parts.
+That's looking good.
+Okay.
+I like that.
+So let's call it.
+What's it telling us to call this node?
+So I think we can get rid of this.
+And.
+Just add two code nodes.
+So let's try this.
+Let's execute that.
+Okay.
+And let's see if this works.
+And it seemed to be working.
+So I think we might have done it.
+So basically we just got, we changed that split message out.
+Some reason it wasn't working.
+I had another code node to split the message up.
+So this is the code for it.
+So it's basically just telling it to split into parts.
+As you see, and I've got Claude to write it for me.
+So let's do the final thing and check if we've got a reply on telegram.
+And there we go.
+We've done it.
+We've done it.
+We've done it.
+We've done it.
+We've done it.
+We've done it.
+Two positions, Apple and Tesla.
+We've got Warren Buffett analysis, Ray Dalio agent, Kathy Wood, Bill Ackman.
+We've done it guys.
+Now, I know that was quite complex and you see me troubleshoot it and
+actually make this thing work.
+But if you do want this full workflow already pre-made, you know, I've spent
+over like eight hours building this thing and it took me what, an hour and a half
+to actually show you how to build this thing.
+So I'm going to short call this and just, you know, have it ready to use.
+Then, you know, you've already watched the video, so you know how to build it,
+but now you can just get one that's already working, join the school community.
+And please drop any comments and videos you want me to make and I'll make them
+for you guys.
+So see you guys in the next one.

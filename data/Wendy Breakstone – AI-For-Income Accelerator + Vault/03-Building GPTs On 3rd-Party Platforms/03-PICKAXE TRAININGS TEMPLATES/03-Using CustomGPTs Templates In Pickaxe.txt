@@ -1,0 +1,39 @@
+# language=en
+# probability=0.9995
+
+Okay, this is a little important tidbit about Pickaxe that I want you to know.
+So anytime you see a GPT or custom GPT instructions throughout the course or the GPT example area,
+you can also use those instructions inside of Pickaxe.
+So don't think that it's one or the other.
+They work especially well if you're building like the chat box style Pickaxes over in Pickaxe.
+So let me show you something that I wanted to share with you.
+I just recently added the instructions for this new social media outlines and calendar creator.
+And basically in chat GPT, in your custom GPT instructions,
+you could just go ahead and copy this whole thing and drop it in there.
+I do want you to read through it because there are a few areas where you will
+want to customize it for your specific audience, right?
+Another place you can customize this one is here,
+where if you have different content pillars that you want people to write
+emails or social posts on, you would want to update this.
+You can also update.
+How many outlines that it writes for each week for you,
+because this content calendar creator actually writes two weeks at a time.
+But here's the thing.
+When you're in a custom GPT, you want to add those rules,
+those very important rules at the top of the instructions.
+But over in Pickaxe, I want to show you where you would put this.
+You would remove it from this area.
+So let's go to Pickaxe.
+You can see here that I don't have it at the top of this instructions box.
+Where it goes in Pickaxe is down at the bottom where it says prompt injection.
+And when you open that up and then scroll down,
+you can see that's where you copy and paste in those very important rules.
+So that's the only difference of creating a custom GPT over in chat GPT versus creating
+a custom GPT over in Pickaxe when you're creating the chat box style of a GPT over in Pickaxe.
+I know that might sound a little bit confusing because there's a lot of GPTs and Pickaxe words in there,
+but you get the idea.
+Basically, just to review, don't put the rules at the top in the Pickaxe,
+put the rules down at the bottom.
+In the prompt injection, always make sure that you hit continue and then make sure that you publish.
+And that's the way that you're going to be able to use these instructions that I give you in either area.
+Okay, let me know if you have any questions.

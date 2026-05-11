@@ -1,0 +1,89 @@
+# language=en
+# probability=0.9990
+
+So I'm going to show you how can we deploy the agent Python script that you can call in other
+application or automation platform like make.com Zapier. First, let's create a new folder and an
+open cursor. I'm just going to quickly set up the agent in this Python environment. I'll create a
+file called tools.py. This is where we will store all the functions that we've written. I'll save
+this and also create an agent.py. And this is where we will put all the logics for the agent,
+including the tool schema that we defined earlier, the tool map, and the function for
+core research agent with almost exactly the same function that we defined the other place. And you
+can do this from tools. So tools is the name of this tools.py. Import all the functions that we
+define in other files. So it will be easier for you to manage later. And in the end, I'm going
+to create .env file. This is where we will store all the API keys. So this just sets things up
+already. We can try it out.
+So let's jump on this query in the end. What's the weather in Sydney and our open terminal. And let's
+firstly create a virtual environment. So virtual environment is pretty common way for you to manage
+all the packages that you need for this project. And it will also make it easier for you to export
+all the necessary packages that you need on those cloud deployment service. So to do that, we will
+do python-m venv, which type of virtual environment we'll create. And second, venv here is the name
+of virtual environment. You can change to anything. And once you did that, you can see this new folder
+we created. And to open the project in this virtual environment, we'll do source ve slash bin slash
+activate. So now you will have this prefix venv. And this is basically open the script. So this is how
+you set up virtual environment. The next, because it's a new virtual environment, it didn't have any
+package that we would need. So we'll do pip install open AI, python dot, which is the package that
+we use to import all the things from .env, apify client, pedantic, and requests. And reinstall this.
+Okay. So now let's try to run agent making sure it works. So python agent dot py. Cool. You can see that
+agent is working. It's calling the functions and also return the results. And next thing we want to do is
+I want to turn this core research agent function into an API endpoint that we can call. And to do that,
+we're going to use something called a fast API. So fast API will allow us to build an application
+that has multiple different API endpoint and define the behavior of what happened when someone, let's say,
+do a post request to the endpoint.
+Think about this as the place where we define what kind of endpoint we want to support. And
+Yuricore is a tool that takes the fast API application that I just created and make it
+accessible on the internet so others can use it. And you'll basically test the whole thing on your
+local computer. If this works, then we can deploy this on a cloud server like render or Heroku.
+But first, let's build a application using fast API and launch that on our local computer as
+server. So to use fast API, I will create an app dot py. And I will import all those libraries
+and also from agent dot py for the function that we just created. We'll create a fast API app and also
+define input model that we're going to use. So this help you communicate what does a query look like
+when someone try to call this API endpoint. So here at app dot post slash research. So this means if
+your app, let's say, is deployed later on research agent dot com, then whenever someone do a research
+agent dot com slash research, this list of function and logic will be triggered. And in
+fact, here you can see we were basically called the research agent by passing on the research query
+that user give us. So that's pretty much it. Fast API basically allow you to set up those kind of end
+point very, very easily. We can test it now by setting up the server. So open terminal and do
+python dash m uvcon app reload. So dash m flag tells python to run a module as script. And the
+first app is the name of this file. And second app is the name of this fast app that you define.
+So first you need to go to the download folder and just say just a found something is useful.
+Not a lot of functions that you can use here. But let's see if this run application can actually
+run using the code, then it will automatically restart the application, so if I just say
+redash, reload basically enables hot reloading. What this means is that if you make some change
+to the code, it will automatically restart the application to reflect the change. And if you
+click enter. Okay, so oh, sorry, forgot to install the package, you will also need to install Fast API,
+automatically restart it without calling this function and with this your server should already
+set up now we can just copy this endpoint url opening new tab slash docs cool so all the fast
+api app will automatically come with the stock generated where it will show you the example
+inputs that expect and the example output it even provides ui for you to try things out so
+in this case i can change this to what's the weather in sf execute and if i swap back to a
+terminal you can see that it receive a request and the agent start doing to call kernel weather
+in san francisco and try to run the agent and if i go back it return the result the kernel weather
+in san francisco is this so this agent endpoint is officially working now you can just set up any
+apps or script on your local machine and then do the post request to this
+endpoint
+next thing we want to do is that we want to actually deploy on the cloud so you don't need
+to keep your laptop open all the time to do that we will first need to create a requirements.txt
+that log all the packages that we will need to use and you can run this command pip phrase
+requirements.txt this will create this requirement file with all the packages that we need and next
+we need to push this package to github so that we can deploy on render very easily our first
+to get initiate this setup is
+as a github repo you can actually use github's desktop click on add existing slide folder and
+there are a few things you definitely want to add git ignore which means it will want push to github
+so you can select ignore this folder as well as ignore the dot env file so now that should work
+and i will give a name research agent v1 command and commit and publish and once it's done you
+can click on this view on github you can see this project has been pushed here great
+and then we'll use this platform called render to actually host your api on the cloud so i'll click
+add a new and web service and i'll choose a repo that i just uploaded on github you can change the
+name and the language will be python branches master and at default it will already try to
+install all the requirements and the start command will do uv corn app host zero zero zero zero and
+for the and for the plan you can choose the free plan and here is where you will put all the
+environment variables which is a list of variables that you have in dot env file and then click
+deploy web service okay great if everything works smoothly you will see that the service is live
+here and at top this will be your endpoint so we can quickly test by opening a new window
+and dash docs you can see that this is the api endpoint so that you can use this service from
+literally anywhere and let's just test it i will create a test.py and we only have import
+and we only have import and we only have import and we only have import and we only have import
+requests and the url will be this one slash research and data is what's weathering cine
+and let's try i'll save this and test.py test.py cool you can see that get a result back the
+kernel weather is this this is how you can deploy your ai agent script on the internet
+that you can use anywhere else

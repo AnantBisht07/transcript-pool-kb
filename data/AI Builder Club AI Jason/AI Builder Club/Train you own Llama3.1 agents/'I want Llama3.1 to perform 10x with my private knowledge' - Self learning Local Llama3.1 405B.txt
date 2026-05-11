@@ -1,0 +1,629 @@
+# language=en
+# probability=0.9985
+
+We're basically already starting to work on Llama 4, and our goal is to completely close the gap with all the others on that.
+Llama 3.1 is probably the biggest news last week.
+Meta is killing it with open-source play, and it looks like it is already working on Llama 4, which might drop end of year.
+But Llama 3.1 demonstrates really promising performance across multiple different capabilities, like math, coding, instruction following.
+One part that I found people are not talking a lot about, but I'm extremely excited about, is that Meta seems to start really investing in the agent-related use case.
+They mentioned that they aim to not just position Llama as a model, but a system, to provide tools that enable developers to build their own custom agents, as well as new types of agentic behavior.
+They have a public repo called Llama Agentic System, where they showcase the whole components of the Llama stack.
+It includes things like Llama Guard, which is a specialized model trained to moderate the cost.
+As well as Prompt Guard to prevent the jailbreak, and CodeShare to prevent insecure code produced by large larger model.
+But the most exciting part for me, tool calling.
+Because tool calling is probably so far the main reason I have to use OpenAI, because their model is just way better at tool calling-related agentic use case.
+If you don't know what tool calling is, it is a concept introduced by OpenAI at the end of last year.
+It's basically a type of model trained to, given a user task, predict what is the function that it needs to be called, as well as the input for this function.
+And that's it.
+So that we can take this JSON output to actually run the function, and send information back to the large larger model.
+It is different from the other type of popular agent framework, like React Agent.
+Where we use a prompt to force large larger model to always go through this process of thought, action, observation.
+They're both great approach for building autonomous agents.
+But tool calling has a lot of core benefits.
+You can actually support calling multiple different functions at the same time, instead of doing one by one.
+And tool calling is generally better because all those model providers work together.
+And those model providers will continuously improve their model tool calling ability, instead of optimizing for the React model.
+From the initial evaluation result, Lama 3.1 model's tool calling ability seemed to be performing really, really well against other model like GPD4 and Cloud 3.5.
+But the majority of those evaluation benchmark are kind of zero-short tool use, which not necessarily represent the actual tool usage performance in real world.
+Because it's fairly easy and simple to do zero-short single tool usage.
+Like user have question, what's the weather in Sydney?
+And you just predict to call one function getWeather with location Sydney.
+But the real-world agentic use case is a lot more complicated.
+Like multi-turn tool usage, where the user's task cannot be completed just within calling one tool.
+It'll require some sort of planning and reasoning ability to be able to break down a big task into small steps.
+And then based on the result of each step, to predict and plan the best next action.
+Like if the user query is, I like hot weather and cheap flight, help me plan a trip.
+That suits me the most at moment.
+Between Tokyo and Bangkok.
+It will need to call a function for both Tokyo and Bangkok for getWeather.
+As well as function getFlightPrice.
+And based on the result of those four different function calling, generally sorts like Tokyo seem to be the best option.
+And then call different function like bookFlight, bookHotel, and bookCars.
+And on top of that, this model will also need to do both those function calling plus conversation.
+So in the end, it probably need to generate a good report based on all those research findings.
+So all things are a lot easier.
+So all things are a lot more complicated than just zero-shot tool usage.
+But the good thing is that in the LAMA 3.1 model, it seems like they do train the model specifically for those multi-turn dialogues.
+So if the query requires multiple tool calls, the model can write a step-by-step plan, call the tool in sequence, and do the reasoning after each tool call.
+One thing to note is that for smaller model like LAMA 8b, it can't reliably maintain conversation alongside calling yet.
+It can only reliably use for zero-shot tool calling.
+While the 70b and 405b is more suitable for combined conversation and calling together.
+And LAMA 3.1 also showcases the actual prompt that has been used to drive those tool calling ability.
+And this is really useful because that will help us to understand how does it work behind the scenes.
+And you can take this to fine-tune a specific agentic model.
+So normal prompt looks something like this.
+At the beginning, you will give some context about what are the tool names that the model has access to, as well as actual tool schema.
+Very similar to how the open agentic model works.
+Then you will give the model a very specific instruction about what kind of result to generate for calling a function.
+So at default, it is something like a tag function with the function name, as well as the actual function input details in the middle.
+And after that, it will generate tag called EOM, represent for end of message.
+So these two things together are kind of like a system prompt to instruct how the model should behave.
+And then you can insert a user message into a prompt.
+And based on all those information, the model will generate a function called EOM.
+So the model will generate a function calling output based on the instruction it was given.
+And we can take this JSON output to actually execute the function.
+After we get the function result, we can send the result back by wrapped under a Python role.
+And based on that information, the model will generate an answer.
+So this tool calling ability from Lama 3.1 is a really exciting step for us to have an alternative other than open AI to have a really strong model for agents.
+So I'm going to show you how can you create agents with Lama 3.1 model to get a system prompt.
+And I'm going to give you a quick sense of how well it performs.
+But before I dive into this, I know many of you are interested in using AI to automate your work.
+But there's no clear playbook or roadmap of how can you actually adopt AI in real-world scenario and overcome the common challenges and pitfalls.
+That's why I want to introduce you to HubSpot's free bundle called Five Essential Resources for Using ChatGPT at Work.
+It has a useful flowchart for you to think through what type of things that you should use ChatGPT versus one that you shouldn't.
+And also a really cool template you can use.
+When you use ChatGPT or other large learning model application to making sure any of those AI created content is following your brand's voice and tone.
+You have an AI generated content refinement checklist to double check the work delivered by AI and making sure the content that you publish is actually what you want.
+And there's a full page checklist that you can easily use all about adopting AI at work.
+And a super comprehensive PDF guide about how can you use AI to supercharge your work productivity.
+And that including a section at bottom where it covers a lot of things.
+So let's get started.
+The first section where it covers a hundred ways of how top firms are using ChatGPT today.
+Like market segmentation and target audience analysis.
+And provide recommendation for improving the website SEO.
+Each of use case can either serve as a reference about how can you use AI to automate work.
+Or you can take inspiration to figure out what kind of things people are hacking with ChatGPT.
+And you can build a micro AI SaaS product to serve this market.
+The link to this completely free resource is in the description below.
+Click on that link to get it free.
+And thanks HubSpot for sponsoring this video.
+Now let's get back to how can we build a Lama 3.1 AI agent.
+But what type of use case should we start building with Lama 3.1?
+And here is a use case that Mark Zuckerberg has mentioned in his interview with Bloomberg.
+There's almost 200 million creators on our platforms.
+They all are trying to build their community.
+People want to interact with them.
+There aren't enough hours in the day.
+Like I want to make it so that every single one of them can easily train like an AI version of themselves.
+They can make it what they want.
+So it's almost like a kind of artistic artifact that they're putting out there that allows their community to interact with them.
+But also gives them control over how that interaction happens.
+And I think that that's going to be great.
+And there's going to be millions or eventually hundreds of millions of those.
+So this is where you almost have some sort of digitized version of yourself.
+It's a very interesting one.
+Because I can definitely feel the pain there.
+Because one use case that's adjacent to this digitized creator is a company knowledge distribution.
+For any domain experts who hold specific type of knowledge.
+Inside a company.
+How to distribute those information to all the other employees and team members is a really big problem.
+If you can build an agent to digitize some sort of domain experts in the company.
+It's almost like having your top performing employees always accessible to everyone 24-7.
+And this problem also mentioned by Chmas in All In podcast.
+If you have a Google Workspace.
+My entire company runs on Google Workspace.
+Click a button.
+Where all of a sudden now.
+All of that stuff.
+And all of my G-drives.
+All of a sudden is trainable.
+So that the end plus first employee comes in.
+And has an agent that's tuned on every deck.
+Every model.
+Spreadsheet.
+Every document.
+That's a huge edge.
+Huge edge.
+So I really believe that this is an exciting and very big use case.
+And the beautiful thing is that it's actually very easy and simple to build an agent that lives inside your Slack.
+That can consume all the documentation that's written by your domain experts.
+Using Lama 3.1.
+That is running fully on your local machine.
+Using old Lama.
+And we can build this Lama agent that is not only doing the knowledge retrieval.
+But also continuously improving itself.
+When observing new knowledge.
+And eventually automate some simple repetitive tasks.
+Just like another team member or employee.
+So I'm going to show you step by step.
+How can you build such agent in next five minutes.
+Firstly, we want to download the Lama 3.1 model on your local machine.
+And we're going to use old Lama.
+Which is a package that allows you to run those open files.
+And open source large language model on your local machine.
+So if you have old Lama already installed.
+You can open terminal.
+And type old Lama pull Lama 3.1.
+This at default will download AB model.
+Which should be small enough to be able to run on your MacBook Pro.
+And after it is downloaded.
+You can do old Lama run Lama 3.1.
+Okay, so you can see this model is working on my MacBook Pro.
+With pretty decent speed.
+So the next step is that we want to build a Lama 3.1 agent.
+That exists in your Slack workspace.
+And can be tagged to answer questions and automate tasks.
+And most importantly.
+Distribute those domain knowledge to different employees and team members on demand.
+And to do that.
+We firstly need to decide how we want to train large language model with our private data.
+Commonly there are two ways.
+You can either fine tune the Lama 3.1 model.
+Or you can build a rack pipeline.
+And there are pros and cons for each method here.
+While the fine tuning benefits is going to be faster.
+But also it's more involved process.
+You need to prepare a lot of data to make it work.
+And also the model's knowledge will be frozen at the time when it is trained.
+So if you have new data that you want to bring into the model.
+You kind of need to fine tune it again.
+Versus rack is a method that's way easier to start.
+And also supports an area where you have a dynamic knowledge table.
+Like notion or conference very well.
+And this is the path I'm going to take for the Lama agent.
+And then we need to decide how we want to build this rack pipeline.
+And traditionally most of the time.
+People kind of start building the rack pipeline by themselves.
+Using open source framework like Lama index.
+Land chain.
+And open source vector storage like Chroma.
+Because it is easy to start.
+However the tricky part of rack is that.
+There are thousands of different techniques you can try.
+To make the rack better.
+And this is actually a bunch of emerging fully managed rack pipeline platform.
+That is doing all those optimization for you.
+And also have benefits where.
+It can schedule to automate a re-vectorizing the database.
+So whenever you add new stuff to your notion or conference page.
+The index can always be keep up to date.
+And there are platform like Lama cloud.
+Carbon AI.
+And for my purpose.
+I actually don't want to manage this rack pipeline.
+I just want to outsource to someone else.
+That's why I'm going to use one of the platform Lama cloud.
+Which is fully managed rack pipeline platform.
+Built by the Lama index team.
+And because the whole platform is built on top of Lama index.
+So it is a lot more transparent to understand.
+What is going on behind the scenes.
+And fairly easy to migrate over.
+If you're already using Lama index.
+And they also provide playground.
+For you to play with different combination.
+Between chunk size.
+Ranking.
+Metadata filtering.
+And other techniques.
+That has been optimized.
+So the first step.
+Is I want to turn my notion knowledge base.
+Into a Lama cloud rack pipeline.
+So when I go to Lama cloud.
+I can create a index.
+And index is like a data source.
+So I can give it a name.
+Called notion database.
+And then I can select the data source.
+It can be PDF file.
+Which will connect to their Lama power switch.
+Which is really good.
+Or you can support Amazon S3 bucket.
+Azure.
+One drive.
+SharePoint.
+Slack.
+Notion.
+And Jira.
+And the one I want to use is Notion.
+So it will ask you for a few information.
+What is the integration token.
+To get that integration token.
+You will go to notion.
+So.
+Slash.
+My integrations.
+Create an app.
+In Notion.
+Select the workspace that you want to connect there to.
+And click save.
+Then you will go to integration settings.
+Copy over this internal integration secret.
+And paste it here into Lama cloud.
+But one thing you need to know.
+Is that in Notion.
+After you set up your Lama cloud.
+You will see that.
+You will see that.
+You will see that.
+You will see that.
+You will see that.
+You will see that.
+You will see that.
+After you set up the integration.
+You actually need to go to page.
+And workspace.
+Where you want to give access.
+To knowledge bar.
+Click on three dots button.
+And choose connect to.
+And select the app.
+That you just created.
+Only after this.
+The application.
+Can have access.
+To specific content.
+And page.
+That connect to the app.
+Can be retrieved.
+From Lama cloud.
+And you can also specify.
+Which specific database ID.
+As well as page ID.
+To scope down.
+The amount of knowledge.
+That it should retrieve.
+And in the URL.
+This is the database ID.
+Same thing for the page ID.
+You can just go to it.
+To a page.
+That you want to share.
+And you will see.
+In the page URL.
+The list of number.
+Unique ID.
+Here.
+Is page ID.
+And after that.
+You can select.
+Where do you want to save the data.
+It can be fully managed.
+Or use Python.
+Or other data storage.
+As well as.
+Embedding model.
+It will start fetching data.
+And indexing.
+The whole Notion database.
+And then.
+You can just retrieve information.
+Directly.
+From this API endpoint.
+Very easily.
+And next.
+Is we want to connect.
+This rack pipeline.
+Into slack.
+And to do that.
+We need to quickly.
+Create a new app.
+You can go to slack.
+Click on settings.
+And.
+Manage apps.
+Then click on the.
+Build button.
+On top right corner.
+And click on create new app.
+We will just do from scratch.
+And give it a name.
+Jason Bong.
+Choose the workspace.
+Where you want to develop this app.
+And go to all.
+All the same permissions.
+And I will add.
+A few different scopes.
+From read chat history.
+In channel.
+Groups.
+Direct message.
+And group message.
+As well as.
+Add and read.
+Reaction to message.
+View people in the work.
+And also send out message.
+So this should be.
+Enough scope.
+For testing.
+Interactions.
+Then we will try to install.
+The app.
+To your workspace.
+Click allow.
+Then you will get a.
+OAuth token that.
+You can copy.
+And use later.
+But for now.
+If you go to your slack.
+And try to add.
+Mention your.
+Blog name.
+You can see this bot.
+Already exists.
+But it doesn't do anything yet.
+So next step is.
+We want to connect this bot.
+To llama 3.1 model.
+On your local machine.
+Via olama.
+As well as.
+Build those advanced.
+Functionality.
+Like knowledge retrieval.
+And learning ability.
+So our open.
+Visual studio code.
+Is set up.
+A dot.
+Env file.
+This is where.
+We restore.
+All the credentials.
+That we need.
+From slack.
+Notion.
+Llama cloud.
+As well as.
+Firework.
+Which is large.
+Large model.
+Inference service.
+That can.
+Allow you to access.
+Like llama.
+405 model.
+So slack.
+Bot token.
+Is the OAuth token.
+That you will get.
+In OAuth.
+And permission.
+While the slack.
+Signing secret.
+Is the signing secret.
+Under the basic.
+Information here.
+So.
+We can.
+Use.
+The slack.
+Authentication.
+As well.
+So.
+We can.
+Use.
+The slack.
+Authentication.
+As well.
+So.
+Our.
+Open.
+Terminal.
+And then.
+Do.
+Python.
+App.
+Dot.
+Py.
+Then.
+Get.
+This.
+Bot.
+User.
+Id.
+Which.
+Is.
+A.
+Interaction.
+To.
+Message.
+So.
+I.
+Can.
+Create.
+Some.
+Sort.
+Of.
+Interesting.
+Interactions.
+I.
+Will.
+Also.
+Need.
+Help.
+Function.
+To.
+Get.
+Username.
+Based.
+On.
+User.
+Id.
+As.
+Well.
+Know.
+And.
+We're.
+Going.
+To.
+Use.
+N.
+Gwark.
+So.
+N.
+Gwark.
+Is.
+Service.
+That.
+Can.
+Put.
+Our.
+Local.
+Running.
+Endpoint.
+To.
+Public.
+Internet.
+So.
+I.
+Will.
+Do.
+N.
+Gwark.
+Will.
+You.
+Know.
+How.
+To.
+Get.
+Username.
+From.
+A.
+Message.
+Channel.
+Message.
+Group.
+Message.
+I.
+Am.
+Message.
+Am.
+P.
+I.
+So.
+That.
+The.
+Agents.
+Will.
+Receive.
+Message.
+Whenever.
+It.
+that can retrieve knowledge and respond properly and to do that i will create a new file called
+functions.py and this is where we will create an agent so i'm going to import a few different
+libraries in here i'm using the llama index and olama so olama is a package that allow you to run
+those open source model on your local machine but i also import fireworks which is a large
+large model inference system that allow you to run llama 3.1401b in pretty good speed so i'll
+first create a large large model point to olama with the llama 3.1 model that i download on my
+macbook then i'll create a function called draft message taking the latest user input as well as
+a chat history and i'll create one function called answer which will take the user input
+and history call the local model i'm running and get response back as well as run function
+called this answer function and this should be able to connect slack bar to this local model
+that's running on your machine so i can just go to the app.py import this function draft message
+and then i'm going to import the function draft message to the local model and i'm going to import
+then go to the app mention replace the response from yo to draft message passing on text and same
+thing for the message event to call the drop message function passing on both the text as
+well as chat history and now we can do ctrl c and run the app again so if i open slack now
+and do bob slash hey you can see firstly it will add an emoji to my message as a nice little
+interaction to indicate it's working and after message generated the emoji will be removed it
+so this agent is running now so we have connected this to the llama 3.1 a b model and next thing we
+want to do is connect to the knowledge retrieval that we set up on the llama cloud and firstly i
+want to add a knowledge agent so this agent will be able to call function like knowledge retrieval
+get a response back and generate answer so i'll give you one tool called knowledge retrieval
+where i'll basically call the llama cloud index and retrieve most relevant information back
+if the score is more than 80 and here i also add one function called reflect
+so this is a function called reflect so this is a function called reflect so this is a function
+called reflect so this is a kind of one tactic i found quite useful to force the agent to sync a
+bit before it answers the question to either see whether the knowledge retrieved is actually useful
+or reflect if there's any additional information can be provided to the user and then i'll convert
+them into tools but here because i'm using the a b model which is not that capable for my experiment
+so i basically just command out the reflect tool just like use the knowledge retrieval tool and
+i'll give it a system prompt and create a react agent so here you will find that i'm actually
+using the react agent then the reason is because at this point when i'm recording this video
+the two core support doesn't seem to be that good it will still output some kind of weird message
+from my experimentation from the old llama tool call that's why i still use react agent for now
+but later as an inference provider like fireworks actually support function calling properly then
+you can just swap this with open ai agent or function calling agent so this is pretty much
+for knowledge agent but on the other hand i also want to add a aux trader agent who will be looking
+to query and then decide whether the question can already be answered or it'll require additional
+knowledge because if something can already be answered i don't want the agent to actually
+run the knowledge retrieval for a simple query like hi or hey but only do the knowledge retrieval
+when it's needed so we'll basically have this kind of three steps in our agentic workflow
+aux trader agent to trade arch and then delegate to either answer agent or knowledge retrieval
+agent i will make a change to the wrong function our setup is retry because sometimes i found ab
+not that great as it can hallucinate the result and output something not those categories i will
+run this orchestration agent first get a response back if the result is not retrieval then call this
+non-retrieval agent if the category can be answered directly then just call ulama right away
+and return response so i can save this we run the endpoint again and open slack at bob who is
+jason's wife so i can see the agent is working so you can see the orchestrator agent categorized as
+knowledge retrieval then start running the knowledge retrieval agent and the
+retrieval agent decide to call the function about jason's wife and get a response back and
+give me the answer here but if i just give a simple message like hey then return can be answered and
+skips the knowledge retrieval and return the answer back directly so this is kind of simple
+knowledge retrieval agent will create it i do observe that ab model often is not that great
+in terms of categorization like sometimes it can categorize things wrong and often when the context
+became a bit longer it really struggled to answer question based on the knowledge retrieval as well
+why i think you can use other hosting model on fireworks or replicate and then just comment
+out ulama and still switch to bigger model like 405b and with bigger model i can also do some more
+sophisticated things like reflect as well and the last thing i want to do is that i want the agent
+to be able to self-learning which means it might struggle to answer some question but if i come
+and provide some new information i want it to be able to learn and remember so next time it will
+be able to answer new questions and to do that i can basically create a new agent
+it detects this new information received it can save the data to this notion doc and also trigger
+a sync on my llama cloud so everything will be up to date and to do that i will add two new functions
+so end knowledge is basically a function that will call notion api to add new information to
+this specific page and you're taking faqs as well as page id if faq is string then it will turn
+into json and convert that into the specific format that notion api will accept then get the
+and block id and insert data to that page so this function one the second function is sync data
+after i add the information to notion i want to trigger the sync data on llama cloud
+so that it can vectorize again and get the latest information then i will add a learning agent
+who will be able to look at conversation abstract and reflect what other general
+knowledge can be saved for later and then save learnings which will add data to notion
+and sync data on llama cloud i'll create tools from those functions give a system prop and
+create a new react agent and then go to austria agent the new category called new learnings and
+move to the actual wrong function add one new condition if the categorization is new learning
+then delegate to the learning agent and that's pretty much it so i can restart server to get
+the latest version in here if i give a new question hey who is barry's wife and this is
+the kind of new information that didn't really exist in the notion doc so it will answer back
+sorry i'm unable to find information and then as human i can comment
+in saying barry's wife is may then it will notice this new message in the chat
+so here it is interesting that seem to fail to do this simple categorization
+okay i think i've might found the reason this part of code is kind of duplicating the
+message because the latest history already includes the latest user message
+so i can just remove that part for both the aux trader agent as well as the answer
+and i will make a quick update for orchestration agent i remove the user input
+but for the knowledge agent
+i will do this to get all the chat history except the latest information
+that will be passed on by user input okay so this time is successfully
+categorized as new learnings and save data point in fact open notion i can see this
+new information saved that barry's wife is made so next time if someone asks the same question
+again it will be able to answer so yeah this is pretty much a simple self-learning llama 3.1
+knowledge agent that exists in your slack that you can interact with i'm really keen to see what kind
+of application it will be using and if you are interested in testing AI agents and new agentic
+behavior you can start creating with lamas 3.1 on the other hand if you want to learn more in
+depth about building AI products i'm actually starting a private community called AI builder
+club where i'm going to share more detailed code breakdown of every single project i show in the
+video which should cover a lot more in detail of every single step and basics so you can actually
+dive a lot deeper and copy the code if you need and also and also leave comment for any question
+you have so i can prioritize answering them on the other hand every month i will be able to answer them in a few days so i will make sure to do so so i hope this will help you a lot more for you guys.
+I will do a deep dive with some top industry AI experts
+to share pragmatic experience
+of building production-ready AI applications
+or even workshop to learn in a more interactive way.
+And I'm also working with some core AI platform
+to provide credits for you to use.
+So I started this with aim to provide more enablement
+for you to become better AI builders.
+You can click the link in the description below
+to join this community.
+I'll continue sharing new learnings and explorations
+I did with those latest model.
+So if you enjoy this video, please like and subscribe
+and also comment below for any new topics
+that you want me to explore.
+Thank you and I see you next time.

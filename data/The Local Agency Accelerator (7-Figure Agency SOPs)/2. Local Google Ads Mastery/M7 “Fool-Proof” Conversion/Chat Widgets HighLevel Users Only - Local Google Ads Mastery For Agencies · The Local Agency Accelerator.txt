@@ -1,0 +1,132 @@
+# language=en
+# probability=0.9985
+
+guys in this video i'm going to show you how to set up a google ads form submission conversion
+whenever somebody submits a chat widget on your landing page now this is specifically a high level
+chat widget so if you don't use high level don't worry about this video if you plan on using high
+level then obviously this is a great way to increase conversions on your landing page
+what i'm about to do is show you in the back end inside of high level how you would set this up
+so let's go ahead and get started all right so here we are instead of our high level account
+now in some of our courses we have a snapshot basically we clone our templates into your account
+if you sign up for that you will have access to that if you don't
+you can get it we'll show you where somewhere on this page and then also if you have a high
+level account then you can still follow along to do this so what you're going to do is go to
+sites in your client sub account you're going to go to chat widget now here you might have some
+already or none let's assume you have none what you're going to do is click new and then sms email
+chat now at the time of this recording all in one chat just came out and there are still some
+kinks we're trying to figure out so in the future we might have an update about this but as of right
+now we are using sms slash email chat for google for google ads conversion actions specifically
+um once you hit select you'll come up to this editing screen now before i go there the reason
+we have three is because at our agency we have different services we don't just do google ads
+we do facebook ads um bing we do websites seo so we like to separate it out depending on which
+services our clients are signing up for and then we can kind of do better reporting for that that's
+why we do this and then i'll show you in a second about our automations and then the
+lastly i'll go over google ads so let's say you just created one cool i'm going to rename it to
+google ads chat widget this is what it looks like at the bottom right you can customize it
+however you'd like put a alliance logo there customize the colors we just ask for name phone
+number email and message we do not put agency branding and then that's pretty much it you can
+go ahead and filter through all those and customize it however you like once you're done you're hit
+save now if you don't use high level for whatever reason you can still use the chat widget portion
+if you'd like if that's something you'd want you can just click get the wordpress plugin or get
+code and you can really put this on you know anywhere unbounce webflow pretty much anywhere
+and you can have your chat widget show up here now if you still are using high level that's
+what you're going to do from this point and you don't have to do this but this is how we do it
+we just hit clone uh two to three different times and we just rename them to their respective
+services now that that's all set up let's go ahead and go to automations because the thing
+with high level is you have to connect whatever you create to something that's what automation is
+for now in our snapshot we are still updating these two but this one for use for google ads
+only clients is what we want to use so if your client is only google ads doing google ads or
+or you're just a google ads agency that's fine what you're going to do is click add new trigger
+you're going to go to customer replied right here that's what this is and then there's going to be
+a filter all you're going to do is click add filter select reply channel and then select chat
+widget then you're going to click add filter again and you're going to select chat widget is
+and then find yours which is google ads chat widget and then
+that's going to fire this these actions now the first one is add to google adwords which is all
+this is about right so you're going to click this plus button if yours is empty you're going to
+click add to and then google adwords will show up uh we'll come back to that because that's a
+lengthy process everything else here is made only for uh it's mainly for our agency so uh don't
+worry about this right now the main thing you need is email notifications for your team or for the
+client
+basically and a text notification if you guys do text notifications so email notification basically
+just says this is from our agency and we're going to send our client the info this just shows
+you know hey whatever the client's name is you got a new lead
+below are their details you got name email phone number and message right there and again if you
+have our snapshot all this will be imported into your account you don't have to create all this but
+if you know high level then you should know how to do all this already and then we do the same thing
+but for sms notifications and we just send it to their phone number
+all the information that the chat widget requires
+now if you have multiple services and you want multiple chat widgets what you do is go to new
+workflow or create a new workflow from scratch you can do the same thing customer replied
+reply channel is chat widget same thing chat widget is cool ads right so this we would title
+this google ads chat widget and then we can add a new trigger customer replied again but this time
+we're going to do facebook ads for example so chat widget is facebook ads and we title this
+facebook ads chat widget
+and then one more time for the website right oops uh customer replied and then trigger is reply
+channel chat widget chat widget is website and then we just do website chat okay so now we have
+three different triggers depending on how many services we have right so what we do is do an if
+statement so if else
+okay so if else
+so here you can have multiple different branches depending on what happens so the first branch is
+going to be Google Ads and I'm gonna do workflow trigger is and then if it says no data here like
+it does right now you just have to hit save and then go back and then do workflow trigger is
+Google Ads chat widget then from here you're just going to click this three dots hit duplicate
+branch there and do Facebook ads same thing duplicate and then website cool and then hit
+save action now you have three different possibilities if they fill out the Google
+Ads chat widget cool we're going to add two
+Google AdWords and then we'll talk about this in a second and then Facebook ads we can do add to
+we can add to a custom audience and website we can do a whole bunch of different things if you
+have different services depending on what you want to do you would do that the main thing we
+always want to do is obviously do an internal notification or do email
+and we can send it from our agency from our agency email to the client same with Facebook ads and same
+with website and you would send them all the information of the chat widget again I'm kind
+of going over a brief overview if you have our high level snapshot all of this is already included
+but that's kind of the back end of high level if you already use high level you know most of
+this stuff already if you have any questions let me know but now we're going to go ahead and go
+through the Google ads portion of this so let's go ahead and get started all right so here we are
+inside of Google ads now what we're going to do here is once you're in your clients Google ads
+account you're going to go to goals then over here we're going to summary and you'll see this
+screen you're going to hit create conversion action now here what you want to do is go ahead
+and click import then CRMs files or other data sources and then track conversions from clicks now
+click help article from high level on how to do this so I'm going to go through this if it ever
+changes and some interface changes go ahead and uh you know change I'll go ahead and update this
+video I know that some Google ads accounts are using a newer interface I've only encountered that
+once or twice so far so if it does you know change to it eventually we will create a new video but as
+of right now this is what it looks like we're going to do is click skip this step and then hit continue
+now from here you're going to go ahead and click converted lead and then you're going to enter a
+name that you want so in this case it would just be chat widget form submission then you click add
+and you can put your agency initials here like
+like AI for example agency initials and click add
+and then here you just want to go to conversion action settings
+make sure it's a primary action
+don't use a value unless you have values for that and then click one
+and then we always use use last click and then we get done and then save and continue
+once that's done all you have to do now is go to your high level account and integrate it
+now what you're going to do is in your client sub account in high level you're going to go
+to settings then you're going to go to integrations and you're going to sign in with your
+MCC Google Ads account okay once you're integrated it's going to ask for your MCC account you're going
+to click that and then your secondary account or this second drop down I mean will pop up and
+you're going to select your clients Google ads account once that is done you're going to go
+ahead and go back to that Automation I was talking about I'm going to go chat widget use only for
+Google ads and then you're going to have this add to Google AdWords step so I'll go ahead and delete this
+looks like from scratch you're going to click the plus button you're going to type in add to
+and then google adwords then you're going to select it right here but instead of selecting
+the actual conversion name right now it's not this one isn't integrated to anything
+but in your case it would be you're going to click other okay it's going to say other and
+then you're going to type in your google ads conversion action name exactly as it is spelt
+you can't have any misspellings or anything like that otherwise it will not work so in the previous
+lesson or in the previous screen we showed it said that widget form submission dash ai for agency
+initials you would type that in exactly as it's spelled you can copy paste it and then that is it
+now once every time somebody submits that chat widget it will go ahead and add to google adwords
+as long as this workflow is published and you hit save you are all set everything else that happens
+after that
+is up to your agency if you want to send your client an email
+text if you want to do a web hook whatever that is how you would set that up
+and then if you use the workflow with multiple challenges you would just make sure to add that
+action to the google ads flow so add to google adwords and you would select it right here
+click save action and then publish and then save and again your agency will use high level for
+whatever it wants to do again guys i know there's a lot of missing pieces here if you guys want our
+snapshot and our course entirely about high level then you can go ahead and do that somewhere on
+this page or somewhere on our account in your account you'll have some questions and if you
+don't see that just make sure to email us if you have any questions or you want those things
+but yeah that's going to be it for this video i hope that helped if you have any questions please
+let me know

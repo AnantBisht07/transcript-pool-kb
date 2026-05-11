@@ -1,0 +1,217 @@
+# language=en
+# probability=0.9976
+
+So this is the first episode of the fine-tuning and deploying large-range model.
+We'll have Rohit, who is a senior machine learning engineer from PremAI
+and has loads of experience in fine-tuning and deploying models at scale.
+And Rohit will firstly take you through an overview about what is fine-tuning
+and why do you need fine-tuning compared with RAC,
+as well as what's the easiest way to fine-tune a model.
+Hi everyone. So today we'll learn about fine-tuning.
+We'll see fine-tuning end-to-end.
+What fine-tuning is, when to use fine-tuning, when not to use fine-tuning,
+pricing, like how to generate the data when you want to fine-tune a model.
+Everything will go over one-by-one end-to-end.
+So we'll start with what is fine-tuning, when do we need fine-tuning.
+So whenever the use case is in a very niche domain
+or you need to have some sort of tone for an LLM,
+in that case a fine-tuning model is required.
+There are other cases as well where you are working on niche use cases
+like text-to-SQL or code generation.
+But text-to-SQL, I mean, let's say you have...
+You have databases, you have tables, and now you want to give some text
+to get any sort of chart, any sort of description or generate any sort of SQL.
+In that case, fine-tuning makes more sense as compared...
+Fine-tuning specialized models that are very good at SQL generation.
+In that case, you need some specialized datasets to get your own specialized model.
+And once you have your own specialized model, you can deploy it on your server.
+So before we go over fine-tuning, let's understand the concept of RAC.
+So RAC, you can say, is a way of...
+Injecting your own information into LLM.
+You see, imagine we already have chunked documents in a vector store.
+So what happens in this case is this is the knowledge base, the vector store.
+We get a quotient.
+That quotient is used to generate a smart lookup.
+By smart lookup, behind the scenes, what happens is this quotient is converted to an embedding space.
+I think those embeddings are then used to look up the closest, nearest chunks that makes more sense for that quotient to generate the answer.
+And then those chunks are combined with the quotient and send it to the LLM.
+And LLM is told to answer the quotient using that specific knowledge base only.
+And once we have that, we generate the answer.
+So in this case, we are not relying on any LLM-inherited knowledge.
+We are relying on the real truth of knowledge, which is being stored in the vector store.
+So that's how RAC works.
+But sometimes RAC is not good.
+For most of the use cases, it works.
+Let's say if you want to create a chatbot that needs to have some sort of knowledge base, then don't go for FAT.
+Then don't go for FAT.
+Then don't go for FAT.
+Then don't go for FAT.
+Then don't go for FAT.
+If you want to do fine tuning, always go for RAC for the first use case.
+Then go for fine tuning.
+And there are multiple RAC strategies.
+The one that we talked about, this one, is like the basic version of RAC.
+There is graph RAC.
+There is hybrid RAC, which doesn't just do embedding similarity, but also do keyword similarity as well.
+So it's sort of like a combination of both.
+And nowadays, a new RAC has come up, which is Collagen Tech RAC, which you can explore.
+So basically, the idea of RAC is to not fine tune an LLM, but rely on external knowledge base
+to generate the response for the user but sometimes in niche to me this track doesn't
+work all the time because chat gpt or any sort of models are trained for on huge corpuses and
+sometimes you don't need that huge knowledge that is being already ingested in through the model
+sometimes you just need reasoning so in that cases you should rely on fine tuning and collect
+the data set accordingly or maybe you want to have some sort of tone for your model then in
+those cases fine tuning makes more sense than now when we talk about fine tuning there are like two
+things one is the closed source versions and second one is the open source version so closed
+source version consists of these four these all of these models 3.5 variations of 3.5 gpt 4 and gpt
+4 or mini and there's another company anthropic that provides an option to basically fine tune
+their plot 3 haiku model this one is an example to fine tune it using amazon bedrock
+but you can
+rely directly on uh this anthropic to find your own models so these are closed source models by
+closed source models i mean these are behind the apis and you don't get access to these models
+directly you can ping those models get some response fine tune them tune them whatever you
+want who you want but still they are behind the open air servers or anthropic servers and
+you don't have full control over it now to overcome this issue meta has been working on
+llama models uh mistral has been working on their own versions of different open source models and
+uh they are making them available both on also for you to go on hugging face and check out them
+for example this one is uh llama 3.21 b instruct which is like a 1 billion parameter model
+and llama 3.2 version instruct so in this case you will see this model is quite small but might
+be very performant as compared to other models that are available in the model and a lot of new
+open source models are coming up in the market that are competing directly with the closest ones
+because open source models gives you more flexibility
+or what you want to do with the model once if you have some sort of compliance if you want to sell
+forces models you cannot do that with closest walls you have to rely on open source models
+now i will talk about a little bit about the data set that is used when you are actually
+finding the model so in this case let's say you have a lot of pdf text one that that is we call
+it unstructured data set fine tuning needs data set that is sort of in a structured format so
+what happens is we call that data set is as instructed
+it and in this case usually the uh the data points are written in this way so we have messages
+and inside the messages if you have list of messages so in list of messages we have system
+prompt we have user input and we have the assistant response so what happens in this case
+is use these data points this in this case there are like three data points and these three data
+points are being used to find to the model but usually you cannot find in the model using just
+three data points you need at least somewhere around thousand
+uh few thousand data points to actually start with the fine tuning so if you don't have that
+then we'll talk about how to create those data sets so if you see over here uh the data set
+is structured in this way where we have a system prompt so system prompt uh is basically let's say
+sets the instruction for the model how you want the model to perform so in this case
+uh let's say chat gpt is not very sarcastic but you want the model to be more sarcastic maybe for
+your use case so you want the model to talk like a pirate or something so in this case you need to
+set accordingly where you'll set the system prompt as marv is a finance factual chatbot that is
+also that is also sarcastic and then you have some sort of user input uh which is generally
+which is generally reducing your own data or you create it manually and then this is like
+the expected response from the assistant and based on the responses based on the system prompt and
+the user prompt these models are tuned uh and let's see the weights inside the model changes
+a little bit and the models start performing by default as if uh if the model starts performing by
+It's a sarcastic chatbot.
+And this is an example of a singleton conversation.
+This is an example of multitone conversation.
+By multitone conversation, you can expect it as a followup messages.
+Let's say system prompt is always at the top.
+Now you have a user input, assistant output, again, a user
+input, again, a system output.
+You can have n number of user input and assistant output based
+on the context size of the model.
+So in this case, you can see if you have a system prompt and then we have a user
+input, we have a user output, and then it is asking, let's say it is trying
+model to be more sarcastic, and then again, it is getting some response.
+So this way the model is sort of find you in a way that it is able to respond to
+multiple user queries or perform multitune chart example this is the kind of dataset
+you need to use, whether it's an open source model or it's a course model
+doesn't matter, but sometimes you don't have a data sets in this format.
+You have in an unstructured format by unstructured, I mean.
+Either it can be a PDF file, sort of media files or text file, which is not
+structured in this way now in that case is you can rely on big LLMs to generate
+data for you, for example, and one is Mimutron, which is released by Nvidia.
+And this model is mainly used to generate the dataset synthetic dataset.
+So in this case, I mean, there are like two kinds of synthetic dataset.
+You can create one is if you already have a PDF text, then you can use part
+of those context send it to LLM and ask LLM to generate some QNAPs based on
+something like this, using, let's say, JSON output methods or structured output
+methods, other methods are, let's see, if you don't have a lot of datasets and you
+have, let's say very few examples, then you can ask model to generate similar
+examples and increase the size of a dataset.
+So you can call it as data augmentation, which is a very old technique, but here
+what's happening is, uh, you can see it's not exactly fine tuning, but it is more
+of distillation.
+So by distillation, I mean, uh, it's, there's a teacher model and there's a
+student model, consider teacher model as the Mimutron for, and, uh, student
+model as, uh, the model that you're fine tuning it distillation is slightly
+different process, but this one is slightly similar to what distillation is.
+So what you're doing is usually pick models perform really
+good at very generic use cases.
+So what happens in this case is when you are actually fine tuning a model on
+very domain specific use cases.
+You can rely on big models to create, to fine tune small models for your use case.
+So what's happening in this case is you actually use your Mimutron for 340
+billion parameter model to generate synthetic data for you.
+And that those synthetic data is used to find in your metal Lama 3.2 or 1
+billion parameter model.
+So some of the popular models that, uh, are available in the market are
+usually Lama two models and mystery.
+Now in, in case of Lama, let's say if you're trying to find you in the model,
+you can rely on this model, or maybe there are other Lama.
+Models.
+So usually you can rely on these Lama models, maybe one B three B, uh, or a
+billion parameter model based on use cases, and then see which one works for you.
+So ideally, uh, what happens is you have usually have the same pipeline.
+You first go find you test one B parameter model, see how it performs.
+If it's not performing really good, then you go three B see if it's
+performing really good or not.
+If it's performing really good, you can also check out, find you not eight
+billion parameter model and see if there's a huge difference between.
+Three.
+Billion parameter of all or, and eight billion parameter model or not.
+If there is not, then you can just rely on three billion parameter model,
+because eventually it's a smaller one.
+Turing inference, it's going to cost you less as well.
+But if you don't want to go open source, uh, if you want to go close source, open
+AI has all the SDK, uh, to find you in the model, we'll go over everything in,
+in the next videos, but, and here I'm just talking a very high level overview
+of, uh, how these things work.
+So you upload the dataset, if you want to do vision for intuning, which is a
+separate thing where you include the images as well, now there is a trade off.
+If you are relying on open close source models, you don't have to take care about
+the infra, you don't have to take care about the deployment, you don't have to
+take care about the code, the fine tuning, anything it's like, let's say the boiler
+plate is already there.
+The infra is already set up for you.
+You pay open AI or anthropic to find you in the model for you.
+You don't have to basically do anything on the infrasite because engineering is hard.
+And if you go with a open source model, then you have to do all of this
+by yourselves, there are certain companies that provides way of training these,
+uh, open source models as well, just like open AI, let's say if you have
+an open source model, you want to find unit quickly, uh, without relying on
+open AI, you can check out maybe together, yeah, which it's something
+similar to, uh, open AI, but for open source worlds, so if you see over
+here, fine tuning, uh, they have similar way of fine tuning, uh, which will
+go over in one of the next videos.
+And then you can rely on, uh, this together fine tune to train any of
+the open source model, any fireworks is another one that provides an option
+to, uh, finding your own model.
+Apart from, uh, these findings, there's another one onslaught, which, uh,
+provides similar open source models, fine tuning, but, uh, using Laura, we'll
+talk about Laura as well in one of the further videos, so Laura methods are
+mainly used when you don't have a lot of cheap use, so let's compare the
+pricing, so here, if we'll see, let's compare a 3.5 turbo, which it uses $8
+for 1 million training tokens and $6 for 1 million output tokens.
+Now for together AI, it will only cost you, uh, $5.
+I mean, the difference is very less if you consider $8 versus $5, but, uh,
+usually you can, you cannot train a good fine tune model using just 1 million
+tokens, you need more data, and when you are doing a lot of experiments,
+this cost eventually increases.
+So let's say if you have a 1 billion training tokens, then you pay this much
+more, and in this case, if you have that, then you.
+You end up paying a lot of, uh, amount compared to this and possibly the
+performance of, uh, 3.1, 8 billion, or maybe 13 billion might be, uh, close
+to, uh, 3.5 turbo for your use case.
+So that's why it's best to experiment with what works the best and ideal way.
+If you have good compute to spend, uh, what you can do is basically, uh,
+fine tune a 3.5 meter model, uh, using open AI, check out how good it is
+performing, and then go and experiment with the open source model and see if
+they're performing better than that.
+Right.
+Because eventually it's, again, it's a one-time cost.
+And once you have, let's say a model, let's say 8 billion performs as good as
+3.5, then you can just literally use an 8 billion parameter model and all
+during the inference is going to be very less.

@@ -1,0 +1,173 @@
+# language=en
+# probability=0.9990
+
+This is the setup guide for the HeyGenClone personal brand, so let's get right into it.
+From this page right here, you're just going to want to download the workflow from right here.
+So you can click this, and then click download, okay?
+Once you download that, in NNN, in a new workflow, you're going to want to come up here to these three dots, click that, import from file, find wherever you saved it, and then just click on it, and open it.
+And now this is what it's going to look like.
+Okay?
+So, first we have to set up the script writer.
+Okay?
+So if you have any trouble with any of this, you can also click right here to watch the full YouTube video on my full guide on how to do this, and there's also the troubleshooting section in the classroom, and you can make a post in the community after you've walked through that if you still are having trouble.
+Okay?
+So, yeah, the YouTube video is right there.
+You can put in your script examples, or you can just leave.
+You can leave these right here, right?
+These are examples of scripts for the bot to be trained on.
+You can add your own custom ones in there, or you can leave it.
+Then you can write what you want your script to be about right here.
+So I just have write me a script about AI, but you can write whatever you want.
+And we have to authenticate the Anthropic.
+Okay?
+So you can go to this link right here, console Anthropic, and it's also in the school.
+But once you go here, you can just create your account.
+And then...
+Over here, API keys.
+API keys.
+Click create key.
+Name your key, make your key, and then write it down somewhere after you've made it.
+You can just copy it, and then keep it safe.
+Okay?
+In billing, you've got to add a little bit of money on here so that it works.
+I just added like $5.
+And then with your key, come over here to the Anthropic.
+Double click on this.
+Click here.
+Create new credential.
+Paste your key right there.
+Hit save.
+And you're good to go.
+That is all done and ready.
+Next, we have the HeyGen setup.
+So, you can click this link right here or here to go to HeyGen.
+And then double click on this purple node right here.
+We're just changing the purple nodes.
+Okay?
+So create video.
+We open this up.
+Look for header auth right here.
+Click here.
+Click create new credential.
+Okay?
+Okay?
+And for this information, for all of the workflows, you can find it in these little
+purple notes up here.
+See?
+So, you have name, xAPI key, and then the value is your API key.
+Okay?
+So, you can also double click on this.
+Copy.
+xAPI key.
+Copy that.
+Then we can come in here.
+Go to the header auth.
+Create new credential.
+So, that's the name.
+And then for the value, we need the API key.
+So, for HeyGen, in the YouTube video, I talk about how to create a new credential.
+So, I'm going to talk about the setup and everything, right?
+You just got to create your avatar.
+It's super simple.
+Once you have set that up, come over here to this.
+Click settings, subscriptions and API, HeyGen API, and then copy the token right over here.
+Okay?
+Now, you can paste that right into there.
+Hit save, and then that will be ready to go.
+And then name it something as well.
+Name it like HeyGen or whatever.
+So, we can close that now.
+And in this node right here, then in the header auth, all you have to do is click the one that you just made.
+And it will automatically authenticate it.
+However, we're not done with this node yet right here.
+If you scroll down in the create video node, and just open up this JSON right here,
+we have the avatar ID and voice ID.
+So, this is how we tell HeyGen.
+Which avatar and voice to use.
+So, in HeyGen, we come on the left over here to avatars.
+Once you make your avatar, you can just click on this.
+You got to make sure to go into the avatar, into the different looks.
+And then you can come here and click copy avatar ID.
+Once you copy that, just paste that right in here into avatar ID in these quotations.
+Okay?
+And then you also have to do the voice as well.
+So, if we go to AI voices.
+Here's our different voices.
+In the YouTube video, I also talk about how to integrate an 11labs voice because they're more realistic.
+So, if you want to do that on 11labs, you can go to voices up here in the top left.
+You do need the creator plan, which is $22 a month.
+And you just click create.
+Professional voice clone.
+And then you upload 30 minutes of footage.
+And it creates a very realistic voice.
+And then in HeyGen, you can click in HeyGen.
+And then in HeyGen, you can click in HeyGen.
+Integrate third party voice.
+Import voice.
+API key.
+API keys in 11labs are down here in the bottom left.
+API keys.
+Create API key.
+Turn this off.
+Create.
+It's going to give you your key.
+And then you can sync it.
+However, if you don't want to do that, that's fine because that is another service to pay for.
+It will automatically create you a voice.
+So, you just got to come up here.
+Get voice ID.
+That's what we're after.
+Okay?
+So, voice ID.
+Click that.
+That will copy it.
+And then you can paste it right in here to voice ID.
+Okay?
+So, that's important.
+Now that we've set up the voice ID, the avatar ID, and the authentication, that's everything.
+Again, this node, choose the same authentication that we just set up earlier.
+And you can leave everything in here as is.
+That is those two sections done.
+Now, for Bloatato.
+Again, you can click here or click here in the school.
+And that will bring you to Bloatato.
+Okay?
+Once you're on Bloatato, in order to use the API, you do have to buy the subscription.
+Okay?
+You go here to copy account ID after you've signed in with Instagram.
+Okay?
+So, this is for Instagram.
+After you've logged in with Instagram, you've created your account.
+You have your API key down here.
+And then once you log in with your Instagram that you want to use.
+For your personal brand.
+You can copy the account ID of that page.
+So, if we go into here.
+This Bloatato ID.
+If we open this up.
+As you can see here, Bloatato API key and Instagram ID.
+So, the Instagram ID, we would just copy from right here.
+Come back into NNN and paste it in between those quotations.
+Okay?
+Bloatato API key.
+Come to Bloatato.
+Click copy API key into NNN.
+And then paste it right there.
+And for that, you are actually good to go.
+If we come into here.
+This is all good to go.
+For post to Instagram.
+If we just come down here.
+And we open this.
+Here is your caption for your post.
+So, just choose what you want for that.
+Okay?
+and everything in there is all set up you can also set up a custom generated
+caption if you would like and then you can put that in there so there we go
+that's all that and after that that is all done and then over here is a
+schedule trigger so you open this up days one right so to go once a day you
+can set this to hours if you want and from there you are all good to go and at
+the top here all you have to do is turn this to active like that and then click
+Save and you are all good to go your personal brand will be running in the
+background based on the scripts that you gave it and that is everything for that
+workflow

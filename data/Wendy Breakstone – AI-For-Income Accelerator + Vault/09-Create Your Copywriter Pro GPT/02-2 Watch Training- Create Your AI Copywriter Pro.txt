@@ -1,0 +1,1550 @@
+# language=en
+# probability=1.0000
+
+I'm so glad that everybody's excited to be here.
+This is like so cool.
+Okay, here's what we're going to do.
+And I want to tell you why we're going to do it.
+The other thing I want to share with you is that,
+well, first of all, if you don't know me, hi,
+my name is Wendy.
+I am an AI trainer.
+I'm a lead generation strategist.
+I do a couple of different things really well,
+but it all focuses around simple systems
+and making things as simple as possible.
+And I like when AI came around and became mainstream
+or became accessible for everybody.
+That just like blew my mind.
+Like that excites me so much.
+And one of the things that I want people to understand
+about AI is like, I fundamentally believe
+it's a tool that we use to help things we do be easier.
+And like, what can we ask AI to help us with
+so that we can get out of our own heads
+so that we have more time for those human only tasks,
+whether that's having enough energy
+or like gas left in the tank at the end of the day
+to make a nice dinner for your partner
+or to make sure
+that you're not missing something
+that one of your children is doing
+or a friend is doing.
+Like, how can we make sure
+that we have enough energy for ourselves,
+for our families and for our clients?
+And I believe that AI is really great
+at helping us do that
+because it just, it takes so much
+of that like hardcore thinking
+that maybe it is not our, you know,
+like focus or our scope out of the way.
+So basically I've been in marketing
+and marketing operations and systems for a long time.
+And I,
+I've created a couple of different systems.
+You may know my MicroRadio Summit system.
+And what happened is,
+is I decided that I was going to start adding
+some really cool AI and custom GPTs into that program.
+And from there, it kind of snowballed for me.
+And now I have a program called
+AI Powered Six Figure Program
+where I help others build custom GPTs into their programs
+to help their enrollments, to double their enrollments,
+to be consistent with revenue.
+But it all comes down to
+how can we make things easier for our clients?
+How can we make it more convenient?
+And how can we make things easier for ourselves?
+So in this workshop today,
+if you've never built a custom GPT before,
+you're going to like, your mind's going to be blown.
+You're going to love it
+because by the end of this workshop,
+you're going to be able to create a custom GPT
+that thinks like you, writes better than you,
+and for sure writes a heck of a lot faster than you.
+And so that's really the goal is
+today we're focused on helping ourselves,
+helping ourselves with our marketing,
+with our sales, with our copywriting, with our posts,
+whatever that looks like for us.
+I'm going to break this workshop down into three sections.
+And so section one,
+and I kind of want to just lay the groundwork now
+so that you kind of have an idea of how this is going to flow.
+And then that way, if for some reason
+you need to leave early
+or you're going to come back to this recording,
+which I hope you do over and over,
+you can kind of know how we're going to go.
+So part one is all about personalizing
+the custom GPT instructions.
+I'm going to give you the instructions
+and then we're going to edit the instructions together.
+So there's no like starting from scratch.
+And that's one of the things I love about AI
+is that, you know, everything you do
+helps you not have to start from scratch.
+And so this custom GPT that we're building today
+is the copywriter.
+And basically, if you think about it,
+it's like having another person sitting next to you
+who's also a copywriter,
+but they're like super fast, right?
+They're like 17, 18 steps ahead of you.
+Okay.
+So that's what this is like.
+If you think about this copywriter pro
+that we're going to build as another entity.
+Okay.
+I call mine Ruby.
+You can name her if you want,
+but by the end here with these custom instructions
+and the two other sections,
+we're going to have a copywriter pro.
+So section number one is
+personalize the custom instructions.
+That's going to be done in a Google doc.
+I'm going to give you the Google doc.
+Part two is going to be to build out your knowledge doc.
+And that's going to be another Google doc
+that you basically put a lot of really good information into
+so that you train your GPT
+to be able to sit next to you
+and be kind of like that faster, smarter,
+more creative version of you.
+And then part three is going to be
+where we actually take those two things,
+the custom instructions and the knowledge doc,
+and we're going to build them into the chat GPT,
+custom GPT framework and configuration.
+And then we're going to be done
+and it's going to be rad.
+And you guys are going to like go.
+The first thing we need to do is know
+that behind every great custom GPT,
+there's a set of very logical,
+almost like pedantic,
+like you're speaking to a five-year-old set of instructions.
+And if you don't know what a custom GPT is,
+I'm just going to quickly tell you
+that it's a pre, it's a pre-made chat bot
+and it already has all of the prompts
+and all of the stuff that it's supposed to do built into it.
+So anytime you start with,
+anytime you start with one of the chatbots
+that typically I'm going to teach you how to build,
+all you need to do is plop information in
+or say like, hey, I want to write an email.
+And it already has a set of instructions
+that it knows what to do
+and what it's expected to do for you.
+So I'm going to drop this document into the chat.
+And if you don't already have it,
+I'm going to ask you now
+for everybody to make a copy and open it up.
+And this is part one.
+These are the custom instructions
+and we're going to walk through it
+and you're going to be like,
+this is basic, but it's very, very specific.
+And when we get to part two and then we build
+and then we test, you're going to be like, got it.
+Okay.
+A couple of things that I want to tell you
+as you start to think about this.
+Oftentimes, the first time you run a custom GPT
+and a lot of my clients that I've worked with
+can attest to this,
+is that sometimes it does things that are unexpected.
+And so sometimes it'll skip a step
+or it just doesn't want to do it.
+It's literally a five-year-old.
+Like think about it as far as like
+the custom GPT instructions
+are like written to a five-year-old.
+But then the end result is like this
+like magical creature sitting next to you.
+I'm going to go ahead and share my screen
+and I'm going to just, I'm going to ask everybody,
+give me a thumbs up that yes, you have the document.
+This, my friends, is the Copywriter Pro GPT instructions.
+Now, a couple of things that I want to note here
+and then I'm going to explain
+because I want this to, I want you to understand
+if this is the first time you've ever built
+custom instructions or custom GPT,
+there's a couple of things to know.
+And I want to kind of skim the surface
+so that you have an understanding of what you're doing,
+even though this is no code.
+So first and foremost,
+these instructions are written for your use
+and only your use.
+And what that means is number one,
+please don't share them with anybody else.
+But also number two is that
+there are different types of custom GPTs
+that you can build.
+GPTs that you use for your own personal use
+and GPTs that you share with your clients
+or you share with others.
+And when you start to think about building custom GPTs
+that you're sharing with others,
+these instructions are not going to protect your IP.
+Okay.
+There's a whole different set of instructions
+that we use
+when we start to think about building custom GPTs for others.
+And that's a whole nother program that I offer.
+So suffice it to say,
+if you start to share this,
+people that are hackers or whatever,
+people that are just dinking around
+and don't know any better
+could potentially like jailbreak your GPT.
+So don't share this GPT with anybody else.
+I would only share it maybe with a VA and that's it.
+But don't share it with anybody else.
+A couple other things that I want to tell you
+about building custom GPTs.
+Which is kind of important.
+Is that you see here that I'm using hashtags.
+Hashtags in programming language are markdown.
+Okay.
+So they're part of the whole markup programming language.
+But in a nutshell,
+you can use one hashtag to denote headline one
+or the most important section,
+two hashtags as a headline two.
+So if you think about this in terms of,
+like if you do blogging,
+you think about it like in terms of SEO,
+like that headline one is the most important thing.
+The hashtag tells the GPT,
+the programming language that's reading the GPT.
+Hey, this section is really important.
+This is the most important.
+You can see here that additional notes has two hashtags.
+So it's medium importance.
+And then the third three hashtags is the lowest level of importance.
+But by giving them hashtags,
+you're basically using what they call markdown language.
+And the GPT has an easier time parsing the information
+and following your steps in each section.
+Okay.
+So that's really important to note.
+And even though building custom GPTs,
+and a lot of this stuff,
+you hear words like no code thrown around
+along with prompt engineering,
+which sounds hard and markdown sounds hard,
+but none of it's really that hard.
+It's just like logical and specific.
+And so when you see these,
+I want to make sure that you know not to remove them
+or not to just willy nilly add hashtags in different places.
+Okay.
+So that's number one is that markdown with hashtags
+that you need to know.
+One other thing that you will need to know
+is that you will also often,
+see me as I'm typing or talking about unique delimiters.
+And that's just a fancy word for something
+that breaks up chunks of text.
+And typically I will use like a unique delimiter
+when I want to give the GPT an example of something.
+So let's say I'm even just,
+and I do this a lot,
+even just when I'm doing regular prompting,
+I'll say, I'm going to give you an email
+and I want you to spin this email
+and give me a new version.
+And then I'll do a line break
+and then I'll do three equal signs.
+That's the unique delimiter I use.
+I always use the same one.
+I wouldn't use anything that's used somewhere else.
+So I would not use brackets.
+I wouldn't use square brackets.
+I wouldn't use parentheses.
+I wouldn't use curly brackets
+and I wouldn't use two slashes
+because those oftentimes tell programming languages
+different things.
+And I wouldn't use alligator mouths,
+like the greater or less than sign.
+I would not use those as unique delimiters also.
+So that's my little disclaimer
+and kind of overarching thing
+about why you see hashtags and unique delimiters.
+And oftentimes you will see me
+use unique delimiters.
+Now there's one more thing that I want to point out
+and we're going to use it in just a moment
+is two asterisks, closing two asterisks.
+And that basically tells the GPT,
+hey, this is bold
+and it's a little bit more important.
+I really want to make sure that you don't skip it.
+Like I really want you to remember.
+So I will often use two asterisks,
+not necessarily it's a section,
+it's just more of like a reminder.
+So I oftentimes will use that like bold as a reminder.
+Okay, let's dive into this
+because this is going to be a lot of fun.
+It's going to be really fun.
+Now you have your copy.
+And as we go through it,
+I want you to customize your copy.
+For your Copywriter Pro GPT,
+focus on one offer for this GPT.
+Okay, this GPT is going to write copy for you
+really good for one offer.
+And so I'll give you an example.
+I have a Copywriter Pro GPT
+for my Micro Audio Summit system.
+And I have a Copywriter Pro GPT
+for my higher ticket private version
+of my Micro Audio Summit system.
+Because what it needs to know about those two offers,
+while there are overlapping things,
+those two offers are very distinctive.
+So when you're thinking about this,
+I don't want you to think about your offer suite.
+I want you to build this for your signature offer
+or for one main offer
+that you're really focused on right now in this moment.
+It doesn't even need to be a high ticket offer.
+If you are hosting a workshop next week
+and it's 47 bucks like me,
+make it for that, whatever.
+It's totally fine.
+The good news is,
+is that once you see this done once,
+you're going to be like,
+oh, jam, I can do this over and over and over again, right?
+So I want to encourage you
+to have different Copywriter GPTs
+for your different big offers, okay?
+If you have an offer
+and sometimes you offer it as a DIY
+and sometimes you have a bonus
+that offers some office hours with it
+or some Slack support or whatever,
+you can have one GPT for that.
+And then when you're using it,
+you would just tell it that.
+But for all intents and purposes,
+your distinct signature offers
+should all have a distinct Copywriter Pro GPT
+that you go to
+when you're writing it.
+Okay, let's do it.
+Number one, rules.
+Now, these rules are, again,
+I want to really remind people,
+these rules are very specific
+for this custom GPT that we're building.
+If you were building custom GPTs for others to use,
+your rules section would be
+a totally different ballgame, okay?
+But here's what we want to tell it.
+Basically, it's not going to output
+any unnecessary introductions,
+conclusions, or redundant information.
+It's going to do what you ask it to do.
+And you want to fill in that blank there
+where it says,
+your name and signature offer, okay?
+So you can take out the brackets there
+and just type in, for instance,
+Wendy Breakstone.
+That's what I would do.
+And then the full name of your offer, okay?
+This is not where we are going to put
+a lot of information yet about your offer.
+So it just needs the name here.
+And you also want to let it know
+that no one else is going to use
+this custom GPT but you.
+Super basic.
+Then we're getting into
+the details and instructions.
+And this is where we start to have
+a lot of,
+a lot of fun with it.
+You are my award-winning,
+and it's probably going to be like
+a marketing and sales copywriter pro GPT.
+Okay?
+So you can give it a specific title if you want.
+I would call it your award-winning,
+marketing-specific, or direct response,
+or sales copywriter pro GPT.
+You know how to write the best
+thought-provoking copy and content
+for all of my marketing, email, and sales needs.
+And then again, we're going to say it again.
+It seems crazy,
+but we're going to say it again here
+in the details and instructions.
+You are only writing for me
+and my signature offer.
+Boom.
+Then we're going to get into step one.
+And this is where ultimately
+we're going to go into this next part
+in a few minutes
+and build out the knowledge doc.
+Always review and refer
+to the uploaded knowledge doc name
+as your basis of information
+about my ideal target client's problems,
+goals, awareness level,
+competitive advantage, and more.
+If you have your email profit framework,
+if you have the email profit framework
+that I built,
+you're going to use all of that information
+in the knowledge doc.
+If not, you'll be able to update this
+to say all of my ideal client's problems,
+challenges,
+if you've done any SWOT analysis, whatever.
+You can leave it as this for now.
+We are going to fill this in
+when we go to step two,
+which is going to be the knowledge doc
+because, and here's why,
+you want to make sure
+that you use the exact name
+that you're going to name the knowledge doc
+in this so that there's no confusion.
+And the reason is because
+you can upload more than one knowledge doc
+if you want to into a custom GPT.
+So it's important to not just upload a doc.
+You want to let the custom GPT know
+which doc to refer to by name
+and what you want it to do, okay?
+Otherwise, it doesn't understand
+why you gave it the doc.
+It doesn't have any reference.
+So you need to be very specific.
+Inside the document,
+you will find my signature writing style.
+I hope you all ran the signature writing style.
+If not, no big deal.
+You can do it in a few minutes
+or you can do it later.
+My signature writing style,
+detailed outline that you will always refer to
+when writing content for me.
+The email profit framework.
+If you have it.
+If not, you won't.
+You'll remove this section.
+Copy from my sales page.
+Emails I've written about my offer.
+And then you can add in here
+anything else
+that you add to your knowledge doc
+that you believe is relevant for your offer
+for this GPT to understand.
+Then we're going to remind it
+with those little asterisks that say,
+hey, this is in bold.
+I want you to remember this.
+There's quite a bit of pertinent information
+in the knowledge doc.
+So always review and refer to it
+whenever writing.
+Any type of copy for me.
+So you can see here that I've told it
+the same thing different ways several times
+because I don't want it to forget.
+And oftentimes,
+and we won't have this problem
+with this custom GPT
+because we're going to use a knowledge doc for it.
+But oftentimes, the longer a custom GPT gets,
+the closer you get to the 8,000 character limit
+of the custom GPT window
+or the longer your knowledge docs get,
+the more the custom GPT will kind of skim the surface
+and do the bare minimum.
+And so when you can keep them really tight
+and succinct and remind them what to do,
+then the GPT is going to perform better.
+Okay, so that's step one.
+And it knows here.
+I told it, step one.
+Notice I didn't say hashtag one.
+I said step one.
+Because again, I don't want it to get confused
+about all the different hashtags, right?
+So I always just do the main sections
+with the hashtags to denote the sections
+that are most important.
+Okay, step two.
+After you receive my prompt
+and you've got the information,
+and you review the knowledge doc,
+first list, five brief bullet point notes
+to yourself in thoughts.
+Now, it knows what this means.
+And just for your knowledge, this is an XML tag.
+You see them a lot in HTML,
+like maybe if you're in your Wordpress
+or if you have some background in HTML
+or web design or web building,
+you're familiar with this.
+But basically, this is just an open tag.
+And then it's going to put stuff between it
+and then a close tag.
+And the close is denoted by the slash
+at the beginning of it.
+Okay, so it knows
+when I tell it this,
+hey, I want you to first list
+five bullet points to yourself
+and put them in the thoughts tag.
+Okay, these thoughts should represent
+your intuition, wisdom, analysis, blah, blah, blah.
+You can write thoughts in LLM shorthand,
+which only needs to be readable by you, not humans.
+And it can be any language and techniques,
+symbols, abbreviations, metaphors, formulas, et cetera.
+This is to help it think very clearly
+about what you're asking it to do
+before it just like spits out
+what it thinks you want.
+We're asking it to slow your roll
+and give us some thoughts.
+And I'm going to show you some examples.
+And when you run it,
+you're going to see what it does.
+Because when you tell it to
+think about what it wants to say,
+again, you've got to remember
+these GPTs are generative,
+pre-trained transformers, right?
+And so they're just giving you
+what it thinks you want
+the next word, phrase, or paragraph
+or email to be.
+And so by doing this,
+we're saying to it,
+be a little more thoughtful, would you?
+And so that's kind of what it is.
+And then step three is,
+then you will provide me
+with a comprehensive output
+based on my request.
+Okay, so this is a very simple
+yet systematic set of directions
+that it will always follow.
+Every time you open up your chat GPT
+and you start a conversation
+and you're thinking about anything
+that pertains to the offer
+that you did this for,
+you will want to start the chat
+in that custom GPT.
+Not only is it pre-trained,
+it's pre-trained
+on your specific information
+and to write examples.
+Exactly like you.
+Additional notes.
+You can see it's got two hashtags.
+So it's, you know,
+like a headline too, basically,
+like a subheader
+if you were thinking about it
+in terms of like a blog,
+but it's telling it like,
+hey, these are just some notes.
+Make sure that you review them.
+Have fun, capture attention,
+maintain a casual sensibility
+and some contrariness or sass
+so that nothing seems
+too over-exaggerated or hyped up.
+If that doesn't feel like you
+and you're not contrary
+like I am or sassy,
+you may want to change
+that language a little bit too,
+but maintain a casual sensibility
+and,
+excited,
+positive,
+supportive,
+you can do it,
+cheerleader style conversation.
+Whatever your vibe is,
+you can update that.
+If you like this contrariness and sass,
+keep it in there and see what it does.
+You can always go back
+and tweak it later.
+Like if you're like,
+hmm, why did it say that?
+Just you'll remember like,
+oh yeah, I put that
+in the custom instructions.
+That's why it's being a little contrary.
+If you need clarification
+or if you feel that
+you could give a better response,
+ask me some questions, basically.
+And then you're just reminding it,
+we are collaborating
+on this work together
+and I'm happy to clarify as needed.
+Don't use these words.
+It'll use these words anyways
+for some reason.
+And so you may have to remind it.
+Oftentimes I will say like,
+that was great,
+but it doesn't look like you
+looked at the disallowed words.
+And so you may just say,
+rewrite without the word transform.
+You can always add more
+if you have a word
+that you just,
+makes you cringe
+every time you see chat GPT,
+say it, add it to the list.
+Okay, disallowed actions.
+Do not stray off topic.
+Do not ask me more
+one question at a time.
+And then we've got these consequences.
+So all these different people
+around the world,
+all these different,
+like super smart people
+are doing all this crazy testing
+on how GPTs respond the best.
+And it turns out
+that if you add this in
+and you tell it
+why it's important
+that it does a good job,
+the world will be made a better place,
+that it will tend to
+give you better responses overall.
+Now, this is not like
+quantifiable in any way.
+You'll see a report,
+like the people at Harvard said
+that they just did a report
+and they added this in
+and all the responses
+were world's better.
+So I'm saying this
+to tell you,
+like it doesn't hurt
+to add it in.
+Even if you think it sounds silly,
+you will want to make sure
+that you put in the,
+like the area of impact for you.
+So you'll say,
+please follow the instructions
+and do what I ask you to do.
+As your output often relates
+to the number of clients
+and revenue I make,
+accuracy is imperative.
+If you perform disallowed actions
+or provide untrue facts
+that are not present
+in your knowledge,
+I may suffer serious consequences.
+But if you do well,
+the world will be made a better place
+and I will make more money.
+Something like that.
+Leave it in there
+is what I'm saying.
+I know some of these things
+sound a little bit silly,
+especially if you don't follow it,
+but these right now
+are the best practices.
+As things change
+and as things progress,
+I may change these directions
+a little bit.
+So I would say to you,
+like anytime you want to create
+a new copywriter pro GPT for yourself,
+that you come back
+into the teachable
+and make sure that you download
+a fresh copy of this
+because these directions may change.
+Let's move on
+to the next section
+because this is where
+the rubber is going to meet the road
+because we talked
+about the knowledge base.
+We know that this custom GPT
+is built on a knowledge document,
+a knowledge base.
+So before I bring over that window
+and we start working through that,
+one of the things I want to share
+is that if you're building yourself
+a custom GPT
+and it's for like,
+let's say it's specific
+to writing emails,
+you could just put
+all the information
+in the GPT instructions.
+You have about 8,000 characters,
+so it's quite lengthy.
+But again, the closer you get
+to 7,000, 7,500,
+8,000 characters,
+the dumber the GPT will get.
+And that's just the reality of it.
+It's like frosting
+only the front side of the cake,
+but not frosting the back
+because you don't think
+anybody's going to see it, right?
+And so that's how the GPT
+is going to respond to you.
+So when you have a knowledge doc
+that's attached to it
+or even several knowledge docs
+that are attached to a custom GPT,
+you can be much more specific
+in the instructions
+and let the GPT take its time
+to go through each of those knowledge docs.
+That said,
+let's look at the knowledge docs.
+Now, I would recommend
+that you call it,
+like I call it,
+WP for my initials.
+You can say WP knowledge doc
+for Copyright Pro.
+And what's going to happen is
+when you're done with it,
+you're going to download it as a PDF
+and we're going to re-upload it.
+Okay.
+A couple of things
+I want to share with you
+and kind of give you
+the knowledge doc 101
+before we really dive in.
+And these are things to keep in mind.
+Number one.
+So let's say you've got
+some really, really gorgeous
+lead magnets that you've created.
+Okay.
+And there's columns of text on the pages
+and there's images
+and all this stuff.
+Right.
+It looks pretty,
+but the GPT who needs to read that
+has trouble reading in columns like that.
+So you want all of your information
+to be straight down.
+Okay.
+That is super helpful
+for the custom GPT.
+Number one.
+So if you are thinking,
+oh, I've got this gorgeous lead magnet
+that I want to upload.
+I would say copy the sections
+from that pretty Canva template
+that you created into a knowledge doc
+and give it to it as a text file.
+Okay.
+It can read a URL.
+So you can say,
+okay, look at, you know,
+review this, this webpage.
+But I find that typically
+I would rather put my sales copy
+from my webpage
+because again, there's copy everywhere
+and it's not always parsing
+and reading the data in order.
+So you really want it to be
+just like a wall of text
+when you're doing your knowledge doc.
+So that's number one
+is don't give it pretty stuff to read.
+Number two is that
+when you're building a custom GPT,
+you can upload up to 20 documents
+and up to 512 megs.
+Each from what I've heard,
+15 pages, 20 pages
+is usually the sweet spot.
+After that,
+it starts to get a little bit dumber again.
+So if you're starting to think about,
+oh, I've got all these,
+you know, like I've got tons of stuff
+that I want to put in here.
+There may be something specific
+that you want to put into a different
+knowledge doc and refer to that
+like emails.
+So if you are a hardcore email writer,
+which I know some of you are on this call,
+you may say to your chat GPT,
+your custom instructions,
+I'm going to give you
+two documents.
+And anytime I ask you to write an email,
+I want to make sure that you also
+review document called
+email examples to review
+something like that.
+So you can upload different documents
+and then refer to those documents
+always by name.
+Specifically, I say like WB knowledge doc
+for whatever my offer name is dot PDF.
+So that's number two
+is that if you have different examples
+or different big, big, big chunks of data
+that you want to give it,
+you can give it different knowledge docs.
+But again, you want to,
+if you always want it to look at
+those knowledge docs,
+you want it to be noted
+in your custom instructions.
+Let me give you another example.
+Somebody asked me
+that they have some data
+that they acquired
+and it's in a spreadsheet
+from their like client base,
+some voice of customer data.
+Okay.
+You can also upload a CSV file with data
+and say in the custom instructions,
+you would literally say something like,
+anytime you write an email for me,
+you are going to refer to this.
+Always make sure that you look at knowledge doc,
+name and the accompanying XYZ CSV file
+because it has voice of customer data
+that you will need
+when you're writing content for me.
+So you don't have to have one content doc,
+but for the sake of this exercise,
+one's going to be sufficient
+if you're just starting.
+Okay.
+If you're a little more advanced
+and like this is not your first GPT rodeo,
+go for it, make more.
+I'm going to show you mine in just a minute,
+but let me just tell you
+what you're going to put in here.
+Number one is you're going to drop in
+that signature writing,
+style from the GPT.
+I would take what it gave you
+and literally you're going to copy
+and paste it right here.
+If you have the email profit framework
+and you've run it,
+you are going to put the information
+that you filled out
+in the email profit framework in here.
+And then you're also going to paste in
+the fears and relatable problems,
+the goals, the benefits, and that's it.
+Let me show you what that looks like really quick.
+Okay. So you can see where I called it WB,
+my copywriter pro doc and the, my offer.
+And you can see here,
+that I put in Wendy's signature writing style.
+I literally copied it from that GPT after it ran.
+Then you can see that I put in my email profit framework
+for this particular offer.
+Again, if you have the email profit framework,
+you should run it for every single offer you have.
+So I put in the information that I gave it
+and then I pasted into my doc, the outputs.
+And then I went to my sales page,
+just literally pasted it all in there.
+No biggie.
+And then let's see, this is for you.
+This is still my sales page.
+And that was it.
+So if you think about this,
+you're going to basically do the same.
+I did not add any emails to mine
+because I had enough information with these three things.
+But if you don't have the email profit framework,
+you didn't purchase it,
+or you just decided you didn't want it, no problem.
+But I would maybe put in some emails that you've written,
+some posts that you've written,
+anything else that's going to help the GPT
+better understand how you think about the world
+through the eyes of your offer and the offer promise.
+I'm going to give you guys a real-time example.
+So Robin Marie has some data that she wants GPT to analyze
+so that she can use the data
+to make her Copywriter Pro smarter, basically.
+So this is a great use case.
+Let me show you what I did the other day.
+So, you know, I've got these Facebook groups
+and I was like, I want to know what's happening.
+I got these spreadsheets, all the data from the...
+When people join the Facebook group,
+they fill out the information.
+So I've got all this information and I thought,
+I wonder what it says.
+So basically what I did is,
+instead of copying the data into the window here,
+I actually clicked this button
+and I uploaded the CSV.
+File of my downloaded spreadsheet.
+And then I said,
+I'm attaching a spreadsheet that has data
+from the members of my Facebook group.
+Please review the information
+and give me your initial analysis.
+So that's how I started it.
+So I just literally, I had a Google.
+I had like, we'll just open this up
+and let's just see what it is.
+Okay, this was what it was.
+So first of all, I removed the columns that it didn't need.
+That was number one,
+because there's no point in asking something, anything,
+whether it's a GPT or any type of data system
+to look through data.
+That it doesn't need to look through.
+So make it easier on it
+by removing the columns that it doesn't need.
+And then I made sure that the column headers.
+So this one is the question.
+What type of business do you have?
+So I took the question actually,
+and then I made it the header for the answer column.
+So all I had to do was upload the columns
+that had the data with the headers.
+And I then exported it, download as a CSV file.
+And then it gives me all of this,
+like just amazing information.
+So I didn't even tell it what information I wanted.
+Okay.
+This is a total aside to what we're supposed to be doing,
+but this is super fascinating.
+Here's what I love about it.
+And here's why I think this whole like world
+of prompt engineering is a bunch of bullshit
+because you don't have to give elaborate prompts, right?
+Especially if you build yourself a basic GPT
+like we're doing today,
+just ask it for information and then you can go from there.
+So I basically just said like,
+what's your initial analysis?
+And I want to see what it thinks I need.
+And then I can get more critical.
+I can get more specific.
+I can dive deeper into specific sections,
+but,
+if I tell it too much information,
+if I ask for too much specific information,
+it might not give me information that I didn't even know I wanted.
+Right.
+And so that's the beauty of it is that like,
+look at this cool stuff that it gave me back about my audience.
+So Robin Marie,
+what I might say to you is before you drop all that content into your knowledge doc,
+that then you're going to feed into a custom GPT,
+have a couple of like one-to-one conversations.
+Like I did with the data first and get what you want out of it.
+And then maybe the data is synthesized together better.
+So,
+that then you can give that to the knowledge doc.
+I want to reiterate that you don't need the email profit framework.
+If you have it,
+it's like gold,
+but that's okay.
+Because if you've written emails or posts,
+let me give you some other ideas really quick.
+If you have a podcast and you have some transcripts and they're solo episodes that maybe you're talking about your offer,
+you're talking more about the education piece of it.
+And you're just like you finished that podcast episode and you're like,
+damn,
+I sounded really smart.
+Give that to it.
+You can test different things,
+but this is the baseline for what a really good copywriter pro needs in order to give you what you want.
+Let's move on to part three now,
+which is create your copywriter pro inside of ChatGPT.
+Now,
+again,
+I hope everybody knows and I tried to make it clear in all my emails and everything.
+You do need a paid account of ChatGPT to build custom GPTs.
+When they first rolled them out,
+you had to have a paid account to use somebody's GPT or build.
+But now what I love about this,
+and one of the reasons why I'm always like teaching people to build custom GPTs into their programs is because,
+people with free accounts can now use GPTs,
+but in order to build it,
+you have to have a plus account.
+So this is how you do it.
+Okay,
+so everybody's in their account.
+I'm going to do a quick refresh here.
+Sometimes when I bring it up,
+sometimes it doesn't load in the GPTs on the left.
+Your GPTs that you use or that you build are always going to live over here on the left side.
+Couple of different things to note really quick.
+Education 101.
+If you click on this,
+you can hide it.
+There's a huge,
+huge store and from time to time,
+you may like get access to one and then you're like,
+nope,
+that's crap and you want to get rid of it.
+You can always hide them.
+Most of the GPTs that I have along the side here are my own that I've built for my clients or my clients GPTs.
+You can see this one,
+for instance,
+is for my client Jackie.
+We built a couple of GPTs for her sold out programs offer.
+You can see here also that I have one called MASS Copywriter Pro.
+That's my own.
+The reason I know it's my own is because I use different little,
+little icons like this one says WB.
+So I know it's for me only basically.
+Anytime I want something to be for myself and only myself,
+I always use my initials at the beginning of it.
+And that's a really good system to follow,
+especially if you,
+if your sidebar starts to get like this.
+So you can see here that some of these say WB,
+WB,
+some of these say EX for examples.
+Some of them say EPF or email profit frameworks that I ran the hooks.
+So I give them different little initials so that I can quickly recognize what they are.
+And so that if I'm in the middle of a training and I don't want to share,
+this with everybody,
+I know that this is my private one because it has my initials in front of it.
+Okay.
+Back to custom GPTs.
+There are a couple different ways to get to custom GPTs to build.
+Number one is you will see here on the left side,
+explore GPTs.
+When I click on it,
+I get to the GPT store.
+There's a lot of crap in the GPT store,
+but the most important thing about this is at the top here,
+it says my GPTs and create.
+The other way you can get to custom GPTs is by clicking on your face.
+Which is now up here.
+It used to be down in the bottom left-hand corner.
+It's now up here when you have a paid account and you go into my GPTs.
+There we go.
+Now, when you go into,
+let me do that again.
+You go into my GPTs and you get here.
+This is a list of all of the GPTs that I've built.
+So even if I've removed them from the sidebar,
+I can still see them here.
+Okay.
+So, and this is where I can delete a GPT if I want it to go away forever.
+So just know that if you create a custom GPT,
+but it's not one that you're regularly using,
+but then you are like,
+shoot, now I want to go use it.
+You go up to my GPTs under your account,
+and you're going to get this list of all of your GPTs that you've built.
+And here's where the magic happens.
+Create a custom GPT.
+Now there's a couple of different ways that you can build custom GPTs.
+You can do it this way,
+which kind of you talk to it and it builds it,
+but that's not what we're going to do because we know exactly what we want to
+build today.
+My friends,
+this is the configure panel in chat GPT,
+and you are going to give it a name.
+Number one,
+so we're going to call this,
+you're going to call it your initials,
+copywriter pro GPT.
+Okay.
+Just keep it simple,
+but use your initials.
+So, you know,
+it's for you and only you,
+you can give it a description.
+It doesn't need a description because you're the only one using it.
+A description gets important when you start building custom GPTs for others,
+but you don't need one.
+You could just say like my use only.
+And then here is where we're going to put the instructions from this.
+Okay.
+So you're going to copy.
+Everything from where it starts with hashtag rules.
+You're going to copy it down,
+down,
+down to the end,
+command C or control C.
+You're going to head over to your custom GPT and you're going to drop it in here.
+You're just paste it in.
+Now, one quick note,
+you can see these little little arrows in the corner,
+click it,
+it expands it.
+And then you have a nice big workspace to work from.
+And now it's all in there.
+Sometimes I will go through and I will add a few line breaks in just to make it easy.
+Okay.
+Easier for me to read through,
+especially when you're troubleshooting.
+It's always nice.
+It doesn't really need it,
+but it's nice that it's in there.
+And then you're going to hit close.
+Now, before you hit close,
+if you finished your,
+your knowledge doc,
+you need to make sure that you go in and you put in where,
+where it says where your knowledge doc is,
+which is right here.
+You want to make sure that you say you'll always refer to the uploaded WB copywriter pro PDF like that.
+Okay.
+I always just,
+just tell it exactly what the name is.
+And this is always,
+this is where you're going to,
+once you start to test it,
+if it's like,
+dang,
+why is it always skipping step two?
+This is where you may go in and like noodle it.
+Once you close this,
+you don't need to do knowledge.
+You don't need to do conversation starters right here.
+Knowledge upload file,
+find it and upload it.
+And then I keep on web browsing.
+Sometimes I keep on Dolly.
+Sometimes I don't,
+I don't usually make my images too much in Dolly,
+but if for some reason you think like,
+Oh,
+I'd love a cute little meme to go along with that,
+or a cute little,
+rabbit in ears image to go along with this email.
+You can always,
+if you leave this on,
+you can always ask the GPT to also make images for you.
+And then the code interpreter and data analysis.
+I w you can leave it on.
+If you want to,
+it doesn't need to be on to read an Excel spreadsheet.
+This is really,
+if you're getting into like really deep,
+like code interpretation,
+you're writing JavaScript,
+you're writing heavy duty XML,
+and you want to have it as a thought partner or a
+programming partner,
+you would want to have the code interpreter on,
+but you can still upload a Google spreadsheet and it's going to
+be able to.
+Interpret.
+The data without this being on.
+But you know,
+if you're asking it to do like math and stuff like
+that,
+I would keep it on.
+You're not going to do actions.
+Actions is a very advanced step.
+And then you're going to hit create.
+Now,
+when you hit create,
+let me show you,
+how do I make sure that it's not shareable for this
+one? You will always want to say only me.
+And that happened when I hit the create button,
+only me,
+anyone with link is what you use.
+If you're going to share it with clients or friends or
+whatever,
+and GPT store means that it's open to the general public
+to find it.
+So this one is an only me.
+The other thing you can do as it saves here is,
+and sometimes I've noticed lately that the upload has been a
+little wonky.
+You could say you can upload around photo,
+or you can say use Dolly.
+And based on what it thinks you want,
+it will create a little icon image for you.
+And now if I hit update and it's just fun.
+And now it says updates pending.
+I usually hit update one more time.
+View GPT.
+I could say from this point on,
+I can now write an email.
+I can write copy.
+I can ask it to spin an email.
+So let me show you what that looks like.
+I'll go into right over here.
+You can see this is my AI six figure program,
+copywriter pro.
+If you need to edit,
+you click up here in the left and you say,
+edit GPT.
+And it brings up the configuration panel.
+You can see here that I have a document when I open
+it, I've given it all of my information and that's it.
+The reason it knows what to do is because again,
+I followed those instructions and I tell it,
+refer to the knowledge doc.
+Here's the knowledge doc name because you can say,
+refer to the knowledge doc,
+but if you have three knowledge docs,
+it's not going to know which one to refer to.
+And then I always said update just to make sure there
+is one thing I want to tell you.
+And that is if you change the name,
+it will change the URL.
+And then I can start to have a conversation with it.
+So this is my other one.
+This isn't the fake one.
+I just made a moment ago.
+This is my other one.
+Wendy's AI copy assistant for,
+and I told it what offer it is.
+And I could say,
+I'm just going to open up my email because this is
+a regular use case that I use a lot is I
+will go into my emails.
+I'll copy all this information and I'll say,
+give me another version of this email with 10 new
+subject lines.
+And then I'll do email and then I'll just say subject
+line.
+And I'll go back and I'll grab it.
+This was a great subject line,
+by the way,
+it worked really well.
+And then I'll see what happens.
+So now it already knows.
+Okay.
+So here,
+this is a great example.
+There's those thoughts.
+Sometimes it will put the thoughts in a bullet order.
+Sometimes it just lists them out like this.
+It doesn't really matter.
+It's for its own information,
+but it's just kind of emphasizing the benefits.
+It looked at what I gave it,
+and now it's written to itself,
+what it should do.
+Do before it starts to write for me.
+So it's just kind of giving me a new version of
+it.
+And sometimes it's great.
+Sometimes it's 70%.
+Sometimes it's 80%.
+So that's a way that you can use your copywriter pro.
+That's number one.
+Another way that I will often use it is I
+will go to like a sales page that I have.
+And I might say like,
+uh, I'll just copy some content.
+And I'll say,
+um, like zhuzh up this content.
+Okay.
+Now I want you to,
+and this is honestly not a great example I'm showing you now,
+cause this is a different offer,
+but I just want to show you like how you can communicate with your copywriter
+pro.
+Um, now I want you to rewrite this block of text from my sales page and give it
+a little more charisma.
+Let's just see what it does.
+Craft a month's worth of killer on brand content.
+Yes.
+Even if you're not a copywriter.
+So I gave it some more charisma.
+So you can see now I have this,
+this partner,
+Christina.
+Hi, this is great.
+So thank you.
+The examples you gave just now on it,
+like how to actually use it had to do with taking
+existing content and then either like repurposing it or optimizing it,
+but can it also write content from scratch?
+Like,
+if I wanted like a launch email sequence?
+Yes.
+So what I would do is I would say,
+I'm going to share my screen again,
+because I want to show you kind of how I might go through that process and
+talk to it.
+So again,
+now my custom GPT lives over here on my sidebar.
+Okay.
+And anytime I start a conversation,
+I didn't mean to click on,
+um,
+explore,
+I'm going to open up that GPT.
+So it's always starting from there.
+If I just went here and I don't see my custom GPT,
+I'm just talking to generic GPT.
+I'm not talking to Wendy's GPT.
+So I'm going to click on it and I'm going to say,
+I'm going into a four week launch at week three.
+I'm going to host a workshop and then open.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Give me a daily email outline for each day leading to the workshop.
+Let's just see what it does.
+It's giving me my thoughts.
+See,
+now it put it into this order,
+the one,
+two,
+three,
+four.
+So it's reading my information behind the scenes,
+how I built my six figure program,
+blah,
+blah,
+blah.
+Uh,
+So it gave me seven days, even though I asked it for three weeks, I could say, okay, that was week one. I need two more weeks leading to the masterclass. And then it's just going to keep going.
+And then from there, so instead of saying, okay, great. Now write an email for all of them, because that's too much. I would say, okay, great. Now write an email for day eight and make sure that the CTA is X, Y, Z.
+Like I would make sure that I give it some information more about the launch, maybe about the workshop, but it's going to start to give you more specific information.
+I'm going to say, can you flush out?
+And email on this based on the info you have about my offer and make the CTA get your free seat at the copy, copy, copy workshop on September 22nd at 11 a.m.
+Let's just see what happens.
+And sometimes it'll write long.
+And sometimes it won't.
+And sometimes you just need to give it a little bit of help.
+Let's just see.
+Let me, how to break, how to break through and scale up ready to scale.
+Here's how.
+Okay.
+So it took the information and it wrote it towards that.
+Does that resonate with you?
+Yeah, that's really helpful.
+Like specifically in my case, one thing I'm working on in my business is just trying to connect my offers more through funnels.
+Like, so when somebody.
+Purchases one thing, I'm sending them a sequence of emails that tries to get them to buy a different thing.
+So I would like to try to use my GPT to do that, to help me like create kind of like upsell sequences.
+So in that case, since you said that the GPT should be specific to a program.
+If I'm trying to sell people from one program to another, should I make the GPT kind of like about this?
+Like the starting program and then tell it, like, I want people who enrolled in this to purchase this other thing and then describe the second one.
+Yes, you could do it that way.
+What I might also do is you might want to have this chat going that's specific to that offer.
+But then I might say here, let's just try it.
+I might say something like, okay, after the workshop.
+I'm going to upsell them into another offer that you don't have any information about yet.
+What's the best way to give you that info?
+Let's just see what it says.
+Mm hmm.
+So if you give it to it like that.
+Then you.
+You can ask it like, okay, now I need a sequence of emails that are going to connect the dots from this low ticket offer into this higher ticket offer or from this product into this product.
+And but I always ask it unless I just already have an email or I know specifically what I want to talk about.
+When I'm thinking about in terms of like asking it for a sequence of emails, I always ask it to write me the outline for the sequence first to see if it's even on track.
+Yeah, that makes sense.
+And then like, let's say if I wanted to give it all this information it asked for, I could make that in, in a PDF document, right?
+Mm hmm.
+And then you could upload it here into the chat.
+Mm hmm.
+There's another thing you could do too.
+Do you guys want to know a really cool ninja trick?
+So let's say you have another custom GPT that's for that other offer.
+You can kind of what I would call like daisy chain the GPTs together.
+In one chat.
+Let me outline this scenario for you really quick.
+Okay.
+So when prompt when prompting first came out, people would talk a lot about prompt engineering and prompt chaining, which basically was like a glorified way of saying, ask it a question.
+And then another question.
+And then another question.
+It's prompt stacking, right?
+It's having a conversation.
+I don't think about it as of as engineering, because it's not complicated.
+Sometimes I'll be using my email profit framework.
+And that's a GPT.
+And then I built an add on GPT that takes the information from the email profit framework and then does a whole nother set of commands.
+So instead of chaining prompts together, you can actually chain custom GPTs together.
+So now that I've said that, let me show you what that looks like.
+Sharing my screen again.
+Okay.
+So this is an example.
+We are in my again, we are in my AI.
+AI powered six figure program.
+But let's say I want to bring in my hooks writer, I can say, at sign, and now it's going to bring up all of my custom GPTs that I have access to.
+And I can click on hooks writer.
+Now, here's the here's the caveat.
+It only reads the information that's in the chat, it doesn't know what's in the other custom GPT.
+That started.
+This conversation, but I can say here, okay, look at the email outlines above and do your thing.
+This GPT writes viral hooks.
+So now it's taking what's in this one.
+And doing based on the conversation, not based on the original custom GPT.
+So what, so why I'm showing you this is because you could have two different GPTs.
+For your distinct offers, and after you start the one, this is advanced, you guys, I'm giving, I'm sharing this with you, because this is totally rad, and also advanced, is that you start the one conversation in your thing, and you get all the emails, but then let's say you want to downsell to this other offer, they didn't buy the big one.
+Okay, what if they buy the small one, you could say you could bring in that custom GPT.
+And now I can even go back to.
+The original GPT if I want.
+Now I can go back and do at, and then I can go back to my, this one.
+And I could say, I could do this and I could hit that little sign which brings it all in here.
+And I could say, write me an email outline, like the ones above, or these topics for these hooks.
+So you can see here that with the information.
+That's reflected that it's output, you can hop into different custom GPT is now caveats.
+Sometimes it works great, and sometimes it's a hot mess, sometimes it'll put out something that's like, where did that come from and then you do it again the next day and it's like, you hit the gold mine.
+But what I think would be really cool in your case, and in anybody's cases and I'm probably going to try this now too, is that you're, you're writing and you write the emails or you write your calendar you do whatever.
+And then you say, you get close to the end of that launch and you're like, crap I need to do my, my down my down sell emails, then you can come back to this conversation.
+You could, you know you'll pull in the other one and you'll say hey now I need to write down sell emails that connect the emails above into this new offer.
+You're gonna have to play with it and see how it works.
+It may be better, you may realize that that doesn't work as well and you may just need to.
+You may just need to.
+Give it some information and let it infuse them together.
+But that's something that you could try.
+Okay, let me answer some questions I'm going to stop sharing for a minute.
+I'm Lena. Yes, I'm here.
+Hi, thanks for joining today.
+Okay.
+Thank you.
+I feel like I'm you know just like a kid in a candy store.
+Okay, so when you say is it only me, can you tell me, tell me in your own words what you're what you're asking
+this was an earlier question and then you mentioned the global language model thing and I reminded myself of the same question that I put above there.
+When we were going through a little only mean checkmark to make sure that that GPT is private to us.
+Correct.
+Correct.
+When that's checked, does that mean.
+So I write some articles and things for a living.
+And I don't necessarily want it to be out there.
+I don't necessarily want it to be out there in the big old internet space of chat GPT twirling around.
+Well, I'm trying to write a copy that goes with my articles.
+Does only me mean that it keeps what I input private or does it all go into that big database thing.
+I just need to know.
+I, I think it goes into the big database thing.
+So, if you go to security, well let's see, that's not really hang on.
+Let me look and see.
+I don't think you can keep it private.
+Unless you have a team account.
+Okay.
+It used to be, they did a feature I thought where you could keep it private but then it like disappeared after 30 days so.
+So what's in the chat I.
+I don't think that it's as private as we think.
+Right. So I was thinking, I'm going to keep everything.
+Right. So I was thinking, I'm going to keep everything.
+Right. So I was thinking, I'm going to keep everything.
+Is there anything that I could potentially want to copyright or publish at some point out of chat GPT entirely, or can I use that to ask chat GPT to kind of piggyback on what I already wrote, to give me an email sequence or something else without being worried about it, taking my intellectual property.
+Um, if you're worried about it taking your intellectual property.
+Don't put it into chat GPT.
+But I'll tell you, it probably already has a lot of your intellectual property.
+Right.
+That's the thing.
+Because it's already like all your articles have already been scanned in from wherever
+you've published them.
+So that's the, that's the curse almost.
+I'm going to share my screen again, because I'm, I was looking at, so security is for
+my security for multi-factor authentication.
+So nobody can log in.
+It's not security as far as privacy, but if you go to like a team account and they have
+that, that this is not it, this is my current account.
+It doesn't look like, oh, wait.
+Then there is a way to exclude from training by default, but there's no exclude from training
+by default here.
+So that's what that means, which is basically.
+We keep your data private if you have a team account, but we don't, but all bets are off
+if you don't and team accounts are expensive because, um, you have to have two people and
+it's $25 a month and it's billed annually.
+So 25 times two times 12 is like 600 bucks.
+Now, if you have a team of writers that work with you, it might be worth it.
+That could be worth it to spend that money.
+That's $600 a year to protect your intellectual property like that.
+Okay.
+Is everybody good?
+Everybody's good.
+Okay.
+If that's all, I am going to edit this down, but if you have any questions, please feel
+free to let me know.
+I hope this has been well worth your time and your money and your energy.
+I hope that you're so excited to like learn this process because this is going to open
+up a whole world.
+And the other thing is, is that if you decide you want to go farther and deeper, then I
+want to, I want to invite you to take a quick look at the AI powered six figure program,
+because that's really, this is for you.
+This is for your work and your marketing.
+But when you start to think about how can you grow your own success for your clients,
+get them success faster at which gives you more re-enrollments, referrals, upsells,
+all of it.
+That's really where you need to start looking at how can I add AI and custom GPTs into my
+programs and products and services so that my clients get results faster.
+And so that's what AI powered six figure program is.
+We go really deep.
+It's got a full.
+Curriculum.
+And it's also got three months of support for me in Slack, in semi-monthly calls and
+in one-to-one reviews and audits of your custom GPTs that you build for your programs,
+products, and services.
+So if that feels like it's something that you are interested in, let me know, because
+you have paid for this workshop.
+I'm also going to give you a nice discount for that offer.
+I will send it out to you with the replay information.
+And if that's something you want to look at, and you can always feel free to just book
+a call and we can chat about what your specific needs are and how it could potentially work
+for your unique offer.
+So with that, my friends go build, have some fun, enjoy, enjoy the rest of your day.
+And thank you again so much for joining me today.
+Take care.
+Bye.
+Bye.

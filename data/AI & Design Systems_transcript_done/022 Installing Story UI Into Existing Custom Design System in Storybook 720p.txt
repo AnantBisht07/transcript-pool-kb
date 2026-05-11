@@ -1,0 +1,137 @@
+# language=en
+# probability=1.0000
+
+Hey everyone.
+I wanted to give a quick demonstration on how to install StoryUI into
+an existing Storybook instance.
+What we're looking at here is the Storybook for the EDI Design System.
+This is Brad Frost Web Design System, a custom design system
+built using web components.
+What we're going to do is install StoryUI into this.
+And if you're not familiar with what StoryUI is, it is a user interface
+within Storybook that allows you to write a prompt and send that to the
+LLM and it'll give the context of your design system to it, to produce new
+components, adjust components, create new recipes and create new pages for your team.
+What's powerful about this is this not only works with React, but it works
+with Vue, Angular, SELT, as well as web components and there's Storybooks
+currently working on Storybook MCP that focuses mostly on React at the moment.
+But.
+I know it's a work in progress.
+This is a really cool tool that you can install into your design system and
+supercharge it to allow for faster working when creating new features.
+Let's actually get started now.
+And what we're going to do is follow this quick start guide here.
+This is a monorepo.
+So we have our design tokens here.
+We have our icon system as well as our web components, our component library.
+So what we actually want to do is we want to CD into packages.
+We want to save it as a web component and that takes us into this directory here to allow us to install this in there.
+So now we can take this and copy it NPM install.
+We want to save it as a dev dependency and we're going to install store UI here.
+Let's copy and paste that into our terminal here and it'll just install this package.
+Now that we have that installed in the right place, what we're going to do is we're going to.
+To initialize store UI.
+This is going to add various folders and files into our project.
+Uh, you can see that there's already some cool stuff happening.
+It has detected that it's a V base web component storybook, which is what we're using.
+It's using lit found 62 story files, which is great.
+And then it's looking at the components folder that we have within our package here.
+So it's saying which design system.
+Are you using, and it's detecting web components.
+We're going to actually roll with the auto detect that story UI provides, and we'll just keep it simple with the SRC slash
+solid stash slash generated folder that it uses by default.
+And then the port for the actual MCP is 4 0 0 1, which will use that which use cloud.
+Do you have a cloud API key?
+I do.
+So I will say yes.
+And then what I'll do here is I will add in the API key.
+And then what that does is that adds it to an ENV file that you can see got generated here that adds our API key into our project.
+And you can see that a bunch of other stuff has happened.
+There's a store UI config dot JS file that gets generated.
+There is the actual user interface of this, which is store UI panel, and that'll show up in our.
+Storybook it's configuring the storybook for story.
+You are adding JSX support as well as a bunch of other things.
+And you could see that it is also creating a documentation directory.
+So you can add some more context that you need it as well as the environment file, adding the get ignore or that environment file, and then installing the required dependencies.
+So you could see that this all ran properly.
+You can also see that it.
+Adds, the configuration path, the generated stories path, as well as the story UI panel.
+Um, and then it's saying to install things from lit.
+What we'll want to do is we'll want to start story UI.
+So let's actually run that.
+And that'll start that MCP server, the 4 0 0 1 port that we created earlier.
+We're also going to want to add a new terminal.
+From the root of our mono.
+Repo, we're going to want to run NPM start and that'll start up our storybook.
+You can see that storybook spinning up, but does not work.
+They'll to build the preview.
+We'll want to go into main dot T S and you can see that there are two commas here and we do not want to have two commas there.
+So let's try NPM start again, actually clear that out first.
+Let's see if that works.
+Let's see if that works.
+Okay.
+There we go.
+We have that all running now.
+And now you can see that our story generator is down here, which means story UI is properly working, which is fantastic.
+Okay.
+So let's create a new chat here.
+And what story UI provides is a quick start here.
+If you wanted to create a card for a new design system that you're creating a bar form hero and so on and so forth.
+But what I want to do here is pull something out of the air.
+I know.
+TJ Petrie likes pizza.
+So let's create something new using story UI.
+I want to create a new card that promotes TJ a tree's love of pizza.
+And I'm not adding in anything aside from card that adds context to what I'm talking about within the design system.
+So we'll see how well AI does at generating this.
+So when I hit this.
+This is sending that prompt to.
+Cloud for the machines to take in and compile into something that can get generated.
+And that will generate a story file here that we have that TJ pizza promotion card, which is a great name for a new feature.
+If we come back into this, you can see that it goes through a big process here and logs what's available in the design system.
+They can see a lot of these ET components that we are calling within the design system.
+And once it has this context around it, it can know what's already in the design system.
+So it doesn't have to do that every single time.
+That's where these MCPs are nice because it narrows in on what gets sent to the machines rather than needing to scroll through everything within your project to get something generated.
+It got some feedback back from the machines.
+That was a success.
+It's doing an analysis on what's already available.
+It's finding the different stories and everything like that.
+What we should be able to do now is see something that got generated and you can see that as TJ Petrie pizza promotion card got generated.
+If we go in here, you can see that we have don't know why it's using a picture of a baby, probably just pulling in something from an open source image generator.
+But what's great about this.
+And if we actually come into the code itself.
+They can see that this.
+Stories file got generated.
+And let me expand that out and you can see that it added it to generated, which is what you're seeing down here.
+And then you're seeing it actually use the proper components.
+So it's using the ID card as well as our heading component, text passage component, some badges down here, and then our button down here as well.
+Let me go to the default one here and inspect this.
+Rather than the docs, you could see that.
+Yeah, it's using our web components.
+So this is fantastic.
+Rather than the LLMs pulling this material out of nowhere or from a popular framework that's out there.
+This is actually using our custom design system to create this recipe that we built here.
+And it's adding some fun texts, join TJ Petrie and celebrating the ultimate food obsession, pizza, and it's using all of our components, which is.
+Really amazing because we aren't importing the components in properly.
+It's not actually showing our badge component.
+So let's import opponents.
+I is handling our existing.
+I think we have any, we have buttons.
+Yep.
+That looks right.
+Card heading, text passage, button and badge.
+Let's save that and see if our badges actually get rendered.
+It's actually not using the proper.
+So this should be text, I believe text equals since we're not actually swatting that end and this design system's been a bit of a work in progress for the time being.
+Oh, got to close the tag.
+There we go.
+There are badges.
+So those actually look correct now and we're already importing the other components in there.
+So this looks a little bit better.
+What's really cool about this is this knows the context of your design system and can create this in a quick way.
+That doesn't involve having to manually go in and add in the card, the heading, the text passage, the image, the badge button, it all does that and gives you a head start.
+You could change spacing and things like that to get this all to work, but it's really cool to create something like a recipe that that's how to install story UI into an existing.
+Storybook instance.
+And if your design system's using storybook, I highly recommend installing this to supercharge your design system, to allow yourself to create new features, new components and adjust existing components as well.
+Hope this was helpful to you all have a great day.

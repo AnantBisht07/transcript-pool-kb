@@ -1,0 +1,219 @@
+# language=en
+# probability=1.0000
+
+All right, so you have your microphone all set up, but how do you get this audio from
+the XLR of the mic all the way to your computer?
+Now, you could use a audio interface like the Rodecaster Duo, which I do recommend for
+the Overkill setup.
+However, there's a lot of bells and whistles with that that I don't think the majority
+of people need, especially with this just remote podcast setup.
+So this is where the Elgato Wave XLR comes in.
+It is super affordable.
+It is super straightforward and very useful for this use case of just plugging in one
+XLR to your computer and having a lot of control over what you hear in your headphones.
+For example, if you want your computer audio, for example, your podcast guest audio from
+Zoom louder than your microphone, there is a physical dial to adjust that easily.
+I love physical buttons.
+I love physical tiles.
+So Elgato products are usually marketed.
+Towards creators who stream games like PC gamer types, right?
+But they are also really great for remote podcast setups, what we're talking about here.
+And as you can tell, I'm a fan of their products and I recommend them often.
+A little bit of a side note.
+If you also stream games, it might be worth to check out Elgato's XLR dock plus stream
+deck bundle.
+It's just it looks really cool.
+The XLR dock does the same thing as the Wave XLR, but it serves as a dock.
+For the stream deck, which automates basic computer tasks like going live or switching
+scenes in OBS.
+It's a really great way to minimize the space taken up on the desk.
+The only bummer with this setup, though, is you have to trade in the big multifunctional
+dial on the front for the stream decks, smaller knobs.
+So the dial for me is a big selling point for this Wave XLR.
+And so I would just hate to lose it.
+So this is the Elgato Wave XLR.
+It has phantom power.
+As you can see, there's a 48 volts light at the bottom.
+That's when you know that you have phantom power turned on.
+So our first step is to plug our audio interface directly into our computer.
+Now, a lot of PC users use Elgato accessories, and maybe that's why they ship all of their
+cables, USB-C to USB-A.
+But I'm starting to get annoyed because as a MacBook user now, you need dongles in order to
+put USB-A cables.
+And so I'm going to go ahead and plug those cables into your computer.
+Okay, so the Wave XLR is plugged in.
+I clicked allow for the privacy settings.
+All right, so now we're going to take the Shure SM7-DB, plug it into the audio interface in the back here.
+48 volts is turned on.
+If you have a condenser mic, you want to enable phantom power.
+If you're using this Shure SM7-DB with the preamp inside, remember it needs phantom power.
+So.
+Enable phantom power.
+And holding the control dial for two seconds.
+So if you're using a dynamic microphone, make sure to disable phantom power.
+And so you'll see that light on the bottom right hand corner of the Wave XLR.
+It'll light up for phantom power under 48 volts or it will not be lit if it's not on.
+And then you can connect your headphones via the 3.5 mil headphone port on the back of the Wave XLR for zero latency monitoring.
+Okay.
+So now we have the Shure SM7-DB.
+Plugged directly into our computer.
+And as you can tell, I am using this mic.
+So I'm going to walk through the basics of how to use the Elgato Wave XLR.
+And I can't stress this enough.
+Plug it in with a USB-C cable that it came with.
+Download Elgato Wavelength.
+I'll go into the software in a little bit, but let's start with the interface here.
+I love it because it's simple.
+There's a touch button on the back for muting yourself.
+Touch it again.
+And we're back and it illuminates all red in the front.
+So, you know, you're muted.
+This is really handy, not just for podcasts, but say you're on a Zoom and you're coughing up a lung or, hey, you're gossiping or something.
+You know, it's great to have a physical thing to press, but also you have the red lights to let you know you are muted for sure.
+How you navigate this big button is you press down.
+This navigates you through three different settings.
+The first setting is your microphone level.
+So as I turn this up, my microphone level gets louder.
+But as you can tell, so does some of the hiss and the gain.
+So I usually keep it around the midpoint anywhere from 50 to 70 percent.
+You can play around what sounds best to you.
+Click it again.
+This is the level of your headphones.
+So I'm monitoring myself right now on my headphones.
+I have it turned all the way up.
+Next up is we have the split.
+And this is one of my favorite features of the Elgato Wave XLR.
+This is essentially the split in between.
+Your computer audio and your microphone.
+I want to monitor 100 percent my microphone, so it's all the way to the left.
+If I bring it all the way to the right, I can't hear my microphone at all.
+But if I'm talking to someone on Zoom, I'm only going to be able to hear them.
+I'm only going to be able to hear the computer audio.
+So say if I want an even balance in between hearing myself in the microphone and hearing my guest via my computer, I'll put it right in the middle.
+And then, you know, hey, you want to hear a little bit more of yourself.
+Go that way.
+If you want to hear more of your guest, go that way.
+This is a really cool way to control what you hear without changing the actual levels of your microphone or the audio coming from your computer.
+OK, so I just opened up Wave Link and my settings just changed for some reason.
+Let's fix them.
+It just took a minute for it to get back to normal.
+So now I can hear myself.
+Check, check. There we go.
+So when I bring this to the top 50 percent computer, 50 percent mic, you start to hear some echo.
+And the reason why that is, is because I have basically double monitoring.
+Turn on. So we're going to mute going to mute me in the headphones right here.
+So this is the stream.
+This is the headphones.
+So I just muted me here.
+So now I don't have two feeds of my mic going.
+OK, so this is a good a good start.
+I'm going to remove this input.
+I don't know. I had two there.
+All right. So we're going to go again to our handy dandy interview with Linus Tech Tips on That Creative Life, my podcast.
+And we're going to pretend that this is the audio coming from Zoom, coming from Riverside of our remote guest.
+And so when I play it, as you can tell, the audio is playing out loud.
+So we want to fix that.
+We're going to go to add audio input.
+You're going to select the application that the audio is coming from.
+So in this case, it is Google Chrome.
+Mac is a little weird with audio from the computer.
+So if you're on PC, this isn't going to be a problem.
+But you do need to install this extra audio engine.
+I already have something called Black Hole installed that kind of solves this problem.
+So if you already have that installed, you could just select it as your audio input.
+But that's a little bit too complicated.
+I'll go out of.
+Solves this problem for you.
+So we're going to go through these steps.
+So go into your system settings and approve this download.
+Enable system extensions.
+Shut down my system.
+That's annoying.
+OK, hold on.
+Already we have reset our computer.
+So let's go find that interview again.
+All right. Add audio input.
+We're going to select Google Chrome.
+It's not correctly installed.
+Click enable system extensions.
+Click on shut down.
+Ah, press and hold the power button on the Mac until this is a lot.
+So, OK, it's good that we're it's good that you're watching this.
+You know what to do.
+Press and hold the power button on the Mac until loading startup options appear.
+Click on the hard drive with Mac OS installed.
+Now click on security policy.
+Reduced security.
+Oh, I thought I already changed this.
+Allow user management kernel.
+OK, and then restart your Mac.
+Oh, OK, Mac button is being held down.
+Oh, OK.
+Continue.
+OK, so Elgato's help page is wrong.
+That's OK.
+We're going to fix it here.
+We're going to do it live.
+That's why you pay the big bucks.
+Like, actually.
+So I care.
+I care about this.
+We're going to get this right.
+We're going to go to options, not this.
+OK, click your profile.
+Password utilities up here.
+Startup security utility.
+There we go.
+They skipped that whole part.
+Here we go.
+Unlock password security policy.
+Reduce security.
+Allow user management of kernel extensions from identified developers.
+OK.
+Password again.
+OK.
+So they forgot.
+They forgot the first few steps there, so we should be good to go.
+Goodness gracious.
+Here we go.
+Open system settings.
+Rogue Amoeba software.
+That doesn't sound suspicious.
+It's fine.
+Allow.
+Put in your password.
+Restart again.
+My poor computer.
+Don't you just want a podcast?
+All right, ladies and gents, it is time for the reveal.
+Add round audio input to Google Chrome.
+All right.
+Looks like it worked.
+All right, so let's see.
+Oh, OK, we're getting it.
+So now, but why am I not hearing?
+Oh, I'm not hearing it in my headphones, because I have the split being 100% my mic.
+So I'm going to go back to the middle, and then I should hear both.
+Perfect.
+Yes.
+So if I want to hear more of Linus, I'm going to go that way.
+If I want to hear less of Linus and more of me, I'm going to go that way.
+OK, so here are the inputs, right?
+So we have my mic as this input.
+And we have Linus as this input, OK?
+However, when I'm in Zoom, when I'm in Riverside, I don't want to broadcast Linus's audio to
+himself, if that makes sense, right?
+So I'm going to go down here.
+This controls you outputting the input, if that makes sense.
+So I don't want Linus to hear himself.
+So I'm going to click to mute.
+But I'm not going to mute him in my headphones, because that enables me to hear him, right?
+So he's going, right?
+OK.
+The monitor mix, in my headphones, I still hear him.
+But look at the stream mix when I stop talking.
+Because he's muted in the stream, you don't see it, right?
+But you see it in the monitor mix.
+Amazing.
+OK, so we're going to go to Zoom.
+Because when it comes to remote podcasting, you can use the fancy app, Riverside, or you can just use Zoom.

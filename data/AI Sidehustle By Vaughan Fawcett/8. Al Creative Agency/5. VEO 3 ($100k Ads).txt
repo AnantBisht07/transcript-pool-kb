@@ -1,0 +1,367 @@
+# language=en
+# probability=0.9976
+
+So today guys I've got the video that everyone's been waiting for and it's going to be your tutorial on VO3 which is the best AI video generation model in the world and this model is by Google.
+Now with this model we can generate audio, we can generate hyper realistic images and as of a few days ago we can actually put pictures of ourselves in so we can actually create images from our own pictures or from any clients that we want to work with as well.
+But in order to get access to this first off we need to have a Google subscription so we need to have either the AI Pro or the Google AI Ultra subscription and you can get a free trial with any of these but this is definitely worth it is because we can use VO3 inside many platforms.
+We can use it inside Gemini and we can also use it inside Higgs field but the flow editor gives us the most accessibility of them all which is what we want.
+We want all the features, we want to be able to use everything that we can inside this platform.
+We also get it.
+The cheapest inside it so in order to get access to VO3 we need to go to labs.google.flow and then we're going to create with flow and then you won't have a project already but you're going to press new project but first off I'm going to show you some things that you can actually make with this so we can make highly cinematic ads that look like they were made by a production team and you know a team of animators that may have cost a hundred thousand pound in total.
+So these are some ads that I basically stole the JSON prompt.
+So JSON is.
+Just another way of writing a prompt that AI understands I'm going to get into that later on in the session but basically this is the ad that it created which you can see is absolutely insane so this is it for a Corona ad.
+So it's lagging a little bit don't know why but I think because I'm screen recording right now you can get the gist let's see if this one lags as well.
+So if you do.
+So as you can see that pretty cool it's also a few more that made so there is one for Louis Vuitton I believe a Louis Vuitton one I made.
+So there is one for Louis Vuitton I believe here is a Louis Vuitton one I made.
+So here is a Louis Vuitton one I made.
+So, I think you get the gist, but these ads are something you could sell to Louboutin
+themselves, they're that good, they're that high quality.
+So we're inside the flow editor now, and I'm just going to show you how to quickly use
+this thing.
+So inside the flow editor, we have these options here, which are text to video, frame to video,
+and ingredients to video.
+So text to video, we're going to use a prompt, we can either use a JSON prompt like this,
+or we can use normal, natural language, as if you're speaking to chat GPT.
+We then have frame to video, this is where we can upload a picture of ourselves, or of
+a product, or anything we want, and we can create a video out of this picture.
+And then we have ingredients to video, so this just gives us a little bit more control,
+if we want to use different characters, different products, different objects inside the video,
+we're going to go to this ingredients to video one, and this allows us to add multiple elements
+to the video.
+And don't worry, I'm going to give you the source, because I'm going to drop this website
+link below the video.
+Below the resource here, and basically what you can find on here is all these pre-built
+JSON prompts.
+So we can find one that we like, say for example, it might be this man on a horse, and we can
+then ask chat GPT to edit this prompt for us.
+So what we're going to do here, we're going to take this prompt that I've used with this
+Corona ad here, or actually we'll use the Louis Vuitton one, and we're going to change
+the bag to Dior, so we're going to give it a different bag, so we're just going to simply
+copy and paste this, and I'll show you where I found this actually before I do this.
+So we go to expert.
+Previously Twitter.
+I'm actually quite new to this platform actually, but if we just go in here and we type in VO
+JSON prompts, and then we can see all these different types of ads that people have made
+using JSON prompts.
+So that's in iPhone 16, this is like a sushi one, which is super cool.
+This is some sort of like Poseidon one over Maserati.
+Some cartoonish one.
+An Ikea one.
+Now these Ikea ones did go viral a while ago, I'll actually show you them, but we can make
+these and we can just take the prompt that they've given us here and change it to whatever
+company we want, whatever product we want using chat GPT, which I'll show you in a
+second.
+So this frog one, I think this is an Uber Eats one, is it?
+So yeah, I think you get the idea.
+These are sort of like dynamic, high quality, look like it would take an animation team
+to make, and we can do it simply with AI, so this Tesla one's pretty good as well.
+So let's take one of these prompts.
+Let's go back to the flow editor, let's copy this whole prompt here, and I did actually
+find this one on Twitter, that's what I was showing you, or X as it's called.
+We're going to take it, we're going to go to chat GPT, we're going to go to a new chat,
+and we're going to say I want you to change the bag, the Louis Thomas bag, to a Dior bag.
+That's fine.
+It's fine.
+That's fine.
+That's fine.
+and branding provided as the image.
+And then what we're gonna do is we're gonna find a bag,
+a Dior bag, Dior saddle bag.
+We're gonna use a men's one, actually.
+Take a picture of this.
+Let's save an image.
+Hopefully we can find the man bag version.
+If not, we have to choose a woman's.
+Let's take this one.
+This looks pretty cool.
+We've got to make sure it's high quality.
+So that one looks a little bit blurry to me.
+So let's try and find another one.
+Take that one from the Dior website.
+Let's see if we can save the image directly.
+Let's save image as Dior bag.
+Let's go back to ChatGPT.
+And the reason I'm showing you this
+is because any type of JSON prompt that you find for an ad,
+whether it's from X,
+whether it's the ones that provide you in the website link,
+you want to put your own product
+then you just drop into ChatGPT.
+You say about what you want to change.
+You give it the new image
+and it's gonna write you the new prompt
+for you.
+So let's let this run.
+And bear in mind,
+this might not be perfect straight away,
+but let's just see what this thing comes up with.
+So it's not quite got it.
+I don't think I was very specific
+in terms of telling it to write a new JSON prompt.
+So I'm gonna do this again.
+So I'm gonna say,
+no, I want you to
+me a new JSON prompt
+using the one provided a bag
+to the Dior bag
+provided in the image.
+Here we go.
+So it's got the,
+so it's got the mission now.
+So it's finally worked
+and this should be pretty perfect.
+So let's try it out.
+Let's go to copy.
+And I'm gonna go back to the flow editor,
+which is VO3.
+We're gonna drop it in here.
+We're gonna change this to text to video.
+And then we're gonna see what this comes up with.
+So we let that run.
+This should take maybe a minute or two.
+And then while that's loading,
+I wanna give you tips to do in audio.
+So say for example,
+we will upload in an image.
+We're gonna do frame to video.
+Let's say we upload an image of me.
+We would upload that image
+and we're gonna say,
+we're gonna reference that person.
+We're gonna say the man says in brackets.
+So this is how we wanna put any speech.
+I don't know why I've just said brackets.
+Speech marks.
+That's what we call them.
+So you wanna put it in speech marks.
+It knows that that's the text
+that the person is gonna say.
+So man says good day as he walks through
+Central Park.
+So we'll let this run in the background
+while we've got two running.
+And then we'll let that run.
+And then we'll check in on this in a second
+when they're both complete.
+So the video is done now.
+So let's have a little look at this Dior one.
+Now these might need a little bit of playing around
+because it didn't actually provide an image reference.
+But what we can do is we can give it an image
+and we can give it a prompt
+and that's gonna give us the best result.
+So I'll retry this in a second.
+But this is what it's come up with.
+Let's have a little look at the second version.
+So it could be better in my opinion.
+And the only reason it's lagging
+is because I'm using screen recording software.
+So the actual video isn't lagging.
+Okay, so they're okay.
+But as you can see, you know,
+pretty simply using ChatGPT,
+we can take any prompt and change the product in it.
+So that's changed with the Dior one.
+And then this one I believe hasn't worked too well
+because the image is too close up.
+So it doesn't really know how to gauge my body.
+And so yeah, there seems to be a problem.
+So yeah, there seems to be a problem.
+There seems to be no sound playing from this one either.
+No audio generated.
+It seems to be an issue with,
+because the issue in the UK was
+that you couldn't upload realistic images of yourself
+in the UK.
+And now it seems that you can do it,
+but the audio seems to not work on it.
+I don't know if it's some sort of like anti-fraud rules
+in the UK, but that seems to be the issue.
+But we can fix this.
+We can get anyone to speak inside Higgs field,
+which I've shown you in a previous module.
+But this one is specifically gonna be about
+creating amazing advertisements with this thing.
+So we're gonna take another prompt.
+So let's go to, back to X,
+and I'm gonna show you an IKEA ad.
+So we're gonna do VO IKEA ad,
+and we're gonna be able to see this one,
+which is an amazing cool ad,
+where it all sort of pops out of a box.
+And we can take this prompt
+and we can change it to whatever company we want.
+So we could do, let's try and find.
+So there's all different versions of it.
+So these are pretty cool.
+And this looks like something that IKEA
+would actually genuinely use themselves.
+And if they don't use it,
+they're probably missing out on a huge opportunity
+to go viral.
+But we're gonna take this prompt.
+So they dropped the prompt below
+and X is amazing for finding these prompts
+because people just openly share them.
+So we're gonna take this prompt
+and we're gonna change it to,
+let's say, let's do an ASTIMON.
+Let's see if we can change it to an ASTIMON.
+Now this is pretty optimistic of me, shall we say.
+I think we can do it.
+So let's take this prompt.
+So I'm gonna say, I want you to change this.
+JSON prompt and write a new one.
+So that a ASTIN MARTIN out of a box of parts for the car.
+So this is very vague, but I'm doing this as an example.
+I wanna show you an example of how easy it is.
+You know, there's not that much technical knowledge
+needed to make these amazing ads.
+Yeah, you might need to adjust them.
+Yeah, you might need to make some changes.
+But in terms of getting that initial product concept,
+that initial ad out there, very simple.
+And I'm gonna show you that today.
+So we're gonna take this prompt
+and we're also gonna provide a reference image
+of the ASTIN MARTIN.
+So let's do ASTIN MARTIN DBS 1960s.
+So let's take this one.
+So 1969, I know that's too new.
+Let's do this one.
+So this is the car I was looking at.
+So this is the DB4.
+Sorry, so I got that wrong.
+So you want the one that was used in the Bond movie,
+but we also want a clear image as well.
+Let's use this one.
+And I'm gonna go back to ChartGBT.
+I'm gonna upload this image here.
+I'm just gonna drag it in.
+I'm gonna let it rewrite this prompt.
+And what we can even do as a little tip as well is
+we can write a prompt for this.
+So I'll show you in a second.
+We can write a master prompt that says,
+you're gonna be an expert JSON prompt engineer.
+You're gonna help me write.
+You're gonna help me create cinematic videos using VO3.
+I will provide you with my prompt
+and you will improve it and write a JSON version of it.
+And we can do this by creating a custom GPT.
+So we go to explore, we go to create.
+We can call this JSON prompt engineer.
+We can give it them instructions I've just mentioned,
+which I'll put below this video.
+I'll make them in a second for you.
+And we can also upload files.
+We can pull any PDF.
+We can collect all of these from Twitter.
+We can put these all in a PDF
+and then it's gonna be able to reference these
+and use these for an example.
+Or we can use the website
+that I'm gonna put below as well.
+This one where it's got all these different prompts as well.
+These JSON prompts we can use.
+Now don't get confused
+and don't let JSON go over your head.
+JSON is just a way that allows us
+to have more control over the prompt.
+It's just a way that we can sort of specify
+individual variables of a prompt
+rather than just being one big lump of text
+to the AI essentially.
+So we've got our prompt now.
+Let's go back to the flow editor
+and then we're gonna upload it again.
+And we're also gonna do frames to video.
+So we're gonna give it a prompt
+and we're gonna upload the image of the DBS to it.
+The DB4, sorry it is.
+And this should hopefully give us a much better result
+if it allows us to add it.
+So we're just gonna add it manually.
+So we're gonna do two different versions.
+I'm gonna have this running with the image provided
+and we're gonna do it purely just with the prompt
+and just do a little split test
+and see which one does better.
+So then let's just do text to video
+and then I'll catch up with you.
+Once it's done.
+So the videos are ready now and they turned out sick.
+So the one where we actually added the car
+as the first reference,
+the first frame of the video actually messed it up.
+So I do not recommend doing this.
+As you can see, it sort of,
+I was hoping it would reverse the order
+and do the car as the last frame,
+but instead it kind of just mess everything up.
+So I would definitely stick with the JSON prompt for this.
+Just drop the image into ChatGPT
+and look at the quality of this advertisement it made.
+This could be used by Aston Martin himself.
+Let's have a little look.
+So that looks absolutely insane.
+Obviously there is some adjustments we can make,
+but you know, that is phenomenal.
+Of one prompt that ChatGPT made,
+we've made a 100K level production ad
+that could be used for a real company.
+So that looks insane.
+And as I promised,
+I'm gonna give you this prompt as well.
+So what we're gonna do is gonna create a custom GPT
+that's gonna write the JSON prompts for us.
+So we're gonna take this prompt
+and I'll leave it below the video.
+And this is what we're gonna give.
+So we're gonna give this to a custom GPT.
+It's already wrote out in here for us.
+So we're gonna copy all of this.
+Command C.
+We're gonna go to Explore.
+I'm gonna go to Create.
+We're gonna drop these instructions in here like that.
+And then you're also gonna upload this file.
+So I've got this Google doc here
+full of JSON prompts to use.
+And these are some of the best ones I found on Twitter.
+So I'm just gonna File, Export, Download as PDF.
+And I'll provide this PDF.
+So you can actually do this.
+And then what you're gonna do
+is you're gonna go back to ChatGPT,
+Upload File,
+and then we're gonna upload this PDF
+of the JSON prompts here.
+So that's gonna do that.
+No, we're gonna have to do it manually.
+Then go to Download, VO3 Prompt, Open Up.
+And then we're gonna call this VO JSON Prompt Engineer.
+And then once you've saved this,
+you can literally just drop
+an image into the product you want to use.
+And this is gonna write you some amazing prompts.
+So have a little play around with this.
+Natural text prompts can work really well as well.
+Just make sure they're descriptive.
+But JSON prompts seem to give you
+the best sort of cinematic production level ads
+like the ones I've shown you here.
+Time to play around, test both of them.
+Sometimes they get better results from natural text.
+Most of the time it's better from JSON.
+I've shown you how to make that.
+I've shown you how to do a custom GPT
+to create these JSON prompts.
+Use X as well.
+You know, they do have some amazing examples on there.
+And use the website that provide below this video as well
+if you want to have some previous examples
+of different videos you can use.
+But I'll see you guys in the next one.

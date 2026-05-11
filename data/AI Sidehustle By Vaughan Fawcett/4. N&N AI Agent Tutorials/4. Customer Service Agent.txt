@@ -1,0 +1,196 @@
+# language=en
+# probability=0.9990
+
+so today i'm going to show you how to build a rag agent from scratch and don't worry i've never
+wrote a line of code in my life i am one of you guys i'm a complete newbie to this and i promise
+you by the end of this you're going to have a full working ai agent so basically this thing
+acts as like a super memory so you can sell this to a company because you can upload all their
+internal documents into it and this ai agent can answer any questions on the company's documents
+so this thing can act as an ai employee so let's just get straight into it and you might be
+thinking you know vaughn what is a rag agent why do i need to know how to build this but rag stands
+for retrieval augmentation generation and i know that sounds pretty complicated but i promise you
+i've never wrote code in my life i'm not a technical person and you're going to be able to
+understand this by the end but essentially there's two parts to this agent so one part what it's
+going to do is you're going to have a google drive say it's got all your company information
+in about the company about the hr policies and what we want to do with this data is embed it
+into a database so embedding is basically
+when you sort of put the text into a database that can break it down and search it in chunks
+or in paragraphs instead of you sort of just relying on the memory of chat dbt you're going
+to have a database that's going to show all the different relationships between bits of text so
+you can find contextual connections between the text so instead of for example just searching for
+the word dog in a database this can see the context of the whole line so it can see the dog
+as dad so it would have the context that you know possibly this is a negative statement so what we're
+using is a vector database and this
+is going to allow us to store the data in it then the second part this is where we can ask questions
+about the data in this database and this is the agent part of it so we're going to have a chat
+similar to like a chat dbt chat and we can prompt it and ask it questions ask the ai agent about
+these documents in the database now a more simple way to look at it is if you imagine you know a
+librarian asks you to go into the library and find all the books that are on space whereas instead
+of going through all the books and trying to find out which ones are about space this database is
+index all of them books we can just see an index of all the books in the library that are about
+space this makes it so much easier for llms that's hard to say to store data and read it and feed it
+back to us so we're on the mac now and let's just get ahead and build this thing so as i said to you
+before there is actually two parts to this so also if you don't have an nan account that was
+hard to say i've done it right then sign up for this you can actually get a free trial but you
+might want to pay for it eventually but once you've signed up to any and i'll leave it the link in the
+description below so go to this plus button we're going to go to workflow and then go to personal
+and then it's going to create us a workflow that looks like this and this is what we're actually
+going to be building today so i'm just going to leave this one without saving and there are two
+parts to it so this is the first part of the brag agent so this is the bit which processes the
+document so anything that's put into the company's google drive so this is the google drive trigger
+here this agent is going to download it and then it's going to put it into a vector database which
+is what i was telling you about before which basically just acts as a database uh it's just a
+the memory for the agent and then don't worry about this too much i didn't understand these
+at first when i was first getting started with it but this just basically breaks down the data
+so it can be more easily stored in this database so that's the first part that's the document
+processing and then the second part is going to be how we're going to actually speak to this data
+and ask questions on it so when the chat is received we can ask questions the ai agent is
+going to search the pine convector database if it's you know if it's needed and we also need to
+have a memory and a model for these but i'm going to get into that now so let's just build the first
+one so as i said i'm going to press this plus it goes to personal and then we're going to add the
+first step and the first step we're going to add is google drive and then we're just going to do
+this one here on changes involved in a specific folder and your account if it's brand new won't
+have your google drive account here so what we're going to need to do is add new credentials so how
+we're going to do that is we're just going to press this drop down here we're going to go to
+create new credentials and then it's going to give you this
+uri here which we're going to need in a little bit but what we need to do first off is go to
+google drive and we're actually going to create a folder called rag files so i've already got one
+here but you would just press new new folder and then what you're going to do is just drop a simple
+pdf that you have on your computer in here so i've just put this this pdf about the shareholders for
+amazon just for example this is just a tester thing so you'll have this folder called rag files
+and then next what we need to do is go to the google cloud
+console so i'll leave this below as well but basically you've got once you've logged in or
+signed up for this then it's going to bring you to this screen and then all we need to do here
+is press this little one or it might say new project for you in the corner we're going to
+press this we're going to press create new project and then we're just going to call this rag agent
+i'm going to call it brag demo and then we're just going to press create and then we can either
+select it from here if it's not selected already but i'm just going to select it just to show you
+how and then what we need to do is go down to apis and services and then we're just going to
+look at the apis and services here and then what we need to do is press this button here that says
+enable apis and services and we're just going to scroll down until we see the google drive api and
+if for whatever reason it's not here you can just search it in here and then what we're going to do
+is enable it here so we're just going to enable that then we're going to go to the oauth consent
+screen we're going to go here and then all we're going to do is press get started we're going to
+name this app so it's going to call it rag demo you can call it you know something along the lines
+of rag i'm going to put your email in so it's going to ask for your email and then we're going
+go with this external option here i'm going to press next and then it might ask you for your
+email again i'm just going to press next let's put a fake one in i'm going to press next and then
+we're going to press agree and i'm going to go continue and then create and then what we're
+going to do here is go to this oauth client and we need to select the application type as web
+application and then this is the uri i was telling you about that we're going to get from nan now
+so we're going to go back to nn and we are going to copy this one here so we're going to copy this
+and then we're going to go back to the console here and we're going to add this uri in here
+and then we're going to press create
+and then what you'll need to do is you will have a secret key here i've already done this but you
+need to copy this client id here you need to go back to it put it paste it in here like that
+and then you need to also put your client secret in so you will get a secret below this when you
+first do this
+and then we need to go to audience here and we're just going to publish this app
+and then what's going to happen once you've done that you're going to get a box that comes up here
+you're going to sign in with this mine won't work because i've already signed it and if it doesn't
+let you go through then just press advance it might say like are we not sure if this website's
+secure just press the advancing and then select them and then press agree and then you're going
+to be all connected so i'm not going to do that because i'm already connected my other account
+but then once this account is in here i'm just going to go back to my old one and then we can
+go down and select this rag folder that we
+made before and then what we can do is just search rag select rag files and then we're going to do this
+one as file created test fetch event okay fetch test events that's another tongue twister for you
+and then we should get some data come through here so it's going to tell me you know what's
+in that google drive so we should see the jeff bezos amazon shithole the letter is just there
+so next we need to add the database or the pinecone vector store so i'm just going to put this in here
+but there actually is one more step actually that we need to do so you need to go to pinecone
+so you need to go to the pinecone vector store and then you need to go to the pinecone vector store
+this website here i will leave a link below this is the pricing for it but you can actually sell
+for free i'm still on a free account on this so it really doesn't matter and then what you need
+to do is log in or sign up and then once you signed up you should see a screen that's similar
+to this but what you want to do is go to create index and then we're going to go to text embedding
+three small here and then we're just going to give it a name so we're going to call it rag
+hyphen is that a hyphen database database mate um we're going to give it a name and we're going
+to call it rag
+database and then we're just going to create this index and mine already exists so i'm going to do
+that and then once you've done that what you need to do is go to api keys and you want to create a
+new api key and it's going to call this rag and then once you get that key you're going to copy
+and paste it into this so we're going to go back to nan and then we're going to go with add documents
+to vector store now my account was already in here again but similar thing with the credentials
+you're going to take that api key here you're going to go to create new credentials and you're
+going to add your api key in there and then you'll be connected so what we're going to do
+here is then select the rag database that we've just created inside pinecone and then for now
+what we're going to do is just delete this connection here because we need to add another
+step in so now we're going to go back to google drive and this time it's going to be download
+file and then what we're going to do you're going to press if these aren't showing up here for you
+just going to press test event and it'll pull this data through from the file and then what
+we're going to do for this section here where it says file we're going to change this to id and
+then what we're going to do is look for a section that says thumbnail because you might be tempted
+to do that here but what we want to do is look for the section where it says thumbnail and we're
+going to use the id under that so has thumbnail there we go so we're going to use this one that's
+just the way i like to remember it and we're going to drag this into here like that then we're
+just going to press back to canvas here and then as you can see here it needs an embedding model
+and it also needs a document processor so that's what we're going to do next and then what we're
+going to do we're just going to go with the open ai one because we want to use the same one that
+we did for pinecone i'm going to add this in here we should already have our open ai account connected
+so if your open ai account isn't connected here already then this is how you can connect it
+so you're going to go to platform.openai.com and then you're going to log in
+or sign up sorry if you don't have an account then you'll need to sign up so we're going to
+go to this billing section here and you're going to make sure that you've got credit on
+your account because you're going to need it although as you can see I've run this you know
+probably hundreds of times it's only used like 1p and so it's really not that much money but
+just upload a little bit of money there 10 pounds enough so we can actually run this agent because
+it requires API
+seconds and then what we can do from here is we go to API keys and we can create a new secret key
+and we can call this rag agent whatever as you can see I've already done this you're then going
+to copy and paste this API back into NAN when you press create new credentials here like this you're
+going to put that key in and then you're just going to press save and then your account will
+be connected then we can just click out of this and then what we need to do is add a document
+processing thing so this is the thing that basically breaks the text down into smaller
+chunks so that it can be easily read by a large language model so
+we're just going to use the default data loader here and where it says type of data we actually
+want to change this to binary because this is binary data coming through and we're just going
+to leave this as load all input data and then we want this to automatically detect what type
+of data is coming through and then we're just going to add a option here so we're going to add
+a metadata option add property I'm just going to call it file name and then we're going to
+execute these previous nodes here and I don't know why this is not working ah I might be why
+this back up and then we're going to try this again make sure my Google drive it's the right
+account no it's not doing Tesla step there we go it's come through now so we're going to fix this
+to binary file name and then we should see this here and what we're going to do is switch this
+table over to a take I'm going to switch state over to a table and then we're going to look for
+the section that says file name and we're just going to drag this in here and then we're going
+so this is the last step of it and we can play around with this chunk size but basically is the
+size of essentially the paragraph so it's going to break it down into for context when it's inside
+the database so play around with this I'm going to keep this on 1000 put this on you know 500 but
+you know you can play around with this to see what really suits you and then I'm just going to go
+back and you can see the data pulling through here I'm just going to test this workflow and as you
+can see that's all working so now we need to build the second part so this is the rag agent but this
+is going to allow us to actually speak to this and ask questions on the data so again we're just going
+to press this plus button here we're going to go to workflow we're going to go to personal and I'm
+not going to save this one because I've just actually built this on scratch but I already
+have this so I'm just going to leave without saving and destroy all that beautiful work but
+now we're just going to add on chat trigger so I'm going to add this on chat message here we're
+not going to make it publicly available we're going to click out of this for now so next we're
+going to press this plus it's going to bring up this we're going to go to advanced agent we're
+going to use the AI agent and then we're just going to leave this as
+tools agent so we're going to give this agent a model to use so we're just going to use open AI
+again and then our we're just going to leave the model as it is mini and then this account should
+already be connected and then we're going to click out of this and then we're going to give
+it a memory as well so a little window buffer memory is going to be just fine for this type
+of thing so it's going to have a contact window of five so it can remember things that we said
+sort of previously in five different conversations and then we're going to give it a tool because
+this is a tools agent so this agent can use whatever it's given to complete certain tasks
+I'm going to give it a tool
+our pine cone vector store and then our database should already be connected we're going to call
+this our pine cone vector and then we can give it custom instructions here we're just going to
+select this list as well so we're going to select the the rag database and then we can
+give it instructions for example I want you to retrieve information from the pine cone vector
+store on request through the chat
+node and we'll just test this out and we're going to give this a quick test and oh and we also need
+to add embedded models so again we're just going to use the open AI we're going to go with that
+text three small back to canvas and then we're going to test this thing out and here's what I
+made earlier um and what we're going to do here I've just said to it here can you retrieve data
+from the vector store and I'm going to say I want you to retrieve data on the Jeff Bezos document so
+I'm going to say on the on the Amazon share
+folder letters and as you can see here it's searching this database so the agent is then
+using this database searching and then it comes back with a response on that data so you know
+this thing is so powerful because as I said to you this acts as unlimited memory so you can sell
+this to a business because it can basically act as an employee can answer any questions on the
+business anything on certain policy this thing's absolutely amazing so if you need some help with
+this or you want a pre-built template or anything like that just drop me a message and I'll send
+them over to you so thanks for watching

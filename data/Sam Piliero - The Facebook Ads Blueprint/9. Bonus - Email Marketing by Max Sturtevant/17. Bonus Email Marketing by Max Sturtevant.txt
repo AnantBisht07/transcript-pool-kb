@@ -1,0 +1,101 @@
+# language=en
+# probability=0.9990
+
+Alrighty, and next up we have the browse abandon flow. Browse abandon. We just went
+over the site abandon. We're about to go over the cart abandon and the checkout
+abandon. Right here we have the browse abandon. Let's get into it. What is the
+browse abandon? This flow triggers when somebody views a product on our website.
+They click onto a product page, but they didn't go any further. So this means they
+showed interest in that product, enough so to view the product page, but they
+didn't take action. So our job is to remind them of what caught their eye and
+guide them closer to a purchase. And so the trigger inside of Klaviyo is viewed
+product. So if I'm on Nike's website right here, I'm not getting inside this
+flow just yet, but the second I click onto a page, like I'm like, ooh, I like
+this product. I click onto it. Once this loads, there we go. Boom. Now the browse
+abandon viewed product trigger will fire and that's what's gonna fire into
+this flow. So the strategy of what we do here. So the users did click on that
+product, which means they had intent. So
+really, we kind of just need to nudge them right off the bat. And if they don't
+purchase off that simple nudge, then maybe we need to give a little bit more
+of an incentive. So it's higher intent in site abandoned, so a bit more
+persuasive. So highlight our benefits social proof and answer questions that
+they may have about our product. Also item that they bribed browsed though.
+They didn't add it to cart. It might not be the product that they want. So we
+want to show some other products here. I typically like to do four emails. It's
+nothing too crazy, but for emails, they showed intent. Let's make sure we hit them with the right ones. Then we can
+crazy, but four emails, they showed intent. Let's make sure we hit them with back to back to back
+to back emails showing exactly what they left behind. So this is the strategy. We like to wait
+one hour and then one day between the rest of these emails. We don't want to wait too long
+because at this point, if somebody viewed a product and we don't email them again for like
+two weeks or a week, then they have lost interest. And so we want to get them and hit them with
+frequency while we have their interest. So we're going to start off with some social proof and some
+other products, and then we're going to answer some FAQs, and then we're going to enter a
+discount at the end of this flow, which you can make this optional if you want, but it's
+completely up to you. You could send this to just people who haven't bought from you before.
+That's totally fine too, but this is just like a base strategy. And then we finish with a text
+based last chance and support style email personalized, similar to what the side abandoned
+flow was. So for abandoned browse email one, the content that we want to do, this is what we want
+to do. We want to show the dynamic product. We want to give some social proof. We want to show
+some other products because the person might not have been interested in that product that they
+initially viewed. Maybe something else can stand out to them. So we like to say like something
+caught your eye, what you got there, we saved this for you, something like this. And as far as tips,
+we want to make these buttons nice and big. We want to feature multiple products that may be a
+better fit for the customer and put the dynamic content block as high up in the email as possible.
+We're going to talk about that in the cart and checkout abandoned flow as well. But for all of
+our content, we want to make sure that we have the dynamic content above the fold. Why? Well, if
+somebody opens an email, and we show them right in their face, the product that they were just looking
+at, like 20 minutes ago or an hour ago, that's going to catch their eye and make them keep reading.
+Excuse me. So we want to put the dynamic section as high up in the email as possible. So as high up in
+the email as possible, feature some social proof. So we have different testimonials right here as well.
+as featuring other products if they wanted to check out those other ones and then boom keep
+shopping or shop by category it's that simple dynamic section here's some social proof here's
+some other products if you want them that's all we want for this first email for the second email
+then we want to add a little bit more information as maybe somebody didn't mind they liked the
+product but maybe they had like some questions or something like that and they need an extra nudge
+so for this one dynamic klaviyo block again and then a simple reminder and then answer some faqs
+i like to do faqs answer only like three faqs to avoid overwhelm don't try to go too crazy
+and try to sneak in some social social proof if you can um so we said take another look
+just a quick reminder these pajamas you were eyeing are still waiting for you
+yada yada perfect dynamic section right here right up at the top of the email
+continue browsing feature some social proof so long testimonial and then a couple of uh frequently
+asked questions right here perfect that's what we want now we can enter into a discount so
+it's
+optional or you could send this to just people who haven't bought from you before if you don't
+want to give discounts to people who have bought from you before you can totally do that just
+create a split inside of klaviyo but all we want to do is just show the discount show their product
+again and then show some other products so still thinking gift for you or 10 off whatever your
+discount is so mention the discount in the preview tech or subject line so that they know it's special
+and unique um and then put the discount as well way up in the email so that people have easy
+access to it so you're still thinking about it since you're one of the homies we thought we'd make
+decision easier on your wallet browse 10 for 10 off button wave at the top of the email dynamic
+section and then if you want to shop these with your discount you can super simple perfect and
+then we follow it up with the final uh personal text-based email right here so personal discount
+reminder and educate on brand info as well and remind of why you're so great so bold your main
+points for text-based emails like this as far as quick tips bold these main points make it seem
+personal like the founder reaching out perfect example here hey there it's ashley the rebel
+mastermind behind rebel bro
+started this brand with one goal in mind to create cool clothes for boys with exceptional
+quality made to last a rebel row our mama supporters mean everything to us that's why we
+saved your discount for you this is your last chance claim 10 off on the item you've been eyeing
+use this code for 10 off famous discount thanks for rolling with us boom personal easy makes you
+want to support them it gives some brand information and this text-based personal
+little nudge is can really like take you over the edge and so um that is the browse abandon flow
+starting off with some simple reminders and then education
+and then enter that discount and then do a personal text-based email right here
+that's what we're rolling with we'll see you in the next one also important what is the correct dynamic
+content so this might be a little bit different for your brand sometimes it depends on like how
+your store is set up and you might need to hit up klaviyo support if it doesn't if this doesn't work
+for you um but also what i recommend is go into klaviyo and um just look up when you're creating
+flows like look up browserband and flow and you're going to be able to see what's going on in there
+click their template and then go and check if it works for you um and use this dynamic content but
+this is the step by step of how we typically do it so you create a split it's step by step right
+here create a table block in klaviyo add an image on the left side make it a dynamic image
+you can see here content
+you create for the image you make it a dynamic image and you use that as the image
+copy that exactly the link address as well and that's going to make it dynamic for each person
+that link is going to take them exactly to that product then event.name that's going to show the
+name of the product that they left behind and then the price it's going to show the price
+and for the link you use the event.url as well and that's all that you have to do there it's
+all laid out for you just use that and it should be good if it isn't good and it doesn't work for
+you um then you're going to have to hit up klaviyo support feel free to message me um or the group at
+as well and we'll get you get it fixed for you

@@ -1,0 +1,106 @@
+# language=en
+# probability=0.9995
+
+we're picking up from the last video where we have a working nano banana generator so in this
+video let's just try to refine this a little bit so you can see the first thing that i did is i
+clicked this plus button so let's test the reference image feature meaning we can upload
+a reference image to nano banana and prompt a change so why don't i i want to clear out the
+prompt all right that is cleared out now why don't i use her as a reference image so let me go
+find the image that i downloaded of her all right so that worked i was able to click here it opened
+up a window on my computer and you can see i have the reference image in there so let's just
+test it with one image i don't know if it's going to be able to take a square image and make it
+vertical but we can test vertical let's keep it at 2k let's try to do four images this time
+now let's just do a simple change here just to make sure it's working please change the color
+of her sweater to red all right we've got a simple prompt we're requesting four images
+we're doing a vertical and importantly we're using a reference image here so this is calling
+a different part of the nano banana api where it's using a reference image here and again we're
+going to try to change the color of her sweater and it's always a good
+when it's kind of spinning that that generally means it's hitting the api so let's see if it's
+able to take this reference image take our prompt change the color of the sweater
+and give it to us in a 9 by 16 output all right that looks pretty good right that is
+definitely the same image i can click this open the sweater is red the girl is generally the same
+this picture looks slightly different but i mean that's definitely her across
+those images she's holding the product again we can click into this this definitely looks like a
+vertical image so that is working now why don't we try to upload two reference images all right
+so let's do i'm going to upload an image of a of a different kind of ai influencer so let me grab it
+all right so i don't know if you can see this but there is a different image right over here i can't
+really zoom in but you'll see it in just a second now she's not holding a product so for the second
+image let's have her holding a product so i'm going to upload a image of some goalie gummies
+all right so you can see we have the gummies here in the second image and there she is in the first
+image let's just do let's just try one image for now we will do 9 by 16 and in the prompt box the
+girl is holding the bottle in her left hand all right so just a simple prompt like that
+so again what we're testing is a slightly different functionality which is combining
+kind of two images into one we only requested one image but so far so good i'm pretty impressed by
+how quickly claude was able to spin this up all right so that came in now it's very much zoomed
+in i'm not sure why all right that actually looks really good all right so it's just kind of the way
+the image preview but when i click into it it looks great that is the picture of the ai influencer
+she is
+perfectly holding that bottle of gummies that worked really well i don't love obviously how
+this image kind of renders so let me should we go back to higgs field and take another screenshot
+of kind of single photos i'm not really sure the best way to do this for uh claude code but
+let me just take another screenshot here like this just so it has again more context
+so
+let's go back to claude let's paste that as the first image and then i'm going to paste
+our user interface as the second image and then we'll go back to claude all right the functionality
+is working really well one user interface thing that i want to fix so if you look at the second
+attached image this is after i generated a single output you can see how zoomed in the image appears
+on the screen so it's really hard to get an idea of what the actual image is we need to have it
+similar to higgs field even if you're only generating one image it should be you know
+kind of zoomed out so we can see the full image in the view i attached another example of the
+higgs field ui as the first image all right so let's send that off and again when you're working
+with claude code and really any vibe coding tool whenever you're working with claude code you're
+going to have the opportunity to attach a screenshot right so you're visually showing
+claude code what you mean you're going to get significantly better output i think i mentioned
+this in a separate video but i have this clean shot i believe it's called clean shot app on my
+mac that i use especially when i'm vibe coding all of the time it helps so much with all of the
+tools so again anytime you find yourself in a position where you're trying to
+overly describe especially an error or a change to the user interface definitely attach a screenshot
+all right so you can see claude made some changes and it restarted the server which means we kind of
+have to start at least um with that new image from scratch you can see it kind of reset everything
+that i have here but claude is saying it changed the layout for the single image so we can come
+back here and again test that again so i've got the
+same influencer the same goalie gummies there i'm going to do just one image 9x16 the woman from the
+first image is holding the bottle in the second image in her left hand but let's send that off
+and again i just want to see how it generates i'm not going to spend a ton of time trying to
+troubleshoot this the idea here is just being able to spot issues and when you're kind of unhappy
+with how something comes out how to feed it back to claude to recommend
+or request the changes all right so that is definitely better it's not full size but
+significantly improved so now when we're generating that single image we can preview it much better
+inside of our little app all right let's do a little more so one thing with higgs field is when
+you click into an image what i like about this is you can see your prompt because if you want to copy
+it like i've been doing in this video you can copy it like that it shows you the reference image and
+it shows you what you used in terms of your selection so i'm going to come back and i'm going to take a
+screenshot here where i don't want to get my name in there i don't really care about that so i'm
+kind of going to just crop this to get this part of the screen so claude can see what i'm talking
+about so let me copy this come back to claude and paste that in okay that worked now on to our next
+one we can go to classified or our색 if it's your first generation unit so we're going to go for
+handle which is going to be the first and end targeting on a first generation image and we want
+to create a statement that says you can see all of the images that you touched from what you
+generated so on footer an image and on facebook you can select the difference that's selected
+again it also has images like this one i want to change the name and even scenes so in higgsfield
+when you click into one of the images that you generated you can see they have this sidebar on the
+right hand side and it shows you a couple of pieces of useful information so number one it shows you
+preamble
+prompt that was used when generating the image it also shows you or attaches any reference image or images that were used in the generation and then below that it gives you a
+ce with live fraber or image card demo
+summary of the selections that you chose so the model name the aspect ratio the resolution and
+not in my screenshot but it actually also shows you the date right below on when it was created
+so is it possible to add that to our app so when you do click into a generation you see that as
+kind of a side panel all right so let's send that off let's see what claude is capable of doing here
+all right so claude is identifying the issue it's it's making a to-do list you know this is not a
+what i would call a very quick or simple change i don't know if i went a little overboard here
+but i'm sure claude can figure it out all right so claude is back it said it made a whole bunch
+of changes so we have to retest this so again let's do uh 9 by 16 let's do two images this time
+she is holding the red
+container
+in her left hand so we got just a simple prompt to nano banana again we're testing here that when
+we open the image to kind of zoom in or open it in a new modal window that let's see if it's able to
+show the specifics of what was used when generating the new image and the information
+about what we selected so here is one of the images all right pretty good wow that's actually
+really good and it looks a lot like
+hicksfield i am honestly very impressed so it's showing me the prompt it's showing both images
+that were used we've got the information it does not have the um oh no that is the correct date
+and the correct time by the way very very impressive nano banana pro 9 by 16 1k it
+absolutely one shotted that feature all right we could keep going obviously we could make all
+these different small changes but let me just show you the hicksfield version
+okay versus our version that we completely vibe coded inside of claude code

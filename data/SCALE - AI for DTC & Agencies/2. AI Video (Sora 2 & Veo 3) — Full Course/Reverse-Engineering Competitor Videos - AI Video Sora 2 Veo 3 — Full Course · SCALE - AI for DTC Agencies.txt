@@ -1,0 +1,56 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I want to show you a very cool Gemini gem that I built and I'm going to make available to you below this video where we can reverse engineer winning UGC videos, whether they're from competitors or whether they're just something you saw on TikTok or maybe in a Facebook ad.
+So the idea here, broadly speaking, when we're working with tools like Sora 2 and VO3, when it comes down to prompting, is we don't really want to be prompting from scratch, right?
+We don't want to be staring at a blank page trying to come up with a good prompt that's going to generate a high quality AI UGC video.
+So what this gem does is, and I'm going to demo this very quickly, is it takes a…
+It takes a starting point video, again, whether it's a competitor video or it's an ad, and it's going to watch the video, it's going to deconstruct the video, it's going to give you the transcript of the video, and then it's going to give you a Sora 2 or VO3 optimized prompt that you can use to generate a high quality UGC video.
+So let me show you how this works.
+So this is the Gemini gem, and here is the instruction right here.
+So it says, upload a reference video and prompt.
+So I want you to copy this prompt, okay, from the instructions into the prompt box, and now all you need to do is upload the video, the reference video.
+So just a random example, there is a Groons UGC video.
+This is just like a classic UGC style vid.
+I'll just play a second of it here.
+Dated by the new year and like all the healthy habits that I want to start.
+So what I started doing the last few years is starting some of my healthy like habits a few weeks early.
+So this is the new year.
+Here's healthy habits style hook for the Groons gummies.
+So what I did here is I grabbed this URL and I went into this Tik Tok downloader.
+So I just Googled download Tik Tok videos.
+So you plug the URL in here and you click on download.
+Then you'll be prompted to download the video, right?
+So now I have the MP4 file on my desktop.
+So what I can do is come back into that gem.
+I can click the add files button and then upload that file.
+All right.
+So you can see.
+I've selected that file.
+It's going to take a second here for Gemini to upload that video.
+Now, as most of us know, probably the one of the best parts of Gemini compared to really all of the other AI models right now is it can actually watch video.
+You upload a video and Gemini will use vision to actually watch the video.
+So I have a prompt on the back end of this gem that's going to watch and analyze the video and then give us a prompt to try to recreate.
+This.
+All right.
+So the video is uploaded, so I'm just going to hit on submit and it's going to take a second here to process this video and then generate the output.
+All right.
+So part one is it's going to pull in the transcript.
+All right.
+So this is the entire transcript just in case you want it.
+We have kind of the executive summary of the video as well.
+So a female influencer promoting a supplemental product called grooms, which are packaged gummies in a small sachet.
+All right.
+So Gemini is giving us.
+The transcript and it's kind of just giving us a summary of the video.
+Now it's going to give us the prompt as well, right?
+So we could use this prompt inside of sort two or VO three, paste it in directly into the video model to be able to generate a video close to this.
+So this is during kind of the research part of, of when you're creating your UGC videos.
+Again, the idea is here.
+We don't want to start from scratch.
+We want to have.
+Kind of a prompting template to work off of, and there's no better way than doing that then to using a reference video or an inspiration video to get started.
+And so you can see there's a lot of things going on in this prompt and obviously you can tweak any part of this, right?
+Includes the script in here as well.
+It includes the visual composition and the key action sequence.
+So if you're trying to recreate certain videos that you find, but you don't want to prompt from scratch, this is a really good method to get started.

@@ -1,0 +1,125 @@
+# language=en
+# probability=0.9995
+
+all righty so in this video I'm going to be showing you how to take your email designs
+from Figma over to Klaviyo exactly how to upload them and how to make sure that they're optimized
+so that you're getting good deliverability and everything is all like squared away so this is
+the email in question just an example I didn't put the footer in we're gonna do that inside of
+Klaviyo but typically you want to have your footer in here as well just so you can reference it so
+this is our like fake email for example imagine that this is a logo you can see my layers over
+here it might be a little bit cut off here on the side but this is our email so the thing with this
+is in your slicing is for example if I just uploaded so essentially we're exporting image
+files we are exporting images rather than doing HTML you really don't need HTML in fact it limits
+you and when you use HTML that means like sections built directly inside of Klaviyo where it's showing
+up as native text inside of the recipients email inbox so if somebody like actually sent an email
+that's HTML because those are actually you can like highlight all of the words there so a lot of
+people will tell you you need designs with HTML you don't because there are some things that you
+can overcome it inside of this video inside of this tutorial that I'm going to show you but
+essentially we are just exporting everything as image files and we're uploading a bunch of images
+into Klaviyo so the thing with that is
+we need to make sure that our images are also optimized and so they're not massive files because
+if you have a massive like two megabyte three megabyte photo in your email that's going to
+take a long time to load in the customers inbox and then also it can be kind of spammy in the
+eyes of inbox providers if you're just attaching massive files to a ton of people so this is exactly
+what you want to do again you don't necessarily need to know all these reasons you could just
+follow this guide and it's going to give you everything that you need but figured I'd let
+you know so essentially we're just exporting
+image files so what we're going to do is inside of Figma we have these tools here and what we want
+to do is we want to use the slice tool so when you click the slice tool you're going to get this and
+you just want to highlight the different sections of your email so since we're doing image files say
+for example we just wanted to slice this whole entire thing and we have this full thing and we
+just wanted to export this go to export we wanted to export this the problem with that is that
+there are different products here and these
+are different links the logo section should just click to the home page this product section should
+link to that specific product this product should link to that specific product and if we just have
+one image you can only attach one link per image so we need to separate them so instead of making
+this slice we want to have a slice per link and then also we just want to make sure that our
+slices aren't too big if you have a massive slice your file size is just going to get big so I
+recommend having a maximum of 800 or so even then that's a bit much maybe more like 700 or 600.
+so our first slice that we're going to do is we're just going to do the logo because when somebody
+clicks on the logo we just want to take them to the main home screen so here's what I always
+recommend so you slice we have this section and it's going to capture that and let us export it
+I always export in 2x because if you export in 1x if you have like a high resolution photo it's
+going to become grainy I like to always do 2x and change this to JPEG because it's a slightly
+smaller file so we can export slice one we can just name it slice one you can name it logo whatever you
+want we are going to it looks like we already have that so we're going to say logo one and then
+boom we created that now we can create another slice for this different section we're going to
+do this one so I'm just going to copy and paste this slice so now I have slice two I'm going to
+move it down to the edge of this one let's make sure it's lined up there we go and then let's
+change the size to go all the way down to here so we can do that we're going to export this second
+slice
+and then we're all set there now let's keep doing the same for the different sections now I'm not
+going to have a 600 size here because I want this section to be linking directly to this product so
+I'm going to copy and paste this slice again move this one down have it line up perfectly to this
+one let's see there we go just like that and then we are going to have it end right here so slice
+three slice three test
+and then let's just do the same for the other products copy and paste line these up move you
+here export slice four test and then let's do the last one
+move you here get you right to the edge and then right there
+slice five test boom so now we have all our slices awesome let's upload that in Klaviyo not
+you're going to have massive file sizes so we need to use an outside platform to compress our files
+for us so i'm going to pull that up right now so this is a website called iloveimg.com it's great
+for compressing your images so we can go to iloveimg.com compress image and this is where
+you upload your files and it'll automatically compress them so i'm going to upload these right
+now alrighty there we go here all the slices in their order and then just going to click compress
+then we'll see how much file size we fit we saved so the slices were three megabytes before pretty
+much and then we lowered it to 600 kilobytes which is pretty awesome so i'm just going to
+download this it's going to put it in a zip file and then we can open it
+and then boom we have this and now it's in there and we can upload that to klaviyo so now i'm just
+going to go straight to klaviyo over here and you sh maybe you're familiar with klaviyo
+maybe you aren't but we're just going to create like a fake campaign and upload this so we're
+going to create a campaign which is just one of our emails our emails let's go into the whole list
+let's name this test for video the date that's fine we're just doing email continue
+select your list newsletter um we can you can do whatever you want with settings um now let's
+go to content subject line sl preview text pt well copy well
+whatever you need to do then we're just going to do a drag and drop because we're dragging our
+images in so we can just start blank or you can go off template whatever you want i'm just going
+to create a blank email here and it gave me this so cool let's just delete this let's delete this
+and then we already have a footer in for us usually you're going to want to create your own
+footer so now we literally just want to upload our image files so i'm just going to drag image here
+and then we can upload our images so i'm just going to duplicate this so we have i believe it
+was five and i'm just going to go here and i'm going to upload these images so here we go just
+going to go first to this logo file and then boom our logo comes in and then let's do the rest now
+it should be if you have just the correct widths should just be super coherent and look exactly as
+it was in your figma now typically if you just sent these um if you just sent like these images
+with no html then you could have some issues with deliverability if you're just sending just like a
+ton of images but i'm going to show you how to overcome that right now so we have well in just
+a second so here we are here's our email we have our logo this main section and then our different
+sections here looks awesome and then we have our footer so now we want to put our links so let me
+move you over here
+so you can see here they're alt text you can do alt text if you want you don't need to necessarily
+that's pretty much just going to show up if somebody's browser isn't showing the images
+it'll show an alternative text like logo it'll just say like logo but you can add your different
+links here to each separate image so this would be like my main site this would be like to the
+product in the picture this would be to this product this link would be to this product and so
+on so now this gets to where we want to over
+come kind of the we want to add some html to our email so that we are showing inbox providers okay
+there's actually text in this email it's a mix of text and images so we're not just like blasting a
+ton of emails to people so we have our footer here we have social links and so we have that
+and then we have this is actually html this is what i mean by html it's custom text inside of the
+platform and so kind of to improve our deliverability to prove we're not just doing
+a ton of images we're going to add a bunch of html
+in our footer. So all I'm going to do is I'm going to drag this. I'm going to drag a new text box
+here and then we can add a bunch of text. So I'm just going to go to my website and take a bunch
+of text here. Can I even copy and paste this? Okay. Let me, I'm going to take this. You can
+get a free guide if you go to my site, but I'm just going to take some copy. So I just got the
+copy from my site. I can delete this and then just paste it. And then boom, now I have a bunch
+of text, but this sucks. This doesn't look good. And so what we can do is let's make this very
+small because nobody's going to be reading this and I'll show you why. We can make this like five
+where it's super small. Let's change the line spacing. So it's like, I don't know, 10. You can
+do that. And then even further, we're going to just change the text to be the exact same color
+as the background. So we make it white and then boom, look at that. Doesn't look too much out of
+place. If we want to cut out some of the copy,
+in this we can, let's just delete. Can't even see this, make it a little bit smaller and then
+boom. And that looks good. And then we have a ton of HTML. This is like a whole essay's worth
+and nobody can see it. But in the eyes of the inbox provider, it's a ton of HTML data.
+And so that right there is going to overcome any of the issues that we could have. Everything's
+just right here and we have this HTML and then everything looks good. Trust me,
+I've sent thousands of emails. This has never been a problem. So if anybody does try to say it's a
+problem, they don't know what they're talking about. I consistently get 60% opens by doing this.
+And then you're all set. So it's always smart to preview your email in your inbox so you can preview
+it, whatever it is, whatever your email is, you'll send a test email and then you can check the links,
+make sure everything is good. Everything looks good. And then you can go on to sending the email.
+So hopefully you found that helpful.
+And make sure you do that.
+And make sure you add some HTML and you are good to go.

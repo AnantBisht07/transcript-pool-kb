@@ -1,0 +1,90 @@
+# language=en
+# probability=0.9990
+
+All right, in this video, I'm going to show you how to connect your domain to high-level inside of your client's sub-account.
+So, we're going to use our sub-account for demonstration purposes.
+So, this is just a dummy account. We're going to go to Settings, then we're going to go to Domains.
+Now, here, what we're going to do is click Add Domain.
+Now, depending on how your agency is set up, you might have bought your client's domain for them on your credit card,
+and you have ownership of their domain.
+In which case, this will be really easy.
+In some cases, your client already has a domain that they want to use that they have on their registrar,
+and they have hosted on their account.
+Whatever the case is, you can still do this.
+So, there's two methods.
+You want to either add the domain here, and it'll kind of do this smart lookup thing,
+and it'll tell you exactly what to add, or you can do the add record manually.
+So, let's go ahead and do both.
+I'm going to go ahead and use our sub-account.
+Subdomain, so we have get.leadgenpreneur.com.
+Now, if you have just, let's say you wanted to do just the root domain, just leadgenpreneur.com,
+you can add that as well, or you can add the www.
+Usually, we just add the www, and that's it.
+So, it would be this.
+But, for now, we're just going to do get.leadgenpreneur.com.
+We hit Continue.
+It's going to kind of find where we're registered,
+and it's going to say,
+just tell us the exact directions we need.
+So, here it says,
+set up your domain manually by adding the following records.
+So, we're going to add a CNAME record to our hosting provider,
+where our domain is registered.
+And so, if you're not sure how to do this,
+there's plenty of support articles and videos to do this.
+So, here's a help video that they have for you.
+This one's okay.
+And so, they also have videos on their support portal,
+so you can check that out as well.
+Depending on if you have Namecheap, Bluehost, whatever it is,
+you can definitely find the support article for that as well.
+It's pretty easy, but for this tutorial,
+we're going to go ahead and go to Bluehost.
+I already have my domain pull up.
+Okay, so once I add that, we're just going to hit Save.
+And this process is similar to most DNS settings.
+Now, we have it right here.
+So, get, and then the required.
+So, we're going to hit Save.
+And then, we're going to click on the value that they have.
+And then, you just hit Save.
+Now, what you're going to do is hit Verify Records,
+and it's going to take a second,
+but it's going to double check to make sure you added it all correctly.
+Again, if you have some trouble with this,
+their support team is super, super helpful.
+So, you can always do this without any hiccups.
+They'll help you out no matter what's going on,
+no matter where your domain is registered.
+So, definitely reach out to support.
+They are very, very helpful.
+So, as you can see, it took a second.
+It takes a while, but we're going to just do this again.
+It might take a couple of times to properly check
+that we have the correct CNAME record on our account.
+All right, so we successfully added our domain to high level.
+So, what we're going to do now is link the domain with a funnel.
+Now, if you have the snapshot in your account,
+you can link this domain that you added to that snapshot from this screen,
+or you can do it at the funnel level, whatever you want to do.
+So, let's go ahead and do this.
+So, we have our funnel here.
+We're just going to hit this.
+And now, we can set the default funnel step.
+So, for example, if you want get.leadgenpreneur.com
+and that's it be the page for this funnel,
+then you can do that here.
+You don't want to have like get.leadgenpreneur.com
+slash home, for example.
+You can just have your default funnel step
+be the root domain and then that works as well.
+And then you can select a 404 error page here as well.
+So, we're going to go ahead and link the domain.
+Sweet.
+So, now we have our domain set up.
+So, again, if you have any questions,
+please either reach out to their support team.
+They have Zoom support and live chat support.
+It's really, really helpful.
+And then once you get your domain up and running,
+move on to the next video.

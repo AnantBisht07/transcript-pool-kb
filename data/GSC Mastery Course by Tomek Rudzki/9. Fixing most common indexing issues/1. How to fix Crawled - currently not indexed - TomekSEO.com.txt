@@ -1,0 +1,53 @@
+# language=en
+# probability=0.9995
+
+it's time for probably the most important lesson how to fix crawled currently not indexed because
+this is the most common indexing issue ever let's start with a bit of theory
+crawled currently not indexed means that google visited the page but decided that this page
+is not worth including in google's index and there are four causes of crowd currently not
+indexed the first is that google classified this page as not relevant or low quality this is the
+perfect example of low quality not relevant page like zero content so google just thinks okay we
+shouldn't index this specific page another possible reason is a technical problem such as
+javascript rendering and here is the example
+discuss.com
+it's very popular wordpress plugin there is lots of content on the website but google sees it as
+empty page because there was a problem with javascript rendering and google sees no content
+at all so this is the perfect example when technical problems such as javascript rendering
+causes the page to be not indexed in google and the third reason is that google doesn't
+have references to specific page so for google even if the content is great google may not be sure
+whether or not the page should be indexed and one of the hints that you can use
+to convince google is to put internal links or add this specific url to the sitemap so anytime
+when you see a url that is not indexed because of crowd currently not indexed ensure that it has
+has internal links and it's included in the sitemap and the fourth case the most mysterious
+one is that google may not be convinced about the website overall so here is a quote from
+john miller so as john mentioned problems like crowd currency not indexed or discovered currency
+not indexed it's also important one can be caused by the website quality overall so this is not only
+related to a specific page but the whole website it's extremely important to understand that
+website quality overall can cause problems with crowd currency not indexed and let's go to google
+search console and let's see which pages are classified as crowd currency not
+indexed
+so then we can see lots of pages with parameters facebook parameters some additional one google
+analytics source some additional that i don't know them okay yeah lots of urls with parameters
+so this is the end of the video i hope you enjoyed it and i will see you in the next video
+This is a perfect indication that this website should care about canonical tags.
+But here we don't know which URLs should be included in Google's index or not.
+In such cases I assume that whatever is in the sitemaps it's considered as high quality.
+Basically it's intended to be indexed.
+So I go to the top of this report.
+Then I select all submitted pages.
+Then we can see that in September 26th this website started having problems with cloud
+currency not indexed.
+And during November core update Google decided that more and more pages shouldn't be indexed.
+So previously it was 5 URLs and now it's 21.
+So 16 URLs they indexed.
+Because probably the low quality.
+And then when we see the examples as you can see there is a huge difference.
+Previously there were URLs with parameters.
+Now we can focus on the URLs that we want to get indexed.
+So here we are sure that these URLs are included in the sitemaps because we selected all submitted
+pages.
+But.
+If we see some important URLs here we need to ensure that there are links coming to these
+URLs.
+Plus we need to ensure that the content is high quality.
+And there is actual intent behind these pages.

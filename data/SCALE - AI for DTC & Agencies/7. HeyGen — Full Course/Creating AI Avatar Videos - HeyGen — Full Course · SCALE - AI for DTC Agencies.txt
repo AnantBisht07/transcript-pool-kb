@@ -1,0 +1,194 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I'm going to show you how we can create these avatar style videos that I'm going to show you real quick.
+And how can we create these in HeyGen with the avatar feature?
+So let me show you an example of an AI style video like this.
+You can see this one got, you know, 4,200 bookmarks, 6,000 likes.
+And in this video, I'm going to try to recreate, you know, most of this video using HeyGen and 11Labs.
+But let me just play a clip so you have an idea of what we're talking about here.
+I'm 68 years old and I look like I'm 30.
+And before you roll your eyes, let me tell you a secret most people don't know.
+This is the real reason Korean women are walking around looking half their age.
+All right, so this is kind of like a podcast style AI type video.
+This one is definitely, you know, just looking at the scrubber on the back.
+The bottom, a couple of minutes long, right?
+And that's one of the big benefits of HeyGen is you can create longer form videos like this.
+So that's what we're going to be doing in this video.
+All right, step one, we want to create the character for our video.
+And the way that we're going to do that is we're going to do it through Nano Banana Pro.
+Now, you could prompt from scratch, but I really do think it's better.
+Nano Banana works better when we have a reference image.
+To go off of.
+So I built this Gemini gem that will be available below this video.
+And the way that it works is you simply upload an image of a character that we want to recreate with Nano Banana.
+Now, since I'm doing this as an example, I'm going to use this video as an example.
+So I'm going to take a screenshot of this kind of AI avatar.
+All right, so I have it kind of paused on a place where we have a good view of.
+Her face, it's a little bit of a side profile, but that's OK.
+So what all I'm going to do is use a screenshot tool here and I'm going to grab, you know, a good screenshot here with her face and most of her body here.
+She's in the podcast studio.
+We'll roll with that.
+So I'm just going to copy this image to my clipboard.
+I'm going to go back to this gem.
+I'm going to attach the image.
+And what I'm going to say is give me the Jason prompt to recreate the image.
+It should still be in the podcast studio.
+Just ignore any text on the screen in the image.
+All right.
+So I'm giving a very basic prompt because on the back end of this Gemini Gem,
+I have a much more intense system prompt that's going to do a lot of the heavy lifting.
+I just have a couple of instructions here.
+Number one, I want to keep her in the podcast studio.
+Number two, I don't want any captions to appear in our image like it is in that video.
+So I'm going to send off that prompt.
+And what we should get back.
+Is a Jason style prompt that we can then use with nano banana to kind of recreate the image.
+All right.
+So we've got a great Jason style prompt down here.
+You can see how detailed this is.
+So what we want to do is feed this prompt back to nano banana.
+Now, you could do this in Gemini.
+The issue, as you probably know, is you're going to get an image with the Gemini
+watermark, and we don't want that watermark in our video.
+At least I don't.
+So I'm going to hop into Higgs field to generate these images.
+You could use file AI.
+You could use a bunch of other tools that don't give you the watermark.
+All right. So here I am inside of Higgs field.
+I am in the nano banana tool.
+So what I want to do is just grab this entire prompt and let's just paste it into nano banana.
+I'm going to do the aspect ratio of nine by 16.
+I'm going to do 4K resolution, and I'm going
+to do four images at once.
+So let's generate those four images.
+We can see those images come in.
+So we've got those first four images.
+I mean, they're pretty spot on compared
+to the original image, and I did not even upload a reference image.
+So I could keep generating if I wanted to.
+I like this second image probably the best.
+All right. So now we have the base character for our Hagen Avatar video.
+All right. Step two is
+that we need to create a voice, OK?
+Because this is going to be a step in Hagen where we can upload a voice.
+So to do that, we are going to be using 11 labs.
+There's a whole separate course on 11 labs, but we're going to clone a voice.
+Now, you could create a voice from scratch just using a prompt.
+But for this, I'm going to clone a voice because I do think the AI voices sound
+better if they're created off of an actual voice or even an
+actual AI voice example.
+So there's many ways to do this again, just for the purposes of this video.
+Just to be clear, I'm obviously not going to publish this video.
+I'm going to use the audio in this example right now.
+I don't have this as a file yet, but what I'm going to do is use a TikTok downloader.
+So I'm going to basically download this video.
+I'm going to upload it into CapCut.
+I'm going to kind of cut part of the video.
+Maybe I'll get 20 seconds and then I'm going to export that audio.
+So let me just get the MP4 file first by using this tool to download the video.
+So off camera, I uploaded this into CapCut.
+I took a 30 second spot in the middle and I just exported it as an MP3 file.
+So now I have my MP3 file.
+So what we can do is go into 11 labs.
+We can go into voices and then we can go to create or clone
+a voice and we're going to use this instant voice clone.
+So what I'm going to do is upload that MP3 file of the original audio.
+So I've uploaded it here.
+You can see it's 30 seconds and I'm going to click on next.
+And what this is going to do is clone
+that voice and put it inside my 11 labs account.
+So you just need to give it a name.
+So I'm going to call this Hey Jen Demo TikTok.
+Check the box and click on save voice.
+I'm going to skip this.
+And now we have that.
+Inside of our account as a voice.
+All right. Now we can start working inside
+of Hey Jen to create our avatar based on the image that we have and based on the voice.
+So again, I am on the twenty nine dollar plan in Hey Jen.
+I'm going to click into avatars and then I'm going to click on create new avatar.
+Now we're going to start from a photo here.
+So I need to upload a photo.
+And again, I'm going to use this one inside of Higgs field.
+So let me.
+Download this file to my computer and then I'm going to upload this photo into Hey Jen.
+So I'm going to click on upload photo and then I'm going to grab the one that I just downloaded.
+All right.
+So you can see I have the image from Higgs field over there.
+I'm going to click on upload and then on this next page,
+it's going to ask you if this is for an existing avatar or for a new avatar.
+So I'm going to click on new avatar.
+So let's give this avatar a name.
+Let's just call ours Sandy.
+It's going to kind of predict
+the age and the gender, the ethnicity.
+You can select one as well.
+We'll do Asian-American here and then I'm just going to click on continue.
+So this is where we're going to select our voice.
+And again, you could use some of these Hey Jen examples in here.
+I do think the way that we created it in 11 labs is a little bit more realistic.
+But if you ever want to test out these voices, Hey Jen has a library here.
+But I'm going to click on new voice.
+I'm going to click on create new voice.
+I'm going to check that box.
+Now I'm going to upload that MP3 audio file of the voice.
+So let's give our voice a name.
+We'll call her Sandy TikTok.
+And then I'm going to click on create voice clone.
+Now, Hey Jen is going to give you a notice here that it's creating your voice clone.
+And there we can see that it successfully created the voice.
+Now you can just click into my voices and here is that Sandy voice.
+So I'm going to click on the Sandy voice and then click next.
+So now that voice has been added to the Sandy avatar.
+All right.
+So back in Hey Jen, I'm on home.
+I'm going to go to apps and I'm going to select this quick avatar video.
+So it's up here for me.
+It's also over here.
+You can also search for it.
+So click on quick avatar video.
+And then the first thing we need to do is choose our avatar.
+So I'm going to go to my avatars and here we have Sandy over here.
+So I'm going to select Sandy and then I'm going to go to next.
+Add a script.
+Now I have the script.
+From the video, I'm going to do, you know, we'll do a decent amount of it.
+So let me just copy, you know, the first two thirds of this script here.
+I'm going to go back into Hey Jen and let me just add some spacing here just in case.
+All right. So we've got Sandy in here.
+You can see it allows up to twenty five hundred plus characters.
+I've got fourteen hundred so you can click in here to confirm that you're using
+the correct voice and you can also preview the script in her voice by hitting the play button.
+You a secret most people don't know.
+This is the real reason Korean women are walking around looking half their age.
+I mean, that voice sounds really good.
+It sounds almost exactly like the original.
+All right. So we have our script. We have our voice.
+There is a setting here where you can enter a custom motion prompt.
+I'm going to leave that blank on the motion engine.
+I'm going to select Avatar for ten ADP.
+And let's.
+All right.
+So I'm going to pause and I'll come back when this video is done.
+We're back in that video took roughly six minutes.
+So it's a one minute and twenty one second video.
+So let's preview this.
+Let's open this up and let's check out our new avatar video.
+I'm sixty eight years old and I look like I'm 30.
+And before you roll your eyes, let me tell you a secret most people don't know.
+This is the real reason Korean women are walking around looking half their age.
+And no, it's not retinol.
+It's not collagen.
+And it's definitely not some two hundred dollar miracle serum.
+All right. I think that came out really, really good.
+The avatar looks great.
+The voice is really good.
+The motion and expression is good.
+Now, they definitely chopped theirs up and did some edits inside of CapCut.
+And they added the captions, which make it look even better.
+So there's definitely some editing process involved.
+But to be able to generate an up to three minute video like this and using this
+quick process is really, really valuable.
+And this is one of the reasons that I love.
+Hey, Jen. So give this workflow a try and let me know what you think.

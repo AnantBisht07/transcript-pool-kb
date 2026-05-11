@@ -1,0 +1,62 @@
+# language=en
+# probability=0.9980
+
+And the easiest way to deploy the Next.js app is using Vercel.
+So you can create an account on Vercel.
+Just log in via your GitHub and then create a new project.
+Making sure to upload the latest code to GitHub already.
+And I will choose this emoji.
+Generate cursor.
+I will need to change the root directory to be the emoji maker project folder.
+And I also need to put in environment variables,
+which is everything that you store in .env.local.
+And click on deploy.
+This will take a while and normally you will have some sort of error,
+which will also use cursor to kind of debug.
+Okay, so I got this arrow this way.
+It looks like I haven't really installed replicate.
+So I just install it, add to package, and then push again.
+Okay, now I got a few more arrows.
+Easiest way again, you just copy paste everything
+and put into the cursor chat where it has context about the whole code base.
+We should remove this variable that has been declared
+but never used to something like this.
+And then in the user likes,
+also remove.
+This line to be something like this because the request was never actually used.
+And then in the emoji generator, we remove this import that is never used.
+All right, so I update everything based on instruction and then add a new commit.
+Add a fix and remove unused imports.
+And with cursor, every time you publish a new commit to the main branch,
+it will automatically redeploy.
+And you'll probably just have more and more different arrows that you need to go through.
+And you might want to do that.
+I wonder why the application works when running on your local host,
+but has so many new arrows when you deploy it.
+That's mainly due to the difference between local and production environments.
+Verso might use different Node.js version, different file systems.
+Good thing is the process of debugging is pretty similar.
+You can always just come back and then add an arrow code here into chat and get a cursor.
+So I can either copy paste or just click on apply and accept everything.
+Click save and commit.
+And we're just going to repeat this process a few different times.
+And quite common.
+It's like type.
+Arrows where Verso prefer us to define very specific types instead of any.
+So now the department has been successful.
+I can click on it.
+It will take me to this app.
+So at the beginning, since no one log in, I will log in first.
+Then it will take me into this app that we created earlier.
+And it's fully functional.
+User can generate new emojis or like, dislike, download image.
+So this kind of whole end-to-end process of how can you build an actual production application with both front-end, back-end authentication department.
+With this kind of whole end-to-end process of how can you build an actual production application with both front-end, back-end authentication department.
+With this kind of whole end-to-end process of how can you build an actual production application with both front-end, back-end authentication department.
+And as you can see, I'm not a front-end developer, but I was able to build such application in just less than an hour.
+And there are a lot more tips I want to share as I use cursor more and more.
+And if there are any other type of cursor tips that you see can speed up this process even further, please comment below and let me know.
+I will continue sharing new interesting cursor tips about how can you build production applications for your dream app.
+So please like and subscribe if you want to keep update.
+Thank you.
+And I see you next time.

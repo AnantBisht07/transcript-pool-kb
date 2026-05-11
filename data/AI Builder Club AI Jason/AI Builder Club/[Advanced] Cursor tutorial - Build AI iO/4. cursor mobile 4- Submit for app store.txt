@@ -1,0 +1,58 @@
+# language=en
+# probability=0.9990
+
+How can you use Cursor to build the AI application?
+Next, we want to push this live to the App Store.
+And to do that, first change device to any iOS device.
+Then click on Product and Archive.
+Then you will see it start building.
+You can click on Distribute App, Test Flight and App Store.
+And you can put in those information, click Next.
+And if this is your first app,
+you might get some error message.
+And if you ask you for the company name you've written,
+you can basically go to appstore.net or apple.com
+and go to Apps and click on Create New App.
+Put in those names in and then click on Create.
+Later, it will ask for the company name.
+You can just fill it in.
+And you'll get different type of errors.
+At first, you will have this one very common error,
+which basically means that you need to add app icons.
+To do that, you can go to the project folder,
+click on Asset and App Icon.
+You'll get a basic to drag and drop the icon file here.
+In my case,
+I'm just going to put in an image here.
+And on the other side, I also get this arrow,
+which means I need to add new information
+to the info.plist.
+So I can get cursor to add this for me,
+adding this for me into info.plist and click Enter.
+Now I can go back, click Product and click Archive again
+and click on Distribute App.
+After finish, it will give you the success model
+and you can click down.
+It basically goes through a review process.
+Once it's done,
+you can start putting this app on the app store.
+Now, there are a few other things that I found
+is really, really interesting cursor use case.
+So I can actually get cursor to build up a landing page.
+So what I would do is that I would do add instruction,
+I'm building an AI tutoring app,
+let's say target at Australian K-12 students.
+Help me build the content structure
+that can be used for a landing page.
+Just create a simple HTML file as a root folder.
+Okay, so it created HTML file.
+And if I go to this file,
+obviously the structure is not great,
+but what's really interesting,
+think about all the tagline for me,
+what kind of key content I need to put here.
+And then you can imagine we can take this content
+as a content structure and create a new kind of react,
+project with cursor to set up a beautiful landing page
+very easily.
+I'm going to quickly show you how to do that as well.

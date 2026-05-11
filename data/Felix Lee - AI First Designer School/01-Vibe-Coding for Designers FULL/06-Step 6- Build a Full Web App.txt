@@ -1,0 +1,89 @@
+# language=en
+# probability=0.9971
+
+Hey everyone, welcome back.
+So you might be wondering, why is there a step six, step seven?
+So I am super excited to introduce that we are going into the advanced segment of VAT
+coding for designers, and it's a really short, simple, you know, I try to compress everything
+that is advanced that allows you to build your first ever web app.
+Now first question is, how do you build a web app and what is even a web app?
+So web app is anything that is a little bit more sophisticated, complicated with things
+like login, sign up, database, et cetera, right?
+So these are basically what you call web app, and you can do this on CloudCode Cursor as
+well.
+So I'm going to use the same example, the Felix Wiki landing page.
+As always, the first thing you want to do is research and plan, right?
+So let's get back to Cursor CloudCode and let's research on this.
+So I'm going to use research code base.
+Now, don't worry about this command because I will be sharing this command in a totally
+separate module.
+This is called context engineering, but you can say something like, hey, research this
+plan for me, and I'm going to put in my prompt, right?
+So I actually pre-type a prompt that says I want to build an AI agent, AI chat with
+Felix Lee, put his info in a system prompt for the AI chat.
+Next, users should be able to sign up and at the bottom of the homepage, users should
+be able to add a command.
+And like each other's comments and stuff upon signing in, please do only Google sign
+in.
+This will be using Supabase and OpenAI API for the AI chat.
+I want to create a .gitignore folder with a .environment for my API keys.
+Now, you would understand the whole flow of things.
+Basically, I want to create an AI chat for myself and people are able to log in, right?
+The question here is, what is .ignore folder and what is .environment folder, right?
+.env.
+Basically, the .env folder is a secret note on your computer.
+It's usually in text file that you can put on your cursor or the directory that stores
+important passwords and API keys that you do not want anyone to see.
+Now, the consequence of people seeing it is obviously they are going to steal it and you
+might end up paying for what they're using, right?
+So API key is super, super important.
+Next is .gitignore, right?
+So .gitignore is basically a file and a folder.
+It's a folder that you put your .environment in and it tells GitHub to please ignore this
+secret note while you can use it.
+Please do not upload it publicly into GitHub or privately anywhere, right?
+So it stays on your local folder.
+So this is what we call the .env and .gitignore.
+So this is a really important concept to know.
+So back to cursor thought code.
+Once you do that, I'm going to hit enter and it's now going to run the command, right?
+And we're going to see.
+You know, a, a research and a play, okay, so now the research is done, it says I've
+documented the code base into this thoughts.md and everything else.
+So it basically researched my entire code base before thinking, how do they implement
+this entire thing?
+So let me see.
+All right.
+Everything is here.
+I'm going to take a quick look.
+Now the next step that we're going for, it's actually plan.
+So now once you research and you plan, so what I usually do is that I would basically clear context.
+So now I have to research.
+I'll clear context.
+And I S I would give it a new common light plan, right?
+So create plan based on this, right?
+So I'm going to copy the path.
+And now what it's doing is they say, taking the research, right?
+First step research.
+So I guess that plan research and plan.
+So it's taking the research and now it's going to make a plan in terms of how it's going to be.
+How it will implement it.
+Okay.
+So now what we're seeing is that as it goes through the research plan and it's planning how to implement
+it, it's going to ask me a few questions, like where would the AI chat interface appear?
+So we could say, Hey, I want a, you know, dedicated section, right?
+Um, so I'm going to say that he's a section and then where should I sign up?
+Uh, be a peer.
+So recommended and then GP T four mini recommended.
+So I'm going to submit my answers and now it's going to continue to draft out the final plan for implementation.
+So it's further asking me a few questions, like, you know, does this phases make sense?
+So it looks good.
+I'm going to proceed.
+Um, perhaps I could even combine phase one and phase two, right?
+So I'm going to say that.
+Yes.
+And then, okay, super base summit answers.
+Have seen.
+That they just presented a plan under thoughts, and then we do see plan.
+And in the next chapter, we will be going through the implementation of this entire plan.
+See you.

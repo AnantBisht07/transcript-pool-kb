@@ -1,0 +1,169 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I want to show you how to set up this Instagram Reels AI system inside of your
+own N8N account and inside of your own Airtable account. So right now I am in the walkthrough
+video part of this system. And just to call out right here, the accounts that you're going to
+need to set this up, obviously N8N, you're going to need Appify, you're going to need your Airtable,
+and you're going to need Gemini. Now, if you have not set those up yet, pause here. And then in the
+classroom, the very first module, I have these setup guides. So you can see I have videos on
+Gemini, Airtable, Appify right here. So go through those videos first, if you have not set up those
+accounts, but you do need these accounts to get started with this. Second thing that I want to
+call out are the resources. So
+first, the N8N template is going to be at the very bottom here under resources. This link right here,
+we'll do N8N in just a second, but I actually want to start with Airtable. Okay. So let's get
+your Airtable account set up. Let's get my Airtable template in your Airtable account.
+So under resources, you'll see Airtable base, and it says copy base to your Airtable account.
+So I want you to click on that link first. It's going to open up a
+resource.
+Let's go ahead and click on this and click on the copy and now you're going to see behind me.
+Right now.
+This is the feed only version of my copy. So let's wait for that to load. And then the first thing
+that you want to do in the top left corner here, right under this dropdown, Now you'll see these
+three dots. Click on those three dots.
+And now what you want to do is duplicate the base. So click on that and you're going to be prompted
+first to rename this.
+on because we want the automations to come over you can turn off duplicate comments there's no
+comments in here anyway and then the last thing to be aware of is which air table workspace do
+you want this to be in if you have multiple i want mine to go in the one named mike so i'm
+going to leave that as is but if you want to change the workspace you can do it right here
+once you're satisfied with that click on duplicate base and what this is going to do
+is create a version of this air table base inside of your account that you can then edit so what you
+want to do next is click on open base and now you'll see my url change in the top and now i've
+got that scale copy in my account and now you should have your version inside your account
+all right so we'll come back to air table but what i want to do next is an edit so if you go back
+to
+this page again you'll find the n8n template on the very bottom so what you want to do is click
+this link and then it's going to prompt you to download the json file so click on download and
+then it's going to download a copy of that file to your computer which we're then going to upload
+into n8n all right so now inside of your n8n account you can go to create a new workflow
+then you can click on these three dots and what you want to do here is import from file and when
+you click on that it's going to map it to
+your desktop or to your computer where you can then select the json file that you just downloaded
+now you can see when i upload that json file to my n8n you will get the full n8n workflow in your
+account now yours is going to look slightly different specifically the air table nodes are
+going to have some kind of red x over it because it's not tied to your air table account but that's
+what we're going to do next right we need to update certain of these nodes to some kind of
+sync up to your credentials in your accounts all right so in n8n we need to swap out three of
+your accounts right your appify account your air table account and your gemini so let's start with
+the easiest one which is gemini so looking at the workflow here we can see there are only two nodes
+that require your gemini account so the first one is on this second branch the one in the middle
+right here you can see this says analyze ig so we're using gemini to watch the instagram video
+so what you want to do is double click into this and then where it says credential to connect with
+you want to select your gemini account now again if you have not done that yet make sure to go
+into the setup guides and do that but that's where you need to connect gemini for the first one
+and then the second one that you need to do is on this bottom row towards the end this
+basic llm chain you can see we're using this google gemini chat mode here so if you double
+click into that it's the same idea for the credential to connect with in the drop down
+you need to select your gemini account all right the next thing that you need to update are the
+nodes that we're using appify for so you're going to need your appify api key again in the setup
+guides we have a video on this so make sure you have this set up but going back into the
+n8n there are i believe four yeah four nodes that require appify and it's four of these globes
+there's one globe that is not appify but the way that you can tell is underneath the globe you can
+see appify.com appify.com okay so there's four of these there's two in the top workflow there's
+one in the middle and then there's one at the bottom so i'll update one of them to show you
+how to do it but what you're going to need to do
+is have your appify api key handy right so in your appify account i am in settings and then
+api integrations this is where you grab your appify api if you haven't again set that up
+already you need to do that but going back to n8n let me show you how to update this so if i
+open up this first one where we're actually going to update the api key is in the url okay it's in
+the url for all of these so in this url field if i hover over here and i can click this little
+arrow which is going to pop this out so this is the full url but you can see what i've done here
+is after the equal signs i've written this in here for you right your api key so what you need
+to do is delete that and then paste in your appify api key from your appify account right
+so keep the equal signs and after that goes your api key right so once you've pasted that in let's
+pretend that's my key okay once you've pasted your key in you just kind of zoom out of here
+and then you can save the workflow it's always a good idea to save as you work but now you've
+updated that appify one and again you need to do that with all four so let me just do the second
+one as well same idea i open up the appify node and again we can see that little url
+over here and when i click this icon it's going to open it up same idea right after that equal
+signs you need to paste in your api key and then save and you want to do that again for the third
+one which is in this middle row and then the fourth one is this get ig comments so make sure
+you update all four of those nodes update the url right the end of the url with your appify api
+key right
+you're going to delete that and then paste in your key after the equal sign all right the last
+nodes or account that you need to update are all the air table nodes i just counted i believe there
+are seven of them i think but every single air table node in this workflow you need to map to
+your air table account and your air table base right so when you click into air table here
+you'll see this is connected to my credential right so you need in the drop
+table
+down here to select your credential and then after you've done that what you need to do then
+is also change the base right because right now it's pointing to my base which you don't have
+access to and so remember at the very beginning we we made a copy of the air table base and you
+gave it a name right you renamed it and so what you need to do in the base section over here
+this is a drop down so what you can do is click this drop down and then search for the air table
+base that you just created right so the one that i created was scale copy all right so now i've
+selected the correct base okay so again you need to select your credential and then once your
+credential is hooked up you need to from the base drop down you need to search for the name that you
+gave it right so you want to map your specific air table base to the base now everything else
+should stay the same and again you need to do that
+for every single air table node in here all right the next thing that we need to do
+is we need to change the webhook urls inside of air table okay this will make sense in a second
+but right now in air table i'm in the data view right here but when i go into automations or when
+you go into automations you should see three automations right in the left hand column now
+number one all of these are going to be turned off by default
+so you'll need to remember to actually turn these on but what you want to do is update these scripts
+with your webhook urls so to be clear you'll see in air table there are three automations right one
+for a new request one to analyze the videos one to analyze the comments so these match up with
+these three workflows right so this first one is the new request right this matches up with the
+apps to this workflow in this webhook the second one is to analyze the videos and the third one is
+to analyze the comments right so those match up with these three automations so let me show you
+how to update these in air table right so you're in your air table you're in automations let's do
+the first one which is new requests so what you need to do is click on this run a script and then
+click on this edit code and in this code in this script i know it looks somewhat
+intimidating but all we need to do is change one thing which is this url right here on line 30. so
+if i try to zoom in a little bit you'll see this url which is my webhook url you don't want that
+right you want your webhook url so highlight that url and it's between those single quotation
+marks let me try to zoom in again so it's this n8n url it's between those two single quotes
+what i'm going to do is just delete this url and then i'm going to click on this url and then i'm
+going to delete that so you can see the quotes are there now leave your mouse there now go back
+to your n8n and what you want to do is grab your very first webhook right so it's the webhook on
+the top line double click on it click on production url okay then click into this url it's going to
+copy it to your clipboard now go back into air table right so my cursor is still between those
+two single quotes i'm going to paste in the webhook url from n8n and then i'm going to
+n8n okay so now that is in there what you want to do is click on finish editing and now you've
+successfully updated the first webhook for that first automation and so what we can do now is
+turn this on right so again you can see this is off what you want to go is up here to the top
+left just click that toggle and now you'll see this turn on okay so the first air table automation
+we've updated it and we've turned it on we need to do it with the next two as well so let me click
+on one right so this is the automation that actually analyzes the videos when you click on
+that button so same thing click on run a script and i want you to click on edit code now we're
+going to update the webhook here as well we're just going to update it in a separate spot or in
+a different spot right so not in the code itself but actually in this area on the left you can see
+the name is webhook and you see this value right so this is the value we're going to replace
+with your webhook url so i can actually delete the one that's in there and what you want to do is
+go back to n8n click out of here and again this is the second webhook it's the one that analyzes
+the video so this one is actually named properly right so the second webhook node double click
+and do it click on production url make sure you're in production and then you can just click
+once on the url it's going to copy it to the clipboard go back to air table again in the value
+under webhook just paste yours in and then click finish editing right so now you've made those
+changes and if air table prompts you to update it separately just accept the update but we need to
+now turn this second one on so same idea i'm clicked into the second automation top left here
+let's flick that on that one's going to turn green and now that one is ready to go now we have
+to do it the third time as well if you want to follow along click into analyze
+comments same idea make sure you're clicked into run a script then in the right hand side click on
+edit code and now this is the same as the last one we need to update it not in the code itself but
+in the variables on the left side so under the webhook name we see the value which is going to
+be my webhook you want to delete that okay go back to n8n click out of here let me just zoom
+out a little bit and now i want the webhook to be the same as the previous one so i'm going to
+click on the last webhook right which is the comments right to analyze the comments so click
+into that third webhook again double click click on production url click the url to copy it to
+your clipboard come back to air table and then click and paste it into the value field under
+the webhook name and then click in the top right on finish editing and now we just need to turn
+this one on again so again i'm on the webhook and i'm going to click on edit and now we just need to
+click on the comments one top left let's flick that on all right so now all three of the
+automations in air table are mapped to your webhook urls the production urls and they're all turned
+on now last thing in n8n is you want to come up obviously save it but you want to turn this
+on right because it's currently set to inactive so you want to make sure it's flicked on now it's
+going to throw me a conflicting error because i duplicated mine with the thing that i was going to
+name webhook it's it's not going to be an issue for you you're not going to get that error just
+make sure that you click this on and then it's it's green for active now once yours is active
+and your air table automations are turned on you should be able to test this out right and the way
+that you do this again we can always go in the data view which is just the raw data but if you
+want to use that interface that i demoed all you do is click on launch okay and now this is where
+you can test it like i showed in the demo video from this form right here so it's ready to test
+out ready to go and again if you ever want to go back to that data you just click the arrow in the
+top left and where it says view data you can open this in a new tab if you want so now you're able
+to view the raw data up here and then you also have the form view over here but at this point
+it should be ready to test out if you're running into any issues
+just tag me inside the community

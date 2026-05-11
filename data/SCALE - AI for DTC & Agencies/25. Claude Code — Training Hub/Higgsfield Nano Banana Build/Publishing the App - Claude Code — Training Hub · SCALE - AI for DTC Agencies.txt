@@ -1,0 +1,51 @@
+# language=en
+# probability=1.0000
+
+All right. In this video, we're going to talk about hosting your app, right? So at this point,
+we've built like a Higgs field and nano banana clone, but it's sitting in cloud code. It's on
+our desktop. Uh, we can't really use it or we can't share it with our team members. So there
+are many different options for hosting an app and we can potentially go into different options
+throughout this course as we keep going, but I'm going to start off with replet. I have zero
+affiliation with replet to be clear. Now, the reason that I prefer it for our specific community
+are a couple of reasons. Number one, it allows you to upload a zip file, which is effectively
+what we're creating on our computer in cloud code, which I'll show you, right? So this is a
+folder with files. And so we're going to zip this file and replet allows you to import that
+project as a zip file. And so we're going to import that project as a zip file. And so we're
+going to import that project as a zip file. And so we're going to import that project as a zip file. I do not believe that lovable or Google AI studio at the time of this recording allow you to do that. Number two is that we need somewhere to host it, right? We need to put this app online, especially if we want to use it with our team. And then number three is that if you want to make changes to the app, it's really easy to just do it in replet, right? They have a coding agent.
+If you, for whatever reason, want to add a new feature or maybe change something, instead of
+going back to cloud code, doing it there, re-uploading your zip file, losing all of the
+work that you've done, you can have replet make those changes. Now, replet does come at a cost.
+It's not free. So there's pros and minuses, but for the current situation that we're in,
+I do think replet is the best option for most of us. All right. So before we zip our
+project folder and files, what we want to do is have cloud code, prepare our project as much
+as possible for replet, right? To make it replet ready because replet has, you know, some specific
+configurations that they require. And so what we're going to do, and this is going to be below
+the video is I'm going to just take this full prompt here, copy it to my clipboard. Let's go
+back over to cloud code. Again, this is connected to our project here.
+I'm going to turn off as permissions to auto accept edits. Let's send this prompt off. Again,
+we're asking cloud to take everything that's in our project right now and make it ready to upload
+into replet. So let's just give cloud a few minutes to work through this. All right. That
+took three or four minutes, but you can see cloud came back. All changes are complete. Here's a
+summary of everything was done. It looks like it's actually still making one more change,
+so let's finish up that last change. And then we will zip the project and upload it to replet.
+All right. So cloud has finished up here. So, so let's go grab the folder. All right. So I'm on
+my desktop here. This is the project we've been working in this whole time. So I'm just going to
+right click here, click on compress. All right. Now you can see we have our zip file. Okay. So
+now we can bring this into replet. So I'm inside my replet account right now, and I am going to go
+to.
+Import code or design. I'm going to click on zip file. I'm going to choose zip file by clicking
+this button and I'm going to grab this Higgs field clone zip right here. You should see that green
+check mark. We can give this a name. We can keep this on private, and then I'm going to click on
+import from zip. So that should only take a second. All right. Now I'm going to click on
+view app, and now this should be mostly configured for replet, but we should give it a prompt along
+the lines of.
+Can you please initialize this app? It should be mostly replet ready, but please start this project. So there are zero errors and it is completely ready to use. So something like that. Again, since we asked Claude code to make it replet ready, it should mostly be there. But now replets going to kind of take over. It's going to analyze the code base, and it's going to identify if there is anything that needs to be added or.
+Anything that needs to be changed. So let's allow it to finish up here. All right. So replet is prompting us for our, for our Gemini API key. So we can use nano banana. So you'll need to paste in your key here. Mine is already saved. So I'm just going to click on continue. All right. Replet made a couple of fixes here. You can see it is saying that it's running clean with no errors or warning. So what we can do is test it. A UGC style fitness influencer.
+All right. Let's click on generate. All right. No immediate error, which means we should be in good shape here. All right. So there we go. Our model is working. Our key is working. Our app is working. These images are a little wonky because it's got all of these text overlays, but that's okay. The model is working. That's what's important. We can click into these. You can see we have the sidebar just like we drew it up when we were building it to begin with. All right. Very cool. I mean, you can continue to test this if you want.
+But the main feature is working, which is the image generation. Now with replet, this is kind of how it works. You can keep this unpublished. You can see right now it's not published, especially if you're on a free plan and you can just use this in preview mode. Right? So right now we were just in the preview mode, right? If I go to my home. So let's pretend I'm just going back to my replet account for the first time. I can come in here and
+still use this app, right? I can use it in this preview mode. But if you want to actually publish the app, maybe you want to save it, or maybe you want to share it internally with your team, then that's where it makes sense to publish, right? So if I publish this app, you have to give it a domain and it will use a replet domain name like this. Now, depending on what plan you're on, this domain is going to be either public. So in that case,
+you probably want to give this some kind of like crazy domain name that only you and your team members will have access to. On the other hand, if you want to go pro and have these URLs be private, you do have to upgrade to their more expensive plan, which is not exactly cheap at $100 per month. They just increase the price of this. But if you're running a bigger team and you have a bigger budget and you want all of these internal tools to be published and truly internal
+to your team, then you can go with the private option. Again, if you want to have it published on a public URL that you just have with you and a few team members, and you're not going to share the URL again, just make a very unique domain URL and you can just share it amongst each other publicly. So when you go to publish, you may just as a heads up, run into a couple of errors I have before. It's not necessarily the smoothest process because you can see there's kind of like six different steps that
+it has to pass. Sometimes it goes with one shot, which is great. Other times a replet will have to kind of fix itself. So I just kind of want to walk you through this process and how replet actually publishes an app. All right, you can see now we're at the bundle step. So I think we're getting there. A few times I've had some issues where you get an error and then you have to chat with replet and then replet will make the fixes, but it seems to be going well so far. All right, this bundle step is taken.
+It's taking a little while. I'm not going to make you wait kind of through this, but what will happen is it will finish these last two steps and then your app will be available to use at this link right here, this domain right here. Oh, here we go. We just finished that bundle step actually. So let's wait for the last step here. It was hung up on that bundle step. I canceled it and then I republished and it was just kind of hanging. Let's try to wait one more minute. All right, so
+it did finish up there again. There's usually some issues, but it finished. So let's see. I'm going to copy that link, paste it in, and there is our published replet app. All right, you just created your own app from scratch. You hosted it. You've got your own URL and you can share it.

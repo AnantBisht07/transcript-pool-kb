@@ -1,0 +1,16 @@
+# language=en
+# probability=0.9995
+
+syntax with this we can build interesting automation for example i can create a web
+automation that check all sorts different e-commerce website and compare the price of
+nintendo switch to find the cheapest one so i can define a list of different e-commerce website
+and different query which is product info query for nintendo switch price and i can add some
+description as well the lowest price available just in case if they have multiple different
+price on the same page and then i will start a playwright session go to the first url which
+jb hi-fi get the product info query and display it and repeat it for every other url what we can
+do is open the terminal and do python compare price you can see that it found the price on
+is 469 and then go to big w and found the price here is 29 and then go to target found new price
+as well as office work we can use this to monitor all different type of e-commerce website get the
+latest pricing data and you can probably add in more details to define a specific model of
+switch
+as well to making sure the price you return is the correct one on the other hand you can also

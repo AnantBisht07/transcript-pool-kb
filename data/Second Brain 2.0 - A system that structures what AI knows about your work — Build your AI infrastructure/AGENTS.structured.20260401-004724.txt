@@ -1,0 +1,157 @@
+# processor=native_text
+# source_kind=document
+# content_mode=structured
+
+line 001: # AI Second Brain
+line 003: > Your intelligent business companion that compounds knowledge with every project.
+line 005: ---
+line 007: ## Quick Start
+line 011: (5 Minutes to First Value)
+line 013: ### Step 1: Fill "About Me" below (2 min)
+line 014: Scroll down and fill in your name, role, and what you do.
+line 016: ### Step 2: Run `/ask` (3 min)
+line 017: ```
+line 018: /ask "Help me write a follow-up email to a prospect"
+line 019: ```
+line 021: That's it. Your brain is working. Everything else builds on this.
+line 023: ---
+line 025: ## Ready for More?
+line 027: | What You Want | Command | Time |
+line 028: |--------------|---------|------|
+line 029: | Quick help with any task | `/ask [question]` | 30 sec |
+line 030: | Systematic project execution | `/plan [task]` | 3 min |
+line 031: | Check your brain's growth | `/grow` | 5 sec |
+line 032: | Search past work & patterns | `/recall [topic]` | 10 sec |
+line 034: ---
+line 036: ## About Me
+line 038: <!-- PERSONALIZE THIS SECTION -->
+line 040: ### Who I Am
+line 041: - **Name**: Your Name
+line 042: - **Role**: Professional
+line 043: - **Company**:
+line 045: ### What I Do
+line 046: <!-- Describe your work in 2-3 sentences -->
+line 047: - your work
+line 049: ### My Expertise
+line 050: <!-- List 3-5 areas where you have deep knowledge -->
+line 051: - your domain
+line 053: ### My Goals with This Brain
+line 054: <!-- What do you want to accomplish? -->
+line 055: - your goals
+line 056: ---
+line 058: ## My Business Context
+line 060: ### Products/Services
+line 061: See: `memory/company/products.md`
+line 063: ### Ideal Customer
+line 064: See: `memory/customers/ideal-customer-profile.md`
+line 066: ### Key Differentiators
+line 067: See: `memory/company/differentiators.md`
+line 069: ---
+line 071: ## The 4-Command Workflow
+line 073: This brain uses a systematic approach to every task:
+line 075: ```
+line 076: /plan [task]  →  /work [plan]  →  /review [output]  →  /learn
+line 077: ↓               ↓                  ↓                 ↓
+line 078: Research       Execute with       6-agent           Extract
+line 079: + Plan         todo tracking      quality check     patterns
+line 080: ```
+line 082: ### Command Reference
+line 084: | Command | Purpose | Time |
+line 085: |---------|---------|------|
+line 086: | `/start` | First win in 30 seconds | 30 sec |
+line 087: | `/setup` | Guided brain configuration | 10 min |
+line 088: | `/plan [task]` | Create systematic execution plan | 2-3 min |
+line 089: | `/work [plan.md]` | Execute with todo tracking | Varies |
+line 090: | `/review [output.md]` | 6-agent parallel quality review | 30 sec |
+line 091: | `/learn` | Extract patterns to memory | 3 min |
+line 092: | `/recall [topic]` | Search memory for relevant context | 10 sec |
+line 093: | `/grow` | View brain health metrics | 5 sec |
+line 095: ---
+line 097: ## Your Second Brain Skill Level
+line 099: **Current Level:** 🌱 Beginner (Week 1-2)
+line 101: **Skill Progression Path:**
+line 103: ### 1. 🌱 Beginner (Weeks 1-2)
+line 104: - [ ] Complete 5 workflow cycles
+line 105: - [ ] Extract 5 patterns with /learn
+line 106: - [ ] Setup 1 MCP integration
+line 107: - **Focus:** Learn the core cycle (/plan → /work → /review → /learn)
+line 109: ### 2. 💪 Proficient (Weeks 3-4)
+line 110: - [ ] Complete 20 workflow cycles
+line 111: - [ ] Extract 20 patterns
+line 112: - [ ] Setup 3 MCP integrations
+line 113: - [ ] Customize 2 slash skills
+line 114: - **Focus:** Build pattern library and automation
+line 116: ### 3. 🔥 Advanced (Month 2+)
+line 117: - [ ] Complete 50+ workflow cycles
+line 118: - [ ] Extract 50+ patterns
+line 119: - [ ] Create custom agents for recurring workflows
+line 120: - [ ] Optimize memory structure based on usage
+line 121: - **Focus:** Compound returns and system optimization
+line 123: ### 4. 🚀 Expert (Month 3+)
+line 124: - [ ] 100+ workflow cycles
+line 125: - [ ] 100+ patterns extracted
+line 126: - [ ] Custom skills created
+line 127: - [ ] Teaching others your patterns
+line 128: - **Focus:** Building your Iron Man suit
+line 130: **Check your progress:** Run `/grow` anytime to see detailed metrics
+line 132: **Next Milestone:** Complete 2 more workflow cycles to unlock Proficient level
+line 134: ---
+line 136: ## Repository Navigation
+line 138: ### Memory (Semantic Knowledge)
+line 139: - `memory/company/` - Products, positioning, differentiators
+line 140: - `memory/customers/` - ICP, pain points, objections
+line 141: - `memory/patterns/` - Extracted wisdom (grows with each /learn)
+line 142: - `memory/examples/` - Winning artifacts to reference
+line 144: ### Brain Health
+line 145: - `brain-health/growth-log.md` - Timeline of brain updates
+line 146: - `brain-health/pattern-confidence.md` - Pattern strength tracking
+line 147: - `brain-health/quality-metrics.md` - Review score trends
+line 149: ---
+line 151: ## Skill Unlock Progress
+line 153: Track your mastery level:
+line 155: ### Level 1: Foundation
+line 156: - [ ] Run `/start` for first win
+line 157: - [ ] Complete `/setup` configuration
+line 158: - [ ] Fill `memory/company/` basics
+line 160: ### Level 2: Core Workflow
+line 161: - [ ] Complete first `/plan → /work → /review → /learn` cycle
+line 162: - [ ] See first pattern extracted to memory
+line 163: - [ ] Achieve 8+ quality score on /review
+line 165: ### Level 3: Pattern Power
+line 166: - [ ] Have 5+ patterns in memory
+line 167: - [ ] See time savings on repeated task types
+line 168: - [ ] Have at least one HIGH confidence pattern
+line 170: ### Level 4: Expert Mode
+line 171: - [ ] 20+ patterns logged
+line 172: - [ ] Consistent 9+ quality scores
+line 173: - [ ] Compound time savings visible in /grow
+line 175: ---
+line 177: ## MCP Integrations (Optional)
+line 179: Enhance your brain with external tools:
+line 181: - **anysite-mcp**: Web research and monitoring
+line 182: - **memory-mcp**: Knowledge persistence
+line 184: Configure in Claude Code: `claude mcp add [server-name]`
+line 186: ---
+line 188: ## Best Practices
+line 190: 1. **Always /plan first** - Never jump straight into work
+line 191: 2. **Complete the cycle** - /plan → /work → /review → /learn
+line 192: 3. **Trust the /review** - 6 agents catch what you miss
+line 193: 4. **Feed the brain** - Run /learn after every project
+line 194: 5. **Check /grow weekly** - See your compound returns
+line 196: ---
+line 198: ## Troubleshooting
+line 200: ### Brain feels empty?
+line 201: - Run `/setup` to configure your context
+line 202: - Fill `memory/company/` with your business basics
+line 203: - Complete one full cycle to seed patterns
+line 205: ### /review too harsh?
+line 206: - Review agents calibrate over time
+line 207: - Feed them examples in `memory/examples/`
+line 208: - They learn your brand voice through patterns
+line 210: ### Not seeing improvements?
+line 211: - Run `/grow` to check metrics
+line 212: - Ensure you're running `/learn` after each project
+line 213: - Check `brain-health/pattern-confidence.md`
+line 215: ---
+line 217: **Version**: 1.0.0
+line 218: **Template**: AI Second Brain by [Iwo Szapar](https://iwoszapar.com/second-brain-ai)

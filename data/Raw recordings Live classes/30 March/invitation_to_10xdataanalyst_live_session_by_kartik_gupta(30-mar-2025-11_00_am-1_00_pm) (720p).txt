@@ -1,0 +1,1714 @@
+# language=en
+# probability=0.3623
+
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+a very warm welcome to everyone present in today's session so i see a lot of you from
+our yesterday's class right jolly josh anasuya aprachi right hi everyone shailja also swatiya
+simon yeah hi everyone how is everyone doing today right okay so first of all tell me
+how is everyone feeling today and whenever i ask how is everyone feeling today by that
+i mean how confident is everyone feeling in the concepts of machine learning in whatever
+concepts of mathematics we are you know studying right so you can tell me how confident are
+you feeling in those concepts right do type your responses in the chat okay so i see shailja
+remembers our convention from yesterday of typing one
+right seven is feeling excited josh is feeling confused okay josh so maybe you know you need to
+get a little bit of more practice so that is what you need to do so bro can i just have a quick word
+it's not can you hear me is this okay yeah yeah i can hear you yeah i'm confused because of the
+timing we're supposed to start an hour ago and last week we started an hour before we started
+three now we're starting out four it's confusion okay
+and i've left messages now i'm being told to start at four o'clock it's really confusing
+yeah no worries josh so after the session you can take it take this up or i will you know
+communicate it to the team yeah please communicate it because i sent a message it's
+really confusing yeah if i started up at four o'clock again next week and then what happens
+didn't it started at three it's not consistent you know it's really confusing uh am i audible
+to you josh i'm rohan
+your batch manager sorry for the inconvenient i already escalated your issue to the higher
+higher authority and please contact us with the class okay
+this would be if this flips over next week it would be the wrong thing this has happened before
+and i lost out on an hour you know now this time i was here i've been sitting here for at least an
+hour and we haven't started and if i decide okay it's going to start at four next week because i've
+ordered up the things planned start is i believe it's going to start four o'clock
+next week and if that's at three it's frustrating if i miss out we miss out again okay okay just
+give me a minute after the class i will arrange your meeting with the team okay
+hello yeah so i've heard you i've heard you okay okay thank you thank you
+oh oh so you know okay no worries some amount of uh you know speed breakers keep happening
+no worries so let us you know now continue now let's you know go towards our class for the
+topic that we are going to cover okay so no worries no worries let us focus on the topic
+that we are going to cover today right so now everyone do tell me what did we cover yesterday
+okay guys you know bring your focus away from timing things will be adjusted no worries batch
+manager will take care of it don't worry about it do tell me what did we cover yesterday
+do you have any questions right what all did we
+study what did we perform in the coding part actually i had a busy day today so i forgot
+what we studied yesterday right so all of you need to help me you know remind what did we
+complete yesterday so that you know we can move forward right so we covered
+mean median mode statistics percentile
+uh give me one second guys
+okay so now let's proceed
+okay so surendran you are having difficulty uploading the csv file it doesn't show up in
+collab after uploading sometimes it takes a refresh to render so that is what you need to do
+right so before we move on can you tell me if you are having any doubts from yesterday right
+so we will utilize the first 5-10 minutes for for the doubts so if you have any doubts from
+yesterday you can tell me
+okay so if you have any questions or if you have anything that you want to add i will
+be happy to help and we will be happy to help and then i will get back to you if you have
+any questions or concerns and i will be happy to give you a little bit of a pass on that
+okay thank you very much
+thank you
+see you in next video
+right right right yeah yeah no worries no worries i didn't say anything you know of importance
+right okay okay okay let's continue let's continue yeah okay so i don't think there are you know much
+doubts about anything serious from yesterday right no technical doubts some things are going here and
+there about file upload and everything else so yeah a little bit of system you know errors creep
+in as well so you don't have to worry about them okay actually i answered the same question
+yesterday so i think maybe you missed the answer no worries
+i'll tell you quickly once again so prachi is asking why do we write df df monthly income
+percentile 99 why we write tm uh why we write two times df right everybody i think can see
+prachi's question in the chat so the answer is that the first df the inside df is for the condition
+it's for the condition and the second df is to get our data so the outside df tells you okay
+from this old data i want the data only for this particular condition
+where the monthly income is greater than percentile 99 right so the outside df represents
+the whole data set the inside df represents the condition i want to apply on that data set
+right that's why it's two time deals okay okay so let's continue now so let us do
+an interesting topic for today something we are going to do about standard deviation normal
+distribution obviously these are once again you know quite fancy terms but that is what we are
+going to cover today right
+jolly the inside df is for the condition and the outside df right the leftmost df is our data set
+the right the inside df right which is enclosed inside is for the condition once again don't
+worry too much you know i always suggest to the students don't focus too much on the syntax
+why because the coding can now be done utilizing chat gpt utilizing you know other gemini other
+large language model even the top you know development uh
+people the coding officers at even the large companies are not writing the code by hand now
+nobody is wasting time writing the code by hand just a simple prompt can generate the code for you
+right so that is what is needed to be done you just need a simple prompt to generate the code
+right and you can generate the code what is more important is to see the result and make inferences
+that is you know where the real power of data analysis and data scientist nowadays lands okay
+okay so let's move on
+let's move on so also guys there is some notice about the timings in the chat itself
+so you can read that notice i think everything has been communicated accordingly so do follow
+that timing itself right okay so let's move on i will share my screen okay my screen is
+already shared so i hope my screen is visible to everybody right is it visible guys
+right right right cool okay so we forgot one topic to cover yesterday
+the topic is called mode we covered mean we covered median there was one thing
+left which is called mode now what is the meaning of mode what is the meaning of mode
+the meaning of mode is the thing which appears most frequently most frequently
+which thing appears maximum number of times right
+so whenever you are doing some collecting some data something that appears the most number of
+times now after hearing this
+hearing this definition of mode can you give me a very real life example of mode
+where mode is utilized to make a decision obviously statistics is utilized to make
+decisions right whether you should open a luxury car forum or not what should be the salary of a
+missing person how you should decide various things so can you give me a real life scenario
+where mode is utilized can you give me a real life scenario for that think about it think about it
+where mode is utilized where the most frequent thing or person is utilized is given as the final
+decision okay sales how sales about it guys think about it travel time for going to office
+no no mood mood swati's saying travel time for going to office i am asking where the
+most frequent person is you know utilized so just a simple voting system what happens in voting or
+election the person with the most votes the person who has appeared the most number of times in the
+votes is made the president or whatever the election is going on for very real world example
+where mode is utilized voting right elections data of patients okay surveys yeah so this is also
+these are also good examples the example that i you know think that is a very real application
+a very powerful application of mode is when elections are conducted so whoever gets the
+most number of votes whichever candidates appears most number of times during that survey or election
+is elected right so a very real a very practical application of mode mode i think is quite clear
+right there is nothing no mathematics involved it's just simple counting the thing that appears
+maximum number of times is called the mode okay so let's proceed now
+now i am going to give you two distributions okay this is going to be interesting you will have to
+apply you know your brains your observation power today it is not going to be as simple as yesterday
+it is going to be much more interesting okay so i am going to give you few names and their scores
+right so maybe let me just write the first name of everybody or the first letter so there is a
+student m student a student s student j student v and student uh some elsewhere so let me take z
+right student z and now i am going to write their marks so student m score 75 student a scored 72
+68 65 67 and 73. quickly guys let me see who calculates the mean
+the average first of the marks who can give me the average marks quickly
+tell me guys let me see who can give me the average marks first
+you can utilize mention OMG
+calculator you can do mentally. You have to give me the average marks quickly. I hope
+everybody remembers our formula of average from yesterday. Good. Prasad has answered
+first. Can few more people confirm his answer? Because I am not calculating. You have to
+calculate and give me the answer. So either we can trust Prasad's answer or you can verify
+it quickly. Okay. Artej has confirmed the answer. Anusuya also. Okay. Good. Good. So
+70 is the average marks. Right. Everybody agrees? Let me write it in a different color
+to highlight it. 70 is the average marks. Right. Okay. Okay. Cool. Let me give you
+another scenario. The same people. The same people. So let me quickly copy these names.
+The same people. Right. But they are not the same people. They are not the same people.
+They are not the same people. They are not the same people. They are not the same people.
+Their score is now this time. The score is a little bit different. These were maybe
+the marks in the math. Right. These were the marks in math. Now I am going to give
+you their history marks. Now I am going to give you their history marks. Right. History
+score. And now the marks are 93, 96, 43, 47, 51 and 90. Right. So now once again.
+Tell me the average marks. Tell me the average marks once again. Quickly. Quickly. Let me see
+who gets it first this time. Let me see. Same. 70. Right. Cool. Cool. Once again
+the marks are 70. So from the mean perspective. From the average perspective. Let us say
+the median also mean also. I am just talking about the middle value.
+It is 70 for both of them. It is 70 for both of them. Do you think since the average marks
+for both of them is 70. These both test the student perform kind of the same. Do you think
+I can say that the math paper was exactly the same in difficulty as the history score.
+Or were there any other differences in these two paper in the performance of students.
+Right. Did the students perform equally well in both of these tests or are they equally
+good or are they just the same in both of these tests. Why everybody is saying no.
+Is there something else as a difference. Why. Why are you seeing no. Why everybody is saying
+no. The average marks are 70 in both of them. 17 M. 17 history. Then what is the problem.
+Kind of the test is same only. Why everybody is saying no. Can you give me the reason.
+Can you give me the reason. Few of you are writing different distribution and something.
+I need answer in simple word guys I do not know the word distribution. Right. We are
+building everything from the basic.
+Simon says discrepancy is bigger discrepancy between what the individual scores performance
+is different right right so maybe to get a visual picture to get a visual picture let
+me you know plot all of these marks on x-axis let me represent all of these marks here right
+so I have this maybe this was the 70 marks so let me make all of the students here right
+let me make all of the students so there is one student who scored 72 marks so he might
+be here 75 student might be here 68 here 65 here 67 here and 73 might be here right or
+somewhere in between right so these are the six students how these six students are you
+know have performed they are very close to 70 they are very close to 70 now let's talk
+about the other one once again the average marks is 70 but now the problem is one student
+has scored 93 other has scored 96 one has scored 90 others have scored 43 47 and 51
+which is quite far which is quite far quite spread out from the original distribution
+that means only mean only mean is not sufficient just mean is not sufficient to represent the
+data mean of both of these were same but still the data is quite different there is something
+else also we need
+to represent these and that is called deviation deviation mean and the deviation from them
+how the marks or anything that we are collecting is spread out away from the mean how far the
+data is from our mean mean can be same even if one person is earning 10 billion another
+is homeless mean can be same if everybody is a middle class person but both also situations
+have a lot of difference
+we don't want that the average income is 50 000 but few people are millennial few people
+are homeless we don't want this extreme scenario we want most of the people should be around
+50 000 right everybody agrees that mean is not sufficient and deviation how much is
+the distance of the individual points from mean is also required agreed or do you think
+mean is sufficient enough why are we being taught deviation tell me
+tell me do you think mean is sufficient or deviation should also be considered
+tell me in the chat guys right so they say mean is not sufficient betty says mean is
+not sufficient obviously deviation is also required so a very simple way to calculate
+deviation what can be a very simple way to calculate deviation that i simply take all
+of these marks so let me copy them
+let me bring them down and let me add another column here let me add another column here
+maybe the deviation right so i will simply add deviation where i will simply calculate
+deviation from the mean deviation from mean so the deviation of this first marks will
+be 75 minus 70 which was the average score which is 5 similarly the deviation for this
+will be 70 to minus 70 which will be 2 the deviation for this will also be 2 70 minus
+68 right 68 is 2 units away 65 is 5 units away 67 is 3 and 73 is also 3 now i can simply
+take the average of all of these deviations right so 5 i have 5 plus 2 7 7 plus 2 9 9
+plus 5 14 14 plus 3 17 17 plus 3 20 20 divided by 6 which is 3.3 that is how we plot this
+Right? Okay. So, now let me do a similar calculation here and let me see if the deviation is more.
+So, I am simply taking all of these poles,
+pasting it here, quickly calculating the deviation, quickly calculating the deviation.
+How much is the deviation here? So, 23, 26. How much is the deviation here, guys? Help me quickly.
+You are making me do all of the calculations. 70 minus 43 is how much? Tell me. Is it 17 or 27?
+I think it is 27, right? Yeah, it is 27. And then we have, I think, 23.
+Then we have 19 and then we have 20. Right? So, give me the average of all of these quickly.
+Give me the average of all of these numbers quickly. Anybody up with the calculator?
+Give me the average of all of these quickly.
+Average of all of these. Let me utilize my calculator.
+So, we have 23 plus 26 plus 27 plus 23 plus 19 plus 20. 138 divided by 6, which is 23.
+So, the average deviation is 23. Right?
+Obviously, 3.33 and 23.
+So, a large deviation is here, which was evident from our visual representation as well.
+Now, apart from mean, we can say that on average, the marks are 23 units apart, 23 units away from the mean.
+The mean is 70. On average, the marks are 23 units away from the mean.
+The average is 70 for our first case also, but on average, the marks are only 3.33 units away from the mean.
+Right?
+Clear, everybody?
+Okay.
+Now, Javed is asking a very important question.
+He is asking why 27 and 23 and why not negative 27 and negative 23?
+I hope many of you are also feeling the same.
+Why I am only taking everything to be positive?
+These two should be negative.
+Well, Javed, so maybe you have given two tests. Right?
+So, Javed gives two tests.
+He gives maths test and he gives history test. Right?
+So, on maths test, on maths test, I give him 15 marks less.
+So, I by chance miscalculated his marks.
+Whatever his score was, I gave him minus 15.
+Right?
+And he was only scoring 45.
+I gave him minus 15.
+So, he failed.
+He failed.
+He failed.
+So, to compensate for that, so to compensate for that, Javed was good in history.
+He was scoring 85.
+So, I said, no worry, Javed.
+I will give you 100 marks here.
+So, you can be the class topper.
+You can be the class topper in history.
+But you have failed in maths.
+So, I gave you 15 marks less in maths and 15 marks more in history.
+Will you be okay with this arrangement, Javed?
+Do you think if I commit a mistake somewhere and I fix it somewhere else, will that be okay?
+Tell me, Javed, since you asked the question.
+No. Right?
+You failed in maths because of my calculation.
+And I am saying, no worries, you can take the same marks in history.
+You will say, sir, what kind of arrangement is this?
+Nobody will agree to this.
+So, similar is the case here.
+Similar is the case here.
+If somebody is away from the mean on the left side, that doesn't mean, you know, that I can steal your marks and give it to some other student.
+Few people can be homeless.
+Other people can be billionaire.
+Why?
+Because I took the money from them.
+I will say the average income is 70.
+Right?
+So, I hope it is clear to you that all the errors should be positive.
+If we are behind, that is also a positive error.
+If we are ahead, that is also a positive error.
+That's why I take everything to be positive.
+Right?
+I think it should be clear to everybody.
+So, we understood about a new type of, you know, measurement in statistics.
+We have understood about mean, median, mode.
+Now, we studied about, just now we calculated mean absolute deviation.
+That is what is the name of this measure that we just calculated.
+Mean absolute deviation.
+And now you know how to calculate it.
+Right?
+You take the difference from the mean.
+Difference only means positive difference.
+And take the average of the deviations.
+Average of the means.
+Average of the means.
+This will give you a good measure.
+How much is everybody away from the mean.
+But another popular measure is very popular inside of statistics.
+Right?
+It is another popular measure called as standard deviation.
+Standard deviation.
+Now, many of you, you know, might have heard about standard deviation.
+Since all of you are in this field of statistics, data science and analysis.
+Standard deviation you would have already heard.
+But now we are going to understand what it actually means.
+Right?
+So, standard deviation is nothing.
+It is nothing of physical significance.
+It is a formula.
+It is a formula.
+You do not have to think behind the logic of it.
+It is a formula given by mathematicians.
+So, the formula goes something like this.
+X minus mu divided by number of numbers squared.
+Let me explain it to you.
+It might seem scary in the beginning.
+So, let me bring our, you know, those friends back.
+Our marks.
+Let me bring all of these back.
+And let us calculate the standard deviation now.
+By applying this particular formula.
+So, I am bringing the marks back.
+We are now calculating the standard deviation.
+Right?
+So, X is the actual marks.
+It is the actual marks.
+75, 72, 68.
+Mu is the average marks.
+Mu is the average marks.
+So, which is 70.
+So, for our case currently, mu is equal to 70.
+Mu is equal to 70.
+Mu is just a representation for showing the average.
+Right?
+And here is one summation also.
+Okay.
+So, what do we need to do?
+First of all, we need to calculate 75 minus 70.
+75 minus 70, which is 5.
+And we have to square it.
+Then we have 72 minus 70 squared.
+68 minus 70 squared.
+65 minus 70, which is 5 squared.
+67 minus 70.
+3 squared.
+73 minus 70.
+3 squared.
+Now, you add all of these.
+So, let me utilize the calculator.
+We have 25.
+Then we have 4.
+Then we again have 4.
+Then we have 25.
+Then we have 9.
+Then we have 9.
+Which comes out to be equal to 76.
+And then you divide it by the number of students, which was 6.
+So, 76 divided by 6 is 12.66.
+So, this is the standard deviation of our first case of our math course.
+Okay.
+No worries.
+You don't have to think about what is the logic behind this.
+No logic is behind this.
+I just applied this formula.
+If you learned how to apply this formula, how to calculate it, you also learned.
+Okay.
+So, yeah.
+So, again, it's a square root.
+So, yeah.
+I forgot about the square root.
+Right.
+Thanks again for pointing out.
+We did only this operation.
+We squared, added them up, divided by n.
+We forgot about the square root.
+So, let me take the square root as well.
+Thank you again for pointing that out.
+Let me quickly take the square root as well.
+So, the square root comes out to be 3.5.
+We have to calculate the square root of this, which is equal to 3.5.
+So, this is the standard deviation.
+Right.
+Clear to everybody?
+Is it clear to everybody how we calculated it?
+I don't want you to be clear about the logic behind this because there is no logic.
+Some mathematician thought this was good logic.
+Some mathematician thought this was good enough.
+It is good enough in practical purposes.
+So, we should know how to utilize this tool, which he has created for us.
+We don't need to think how he created that, what is the logic behind this formula.
+Logics are there.
+I will deliver them to you when the time comes.
+Currently, the need is to be able to utilize this formula.
+Can everybody utilize this formula?
+If yes, then do it for the second case.
+Do it for the second case.
+I will show you the marks.
+Let me bring the marks down.
+for the second case calculate the standard deviation and if you don't want to calculate
+at least tell me is it going to be higher or lower is the standard deviation for the second
+case when you calculate it finally is it going to be higher than 3.55 or lower than 3.55
+okay so many of you are saying higher so can you also give me the value
+calculate it quickly it will be a good practice let us see who calculates it first
+once again a challenge i remember prasad calculated the answer first for the previous
+question of average let us see who calculates first and who confirms the answer first i am
+not doing the calculation you do it
+tell me guys i hope everybody is calculating it's a good practice
+i hope everybody is calculating
+uh i think i should be back
+right
+just give me a moment guys i am reaching i am reaching
+right right okay so let's see the answer uh simon is saying 22.93 he has given the first answer but
+rest of the people are not confirming that answer everybody is saying 23.18 so yeah maybe 23.18 is
+the correct answer well i am not calculating it you can confirm it you can confirm it right um
+okay
+okay right so maybe yeah i am getting different answers from everybody it's around 20 so you can
+verify it once again later i am taking the answer can you tell me which answer i am taking i am
+taking 23.18 why i am selecting 23.18 from the chat guys inside of the chat i see different
+answers right i see 22.93 i see 23.18 why i am selecting 23.18 can you give me which statistical
+measure i am utilizing mode mode mode right not probability heart age mode mode we just only
+studied this shelter it is appearing most number of times that's why it's called mode right i am
+utilizing mode so yeah you can see a practical application of mode as well okay so we have
+understood about standard deviation as well both of them are useful well now it is time to understand
+something even more interesting right so let's get visual let's start understanding normal
+distribution
+and before understanding normal distribution we need to understand what is an histogram
+what is a histogram histogram is a type of chart it's a type of graph
+right so maybe let me give you some data let me give you some data for the names and height of
+people so this is some data for the name and height of people so we have different people
+raw commerce and we have their height now what if now what if
+i am going to give you some data for the names and height of people
+i make a graph i make a graph and i say how many people have height between 4 and 4.5
+how many people have height between 4.5 and 5 how many people have height between 5 and 5.5
+and so on so then 5.5 and 6
+and then 6 to 6.5 right so these i want to count these i want to count how many people have height
+between 4 and 4.5 so how many people have height between 4 and 4.5 within our data uh i see only
+one person mohan so only mohan so i am making a bar of height one unit above this value because
+there is only one person because there is only one person who has this height moving on to the
+next type height between 4.5 and 5 how many people have height between 4.5 and 5 uh 1
+2 2 right yeah 2 okay so i am making a bar of height 2 above it how many people have height
+between 5 and 5.5 uh 1 2 2 or 3 3 3 people right
+you
+then once again for 5.5 it is 2 from 5.5 to 6 and from 6 to 6.5 it's 1 right maybe i can fix this a
+little bit so this is what is called a histogram this is what is called a histogram when you
+represent the frequency the count of everybody how many times this height appear three times
+how many times this height appear three times so on the x-axis you have a height of 3 times
+you have the quantity that you are measuring marks height income weight etc etc and on the y-axis
+you have the frequency how frequently is everybody appearing that is what is called the frequency
+right so i hope everybody is clear with what a histogram is and you can draw an histogram for
+all of the above cases that we are studying from yesterday everybody clear with the histogram
+because next what is coming will be completely based on histogram
+everybody clear right okay cool i think everybody is clear it's pretty simple on the x-axis you have
+the quantity on the y-axis you want everybody you know you have to count how frequently each of
+those numbers are appearing inside of a data set okay but now let us observe something special
+about this particular histogram that i have drawn here for the heights of people this histogram has
+kind of a shape like this and it is a kind of a shape like this and it is a kind of a shape like this
+which i can draw like this right if i draw the histogram correctly on pen and paper take a scale
+and ruler it is going to follow a shape that it is very less in the beginning then it rises in
+between and then again falls for the right extreme values right it is following kind of a bell shape
+i hope everybody has seen a bell in the church or you know at other places of worship so it is
+following kind of a bell shape and this is what is called a normative shape which is a kind of a
+normal distribution this is what is called a normal distribution
+right this is what is called a normal distribution why is it called a normal distribution because it
+is very normal what do i mean by that that it normally appears everywhere what do i mean by that
+it means that if you take the height of the people obviously many of the people will have
+average height right most of the people will be present in this average height range this bar will
+be tallest which is in the middle very few people i repeat very few people will have very tall heights
+and very few people will have very small heights as well this is true for any naturally occurring
+thing for example i draw the graph of income versus frequency i draw the
+histogram of income versus frequency once again we can expect it to follow a bell shape
+why because there will be very less people who are earning too much money very high amount of money
+billionaires there will be very less people who are earning very less money almost homeless most
+of the people will be earning some average amount of income similarly if i draw one for the weight
+for the weight
+once again we are expected to see a normal curve a bell-shaped curve by very few people will have
+extreme weights very few people will have very high weight most of the people will have a weight
+which is kind of in the middle kind of an average weight right around 60 to 70 kgs or 50 to 70 kgs
+very few people will be there who are having very high weight or very low weight right
+everybody understood right so now you give me a unique example of something
+that will give me a bell-shaped curve something that will have a normal distribution
+can you give me an example of such a thing
+okay says appraisal right yeah i think appraisal would be a little bit different appraisal would
+mostly be in the lower region right yeah no worries appraisal is the correct answer
+something even more simple anything which is you know you see in your daily life can you give me a
+examples of few things i think we have 30 you know learners today so i need at least you know 10 10
+new examples i need to know about 10 new examples i know only four five examples can you enlighten
+me with some new examples of normal distribution what do you think is around us if we go out and
+measure it if we go out and collect the data related to it it will have a normal distribution
+can you tell me okay jolly says age again you know a correct answer swati says temperature
+that's also correct javed says monthly meeting correct answer few more examples anusuya says
+exam scores another great example very few students score high marks very few students
+fail most of the students are in the average range harthej says height height harthej we have
+already covered property prices iq right
+iq also correct answer prachi yeah so i think we have gathered enough examples so this is
+what is normal distribution right normal distribution the graph looks like this what is the meaning
+of normal distribution normal distribution means the distribution which occurs normally
+very few people have very extreme heights very few people have very low heights most
+of the people are always in the average range they are in the middle range right i think
+everybody agrees as well
+so let's see what is the difference between the average range and the middle range so let's
+move on yeah blood pressure population correct correct correct let's move on and now let
+us understand why did i tell you all of this why did i tell you about standard deviation
+about normal distribution where is it utilized in machine learning and data analysis why
+i have spent 45 minutes of your time of my time in telling you about all of this why
+where is it utilized so it is utilized in a very important problem that we covered yesterday
+as well we did something utilizing the percentile it for the same reason we did something utilizing
+the percentile it for the same thing normal distributions are also you know standard
+deviations and normal distribution are also utilized so by now you would have guessed it
+will be utilized for outlier detection and removal outlier removal obviously detection
+and removal go hand in hand once you detect them then only you will be able to remove them
+so outlier removal yesterday we saw how important it is to remove elon musk chroma data to perform
+the data correctly to perform the data analysis correctly similarly we we will remove outliers
+utilizing a much better mathematical technique apart from percentile which is very powerful
+we can also remove outliers using standard deviation now let me tell you how do we do
+that okay so first of all let us go back to our marks example and you can see for the
+first case we got the standard deviation as 3.55 right okay so our average marks were
+70 and the standard deviation is 3.55 which means that on average students are able to
+remove outliers using standard deviation they are you know mostly in the range of 70 plus
+3.55 or 70 minus 3.55 so most of the students are around the range of 73.55 and if you subtract
+70 if you subtract 3.55 from 70 you will get 66.45 so most of the students are in this
+range most of the students are in this range right okay shailja is asking for a break
+for five minutes so no worries i will also have a sip of water you can have a break of
+five minutes you can revisit it then we will see the outlier removal and we will dive into
+the coding part as well so we have a break of five nine
+meanwhile obviously if you want to see any of the part that we discussed today if you
+want to revisit something you have any doubts no worries don't worry you got pocket paper
+for five minutes i will also have a sip of water you can have a break of five minutes
+You can go ahead ask me in the chat.
+Michelle is asking, why do we average the math scores down further, but not the history
+scores?
+Michelle, I didn't really get the question.
+Math and history scores, we perform the same calculation for both of them.
+We perform the same calculation, only the history scores calculation was done by all
+of you.
+So we perform the same calculation.
+We calculated the standard deviation using the same formula.
+We got 3.55 here and 23.18.
+We did exactly same things for both of them.
+There is nothing that has been, you know, unique for math scores.
+76 was averaged to 3.55.
+76 was averaged to 3.55.
+Not, you know, really getting what you want to communicate, but let me revisit it for
+you.
+So there is this formula of standard deviation.
+Where you calculate the differences between the value and the mean, right?
+So 5 minus 75 whole squared, right?
+That is what all of us do.
+And then we add it, divide it, take the square root.
+Same thing we did here for the history scores as well.
+We took, you know, we took from the average score.
+So whatever was the average score, it was 70.
+I took the differences.
+So 23 squared, 26 squared.
+27 squared, all of that.
+I added all of them up.
+Whatever was the total, I divided it by 6, took the root and came to 23.1.
+So I think that was your doubt, right?
+If I understood it correctly.
+So yeah.
+Okay.
+Yeah.
+Right.
+So let's continue.
+I think, okay.
+Let's have two minutes more since only two minutes have passed.
+Right.
+Meanwhile, we will continue after two minutes.
+If you have any doubt, you can ask.
+Anything?
+Up till now, what we have covered, because now it is going to be, you know, two, three ideas will be combined.
+So you should be clear with whatever we have studied today in the first 45 minutes.
+Then only you will be able to follow along.
+It is, you know, I am telling from my experience, it is one of the most important concepts in machine learning.
+Standard deviation.
+And how do we remove outliers in standard deviation?
+It is a concept where probability, statistics, everywhere it is used.
+I believe even if you, you know, had no prior experience.
+Standard deviation, you would have one, you would have seen it on YouTube, in data analysis videos.
+So it is really important to understand this.
+Right.
+I think we should continue.
+Everybody good.
+Right.
+Okay.
+Okay.
+So I was saying.
+That the standard deviation is 3.55 for the first case, for the math case, which means that the average marks were 70.
+So most of the students, most of the students will be in this range.
+73.55, which means 70 plus one standard deviation or 70 minus this standard deviation, which is 66.45.
+Most of the students are in this range.
+Right.
+So with this fact, with this fact, we are now going to draw a graph.
+We are now going to draw a graph.
+So let me draw it.
+Let me draw it here.
+Right.
+Focus, focus, now focus.
+If something important is coming.
+So obviously the marks are normally distributed as you gave the example as well.
+So I have drawn a bell shaped curve for it.
+And the average marks, the middle value is 70.
+Now how much marks, how much marks is one standard?
+One standard deviation away from it, one standard deviation of it, 73.5, right?
+How much marks are one standard deviation below from the average 66.45, right?
+Everybody agrees up till now.
+How much marks are above one standard deviation from the mean 73.55.
+How many marks are one standard deviation below the average 66.45.
+You can see most of the students, many of the students, right?
+Many of the students are in this region.
+Many of the students are in this region.
+Most of the students are within the one standard deviation range from the average.
+What is my claim?
+Most of students are in one standard deviation.
+This is the average.
+is the symbol for standard deviation. This is called sigma. This is the symbol for standard
+deviation. It is a Greek letter. R in one standard deviation range from the average.
+I have written everything in symbol which now you should be familiar with.
+Mu is the symbol for average. Sigma is the symbol for standard deviation. This is my claim. This is
+my claim and I want everybody to agree with it. I want everybody to agree with it. So, if you agree
+with me, you can type 1. If you do not agree with me, you can type 0. If you do not agree with me,
+also includes that you know you are having some doubt in this. So, Jolly says 0. So, maybe Jolly
+you can type your doubt or your opinion as well. Rest of the people I think are agreeing.
+Shailja is also not agreeing. So, you can type your you know opinion or your doubt.
+Right. Most of the students are within this range.
+Jolly, how did we come to 66.45 and 73.55? What is the standard deviation for our math case, Jolly?
+3.55. Remember, we calculated it. So, what is 70 plus 3.55 which is one standard deviation?
+It is 73.55. Right. And similarly for the negative side. So, I hope it should be clean.
+Okay. Cool.
+Right. So, you can see that most of the students. Now, I am going to tell you how many students.
+So, through statistical tools, it has been determined that 68 percent, 68 percent of the
+total students lie within this range. So, if there are 100 students, 68 students are in this range.
+If there are 1000 students, then 680 students are within this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+If there are 100 students, then 68 students are in this range.
+range mostly mostly if there are 1000 students 680 students will be in this range 68 percent of the
+students will be in this range right as i already said most of the students will be in this range
+68 percent of the total students will be in this range right okay so now let's proceed
+now let's proceed i am drawing the same diagram once again let me try to draw it better
+right okay it's taking a little bit of effort okay so once again we have our average graph here
+now tell me first of all tell me what marks will be two standard deviations away from 70
+two standard deviations away how many marks will be two standard deviations away from 70
+it will be 70 plus 3.55 plus 3.53 two standard deviations
+two standard deviations so it will come out to be let me utilize the calculator
+i know so he has given the answer but still let me check it 70 plus 3.55 plus 3.55 77.1
+77.1 and below part also kindly give me quickly how much marks will be two standard deviations
+below 70 minus 3.55 minus 3.53
+62.9 62.9 right so now you can see even more students lie in this range
+even more students lie in this range i will tell you in this range in the range of two standard
+deviations above and below 95 percent of the students like 95.5 percent of the total students
+lie in this range and final call guys final call three standard deviations are
+three standard deviations of it so this is the average let me now write you know in general terms
+let me write average and three standard deviations of it so three sigma above and three sigma below
+whatever these values are between these two values 99.7 percent of the student life in this range
+in this range three standard deviations above and below right so you can see within three standard
+deviations most of the average most of the average students lie in this range in this range
+you know okay student life beyond three standard deviations either on the upper side or on the
+lower side only those extreme top percent or you know extremely poor students or extremely studious
+students like who are scoring marks more than three standard deviations more than the average
+and below it are the students who are scoring very less marks scoring three standard deviations
+below than the average that clearly means a
+three standard deviations and below three standard deviations both of these are outlier
+and they need to be removed these are extreme people they do not represent our normal data set
+if we keep them in our data set our analysis is going to be wrong so people outside of the
+three standard deviation range are outliers they need to be removed we have come to another
+technique of removing outliers that is checking
+who is above three standard deviation who is below three standard deviation and removing them
+does everybody agree with me and has understood the same
+and again is saying talk about six sigma please where is six sigma again the last thing i talked
+about is three sigma three sigma above and three sigma below let's not call it sigma let's call it
+standard deviation
+three standard deviations above and three standard deviation below this is the range
+did i draw a car okay okay so everybody understood i want everybody to respond
+why choose three standard deviation jolly because in three standard deviation because one standard
+deviation was not sufficient only 68 percent of the total people were there do you think this is
+an extreme student this particular student lying here no
+he should also be included then we moved on to a 95.5 interval which was also good enough 95 percent
+of the people are there but i want to include more people also this is not an extreme student
+he has scored quite good but not an extreme student only when we come to the three standard
+deviation then after three standard deviation this particular student well he is something
+different he is something different he is scoring more marks than 99.7 percent of the people
+he is an extremely high iq student so he is an outline we need to remove it that's why i took
+three standard deviations right where did you get those percentages from the you know papers
+from the paper that mathematicians published from my books of statistics i didn't calculate it
+you cannot calculate it we got it from the internet from the books published by the mathematicians
+from the staticians right so as i keep saying in mathematics we need to remove it from the
+mathematics everything is defined you don't have to think about the logic you have to think that
+somebody has given us this tool let's utilize it focus on the utilization not on how it was this
+tool invented right in the same way that you utilize a knife or some other tool right you don't
+think how was this manufactured on a daily basis you think how do i utilize it so that i do not
+cut my hand i cut the vegetables same way you should utilize these tools as well don't think
+how they are made think how
+you can use them that is what is valued for your field if you want to become a mathematician
+statistician do ask me how are how are these tools made but we are on to become data analysis
+data analysts and data scientists so we need to know how to utilize them right i think this is
+clear to everybody any doubt guys any doubt because now it's time to go into the coding part
+any doubt up till here you can ask me otherwise we are going into the coding part question we
+have already understood
+we have to just remove the people with more than three standard deviations
+that will be pretty easy in code we will calculate the standard deviation
+remove the people with more than three standard deviation or less than three standard deviation
+which last part particularly the outliers right as you can see within the three standard
+deviation value above and below 99.7 percent of the people life
+so between let me give you an exact
+number as well if i do 70 i am doing 70 plus 3.55 one standard deviation plus 3.55 two standard
+deviation plus 3.55 t standard deviations i am getting 80.65 80.65 now let me do the other way
+around 70 minus 3.55 minus 3.55 minus 3.55 which is 59.35 so i am saying within the range of these
+marks 99.7 percent of the students are there students scoring more than these marks are an
+outlier students scoring less than these marks are an outlier we have to remove them
+josh no all the data will not fall into this description right these people on the outlier
+side will not fall in the description so we have to remove them i think now it is clear to everybody
+you know i would like to congratulate all of you since it is one of the i would say from my
+experience it is one of the toughest concept to understand inside of statistics inside of
+statistical modeling so you know you should congratulate yourself that you have understood
+this within one hour you know i am feeling very happy that everybody understood it otherwise it
+can take very long to deliver this as well right so in the end i have already given the percentage
+a simple google search can also you know reveal the percentages to you so don't worry too much
+about them they are 68 95.5 and 99.7 right okay so now i am going to move on to the next one
+so now i am going to move on to the next one so now i am going to move on to the next one
+now i think it's time to go into the coding part so let us quickly go into that so give me a moment
+i will open up the collab notebook and then let us see what kind of data set we are working with
+today
+right
+the data set first
+sheljah you are going to get an assignment in the class itself so don't worry after half an hour
+you will have to do the assignment
+right so this can start going like to
+like
+now
+so did you do it 1 hour earlier
+yeah sure
+So, this is the data set that we are working today.
+We have the height of different people.
+The first column is completely male, so you do not have to worry about it.
+We have the height of different people.
+Heights of everybody.
+Let me see if we have female data set also.
+No.
+So, for both male and female, we have the different heights.
+Height obviously follows a normal distribution.
+Height obviously follows a normal distribution.
+What we need to do from this data set?
+We need to remove the outliers utilizing the method that we just now studied.
+Right?
+So, the first step is obviously going to be installing pandas.
+Let me zoom it a bit.
+And let me also give it an appropriate name.
+Outlier remover.
+Right?
+So, let us import pandas as pd.
+And let us import another library called as cbond.
+Pandas, you are already familiar with cbond also.
+I think, you know, since you have taken the lessons on EDA, you would be familiar with cbond.
+It is just a library for drawing different graphs.
+Now, let us upload our data set.
+Okay.
+The runtime is connecting.
+Let us wait for a few seconds till the runtime gets connected.
+Unable to connect.
+No worries.
+We will reconnect it.
+You are not subscribed.
+Okay.
+Okay.
+No worries.
+No worries, Google.
+Currently, I will not pay you.
+Finally, allow me to do the things freely.
+Right?
+So, I will go to downloads.
+Types.
+Open.
+Oh.
+So, it is being uploaded.
+df is equal to pd.
+Prachi, I will share the data set.
+First, follow along with whatever I am doing.
+pd.readcsv.
+And the name of our data set is.
+df.readcsv.
+Let us see if it is successfully imported.
+Right?
+And let us visualize the first pi goes.
+So, I think everybody is clear with right.
+df.pd.readcsv.
+We did it yesterday as well.
+df.head displays the first pi goes.
+Okay.
+So, first of all, let us, you know, utilize.
+Uh, we have the column of height.
+So, df.height.
+And now I am going to write describe.
+Describe, I think we saw yesterday as well.
+What does describe do?
+It gives you the.
+Standard measures of the height column.
+So, we can see total.
+We are working with 10,000 people.
+What is the mean height?
+What is the average height of this data set?
+66.36.
+What is the standard deviation?
+3.84.
+Minimum value is 54.
+25 percentile from our yesterday's discussion is 63.
+Which means 25 percent of the people are below 63 height.
+And so on.
+We have the maximum value 50 percent and 75 percent.
+Right?
+So, this was some analysis.
+Now, let us first of all draw the histogram.
+So, to draw the histogram, we will go to seaborn library.
+Type histplot.
+Histplot is the name of the function to draw the histogram and simply give it the height column.
+Right?
+So, now guys, I am going to press run on this.
+Can you predict what will be the shape of this graph once I run this?
+Can you predict what will be the shape of this graph?
+What is that distribution called?
+Will most of the people be of small height?
+Will most of the people be of large height?
+What will happen?
+Tell me guys.
+Bell shaped curve.
+Right?
+Bell shaped curve.
+Why?
+Because very few people have extreme heights.
+Right?
+So, let us plot it.
+And as expected.
+As expected.
+Let me also draw that smooth line which I was drawing.
+Right?
+So, to draw that smooth line, you just type KD is equal to.
+True.
+And now that smooth line will also be drawn.
+Right?
+So, you can see from blue color that smooth line is also drawn.
+That smooth line is also drawn.
+Right?
+So, this is kind of a normal distribution only.
+Most of the people, you can now clearly see most of the people have an average height.
+Very few people have extreme heights on both of the ends.
+So, obviously, this is a normal distribution.
+But we should remove these outliers.
+We should remove these outliers.
+And what is the condition?
+What is the condition?
+The condition is to first of all, we need to find the standard deviation.
+To calculate the standard deviation, what do we need?
+First of all, let us calculate the mean itself.
+Right?
+Let us calculate the mean.
+So, df.height.mean.
+Let us calculate the mean and let us store it in the mean itself.
+Right?
+So, let us run.
+Let us run.
+Okay.
+So, this is how we calculated the mean.
+So, let us try printing the mean as well.
+So, mean.
+Let me print it.
+Oh, yeah.
+I missed something.
+I missed two parentheses here.
+Yeah.
+So, you can see mean is 66.36.
+This is the average height.
+Now, what we need to calculate the standard deviation?
+Obviously, we need the standard deviation.
+Standard deviation.
+Let me store it in the standard deviation.
+df.height.
+What is the name of the function?
+The name of the function is std.
+std is a function which will give you the standard deviation of the height column.
+So, let me also print it.
+Standard deviation.
+You can see the standard deviation is 3.8.
+Right?
+Now, can you tell me what is the height which is one standard deviation more than the mean?
+So, it will simply be mean plus standard deviation.
+Mean plus standard deviation which is 70.
+And let me do mean minus standard deviation.
+So, mean.
+standard aviation we have 62 so now tell me guys between the values of 62 and 70
+how many people learn what percentage of people are between the heights of 62 and
+70 that is the question point no shelter incorrect answer Javed incorrect answer
+not 25 percentile standard deviations and percentile are not related
+oh so Shivani says 68 percent and Plachi also says 68 percent right everybody remembers from
+our discussion that we just did within one standard deviation range 70 plus one standard
+deviation 70 minus one standard deviation 68 percent of the people were there similarly the
+average is average is 66 so 66 plus that one
+standard deviation, mean plus 1 standard deviation and mean minus 1 standard deviation, 68 percent
+of the people lie. So, within this range, 68 percent of the people lie. Now, I needed 3
+standard deviations, right? Everybody agrees? For calculating outliers, I needed mean plus 3 times
+standard deviation. So, let me type mean plus 3 times standard deviation and mean minus 3 times
+standard deviation. This is the range from 54.82 to 77.91 where 99.7 percent of the people lie.
+3 standard deviation is over this piece and outside of these are the outlines. So, we have
+got our range. Now, we need to remove the people who have heights more than this. So, once again,
+let us see who are the people having height more than this. Your question which many of you were
+asking in the beginning, why do we utilize 2DF? First, DF is for the data. Second, DF is for the
+condition. DF height is either greater than 77, this number. It is either greater than this or
+the height or the height is less than this, less than, less than our lower bound, our lower bound.
+Right? So, you can see outside DF is our data set. What is the condition? That either the height is
+greater than our upper bound, mean plus 3 standard deviation. Somebody is taller than mean plus 3
+standard deviation or, or, this is the Python symbol for or, which means any of them is true.
+Or the height is even smaller than 3 standard deviations below also. Right? So,
+let us see who are these people particularly. What happened? Okay. Okay. I have to put this
+in bracket as well. See, these are two conditions. And I think I missed a bracket as well. Did I miss
+it? Yeah. I think now it should be cut. Yeah. So, we can see there are 1, 2, 3, 4, 5, 6,
+7 people, 7 outliers who have height more than 3 standard deviations high. And who have, there are
+females who have height less than the, you know, quite low height. Who have height less than 3
+standard deviations below. Right? I hope there should be no confusion with how did we calculate
+these 7 outliers. Now, we need to remove them. So, I will create DF no outlier. A data frame
+with no outlier. And I will simply reverse the condition.
+So, this is the condition for outliers. This is the condition for outliers. Now, I only want
+those people who have height less than our upper bound. And not or. And the height should be
+greater than our lower bound. Only those people I want. And let me see DF no outlier. So, let me
+run it. What happened?
+DF no outlier. Did I misspell it? Yeah, I misspelled it. Outlier. Right? So, you can see
+the people. Did we miss some condition? Because the number of people I think. Okay. No, no. The
+first 5 are only being displayed. DF dot head only displays the first 5. So, obviously, if you
+specify 100 in them, then the first 100 will be displayed. Right? So, let us check the shape. Let
+us check the shape. Let us check the shape of our original. Original data.
+DF dot shape. There were 10,000 people. Right? 10,000 people. Let us check the shape of our DF dot no
+outlier. Okay. Somebody wrote bell in the chat. By shape, I meant the number of rows. Not that
+shape. Right? We will see that as well. If you want, we will see the graph as well. DF dot no
+outlier dot shape. Yeah. You can see those 7 people have been removed which we saw here. These
+are the 7 people. They have been removed.
+And our data reduced from 10,000 to 9,993. We have removed 3 extreme people who might affect our further
+analysis. So, let us quickly, you know, see the histogram as well. Let us quickly see DF no outlier
+dot type. And KDE. KDE is equal to 2.
+Right? So, you can see our data set now. It will still be a bell shape only because we only,
+you know, we made it more towards the bell shape. We removed the extremes. We did not do anything
+special. So, yeah. Just by observing the graph, we cannot say anything much. But yeah,
+the extreme people have been removed. One difference you can see that, you know,
+here the graph was going up till 80 to accommodate all of the people. But now it is not going up
+till 80. Now, 80 is not being labeled because the extreme values have been removed. So, yeah,
+we were successful.
+removing the outliers. Once again, a very important thing to do for data analysis for
+machine learning. It might seem simple here, but let me tell you, this is actually the thing which
+is utilized. Removing the outliers by percentile, which we studied yesterday. Removing the outliers
+using standard deviation. This is a very standard book by the book technique. You have to use it
+inside of your data analysis. There is nothing, you know, more complexity added to it. This is
+the way to do it. Remove the top one percentile, top below, the below one percentile. Remove the
+people after three standard deviations. Remove the people below three standard deviations, right?
+Very standard technique in machine learning data analysis. You will see it everywhere at the
+industry level as well. So I think it is clear to everybody. If you have any doubts in this coding
+part, then you can let me know now. Let me know up till now if you have any doubts in the theory
+that we have covered, the mathematics part.
+Or the code. Because now I am going to give you the exercise. Any doubts?
+Any doubt, guys? Kindly revisit if you want to see any of the section of the code
+or the mathematics of the board. Once again, you can let me know. Otherwise, I will give you the
+exercise now. Code. Jolly which part of the code?
+Again, it is saying about KDE. I think Shailja also asked about KDE in between. I thought of
+addressing it later. I forgot. KDE means kernel distribution. Line, dash, line. Kernel distribution,
+right? KDE is kernel distribution function. KDE. Kernel distribution function. That is what is
+the meaning of KDE. Well, KDE, if I will explain it to you simply, then it is simply
+draws a smooth line for the curve so that we can observe the shape correctly. If I go into more
+detail, then you can see that currently we have some jumps in between. That from this bar, we are
+going to this bar. From this bar, we are going to this bar. But what if I divide this interval
+into very small parts? What if I divide this bar into very small parts? Then everybody here will
+be equally distributed, right? If you can get the idea. Instead of taking all of the people between
+0 to 100.
+100 to 200. I am now taking people between 0 to 5, 5 to 10, 10 to 15. I am breaking the
+intervals down into very small, small levels. So that kinds of creates a smooth graph, right?
+That creates a smooth graph. So that is why KDE is used. Swati is asking whether KDE will
+always be true. So let us try it. If you set it to false, then KDE will not be made. So it is
+same as, you know, not specifying it. The default value of KDE is false.
+So if you want to make it true, you need to specify it. False is the default value. You don't need to tell.
+Okay. Okay. Now I will share the data set to you. You can try it.
+Okay. What did I click?
+7 and I will address your doubt. Give me a minute. I am sharing the data set.
+Right. So you can have the data set. Okay.
+Okay. So Jolly is asking, is it a general knowledge that pre-standard deviation is 99.7%?
+It's 99.7%. Right. So Jolly, yeah, it is general knowledge. It is a fact. It is the fact of the
+nature. It is the law of mathematics. So it will not change. Repeat. How we remove outlier again?
+By removing the people who are not in this 99.7% range, which means who are not in this
+pre-standard deviation above, pre-standard deviation below range. Who are beyond these,
+beyond pre-standard deviations above, below pre-standard deviations below. So we remove them.
+Severin, you are asking, so outliers should be removed considering if there are three sigmas
+from the average, which corresponds to 99.7% of the data sets. Do you just describe how you remove
+the outliers? Yes. I just described how we remove the outliers. This is a very common practice at
+the industry level as well, that you remove the people who are beyond pre-standard deviations
+above and below. This is industry accepted practice, which I am telling you. So don't
+have to worry about it. Yeah. It is always three, three sigmas, three standard deviations.
+Always say three standard deviations. Yes. It is always three standard deviations. That is what I'm
+telling you.
+You want to remove outliers, but that doesn't mean, you know, you will remove everybody within
+one standard deviation itself. We cannot, you know, only keep 68% of the data, then data will
+be lost. So three standard deviations is a good measure. You can go to four standard deviations
+also. You can get even more people, right? But three standard deviations is pretty much a standard.
+Yes. It always corresponds to 99.7%.
+Seven percent of the data. Seven reference to this, a quick Google search will give you the
+reference. Yeah. Jolly wants to see the code of removing the outliers. So here is the code.
+So quickly guys ask the doubt, then I'm going to give you the practice. The practice is going
+to be a little bit long. It's a little bit long. So I would like to show you the practice now
+because it's a little bit longer, right? It's long. It's long. So let me show you the practice
+now.
+So this is the practice. The exercise is I will give you a data set, which is Bangalore house
+prices. Well, Bangalore is a city in India. There, the prices of house, you know, vary quite
+a lot. So there are high pricing cities, there are low pricing cities, low prices house, etc.
+So I will give you this data set. Basically, there is, you know, just the prices of different
+kinds of houses. Don't worry about what we are talking. The price per square feet is given,
+right? You have to remove the outliers. Now you have to remove the outliers.
+Utilizing both of the things. First, utilizing the percentile technique. And the percentile is
+not 99, it's 999. 99.9%, right? That is what is the percentile. You have to remove the people
+beyond 99.9% and below 0.1%. After removing the outliers in step one, you have to now use
+four standard deviations to remove the outliers. Four standard deviations. We did by
+the, just for practice, you do it by four standard deviations, right? And then plot
+the histogram for the new data frame. Also plot the KDE or the bell curve, right? That
+is what you need to do. So I hope everybody has understood. First, you have to remove
+the outliers using the percentile method that we studied yesterday. Then from the new data
+set, you have to perform outlier removal using four standard deviations. Clear everybody
+with the question. I am sharing the data.
+The question is on your screen. If you want to see the code of anything, if you want
+any reference, you can ask me. Otherwise, the question is on your screen. Start performing.
+Show me the result. Let us see who performs it first. Percentile, removing the outlier
+utilizing percentile, we did yesterday. We also did an exercise in class. Many of you
+were able to do it.
+Few of you also sent me on the mail after the class. So I believe all of you are able
+to do that. And standard deviation removal, we have done today. So you need to utilize
+that as well. First do using percentile, then utilizing standard deviations. Do keep
+in mind the values. Perform it well. I want a response from everybody.
+Okay.
+Thank you so much for watching. We will be getting into the
+next section soon.
+Bye bye.
+gently from the beginning well jolly i think that it will be much better if i share the notebook
+itself with you right you can see at your own pace but i recommend i recommend that you try to
+you know write it from the memory then it will be much more helpful jolly and josh no worries i will
+share but from my you know recommendation it will be better if you try to write the code from memory
+as much as you can remember
+so i am sharing the link for the collab file of today
+yeah rachi i will write the question here as well for your reference no worries
+uh let me revisit that tab with the question
+um
+so i am sharing the link for the collab file of today
+yep
+anything else you require guys you can ask from me but i want everybody to complete it
+i want an answer from everybody you can ask for anything but complete it yesterday's collab
+oh
+we did complete the exercise yesterday in class helga so i think you should have remembered that
+so i think you should have remembered that no worries i will share
+so rendran uploading csv doesn't work yeah i think you were having this problem yesterday
+as well so did you try booking a one-to-one session and taking up with the mentors
+because they would you know be able to help you on a personal level
+did you try booking a one-to-one session
+there are no worries if you know it is not a little bit feasible in class that individually
+i can see the screens of all the learners but yeah it could be much better if you can book the session
+and maybe you can type out what is the exact problem that you are facing
+maybe i will be able to help you
+i need book give me the link which book do you need 292025
+i am not selling books here
+okay link you want the link okay
+uh yeah link can be pasted
+i think this was the file for yesterday as far as i remember
+uh was it this one yeah it was just let me share it
+great let me capture that
+any other questions
+you guys keeping in touch
+i am getting no responds
+okay I highly recommend that you shop online
+um awesome
+awesome
+yeah
+which thing in this class do you really think that most people don't always do
+if not just playing cards
+what types of things would you like to practice
+normally in school
+i just come in if a start is long
+i play games
+do it all the time
+always
+so any link is there in the chat uh surindran you can you know book a session
+book a session now itself i want you to book a session i want your doubt should be resolved
+so book a session now itself at your own you know convenient time
+i hope everybody is trying right
+question is on your screen
+data set is in the chat the required files are in the chat you just need to combine everything
+yeah michelle you can get that
+you
+can get that
+yeah
+you
+do
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+done guys done anybody done
+are you trying it are you facing any error
+are you facing any doubt you require anything else i want everybody of you to do it
+it kind of summarizes all of the statistical modeling that we have been studying
+why was all of this useful
+why was all of this useful
+why was two hours of yesterday and two hours of today useful
+because we need to learn how to remove outliers how to fill missing values
+this exercise uses both of those skills
+not of missing values but outlier removal utilizing both of the techniques
+yeah good that everybody is trying
+yeah good that everybody is trying
+yeah good that everybody is trying
+okay now two signs
+one blog
+of course
+is the
+Thank you.
+Okay, Severin, you have given some result.
+You are saying you caught 13186 data sets after removing 99.9%.
+Okay.
+Okay.
+Good.
+Good, that you performed it.
+Right.
+Maybe a few others can confirm your answer.
+Okay.
+Okay, good, Severin.
+Right.
+Let me see if your answer is correct.
+And you can also, you know, throw the picture of the histogram in the chat, a screenshot of the histogram that will give me a better idea.
+Yeah, I think your answer is correct for the first part.
+Now do the second part and throw a picture of the histogram in the chat.
+Your answer is correct for the first part.
+Let us see who all can confirm Severin's answer.
+Shivani, good.
+You also performed.
+You got 13169 after both the steps or after the first step?
+Severin performed the second step as well.
+There were two steps to the question.
+One utilizing percentile and then on this data set, after removing the outliers from percentile,
+now you need to remove the four standard deviations.
+Okay, Shivani, you have also done the first step.
+Do the second step as well.
+Do the second step as well.
+Then tell me the final answer.
+Second step is removing four standard deviations.
+Okay.
+You have six more minutes, guys.
+At.
+Uh, say after six more minutes, I will discuss the solution.
+Try it quickly in six more minutes.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+you
+so
+you can ask any doubts also guys if you are facing any error
+want some help at particular step you can ask me
+simon you can't upload the file by what is the error that you are facing
+be going to
+first ensure that here connect is written here connected is written or you know nothing is
+written only it shows some green lines that is what you need to ensure first so if i press connect
+here it shows connecting and after few seconds it is connected then only try to upload right so first
+sure this right now it shows connected so then go to this icon file icon click here
+click on this upload icon button click your file upload it for the warnings click ok no worries
+i have not given you a virus and then click this refresh button two three times
+clicking this refresh button now your file will be visible
+and then click this refresh button two three times click this refresh button two three times
+okay good you have performed it you have one three one eight six data now
+after the first step or after both the steps after only percentile or after percentile
+and standard deviations after first step okay cool perform the second step as well
+quickly first step we already practiced yesterday it's time to perform the second step now
+removing utilizing three standard four standard deviations
+three is what is standard four is what i want
+okay shivani has shared a graph as well shivani this is the graph after first or after both
+this graph is after the first or after both the steps
+so we can look at the
+divided by one
+we are going to try to use the
+divide by one
+so this is the first step
+and the second step is going to be two more minutes guys then we will see the solution
+then we will see the solution
+No savarin it does remove, it removes.
+It will remove around 125 outliers.
+Okay last one minute then we will try.
+Can you slow the plot?
+Show the plot.
+Which plot you want to see, Sangmitra?
+This one?
+Command, okay.
+sns.istplot and the name of the column.
+Okay, so it's time now.
+So, if any of you, you know, if many of you want more time to try then you can tell me.
+Otherwise, I am going to discuss the solution now.
+Okay.
+Tell me guys.
+Do you want more time or should I discuss the solution?
+Tell me.
+You want more time or should I discuss the solution?
+Anusuya, you want more time?
+Few more minutes?
+Okay.
+Okay.
+So, for maybe three more minutes.
+Yeah.
+Or maybe.
+Yeah.
+So, we need time to discuss as well.
+Right.
+So, two, three minutes more, then we will discuss.
+Right.
+That would be good.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Sangmitra, is it after both steps?
+Severin, no, not 4.
+No Severin, not 4.
+It removes 125.
+Nagin, yes.
+Sangmitra also, yes.
+Good, good.
+That is good.
+Although Sangmitra and Nagin, both of your graphs are a little bit different.
+And both of you are saying it is after 4 sigma.
+So, this is Nagin's graph and this is Sangmitra's graph.
+Which are a little bit different.
+I think you did on different columns.
+You did on price.
+You did on price per square feet.
+That's why this happened.
+That's why this happened.
+Okay, one more minute.
+Then we will discuss.
+Okay.
+Then we will discuss.
+Yeah, Severin, your code seems correct.
+Yeah, your code seems correct.
+Let us see what error is there.
+Maybe around.
+The answer is also correct.
+Maybe.
+Okay.
+So, let us discuss now.
+However much we have tried, it is very great that you have tried this much as well.
+We will discuss it now.
+We will discuss it now, right?
+And you can once again try it after the session as well.
+You will, you know, already be excited enough to try it.
+So, let us try it now.
+Let us try the thing.
+Josh, the question was that we had to remove outlines.
+Right?
+Okay.
+So, now we are trying.
+Now we are trying.
+Right?
+So, everything is done.
+We are trying now.
+Okay.
+So, let me do it a little bit quickly since you are already familiar with all of it.
+What we will do?
+You will open a new collab file.
+You will upload the php.csv, right?
+That everybody is clear.
+Right?
+So, maybe let me, you know, give it as a new collab.
+So, we will take pandas.
+And this time, I am taking matplotlib.
+You can utilize cbon itself.
+Just I am utilizing matplotlib, right?
+So, matplotlib, cbon, they can be used as per your own need.
+From matplotlib.
+matplotlib.pyplot as pnt.
+Right?
+So, these are the two libraries that we will be using.
+Then we will read our data set using pandas.readcsv function.
+Everybody knows df.head.
+These are the first five rows.
+We have to do all of the analysis on price per square feet.
+Price per square feet.
+So, I think few of the students have performed on the basis of price.
+I want it on price per square feet.
+Right?
+So, please do it utilizing that.
+Let us quickly see the df.describe.
+So, we have df.pricepersquarefeet.describe.
+So, it will give me the mean, standard deviation, minimum, etc.
+This we have already covered.
+I am going a little bit quickly.
+So, if you have any doubt in between, you can tell me.
+Because, you know, we have already covered this.
+That is why I am going a little bit quickly.
+Right?
+So, what is the problem here?
+What is the problem here?
+You can see a very bad outlier.
+A very bad outlier.
+Why?
+Because you can see the average value was 7.
+To the power 3.
+But the maximum is 1.2 to the power 7.
+Which is an extremely high value.
+So, obviously, there are some bad outliers.
+We need to remove them.
+So, let me first of all, you know, make a graph out of this.
+So, I am utilizing plt.hist.
+You can use sns.hist.
+I am utilizing plt.hist.
+df.prsquarefeet.
+Right?
+And let me write it.
+So, this is the graph.
+Let me add.
+Let me add the labels for the x and the y axis as well.
+Because matplotlib does not automatically give the labels.
+Right?
+So, you can see price per square feet and the count.
+Right?
+You can see.
+This is the graph.
+Obviously, this graph has been extended by because there are outliers here.
+There are some very bad outliers.
+They have very few quantity.
+But you can see why is this graph made for this long.
+Because there are extreme outliers here.
+That all of us know.
+We need to remove them.
+We need to remove them.
+So, what we will calculate?
+We will first calculate the percentile.
+So, let us calculate the lower limit.
+Lower limit.
+Lower limit is going to be.
+Or let me show you a shorter way to write it.
+Okay?
+So, you can calculate both the lower and the upper limit together.
+Lower upper limit is equal to the df.
+What is the name of the column?
+Price.
+Price.
+Per.
+Per square feet dot quantile.
+And then inside the bracket, you can supply both of the numbers together.
+So, 0.001 and the other number was 0.99.
+Right?
+So, both of them has been calculated.
+Did I do some syntax error?
+Yeah.
+Quantile.
+Yeah.
+Okay.
+Okay.
+So, let us, you know, quickly see the lower and the upper limit.
+What are they?
+Let us quickly see them.
+So, these are the lower and the upper limit.
+I need all of the data between these two values and remove the rest of them.
+Pretty easy.
+Pretty easy.
+First of all, let me see the outliers.
+So, what is going to be the outliers?
+The outliers are going to be all of the data which is above the limit and below the limit.
+Right?
+So, let me write it quickly.
+You can see this.
+This is our data set.
+This is the first condition.
+Outlier are those people.
+Who are above the upper limit.
+Above the upper limit.
+And those who are below the lower limit.
+Right?
+So, let us see all of the outliers.
+Outliers.ed.
+And let me see outliers.
+First outliers.
+Or maybe I can see all of the outliers.
+You can see many outliers are here.
+Many outliers are here.
+We need to remove all of them.
+We need to remove all of them.
+So, simply, what is the simplest way to remove all of them?
+The reverse.
+Of this condition.
+So, let me create a new data frame.
+And let me reverse the condition.
+Where is our condition?
+Let me scroll a bit.
+If it allows me.
+Why is it not allowing me to scroll up?
+Now.
+So, I need to take this condition and reverse it.
+Because these are outliers.
+I want people.
+Apart from the outliers.
+So, people who are less than the upper limit.
+And greater than the lower limit.
+I want only those people.
+So, our df2 has been created.
+So, we have now created our df2.
+Let us check the shape.
+df2.shape.
+Right?
+You can see 13172 is the shape.
+After removing our outliers.
+Utilizing the percentile method.
+So, now you can check your answer.
+Let us quickly, you know.
+Also see what was.
+What was the shape originally.
+df.shape.
+So, initially we had 13200.
+After removing outliers using percentile.
+We have 13172.
+Now, it is simply time to remove the outliers.
+Using 4 standard deviation.
+So, let us, you know.
+In one line only do that.
+Let us calculate the maximum limit.
+So, since all of us already know that.
+I am writing it directly.
+Maximum limit.
+The mean.
+Plus 4 standard deviations.
+And let me also get the minimum limit.
+So, that will be mean minus 4 standard deviations.
+So, minimum limit is mean.
+Price per square feet mean minus 4 standard deviations.
+That is what we are doing.
+Right?
+So, now let me print maximum and minimum limit.
+What we have gotten as the values.
+Obviously, 3 standard deviations is the standard.
+But here I am utilizing 4 standard deviations.
+So, within these two values, most of our value should be there.
+Obviously, the minimum value became negative.
+Because we went a little bit extreme.
+But that does not matter.
+Now, let me quickly create a new data frame.
+Where I will only keep the people smaller than the maximum limit.
+And larger than the minimum limit.
+So, you can see larger than minimum limit.
+DF2.price per square feet greater than minimum limit.
+And DF2.price per square feet smaller than maximum limit.
+DF3 has been made.
+Quickly check the shape of DF3.
+DF3.shape 13047.
+So, after finally removing the outliers utilizing the percentile method.
+And after performing the 4 standard deviation method.
+We are left with 13047.
+That is the number of data set.
+We are left with.
+We began out with 13200.
+Removed some utilizing percentile.
+Removed few more utilizing 4 standard deviations.
+We can also try removing by 3 standard deviations.
+So, let me now make a graph.
+And let us see if our graph is better.
+If our graph is better now.
+So, pre-alty.hist.
+DF3.price per square feet.
+Let us take the suggestion that Google is giving to us.
+By pressing tab.
+The suggestion vanished.
+As soon as I accepted it, it vanished.
+It is giving me again.
+So, let me accept all of it.
+I accepted the suggestion.
+So, okay.
+We are not getting anything.
+As the output.
+Why is that?
+Okay.
+Maybe we can set the bin size as well.
+Let me set the bins.
+220.
+Then it will be better.
+Right.
+So, now our output comes.
+Now our output comes by.
+What happened by bins?
+Bins means the number of bars that I want to see.
+So, initially if I do not specify it.
+Then, yeah.
+Right.
+Now it is working.
+Maybe I forgot to run a block.
+Okay.
+Now it is working correctly.
+So, you can see.
+Now the data set.
+Now the graph looks much better.
+It is not exactly normally distributed.
+But it is much better compared to this.
+This is some extreme graph.
+We have only one value.
+And there are many outliers which are not being seen here.
+So, compared to that.
+Our distribution is much more normal looking.
+Much more better now.
+Right.
+So, I hope everybody is clear.
+How we perform this.
+If you have any doubts.
+You can ask me.
+You can revisit the recording of this session.
+I have provided you the data set.
+Now you know.
+How to remove outliers.
+Utilizing percentile.
+You know the math behind it.
+You know the code behind it.
+And you know the math behind standard deviations.
+Normal distribution.
+You know the advantage of median over mean.
+You know what is standard deviations.
+And how do you remove.
+You know.
+How do you remove the outliers.
+Utilizing the standard deviations as well.
+Right.
+So, yeah.
+With this we come an end of today's session.
+If you have any doubt.
+You can ask me.
+Otherwise.
+You can leave the session.
+We will meet.
+Next week.
+With something.
+Even more.
+Interesting.
+Thank you so much.
+For joining the session today.
+Kalja is asking.
+Why did you do four sigma.
+Just for practice.
+Otherwise do three sigma only.
+Raza is saying.
+Can you please share this file as well.
+Raza the code will be updated in the same file.
+Right.
+I did in the same file.
+So that it remains with you.
+No worries.
+I will share the link with you.
+Okay.
+Right.
+Thank you so much guys.
+Yeah.
+Thank you so much.
+I hope you learn something new today.
+Rachi you are asking about bins.
+So bins you simply specified by this.
+You can see currently the number of bars are less.
+So if I want more number of bars.
+I want more clarity.
+So I can increase the number of bins.
+If I make this hundred.
+Then you can see I am getting more granular.
+More granular data.
+More.
+So fine data.
+Right.
+That is how bins work.
+Yeah.
+Thank you everyone.
+You can leave now.
+If you have no further doubts.
+Otherwise you can ask your doubts in the chat.
+We will meet next week.
+Kalja let us see.
+I will plan something interesting for all of you.
+Right.
+Let us see what we will cover next week.
+I will plan something.
+It will be related to you know.
+Now we are on to machine learning itself.
+So it is going to be related to somewhat machine learning only.
+But.
+What will be the fun exercises that I will have to plan.
+Yeah Josh I can share the question.
+Hmm.
+So I am not going to go over.
+I will let you know.
+Just take it easy.
+I know.
+I am not going to waste your time.
+But the question is am I going to be able to pass it on to you.
+I want to know what you are going to use it for.
+Who are you going to be using it with?
+I am just going to use this.
+The help.
+Yeah.
+So you are going to use it.
+Okay.
+Great.
+I am going to know what you are going this time.
+And I am going to explain why you are going to use it.
+Do you want to see what is the application.
+That is.
+The application.
+Yeah.
+You can use.
+That is the application.
+Yeah.
+So I am going to use.
+That is what I am going to use this.
+okay guys so i believe there are no further doubts so i am ending the session for today
+once again if you have any doubts don't hesitate to book a one-to-one session the mentors are there
+to help you in your own personal time so we are going to meet oh i am going to meet you next week
+right so do revise what we studied today we studied yesterday as well these were pretty
+important things you need to study them you need to practice them once again so that they can
+finally come into your blood thank you so much guys for attending today have a great day bye

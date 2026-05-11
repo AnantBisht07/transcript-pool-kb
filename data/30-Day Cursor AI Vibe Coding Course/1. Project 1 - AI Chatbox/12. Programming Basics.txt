@@ -1,0 +1,34 @@
+# language=zh
+# probability=0.7817
+
+我们下一部分在强势股捕捉器做的东西就是要找到它打了的股票号码
+然后找回它的股票数据出来,然后再做一些数据处理
+这一部分其实也挺多事情要做的,也挺复杂的
+所以我们会和你补底,我们首先补底,刚才我们补了API是什么来的那段影片,你应该看过了
+然后因为我知道有些同学还没学习JavaScript,关于那些JavaScript是全部还没学过
+我就不是想你现在立刻学会写JavaScript,我只不过是想将中间的JavaScript
+中间的JavaScript
+中间的JavaScript
+中间的JavaScript
+编程的一些重要的概念,就很简单,一个很高层次的介绍一次
+你不需要懂得写,听一下原来有些这样的东西
+你看到的曲都大概,原来好像Jack说过是这种东西
+其实编程有六大概念,如果你去我们的全职开发课程会学的
+有变数,有functions,有efforts,有for,有avail,有object
+我们就先看了第一个,变数,英文叫variables
+我想你怎样呢,其实我想你看了一段Youtube片先,这段Youtube片就是这个Youtube片
+你可以开中文字幕来看,它就只是说英文而已,你在下面的链接看一看
+这段Youtube片我们再继续
+看完这段片,你大概都知道什么是变数
+变数其实就是,好像以前我们计数,小学生,X加1等于什么,等于10
+那X是什么,X就是9,X就是一个变数
+这个变数在programming里,就多一些元素
+因为你计数就是数字来的,X
+那programming来说,我们可以是string,string就是什么呢,就是文字
+就是这些变数,这个X可以存在文字,可以存在数目字
+可以存在boolean,boolean呢,就是什么呢,就是true or false
+就是true or false,就是一是可以,一是不行,只有两种而已,或者no,就是没东西
+那array和object就是另外两种东西,比较复杂,我不说了
+那这些其实我们叫data type,即是变数的data type
+那这个是programming第一个概念
+即是如果我们玩java script,我们就可能弄一些变数,然后存一些data

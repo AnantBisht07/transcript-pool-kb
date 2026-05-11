@@ -1,0 +1,604 @@
+# language=en
+# probability=1.0000
+
+Sellers are making almost a million dollars a year selling AI art as digital prints on Etsy.
+I started this business myself and in less than a year I got to $3,000 months
+and I built an automation system to let me do this in about four hours a week.
+This is a video about AI art and how to make money selling on Etsy,
+but specifically it's about how to sell less and make more with higher profit margins
+and less work than ever before.
+There is a brand new feature in this automation system that I just released
+that allows us to create bundles on autopilot.
+We're going to walk through it in this video so you can make more money in less time
+and start stacking up with these six-figure and seven-figure sellers.
+So let's get into it.
+One of the absolute powerhouses in the AI art space is Antique White Art.
+They've been selling for only two years, yet they have almost 70K sales.
+And that's not $70,000, that's 70,000 sales of AI art designs that they can list digitally
+and they just sell over and over on autopilot.
+So what does that translate to in revenue?
+Well, if we go to their Everbee research tool,
+you can see their monthly revenue estimate is 30K in sales per month.
+Profit margins with digital prints on Etsy is around 80 to even 90% in some cases.
+And so if we take that into consideration here,
+let's do $30,000 times 0.85 to be conservative with Etsy fees and stuff like that.
+So there's profit per month times 12.
+So that's 300 grand a year.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+That's a lot of money.
+Selling AI art on Etsy.
+And if you're using automation or scripts, which I'll show you in just a second,
+you can work for about four hours a week and truly achieve that four hour work week
+where you're making multiple six figures a year.
+But here's the thing.
+Although Antique White Art sells a ton of digital prints like these,
+let's take a look at their best sellers that bring in the most revenue.
+If we go to their listings tab here and let's sort by all time.
+Their biggest.
+Seller ever is a print bundle, another print bundle and yet another print bundle
+and then a print and then a bundle.
+So as you can see, what is this?
+Four out of their top five are print bundles.
+So what the heck is a print bundle?
+These are literally just frame sets where they take already posted art designs
+like this and this and this.
+Bundle it.
+All together into a frame set of eight.
+It can be anywhere from six to eight to 12 to 30 or more.
+And they sell it as one single listing.
+It's still completely digital downloadable.
+And the only difference is instead of maybe buying a print where you get JPEGs or
+something like a link specifically to that print, you get a PDF with a link to folders
+that each contain upscaled and cropped files for each of these, right?
+So we get a four by five for this and this and this.
+And then a two by three for this and this and this.
+Et cetera.
+And as you can see, some of these numbers are absolutely bonkers.
+If you could post one frame set and makes $70,000.
+I mean, I would do that every day of the week.
+You would just find a way to run as much water through that system as you possibly could.
+Right.
+And with this new automation, we're about there.
+So now that we've covered the background of frame bundles, let's get into how to automate them so you can make five,
+10 or really as many.
+these as you want completely on autopilot so the first thing we're going to walk through is how to
+get the files you need to create a bundle and it's really not that complicated so the first thing we
+need is a set of mock-ups to show off our designs you can see we have those right here it's actually
+pretty straightforward and we want to show off every art design and give it a chance to shine
+on top of that we also need our upscaled and cropped images so that's where these five live
+in these folders right here if we double click you can see that these are very highly upscaled
+into quite large pixel dimensions and if i zoom in a little bit you can see it's the exact same
+art design but just cropped into slightly different ratios and that's reflected in the file name here
+now this script that we're going to walk through in this entire automation system uses photoshop's
+bicubic smoother to upscale your files and at the end of the day that is all you need i know
+people try to make it confusing
+with gigapixel ai or other products out there but photoshop can do everything you
+ever need to do for graphics design including upscaling files it's the most reliable and the
+most affordable and it's just all done automatically as a part of this script
+so i would recommend avoiding any other upscale tools but it's totally up to you so now that we
+have an idea of what we're making let's go ahead and make it so this is the setup of the tempest
+automation script which you can get in the description right now and download for yourself
+it sets up folders like this
+input mockups output and a couple new ones if you've been using the script like tempest program
+files all we have to worry about is input and mockups mockups has a set for each orientation
+so for frame bundles i already have my mockups loaded in here okay it's the exact ones that we
+just walked through and you just have to give each of the frame sets a letter name so a b c d e
+if you really want to control and curate them we'll walk through that in just a second
+if you sort of just want an auto assign path that makes it easy just give them all letter names
+from a to z or however many you have like a through e here and then go on your way hit save
+on the mockup or ctrl s and then close it and make sure it's in that mockups folder okay so i've
+already done that for all these mockups so i'm going to go back so the very last step and probably
+the most important is the input folder so if you've been using the script before normally you
+can use a mockup folder for any art designs but in this case we're actually going to put in a big
+list of folders in this case we just have one and it's called fruit set of five and within fruit set
+of five we have five art design files some are horizontal some are vertical with this bundle
+automation it's smart enough to figure this all out so you can just throw in your art designs the
+assumption is that you've already posted these to etsy which is why these have the nice cleaned up
+file name and an index and then you're reusing them for a bundle you don't have to do it that way
+but it was designed with that idea in mind because why wouldn't you want to give your listing sort of
+two chances at success so that's actually all we need to do input is filled out with our folder
+mockups is filled out with our mockups and that's about it so i'm actually going to go
+into photoshop here so i just rearranged these so you can see them a little better and i'm actually
+just going to go into photoshop here with file scripts browse and just double click my tempo
+script and get this rolling so right when you do a double click it comes up with this run window and
+here's where we make our selections so i'm going to select frame bundle here and a couple things
+change as you can see i have the option to pick auto assign or manually assign okay we're going
+to choose auto assign in this case so we're not doing any matching the input art files that fruit
+set of five they're just going to get slotted in wherever they fit and it makes sure that the
+orientation is correct they'll never get placed into a wrong orientation like a horizontal and a
+vertical for example
+we do want to rename and index the files so what this will do in the input folder is it'll give
+this a prefix of b for bundle and then give an index so even our bundles we can keep track of
+because we want to have a good library of indexes and they all should be unique so it's v123 maybe
+we have some horizontals h456 maybe we post a couple bundles b789 so that everything has its
+own address and then on etsy that'll be a part of the title and we can find it later in our files
+so i think indexing is really important i'd recommend it you don't have to so we'll leave
+this at one for now and the one last thing i want to show is there's actually a new button
+in tempest this is a part of the 2.0 update and if we click it here you now have full control
+over all of the file names the file dimensions and even the number of files that get created
+so for example if i go to verticals here i can change the file names to be
+one by one
+and have that be 5600 by 5600
+and that's as easy as that maybe i don't even want any of these so i can x them out remember
+these are the cropped and upscaled images that will be resulting from our cropping step as the
+script runs so if i just hit save it'll commit this to memory if i open it up again and click
+uh vertical here you can see one by one dot jpeg is all we're going to create all right
+i'm doing this for vertical because we're going to run frame bundles and i want to leave that alone
+but you now have full control to pretty much customize this however you want
+so this is actually a pretty powerful update i know we're kind of glossing over it
+but this unlocks a lot of power for you as you're using the script so keep that in mind
+and one other thing is with bundles or google drive in general as long as you're not uploading
+your files directly to etsy you can actually uncheck this box here and you can hit save to
+save this as a part of the memory but what this does is it makes sure your exported jpeg stay under
+20 megabytes if you're uploading directly to etsy you need to have this checked tempest this
+automation script has logic in it to make sure that it's always under 20 megabytes as it's upscaling
+even if it has to manipulate the exporting a little bit it will always make sure it's below
+20 megabytes but if we uncheck this it's untethered and it can be as high quality and
+as big as we need it to be to reach these pixel dimensions okay so with all of our selections
+filled out let's go ahead and hit ok and run the script so right away it's doing some pre-processing
+because if i go into our output folder here on the left-hand side for frame bundles you can see
+it already created one for b underscore one so it added an index and a prefix fruit set of five
+and if we opened it up you can see it's already pasting our art designs into these mock-ups
+completely automatically right i'm not i'm not doing anything i'm just letting this happen
+and it knows to put the right art design into the right spot
+meaning i can copy and paste and paste all these scenes into multiple windows and all of this is
+already there's no장이's work here and that's it i've got this all right let's go ahead and go ahead
+spot these are both horizontals right and it actually does a round robin approach so
+it tries to have the most even spread of your art designs as possible and not reuse them
+as much as it can okay in some cases that's going to be one of each like this and in some cases it
+will reuse like this one has the cherries as the vertical we only had two verticals so then once it
+gets to this mock-up it's going to reuse the cherries once it kind of shuffles the deck right
+and at that point it's actually done with all the mock-ups and now it's moving on to the cropping
+and upscaling so if i double click into one of these you can see it's got all the right ratios
+they're all the correct sizes uh right here that we provided and because we unchecked that box
+they're actually over 20 megabytes which is good it means they're the highest quality possible
+and the whole point is that because we're uploading to google drive these can be as big as
+we want we're not limited by a 20 megabyte limit like we are in etsy so the script is actually
+completely done so we're going to go ahead and go ahead and go ahead and go ahead and go ahead and
+and the last thing to point out here is it crunches these input file names when it creates
+these folders so like a bowl of ripe plums with one half bitten on a garden right cropped images
+so it sort of creates this slug based on the input file and this will come into play later
+so we'll show this in just a second and now we are completely done with this tempest script
+everything is prepped and ready to go now we can get to the uploading and that is through downpour
+the bulk upload
+software exclusive to the ai art sellers collective so now we're in downpour and this is
+the most powerful piece of this automation suite that you get access to in the community so i've
+already filled in this entire template google drive is on we have our thank you pdf loaded
+i filled in my mock-up names i have a reserved slot for the pdf that's where that will get
+uploaded to etsy and i have my google drive file names so these are the cropped and upscaled files
+that we just walked through even though we have multiple folders full of cropped files all we
+have to do is specify the names of these files two by three three by four four by five once in this
+google drive file name section and it will be able to process the tree of folders because they all
+have these same cropped and upscaled file names okay so hopefully that makes sense so all of
+these have the same file names so two by three three by four two by three three by four even the
+horizontals so with bundles they have the same file names regardless of the orientation however
+obviously they're flipped right for that one versus uh this one which is a vertical it's still
+called three by four even when it's vertical or horizontal okay so that makes it easy for the step
+so we only have to provide these five okay and that's actually all there is to it i've been a
+programmer for over 10 years at this point and i just try to make downpour as simple as possible
+while still being as functional as it needs to be so at this point everything's set up let's go
+ahead and drag and drop this entire batch
+by going back one folder and just dragging and dropping this folder right here in the drop area
+okay so it takes two seconds to process all the files and now it's doing a couple things so let's
+go a little fast it's uploading all the mock-ups it created google drive folders but up here you
+can see auto writing bundle folder names okay so so i don't know if you saw that maybe we'll
+do an instant replay but it just changed that folder name from whatever it was to a bowl of
+purple plums okay b blueberries and rustic bowl c watermelon slices with basil d cluster of red
+cherries e green grapes on table okay so these are really nice folder names compared to
+bowl of ripe plums with one half bitten on garden blueberry scatter over cracked ceramic
+sliced watermelon fresh basil on stump like you see what i'm saying here cluster of red cherries
+cluster of deep red cherries heaped casually like so these are the prompts for mid journey
+why they're in the file name it's helpful for the ai that we're using here to analyze as well
+as the image so it's looking at the image now and um it's helpful reference and context for the ai
+but we need the ai because we want to make something a little bit more kind of human
+readable than these sort of ugly file names because the customer is going to get delivered
+to this folder and they're going to see these super nice names like oh i only really wanted d
+and e that i wanted the grape art design
+sign so they get to their folder and they're like oh there it is e green grapes on table right
+i just tried to make it as easy to use as possible while also giving customers the best experience
+right so we can all grow bigger better businesses by using these tools that's the whole point so
+everything is already processed so now we can initiate step two which is the google drive step
+so if i click this you can see that we have a new folder called test red redwood prince b1 that's
+the name of my shop b1 is the bundle if i open it up there's nothing in there okay i'm going to go
+ahead and click upload to google drive click yes and it's going to kick this off okay so now all
+of these are now processing and uploading to google drive these are all fine these are the mock-ups but
+the google drive files are now uploading you can see it goes pretty quickly and if i yeah so i
+don't even have to refresh here's a it's already been created bowl of purple plums and our art is
+currently being uploaded as we speak okay so pretty cool stuff there um looks like a is done b is now
+going i'll make this bigger so it's sort of just doing this automatically and we're just doing
+this for one bundle here you can see we could have done 10 bundles and it would have done this all
+automatically so that's why i love this automation and why i built this thing in the first place
+and essentially that's all there is to it once this completes so it just got to 100
+if we scroll up something pops into the listing file section
+and that is actually our shared link pdf so this is all that gets uploaded to etsy
+so you can see there are so many different things and we have a lot of them that we can
+see here you can see that we have listable order lists we have listable files we have listable
+folder lists we have listing images listing files and this pdf points to these right which
+is actually this folder it points to this okay that's fun um so if i click my pdf preview right
+Etsy. And then they can just see all these. So they'll, they'll have seen this. So they'll see
+this listing on Etsy. I think it looks amazing. Click purchase, download a PDF, which is exactly
+this. This is the only file there they'll get. And then they'll click this button right here
+and get set right to here. And here is their digital downloads, right? All prepped, all nice,
+beautiful names, super easy to understand, no friction, right? And they're all the high
+upscaled versions, right? Cause we didn't have to limit them to 20 megabytes. So they're as high
+res as possible. And if you really wanted to in the script, you could have made these 10,000 by
+10,000 pixels. You can make them as big as you want. The sizes that are preloaded are what I
+recommend, but you can kind of take this and run with it at this point. So I hope you can see how
+easy that was to get all that prepped and set up. The very last step is to upload all this to Etsy.
+And there's actually one missing piece I haven't talked about yet, which is the title and tags.
+And you guessed it.
+We actually have AI integrated into downpour here to write our titles and tags for us as well.
+So in this AI auto generate tile, I'm going to pick my first kind of biggest mock-up that shows
+off the frame set the best number one here set of five. So I'm going to select this as my reference
+image. I could give it notes. I could say this is like a frame set, but it also knows it knows that
+this is a bundle. It categorizes it. And then I can click auto generate. And in just a couple
+seconds, we'll get a title.
+So let's say we want this to be just like a whole box. So I'm going to go ahead and pay it to
+my web development client here on page one. And we're going to pick this and then drag this into
+our tree, set this up. So this is our new tag line. And as you would expect, this is a
+bunch of different straightforward elements that we could have done with this. So let's say
+we want to select this as our second page and drag this out. So hit save and then we'll go ahead
+and click save and then drag this to our page. So here's the final page that we're going to get
+here. And we're going to click save and then we're going to add to this with our new tag line here.
+And here we go. We've got a new page. We've got an old page, we've got a new title, which is
+vintage fruit gallery wall art set of five printable kitchen decor rustic fruit paintings
+farmhouse style wall art digital download one that's that's perfect so it includes the index
+so we can find these later so we can just find our listing on etsy and understand that it is listing
+number one if we need to go back into our files we'll know that we can just look for b1 okay so
+that's the whole point of the index um vintage wall art footprints printable decor wall art
+gallery set digital art set this is great and now that this is all done our upload warnings and
+errors have gone away and i can literally just click this button upload this as a draft listing
+downpour only uploads drafts it saves the best for last for you to post them um and it's already 50
+done let's go to our shop here like this go into my draft listings and as you can see it's just
+popped in right here it has price
+quantity everything we filled out in downpour all the images uploaded our pdf is here i can download
+it it looks perfect exactly the same as it was sends us right to our folder descriptions included
+price quantity there's an optional selection to include the index in the sku field as well
+tags you can add these attributes right in downpour as well and you can see the upload
+is successful
+so that's all there is to it if we go back we can click this click publish and send it off to be
+on its way making sales and again we could have done this for one bundle like we just did
+or we could have done it for 20. it's really limitless what you can do with automation like
+this but now let's get into the next thing we're going to automate in this video
+so when we ran the script earlier there were two radio buttons
+one was to auto assign and the other was to manually assign our art designs and we could
+get a little more of a curated approach and we could get a little more of a curated approach
+so let's walk through that in case you want full control of where your art designs go in the mock-ups
+but you want everything else to be automated so if i open up my mock-ups here for the frame bundles
+here's an example you can see a is this horizontal image okay so like i said before they
+just have to be named an alphabet letter like a or b but you can do it a little more intentionally
+in this method so i'm going to have a be the horizontal up here but check this out if i open up
+and i see this does it always salt like so we can choose this is the horizontal
+to be like this and we can switch it to position select list
+okay i have a little decent size here but i'm going to add here my keyboard so like if you're
+or anything i already pre-loaded everything before we ran the script the first time i'll double click
+it to get it running and we're going to do everything the exact same except for two things
+this we're going to select frame bundles like we did and then this we're going to select manually
+assign okay so that's the one difference the second difference if i go into my input we now
+have summer set of five okay but remember if i go back to output for bundles we already have b1
+fruit set of five so the one other difference is i'm gonna make this
+two okay we want it to start incrementing at two we want it to start indexing at two
+right because we don't want to have two b ones we want to have summer set of five become b2
+in fact let me show you this once we run it so this is selected this is two everything else
+can stay the same this is all good this is unchecked close that now i'm going to hit okay
+and you can see right away we now have b2 it does that automatically and now it's doing a little
+bit of pre-processing but it's actually doing some extra processing so if i go to frame bundles it
+hasn't even made the output folder yet it's just doing pre-processing and now check out what it
+just popped up with so this is the manual assign method okay match the designs and folder b2
+somerset of five the largest mock-up needs five slots type in letters you care about abc for the
+first five images leave the rest blank if there are more and i'll auto assign them so it looked
+at all of our mock-ups found the one with the most alphabetic slots which was five that set of five
+and that's sort of the champion mock-up and the way the script understands that okay
+the most art designs we have to assign is five because our biggest mock-up has five slots okay
+that means every other mock-up has less than five so the script makes it easy it splits up
+verticals and horizontals so it's going to be less than five and it's going to be less than five
+so you know which is which so for example let's do our verticals b and c we can see the v kind of
+keyword prefix here so i'll say that i wanted this one to be b maybe i wanted this one to be c
+and then oh i think i wanted you know this one to be a and this one to be d and i could assign
+this one to e i could just leave it and it would auto assign it to e um and i could even like
+delete more of these and it would auto assign them right so let's just do this for now and then hit
+okay does that make sense so let's just do this for now and then hit okay does that make sense so it's
+can auto assign the ones that you leave blank it'll always still try to find the right orientation
+make sure that these go into a horizontal slot because they're horizontal
+so you could leave this entire thing blank and not give any of these rankings
+and just sort of have it randomly assign letters to each one so one will be a one will be b and
+just as a side note this is different from the first step where it did the auto assign
+that purely does a round robin it might have one arc b a and one and one art b b or d in another
+one okay so it doesn't honor those letters in the auto assign method it's complete round robin even
+spread shuffle the deck type thing whereas this one it honors it so we could do random by leaving
+everything blank or we can assign everything manually or do a hybrid approach like this
+so i'm going to do this if you have a ton of designs this is actually paginated um with like
+a next button too um but yeah we'll leave this for now and go ahead and hit ok and it's just going to
+give you all of our options in focus i'll just click save and that's it so that's it now you
+can see it created the output folder if i double click in it's currently prepping our mock-ups
+and adding our art designs to them there's one right there and if you remember a was actually
+at the top here so it honors what we rank them it's a way to have full control over your mock-ups
+and this will end up being a in the cropped images
+The fact that this is called A in your buyer's folder
+when they get to that Google Drive folder
+isn't make or break,
+but it's just sort of for you to have that consistency,
+especially if you're gonna be the one using this
+in the manual assign route.
+Talking to the over 100 sellers
+using these tools in my community,
+it was exactly 50-50 of,
+I want everything assigned randomly,
+I want the round robin,
+versus I want full control, I want consistency.
+So that's why we added both.
+So this should give you everything you ever need
+and you can kind of pick one of the two camps
+or do a hybrid approach, like I mentioned.
+So this is now completely done
+and we're actually in that same exact boat we just were,
+where we have these big folders
+full of upscaled and cropped files,
+as well as these mock-ups all prepped and ready to go.
+So we can actually go right back into Downpour
+and do this exact same thing.
+And you'll see how it all just snaps in.
+It literally takes five seconds to get all this loaded.
+And then you can walk away from your computer
+and just let things upload to your Etsy shop,
+ready to make sales.
+So if I'm just gonna scroll all the way down,
+everything is already prepped and ready to go.
+Like I mentioned.
+And if I just go ahead and go back folder,
+I'm gonna grab B2 here, drag it in like this,
+let it process.
+Remember, everything is set up.
+It already knows what to look for.
+So it's auto-writing our bundle folder name.
+So A, Straw Hat resting beside fresh marigolds on a,
+right, kind of made sense, kind of didn't.
+Boom, Straw Hat and marigolds.
+So much simpler, so much easier to process.
+And if you wanna be super turbo, you can do this.
+Select set of five here,
+go generate and then auto-upload to Google Drive.
+Once it's done, we got our title and tags here.
+Number two, it's now uploading to Google Drive.
+I'm gonna click auto-upload to Etsy too.
+So that once this is done, it starts going to Etsy, right?
+Now I'm done.
+Now I can go walk away and go on with my life,
+spend time with family, go out to eat,
+do whatever I wanna do.
+Like this is a fully complete background process
+at this point.
+And remember I could drag and drop both of these B1 and B2
+and just let it ran.
+Or 10, like 10 different bundle designs.
+And then we can go ahead and visit this folder
+and just check it out.
+Here's B2.
+And you can see it's just uploading as we speak.
+It's already almost done.
+I've given a lot of juice to this downpour backend
+so it can upload pretty quickly.
+And yeah, I mean, that's pretty much it for this one.
+So that's the manual assign method.
+It gives you full control, a little bit of consistency
+if you want your bundles to look congruent across your shop
+and be able to pick favorites.
+And once our bundle set is complete,
+we can actually just go right to Etsy
+and check it out once more.
+If I refresh the page, you can see,
+here's our second bundle set, right?
+Same quantity, same price,
+just like we all set up in our template.
+Mockups look great.
+Here's our PDF, description, price, quantity.
+And if you download this,
+we will be delivered right to our Google Drive folder
+as if we are a customer.
+And there's all our files, right?
+If I go to B, there's my perfect art designs,
+ready to download, ready for me to print out at home.
+Yeah, just all perfect.
+And just to show sort of the structure here,
+here's the Google Drive folder.
+It makes one for your shop.
+It makes a folder for all of these different orientations.
+And within bundles, you can see our two folders, right?
+So it's all neatly organized in your own Google Drive.
+You can use multiple shops with this software.
+By the way, that's a question I get a lot.
+You can use multiple shops.
+You can use multiple Google Drive accounts if you want.
+Yeah. It's just really modular.
+And kind of like a snap-in solution.
+So I just want to show two final tips and tricks
+that I think you'll want to stay for
+because they might help you
+if you ever get into one of these situations.
+So the first tip is that
+Tempest actually saves your manual assignments
+every single run.
+So if I do a file scripts browse once again,
+I haven't changed anything about our setup
+or anything after we just did that upload.
+It's all the same, right?
+So here's our output folder.
+Here's B2 that we just dealt with.
+Here's our input folder.
+It was B2.
+It got renamed with all of our designs.
+So let's say I added a new mock-up
+or let's say I added a different cropped orientation.
+I also want to include one by ones
+as one of the cropped files in this advanced section.
+I went to frame bundles.
+I added one by one.
+I hit saved, right?
+I just want to run it again.
+That's the goal here.
+So if I click frame bundles and do manual assign
+and I'm actually going to click no
+because I'm rerunning the script.
+I'm going to look for another class.
+So you can see here is a class that takes me
+to the right!!!!
+Let's say for an input folder that's already been named.
+But check this out.
+If I leave everything else, the same,
+I can click okay.
+And it pops up with a message saying
+found previous matching for folder B2 set of five
+use previously used matches.
+So if we click, okay, here,
+remember we did the manual assign method.
+But if I hit yes, it's going to use those same rankings.
+So everything stays extra congruent across multiple runs,
+So this is one of the benefits of Tempest Memory,
+which has just been added in this Tempest 2.0 release
+with the art bundles.
+And on top of that,
+it also commits your mid-journey name to memory.
+So the first time you type in your mid-journey name
+into the script, it'll save that to memory,
+no more editing the script by hand or anything like that,
+as well as doing the custom sizes
+like we've walked through.
+So now the very, very last thing I wanna say
+is actually related to Frame TV,
+which is something I haven't talked about yet.
+So if I prep my Tempest script,
+for Frame TV, so I'm gonna swap out my mock-ups
+and add some new input files in.
+So I just added in a Frame TV bundle into the input folder.
+You can see it here, Frame TV set of five.
+Okay, looks great, nothing crazy.
+Obviously, Frame TV art is all the same.
+It's 16, same orientation, it's 16 by nine.
+And that actually makes things easy.
+So with the script, it's a little bit different.
+There's no orientation mapping or anything like that.
+But there is sort of this override, like short circuit.
+Okay, so if I go ahead
+and run the script here.
+I'm gonna select the exact same stuff that I just did,
+Frame Bundle.
+Let's just do auto-assign to make it easy.
+And yes, we can rename them.
+I'll rename this as three.
+In my input folder, we'll show that in action.
+Everything else, we're all good.
+And just note here, like Frame Bundle is all these normally,
+but Frame TV, a lot of frames, sorry, Frame Bundle.
+So art sets are these orientations.
+But if we do that, we're gonna get a lot of frames.
+So if we have Frame TV Art Designs in 16 by nine
+in the input folder, it's a short circuit.
+So I'm gonna close, I'm gonna hit okay.
+You can see it adds it as B3.
+This is the input folder.
+So if I go to the output folder
+and then go into Frame Bundles,
+it's still going into Frame Bundles,
+even though it's Frame TV.
+You would see B3 right here.
+If I open it up, it's adding into our mock-ups.
+These were just single mock-ups, but check this out.
+So here's A, there's only one upscaled, 4K,
+4K file included into the cropped image folders,
+because that's all we need.
+For Frame TV, we only ever need one cropped up.
+It's not even cropped.
+It's just an upscaled 16 by nine image, okay, in 4K.
+So that's one, it's called Frame TV Art.
+Here's two, Frame TV Art, Frame TV Art.
+We didn't pick this, right?
+This didn't follow the rules of our Frame Bundle
+for the four by five vertical and five by four horizontal.
+It's a short circuit.
+So if the input folder is a 16 by nine Frame TV Art,
+it just does this for you,
+because that's all you'll ever need.
+You will only need a Frame TV Art design in one 4K JPEG.
+Okay, it'll do all the mock-ups with the same stuff.
+If it's A, B, C, with the letter names,
+and you can do the manual assign
+where you assign one to A, B, C, D, E, F, G,
+all that stuff.
+But the cropped and upscaled images
+will only ever be one 4K JPEG, okay?
+It's exactly what you need for Etsy.
+So just a little kind of, maybe that could be called a gotcha.
+It could be called a gotcha or something,
+but I added it as sort of ease of use,
+because then you just don't have to worry about it.
+If you're doing a Frame TV set, it's all automatic.
+So again, just kind of sticking with the theme
+of trying to make it intuitive and as easy as possible,
+because then, like, I didn't want to make
+another radio button to choose
+whether you're doing Frame TV or not for a bundle.
+It's just all automatic.
+It figures it out for you.
+And that is actually all there is to it.
+At this point, we could drag and drop them into Downport
+just like we did, and it would do the exact same thing
+where it would rewrite these with AI,
+upload them to Google Drive,
+add these to the listing,
+add the PDF with the link to all these to the listing as well,
+write the title and tags with AI,
+and then we'd be on our way.
+And again, we're just doing these for kind of one-offs,
+like one bundle at a time.
+We could have done all these at the same time
+or multiple Frame TV sets at the same time,
+and just took it and ran with it
+and let all of this happen automatically.
+You can let the Tempest script run overnight
+or while you're out getting groceries.
+And then once you come back,
+just drag and drop it into Downport
+and do the same thing there.
+Just let it run while you're doing other stuff.
+So yeah, this is the system I've used
+to hit 3K a month selling AI art on Etsy.
+And we are now officially at the point
+where we can mimic these high level sellers
+like Antique White Art, right?
+With their $74,000 frame set and 30K a month in revenue,
+all automatically.
+We now have automation to give us a shop just like them,
+but working an hour a day or less.
+All we have to do is design the art
+and everything else gets done for us
+on this sort of digital conveyor,
+which is what I built.
+So it really is an automation system
+that's totally in its own lane.
+I haven't seen anything else like this out there.
+And that's one of the reasons why I built it
+because it didn't exist anywhere.
+And as a seller myself,
+I just, I knew this stuff could be automated.
+So I built the system myself.
+So thank you so much for watching.
+I'm super excited for you to get your hands on this.
+I think this is gonna be a total game changer
+for the AI art sellers community.
+And those of us using the system
+will be able to move light years ahead
+of other sellers on Etsy.
+So super excited.
+Let me know if you have any questions whatsoever.
+Otherwise I will see you in the next one.

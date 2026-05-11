@@ -1,0 +1,81 @@
+# language=en
+# probability=0.9907
+
+Hello and welcome to another edition of TJPlaysSM AI Stuff. In this edition I want to talk a little
+bit about Figma MCP and what it can do and what it can't do and I want to talk about
+some frustrations that I've had with it and I've thought about this video a couple of times and
+how to best approach it and I might have to do a couple of parts and this will just be the first
+part where I just kind of like I'll just spill it all out and then and then we'll see where things
+land and maybe I can gather some feedback to see what's most helpful for people to understand
+what's going on here and the importance of what this new feature I'm about to show can do. So
+the first thing I have right here is Cloud Desktop because I feel like that's the easiest
+to demonstrate some of this stuff in because you're not staring at code, you're not staring
+at a CLI.
+You're actually looking at a little chat interface that has the ability to interact with local and
+remote MCPs which is mainly what we're going to be working with here today. So if you look inside
+here I have a couple of MCPs hooked up. I have this Figma console MCP and then I have this the
+standard Figma dev mode MCP connected here. So first I want to, can you please establish a
+connection with the Figma console MCP?
+And provide a status.
+So Figma console MCP is something that we built that helps give the Figma dev mode MCP a little bit
+more support than just what's provided from the Figma dev mode MCP. Figma dev mode MCP is great.
+Don't get me wrong. I love it. We've been working with it for a long time and we're working with
+several flavors of it in
+our programs. We've had a lot of feedback from our people. We've done a lot of research on it.
+It gives us some really good
+information. It doesn't give me all of the information we need for certain things. So this is,
+we built this tool called the Figma console MCP and it does a lot of what the Figma dev mode MCP
+does. But it doesn't make any assumptions. Which is a lot of what Figma dev mode MCP does. So we're just
+the Figma console MCP and it's pulling up the altitude system which is what I
+have back here this is the altitude design system this is our design system
+and it's telling me all this information about it I had these active workers
+running on it it's telling me it has access to this is key it has access to
+the plug-in console logs so if you're looking to generate it like in my
+instance we're doing some fairly complex Cigma plug-in development so
+it's important for if we're using an agentic AI workflow like we're using
+cloud code to help build these plugins that that cloud code has access to the
+Figma desktop plug-in console logs because it needs to be able to console
+log out errors or run errors and all that I'm going to do is I'm going to
+reports and then read what those reports are and then determine how it wants to best react to those
+reports so if it notices an error or if it notices that it is or isn't getting caught in a certain
+conditional then it'll react to that and then kind of feed itself in this little endless loop not
+endless loop eventually there'll be an end to it but it'll feed that context back into the llm to
+make a good decisions better development decisions in order to make that error go away or catch
+that certain condition that needs to be caught so this just asks for a status it's giving me all
+the information here and right now the highlighted the currently connected one right here is the
+altitude design system so i could say something like use the figma dev mode mcp to gather the
+token architecture data and so i'm asking for the figma dev mode
+mcp
+mtp so it's it uses its get variable deaths but the problem is that it doesn't the figma dev mode
+mtp doesn't have that information and sometimes i want that so it used the figma dev mode mtp to
+try to get this data that it can and then now it's resulting to our plug-in i'm sorry our mtp
+the uh the figma console mtp because this is important data that i need it's nice when you
+have something like the figma dev mode mtp to be able to return what what feels like opinionated
+markup uh or uh or opinionated development code back to the ai but what's happening is that the
+ai is receiving react code with tailwind classes and properties uh attached to it and then it has
+to interpret that and then kind of like reshuffle it and then and then it's going to be able to
+then have it conform to the way that your intentions are when you want to build if your
+component library is all tailwind in react then you're probably going to be fine but most aren't
+exactly the way that the mtp is returning that information to you you want to be able to
+interpret that as web components or angular or twig or raw html and you want to use different
+styling methods like emotion or or sess or standard bem style
+uh classes so it went through here it looked for it said let me try the dev mode mtp to get
+these variable definitions couldn't do that it tried to pull this metadata couldn't do that and
+then it said let me go ahead and try the figma console mtp and then it did that and it pulls
+through and it does this pretty deep research into the the the altitude design system the one
+that's currently focused and then it pulls down this information which is super important for
+when the ai is making decisions
+on how it needs to style accurately the output from what it's gathering so uh and then i can go
+on and on and talk about the development portion of this that's why i want to put this in a couple
+of different uh a couple of different um uh parts but this is just kind of a a preview of what i
+want to show i think what i'll do is i'll record another demo that takes this another step further
+into the actual building of components uh maybe i could show you no i'll wait for another one
+because i want to show you what the figma dev mode mtp is returning with uh when you're when
+you're providing a link to a canonical component piece versus what the figma console mtp returns
+and then what does you can ask the ai which does it prefer does it prefer to the the figma dev mode
+react code that it that it returns or does it prefer the json payload that has the data object
+that defines that component anyway um i wanted to keep this short but uh i'll post this up and then
+let me know your thoughts and i'll post a couple of more videos and then i'll probably put this in
+like a much longer uh kind of state of the state blog article that i'll uh i'll put somewhere but
+uh yeah let me know your feedback uh curious to hear what you think
+about the figma console mtp

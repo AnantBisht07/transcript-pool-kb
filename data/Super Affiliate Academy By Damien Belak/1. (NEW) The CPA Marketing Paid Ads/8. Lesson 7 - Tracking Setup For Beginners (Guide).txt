@@ -1,0 +1,103 @@
+# language=en
+# probability=0.9922
+
+okay guys welcome to lesson number seven tracking setup for beginners using s2s
+postback URLs I'm gonna give you guys more than one option so I'm gonna show
+you how to set up tracking using at sterak Galaxian and I'm gonna be using
+CP AI and CPA role in this lesson it's mostly the same for all networks for
+advertising networks it really is the same process so make sure to listen
+carefully watch this lesson and once you understand how to set this up it's
+gonna be like easy for you guys using different networks as well so let's go
+over to at sterak and first of all before when you have accounts with
+sterak or Galaxian and you have accounts with CPA networks like CPA or
+CPA role the first thing that you want to do okay the very first thing is head
+over to the menu bar and you will find
+the postback URL alright so come on and there you guys go you'll have a postback
+URL on its terra click on tracking click on conversion tracking okay and here you
+will see a generate postback URL tab okay so this page right here and for
+Galaxian you'll find the postback within your campaign section and click
+on postback and there is your postback URL
+okay so the first piece of the puzzle is your postback URL within your
+advertising network and they will also give you a written guide on how to set
+this up okay so you can also read it read this it's like helpful I always
+check this out and how it should look and in a sterak it looks a bit
+different because they give you options to set up your tracking directly in
+a sterak but I'm not gonna be talking about this in this lesson because you
+guys want a free option so I'm gonna give you a free option and that is true
+your s2s postback URL so to generate your postback URL inside at sterak all
+you have to do is click on custom click on simple postback and click on generate
+postback so this is my postback URL for my account as you can see this is my
+username and this is your postback URL
+okay now copy the postback URL and paste it in your tracker affiliate networks
+account following their instructions match macros or tokens between your
+tracker and a sterak for accurate reporting so you need to match you need
+to match macros because every network every advertising network has different
+tracking macros for example so by the short this parameter right here is the
+main macro for transferring conversions so
+you will have to match this macro from inside your CPA network so let me
+demonstrate how to set this up using CP AI so this is my postback URL so I'm
+gonna copy it I'm gonna head over to my CPA network and I'm gonna go over to
+tracking tools okay so this is my tracking tool section in CP AI and
+here is my URL okay so this is something I've already done right so
+this is already set up so you're gonna see nothing right here it's gonna be
+blank for you okay so why you want to do here in your tracking tool section in
+the URL tab you want to paste the post back that you have copied from at sterak
+so I'm not gonna copy it once again head over to CP AI
+paste it inside there and what you want to do now is okay look at this guys what
+you want to do now is delete this last macro okay delete this last macro so as
+you can see for post back URL click ID and payout metrics should be replaced
+with metrics used in your custom tracker so all I would do is head over to CP AI
+remove this macro just as they state on their page and I'm gonna click on tokens
+and as you can see guys click ID and all I have to do is now is just click on it
+and that's it click on save and that is my s2s post back setup okay so now I
+will just click on save and that's it so this is how you do it using at sterile
+CPA
+and now let me show you guys Galaxian so head over to Galaxian once again click
+on campaigns click on post back and this is your post back URL you want to copy
+it and as you can see once again the same process change partner click ID
+token in accordance with click ID macro in the system of your tracking platform
+it should look like this alright so like this and here on the last pair
+equals where you can see equals here you will enter your CPI networks or
+trackers macro so I'm gonna copy it one more time I'm coming to delete this
+trigger and now click ID equals and click on click ID token so this is the
+very very simple way of setting up your tracking using s2s post backs and
+matching macros so that's it
+so all I did was went to my advertising network
+grabbed and generated my postback url and replaced the last bit right there the last
+macro right there and now it's matching so click id equals click id token with this one right here
+and when we check this out it should look like this postback report postback equals click id
+equals and partner click id token right this is our partner click id token so this is set up
+correctly okay and if you're not sure and if you're using a different network then just reach
+out to your manager and let them know hey is this set up correctly send the postback url and they
+will let you guys know okay now let me guys show you how to set up tracking using cpa roll for
+example so i'm going to go to cpa roll so head over to your menu bar right here click on postbacks
+okay as you can see i already have a couple of postback set up right here just click on new
+postback
+active conversion global delivery method postback and you want to make paste it inside there so
+once again just go over to add sterile or galaxy and whatever network you're using
+you want to copy it head over to cpa roll okay paste it inside there you want to delete
+this part right here now you want to click on add macro and the first one right here is responsible
+for conversion transfer so sub one and now you can click on add okay and that's it simple as that
+and as you can see i've set this up active active which is atsterra all right sub one
+this is roller ads right so this is the postback from roller ads all i did was replace the
+macro with sub one and this is track profit this is some kind of tracker
+and uh as you can see sub one is included as well right here so this is how you set up your
+tracking using s2s postback simply just head over to your advertising network copy your postback url and you're ready to go
+head over to your cpa network paste it inside um the tab where it's required and add the required
+macro that will match the click id macro okay now all of the conversions within your advertising
+network and your cpa network will be transferred so every time you get a conversion in your cpa
+network it's going to be transferred over to your advertising network and this way you will see
+um all of your conversions impressions where they're coming from for example let's go over to
+statistics okay and you can group these by zones os browser format geo city connection isp creative
+browser version now i'm going to be going over tracking statistics and optimization the later
+lessons but here you guys really can see all the things that you can track you can track the geo
+where your conversion came from the city the connection what isp they use which
+isp they use which is the creative they clicked on what browser version they're using the browser
+the os zone everything okay so this is why you need to set this up so this is how you set up
+tracking for beginners and in the next lesson i'm going to show you how to set up tracking
+for more advanced affiliates using a expensive tracking tool like cpv lab pro now if you're a
+beginner and you don't have money to invest into tracking tools make sure to watch the next lesson
+um
+so you guys can learn about
+these expensive tracking tools and that you can use them in the future as well so don't skip
+the next lesson make sure to watch it as well

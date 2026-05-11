@@ -1,0 +1,469 @@
+# language=en
+# probability=0.9990
+
+So I've been playing with this new AI IDE called WinServe for the past few days.
+Even though this looks familiar like any other AI IDE, it does feel very different when you actually use it.
+One of the key things that WinServe is doing particularly well is context awareness.
+If you ever use Cursor to implement some feature to existing projects,
+one thing you will quickly realize is that Cursor often didn't really understand the project structure very well.
+Even though you set up a project and ask it to build an app,
+it often has no idea about what type of project it is and where it should create the right project file.
+Not to mention if you want to ask Cursor to add a new feature to your existing code base,
+it almost guaranteed to fail because it generally didn't really understand the dependencies of different files.
+So how is WinServe going to be different?
+So this is a WinServe interface.
+It looks pretty familiar like any other AI IDE.
+You can build any files, try to do things like autocomplete.
+But what's really magic is this Cascade feature.
+So Cascade, to some extent,
+you can consider that,
+as like Cursor Composer.
+It is an agent that can create files, run commands, and understand your project structures.
+And it might look similar to any other chat with code-based interface.
+But once you try it, it does feel a little bit different as it is really aware of the whole project structure,
+the environment it is in, much better.
+As a quick example, I have this Next.js project already set up with certain file structures.
+I can just prompt WinServe Cascade to build out the web app.
+And without prompting it the current file structure,
+it will be able to create files.
+For example, if I wanted to create a basic text-to-image platform,
+I can just take the documentation from Flux model that is hosted on Replicate,
+copy paste the whole doc directly,
+and then add a simple prompt above the text-to-image AI model hosted on Replicate.
+Help me turn it into a web app using Next.js and Chassian.
+I already set up the project in my app folder.
+And you will see that before you implement any code,
+it will firstly try to analyze your project structure to understand where to create which files.
+It identifies that the Next.js project and Chassian components are already set up.
+And next, it will also show this UI asks me for approval to run certain terminal commands.
+So it is able to actually run command directly.
+And if I click accept, it will run command and get a result.
+If there's no error, it will continue.
+But you can imagine if the command line returns error, it will also be able to self-reflect and fix the issue.
+If you check the project folder on the left, everything has been created in the right place, as expected.
+And you will know that there is a components folder already.
+So all the new components will go under that folder.
+And if we open this app, it is also running too.
+And apart from those project structure, it actually keep track and understand all the change that human is making alongside the AI.
+For example, I can go to this component and change the name of this function to be text-to-image-form instead and save this.
+And obviously this will cause errors since all the variable name is wrong.
+But I can actually just go.
+Go.
+Go.
+Go to Cascade and say continue without giving any problem.
+It actually understand and notice that the component name has been changed from image generated form to text-to-image-form.
+Then it start refactoring the whole code base to making sure everything has been updated and using the new name.
+And it also propose update the file name to reflect the changes as well.
+So this was really big hub moment for me.
+And that made me realize why it is important to build an IDE instead of just a Visual Studio plugin.
+Because now they can understand so much better what the user is doing and get a lot more contextual information like the change they make, which file they are on at the moment, or even have sandbox environment to get direct feedback from the console.
+And another thing I experienced while I was using WinServe is that there was one time I got a bug in the application that I'm trying to build and then asked WinServe to fix it.
+Then what I observe is that it actually started to reflect and iterate its own solution.
+So it generated a fix at the beginning.
+And then.
+And then later it said, let me try another approach since the previous one might still have issues.
+So it tried another version.
+But after that, it tried again.
+It says, let me try one final approach that should work more reliably.
+And in the end, it does fix the issue.
+So this was really interesting because quite often when I use other platform like Cursor or Copilot, while you're debugging, many times it feel like it is just running in circle and try to do the same thing again and again and not fixing the issue.
+But this ability to actually reflect.
+And think about different ways it can solve the problem.
+Can probably dramatically improve the readout and output.
+Though it's a bit mystery to me about when this will be triggered and how does it decide there are actually still improvements and iterations.
+It should do.
+But this behavior definitely feels very agentic and smart.
+So as I mentioned before, even though this WinServe UI looks very familiar.
+Behind things, there are a lot of work that goes into improve the code quality as well as the context awareness.
+And to understand why WinServe is doing so much better in terms of context awareness.
+I reached out to the Codeion and WinServe team to understand what their secret source are.
+And they shared a lot of interesting thoughts of how does WinServe actually work behind things.
+But before I show you this inside the interview clips.
+I know many of you just getting started learning how to code.
+And one question I got asked a lot is whether it is still needed to learn coding.
+If so, what does a roadmap actually look like?
+And that is why I want to introduce you to this free ebook.
+Did it by Google's principal analytics lead and data scientist, Sundance Khaled.
+Where she wrote down all the secret tips and methodologies that she used to learn coding with platforms like ChatGPT.
+And designed a personalized learning roadmap.
+It covers all the fundamentals and basics of coding.
+Like how do you choose the right coding language to start with for your purpose.
+Best practice prompts for different coding scenarios like debugging and optimizing the code.
+As well as a detailed roadmap of how to master Python in just 4 months.
+With a purpose to build a custom GPT that contains a lot of learning resources.
+And detailed video tutorials.
+Showcase step-by-step of her workflow.
+So I definitely recommend you go take a look if you're just getting started with your coding journey.
+I have put the link in the description below for you to download for free.
+And thanks HubSpot for sharing this awesome material for free.
+Now let's get back to WinServe.
+And here is the interview clips between me and coding and funding engineer, Anshu.
+Where he shared a lot of interesting learnings and thoughts about how WinServe is building this context aware IDE.
+The way I always kind of explain Cascade is we've given the AI access to three things.
+Right?
+The knowledge, tools, and the human actions.
+And I think there was kind of research along each of those three things.
+That we realized that we were at a depth within each.
+That combining them actually made sense to do larger and larger tasks.
+So on the knowledge side.
+We've been investing a lot of time into building what we like to call a context awareness engine.
+Right?
+Systems that can truly actually take large code bases.
+AST parse them, embed them, index them.
+Combine full repository awareness with the code structure.
+So we've been spending a lot of time building those systems that are orthogonal from the LLMs themselves.
+That's one part of the Codium story.
+We support over a thousand enterprises including a number of the Fortune 500.
+And the only way that we're truly able to give a company of that kind of complexity of code.
+Is if we've done a really good job at understanding their code base.
+That's the first access.
+So there's kind of constant research there that we've already always been doing.
+Be empowering the Codium extensions so far.
+But then the tools and the human actions part I think were more recent.
+And I think that's when things came together.
+On the tool side.
+We recognize there were some tools like make an edit to a file or add a file or grep or list a directory.
+These were kind of obvious tools that we wanted to give the AI.
+I don't think these are necessarily groundbreaking kind of ideas.
+But we'd also built other tools as well.
+And one of them was actually covered by the press a few months ago.
+It was this idea that embedding based retrieval had some fundamental limitations.
+If you have a lot of code, false positive rates for embedding based retrieval simply means that the number of false positives increase.
+And if you have a lot of garbage coming in, you have garbage coming out.
+And so we'd come up with a new way of actually leveraging compute.
+To actually massively parallelize a bunch of LLMs running at once across a large amount of compute.
+To essentially retrieve more relevant snippets at a much higher accuracy than any embedding based method.
+If we just go back to embedding based methods.
+Right?
+You're taking raw code snippets.
+You're putting them into a lower dimensional space.
+By definition, you're losing some of the nuance of the original raw text.
+That's just part of it.
+So any embedding based system, there is a fundamental limit to it on kind of the accuracy and how low your false positive rates can get.
+But what if you flip the question a little?
+What if you say, okay, what if we can actually just instead of doing embedding based search because you do embedding based search because it's fast.
+What if we actually trained a proprietary LLM that was really good at asking the simple question, is this snippet of code relevant to the query that I'm asking?
+It doesn't have to be a very large model, but it's like a purpose-built model that's really good at that one question.
+And then you take that model, you parallelize essentially thousands of those calls across a ton of compute for a really burst period of time.
+Then essentially you can get a really much more higher quality score.
+You know, quality score on the relevance of each code snippet to the query at hand actually captures the full nuance of the raw text.
+And then we've essentially figured out by using that as a signal and using that as an ability to do search, it is significantly outperforms any embedding based state of the art method possible.
+Yes, you're doing a trade off of compute, but like we'll take that trade off any day if that actually means it creates significantly better.
+So it was like some breakthroughs there.
+And then on the human actions part, I think it was just really trying to figure out what's the right granularity.
+Of like a trajectory.
+Are we able to actually pick up on what the developer's editing or where the developer's going into the editor and how they're navigating a directory or doing commands in the terminal?
+And understanding the granularity that was required there to really get a true picture of what a developer was doing at all times.
+And I think that was the third reason.
+And that was the most recent one where it's like, okay, we really do want access and control over the editor because we want to see what a developer is doing.
+Because we can understand what the developer is doing.
+We have a much, much better chance of understanding what their intent is and then therefore giving them relevant results.
+So there's a lot of stuff.
+I can't say it was just like, oh, yes, we had one magic bullet that unlocked everything, right?
+It's like multiple years of actual work that came together that made it really clear that if we just developed our own surface, our own UX or our own IDE, we could expose this in a pretty magical way.
+And to best demonstrate how can you get the most out of WinServe, let's build a real application together.
+And while I was looking for use cases.
+To build.
+I saw this tweet from Greg Eisenberg, where this is a micro says called bank statement converter.
+Basically just do one thing, taking the PDF and convert them into Excel.
+But this simple application itself is generating more than 30K revenue per month.
+And this is really interesting because extract structured data from PDFs is a job that larger than your model is really good at.
+And there are so many different niches you can potentially build like accounting firms, lawyers, marketing agencies.
+Many of them spend hundreds of hours every month to do this data entry.
+And converting job.
+So I use WinServe to build this PDF to Excel converter.
+We can drop any sort of different type of PDF files and define all the data points that you care about.
+And it will do the rest of work to extract information and convert them into Excel file that people can download.
+With this one, you can easily tweak into specific vertical solutions that you know well.
+And maybe get a smaller model to fine tune and drive down the cost.
+And I'm going to show you step by step how can you build this in WinServe.
+So I'm going to set up a new project in GitHub so we can keep track of version.
+And firstly, I want to set up an XJS project using ChassisIn.
+And then I'm going to do cd converter.
+npx ChassisIn latest and input select car label button which is a list of common components we're likely going to need to use.
+And to build this PDF converter, the pipeline looks something like this.
+The app will take a bunch of different PDFs.
+And then we're going to use Lama Parse which is probably the best PDF to markdown converter we have on the market.
+It's basically a service that can take messy PDF files and extract information into one.
+And then we're going to markdown which is a format that large language model is really good at reading.
+You might wonder why do we need a special PDF converter.
+Well, that's because PDF is really complex and messy.
+There are all sorts of different structures like tables or diagrams and even equations.
+And sometimes the reading order is also different.
+You might have PDF files that contain text that has to be read in certain order to make sense.
+So there are a whole bunch of optimization need to be done to making sure large language model can actually read the PDF files.
+And this is where Lama Parse is really good at.
+So we're going to use Lama Parse to actually extract structured markdown text from messy PDFs.
+And then we're going to feed this data to large language model that supports structured data extraction like GPT-4-0 model.
+Then we can flatten those data into an Excel file.
+And as we mentioned before, we're going to use Next.js as a framework.
+And if you're not familiar with the frontend development, Next.js is a type of frontend framework.
+Instead of building from scratch,
+they will provide a lot of components built in already with specific project structure.
+And ShadCN and Tailwind is just the UI component and CSS library to make your app looks better.
+And we're also going to use NPM and MPX.
+They are like the package manager to install third party libraries.
+So let's get started.
+So I will create an instructions folder inside this project folder and then create an instruction .md file.
+If you ever watch my other AI coding videos, you will know my process normally starts from defining a product requirement doc
+to align with the AI so that whatever it is building is going to deliver the result I want.
+And the common structure normally looks like a project overview to indicate what does the project do,
+the core functionality that I wanted to deliver, the relevant documentations,
+and important implementation notes to cover common mistakes that AI model make,
+as well as the current file structure.
+But one really good thing about Windsurf is that it is really good at understanding your project structure.
+So I actually don't need to do this hack anymore to include this.
+Because Windsurf just gets it.
+But the rest of the content still remains relevant.
+And I have asked the Windsurf team to confirm that as well.
+And this is their recommendation about how much information you should give up from.
+So in our case, I will give this project overview that your goal is to build a Next.js app
+that allows users to upload multiple PDF files and use OpenAI structure output to extract information and convert to Excel file.
+You will be using Next.js 14, Shad-CN, Tailwind, Lucid Icon.
+And then I'm going to write down the code.
+And then I'm going to write down the core functionalities in my mind.
+For this app, there are four key components.
+One is we need to allow users to upload a file and define the data point that they want to extract.
+Then we're going to use a number of parts to extract the text and send to OpenAI to process those data.
+And in the end, convert it into an Excel file so people can download.
+And I normally tend to specify very detailed behavior that I want.
+So here is what I put for the file upload and schema definition.
+So users should be able to upload one or more PDF files.
+And they should be able to define data point.
+They want to extract.
+It can be either individual fields or it can be groups, which is like array of objects that they want to extract.
+And this could be useful for things like bank statement or invoice,
+where you might have a list of information with similar structure that you want to capture.
+And for each group, users can define multiple fields inside as well,
+or even other group to create those kind of nested structure.
+And there should be a button star extraction.
+And I also want to set a default schema to showcase how does this software works.
+So I'm just going to give a default value.
+And in the end, here I mentioned that it needs to be server-side file processing.
+Basically, in front-end development, each function you can do on the client-side or server-side.
+And server-side actions are good for tasks that require either security, data preloading.
+And file processing typically is something handled on server-side.
+The majority of docs here you can see basically just split out the requirements of what kind of feature that you want to build.
+Then for text extraction, I would say use Lama for PDF text extraction.
+And again, it is server-side.
+And for each file, combine all the documented chunks for complete text,
+making sure to return the full text.
+So this is something I noticed when I was using Lama parts before
+because it will break down the whole PDF into multiple different chunks.
+And quite often, large language model didn't know that and only extract the first chunk,
+which means we are not getting the full PDF data.
+So I'm just adding this instruction here.
+And this text extraction should happen immediately after user upload the file to the UI
+instead of waiting for the PDF.
+So I'm just going to click on the button to click so that we can make this process a bit faster
+and strictly following Lama parser documentation as code implementation example.
+So this is actually pretty important because Lama parser is a fairly new package.
+So model like Cloud or GPT-4.0 didn't really have much knowledge about how to use that.
+And typically what I do is I would just go to their documentation and copy paste the file here into my instruction doc.
+And I'm making sure the name here is the same
+because this I believe will actually help WinServe to pay attention to the relevant parts of documents
+if the identifier here is the same.
+And after each file uploaded, it should be displayed as an item on the page
+so that users can click to preview the text extracted and they can keep adding files.
+And this should be a server-side processing only.
+And then data processing.
+So after user click on the start extraction button, the data should be sent to OpenAI to process all the files,
+use OpenAI Structured Output for information extraction,
+and straightly follow in the documentation that we attached for OpenAI Structured Data Output.
+And I will basically do the same thing to find a relevant code example that I can put in.
+For this specific one, OpenAI provided an example for structured data extraction.
+So I'm going to copy and paste it.
+And one thing I will put in here is also a note that making sure you use GPT-4.0 model in Zot for defining data structure.
+This is something I found when I was using Cursor.
+It almost guaranteed fail with this OpenAI functionality.
+Because Structured Output is a fairly new feature that OpenAI released.
+And large-language model didn't have that knowledge.
+When I was using Cursor, it wasn't that great in terms of fetching the right code example inside the documentation.
+So it tends to implement in the old-fashioned way.
+And this is where you will see Windows Server that is really good at.
+And last part, we will also put documentation for file download.
+So combine all the type data processed from multiple different files into one Excel.
+When they are next structured, flatten them.
+And we should have proper error handling and enable Excel file download.
+And we also want to implement Temporal File Cleanup.
+Because otherwise, all the Excel file uploaded will just keep piling up.
+And that's pretty much it.
+The last thing I will do is that I will also include some important implementation notes.
+So in my AI coding workflow, I tend to keep track about a list of common errors here.
+So that it's less likely it will make those mistakes.
+So with this one, it's pretty much ready to go.
+We can start let WinServe to implement this app for us.
+I'm going to open Cascade, which is their coding agent in WinServe.
+And then give an instruction.
+I want to build an XJS app for users to upload PDF files and convert into Excel.
+Implement strictly based on this instruction that I give.
+I've set up the project already in this folder.
+Now let's build this first feature, which is file upload and schema definition.
+So there are a few things that you will see happening.
+Firstly, go inside the instruction file.
+And then look up the relevant chunk.
+You can see which lines of code it actually is.
+It looks through.
+Then it will also check what kind of components already exist in this project.
+To making sure it is creating file in the right place.
+And what you will see here is that compared with Cursor Composer.
+After every step here, it can reflect a bit of what has been done before.
+And then move on to the next step.
+And after this is done, you will also see something cool.
+In the code it generated, it used a few UI component library that we haven't installed yet.
+So it will generate the terminal command and ask us for approval.
+And if I just accept here, it will run the command line and move on to the next step.
+And this is really good because if your command line has some errors, it will also get as feedback.
+So it can iterate and design next step based on that.
+And let's try to run this.
+I will open terminal and then do npm run dev.
+Cool.
+So you can see this app is already built where I can upload files and can also define the specific data point that I care about.
+I can give a name, data type, the description here.
+If it's group, I can define information further as well.
+Great.
+So now I'm going to move to next step.
+Let's do step two.
+And what happened next is it actually will go back to the instruction.md and look for the relevant information as part of context.
+And here notice that I need to install new libraries.
+So I will just accept that.
+Okay.
+So it finished.
+But it got an error.
+This error basically means that we have error.
+We haven't really added this dialog component from the Chassian.
+You can actually copy paste this in and then it should be able to run the right command for you as well.
+But one thing to note is that at default, I think Cloud 3.5 is still using the old syntax which is Chassian UI.
+And that will cause issues.
+So just making sure you add special instruction like this if you are using Chassian into the documentation.
+And what's really cool here is that because of this error, it also kind of reflects to say, oh, we need to check.
+If other components that are required also install.
+And also look up the file doc to double check.
+Now the next two things we need to do based on the previous instruction is one is add a Lama parser API key.
+Another is we need to create a folder inside the project root for uploaded files.
+So you can either just create a folder here for uploads directly.
+But you can also ask WinServ to do this for you if you need.
+But I will just create it directly here.
+And we also need to get Lama parse API.
+You will create an account on cloud.lamaparse.com.
+And then go to API keys.
+Create new API keys here.
+And go to .env.
+Paste your API key.
+So now we can refresh the page and give it a try.
+I will upload this example PDF files.
+And once finished, there will be a view text button.
+If you click on that, you can see that the text has been extracted properly into markdown file based on the original invoice PDF.
+Great.
+So now we can move to the next step.
+Let's do the step three.
+And this is the part that I'm very interested in.
+Because as I mentioned before, cloud 3.5.
+Has no idea about the latest structure output functionality.
+But you can see here in the WinServ.
+The first thing it does is go to the relevant part of instruction.
+So you understand what's the latest syntax.
+Then it decides we need to install this open AI and zot components.
+Which is brilliant.
+That means it probably will implement in the right way.
+And then it will also try to use the chassis and table.
+And what's brilliant about this is WinServ somehow just remember those things a lot better.
+And using the right syntax.
+And this will release much less arrows as you can see.
+All right.
+This functionality is done.
+All we need to do is just adding the open AI API key here in the .env file as well.
+Then we can try to run this.
+Go back.
+Upload that file.
+And I just want to go quickly double check if it is implementing in the right way.
+So if I go to process data.
+You can see that it is using the right model.
+And using exactly the right format that we asked to.
+And as a result, it showed us the table that we were looking for.
+So this is brilliant.
+I'm just going to ask it to do the last part.
+Which is file download.
+And again, it will ask me to install this package.
+All right.
+So this part is done as well.
+We can go back to the application.
+Upload the file.
+And then do the extraction.
+And once the data is extracted, you can see this download Excel file button.
+If I click on that, the result is showing a proper Excel table.
+So this whole functionality is done already.
+As you can see, WinServ did a really good job in terms of this.
+Extracting and referencing to the latest doc.
+Because both Lama Parse and the OpenAI Structure Output are not part of the large manager model's knowledge.
+But it was able to reference to the right doc that I put in here.
+And last bit, I just want to do some quick UI touch up.
+Because now the style looks a bit kind of boring.
+And one thing I did learn from our community member, Garrett, in the AI Builder Club.
+Is that we can use v0.dev themes to control much better UI.
+For example, if you go to v0.dev.
+Slash themes.
+You can click on the theme to clone the theme.
+And playing with different styles on the left.
+And you can even get AI to generate a special theme that you want.
+But for me, I kind of want to use this kind of Windows 98 type of style.
+And once you finish, you can copy code.
+And just paste those code into your Next.js project one by one.
+So I will paste this CSS file.
+Which is a global CSS.
+Paste it in.
+And then the fonts file in the layout.ts.
+Which is under your app folder.
+And then the tailwind config.
+Which should be in your root folder.
+And now you can try to run this.
+Okay.
+Looks like we got some errors that need to define the font weight.
+So you can just paste this error message in.
+And one really cool thing about Windsurf is that you can see that it actually knows what kind of modification you made recently.
+Without prompting it.
+So that it has more context and are able to fix those things directly for you.
+Cool.
+So we got this kind of Windows 98 style UI here.
+And another thing I do kind of curious to try out is that how good Windsurf is in terms of understanding your existing project structure.
+And adding new features to it.
+So I will just start a new cascade.
+And I assume it probably didn't have context or past chat history to understand where we create which file.
+So I am going to just give instructions.
+Without any context.
+Makes the app a lot more mobile friendly.
+And I want to display upload file UI and schema definition UI side by side.
+And make the start extraction button sticky at the bottom with primary color Windows blue.
+So you can see what it does is that it firstly analyze.
+It look into our page.tsx which is main file.
+Try to analyze the file and understand what all the different components available there.
+And then try to identify where is the right place to implement those changes.
+And if I go back to the application.
+You can see it just transformed the UI for me.
+Without me prompting it at all.
+And it is fully functional as well.
+So that's pretty much it.
+If you are interested in how to use v0 same and how to build UI a lot better.
+Garrett actually did a course inside our AI builder club.
+And if you don't know what AI builder club is.
+It is a community that we are building.
+Where we dive deeper into all sorts of different AI coding and agent building courses.
+With the step by step tutorial and code examples.
+And most importantly we have this group of top AI builders.
+Who might already experience the problem that you are facing with.
+So you can just come and ask questions too.
+So feel free to click on the link in the description.
+To join this AI builder club.
+I hope you enjoyed this video.
+So this is pretty much how we can use Windsurf to create applications.
+As you can see.
+Just making the agent much more context aware.
+Even though it is still not a type of platform.
+Where you can just go.
+Give one single instruction.
+And it will work out everything for you.
+But the code quality is much better.
+I am very excited about what type of interesting tips and tricks.
+You guys start finding using Windsurf.
+So please comment below for sharing any interesting insights you have.
+Thank you and I see you next time.

@@ -1,0 +1,224 @@
+# language=en
+# probability=0.9995
+
+Hey, and welcome to this Facebook video ad competitor system.
+So what this system does is it scrapes your competitor Facebook video ad and then analyzes
+them with AI.
+So this should be able to help you speed up your creative research, pull in all of your
+competitor ads, and importantly, extract hooks and creative insights at scale.
+So first, before I show you how it works, let me demo some results.
+All right, so I am on the search results page here after I ran a job.
+And what this is showing is one of my kind of favorite AI video brands, Rosabella, right?
+So this is the brand that I scraped.
+And what we're looking at here are the results of that scrape.
+So I have the brand name.
+I have the thumbnail, right?
+So this is the thumbnail from the video ad.
+I have the actual ad text over here.
+I have the actual ad text over here.
+I've got the video URL.
+I need to publicly apologize to...
+So this will open up the actual video file.
+Then I've got a button here, which allows you to analyze the video with AI if you want.
+We've got a status column.
+And then we've got this kind of text hook column, which I'll explain in a second.
+Now, you can also click into these records.
+So if I click into this record, it's going to show me, again, all that information.
+So I also have the Facebook ad library URL if I click in from that view.
+And it's going to show the actual ad in Facebook.
+And again, I've got the thumbnail.
+This is an...
+This is an AI analysis, which I'm going to talk about in a second.
+But here's the full ad text if you want to look at that as well.
+Now, you'll notice the Analyze Now button.
+So what this does is if you click this button next to a video,
+it's going to send that video to Gemini for an AI analysis, right?
+And that analysis will live in this page over here, the video analysis page.
+So you can see I've analyzed two videos so far, and they're appearing here, right?
+So I can do the same thing.
+I can click into either result.
+And it's going to give me the same information.
+But now I've got this AI breakdown, okay?
+And what the AI is doing is it's pulling out a couple of different elements of the video.
+So we've got the hook excerpt, right?
+So for this video, it's a buy one, get one.
+So the hook is how is this even profitable?
+A man questions the incredible value of a buy one, get one deal,
+creating immediate curiosity in highlighting the offer.
+Then we've got some visual notes.
+In other words, what's actually going on?
+What's actually going on visually in the video?
+So a middle-aged man speaks directly to the camera in a casual testimonial style setting.
+Then we have the full analysis and you can read through this in your own time,
+but it's pulling the primary message, the target audience, the creative approach,
+key elements of the ad, a CTA and the emotional tone as well.
+And then again, we're also pulling in the written ad text.
+And so all of that is available.
+Anytime.
+If you click that button to analyze the ad, you just come into the video analysis,
+you click into the record, and now you've got this entire analysis of the full ad right here in Airtable.
+All right.
+So that's what this system does.
+Now, let me show you how to actually use it.
+So the first page up here is this search ad page, and this is where you submit your search result.
+And again, this is looking for video ads in the Facebook ad library.
+Now, the first thing that you want to select.
+You want to select to see the brand you're looking for.
+And then you want to click here.
+So when you go there, you're going to see that it's going to have this competitor brand.
+Now you'll see when I click on this button here for me, it brings in two brands, right?
+Rosabella and AG one, but how do you get that set up?
+So this is the only work you have to do to set this up when you go into your air table and the data view, and then the brands table.
+This is where you set up the brands that you want to scrape.
+Come in here and type into.
+And the second thing is the Facebook page URL of that brand.
+So if I'm on the AG1 Facebook page,
+I'm on the page transparency section
+and I go to the bottom where it says ads from this page
+and I click on the go to ad library.
+You guys all know this.
+I'm just gonna select this entire link in my browser
+and then in Airtable, I'm gonna paste it right in here.
+Facebook page URL, make sure you paste that in.
+So you have to fill in these two fields
+for any competitor that you wanna scrape.
+You have to add them to your brand table, these two fields.
+And again, when you do, when you come back here,
+they'll be available inside the form.
+So the first thing you need to select
+is what brand do you wanna scrape?
+Now, the second thing is the look back window.
+And these are all options for the Appify scraper
+that we're using, right?
+24 hours, seven days, 14 days, 30 days, or all ads.
+Now, one thing I will say
+after extensively testing this and building this
+is that the Appify date ranges,
+let's say they're not exact.
+So they're approximate and just keep that in mind
+when you're running your searches.
+But you can select the look back window here
+and then the max results.
+How many ads do you wanna actually scrape?
+And again, we're gonna pull in the video ads.
+So if the brand is running a lot of image ads,
+you might wanna bump up the max results.
+So if the brand is running a lot of image ads,
+you might wanna bump up the max results here.
+So I would definitely search for at least 100 ads.
+You're not gonna get back 100 results probably
+because we're gonna have to filter out
+a bunch of non-video ads,
+especially if the brand is not running
+a lot of video content, just an FYI.
+Now, the last field, you can just leave this pre-checked
+and then you hit on submit.
+Now, after you hit submit,
+you're gonna get a success message
+and you wanna go to the job status page.
+And what this is gonna show you
+is all of the jobs that you've run.
+It's just a running tally of all of your jobs.
+So we've got a job name, the status of the scrape,
+the brand, the look back window, the max results,
+and then the date that that job was created.
+Now, when that status changes to done,
+then you can go into your search results page
+and see the actual ad.
+So this is the raw data from Appify.
+Now, I just wanna make a quick note on,
+there's two different ways really to group this output,
+meaning,
+how is this data organized?
+And you can see the grouping in the top right up here.
+So the default grouping, at least in my view right now,
+is to group it by the job,
+meaning anytime you submit a new search, right,
+this is a job.
+And so if you have a ton of jobs
+and you're trying to find a job,
+this is a good way to group
+as it shows all of the ads for each submission.
+Now, there is another way that I recommend grouping
+and that's why we have this text hook field
+over here.
+Now, you'll notice that the first, I don't know,
+seven or eight ads here are very, very similar, right?
+And that's because the brand is running slight variations
+of this ad, probably under one ad set.
+And so we can try to group these together
+the best that we can by, again, going to group.
+And instead of grouping by job,
+what you wanna group by is the text hook.
+And what that's gonna try to do is read the ad text
+and group these together.
+Group these together as close as possible, right?
+So we've got this New Year's sale offer.
+All of these are grouped together.
+Then we've got kind of a separate New Year's sale offer.
+These are grouped together.
+And now let's go down to that publicly apologize, right?
+So all of these videos,
+which are effectively the same ad,
+are now grouped together.
+So it doesn't look like you have a bunch of duplicates.
+You know they're all grouped in this section.
+So that's the second way I would think about grouping,
+but you can filter in Airtable.
+As well, you can filter on the brand.
+And again, the way that you select the group is up here,
+and I'm just gonna go back to the job,
+but you have full control over filtering and grouping.
+Now, just to quickly go through the fields at the top here.
+Again, we've got the brand that we searched.
+We've got the thumbnail from the actual video ad.
+We've got the ad text, the video URL,
+the analyze now button, which I'll get into in a second.
+The status of that AI analysis, which you can see,
+over here.
+And then again, we're kind of using this text hook more for grouping
+than anything else.
+And again, you can click into these records and it's gonna show you
+the full record view, which I showed you earlier.
+Now, this one already has an AI analysis,
+so it's really nice and filled out.
+But if you click into one that has not been analyzed with AI yet,
+it's still gonna open and you'll get the raw data,
+like the link and the image and the ad text.
+But of course the AI analysis will not be in there yet.
+Now,
+speaking of the AI analysis step,
+when you find an ad that gets your attention and you want the AI to
+analyze it,
+that's what this analyze now column is for.
+And what this is is you can literally just come in here and click a button.
+And what that's gonna do is send that video off to Gemini.
+And you can see the status is gonna change to analyzing right now.
+So this video is getting sent to Gemini right now and Gemini I've pre prompted
+it on the back.
+End,
+end to look for all of those attributes that I showed you earlier in terms of the hook the visual
+notes this call to action and everything else in here like the primary message the target audience
+the creative approach all right so Gemini is pre-prompted for this and so it's going to watch
+that video take the prompt and then produce this output all right so this one already changed to
+analyze so you can see how quickly that happened now where you're going to find those analyses
+is in the video analysis page so that's the very next page and you can see that video come up
+right here so again same idea we've got all of our fields here you can click in we've got the
+link to the ad I can open up this ad if I want to see it inside of Facebook I've got the thumbnail
+and now I've got a full analysis on this ad in literally a minute I didn't have to do anything
+I didn't have to watch the video I didn't have to take notes I've got the hook the visual notes
+in a full analysis
+here and it also includes the ad tech and again every page here can be grouped it can be filtered
+if you're even somewhat familiar with air table you know how you can filter these pages pretty
+easily just by coming here and clicking the filter and then adding a condition especially if
+you have a lot of ads here it's going to be smart to filter and group so that's the system in a
+nutshell it's a really good way to keep an eye on your competitors video Facebook ads if you see any
+ad on it you're going to take them off the Gemini and you're going to get a full analysis in about
+a minute and just a final reminder on the only work you have to do here is in the data view in
+the brands table you need to add the brand name and the most important the Facebook page you are
+well and when you do that when you come back into search ads those brands will be available
+to you in this drop down so that's how you get the brands to show up here so in the next video I'll
+show you how to actually set this up inside of Facebook and then you're going to be able to see
+these ads as you go along with that then a bunch of ads and then you're going to be able to see
+this ad ad and get it most important thing is how you give off your brand name and size and you can
+Airtable and NANET.

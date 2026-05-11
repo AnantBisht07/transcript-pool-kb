@@ -1,0 +1,172 @@
+# language=zh
+# probability=0.9761
+
+其实我们做下一个步骤前,现在我们所有东西都在google search这个folder里
+我想把它们全部拔出来,因为有点乱
+因为之后这个folder的AI做得不是那么好
+我们要开两个位置,我们开AI worker这里
+Google search进去就是里面的东西
+这里我们按Ctrl加点将所有东西连接隐藏的file都拔出来
+如果是window机就按Sold hidden file
+然后将它们全部拔出来
+如果你在cursor里应该看到全部东西都拔出来
+你看Google search有没有东西
+如果这里还有东西,你在cursor里可以强行拔出来
+在这里强行拔出来
+如果这里没有东西,我们整个google search的folder先删除
+因为免得太乱
+而在AI worker这里,我们可以再次选择lootindex.js
+如果可以选择的话,就证明你所有东西都可以拿出来
+我们开始清理,就是这样干净地去做第二个项目
+第二个项目我们会用到另一个软件叫file call
+这个file call其实都挺好用的
+它可以将网站很漂亮的变成一个文字版本
+你可以把所有的数据拿出来
+或者可以将网站里面某些东西extract出来
+我们就用这个功能将网站的contactemailextract出来
+我想你先注册了这个网站,注册了它
+注册了呢
+可以我们就试一下
+刚才我们有一堆的网址
+我们可以是form这个网址extract the company name and email
+我们可以试一下
+我们又可以run它
+是拿到的,行不行?
+拿到的话呢
+我们又可以将documentation开了
+又是copy出来给llm去读
+那我需要不需要download它整个document呢?
+还是我只是按extract
+我只是在extract这里拿
+只是extract这里
+我就dub了它所有东西
+记住这里你选择loot
+全部都选择loot
+因为你在用loot.js
+我就copy这些东西
+然后我们在这里新增一个file
+叫firecoredocs
+把一堆东西都放进去
+然后就打我们今天的form
+就是using extract function from firecore
+write a simple script that will take an array of websites
+就是我们可以给几个website去
+现在是简单一点的
+因为迟些就是叫它读个excel再拿些data
+我现在直接hardcode一些website给它
+用个form就是extract the content email
+and the company name
+find the website content email
+和contact name
+lock the result
+用firecore API in the
+shouldstoreinside.env
+我们copy它
+就这里贴下去
+我们只是attach这个firecore的document
+我们send出来
+它也是叫你join firecore的package
+我们join回来
+好了我们先不要test了
+我们accept all先
+accept all看看它做了什么
+它做了一个firecore
+那package.json就加了这个
+extract了它
+然后environmental variable就加多了一个
+这个firecore的API key
+这个firecore的API key
+我们就应该在firecore这里
+dashboard这里
+然后按API key
+就这里copy了API key
+然后就放回来
+OK
+好了我们现在就
+试下摆几个网站
+对了
+下去这个away里
+OK
+还有
+好了我们摆了几个网站
+我们试下走这个
+loot
+extract
+.js
+这样就extract到
+对了
+这样是extract到的
+但是它只有一个result而已
+它现在是做到的
+但是它
+就只有一个result
+那我就说
+it only have one result
+it should look through the array
+please refer to the document
+对了
+call the
+我说it only have one result
+it should look through the array
+to call the API
+please refer to the document
+对了
+那我就叫它搞一搞了
+send
+对了
+就是它现在就
+对了
+它现在就是
+可能away是call不到
+它要逐个每一次call的
+对了
+然后loop住它
+我们
+那我们accept它
+accept完之后我们试一试
+那它就process第一个website
+拿到的
+那process第二个website
+都是拿到的
+但是contactemail就空了
+那有时呢
+它可能呢
+找不到那个contactemail
+对了
+它就有三个website
+有一个找到
+这几个找不到的email
+那
+没办法了
+就是可能它
+不是全部都找到的email
+那
+我们就继续了
+我这个
+不知道为什么
+还有个bug
+就是我用这个firecorejs
+它用的version是0.1
+但是不应该是0.1
+对了
+应该是用最新的version
+对了
+那我不知道是我刚才按错
+还是怎样
+那我叫来ai fix
+why i use this version
+i should use the latest version
+对了
+对了
+哇它现在懂得search了web
+对了
+对了
+应该是1.21的
+对了
+那我
+accept了它
+对了
+那我按多次npm install
+对了
+那
+install完之后呢

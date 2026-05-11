@@ -1,0 +1,59 @@
+# language=en
+# probability=0.9980
+
+Understanding the relationships within the entities is the most important concept in entity development
+because individual entities have very limited value.
+Connected entity networks are what create the exponential authority for a site.
+Let me show you six critical relationship patterns.
+So we have the CEO to organization.
+Do person entities have works for or founder relationships connecting them to the organization entity with an ID?
+Products to organization is the brand property linking product entities to your organization entity using the ID.
+Articles to authors, articles to topics, organization to audience, organization to locations.
+So these six patterns is what form the foundation of a connected entity network.
+Using an ID to connect the entities is what create a graph-like structure that search engines can traverse.
+And it is...
+It is very powerful.
+So I always recommend adding an ID to your structured data because in this way you can start creating a knowledge graph.
+The main benefits are there's a unified recognition.
+So for example, the 50 mentions of let's say, Aaron Martinez can become one entity instead of 50 disconnected mentions.
+It's traversable by search engines and AI systems because they can follow the ID links
+to understand.
+All the relationships at a glance.
+Order to organization, to products, to topics.
+It accumulates authority because each article by your CEO can build up on their person entity authority.
+And this flows back to your organization entity.
+So it creates like a living ecosystem of your site.
+And then of course it increases confidence for LLMs to cite your content.
+It triggers the eligibility for rich results for paragraph.
+Or pages of your site.
+And it creates integration possibilities with external platforms that can connect and verify your entities across the web.
+So without an ID, you have isolated data points.
+But with an ID, then you have a knowledge graph.
+You can download the entity relationship cheat sheet that I have collated.
+And then here you can reference all the key relationship patterns that we just discussed.
+Then of course, you can always email me
+for any questions that you have.
+And I am also producing a side video to show how it works.
+Now let me show you a concrete example for a marketing agency.
+As you can see, entities exist, but they are not connected.
+The search engines are currently seeing three separate pieces of information.
+Three separate schema blocks.
+An organization type, a founder, an article type.
+Entities exist, but are not connected.
+The solution is to create explicit connections.
+So the other entity is a person, has to be connected to the article, which is your content hub.
+Then the article connects to the concepts included in the content.
+And they are your topic.
+And then we have the organization entity.
+In this case, as a publisher, because we're talking about an article.
+That connects to your location entities as plays inside the organization markup.
+The location itself connects to your audience entity representing your target market.
+And all these connections can create a web of relationships that AI systems can traverse and understand.
+This is how authority flows through your, let's call it, entity network.
+Here's how these relationships work in practice.
+Person works for property, article author property, or about property for concepts.
+This is how different entity types link to another.
+Also here, you can download the full article markup.
+An example.
+And I have gathered for you.
+You can see exactly how to implement these relationships in a JSON-LD format.

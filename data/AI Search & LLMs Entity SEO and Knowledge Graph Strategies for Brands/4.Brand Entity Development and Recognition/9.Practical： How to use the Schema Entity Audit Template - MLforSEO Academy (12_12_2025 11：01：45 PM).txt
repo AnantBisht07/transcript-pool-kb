@@ -1,0 +1,126 @@
+# language=en
+# probability=0.9937
+
+welcome today we're going to walk through the schema entity audit template a straightforward
+but powerful tool for evaluating the quality of schema markup and then the implementation
+on your website this template is different from planning workbooks because it isn't about what
+you're going to build it's about assessing what addict is you might use this to audit
+a client's current state before making recommendations evaluate a competitor's
+implementation or to do a pre and post comparison of your own work the beauty of this template is
+that is simple there are just four columns entity type whether it is present a quality score of
+one to five and note when used properly this gives you a comprehensive view of entity implementation
+quality and reveals exactly where improvements are needed
+the template
+played as sad as a simple structure row one is your of course the header and then there's the
+list of the major entities that you should be checking organization entity the business
+company institution leadership entities the person type schemas for the executive founders
+team members etc row for the product or service entities so what the organization offers or sells
+content entities include the articles the faqs the how-to types and any blog posting the
+informational content on your site location entities like place or postal address types for
+any physical location event entities if the organization hosts or sponsors events
+concept entities so the thing the different term course other conceptual entities these eight
+entity types that you will encounter in a typical business website for each category you will
+indicate whether the entity type is present at all and then score its quality if it is present and
+then add notes of what you observe the scoring framework is your rubric or consistency the
+framework runs from row 11 onwards and defines exactly what each score from five down to zero
+would mean score five is an excellent
+implementation, best in class, complete schema with all required and recommended properties.
+So we're not just meeting the minimum, but including also the optional that make the
+entities rich and authoritative. There's a proper ID, references, entity relationships,
+everything is interconnected, nothing is isolated, there are no validation errors,
+there are rich detailed property values and not just generic placeholders, but specific factual
+valuable data. So the example given is an organization schema with 15 or more properties,
+including founder, relationships, multiple locations, awards, and other debt signals.
+This is what excellent looks like in the structured data terms. A good implementation is a solid
+professional work. It means that all the required properties are present, the schema is valid,
+most recommended properties are included too, and it's going beyond the minimum.
+There might be
+minor validation warnings, but nothing critical. Basic entity connections are established. So the
+example mentioned here is a person schema with name, job title, words for relationship,
+image, social profile, it works, it's rich, it's connected, it just doesn't have the exhaustive
+data. With implementation, it's a pass, it requires properties only, so we are meeting
+the minimum to be valid, there are missing recommended properties, these lose opportunities
+for
+richness and completeness, there may be some validation warnings, which means that there's
+an existing technical debt, there's minimal or no entity relationships, so entities are
+isolated, some entities are isolated, and the example is a product schema with just name,
+brand, and price, missing the structure of an offer, the aggregate rating and reviews,
+it works, but it's thin. A minimal implementation with a score of two,
+it's concerning, and it's a good example of a product schema with just name, brand, and price,
+it's concerning, and it's barely functional, there are multiple validation errors of working,
+so there's a technical problem, generic or placeholder values, which is not a real or
+specific data, and there's no entity relationship at all. So basically, the entities are all
+completely isolated. The example is an article schema where there's only a headline and date
+published, so no author, no publisher, no about connections. Technically, schema markup, but not
+helping.
+A poor or broken implementation is problematic because there are critical validation error,
+markup is broken, there are missing required field properties, not even valid, incorrect property
+types, fundamental misunderstanding, schema is present, but it's not functional, it exists,
+but it doesn't work, and the example is an organization schema that's missing the required
+name property. This would fail validation completely. And then there's zero or an A where
+it's not present, so there's no schema markup. Understanding the distinctions between the
+scoring types is critical because a score of three might seem acceptable, but if you know what a five
+looks like, then you understand the gap and can articulate the specific improvements that are
+needed. So how to actually use this template to audit a website? Go to the website that you're
+auditing, start with the home page, view the page source, and search for application LD plus
+JSON is where you will find the JSON LD schema markup. Or you can also just go on the schema
+markup validator or Google search result test and just copy and paste the URL of any page that you
+want to evaluate. From there, you can identify the entity types. As you find schema blocks, you
+can identify what type each one is, organization, person, product, article, and you can put a yes
+or no in the column. For entity types that you don't find at all, you can put an N for the
+no and either leave the quality score blank or just put zero. Take each schema block and run it
+through the validator or Google search result and mark down all the errors, warnings, or the fact
+if it is green, which informs your quality score. Look at each schema implementation carefully. Count
+the properties. So are only required properties present or are recommended ones included too?
+Are there ID references?
+Are there connecting entities?
+Is the data rich and specific or is it generic and thin?
+Compare what is the scoring framework and then you can evaluate. Does this organization schema look
+like the 15 plus property example for a five or is it minimal like a three?
+Just be very honest and specific.
+Put your score one through five in the quality score column.
+And this is crucial because then you can document in the notes,
+what you observe. Don't just write missing properties.
+Write organization schema has name, URL, logo, address, but missing funding date,
+founder or relationships or employee connections.
+Eight properties total versus best practice 15 plus score three.
+So you have to add a note that is actionable.
+Then later on, you will know exactly what's missing and what improvement you should be making on that specific page.
+Do not just audit the home page.
+Check the about page, the product pages, the blog post, the team bios.
+Entity implementation should be consistent across the site.
+So hit the home page has a strong organization schema, but team bio pages have no person schemas.
+Then that's definitely a gap that's worth noting.
+So do not only go for the home page.
+Once you've audited all the main entity types, you can calculate an overall site score.
+So if you have five entity types present with score of four,
+then you can check the about page, the product pages, the blog posts, the team bios.
+of four three five two and four that would be an average of 3.6 and tell you this is an adequate
+to good implementation with room for improvement again you can start with the organization and
+person types so if a site doesn't have these everything else is just very weak organization
+and key person entities should always be present and well implemented if you see a person's schema
+with the works for property pointing to the organization check the organization schema
+does it have an employee property pointing back if not you can note that in your notes
+but directional relationships are a sign of quality when entities reference each other
+are they using the id your are those urls consistent if one person schema says works
+for and the url but another says works for another url that is not the same that's inconsistent it
+lowers quality score check for the richness of descriptions how detailed are they for organization
+is it a generic one-liner or a substantive 150 plus character description for a person does it
+just say ceo or it includes credentials background expertise because rich descriptions should
+really
+be implemented because they are a signal of quality an entity can be technically valid but
+strategically incomplete so if a product schema has no reviews or aggregate rating it's not broken of
+course but it's missing it's a missed opportunity so you should always also document these gaps in
+your notes and you can use this framework as a before and after so if you're about to improve a
+site and implementation audit first with this template document the current state implement
+your improvements and then audit again the before and after comparison should show concrete value
+and progress when can you use this audit template to audit clients website to audit competitors
+sites and see how their entity implementation compares to yours
+after the implementation of schema markup on your own site you can use this to validate your own work
+it can be like a q a checklist you can use it to audit periodically for example quarterly to a
+to ensure that quality isn't degrading and you can use it with your team and clients to teach them
+what quality looks like so the scoring framework can be an educational tool and not just an audit
+tool it is simple but we know that simple is strength and you can use this template
+on your own website so good luck with your audits and let me know if you
+need any further details on how to fill this out and i will be
+happy to help

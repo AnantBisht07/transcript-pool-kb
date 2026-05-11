@@ -1,0 +1,76 @@
+# language=en
+# probability=0.9980
+
+You can optimize what you don't evaluate, but how do we evaluate?
+How do we do that?
+So each measurement layer builds on the previous one.
+So we also saw last time that there are different ways to
+monitor different activities.
+And here is a, is a framework.
+So we have a layer, the technical layer that gets monitored in one way.
+Then we have the entity recognition layer, LLM performance layer,
+and the business impact layer.
+So you need to measure all four layers to understand the complete entity performance.
+So to have an idea of the complete picture.
+And this is because measuring only the business metrics goes out on
+missing the critical indicators that can predict future performance.
+And we also make it more difficult to maintain the structure.
+So this is why it's important to measure all the different layers.
+Technically, what we have to do at the technical level is to ask ourselves,
+if the schema code is correct.
+And it's pretty easy and straightforward to do that.
+You just go to the Google reach result test or to the schema validator, enter the URL
+that you want to test, read the results.
+And you will see different outcomes with details of valid or error prone schemas.
+And you can see examples here.
+So we do not tolerate errors.
+So the attributes and the properties mentioned in the schema have to be correct.
+Every error reduces.
+And the recognition confidence.
+So it is very important to run this analysis.
+And if there are any errors, go back to the code, modify, edit, ask for help, but definitely go fixing.
+And how do we check then if AI is recognizing me and my entities?
+This is also pretty straightforward.
+This is a very basic level of monitoring, but you can open an incognito or private browsing window.
+Google your exact company name.
+In quotes, check the search results for a box on the right side of the page.
+That's the knowledge panel.
+And it has to display your logo, business information, social media links, review aggregators.
+If you see a full panel with logo description links, additional information, that's full recognition.
+Bravo.
+AI is able to fully recognize you as a real company.
+If you only see a rich snippet with some search result enhancements, like ratings, price, but no
+full recognition.
+Then the schema is starting to work, but you're not in the full graph yet.
+So you have to keep building the recognition.
+The knowledge panel, of course, is the gold standard of entity recognition.
+And in this slide, we are seeing like one knowledge panel and one rich snippet.
+To understand if AI is recognizing your brand or your site.
+You can also use the Google cloud natural language API.
+There's this tool that's called Vertex AI studio.
+You can check it in the add the link.
+On the slides and you can try the API.
+You can paste your homepage text, like we saw in lesson one, like the first paragraph of your site.
+Ask it to analyze and extract the entities behind the paragraph, including the confidence score.
+And you'll get results showing each entity, the type, confidence score, and status.
+So then you have to look for confidence scores, above 0.85, anything below 0.50 means that AI is not certain about it.
+And we need to go back and strengthen the the signals.
+Specifically, if the confidence is low, we can go back to the content, hide, add more details, act on the structure at a structured data level.
+And specifically for organization or person, add more external references.
+So the more external verification points that I can find, the higher the confidence score becomes.
+So this is why distribution across platform is so critical.
+Here's another example to check if AI systems are mentioning you, you can add GPT, any other LLM, up to five questions about your industry.
+You can select this question according to your core entities and services.
+Then you can score each response.
+So three points if you're cited as an authority with details, two points if you're listed as an option, one point if there's only a passing mention or just a link, and zero points if not mentioned at all.
+In this case, I've asked who is a leader in innovation in AI and SEO in Italy.
+Of course, it's pretty specific, but the LLM provides a detailed response.
+So that's three points.
+Then if I was just listed among several options without much detail, that's two points and there might be like one specific query where that is true.
+Track this score monthly.
+You should see steady improvements as you're building your way onto the entity network.
+You can track your monthly progress on this edition in a spreadsheet that's similar to the
+this one, so create a column for query, mention, and score.
+Track your total mention out of the five and total points.
+Month over month, you should see these numbers and of course,
+your entity authority increase.

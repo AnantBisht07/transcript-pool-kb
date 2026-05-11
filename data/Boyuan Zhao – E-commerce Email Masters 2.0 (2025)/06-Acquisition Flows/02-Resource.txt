@@ -1,0 +1,21 @@
+//code to specify the data source 
+
+event.extra.line_items
+
+
+//code to pull product name
+
+{{ item.product.title }}
+
+
+Quantity: {{ item.quantity|floatformat:0 }} — Total: {% currency_format item.line_price|floatformat:2 %}
+
+
+//code to pull image
+
+{% if item.product.variant.images.0.src %}{{item.product.variant.images.0.src}}{%else%}{{item.product.images.0.src|missing_product_image}}{%endif%}
+
+
+//code to redirect to checkout
+
+{{ organization.url|trim_slash }}/products/{{ item.product.handle }}

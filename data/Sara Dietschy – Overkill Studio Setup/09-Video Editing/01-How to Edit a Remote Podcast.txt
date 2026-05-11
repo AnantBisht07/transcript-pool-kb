@@ -1,0 +1,428 @@
+# language=en
+# probability=0.9995
+
+Alright, we are no longer in the studio, but I'm now in my office and we are going to edit a podcast, a remote podcast in DaVinci Resolve.
+Now, there are many video editing programs out there. A lot of people use Adobe Premiere, but DaVinci Resolve, I think, is the best for many reasons.
+I have many videos about that on my YouTube channel.
+But one of the best things about DaVinci Resolve is there is a very capable free version if you just want to get started with that.
+And then if you need the upgrades, you can upgrade to the $2.99 purchase.
+But it's a one-time purchase opposed to monthly, like Adobe apps.
+So Premiere, Final Cut, those are very capable, but we will be in DaVinci Resolve.
+And if you don't have that downloaded, you can test it out with the free version.
+So the podcast that I will be editing today is an episode of That Creative Life.
+That was my podcast a few years ago.
+Now, what is so funny about all of my That Creative Life episodes is
+it was a lot of fun.
+It was a lot of fun.
+It was from like 2017 to 2020.
+I did some in 2021.
+And if you can believe it, video podcasts actually weren't everywhere.
+Everyone said, prioritize the audio, audio, Spotify, and Apple Podcasts.
+That's the only thing that matters.
+So when I look back at my podcast episodes, I kind of cringe a little bit.
+I'm like, oh, that could have been so much better.
+But of course, later on, when I did some interviews on my actual YouTube channel,
+like I got to interview Mark Zuckerberg, that was a big one.
+I did step up the audio and video production.
+And, you know, now I am here showing you guys kind of how to do all of that.
+So the episode that we're going to dive into was a remote episode with Gary Tan.
+At the time, he had his own VC firm with Alexis Ohanian.
+And now he is the head of Y Combinator.
+So a big guy in the business world, in the startup world.
+This interview took place over Zoom, but we both had our own audio and video set up.
+So I feel like this is the perfect type of video to just,
+just edit for you guys and really show you how you would do it.
+And then if you're editing an in-person podcast, all of the same exact principles apply.
+It would just be in person.
+And honestly, it's a little less complicated because you're not dealing
+with syncing up the audio and video from two different sources and using the Zoom track doing that.
+All right.
+Upon opening Resolve, you're going to have the project window.
+This is where all of your projects are.
+Just say new project and we'll say Gary Tan, that creative life.
+And then once you're done editing, you'll notice some keystrokes at the bottom left-hand corner of my screen.
+If you're new to editing, hopefully that will help.
+You might notice that I'm using some keyboard shortcuts that you might not be familiar with.
+I have my own keyboard shortcuts that keeps a lot of these shortcuts to the left side of my keyboard.
+This allows me to just edit way faster.
+I will put the link to those keyboard shortcuts somewhere that you can download and watch the tutorial on how to use them.
+Okay.
+So let's find the footage.
+Footage is on my desktop.
+We're going to go to the desktop.
+All right.
+Here is my folder on my desktop with all of the podcast content.
+Going to create a new bin.
+We'll do footage, audio, assets.
+Here we have Gary's angle and his good audio is attached to his clip.
+We're going to drag into.
+Footage.
+Here's my angle and I was staring right down the barrel.
+So here I was using, you know, that teleprompter set up even back then.
+Was that like 2019?
+My good audio is not attached to that.
+So we're going to find.
+Okay, that's my good audio.
+We have all the assets here.
+I'll just bring that in.
+And we have the zoom folder going to bring that drop it into the assets folder.
+Okay, I'm going to go over to our timeline.
+All right command in for a new timeline.
+We're going to go over here into format.
+If you're shooting in the frame rate that I recommend in how to pod and you would go down here and it would be 20 997.
+That is 30 frames per second.
+However, I believe for this podcast.
+I was shooting in 24 frames per second.
+So we will go to 23 and 97.
+And this footage was shot in 1080 because this was 2018 baby, you know podcast video doesn't matter.
+Let's just shoot in 1920 by 1080.
+So this is going to be our timeline setting.
+But again, if you're following the recommendations on this training, it's going to be 4k.
+And 2997 once that is created.
+We have our timeline down below and the most important thing to grab.
+First is the zoom recording.
+Okay, so you will see this here why the zoom recording is so important is it's a great reference for the good video and audio.
+So it puts everything in one place.
+It's both of our video angles.
+It's a both of our microphones and this is what we're going to use to line up the good video and good audio.
+So if you want to give it a listen here is you can do all of that without having to another reason.
+Why the zoom backup is so helpful is sometimes video or audio is corrupted or they forget to hit record right having that backup.
+Oh, it's it's an absolute must-have.
+This is also why some people use Riverside Riverside bypasses a lot of the compression and artifact CNS that you get from zoom recording and it definitely is a good option to record remote podcast.
+It is literally designed to do that.
+I've just found that personally people are
+much more familiar with zoom and so you just run into less problems overall, but both of them are great options.
+I've also found that just the latency on zoom is a little bit better.
+And if you're having this remote conversation, you want it to emulate a real-life conversation as much as possible.
+You don't want to have to like talk over each other accidentally.
+And so just the the less latency the better when it comes to these conversations and that's why I keep going back to zoom.
+It's very important when you're recording this zoom to record it in the gallery.
+View so both your angles are at next to each other at the entire time not presentation view.
+I would also select the HD settings.
+So your video quality will be better and there's also a place where you can bypass a lot of the processing and it just makes it sound better and look better.
+Why start a YouTube channel and why share more?
+All right.
+So we have zoom with audio and video.
+Now we're going to bring in the proper video angles that actually look good because if you see this even though we're both streaming are good angles in.
+Zoom.
+If we zoom into them, it's just it's not as good quality.
+But as you can tell it's fine.
+A lot of people watch podcasts on their phones.
+They probably wouldn't be able to tell right as it's pretty artifact II but you know, it's a good backup.
+Going to bring my angle over here.
+You're going to notice me at pressing three and four a lot.
+These are my shortcuts to just zoom in and zoom out another shortcut that you're going to notice me using is spacebar or
+F to play the clip forward.
+If I press F twice.
+That speeds it up when I press K that stops and when I press S that rewinds and so that's how I get around my timeline pretty much 95% of the time.
+If you're familiar with video editing, usually these shortcuts are reserved for JKL, but because my hand is on the mouse most of the time.
+I just remapped them to SDF instead of JKL.
+So this is my good video.
+Angle.
+Yeah, yeah, yeah, but it's not my good audio.
+So I'm going to attach it to the good audio first.
+Here's my good audio.
+We're going to bring it down into the audio track and all I'm going to do is select all of them right click.
+Auto align clips.
+Synchronize using the waveform and resolve is going to do everything for you.
+Magic.
+Oh, I was like very close.
+That's funny.
+Gonna put my.
+Playhead here.
+Press X to cut the clip to to delete.
+Do the same.
+This end and then we're just going to get rid of the bad audio.
+So we only have the good audio.
+Select both of them and then we're going to hit link link clips.
+So now when you drag the video, it brings the audio with you.
+Gary made it easy for us because his video angle has his good audio attached.
+Yeah, I don't know.
+I mean working on Windows Mobile is fun.
+So it was 2003.
+So what's funny about technology is I actually became one of the people who could do it.
+Looks like he used like an F 1.0.
+The lens is crazy.
+Crazy blurry.
+It looks fantastic.
+Gary's main job is investing and business not to be a creator and he's always had the best setup.
+He's always really been in to this stuff.
+So shout out to Gary.
+They have really stepped up the Y Combinator YouTube channel and I believe it's all because of this guy.
+He is crushing it.
+I also know some of the people who do their videos and it's just a good team all around.
+Good job team.
+All right, here's what we're going to do.
+We're going to stack all of these clips on top of each other.
+And I like to stagger them a little bit so you can see the magic when they when they sink when I get them really close like this.
+Sometimes they move just like two frames.
+You can't tell that it actually did something so we're going to select and then synchronize.
+Auto align clip based on waveform use track number one.
+We're using track one to line up all the other clips.
+So we're going to press sync.
+Okay, no match found.
+Okay, so I had a hard time aligning my audio.
+See this is good that problems pop up because I can show you how to fix them.
+Sing a lot.
+Of things.
+I don't know.
+I don't know.
+I don't know.
+I don't know.
+I don't know.
+I don't know.
+I don't know.
+I don't know.
+I don't know.
+I'm like, I actually, I mean, not to nerd out.
+Okay, now that we know Gary's angle is aligned with the zoom recording.
+We just stacked them together here at the front and then we are going to align my angle.
+Great opportunity to show you that manually lining up the clips.
+Isn't that hard?
+It's what we used to have to do back in the day.
+Would've been a little bit easier if we both clapped on camera.
+This is the thing.
+you you have yeah this is the thing yeah this is the okay saying the same thing there i think it
+just didn't like that i have all of these gaps in the audio where gary is talking and obviously zoom
+has both of our audios i don't know why it did such a good job with gary's maybe because gary
+talked more so it had more of that data right but we're just gonna line up the waveforms here
+okay super easy that's all there is to it and now if we listen to both of them yeah this is
+the thing because you you have the atmos perfect okay so because gary's clip lines up perfectly at
+the start of the zoom clip we will cut my clip so that will be true for my clip as well
+and then i'm gonna put
+you
+gary above me
+okay i'm gonna keep the zoom clip just for reference just in case okay so if you listen
+but you know i switched my double knowledge i shouldn't win you can do a lot of this on your
+own oh yeah see that's the tricky thing that i now realize everything's synced up it sounds
+kind of weird because we have all the tracks going but i'm going to disenable the zoom video
+and audio because we're not going to be using that we will just be using the good video here
+my good video
+and then our different mics okay all right and so we're just gonna start off figure out where the
+start of the podcast is i'm gonna disable gary's video track because i start off the pod no i love
+it oh my god anyway yes okay we're gonna start this this pod off we're already talking about so
+much here i think gary we're both gear heads oh i think i kept our banter in the beginning
+the road caster does everything that uh this thing does and more but so it wasn't the most
+clean start to the podcast but this is where i'm gonna start um another shortcut is to start with
+q and this is just gonna ripple edit everything to the left so essentially everything to the left
+i don't want so press q boom gets rid of it okay we're gonna start this this this pod off we're
+already talking about so much here i think um when it comes to a remote podcast i like to start
+the podcast with the guests so um just right from the top people know oh i'm talking to gary tan
+and the way how most people do this is just uh split each clip in half and you have one
+person on the left side one person on the right and so that's what we're going to do right now
+i'm going to pull up the center of my screen here i'm just going to cut
+somewhere down here so i'm not changing all of the video tracks
+i'm going to scoop me over to the left here and then make sure my clip is selected here
+we're going to crop right make sure it's
+it is right in the center boom
+i'm going to move him to the right
+crop left
+okay you could just leave it like that but i like to have a little bit of separation so i'm going
+to go in here
+i'm going to go in here and i'm going to go in here and i'm going to go in here and i'm going to
+In the effects, we're going to put a solid color over and make it white or whatever your
+brain color is.
+It would be fun to change that.
+We're just going to crop this.
+Move this directly in the center.
+And that just adds a little bit of separation.
+For me, I feel like it was guitar in the beginning days.
+You have this kind of obsessive quality about things, and that seems to be a very common
+theme.
+And we're going to get editing.
+We're just going to edit this podcast together.
+He starts talking.
+I keep it on both of us for a little bit.
+But once he really gets into it, hey, he's our guest.
+We're going to focus on him.
+So the angle goes completely to Gary.
+We're really just supportive of my obsession with things.
+I learned how to type on a keyboard and I learned how to use DOS.
+And it was like the 80s.
+So yeah.
+Yeah.
+Not everyone goes into this much detail, but when you're editing a podcast, you want to
+make sure that you're basically taking away distractions.
+So sometimes the guests can be saying, uh-huh, yeah, yeah.
+Or maybe they're laughing and it really doesn't seem appropriate for the time.
+These little audio waveforms right here, I'm kind of lightly laughing and they really don't
+add anything to the podcast.
+So I'm just going to turn the audio completely down.
+Now this is a cool part about remote podcasting.
+Is you can do that when you're in person, you can't really do that because the other
+person's mic might pick up your laughing or pick up what you're saying.
+You can definitely turn it down to make sure it's not distracting, but you can't do it
+at the same level that you can do it with remote podcasting.
+Because when I turn it down on my end, Gary's mic doesn't hear that.
+And so we're just 100% focused on Gary.
+And it was clear to me, oh, first of all, that's going to be the future.
+It's the infinite book.
+I saw this PBS documentary that you can...
+Now you want to make sure, especially the first time you're going through this podcast,
+that you're listening to every single thing.
+Yeah.
+So the guest didn't say, oh, cut that out.
+Or maybe they say, oh, you can find that link or find that image on, you know, sarahdichie.com.
+Because sometimes they'll reference something that you need to add in, in the edit.
+So you want to make sure you're not skipping around in the beginning.
+If you see me skipping around, that's because we're doing that in the edit, because we don't
+want this to be a, you know, an hour and a half long video.
+What's happening today with technology and the value creation.
+And it still seems like we are in the beginning, something, you know.
+That's the coolest thing.
+Okay.
+So since we're both talking, I don't talk for a lot.
+We're going to do the same exact thing that we did in the beginning.
+All right.
+Going to copy this clip and then we're going to paste the video settings, copy, paste the
+video settings, paste the same effect over here.
+What's happening today with technology and the value creation.
+And it still seems like we are in the beginning.
+Something.
+Yeah.
+Yeah.
+That's the coolest thing.
+It's like, we get to build some of it.
+I know you studied EE and like just being a builder, you know, now we get to actually
+create it.
+That's why I find you so.
+Okay.
+So I start talking here, so I'm going to select just Gary's video track by doing option
+select and then command E for disabling just as video track to switch it over to me.
+Powerful.
+And that's why, and why I'm disabling his video track and not just deleting it is because
+if I want to, you know.
+Turn his video track back on and I want this angle again, it's much easier to do that.
+If it's just, yeah, disabled or enabled non-destructive video editing, you can always bring it back,
+right?
+You can also set up all of these clips in a multicam sequence.
+I'm going to do like a part two on how to edit via multicam, but doing a podcast edit
+like this is going to be really helpful in the beginning because you see all the video,
+you see all the audio, you know exactly what's going on.
+And then part two, once you kind of have a handle on it.
+Like this, we can get into the multicam editing, which makes it a little bit easier.
+It makes it a little bit harder to make specific edits.
+We'll get into that later.
+But this is how I edit a lot of multicam stuff.
+I don't even use multicam editing.
+We're both kind of talking here.
+And so what I'm doing with this shot as well.
+You can't really do automatically in multicam anyway.
+So multicam is limited and that's why I'm choosing to edit the podcast this way for
+the remote podcast, but it is more straightforward for in-person podcasts.
+And that's when we'll go over multicam.
+Okay.
+Here we're kind of talking back and forth again.
+So I'm going to do the same thing.
+Okay.
+So Gary continues to talk for a while here.
+Me just saying, wow.
+I don't need to cut to myself for that.
+We'll just keep it on Gary.
+That wow, not as necessary.
+And that not necessary.
+So I'm going to mute me there.
+It's like, these guys are going to do this to you and you're going to split the
+difference.
+So you're going to use a lot of things that you do in person.
+When you're talking to someone to let them know, Hey, I hear you.
+You don't want to do it on a podcast.
+So if you're hanging out with a friend and they're telling you a really
+engaging story, you're going to be like, yeah.
+Yeah.
+Oh my gosh.
+Yeah, man.
+You got to fight that when you're doing a podcast.
+And just not do that a lot because it can be very distracting.
+Wow.
+Yeah.
+Given that.
+So I come back.
+I'm going to do the same thing for the other side.
+Oh, wow.
+Okay.
+the same thing here. And so as you can tell, it's pretty monotonous. And I will say the AI tools for
+editing podcasts are actually really great. I do not trust AI right now to do actual edits if you
+need to, you know, delete things, but it's really good at switching angles. And so maybe that'll be
+part three. Let me know if you want that. I'll show you how to use some of those tools, but it's
+really important to know how to manually do this before getting into anything else.
+And so I talk quite a bit here, so it'll just be me. Well, and I think what you're mentioning is
+far away, but how do you see some of the similarities? I'm sure that did feel like
+the end of the world. And then we're going to go back to Gary. And as you can tell,
+a lot of this editing, I'm just looking at the waveforms down here. It tells you who's talking,
+right? You only go by the thing that you read about. All right. I'm going to sit here and
+re-edit this entire podcast and I'll hop in when there's something that I feel like is insightful.
+So I don't talk a lot during this moment, but the fact that there's a few times that
+I say a few things, that is enough for me to put both of us on screen. And then I go
+right back to Gary after that.
+Okay, this is huge. See these little audio
+marks right here. Normally, hey, just ignore it. Who cares? But there's sniffles. Oh, I am this
+allergy woman. I've gotten better at it. But anytime you can mute sniffles, do it. And a lot
+of times, even in person, it's not as noticeable. So you can just mute it on that person's mic,
+even when they're in person. So before, if you look at Uber, you can get a
+like today, you can call a car with an Uber after editing a podcast, honestly, is just minimizing
+all distractions. You have to ask yourself, does that sniffle add to the podcast? And the answer
+is no. And oh, I, you know, what's the number? How do I?
+The laughing and yeah, added here. So I'm going to leave that. But these, yeah, yeah. Did not add
+anything. So we're going to mute them. By now, you probably get the gist. When one person is just
+talking on their own, that's when I go to a single shot of them. When we're kind of going back and
+forth, or it adds to the conversation. So I'm going to mute them. And I'm going to mute them.
+So the podcast of seeing the other guests kind of nod their head and go with the flow. That's when
+I put two of us on the screen at the same time. Again, one of the biggest things that you're
+doing is minimizing distraction. So I've noticed in this shot, as the podcast has kind of gone
+along, I've actually moved to the right a little bit. So something that I'm going to do is just
+recenter myself right here. And then we're just going to adjust the crop.
+Boom, looking good again. So as you're editing this podcast, again, you're just looking for
+distractions. You're looking for little things that you need to tweak. Oh, I need to zoom into
+this angle, or I need to adjust the crop a little bit. So the person's in the middle or the third,
+et cetera. That really is just podcast editing. And that's what sets apart a good podcast editor
+and a subpar. A subpar one is just going to line up all the clips, use an AI editor to chop up all
+the angles, and it's not going to be perfect. It's going to be distracting. It's going to be
+distracting at times, but it's fine, right? Don't be a subpar editor. Always pay attention
+to those little details. Automations and calculations. Okay. Another distraction to
+fix. Gary accidentally hits his mic. I have both of our angles up here because when I start
+yapping a lot as the host, I never want to be like the main focus. So a lot of times I'll have
+the guest up here, right? But because we have Gary hit his mic here, we're going to go back.
+And we're going to have the angle just on me. So we don't see Gary hit his mic and we're going to
+mute that audio. If, if, if then, then that, or whatever that stands for. There's so many
+cool automation things that you can do. We'll keep his. Yeah, but we'll mute the mic kit.
+It kind of reminded me. I'm not a coder, but I switched my double E to computer science. So I
+have three and a half years of that.
+Cause that's a fun moment of like, Oh, we did the same thing in college or, but you know, I switched
+my.
+All of the cuts. All right. And so that is how you edit a remote podcast. Hopefully it was a good
+blend for beginners and somewhat not beginners. Maybe you've done a little bit of video editing
+before. Definitely let me know if I was going too fast or maybe I didn't explain enough just
+because this is second nature. And so sometimes I do that just to just let me know. The last thing
+we're going to do is a few audio tweaks and then exporting. So I want to let you know,
+my podcast is going to be a little bit faster. I'm going to be doing a little bit of editing.
+I'm going to be doing a little bit of voice isolation and resolve. Holy smokes. It is amazing.
+If you have the air conditioner or any hiss in the background, voice isolation will fix that.
+However, both of our mics actually sound pretty good. So I'm not going to overdo it. I'm still
+going to turn it on. You enable it here with that red dot and then press the control settings.
+And we're just going to bring it to like 25%. I very, very rarely have voice isolation turned
+all the way up to a hundred. It just overdoes it. If you have a lot of crazy,
+noisy noise, maybe you have to crank it up to a hundred, but I would say, uh, like 50, 70 max.
+This is something that you just want to listen to before you export to make sure you're not overdoing
+it. The dialogue leveler we're going to turn on both of these is going to make the audio just
+extremely consistent throughout. It'll also make it a little bit louder. It'll add some gain. So
+I'm just going to turn this to four and then we are going to toggle off background reduction.
+Voice isolation is already doing that. Oh, I turned those settings on for track
+one. A1 audio one is the zoom recording. So I don't need to do that. Um, but I'll just turn
+it on again for Gary's audio. Okay. And I'm going to do the same exact thing for my audio.
+25, four. Then if we want to go back and listen to it, you'll just hear how crispy the audio is.
+Full is writing code.
+Powerful type of medium. You know, it's, it's as powerful as writing code.
+And that's why I find you so fascinating because usually the, the V so good. And my audio is
+actually a little bit louder. So I'm going to go back to audio channel two. I'm going to turn the
+dialogue leveler back down to two. So you just kind of go a little bit back and forth. The,
+the VC community, they write sounds so good and you don't hear any of the buzz writing code money.
+All right. So the audio is good.
+Now, all we have to do is export each two, six, five master is what you want. Gary pod, click desktop,
+keep the resolution to a timeline resolution, timeline frame rate. You're going to keep all of
+this the same, um, turn that to maintain this. We'll just do middle of the road export. It's
+very good quality. And then you just say, add to render queue, render all, and you're exporting.
+You have a podcast. Woo. Okay. Hopefully that was helpful. Um, let me know, was it like too advanced?
+Did I go too quick? I'm trying to balance someone who maybe does a little bit of video editing,
+but doesn't know, you know, how to edit a podcast. I'm trying to balance that with an absolute
+beginner. So yeah. And the next module, we will edit a in-person podcast using multicam.

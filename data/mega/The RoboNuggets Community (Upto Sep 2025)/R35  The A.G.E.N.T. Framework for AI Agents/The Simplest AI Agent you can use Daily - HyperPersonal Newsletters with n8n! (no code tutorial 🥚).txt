@@ -1,0 +1,269 @@
+# language=en
+# probability=0.9995
+
+this ai agent is one of the simplest and easiest agents that you can set up today which you can
+also use daily because what it does is create hyper personalized newsletters for you or your
+client in the topic that you want all by researching the entirety of the internet
+through this new perplexity node in n8n and giving you a daily or weekly update for breaking news in
+your field in a custom newsletter like this formatted in an easy to read structure and
+without repeating any news topics that it has already sent to you through proper logging in
+google sheets so by the end of this video you learn how to set up this agent yourself and how
+to customize it within seconds to the topic that you are interested in in fact if you've never
+dabbled into ai agents or n8n before this might just be one of the best starter workflows that
+you can do yourself because of its simplicity and utility let's begin
+hey if you're new here my name is jay we run robo labs which is our agency arm helping mostly
+brands and content businesses use ai in meaningful ways and also the robo nuggets
+community
+where we have ai practitioner members across the globe and where the mission is simple is to make
+ai easy to learn for anyone who wants to and to make this very easy i've uploaded this template
+as well as all the resources and prompts that you need to set this up in this page in our
+community so you can check that out if you need a shortcut but if you're a complete beginner then
+don't worry because i will be going through step by step how to set up this automation okay let's
+do this so what we'll be setting up today is very simple because the news robo ai agent you can do
+it in basically three steps first we'll be setting up the ai agent and then we'll be setting up the
+news item and then we'll test out how to send that to gmail and then finally log the news items
+that our agent already sent to us so that we don't repeat them the next time so if we execute this
+workflow just to demonstrate what our end in mind intention is you can see that your ai agent
+is using perplexity to research the internet access the logs of your google sheet to make
+sure that there are no duplicates send that to gmail and then put in the news items already
+sent to that google sheet and then if we look at the email that it will send us every day our end
+in mind is for the email to look like this with properly formatted text plus emojis to help with
+readability and then we'll be sending it to our agent and then we'll be sending it to our agent
+as well as a structure that's easy to follow and you can customize this with whatever topic that
+you want obviously and also if you want to add in more fields i'll show you a simple way on how to
+edit your ai agent so that you can tweak this workflow with however that you wish so let's
+start with step one and this tool that we are using is called n8n which you can sign up for
+just in the link below here and that will take you to n8n's home page where you can sign up for a
+free trial and if in case you don't know what n8n is still it's basically a no-code automation tool
+similar to zapier or make.com but very evidently it has shot up in popularity quite
+recently because of how easy it is to implement and construct your own ai agents using this tool
+and it's also not that complex once you get started with it and when you have someone to guide you
+so once you sign up and you're in your dashboard just click on create workflow name this with
+whatever that you want so for this one let's name it as news robo and then for your very first step
+just add in your trigger here which you can find by typing in schedule trigger for this case
+and a trigger in n8n is basically what triggers your automation so there's a lot of potential
+triggers if you watch other videos in our platform but for this one it just gives you a
+set date so you can see here we can just leave this be it's set to trigger at midnight every day
+so if you click away the next node that you want to set up is straight to the ai agent so this is
+much simpler now with n8n's latest release so once you click that that will take you to this
+common design of working in n8n where you can set up your nodes and i always just show this if in
+case you are new to n8n but whenever you're configuring a node in this tool is very simple
+there's always just three windows you have the input window at the left where you will have all
+the data and information that's coming from previous nodes and the specific node that you
+are configuring has parameters that you can edit here in this green area so that you can instruct
+the node on what to do with that input and then using all that configuration it spits out an
+output in this red region that is then passed along to succeeding nodes so if you go back to
+what we're setting up it's basically the same design working and you can expand this as well
+now you want to just rename this ai agent to make it clearer what it does so let's just do that
+and under this parameter section there's essentially two areas that you need to concern yourself with
+the first is the user prompt which you can imagine as your message to chat gpt whenever you prompt
+chat gpt that's the user prompt that you send and instead of this default option choose it as
+defined below and for this prompt we just want this to be a simple command something like send me
+the newsletter for today but obviously if you just send that to chat gpt it's not really going
+to do anything so the key behind all these ai agents is the system prompt that instructs this
+agent on what its role in life is and to add that in you can just click on this add option click on
+and you can see here that n8n has a default one that says you're a helpful assistant which we need
+to edit and make more robust so that this agent knows exactly what it needs to do and to make it
+easy here in our page in our community you can just copy this whole system prompt and paste that
+there now if we expand this by clicking on this expand button so now you can see this is a much
+more detailed system prompt which if we go through this one by one you'll see that it follows the
+agent framework which we talked about just in our last video so if you want to learn more about that
+you can just watch that piece but essentially to make a good system prompt you want to make sure
+you have a clear ask so for this one we're asking the agent to send us a daily newsletter summarizing
+three impactful ai tool launches and then we also want to provide it further guidance or guidelines
+such as the role that we wanted to assume was the output count that we expect as well as the
+character limit so that it doesn't just go off the rails with its output so there's more guiding
+points here which you can just read in your own time but the key here is i actually didn't write
+this system prompt myself i just had chat gpt write it for me along with some guidance which
+again we covered in that last video you can see if you scroll to the bottom here we provided it
+in some bad examples what we wanted to provide to us generally is to provide a structure under a
+json format or javascript object notation which whenever you see these brackets and braces that's
+just a format that computers have been using to communicate to each other for quite a while now
+which is why in no code tools like n8n that is also preferred so you'll see that in a bit why
+that is important and then finally we declared here under t the tools that this ai agent will
+have access to which we're going to set up in just a bit but that we now have a well-crafted system
+prompt plus a defined user prompt
+and then we execute this step it will actually throw you an error first because of this chat
+model which it told you it doesn't have yet so if we go back you can see that the chat model here
+has an asterisk which means that it's required because the chat model is actually going to be
+the ai agent's brain in this case so if we open that up you'll see a lot of familiar names here so
+you can select whichever one that you want the simplest and most used is probably going to be
+openai's chat model so let's just use that one and then if in case this is your first time doing this
+you just need to connect your credentials to openai so just click on create
+create new credential here and what it's going to ask you is this API key which to get that you
+just need to head to this URL and under this page just create a new secret key give it a name here
+and click on create copy that in and paste it here so if you're new to this remember that your API
+key is going to be acting like a password in this case so if you share your API key around then
+they'll be able to access your account as well as your credits in that account so just go ahead and
+click on save and now under model you can just choose the latest one at the time of this
+recording 4.1 would be the best so we can just leave that be and click
+away so now if we run this agent it now gave us an output here but you can see is that it actually
+made up some news for us because it doesn't have access to the internet yet plus the structure of
+this output can be improved so that's something that we need to resolve so if you click away we
+first want to provide this agent access to the internet and the best way to do that at this
+point would be to use the perplexity tool so if you just click the plus under the tools icon here
+find perplexity that will let you set up your agent's access to perplexity which if you haven't
+used perplexity before if you head to
+dot AI it's essentially one of the best tools out there for you to give your agents access to
+the internet so to set up this node it's actually quite simple there's a couple of models here that
+you can choose from the one I suggest would be sonar because that's the simplest one to work
+with that's also the fastest for your use case and then what's great about n8n is they made
+this really easy to set up so under messages here instead of you defining it yourself just click on
+this sparkles icon and what that will do is that the AI agent will fill up this text by itself
+automatically because if you imagine your AI agent as sort of like
+your intern then perplexity which is one of the tools that it has access to will be like the
+software that comes pre-installed with the laptop that you provide this intern so now what you're
+saying to your intern which is the agent in this case is that for you to use this tool I give you
+the freedom to communicate to it with whatever that you want which is why we're saying here
+that the text message we're sending to perplexity as a tool will be automatically defined by the
+agent itself we can also do that here under simplify output so that the agent will determine
+that choice on its own volition and then finally under options here there are several
+other attributes here but the most useful ones would be this search recency filter because that
+allows you to search for the past month let's say but for this case since we want more recent
+use we'll just set it to search for the past week there's another option here that I wanted
+to highlight too which is search domain filter so that allows you to limit your search to certain
+domains or URLs such as reddit.com for instance but for our case we won't be setting that up
+just so our agent can explore the internet more generally okay so if you execute this step and
+just provide a dummy text here it will actually still fail if you don't
+have your credential properly set up here so to do that it's basically the same as openai just click
+on create your credential here and then it's going to ask you for your API key and to get that you
+can just head to this URL and then you can create an API key which you can just paste here so now if
+you re-execute that step that should work if in case it doesn't it's possible that you need to top
+up some credits to your perplexity account which you can just do here under API billing and even
+just topping up five dollars is usually enough and usually lasts you more than a month because
+these models are now becoming cheaper and cheaper so that's good that we now
+have given our AI agent access to the internet so if you go back to our AI agent the next thing
+that we want to solve for is the fact that this output is unstructured because right now it just
+spits out one item here so it's going to be very difficult to summarize this data later on so what
+you want to do is to toggle this require specific output format as on and what that will do is add
+this extra sub node called an output parser which if you click that you're given several options here
+the one that we want is this structured output parser and what this allows us to do is to just
+create from a JSON example that we can provide here so this is just a placeholder so you can
+delete that and here in our community page you can just copy this whole piece and then paste that
+here and if we expand that you can see that it's essentially what we have under the notation
+portion of our system prompt before where we are forcing the AI agent to provide us the subject
+line as well as these news items that are cleanly laid out with a title what the content is why it
+matters a source and so on and so forth so if we go back and we open our AI agent again and
+re-execute this step you'll see that the output
+that it provided you is much cleaner it has a subject line it has these news articles which
+are all cleanly organized and now we can use this to pass along to our succeeding nodes to make it
+much easier to read but before we do that if you recall in our final agent that we showed earlier
+we have two more tools here one is this think tool as well as a Google Sheets tool so what are
+those and why do we need them so the first one is the think tool so if you just click on tool
+here and type in think this is actually one of the best tools that n8n has out of the box
+because what it will do is invite your AI agent to do some thinking so when you hear people talk
+about AI models having better performance when they reason essentially what that means is
+whatever its first output is it actually feeds that to itself so that it double checks whatever
+its output is in that first instance to further refine it to make sure that your instructions to
+this agent have been strictly followed so that's just good practice to keep adding this thing tool
+to a lot of your AI agents and you don't even need to set this up or change anything here
+because any and already has a pretty good default
+think tool description here to let your AI agent know what it's for so you can just leave that be
+and then finally you want your Google Sheets tool which you can just click and add here and then
+we'll name this Google Sheets known as the log because what we instructed that agent in the
+system prompt if you read through it is to check this Google Sheets log for any news items that
+we've already sent before so that it will actually skip those and not have to repeat or duplicate
+whatever it has already sent you previously because if you don't do this later on you'll
+see that it may start to send you news that are already sent from previous days
+so to connect any end to your Google Sheets credential just click on create new credential
+here and they actually have a neat single sign on here which makes it super simple and here under
+document is where you should find your Google Sheet template so in my case it will be this
+news robo Google Sheet which if you go to that link you can see that it's a simple Google Sheet
+you essentially have an ID here a description of that topic and the date by which it was sent
+so you can create this template in your own time or if you want a shortcut you can just click on
+this Google Sheets template link click on file click on make a copy and that will make a copy
+of your Google Drive once we have that document connected you just want to select the sheet where
+your data is at and then the only configuration you need here is under options add the option
+for the data location on sheet and you want to specify the range so this will just specify which
+part of your Google Sheet you want to get and in this case it will the range of the data in column B
+which is basically going to contain all the topics here so if you just type B column B and execute
+this step you'll see that the response it gave you is just going to be every row in
+column along with the topics that we have already covered from previously so if you're setting this
+up for the first time it's possible you don't have any topics yet so that's completely okay too but
+there now your AI agent has been fully set up so if we just arrange this similar to what we had in
+the initial workflow just to make it a bit more tidy where you have the tools here at the top
+we could just re-execute this news robo AI agent by clicking on this play icon and now you'll see
+that it is accessing the internet using a bit of thinking checking the logs
+if it has already covered the news articles that it is finding out on the web and then
+finally using the structured output parser so if we open that up you now have a clean output here
+for news of the day on the AI space with proper structure checking the Google Sheets if it has
+been sent before and just overall having these elements which we can now pass on to the
+succeeding nodes and so that is step one already done and so the last nodes here are actually much
+simpler to set up because now you've done the grunt work of setting up your AI agent which
+anyway so the next step is to send this to our Gmail account which if you click on this plus icon
+just search for Gmail very simple setup find the action call send a message connect it to your Gmail
+if you haven't done that yet via this single sign on create a new credential enter your email here
+under the two field so we can use this for example and then under the subject you just drag in your
+subject line so because you already forced the AI agent to create this it's much easier and when
+you drag this in and shows it as screen text which basically means it's a dynamic value which
+is what's going to be passed along for the email type we want it to remain as HTML and under the
+message here this is where you want to put in a specific HTML structures so that you can achieve
+this newsletter formatted type of email which you can send and to make this easy you could just copy
+this whole piece in the community under the HTML message change this to expression and then paste
+that there so now if we open this up this actually looks complex because it is but the good news is I
+also didn't write this myself I just asked ChatJPT to write this for me in HTML format and just tested
+out the look that I wanted so if we go back the last thing that you just want to add here as an
+option is this append n8n attribution option and just toggle that off because if you keep that on
+it will just say at the bottom that this message was sent by n8n which you can also keep and try
+out if you want but if we execute this step you'll see that it says sent and now we got that mail come
+through just now that's properly formatted as well if in case you want to edit this format like
+increase the font size and whatnot I suggest you don't do that manually you can just copy this
+and revise this HTML for you because it's much easier that way so if we click away that is now
+step two done so if we go back to our end in my workflow we just have this final piece remaining
+which is just here for us to log the items into our Google Sheets for proper tracking so to do
+that just click on the plus icon here search for the code node and rename this as unbundle items
+because what we want to do here is coming from the news output that our AI agent provided us
+there's three news items here but in n8n's instance it is currently set
+to one item and we want to actually split that out so that we can add them in one by one in Google
+Sheets so to make that easy you can just copy this piece in the community or take a screenshot of it
+and put it into chat GPT so that it can transcribe it for you and you can get it and then paste it
+to this JavaScript section and if you execute that step that should unbundle those items for
+you into three where you get the subject line title content Etc now if in case this did not
+work for you it's possible that you didn't rename your AI agent as the news robo AI agent
+because this script in particular is actually referencing that node's name so if you have it
+as let's say a capital N instead of a small n that actually wouldn't work because it can't find the
+node that you were working with so make sure that this is either named exactly as news robo AI agent
+or you can just change this as well and this is in JavaScript so if you want to understand what it
+does you can just plug this into chat GPT and it can explain to you line by line what it is for but
+before I just asked chat GPT to give me a JavaScript code that will take these items and
+translate them into these three items which we would need in order to proceed to our final node
+which is going to be a Google sheets node but this time it will be an append row in sheet action
+so we select that change this to log two sheets is what it should do your credential should already
+be selected you find your document which in my case would be named as this news robo find the
+sheet we are working on sheet one and then it's going to fetch the columns there
+if we just open our Google sheet here on the right you'll see that the topic is simply the title so
+we can just drag that there we have the content be the description and then for the date sent
+you can just type this in exactly so two brackets followed by dollar now and that will provide you
+today's date which is just good for logging purposes now the ID here what I like to do is
+to type in an Excel formula which is equals row open close parentheses minus one and what that
+will do if you see here that is exactly the Excel formula that we have is just number
+for this one by one which is just good so that we have a numerical ID here on the left so if we
+execute this step what it's going to do is to fill in these rows for us like what it just did here
+and now the next time that this automation runs then it will have a reference of this list of
+topics that it already sent us and now if you click away that is basically your automation
+all done so for you to make this active just make sure to toggle that on and now every day
+this AI agent will send you news articles in the niche of your choice now in case you want to edit
+so that it sends completely different topics or more news articles the way I would approach that
+is to just copy the system prompt that we have here go to chat GPT paste that whole thing there
+and then if you scroll to the very top you can just type command here where you can ask chat GPT
+to edit the system prompt for you so a clean way to do this is just dictate it much easier so for
+example okay chat GPT I want you to edit this system prompt so that it gives me news about
+the pet industry instead of AI tools keep the structure of the system prompt to be the same
+change nothing else but I just wanted to change topic in the niche of my choice and you just go
+ahead and share that and it will be providing you with that system prompt that instead of the AI
+tools it's now giving me news about the pet industry which is a neat way to customize it
+very easy and also stress-free so there you go you just set up your hyper personalized newsletter AI
+agent which is also one of the easiest agents that you can set up that you can use daily but
+if in case you want a shortcut and you want to grab this template
+as well as all the resources behind it check out the robo nuggets Community just in the link below
+if you haven't yet we have more lessons and courses here in the classroom around the bleeding Edge of
+what you can do with AI today and also several members including myself regularly share paid
+opportunities here in case you're interested for partnership collaborations and things like that
+and we also host a lot of events where you can learn as well as get credits with some of our
+AI partners in fact just recently we partnered with more than 500 AI and SAS tools in the
+business to give almost three million dollars in potential savings across these tools
+if you join the community in the annual plan so if you want to join the community of AI practitioners
+to succeed with as we navigate this rapidly evolving space then check out the community
+to see if it's for you just in the link below and if you learn something new then do like and
+subscribe because it helps us a lot to give out more content on YouTube like this that's it I'll
+see you guys next time thank you foreign

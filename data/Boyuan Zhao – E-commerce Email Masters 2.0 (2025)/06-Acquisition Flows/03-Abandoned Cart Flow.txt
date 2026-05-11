@@ -1,0 +1,87 @@
+# language=en
+# probability=0.9971
+
+Hey guys, so in this video, I'm going to show you how to build out the abandoned cart series, right?
+So, make sure to understand, number one, this is not the abandoned checkout, right?
+If you're looking for the abandoned checkout, watch the previous video.
+Now, another thing is the, what's it called?
+The metric is not by default installed in Klaviyo.
+So, this is something that you guys need to get installed.
+Now, Klaviyo's methods are constantly changing.
+So, if you go into, if you search this on Google and click the first link, you're going to be able to get the most up-to-date tutorial.
+But probably by the time you're watching this, I'm going to have updated the metric installation to the new method, right?
+So, just, you know, go back and re-watch that.
+And if that one's outdated, then let me know and I'll happily record a new one.
+But in the meantime, this is probably one of the best resources, right?
+You can see that they update it like basically every day, right?
+So.
+So, it's very hard to keep up with from a video standpoint.
+But essentially, how it works is the metric is going to be triggered by a event listener, which if you guys don't have an engineering background of it, it's basically like, you know, on a website, right?
+There's buttons.
+So, an event listener tries to detect when a specific event is triggered.
+And the event is basically the clicking of that add to cart button.
+So, whenever someone who is already cooking.
+By Klaviyo on their browser clicks on to that button, it's going to trigger this event, right?
+Which implies that they've added something to cart.
+Now, filters wise, make sure to have placed order zero times since starting this flow and checkout started zero times since starting this flow and also has not been flow in the last like 14 days or something, right?
+So, from a content perspective, it's actually quite similar to the event in checkout, right?
+It's basically email one.
+It's a very linear reminder.
+Right?
+Kind of style type of email and then content to sorry, email to this is where, I mean, it's basically a copy paste of the abandoned abandoned checkouts, right?
+Visual stores, you want to use more so unique selling points.
+Talk about aesthetics, quality materials, that kind of stuff, right?
+PR, UGC influences to build some credibility and sell the lifestyle handling any objections that is kind of relevant.
+Whereas utilitarian stores do the exact opposite.
+Again, you know, email to onwards.
+Feel free to introduce off.
+Now, I like to keep this between two to three emails long.
+I tend to like never really go past email form, right?
+Because the purchasing intent number one drops a lot and some stores for, for example, especially the ones that have really strong organic presence.
+There's actually a lot of people dropping out from the added to cost stage or the checkout stage, right?
+So if you, for example, with the store that I'm showing you right now.
+I think at this point, we're getting like maybe 11,000 added to cart sessions or something, right?
+A ridiculous number, but we're not converting that many.
+It's just because the traffic is not very high quality, right?
+Whereas if we started sending emails to everybody that, you know, added to cart, right with a very long series, it's going to increase your it's going to increase the rate at which you deliver emails by quite a lot, which is why I like to keep this flow.
+Very linear and simple and short, right?
+So you can, I guess, again, extend the campaigns, extend with campaigns that are like best performing, but I don't really recommend it as much.
+Same thing as the abandoned checkout.
+As I mentioned, you know, if it's a multi-product store, you can spice it up with triggers.
+But generally speaking, if you're a store that's less than 250 K a month, don't really bother with spicing anything else up outside of the abandoned checkout.
+Right.
+Maybe you want to do abandoned product as well.
+I'm not sure.
+It depends on the type of store that you have and also what type of sales velocity each product has also.
+So that's it.
+In terms of the content, let me show you how to actually build this out and Klaviyo.
+Right.
+So if you go to Klaviyo dashboard performance, go into flows and it's going to be this block right here.
+So if you hit, create a flow cart, search cart.
+It's the abandoned cart reminder and it's the added to cart trigger.
+This is really, really important that you get this right.
+Otherwise, you're basically not going to install the right one.
+Now, I believe I already have a template created for the agency.
+So I'm just going to search cart in here.
+Yeah.
+So added to cart, plethora pre abandoned cart.
+So in terms of filters, you know, checkout started zero times, place order zero times, has not been in flow in the last 14 days.
+I like to keep this as 30 minutes or one hour longer as the initial delay compared to the abandoned checkout.
+Right.
+Reason being is because you want to give everything enough time to actually trigger.
+So, for example, if you put this as a 30 minute delay, whereas the abandoned checkout you put as like a one hour delay, there's going to be that there sometimes will be some overlap and things along those lines.
+Right.
+So it's generally a good idea to put.
+Yeah.
+So if you put this as 30 minutes to an hour after the abandoned cart delay is and the same thing for the formula for the initial delay, it's going to be 24 hours minus whatever time is here you put as a second delay and then also with email three and onwards from a delay standpoint, you want to just do like two days, three days, four days, et cetera.
+Right.
+Increase that linearly to about like a five, six day cap.
+So when it comes to the content, again, very linear, just go for the ones that is here.
+Uh, if.
+If you guys create it through the, uh, recommended method, as in, like, if you use Klaviyo's default template, let me show you, um, if I go to like to create a flow and you search cart, you can see that they already have three filters in place as well.
+So don't worry too much about that by default, the dynamic block is already going to be included in these email templates.
+So just upload your content and keep the same block and then make sure.
+If you want to turn smart sending off as well for the added to cart flow, there's really no need for smart sending to be on in this, in this situation right here.
+So, yeah, that's it in terms of, uh, the added to cart flow, right.
+I'll see you guys in the next video tutorial, where we'll be talking about the abandoned product series.
+See you guys next time.

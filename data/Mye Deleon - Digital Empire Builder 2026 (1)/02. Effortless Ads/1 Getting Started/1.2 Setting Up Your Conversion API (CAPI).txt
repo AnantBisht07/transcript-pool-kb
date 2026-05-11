@@ -1,0 +1,52 @@
+# language=en
+# probability=0.9980
+
+okay so now that your pixel is installed the next step is to set up your conversion api conversion
+api or c api this is a tool that is provided by meta that allows businesses to send events like
+purchases or lead conversion and other actions directly from their server to facebook
+it's basically designed to help improve the accuracy of our ad tracking and reporting
+especially in the light of the increasing privacy regulations um recently and the changes like the
+apple's ios 14 updates this is a tool that we need to set up so we can make sure that we're
+getting enough data from what we're sending to facebook so we can understand how our ads
+are performing now to get started with this we have to go back to the events manager
+click on data sources
+now for the purpose of this example i'll be using my own ad account so you can see exactly
+what happens inside so first click on add events and then let's click add new integration
+and select conversions api and click setup now you can set up with a partner integration
+and all the parameters will be displayed right here so if you click that
+all the partners will be
+displayed in here now i'm not going to go through all of the partners if your website
+is in here you can go through that shopify and wix are here magento zapier but if not
+you can choose to set up manually just like what i did so if you set up manually click
+set up manually and click next and under select events i'm only you will see under so click continue
+and under select events i'm only tracking the initiate checkout and the purchase okay but if
+you are for the just for these ad setup you can select the purchase and the initiate checkout so
+if you also want to track page view or if you have freebies you can also track leads if you
+want to just set it all up so you can just select it on your ads later you can also do that so just
+if you want to be sure you can just select everything in this select event and click
+continue okay so under each of these events complete registration initiate checkout lead
+purchase you can view content and page view you need to select the event detail parameters
+i usually go with the default on this section at the top but for the customer information parameters
+i would check everything on my product options it says several sections on the two that are available to me total
+thing i would rather have everything and let facebook do its job so you can select everything
+right here and it will track where they are their email addresses their date of birth so you can
+know their age zip code phone number if you want you can do that you have to do it for every event
+right here so for complete registration again click everything same thing with initiate checkout
+you can just click everything right here lead and purchase again click everything
+if you want to track those okay and then once you're done you have to click continue
+and all of the summary your review setup will be displayed right here
+and
+Again, click on Continue.
+If you hired someone on Fiverr to implement the API setup for you,
+you can send them the instruction by clicking this Send Instructions button right here.
+Now, if you want to do this manually, do it yourself,
+just click on the Open Implementation Guide right here,
+and you will be taken to this page called Using the Conversions API.
+Once you're inside the Conversions API page,
+you will need to generate access token.
+Now, these are temporary tokens,
+and you will need to generate and copy your site,
+especially on your sales page.
+Now, I'm using ThriveGuard.
+So if you're using ThriveGuard as well,
+you can just follow the instructions and go along as I install this on my ThriveGuard account.

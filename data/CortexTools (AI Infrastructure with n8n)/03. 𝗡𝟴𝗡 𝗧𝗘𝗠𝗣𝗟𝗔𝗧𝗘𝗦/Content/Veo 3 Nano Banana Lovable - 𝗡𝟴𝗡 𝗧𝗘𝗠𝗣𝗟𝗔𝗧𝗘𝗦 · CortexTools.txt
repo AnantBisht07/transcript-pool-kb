@@ -1,0 +1,204 @@
+# language=en
+# probability=0.9990
+
+as you guys can see right here this is an ai infrastructure and basically what i'm doing
+here is i'm taking an 8n lovable vo3 and google's no but and essentially using it to make ugc ads
+in just a matter of minutes even seconds in some cases i'm going to show you guys how to build this
+ai automation step by step so you can replicate this and potentially start selling this as a
+front-facing software program like you see on the right side here plus some of the other benefits
+that this comes with it has fully coded functional features like this upload button where you can
+upload images just like this one as the product image i'll hit the enter button on that one give
+it a short little description here which will then be passed through into the actual ai automation
+and then add a short email also hit that submit button and that's pretty much all you have to do
+and then we'll go through how to build each of these nodes step by step
+you guys can copy this and end up with really crazy amazing videos like this one
+actually really nuts and even this one
+actually insane how good some of these ads are um really really crazy we're going to show you
+how to basically make those with this automation and potentially even
+literally
+license this and sell it to other people agencies content creators e-commerce brands so on and so
+forth um so up for the redo let's show you how we do this if you take a look on the left side of
+the screen here and what we'll do is we'll make this bigger so that way it's just a little bit
+easier to see the very first thing we're going to start with is a webhook trigger which is going to
+be this guy right here look up webhook and then you can add that as a trigger now for the setup
+here we're basically changing the method we're going to set up here we're basically changing the
+method to post then we're going to go down here and change the path to ugc just as kind of a label
+there and then we don't have any authentication and everything else we pretty much leave the same
+here now once we have this webhook set up the next thing we're going to do is we're going to
+pull up our lovable instance which is what we use to build this website and we're basically going to
+start building one completely from scratch so i'm going to pull up the little text editor here
+i'm basically going to show you this was the exact prompt that i put into this to start building this
+website and it basically i just had chat gbt kind of cook this up for me depending on some of what
+my specifics were as or as what i wanted to be inside of this final website and basically just
+fed that to lovable and lovable output this really good looking ugc ad website that you're
+looking at on the right side right here also you can make changes to this inside of lovable it's
+pretty easy to do you basically just type in what you want blah blah blah i want the hero section
+and you can make edits really simply in that way once you're you know satisfied with how the
+website looks and everything next big step here is going to be hooking this up to that web hook
+and i'm going to show you how i did that by simply just typing in this right here basically
+i said when a user submits the photo description email send the information to this web hook and
+attach the image as a file so basically it's going to write some code for me and where i'm getting
+this web hook link from is actually we'll go back to the link that i just had and i'm going to go
+to the n8n thing i'm taking this and clicking on it to copy it or you can actually copy and paste
+it to yourself and then i basically just pasted it inside of lovable chat like that with that prompt
+and then basically told it to do that and then it basically makes a functioning front-end user
+face user interface rather that i can have people interface with and upload their photos upload a
+description in their email and hit that submit button and then that's how that web hook gets it
+just to show you guys how this works what we're going to do is we're going
+to refresh this entire automation here we're going to reload that because we just ran it recently and
+then once we why did we make that small once we do that i'm going to go back into this web hook right
+here and i'm going to hit the execute workflow button so as you can see what it's doing is
+waiting for a test call or the url to be called by our specific ai automation or specifically what
+we're uploading into lovable so i'm going to hit the submit button here and just like that as you
+can see it worked which is really good that means that our web hook is successfully integrated and if
+i click into this you can see that it passed that image inside of this web hook and we officially
+have that as our automation is now running and doing what we wanted to do with that next big
+step here is going to be uploading that file to google drive into a image url folder uh basically
+this is the one that i have right here you could name yours whatever you'd like but i just named
+it image urls operations upload and for the input data we're going to go ahead and hit upload and
+if we go to image data field i just put image make sure that this specific title that you have right
+here is the same as this one that way there's no mistakes or issues that happen it will end up
+throwing it if you don't have this input data field matching the image data field so that's
+really important just make sure that you have that all good to go and it's matching
+once that's all set up you can move on to the next part for the image analyzer and description
+where it basically will analyze the image and give a really detailed json output of
+this product that we uploaded even is in the first place and kind of what it's supposed to look like
+in plain language in terms right and again i just hooked this up to my open account with the api key
+for the resource we have it set to image operations analyze image i'm using chat gpt 4
+oh and then for the prompt for this one this is the prompt that i'm using i find that this one
+works the best seemingly to give me really good outputs consistently and giving a very detailed
+description of that output then we have the input type which is going to be image urls here
+and then what we did with this one is we're pulling info from that last node which was
+the google drive node and essentially all we did for that one is pulling the json
+web content link which is going to be this guy right here i basically just take this
+and drag it inside of there and drop it and then that's how we have that one put in there
+once that's all good you can execute this step and as you can see this little guy content this is
+going to be the description of our product which is going to come in handy for this next part here
+which is going to be the image prompt generator this is going to generate our image prompt where
+we can use google's and open inna to create the image of the model or ugc person that is going to
+be basically making the content here i have two things for this i have this as an ai agent node
+hooked up to just chat gpt i have a specific user message here
+which is going to be this guy with this json as you can see and then it's basically pulling
+that intelligently from this last box here into this one and we're getting the user's description
+plus the description of the reference image so that way everything's just super clear
+to what the model needs to do and what's expected of it then once we go out of that
+we go inside the system message here and this is our huge ugc image prompt builder
+prompt it's a prompt for a prompt so kind of promception there but essentially
+that is what tells the agent what to do also if you guys get confused on any of this every single
+one of these nodes will have set up guides plus a interactive video on how to actually set this
+whole thing up step by step writing out the whole prompts and doing all that inside of our
+school community i would highly recommend you guys join before we raise the price um it is going to
+be raising soon and i would love to see you guys in there we have a ton of other ai automations
+that you can choose from plus an entire ai agency course to show you how to get your first client
+to start using and selling ai automations and start a substantial business that you can earn
+a full-time income from plus we have over 1000 different n8n templates that are pretty much
+ready to go copy and paste they have the node setup guides the umps that you need to copy and
+paste pretty much everything you can think of inside of those sorry about my voice by the way
+today guys a little bit under the weather here so working with what i got but anyways i'd highly
+recommend checking out uh our school community with that first link down in the description
+and if you're already inside of it watching this video
+hey how's it going let's head back here though those are the two things that we need to have set
+up for the image prompt generator and then as you can see it put out this video prompt here which
+was pretty much exactly what we wanted which is perfect next thing we need to do is set up an
+http request which is going to essentially build our image or rather create our image for this one
+i'm using fal.ai which is this one right here and for this one what i want to show you guys how to
+do is i need to go to
+the actual model that we're using so for this instance we're using nano banana and we're
+generating images with nano banana here so what we're going to do is go to right here nano banana
+edit you're going to click on this model and then head over to the api part with the documentation
+switch this over to http and then you'll have the ability to copy this little
+uh you know url request copy that and then paste it into this url right here and that's
+kind of what you'll see change the method to post so that way you can actually create the image
+and then for credentials i do your credential type and then i go ahead and do header off and then we
+do this fal header auth which is super easy to set up you just hit this little pencil button here
+type in the word authorization and then the word and then your api key which you can find by going
+up into here i believe you go to the dashboard and you can go check out your api keys on fal.ai super
+easy to set up. And then once you set it up with your header off, you'll always be able to go back
+to this. You never have to worry about that in the future. Then what I do is I set the, so I send
+the body down here, set up JSON. And this is the JSON that seemed to work the best for me. Some
+people write JSON a little differently, but this was cooked up by chat GBT. And seemingly this
+works pretty consistently every single time. And it works pretty well. That's pretty much all I
+have to do for it. Then it passes that info through and it starts creating that image.
+I have a little wait node right here for about 25 seconds, just to give it some time to actually
+generate the image. And then we pull the image with this get method, HTTP request. And with the
+URL, I just type in this JSON here, which is pulling dynamically basically from the actual
+response URL. And that gives us our final URL for that image that we're looking for. Same thing
+with the generic credential setup header.
+And then we're pulling off an FL auth here as well, not really doing anything else on that node.
+Now, next part here is going to be the VO3 video prompt generator. This one is going to be doing
+the video prompt instead of the image one. So that's kind of a big difference here. As far as
+the JSON that I wrote for this, here's what we have here, create a UGC style video prompt. And
+then we're pulling intelligently from the specific description that the user gives us, which is going
+to be in that lovable front end. That is pulling from the URL that we just created. And then we're
+pulling from, let's actually refresh this so we can do it. It's pulling from this little box right here.
+And the actual product description, which is what gets automatically generated, depending on what you
+upload. And those are pulling dynamically basically from these different parts. For this one, it's pulling
+from the web hook. So the original kind of input that we did, I believe if you look really closely, should
+be right here, description. And then for the reference one, that's pulling from the describe image
+node, which is going to be this content one right here.
+And then we have this kind of dynamically written in JSON. So it's a little easier to understand. And then
+basically that output's there. Once that's all good, we then have our system message, which is just a
+really basic video builder. You could really go way harder with this and make it like even better and a
+more substantial prompt. But I think that this works good for what we need. You know, it specifies
+specifically what we're building and what we're doing. And it seems like it gives pretty good output so
+far.
+So that's going to be it for the video prompt generator. Next up is going to be actually creating the video. So we're
+going to be running it through fal.ai again. But instead of the nano banana edit, we're going to hit the back
+button here, hit the back button one more time. And we're going to go over to VO3. But specifically, we're going
+to be going VO3.1 image to video, which is what we're using for this one. It's really, really helpful. And hit that
+API documentation, switch it over to HTTPS.
+And then you can copy this little guy right here and paste that into your URL right here. And that's kind of how you'll get
+that in that little part. Make sure to change it to post and do your generic setup with the header off. Same thing as
+always. For this one, we're sending headers and then we're using the name content type value is applications as Jason on
+the word sending body again. However, for this one, instead of just Jason, we're using our AW.
+And then we have content type application Jason. And then this is our Jason payload that we're doing just a really, really simple thing that's
+pulling from our video prompt, which is this right here. And then we have our image URL, which we're getting from the webhook. And that's the
+error, not the webhook. Sorry, that's actually coming from the get image. It's coming from the nano banana one, which is going to be this guy right
+there. And basically, I have batching on just to kind of have a control output. So that way, this doesn't like over, you know, create stuff and
+get out of control or anything like that. And that's pretty much it for the create video one. Next up, and this is kind of the final stretch here, we
+have this efficiency loop where we have a little wait node for about 20 seconds here, passes the info through, then we have video status, if you want to
+check to see where the video gets completed, you're going to basically type out this, which is going to be once again, back in those API docs, let's go
+back to fetch request at us, you're going to copy this little guy right here, you'll copy that and then paste it. And then for the
+request, you're going to basically take this should be this guy right here, you're going to drag that inside of this sentence, and drop it right in
+there. And then that'll be ready to go. Same thing for the authorization, set it up like usual header auth, generic, all that fun stuff. And then that
+will be how you can tell when this is a completed video, then we have an if note here, where we're basically just pulling this JSON status, I drag
+that and drop it into there. And then basically is equal to the word completed.
+And it'll basically, if it's completed, you know, it'll take a couple of times, if it isn't completed, if it's completed, it'll pass through to this final
+get video request, which once again, going back to those API documentations, getting the result, which is where we're at right now, we're going to
+copy this little guy right here, once again, copy that, paste it into here, and replace the very end with the JSON ID, which is going to be the
+request ID, this guy right here, and you're going to drag that and drop it into that sentence. Same thing for the authorization, generic auth, all that fun stuff.
+And then just to put the kind of really final touches on this, you can have it send to your Gmail with a custom little message right here, dynamically to and then
+basically the body email, which is coming from the web hook here. So we go back to that original email, whatever the user puts in for the email address down here, you
+essentially would just copy that email, and then paste it into this little guy right here. So that way, it's just super easy to do. And I believe, let me just double
+check.
+Here to see where that Yeah, so like, that was the example email we put in there, we can drag that example email into there. And then it will basically dynamically
+populate that depending on what the user puts in. And then inside of the message part, as you can see, we have a nice little message here with the video URL,
+which is the very final URL that we're pulling from the very last note that we just had, which is going to be this guy right here from this good video. And then
+you'll pull that URL right in there. If this is all set up correctly, this is what it should
+come from.
+So what does this look like, you can also ask a question, or you can ask a question in a different way. And then it'll just create a new user and it'll say, oh,
+hello, what's your email?
+And then you can see it's all set up.
+And then you can see that it actually works from there, or you can just drag it to the top of the page. And then you can
+add a link to this page.
+And then this is kind of the way that we're going to do that.
+built, which is really, really cool.
+Absolutely mind blowing, uh, that this kind of thing works.
+And just to show you that this works too, even on a temporary email, uh,
+this was what we just did.
+As you can see, UGC ad is ready.
+I can click this link.
+That's crazy guys.
+Like this looks just like a real UGC ad, although that can did just disappear,
+but either way it's preserving it really, really well inside of the image, which
+is pretty impressive to say the least, but that's pretty much going to be it for
+this video.
+If you guys haven't already.
+I highly recommend join our school community with that first link down in
+the description, uh, or planning on raising the price sooner rather than
+later, especially with black Friday coming up.
+So make sure to take advantage of these lower prices before we raise that price.
+I'll see you guys inside of there.
+If you're inside of there, thank you so much for joining.
+And I hope you guys are getting value out of these automations and learning
+how to do this stuff for yourself.

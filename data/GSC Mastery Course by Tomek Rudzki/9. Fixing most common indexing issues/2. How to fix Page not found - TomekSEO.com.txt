@@ -1,0 +1,20 @@
+# language=en
+# probability=0.9990
+
+another indexing status i would like to discuss is page not found here is an example of 404 page
+page not found from nike so as you can see there is a clear information that the product is not
+available and it's returning 404 so first of all it's completely normal that some of your pages
+are not found however in our course we discuss when it's a problem so where to check for pages
+that are not found you need to click on indexing pages and then you click on not found then again
+and you can see a sample of affected pages and now let's discuss basic heuristics with rising
+number of 404s so as you can see there is a rising number of 404s reaching up 30 000 of the urls
+you can see that the number of 404s is increasing and the number of pages that are not found
+it seems that the migration is not done properly because you can see that exact time when the
+number of affected pages grew massively when you see crawl request breakdown like this crawl
+statistics you may think that it's a problem related with migration or with faulty server
+configuration as you can see there are some spikes related to 404 also spikes related to
+redirects so yeah so if something is
+wrong then analyze it to try to understand what's the real cause of the problem so how to deal
+with pages not found so first of all you need to review a list of affected pages and then
+you need to set up 301 redirects in two cases the first case when the page is moved
+and the second when another page answers the same intent

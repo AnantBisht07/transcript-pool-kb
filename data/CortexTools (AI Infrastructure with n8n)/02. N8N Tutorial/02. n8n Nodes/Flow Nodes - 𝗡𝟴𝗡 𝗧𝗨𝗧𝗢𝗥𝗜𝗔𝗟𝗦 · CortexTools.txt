@@ -1,0 +1,67 @@
+# language=en
+# probability=0.9985
+
+All right, in this video we have flow nodes or flow control nodes that I have a little
+kind of breakdown listed on the right side here just to make it as easy as possible to understand
+which of these you should use depending on what you're building. These are pretty useful,
+especially the if and the switch. Merge is also very useful and we talked about in the previous
+one, but I want to talk a little bit more in depth considering the fact that these flow nodes can
+help with the overall flow, as the name implies, for these automations. So first things first,
+let's start with the if node, which is going to be this green guy right here. We'll zoom in on him
+so you know we're focusing on it. So with the if node, as you can see in the right side here,
+just to give you guys a really easy example to understand, essentially what this does is that
+it routes items to one of two outputs based on true or false branches.
+There's a bunch of different use cases here that are potentially possible ways that you can
+implement this. Things like quality checks, threshold filtering, yes or no decisions, data
+validation, and then there's a little example here that I had the AI output to, which is basically
+routers over $100 to premium processing and under $100 to standard. And again, that can be
+just based off this little true or false binary that they have right here. I'm going to click
+into this node just to show you what it looks like. So I'm going to click on this node and I'm going to
+and essentially you would go setting this up is simply typing in your first value here. And then
+you have the is equal to part. And then you have value two, which is going to be the output or what
+should happen, right? So if value one is equal to value two, then that means it is true. If value
+one is equal to value two, then that means it is false. That's kind of how the if node works and
+how it kind of flows in the overall structure of these flow nodes.
+Up next, we have the switch node. I'm going to zoom in on this one so you know we're talking about
+once again, and as you can see in switch node here, this is going to essentially out items to
+multiple outputs based on rules or expressions, which are going to be inside the node that you
+can see right here, right? We're in the rules mode here or expressions. You can choose either one
+and then you're going to be setting up those routing rules based on this kind of value equation
+rather ratio where it's basically value one is equal to value two. And then basically that's
+kind of how you can kind of flow things through this to make it easy as possible. One of the big
+differences here, because you might be thinking in your head, isn't this just basically the same
+thing as an if node? And you might think that, but as you can see, this is a little bit more
+complicated. Basically imagine like a multi-way if statement where essentially you have the ability
+to have a multi-varied if statement that isn't just condoned to or rather constricted to a true
+or false binary, which is a pretty useful thing if you have something that has a few more contingent
+pieces of info that go into it to make it work as a node. And then as far as use cases go,
+we have a couple of different ones here. We have pending, approved, rejected, depending on if
+you're running some kind of like application system, or if you have resumes that you're
+looking through, or if you have specific types of authentication that needs to happen,
+you can have these different states that this switch node can essentially send out a message
+or some kind of confirmation on whether something's pending, approved, or rejected.
+And then same thing here with priority levels, department routing, content categorization.
+This is just really good for getting really down deep into the nitty gritty
+of this actual categorization part.
+Next part here, and then this one will be the very last one we're talking about, and that is
+merge. We already talked a little bit about merge. Basically, you take two inputs and combine them
+into one central input that runs through the rest of the automation. You set it to append mode,
+and there's a couple other things here where you can actually combine that data together
+to form a new whole or just have an append where it's basically one after the other.
+So let's say you have a image URL, and then you have a video file. So that'll,
+it's in the append mode. It will go image URL, video file, and it'll send those separate from
+each other, but still within the same workflow. If you have it set to combine, it will basically
+combine those two things together and essentially make them one whole piece of info or one whole
+piece of info that's traveling through this automation and kind of doing things inside of it.
+There's a ton of use cases for this. Things like combining parallel processing results,
+joining data from,
+multiple sources,
+synchronizing workflows. If you have different workflows that are working in tandem,
+and then you want them to come together at the end,
+that is where these specific types of nodes can be really,
+really helpful. And there are a ton of other flow type of nodes,
+but these really are the ones that I have seen the used the most often,
+and they are the most useful. And that is pretty much it for flow nodes.
+Once again, if you guys have questions,
+don't be afraid to DM me personally or post them in the,
+Unity.

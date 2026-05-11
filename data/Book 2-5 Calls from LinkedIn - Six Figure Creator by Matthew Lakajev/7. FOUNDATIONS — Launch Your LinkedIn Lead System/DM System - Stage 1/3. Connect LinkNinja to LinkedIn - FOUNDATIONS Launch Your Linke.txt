@@ -1,0 +1,82 @@
+# language=en
+# probability=1.0000
+
+Hey, so this tutorial is going to run you through how you connect Link Ninja with LinkedIn.
+And I'm really going to focus on the browser cookie method because it's what I'd like you
+all to use whenever possible.
+And I'll just explain the key reason.
+If you're using the LinkedIn login method, this is going to have your email that you
+use to log in at LinkedIn as well as your password.
+And it's going to feel exactly like logging into LinkedIn.
+But there's one issue, and that issue is that since our application is hosted with
+its own IP address and it's like its own device in a sense, it will be logging you in under
+our IP and under our device.
+So this is kind of problematic if, you know, our tech and everything is hosted in Sydney
+and there's a Sydney IP, but maybe you're in New York City.
+So now all of a sudden you're logging in from Sydney.
+So that's not something that is ideal for you.
+And I just want to point that out.
+So that there's not any issues.
+So with that in mind, the safest way to go is to use browser cookie method.
+And what that is on a, you know, going too technical is you have your current logged
+in session on your browser.
+So if you use Chrome or Firefox or whatever, and LinkedIn stores that session data for
+you to connect in the browser.
+So it's like, think of it this way.
+If you walk away from your computer and you log into LinkedIn later, it remains connected
+because you're a session.
+It's still connected.
+And the cookies are what validates that session being connected.
+So what we need to do then is we need to find these cookies from your browser in order
+to use them to leverage that and connect with LinkedIn.
+So let's go ahead and click this connect with cookies button.
+And here you're going to have two choices.
+So if you're a sales navigator or recruiter user, you're going to want to click this button.
+This is going to unlock additional features in LinkedIn.
+So for example, leadless syncing and different tools that we'll have in the future are all
+really connected to sales navigator.
+And we're doing this strategically because there's a lot of automation apps on the market
+for different LinkedIn automations and so on.
+And several of them are very risky with LinkedIn Joe.
+We definitely want to align with LinkedIn's paid tool, and we don't want to be running
+automations and stuff that are frowned upon and kind of not wanted by LinkedIn.
+So we're sticking within kind of the tools.
+That's what we're looking for.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+LinkedIn provides on a premium level, and we add restrictions around how much activity
+per day and stuff you can do within the constraints of what sales navigator is designed to do.
+Now if you only have LinkedIn regular, that's fine.
+What you're going to get out of this is you're going to get all of your messages syncing.
+So if you're sending or receiving messages, those are all going to flow into your CRM,
+whether or not you have sales navigator or recruiter, but if you select sales navigator
+or recruiter, you're going to get more.
+more features and functionality. So if I click into here, you only need to get one cookie for
+LinkedIn regular. And if I click into the sales navigator one, you're going to have to get a
+couple of cookies. So let's go ahead and do this. So what you're going to want to do is you're going
+to want to open up LinkedIn, or if you're connecting with sales navigator, open up sales
+navigator, and the process will be the same, whether you use sales navigator or otherwise.
+So right click on the browser, and then you're going to go to application. And then by default,
+this will be closed, but you'll click on cookies, then go to LinkedIn. And then in here are going
+to be all of your cookies. So these are the ones we want, LIA and LIAT. So first we'll grab
+the LIA, we'll go back into LinkedIn Ninja, and we'll put it in LIA. And then we're going to go
+get the LIAT cookie. We'll drop it in here.
+And now we're going to collect the details around your machine and your browser. And again,
+this just is so that on LinkedIn's end, the connection is 100% the same as what you're
+already connected with, with the same session and so on. So this just, if we go ahead and now
+connect, we'll take a few seconds. Okay. Now you can see though, it's now connected. So cool.
+That's it for the tutorial.

@@ -1,0 +1,270 @@
+# language=zh
+# probability=0.9473
+
+今天我们就做这个
+我们会用
+我们会做这个
+将它变成一段影片
+我们用一个叫做
+K-LINK的模式
+我们在Explorer打K-LINK
+K-LINK
+我们就用
+这个K-LINK
+V1.6
+这个应该做
+它是做什么呢
+你给一张照片
+你给一张照片
+然后你再给一段字
+它就可以跟着这一段字
+将照片
+变成一段影片
+可能变成一段五分钟
+五秒钟的影片
+但是它都要四分钟
+才弄出来
+所以我们每次走完这个动作
+可能有点久
+我试一次
+今天我们将照片
+给了你
+或者你可以用自己的照片也可以
+那我在我们的folder
+开一个新的folder
+又是这个会装我们今天做的
+我们叫HUDGING
+就是拥抱器
+我们做一个很简单的APP
+就是你扔这张照片上去
+怎样就可以
+变成一个拥抱器了
+那里面
+我放了一张照片叫DEMO
+就是我自己这张照片
+你可以不用我的照片
+你可以自己用一张照片
+那我们试一试这个模式是不是真的有用
+我们可以在这里
+然后我们可以按start image
+按上传
+那我们可以
+扔一张照片放进去
+然后我们就
+因为我们制作一个拥抱器
+很简单的APP
+就叫DECODE EACH OTHER
+PASSIONATELY
+OK
+然后我们按run
+扔照片就会比较慢
+就是刚才你见它几分钟
+才扔到一条片
+按完run就等一等
+三分钟就成功地扔到
+现在我就和这只屁股
+很开心地摟在一起
+扔得挺好
+你可以这样按3点下载
+下载了它
+有一个MP4
+就是你的制成品
+我就放在这里
+给你做一个reference
+不要紧
+我们现在就弄了一个新的folder
+叫HUDGING
+我们的cursor又是
+这个folder
+HUDGING
+那开启了这个folder
+我们就又要
+将replicate
+那些API的资料
+扔给它
+我们又制作一个新的file
+叫Docs
+这样
+这个API怎么做
+我们就按这个API
+这样就
+一按API
+它就把这些东西
+把它们全部copy
+Ctrl-C或Cmd-C
+copy
+按Enter
+这里按learn more
+learn more
+都不用了
+schema
+给它
+schema
+给它
+API reference
+都不用了
+example都没什么东西看了
+那我们
+就给了一些document
+然后我们就
+我们有段prompt
+就是
+那个title是HUDGING simulator
+它会给个user打个
+filename或path of the image
+然后它就会generate
+video under video的folder
+用这个Klink1.6的model
+with the prompt
+那个document就放在
+attached
+那个API
+那个API key
+stored在那个environmental variable
+那就可以了
+那你见到那些probe
+经常都错grammar
+又打错
+串错字
+其实这些是不
+是OK的
+因为LOM是很醒目的
+它会
+理解到你的
+打错字都不要紧
+所以我们通常是打快就可以了
+那我们就copy这件东西
+放下去这里
+又是按Enter
+叫它写了
+好
+好了
+搞定了
+它做了什么file呢
+它做了一个package.json
+又是有什么dependency
+index
+就是主要一个script
+environmental variable
+它做了environmental variable.example
+我们等一下转到.env
+就行了
+斩走那个example
+叫readme
+还有这个.gitignore
+就是迟些做
+做control
+version control才要用的
+我们现在不用用了
+其实这个是什么呢
+就是说
+做version control
+它会将我们每一次版本
+写的program
+扔进去github
+就是扔进去做backup的
+有些folder不需要扔的
+例如这些.env
+这些是装password的
+例如nootmodel这些folder
+是不需要扔的
+就OK了
+accept all
+接着之后我们又可以
+将replicate
+首先将这个environmental example
+改名
+rename
+改做.env
+那OK
+接着这里就将你replicate的
+API放下来了
+那么API在哪里呢
+就
+这里
+你按你的account
+API tokens
+是的
+那你可以
+就
+create一个token
+例如打一个新的名
+create
+我就做了一个叫test
+我就copy这个token
+我就放下来了
+是的
+那我放下来这里
+那我就
+随便放一些东西
+因为我免得让你看到我的password
+放下来之后呢
+那我们可以
+怎样
+第一次走这个program
+怎样要npm install
+是吧
+那所以我们就可以terminal
+new terminal
+是的
+那直接在这里走
+npm install
+是的
+那其实或者你自己在terminal那里
+就是你去你的folder
+例如cd点点斜
+回上一个folder
+ls
+再cd黑镜
+一样的
+在这里走一样的
+那只不过呢
+我在这里
+就
+什么
+那install完
+就会多了一个nootmodel的folder
+行不行
+那然后我们就可以
+nootindex.js
+行不行
+因为它写了一个index.js
+就是for
+我们的
+我们去走
+我们按enter
+那welcome我
+to这个
+就
+叫你打个startup image
+那我startup
+已经放在了同一个folder了
+就是demo.jpg
+那我就打demo.jpg
+那然后它就说
+generate一个黑镜的video
+就打一等
+看看它做什么了
+好吧
+我们等了一等
+它就说
+video saved to
+这个位
+如果开我们这个folder
+video 这里
+我们会多一段片子的
+那我们按下去
+就成功地做到了
+行不行
+是的
+那我们呢
+就很成功地做到这个program了
+就是他们会hug的
+那如果你
+如果你想转换项目,你就可以在这里,看到吗?
+它进入了这些项目,你就可以转换其他项目
+你可以说,They fight each other angrily
+它就会做其他项目,可以吗?
+你们可以自己玩一下
+我们就很成功地做到第三个项目
+很快就已经完成了

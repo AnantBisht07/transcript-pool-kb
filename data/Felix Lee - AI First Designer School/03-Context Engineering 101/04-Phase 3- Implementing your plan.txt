@@ -1,0 +1,265 @@
+# language=en
+# probability=0.9980
+
+Hi, welcome back.
+We are now at the next phase,
+phase 3, implementation where preparation pays off.
+I want to recap a little bit of what we have done.
+Let's go to cursor.
+What we have done is that one,
+we have in phase 1,
+the research plan that tells us the entire code base
+and what we need to change in order
+for our new features to happen.
+Second, we take that research document
+and we ask the agent to then make a plan,
+basically a blueprint.
+We came up with this blueprint that says,
+hey, do phase 1 solo,
+and then phase 2 to 5 combined.
+We got all of that down and if we go back to Figma,
+what basically this plan.markdown
+file consists is one,
+clear phases with specific changes.
+You have already seen that.
+Second, exact file paths to modify,
+code snippets, automated verification and tests.
+It includes all of that as part of the planning.
+It's extremely precise,
+and it's exactly really what you
+need to produce high-quality output.
+Last but not least, manual verification
+and success criteria for each phase.
+Now, we've backtracked and we
+check on this a little bit on the plan.
+Let's take a look.
+So we now have this under plans.
+And if I'm just gonna look at it right now,
+we will see that, all right, they got everything down,
+the colors that we need,
+the success criteria, as you can see,
+and just all of it, right?
+So we, and then you have different phases,
+phase five, two, so on and so forth.
+So I'm just gonna trust that plot.
+Usually I would iterate two to three times
+on this entire plan.
+But in this case, I think it looks great.
+You know, it's just simple changes.
+I don't wanna make too much change.
+So we can now move on.
+All right, so what we're gonna do
+is that we will be clearing context, right?
+So context.
+And we are now gonna move on to our phase three,
+which is implementation, okay?
+So before we go into the demo of implementation,
+just to kind of go through the command of implementation,
+the plan command is that, you know,
+this command is basically implementing whatever
+that you have done under ThoughtShed slash plans, right?
+So it basically reads everything from your plans.
+It reads file fully,
+creates a to-do list to track your progress.
+If you get stuck, you know,
+it's gonna kind of like give different steps,
+like first, make sure you've read
+and understood the relevant code.
+Consider that the code base has evolved
+since the plan was written.
+So let's just say you left off at phase one,
+you clear context.
+This is gonna give you from phase two, right?
+And then you have resuming of work,
+the plans existing check marks,
+make sure you do not do that.
+So just a very comprehensive command
+for you to insert your plan in, right?
+So now I'm gonna do a quick demo of this.
+So you can come to Cloud Code,
+back to Cloud Code cursor,
+and you say implement, right?
+So you should have this one called implement plan.
+You put a, and then you,
+what you'll do is that you will copy the plan here,
+copy path, and you say implement phase one only.
+So this is according to what we have asked it to recommend,
+which is phase one, and then two to five all together.
+So it's now building phase one only,
+and you will see that towards the end,
+they will only have completed phase one.
+And once you check that you can move on to phase two.
+So what we're seeing is that the phase one has been
+completed and it is asking us to do manual verification.
+So summary of changes made,
+it has added 14 new CSS variables.
+I don't know what it is because I'm not that technical.
+Replace 36 hard-coded color values.
+I at least know what this is.
+So this looks great.
+So it's telling us to, you know,
+run NMP start so that we can check.
+So, okay, run NMPM start.
+So I'm telling it to show me the preview right now.
+All right, now it has opened up localhost,
+but I do not see the toggle that it is telling me to run.
+So it says, you know,
+it should open and click the mode toggle switch,
+but I do not see the toggle.
+So I'm just going to ask it.
+I do not see the toggle to double.
+All right, it seems like I misunderstood it.
+It just says that for phase one manual verification,
+you just need to confirm that the portfolio
+and the wiki mode is the same as expected.
+Nothing has changed because they have changed
+the CSS variables.
+So it looks good.
+So now what I'm going to do is that I am going to proceed
+to phase two.
+So I'm going to clear context now,
+and I'm going to say, implement plan.
+And I'm,
+is to copy this,
+oops, copy path,
+continue phase two to five.
+So we know that our phase one is completed
+and now what we're gonna do is to finish up
+the rest of the changes from phase two to five.
+Now while it's building phase two to five, as you can see,
+it says that I can see the plan clearly,
+phase one has been marked completed.
+So remember when we had our phase one
+before clearing context,
+it has already checked everything, right?
+So it's good.
+And now we are continuing phase two to five, okay?
+So it's gonna build all the changes
+and what we're gonna see is that phase two to five
+is gonna get completed right after this execution
+and then we will move to validate if it actually works
+like how we want it to.
+Now this is really interesting that I wanna show
+because as it's building
+from phase two to five,
+it actually does its own test, right?
+So it says all tests pass, moving to phase five.
+So it actually really verifies as it goes along the way.
+And once it has its final output,
+you'll be able to see preview
+and that's when they will actually ask you
+to do a manual verification, right?
+And that is the easiest part, right?
+All you gotta do is just to play around
+to see if it's according to your plan.
+So this is really interesting
+because it says all 24 tests has passed,
+including the new dark mode test.
+Let me update the plan file
+to mark the automated criteria as completed.
+So the command really does a lot of things
+as you can already see, right?
+Because it is now telling it
+to run on its own automated testing.
+So your role, you know, three things.
+Your role is to one, follow the plan, go by phases, right?
+Implement each phase.
+Verify each phase fully before moving on.
+And last but not least, verify your work
+that makes sense before moving on to the next phase.
+So it will, at the end of the day,
+the outcome that you want is that it produces the result
+entirely as per plan and open up on local host,
+check it, then you can deploy.
+So if we were to look at it now,
+it's still asking us for a lot of information
+and it will be ready very soon.
+This is so perfect, y'all,
+because it has now completed phase two to five,
+as you can see, and ready for manual verification.
+So what I'm going to do is I'm going to do a hot reload
+of the browser.
+It says that, okay, dark mode has been enabled
+and toggle styles, phase two, three, four, five, right?
+So there's a lot of things that has been done.
+So we already have that local host on.
+Now what we're going to do is that we actually seen that,
+dark mode is available.
+It's amazing.
+So we just go to Wiki.
+Perfect.
+It seems like the dark mode works really, really well.
+Okay.
+Awesome.
+Light mode, dark mode.
+Okay, perfect.
+So we can now verify that the dark mode is working well.
+And now let's see,
+we have another changes that says the images only display
+when we hover over it, right?
+So I'm going to say, dark mode works very well.
+Out about double,
+which means that we should only show
+when we hover over the objects.
+So I'm going to ask it because it doesn't seem
+that it has implemented that case.
+So we're going to ask it to fix this one, right?
+So what I want is that it only shows these images
+when I actually hover over it.
+Show it.
+Now make sure that it only shows the images
+when you hover on top of this.
+Okay.
+So now it is asking me a few things.
+For example, it says, could you clarify?
+Check about them, a few possibilities.
+Okay.
+It doesn't seem that it has gotten my intense.
+So what I'm going to do is that I will do
+a screenshot for them.
+So it's going to read that image that I just showed it and it will actually implement a
+fix.
+So after a few iterations, we have now gotten perfection.
+So once we scroll over it, it's going to show us all of these images.
+It's amazing and dark mode is working perfect.
+Now what we want to do next is to actually deploy it to GitHub first and Vercel and phase
+four, we will then validate it, right?
+So I'm going to say, for meet one, we have done from all phases, then one.
+So it's going to now go and deploy on the GitHub and directly onto Vercel.
+Thing is that it is now adding to the cloud.md and readme documentation so that the next
+time we continue working on this project, it has all the context.
+Now remember, cloud.md is the file.
+Where cloud reads, it's like a documentation for the robot to read.
+And the agent will actually read from there to follow on with the context.
+GitHub under our test wiki and then has been moved to production on Vercel.
+So we're going to open this directly on our browser just to check it.
+So let's check on our GitHub first.
+One minute ago, dark mode toggle and improve over behavior, I'm going to see the four other
+commits that we have committed.
+So yeah, it is done here, dark mode, go inside, yeah, you see that four files has been changed,
+right?
+From CSS, JS to test.
+Now, if you go to Vercel, the main site, perfect, all of this is right now live, dark
+mode as well.
+It works perfectly.
+This is extremely, extremely beautiful.
+All right, so we have finished the implementation.
+And let's move on.
+Okay.
+Let's move on to validation of plan.
+But now that you have completed validation implementation, I want to kind of give you
+a quick rundown of what we have completed so far, which is research generates the research,
+agent generates research, you clear context, because you have the file now, the research
+file, and then you go to planning, which the AI agent generates a plan based on your
+research here.
+And you have a markdown file.
+And then you implement the plan.
+Right?
+So you now have very clean code, as you can see, it is fast, accurate, and very, very
+precise, right?
+It is, we're not running into any errors or anything else, right?
+So this is the art of context engineering.
+Okay.
+And now we will be clearing our context.
+And I'll see you at phase four, the last phase, which is validate, just make sure that
+you got everything inside.

@@ -1,0 +1,1168 @@
+# language=en
+# probability=0.9990
+
+Today, I'm very excited to have my friend and colleague,
+Eason Tran, joining the podcast.
+And if you don't know Eason, he is a 90-year-old student
+in Unity, but for the past 12 months,
+Eason already built and launched two AI products,
+specifically, I believe, in AI education space.
+One of them almost got acquired,
+and I believe he is building a new one at the moment.
+So super exciting stuff and very impressive
+how much he just achieved and grow
+in just a very short period of time.
+But yeah, can you tell us a little bit about your journey
+about how did you get into this AI development?
+Yeah, no, thank you.
+So after I finished high school last May,
+I really wanted to just work in big tech.
+Prior to that, I was working part-time
+as this business development intern
+at this cybersecurity company,
+but I didn't really code at all.
+I didn't really know how to code properly.
+So I kind of just asked my way into this big company
+called VNG Corporation Vietnam.
+Initially, I was put into a data science team,
+but that team got completely laid off.
+So I had to talk to the head of data platform
+and then I had to talk to the senior project manager
+and then talked all the way up to the CTO.
+And then he let me intern for their new team,
+which is the AI lab.
+And that was sort of like the beginning of all of this
+for like, I came across your YouTube channel.
+I remember watching specifically that
+fine-tuning all of them's video, which is really good.
+So at the company, I was working on enterprise search.
+At the time, like Langchain was really new.
+OpenAI's like models are really new as well.
+So it was definitely like a lot of learning there,
+but really happy to be hands-on with that
+and working with senior engineers.
+And yeah, I would say that's where I got my initial foundation
+for like AI and coding and stuff.
+So after I moved this year, this February to Sydney,
+that's when I started working on a project called Dory AI.
+And it's basically this AI at tech platform
+that allowed you to generate flashcards, quizzes,
+and notes from basically any source.
+And it's definitely something I'm happy to dive into
+a bit more, but I think it's really cool
+that just getting into something that's like not even like
+one of the two years old, I'd say like GHPD came out
+maybe November, 2022.
+So almost exactly two years from now and it's so crazy.
+All of this stuff that's happened since then.
+And I'm just really fortunate to feel like
+I've been able to just ride the wave.
+And I feel like without AI, I wouldn't be able to get,
+you know, to like the opportunities I have so far.
+Just to clarify, so when you just starting your like,
+you know, data scientist in that company,
+you didn't know coding before, right?
+Yeah, I was, I remember not even knowing how to do it.
+That's so cool. That's so cool. That's so cool. That's so cool. That's so cool. That's so cool.
+That's so cool. That's so cool. That's so cool.
+Like I had, I had to even ask to like Google that.
+But I think, you know, the cool thing is that
+we were working with AI, so we were very encouraged
+to use like Chatchpity and stuff like that.
+Like they got access to like,
+at the time, GPD4 was so expensive.
+So I got to use that a lot.
+And just like using AI to just teach me,
+I think everyone kind of knows,
+like you can use like Chatchpity
+to teach yourself how to code.
+But yeah, I went from not knowing how to do a request call
+all the way to like shipping an entire feature
+for the product itself.
+Specifically, it was like basically adding memory,
+like improving like the way the chatbot will use,
+utilize its memory.
+So it was really cool.
+Just like being able to do all the QA for the company,
+for the product, and then just seeing the accuracy,
+like 20% after my feature, the size.
+Yeah, it was, it was so cool.
+But I got really, really deep into that.
+And that was when I touched on like agents as well.
+So it's definitely going to be a good-
+Right. So it is a,
+you are helping company building a kind of QA,
+a chatbot, which you then write behind the scenes.
+And, but you mentioned after you did some of the stuff
+about memory optimization, the accuracy improved a lot.
+Can you unpack a little bit about that?
+Like what are the, what are the secret sauce there?
+There's this term called multi-turned conversation,
+which is basically like the more sophisticated term
+for like being able to do like answer follow-up questions.
+I actually remember the specific scenario
+where we were able to like find out this was a bug.
+We were doing like QA,
+we were testing with like the companies, sort of like,
+internal knowledge.
+So we had a document about meeting rooms
+and we have like 50 plus meeting rooms at the company.
+And the initial search was like, okay, how,
+where is like meeting room A, for example.
+And then it would show us the location.
+And then we would ask it, oh, how many seats does it have?
+And it would just hallucinate
+and talk about room C or something.
+And I thought it was just really weird.
+So when we look back into like the chunks,
+basically the reason why we were getting
+these hallucinatory responses was the embedding
+of the follow-up questions.
+So how many seats are there?
+Doesn't contain any information about the specific meeting A.
+So that would not pull the right chunks
+because we have like hundreds of chunks
+in our vector database.
+And basically this is very standard to do now,
+but it's like condensation, which I implemented,
+which is basically you take the follow-up question
+with all the chat history and the ULM and LLM rewrite it.
+So instead of using how many seats as the embedding vector,
+the embedding question to query,
+it would rewrite it as how many seats are in a meeting room A,
+and then we would embed that and then search
+against the vector database,
+and then we would get the right chunks.
+And that would just basically allow the rack to work properly.
+Feature infinite, and that was the small thing
+that helped us shoot it up by 20%.
+And, oh, and hopefully not to ramble on too much,
+but the second thing I did was a bit of like semantic retrieval.
+So you can imagine like conversations with a chatbot
+can get quite long.
+For example, at the beginning of the conversation,
+you could introduce yourself, like, my name is Jason.
+And then the way we were doing is that we were only pulling
+like the last five sort of like messages.
+And basically like, I like the 16th message.
+It would lose all context that your name is Jason.
+So on top of like just getting the most recent history,
+I applied something called semantic history,
+which basically looked at your question
+and then searched against the chat history
+and pulled the relevant messages as well.
+I see.
+Before it answered.
+And that-
+That's interesting.
+So I was like, every time when user have a new inquiry,
+it will try to do a vector search
+to pull the most random information
+as a part of conversation history.
+Yep, exactly.
+And I think now they apply like,
+like you can give like AI chatbot like a scratch pad now,
+and it could like,
+can you update its memory throughout the conversation?
+So I think that's how it's done now.
+But back then it was like something that we just had to do
+to make it-
+Yeah, yeah.
+I remember back then building chatbot,
+like in launching, they have a few different options.
+The always weird name, like buffer, window, memory.
+I think the one I use a lot is like,
+it will summarize previous conversation
+plus the recent five or six.
+But the problem is that it will like take more token
+and it might still forget some stuff.
+Did you find like, it will impact,
+let's say the latency a lot,
+since every time it will do a retrieval?
+Yeah.
+So interestingly, that was the feature
+that we didn't end up pushing to the final version,
+just because it took a little bit too long of latency.
+Like now, if we were to do that now,
+like the latency would like be negligible,
+but like, I just felt like APA calls back then
+for like some of these models were so slow
+that it was taking significantly longer to do.
+But yeah, I think it's so much is improved.
+Yeah, yeah.
+But it's very interesting you try out the first method,
+which is more like a query kind of transformation.
+For people who are listening, if you're building a rack,
+I think that's definitely a method you should try out
+to like get large number of optimized query
+before you do the retrieval.
+So that's how you, you know, you can, you know,
+get it started.
+And out of curiosity,
+because many of the audience I think are listening
+are kind of people who are just getting started
+into coding space as well.
+You mentioned that like you were learning
+with our chat GPT to teach you,
+what was your like a roadmap?
+And do you remember like specific things
+that actually get you moved to a stage up
+in terms of like building the coding?
+Yeah, I think this is going to be a bit of like,
+I guess not the advice a lot of people want to hear,
+but like, I think there's just immense value in like,
+of course you can learn from like YouTube channels
+and like chat GPT and stuff like that.
+I'll definitely get into that.
+But I felt like the thing that really pushed me forward
+was just being able to work with people
+like much more senior than myself.
+And I understand like maybe people don't have that situation
+but like, I think just being able to see the code
+that they write and be able to just talk with them
+about like how they thought how to put this function here,
+why the class is like over here
+and why it's important this way.
+Like it's sort of those small things
+that you just pick up over time.
+And like, you know, it's like, you know,
+like learning how to think about coding
+ultimately is more important than like understanding
+like how puncture or like a class works, for example.
+So I think how I would replicate that now
+is definitely like watching more like longer walkthroughs
+like how a person thinks through a whole project
+and all understand those components.
+I think it's definitely something that I applied still now
+with like the projects I'm doing, but yeah,
+definitely that high level is something
+that I would index on a lot.
+And when you're trying to learn like the individual
+like pieces, like Chats for Tea, best place to do that.
+I would say like the way that where it really clicked for me
+is I think just having like a really good understanding
+of what you want to build and then like using Chats for Tea
+to help you like think through that process
+and being, having certain prompts,
+like just like explain me this rather than write me the code
+or like add comments to this code.
+So you can just look through it
+one by one, one by one.
+I think like the moments that clicked were like
+when Chats for Tea taught me about like OOP properly
+and how you import class here.
+And then like, yeah, it was just really cool stuff
+that like now it's so much easier with like Cursor
+and like Copilot and stuff,
+which we'll definitely get into.
+But yeah, it's definitely just like being more proactive
+with your prompts, with Chats for Tea,
+like explain me this, comment this.
+And I actually saw you are in a very interesting space
+because you are in a very interesting space.
+You're in a unit, you're a student yourself.
+So you kind of understand the pain people are having.
+And you also have technical and understanding
+about how to implement build-up solutions.
+Yeah, can you tell us like why you like start building
+Dora AI and Nemo AI?
+Probably dive a bit deep because from my point of view,
+I'm really interested in like how,
+what the AI adoption actually look like among students?
+What are the use case that people are using day-to-day
+versus the ones that it's not?
+It was definitely a very big learning journey
+because like just getting into entrepreneurship, then like,
+I started founding for the first time.
+What we were building initially was to build this
+flashcard generation tool.
+And I was sort of in charge of building like that flow
+from like, from any source, like a PDF, a website,
+a YouTube video, et cetera.
+And then turning that into a flashcard
+or at least like the data structure.
+So I could give it to my co-founder,
+which is more on the web dev side to just render it out.
+I think what pushed us to like, want to go into it
+is like just hearing these other like starts.
+They're also just run by students as well.
+And they can make 30, 40, 50K a month.
+We actually meet a few of those founders
+when we went to SF this July.
+It was just really surreal to see.
+And like some of these startups,
+like getting into YC as well.
+There's one called Unriddle,
+which is kind of AI essay writing compiler.
+It's really cool.
+And he makes, I think a million dollars a year.
+Last time we spoke to him.
+So there's definitely a lot to be made.
+In terms of the tech, I would say it's not one, one, one,
+like not that complicated.
+You basically have to write these end points
+to accept like the file type.
+So like either URL, the bytes, et cetera,
+like text, for example, and load it into the format,
+chunk it, put it into a vector database.
+So basically right.
+And in turn, when it came to like the generation itself,
+there was like two ways that we kind of did it.
+For like really long sort of like material,
+like four hour long YouTube videos,
+five hour long YouTube videos, we did a technique called,
+I think it's also on Langchain as well.
+I think it's called mapping,
+which is basically like taking the whole transcript
+of the YouTube video,
+which is like too large for the context window
+of normal AI model and just cutting it up
+and then summarizing each of those
+and then concatenating them together.
+And if it's too long, then do that whole process again,
+until we get a very condensed version
+of like the main summary of that.
+And then we would use that to create
+the chapters of the video.
+So we would use that story to understand like,
+oh, this part of the video talked about like mutations
+and then like genetics and stuff like that.
+And we have these topics.
+And then from those topics,
+it's gonna actually be pretty complex.
+From this topics, we would research again,
+the vector data to get all the relevant chunks
+to that topic.
+And then we would have some of that.
+The biggest problem is like for a lot of these tools
+is just using rag and only taking like 10 chunks
+out of like a hundred chunks of the whole video.
+And the quality of the flashcards is really bad.
+Like you don't truly learn.
+And I feel like for me, it was like,
+if I was going to actually use this tool,
+I needed to be confident that I was learning everything
+in this video, like losing any bits of that.
+So I was, I paid particular attention to that piece.
+And we adopted the same strategy for quizzes,
+notes, et cetera.
+And yeah, and I think we got to around
+maybe 2,000, 3,000 signup people,
+but it was really hard to get conversion.
+And this brought us into like building Nemo AI,
+which is basically like the document,
+but it's a writing co-pilot aspect of our tool.
+And essentially that was being able to cite sources,
+sort of like auto-generate texts for like the next paragraph
+based on the writing you had before
+and based on your writing style.
+And also just generating like summaries off the bat.
+And I think the one that popped up a bit more
+because my co-founder made a really viral TikTok video,
+like 200 views or something.
+And we just got a bunch of people paying for it.
+The main lesson that we got from building in the edtech space
+is definitely just name.
+We're not just nailing like distribution
+and specifically like social media.
+And it's something that we're still trying to learn
+like right now.
+I think that's the most important part
+because what really did differentiate us
+from like the US competitors is just,
+the US guys knew how to distribute super well
+and they would hundreds of millions of views
+and just direct all the traffic to their website.
+So the use case is basically they are writing an essay
+like they normally do,
+but they want to like bring citation
+to back up what they're writing.
+Is that the use case?
+Yeah, definitely that.
+Well, I think the other lesson there is that
+a lot of the good, like the tech tools that are like,
+edtech tools are successful.
+They're kind of like cheating tools,
+but like the churn is a lot higher.
+Like you would have to-
+Then they churn very quickly.
+The investor finish their assignment
+and then-
+I see.
+And full subscription.
+So it's just very hard to get like,
+you're always going to get students,
+but like to get students to stick longer
+and have them like retain and like stay,
+like that's the hard part.
+I can also bring up a quick story about one of the things-
+Mm-hmm.
+One of the sort of like leading players
+in the industry is Jenny AI.
+You might've heard of them.
+They make around 9 million AR like this year.
+They were just targeting PhD researchers
+and PhD researchers like spend years on a degree.
+And they're much more like proud of their,
+and they're like, if they're going to write essays,
+they have to like keep paying so they can keep using
+the tool and like keep their papers there.
+So the main playbook for them was just like targeting
+these PhD researchers.
+Of course they got a fair share of people
+who just wanted to cheat, get in, get out.
+But then like, because they were just focusing mainly
+on like the research-
+That's really cool.
+So it's like, yeah, if you're talking
+at middle school, high school,
+you normally get a peak from the exam
+and then you got to turn right after,
+versus PhD and master's degree,
+I guess it's a lot more stable.
+That's pretty interesting.
+And just from your experience,
+I saw a lot of like those AI education products.
+Is that going to be very different?
+Let's say between different country and markets,
+if I saw something successful on US
+and start launching something in Australia
+with maybe proper data,
+do you think that would be the way to work
+or it'll be different?
+Yeah, I think I can mention someone that we both know
+who used to work at Relevance, like Alyssa.
+Alyssa founded this ed tech company called Stella AI,
+which is basically tailored to HSC,
+which is like the curriculum for high school students here.
+And it was basically just math, like answering,
+answering for HSC, like math questions.
+And that just caught on really well
+because like, I think there's two aspects to it.
+The kind of like social media you make,
+it's most likely going to like spread,
+like distribute like locally.
+So if you have an account that's like made here,
+like it's going to spread it to like Australian accounts
+more because it's very local and very niche down.
+I think that's why she was able to just get a lot of traffic
+specifically for honestly a very niche tool.
+So I think, and even when we were building,
+like Dory, we had like interest from like tutoring organizations
+that were focused only on IB or like only on AP, for example.
+And the main thing they wanted us to do,
+which is probably a good problem if anyone wants to build this,
+is just being able to generate curriculum style questions.
+So IB is written in a certain style,
+AP questions are written in a certain style,
+HSC is written in a certain style.
+Being able to just nail that with AI
+and make that valuable to these tutoring organizations,
+which ultimately have distribution already.
+They always get students.
+I think that's why I've sort of moved a bit more
+to like building something more B2B
+and just building for like partners who can distribute
+and who can at least see the value of these AI tools.
+But yeah, to answer your question,
+it's definitely niching down is always going to be better
+because you can target segment
+and like make the content and distribution more niche down
+and more specific.
+Yeah, that makes sense.
+I guess that's how you can start
+building out your mode into my distribution
+as well as you mentioned earlier,
+because it's so niche focused,
+everything will be distributed
+within this kind of small community.
+I was also just like watching a bunch of videos
+about this space as well.
+There's probably one app that I want to point out
+is like CalAI.
+So CalAI is this calorie tracker app
+that's making stupid amount of 800K a month.
+It's like absolutely crazy.
+And it's by this 17 year old named Zach
+and he got featured on Forbes and everything.
+But it's basically,
+it's leveraging like GPT for vision
+of like taking pictures and like carrying that to calories.
+And then just like having everything else in place,
+like logging and stuff like that.
+And unlike sort of like the big guy in this space,
+his name is like Blake Anderson.
+20, 23 year old, I think.
+But he's built like three of these like really big apps.
+Like first being like this app to help you
+talk better to girls is like called Plug.ai or like RISGPT.
+And then he built this app called Umacs.
+There's like, you can take a picture of your face
+and it would recommend like how to like,
+improve your like, like effectiveness and stuff.
+I actually got to meet his co-founder when we were in SF.
+And then like, he's the co-founder of CalAI as well.
+So like just making millions of dollars
+from these like AI consumer apps is absolutely crazy.
+And I feel like, yeah, it's,
+it's definitely like huge market to be tapped into.
+And it's going to be so much easier to build these apps
+with like Cursor and like Windsurf and stuff like that.
+So it's just really nailing the distribution side
+is the hardest part.
+And I think you brought up something like,
+you obviously use Cursor or AI coding a lot
+to speed up the process.
+And I know you have quite an interesting kind of workflow.
+Can you tell us a little bit on that?
+Like what does your workflow look like?
+And maybe even like showcase some kind of example
+of your AI coding workflow?
+Yeah, definitely, definitely.
+I wish it was earlier to the Cursor game,
+but I think I got into it specifically from your video.
+So big shout out to you there.
+It's really using the way the eyes are framed in my head.
+It's like pre-dev.
+So like pre-development,
+like before you have anything in your project
+and like while you're developing.
+Hopefully, I think with your video,
+it definitely captures like,
+how do you start completely from scratch
+with all like the PRD design and all that stuff.
+What I probably want to get into is more of like,
+what happens when you're like already having a project
+and have still features and debug and stuff like that.
+So very, very excited to talk about that.
+Just for a bit of context,
+I was trying to clone this tool called Clay.
+And Clay is basically this data enrichment.
+Sort of tool for specifically for sales teams,
+but it can be applied to a lot of different use cases.
+The basically how Clay works is like,
+they'll have like these input fields and enrichments,
+which are like the columns.
+They're just APIs or like AI under the hood.
+They're just going to automatically find these details
+and just populate in the table format.
+And then you can export it,
+import into our CRM, like any anywhere else that's useful.
+So this was specifically a tool that I really wanted to clone.
+And,
+I'm just trying to try to like think back
+on how I went about it.
+I'll actually just show you what the,
+like the product actually looked like here.
+So you just click on here.
+Initially we were trying to frame it towards like
+helping venture capital firms,
+like source founders and startups better.
+Yep, I just have a few examples here.
+Let me just try.
+Oh, nice.
+Enrich.
+So basically like some data here,
+and then you would like find your enrichments.
+Let's do summarize a website.
+And then you would choose a column.
+I think I have, I had the website summary already,
+but I'm just going to generate it here again.
+And then we would select the answer.
+Cool.
+And now it's just being enriched.
+So it's the-
+Nice.
+And each column basically like you're calling
+a larger than your model step or agent step.
+Yeah, or API, or just this basic API call.
+And there we go.
+And we have the summary generated as well.
+That's awesome.
+So I really just behind the whole
+how to be able to clone this stuff.
+And coming from the old traditional,
+like backend kind of background, like,
+with Dorian's that was mainly working with Python
+and like DevOps coming into like more web dev stuff,
+more or less for the first time,
+like I definitely approach it from our backend mindset.
+So the cool thing that you can do about trying to understand
+like how to clone other apps is just opening up
+the inspector and going to the network tab.
+And this is where like all the API calls are happening.
+So if I just refresh this,
+we'll just see like a bunch of stuff pop up here.
+And this is actually how I learned how cool database is.
+Of course.
+This is the base structure on the host.
+So I can design tables.
+Yeah, I can find it here,
+which is really interesting because I had no idea.
+So this is some-
+And just for context,
+what you're looking for is actually you want to understand
+like how does their API structure look like,
+what kind of inputs and what kind of output they want.
+So they assume they did a lot of research.
+That's kind of the,
+one of the best practice you can mimic.
+Yeah, exactly.
+Yeah, if it's backend stuff,
+you have to look at these network tabs.
+So I'm just trying to find the one that's,
+specifically for, yeah, bulk fetch records.
+This is a goldmine.
+So you can see like when you load the table up in Next.js,
+you'll have like your use effect,
+which will basically like call the API
+and fetch all the data.
+You can see that it's calling this API
+called bulk fetch records.
+And you can see exactly what the payloads are.
+So you can see like, oh, their records,
+they actually got the record IDs.
+And I'm guessing like the record ID is like the row.
+And we can see the response here.
+We have results, oh, table ID.
+So this is how they uniquely identify their tables.
+You can even see it up here in the URL,
+like path segment as well.
+So that's how you can know how to design
+that like path segment inside like your Next.js app,
+for example.
+And just scrolling down here, we can see like,
+oh, they have like table ID and they have cells.
+So, and they have a unique field ID.
+So I'm guessing F is for field
+and I'm guessing field is for like column, for example.
+So they can see like, oh, status success.
+So like, oh, you know that in the field,
+table inside your database,
+there should be a column called meta.
+And that should contain the JSON string.
+Have like status and is coerced, for example.
+And if you just keep scrolling down, hopefully we'll see.
+Yeah, so this is what I do
+before I sort of like get into building something.
+I just purely wanna understand how the app works.
+And like, just looking at this JSON structure
+can really just teach you,
+like how is Clay like fetching all the data?
+How is it going to update that data in the database
+so it can render it out?
+And making API calls.
+So like, I would just keep this open
+and then like run something.
+And we can see like stuff happen.
+If you wanna just understand how to build that
+under the hood, which is really important
+before you start prompting anything,
+it's just understanding what is being made.
+Cause if you just understand what to do,
+like cursor should just be the whole pilot
+that helps you do it faster, not do everything.
+Yeah, so if I understand right, it's like, instead of,
+do you figure out from scratch,
+like how should I design the API
+and what kind of response should I,
+you can literally just copy this and say,
+hey, this example, try to build me an API route
+for something similar.
+Exactly.
+That's exactly what I sort of do.
+So definitely the work though is like,
+let's say I wanna do this feature like for Clay,
+this table feature, I'm gonna be like, okay,
+this is exactly the API that they're calling to create,
+like fetch all the data from the database.
+I'm gonna use the information to create the schema
+for my table and generate like,
+I'm use Supabase or something,
+create table, put in some mock data
+and then back in cursor.
+So hopefully I can go back into cursor
+and show you where I did that.
+In my APIs, let's take a quick look here.
+Should be in here, API, cool.
+And lists, list ID and route.
+So basically the way that I did it,
+so I called my tables list instead, I think.
+And for each list, I would take the unique list ID.
+Hopefully this is a bit more technical
+cause I'm sort of like skimming over
+some Next.js concepts here.
+But the idea is like taking that list ID
+and then calling the database.
+So hopefully I can find it here.
+I think it's, yeah, should be this one.
+And it's fetching from my list tables.
+Selecting everything of that list ID.
+I cursor generated this entire route by the way.
+Yeah, and just being able to format the data
+and return it as it is.
+Let's see, let's find these records, cool.
+So from this, I'm just gonna copy all this.
+It was quite a lot.
+And let's just remove this file here
+and let's see how well this works actually.
+So I'm gonna say like, I want to generate some SQL schema
+for three tables.
+And I know my three tables would be lists,
+uniquely identified.
+Identified, sorry, by a list ID.
+And,
+I'll have a field.
+So this will store like columns, uniquely identified.
+Like field ID.
+And record ID.
+And I believe the record ID was separate.
+And I don't know, just out of curiosity.
+So how did you learn that the fields
+would need to be a separate table from this response?
+Yeah, actually I think I remember that.
+I think I was doing, I just chat-spetited.
+So it was definitely a conversation like,
+oh, I want to build this tables feature.
+And I would list out like,
+oh, I want to be able to edit cells.
+I want to be able to add columns and remove columns.
+And just ask it to suggest me like the tables,
+like the tables that I need to create.
+Sorry, I skimmed over that.
+But it's definitely like,
+I knew I didn't want to do like just one table,
+like a list table.
+I didn't have like a massive JSON
+that was gonna start anything.
+That's not good for querying at all.
+But yeah, and I just try to ask it like,
+what will be the best way?
+So I actually settled for keeping the cell value
+inside of the records table in a column called data.
+And that data column would have,
+the data column would look something like this,
+where you would have a list, I think, sorry.
+It should be a dictionary.
+And each of those dictionaries would have like,
+this is the field ID and the value.
+And then another field ID and the value.
+So that's the ultimate data structure I came in at the end.
+And let's just see how well it does.
+I always do the let's think step-by-step to do this.
+It helps with the prompting a bit more to implement this.
+Hopefully, hopefully this works well.
+I think description.
+Nice.
+So you can then, people can just copy this
+and then go to SuperBase SQL query and use this to generate,
+the table.
+Yes, exactly.
+And we can actually see here that actually made four tables.
+Like I think standard, for some reason,
+is like creating four tables for the values.
+So I'm actually going to ask this to change this.
+I'm going to click on this ask thing.
+So pull the context for this.
+And that'd be like, I actually, I want only three tables.
+The value, and then say like the values of the cells
+should be contained.
+In a dictionary in a, in a column called data in my records table,
+which should contain a dictionary,
+of key value pairs of field ID
+and the value.
+Yeah, probably here.
+There's just, I feel like.
+I feel like you can have these prompts.
+Yeah.
+You can understand what to prompt the AI to do.
+Yeah, that's good.
+Yeah.
+And while it's generating autocue,
+what's your best practice or rule of thumb
+of how to think about what kind of table structure
+should look like for your application?
+Yeah, that's a good question.
+I think, again, it comes back to all that network stuff.
+If I know that this serve tool is doing it like this,
+they probably spent a lot of time
+or a really senior engineer came up
+with the database structure for that.
+But yeah, I think what you want to optimize for
+is just being able to just...
+There's CRUD, so C-R-U-D,
+which stands for Create, Read, Update, and Delete.
+And these are the four main functions
+that you would do with databases.
+So just being able to optimize for that.
+And if you even just see here, in my routes,
+I have...
+A route here for get.
+So this would be like my R, which is like read.
+I have put, which is like going to update values.
+So you can see that here.
+And for example, like for specific fields,
+this is to create a new field.
+And this is a post method.
+So this is going to create a new field, for example.
+And then in the specific ID, I have a delete and like a patch,
+which is going to like delete and like update the field as well.
+So I think I definitely come from like...
+Like CRUD as the overarching idea
+of like creating and writing the entities.
+And then making it very easy to sort of do that
+from a database perspective.
+Very fast.
+Hopefully that makes sense.
+Yeah.
+I'm also happy to share some resources after,
+like maybe in like...
+Yeah, definitely.
+Or something of this podcast.
+I think it will be really cool
+if I could just jump into a project actually
+and start...
+Yeah, let's do that.
+...the feature.
+Cool.
+So let's spin up this thing.
+Cool.
+All right.
+Let's have it load.
+Cool.
+I'm just going to jump into enrichments again.
+And let's say maybe we could do one for enriched company data.
+So that should be able to...
+Yeah, that's good.
+...some relevant fields as well.
+Let's do that.
+Hopefully this goes well.
+Yeah, I'm just going to go to Apollo's API here.
+And for people who don't know what Apollo is,
+Apollo is like a leads enrichment platform
+where they provide like enrichment data
+for like people and company.
+Yes, definitely.
+Let's go find API.
+It should be into integrations.
+Enrichment API.
+Let's get started.
+Cool.
+So I have the...
+API reference here.
+Let's do organization enrichment, which is good.
+Cool.
+So we can just see here that we're going to have to use this enrich endpoints.
+So we're going to have to create an API route for that.
+And this is the response.
+So cool.
+I'm going to pop up the cursor and let's just create a new one here and
+I'm going to create a new API route.
+So I'm actually going to jump in here, enrich Apollo people route.
+I'm going to write my property.
+Right now.
+So what I actually like to do is always start with something called like the
+feature, and this will like, I replace this, like the bug and stuff.
+And at the end I would do like, let's think step by step to implement feature above.
+So just to make it very clear for the AI as well.
+And I'm actually going to remove the context here because we can't cheat
+by using the previous API route.
+But the benefit is if you are like, if you have API routes already, like the
+best thing to do is just to put in like the previous example and say,
+Okay.
+Like I've included a similar API for your reference and this should
+just mimic that structure really well.
+We're going to skip this actually and see how well it goes.
+Yeah.
+And we can always revert to that.
+We have to.
+So let's create a new API endpoint and API and rich should be Apollo and rich.
+I think Apollo and rich.
+And people, uh, organization, sorry, sorry about that.
+This should be a post request to Apollo.
+Um, I, yep.
+And right after that, we're going to copy, um, the endpoint here,
+or we can just copy an example.
+Space this to the top.
+Yep.
+So I do the triple back text.
+Um, cuz that's a good sign for like code for the AI, um, post
+request to Apollo and point a bug.
+And then cool.
+And in terms of the import, we should be accepting.
+So there's a couple, oh, we should be accepting the domain.
+Um, so yeah, I think that should be, it should accept.
+A domain as input.
+Cool.
+Yep.
+Um, so it's generated here.
+Um, but as you can see, um, it's not the most ideal actually looks
+a bit weird, a route handler.
+That's AI.
+Uh, it's actually doing something.
+So what I wanted to do is actually to create a completely new route.
+So I'm going to edit this prompt.
+Wow.
+The route.
+Could be.
+A single route, key S X.
+Wow.
+And I saw you didn't use a cursor composer, but use a chat instead.
+Is it because like cursor where my messings up versus chat, you can
+actually do backend for us like this.
+Yeah.
+I think for me, it's just like, I did use cursor, like if you're starting out,
+like, um, like the predef, like the pre project, like definitely use like, um,
+composer to generate those like files initially, but yeah, I think using the.
+Chat just gives you so much more control.
+Um, there's like editing it and like, even like asking and copying and applying
+it, just doing everything more modular as well.
+Yeah.
+So we can see now it's actually generated a proper post request, um, here.
+So that's really good.
+And we can just, for me, I usually just create the file myself.
+Cause I sort of understand how it works, but, um, if you don't know, you can
+actually use this, um, composer icon here, click on that.
+Oh, I didn't know that it does this.
+It just automatically do the commands.
+Yeah.
+This one is actually, I think it rewrote.
+Oh, it renamed my old file that we don't want that to happen.
+Um, that's really sad, but yeah, this button is like opening composer.
+So just take the whole instruction above and then basically, yeah, another
+reason to use chat over our composer to existing project, especially if you have
+a big project, like it's just much more in your control, um, and also a
+good, like learning experience as well.
+Like you actually should like learn.
+What your code's doing as you're writing it out.
+Um, I think this thing will serve error out.
+So we're actually going to give the people API as context.
+So I think it was, it will be a good demonstration as well, how you can
+utilize your context of like the code you've written before, um, to be
+able to like make your code better.
+So I'm just going to move this file here into the chat as a new chat.
+And I'm just going to add the people route here as well.
+Oh yeah.
+So both are in here.
+So let's say, um, let's fix, let's make the, um, enriched organization
+route, um, in the same, in the similar way, way as my, um, people.
+This is because the people route has been coded.
+Um, has been, um, is more suitable than step-by-step the chain above.
+Cool.
+And that's actually rewriting it properly now.
+Yeah.
+Have a code example.
+Like make it really bigger, but God, I guess that word, uh, cause otherwise
+it won't really understand how does it pass this data to the other part of the
+app where the schema saying, right.
+Yeah.
+And that's where like, you can just do like adding context as well.
+Like to just show the right files.
+Um, I'm going to click on apply here.
+And except, and should be perfect.
+Um, yeah, this is that singular file.
+Cool.
+So let's hop back into the, we have the API route defined.
+So let's hop back into the actual dashboard.
+So it should be this one.
+But I don't remember how I created it.
+It's pretty good.
+I'm going to use cursive.
+I know.
+So, uh, if we're going to do this, what's really cool is that I actually want to
+demonstrate.
+Yeah.
+You can use like, um, like the code base, um, search here with cursor.
+So I'm going to be like, explain to me how enrichments are performed, um, for my
+tables and just command enter here.
+This will just search for the context of like, which is good.
+If you want to do like debug, like I usually use this like context chat
+context when I'm debugging with, um, for stuff.
+So any of our self deployments errors.
+Just copy that error message, put it in and do like contact search.
+Cause I actually go to a specific file and tell you what's wrong.
+Um, nice.
+And that's all you didn't just go say, Hey, go implement this for me.
+But you asked it to like, explain to me how enrichment are performing table.
+Is it because like, you feel like it's better since you were sync step-by-step
+through this reasoning and this is first and they continue for coding.
+That's a good point.
+I think I kind of forgot how this thing works.
+Yeah.
+Honestly, the other thing is like just leveraging.
+This as context.
+So we're actually going to do exactly what you said is like, we're
+going to keep this in the chat history.
+We're going to stay in the same chat.
+And then we're going to implement this new organization feature.
+So let's do like based on how enrichments are created above let's add a new
+enrichment for enriched organization data.
+And I would say I have already created the API endpoint at a API
+and rich Paulo organization route.
+Yes.
+I'm actually going to add that here as well.
+So I'm going to search for route TS and find that specific one here and
+add it as context for this one.
+So let's do feature here.
+Let's think step-by-step to implement the feature.
+Oh, and hopefully this works.
+Cool.
+Nice.
+Definitely going step-by-step how to do this.
+So let's first create the organization enrichment configuration file.
+So let's find out where that is.
+It's in libs enrichment.
+So I'm going to create a new file.
+Um, here.
+So we're going to call this organization enrichment, TSX coffee and add it in.
+Cool.
+No errors.
+I feel like the stuff that we did so far, adding the enrichment here was correct.
+Let's actually like make sure this works properly.
+So I'm going to have the table file and then I'm going to get my organization
+enrichment and I'm actually going to go to that perform engagement.
+Um, I think it's called enrichment service cloud, so I'm going to add these and I'm
+going to say like.
+Let's implement the organization, um, enrichment feature, like the rest of my
+enrichments.
+I'm actually going to pass in one of my other investments as an example.
+So let's get the people that as well.
+I've included the people in return.
+I had an example.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Let's think step by step on how to implement the new enrichment.
+So it looks like they pointed out an error in my, in my file here.
+So just going to copy whole thing.
+Oh, interesting.
+I should have found an error that it generated before.
+Yeah.
+It just realized that it wasn't the same as like that people enrichment file.
+So it's like this create payload function.
+Wasn't there yet.
+Um, cool.
+API.
+Oh, it's actually fixing my API route as well.
+I think.
+So let's see how that goes.
+It actually seems like it should work already.
+Sure.
+Yeah.
+Sure.
+Just run it.
+And then it, or give arrow, then let it implement the rest.
+Yes.
+So it's, we already have the, um, the domain, um, the research here.
+You can see like all the inputs and stuff already from correctly.
+Um, and let's get website.
+Let's see if this, this turns out well.
+Hmm.
+And let's call this like name domain.
+Let's get industry or location.
+Maybe.
+Um,
+Oh, wow.
+This is all the response, uh, Apollo return.
+That's cool.
+Yeah.
+So basically from like that API, like we could see, like, it just created all
+those like available fields and this stuff being rendered onto the UI in the end.
+So it's like, okay, let's see if this works.
+It didn't.
+It actually did miss properly, which is pretty cool.
+This kind of showcase how the real development person actually looks like.
+Right?
+Otherwise people were having, Oh, why everyone else is like just probably
+at work and, uh, for me it's different.
+Uh, it's good.
+It's good.
+I feel like many people have like bad experiences with cursor is that they
+just expect it to do everything.
+But it's, for me, it's always understanding the quality of inputs and quality of outputs.
+So you do, you do the work understanding how to suffer.
+It works and being able to write good prompts, you're going to get good results
+and it's definitely doing it in a very modular way so you can reduce the risk of
+error.
+Um, and that's why I don't really like cursor composer too much when you're
+like in the middle of development, just because like so much risk for
+hallucinations, so much code out there that I could rewrite incorrectly.
+Um, it's just, yeah, that's like, that's like, I think the legit is like, uh,
+yeah, chat is definitely better for, if you are, if you're deriving something,
+uh, putting this part, um, that's awesome.
+Um, thanks for us take, uh, thank for taking us through that.
+I think especially the part I found really interesting, like how you were looking at
+existing, let's say players website network tab.
+That was really interesting to understand, uh, like how they are structured at
+designing their API endpoint so that you can take that as the example.
+And with that, it's also much easier for you to like, give that as part of context
+for the cursor, um, to us to design the table, uh, implement.
+That's super, super cool.
+That's also probably a good way for you to start learning as well.
+Probably the best way to pick up an app.
+You really want to view it and just use the same method to like replicate this app.
+Uh, yeah.
+Thanks again, Ethan for, for, for the, for sharing the insights and story.
+I really enjoy this chat.
+Uh, and, uh, for people who are, want to find you or, cause I know apart from this,
+you also do AI consulting as well, right?
+Where can they find you?
+Ethan Trang Yeah, the best place, best place is probably LinkedIn.
+Um, I'm Ethan Trang on LinkedIn.
+Um, I have like this tree-ish background.
+I'm behind me, so that's how you can find me as, um, but yeah, I do, I do software
+development, um, whether you need like MVPs built or like custom business tools built.
+I do that as well, but I also do, um, a bit of like consulting as well.
+So whether that's like just training your team or like, um, learning more about how
+you can implement AI into your business, um, but also very flexible, just happy to
+just chat and teach you about AI as well.
+Check out, uh, Ethan's, uh, Ethan's LinkedIn, uh, Photoshop and, uh, uh, I
+will also have Ethan on the school community as well.
+So feel free to DM him for any, any like help you want.
+Awesome.
+Thanks so much, Ethan.
+Really enjoy the chat.

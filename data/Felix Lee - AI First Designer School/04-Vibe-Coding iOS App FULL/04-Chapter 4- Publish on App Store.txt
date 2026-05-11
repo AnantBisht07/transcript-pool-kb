@@ -1,0 +1,111 @@
+# language=en
+# probability=0.9976
+
+Hi, everyone. Welcome back to one of the final chapters of how to build your first ever iOS app.
+This has been an incredible, incredible topic because iOS app undoubtedly is one of the most
+difficult things for us designers to vibe code. And congrats, all of you have made it here.
+So now for the last part is publishing on the app store. So we have gone through everything
+from vibe coding on Xcode using cloud code to test flight. And now we're finally at the step
+where we publish these to the world. So we're going to get started here.
+The first thing, and before we jump into the demo, is to know that there are many different
+components to listing your app on the app store, right? So you need many different things. You need
+an app name, subtitle, icon, all-time rating. That is, of course, given by your customers.
+App preview, screenshots, promotion text, description, and many more things. And in this
+today's topic, I will be walking through you step by step on the main ingredients that will make your
+app stand out and how you can actually publish that, right? So first of all, we will need to go
+to app store connect on the app, and we will find our app under the category and tab called
+distribution. Don't worry, I'll be demoing it in just a bit. Once you're at distribution, we will be
+filling up the name and the app screenshots. So I've had all this ready. And finally, once that
+is done, we'll be filling two really important things called the promotional text and app
+description. And this is where a lot of people actually mess up a little bit. So you want to stay
+tuned on the differences and why is it so important. And finally, the keywords, right? So I'm not just
+going to do it myself, I'm actually also going to leverage the power of cloud code to do it for me,
+right? So now let's go to the app app store connect under distribution. So I'm right here. And as you
+can see, I'm an app store connect. And if I click on my app, I come to this app called I can breathe,
+I changed my name, by the way. So under distribution, and you can see all of these
+things are needed to be filled in for in order for you to edit for review.
+And once you edit for review, it goes to the Apple team. And if they, of course, approve it,
+your app will be successfully on the app store. So now let's go through one by one, right? First
+of all, it's an it's a it's an iPhone app. So you can upload the screenshots and note that
+these are the only sizes that are acceptable. Anything a pixel, you know, smaller or bigger,
+it will not be accepted. So we're going to try uploading the three shots that I have here.
+Okay, perfect. So as you can see, it has already uploaded, and I can just, you know, drag them
+around if I want to. So I'm going to say, okay, so now promotional text and description. So if you
+look at this, it says promotional text, lets you inform your app store visitors on any current app
+features without requiring an updated submission, right? And the description says a description for
+you. So it's really not that, you know, easy to understand. So now we're going to go back to our
+Frick Jam to help you understand a little bit more on what is, you know, your promotional text and
+description text, right? So promotional text is basically the first few lines. And it is a
+character, there is a character limit that sits right below of your app screenshots and right
+below of your app page, right? So it sits directly under here. And for description, it sits directly
+below the promotional text, right? So promotional text, you can always update it anytime you want.
+It doesn't require review. Description does require you to send it for review. It might take like,
+you know, days, if not, you know, sometimes weeks, right? So here are the key differences.
+Okay, so app promotional text is right below the screenshots, right? And app description,
+it's below the promotional text. For the length, app promotional text is only 170 characters,
+170 characters, that means that you have very limited space to sell your app, right? So the
+170 characters got to really nail it. App description, you could go way longer. This
+is update within two to 48 hours, no new version needed, you just kind of like updated, right? And
+you should see it in the next few hours. App description, you need 24 to 48 hours, might even
+longer, just for and you also need a new version just in order to update your app description.
+Both are not indexed. Go for this promotional text. Of course, as you know, it's instantly
+viewable. That is for conversion and relevance. And the app description is for informing an SEO
+within the app store. So you're going to compete with a lot of apps. Doesn't matter what category
+you're in. Doesn't matter how much you think it is a unique app, you will be competing with a lot
+of people. So app description is where you actually really sort of fight against the search engine,
+right? But this promotional text is where,
+people land on your page, first thing they're going to see. All right, so we're going to come
+back to that. And we're going to fill that up later again. But if you go back there, there's
+also keywords. So you can put in keywords, right? And what are keywords? If you read their
+description, keywords, actually, when people are searching for the app, you are able to put
+in keywords that are relevant. So if people were to search one of the keywords, they should be
+able to find you eventually. So you have your copyright, your versioning, so on and so forth.
+For copyright, of course, you could put your own names there that is directly under your entity,
+or if not your own company or individual, right? We have some other things as well. But that being
+said, I want to now bring our attention back to Cloud Code and how Cloud Code can help us with
+promotional description, text, and keywords, right? So if I were to go back to Cursor,
+I actually already gave it a command that says search code base.
+Plus, you are the master at coming up with app store description and keywords, promotion text,
+and other important information that I need to put on the app store. No need for a markdown file for
+this. Just tell me. So it researched everything on this app, and now it has finally come up with
+everything, right? So app name options, briefed. So I'm just going to keep it simple. Whatever I
+have, I'm not going to change my app name. Subtitle, I can take it as well. So now what I'm
+going to do is I'm going to go back to
+all right, I'm going to take all this information back to App Store Connect and see what I can fill
+up with it, right? So let's go back to App Store Connect. And the first thing I'm seeing is
+promotional text. So I'm going to trust that they have the promotional text best for me. So I'm
+going to copy here, come back, just going to put in promotional text. Okay, now it says
+text limit reach. I believe this is the space. All right, perfect. It is just right there.
+For description, I'm going to take that.
+Okay, I'm going to take everything from here. I'm just going to put it in.
+So we're going to make sure that there is no, okay, as you can see,
+when you copy, there's a lot of spacing in between. So you want to remove all the spacings.
+Perfect. So we have removed all the spacing here. And for keywords, let's take a look.
+This is great. So we have everything here. What I'm going to do is to put it in here.
+So an important thing about keywords, if we go back to our Figma file, is that do not put a space,
+you know, the space, this space in between the words, right? All you need to do is just put a
+comma. That simple, right? So if you go back here, everything is ready. Support URL, it's,
+you know, it's not compulsory. It's completely optional. So you can
+choose to put it in or not, your marketing URL. So for this sake, I'm just going to put,
+you know, or just put 80, please.org. Copyright, I'm just going to put Felix 2026,
+right? Something random. And for build, that's where you can actually add the build that you've
+submitted. So this is the one that we have added.
+That's the app icon. Game Center. Are you going to put on Game Center? If you've known it,
+you know, you just don't need to click on this. Sign in required. It's not a sign-in required app
+for me, but if you do, you should actually provide a sample username password for the
+Apple team when they're reviewing your app to actually sign in and try it.
+Any notes? App Store version. So I can automatically release this version. It is great.
+So everything seems to be good.
+You know, if you need, you just save it first and you can see it activated this button. And
+there's a lot more other things that you can actually put in. So you can create in-app events,
+custom product pages, pricing and availability. This is for some of you who wants to price to
+download your app. Subscriptions as well. So many other things that you can explore here. But what
+we really want to do.
+Is to launch our app into the app store. So in this case, you know, all I have to do is just add
+for review. And there you have it. So once you have all this information, including some of this
+information inside here, you know, you can actually just add for review and it gets to the
+Apple team getting ready to publish. Now, I'm not going to actually publish this app for now. But this is the whole entire process.
+So hopefully you enjoyed this entire course. And in the next chapter, it will be more of written notes.
+You know, just a lot of words for you on the best practices on app store and building your first iOS app.
+Thank you for being a part of this community. Hopefully you took a lot away from this entire course.
+Thank you.

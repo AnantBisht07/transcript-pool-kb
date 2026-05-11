@@ -1,0 +1,36 @@
+# language=en
+# probability=0.9990
+
+Alright, now that we have all our final images ready, the product image, the teaching image,
+and the YouTube influencer image, the next step is video generation. At this stage,
+we are done with image tools like Nano Banana Pro. Now we're converting still images into short
+video clips. For video generation, I'm using Google Flow, which is Google's video generation
+tool. You can access it by searching Google Flow or going through Google Labs or Google Studio,
+then clicking Create with Flow. Once you're inside, you'll see different generation options.
+The option we're using here is Frame to Video. Frame to Video is important because it lets you
+upload a reference image, it keeps the face consistent, and it builds motion on top of
+your existing avatar. This is exactly what we want for UGA.
+The world of videos.
+I upload the image I want to animate as the first frame. I paste the scene prompt generated earlier
+from ChatGPT. I set the output to 4 variations. I choose Portrait, 9-16. I select V03.1 Fast.
+Then I click Generate. I pause here while the video renders.
+Once the videos are generated, I review the video.
+all four outputs. I'm looking for natural head movement, realistic blinking, subtle
+body motion, and no weird facial distortion. If a clip looks unnatural, I don't try to
+fix it, I just regenerate. If I like a clip, I click the heart or favorite button, download
+it in original quality, and save it for editing later. If I don't like it, I delete it and
+generate again. This iteration step is normal, don't rush it.
+I repeat this exact process for each scene. The POV intro scene, the product selling scene,
+the online teaching scene, and the YouTube influencer scene. Each scene is generated
+separately so I have full control. One important thing to remember here, each
+video clip should be short. Ideally, 5-8 seconds per clip. Short clips give you better pacing,
+easier editing, and more flexibility later. Trying to generate long videos usually leads
+to lower quality.
+As I generate clips, I only keep the best ones. By the end of this step, I usually have
+multiple short clips, consistent face and lighting, all in portrait format. These clips
+become the building blocks of the final video.
+At this point, we are done with video generation. We are not editing yet. We are not adding
+captions yet.
+We are simply collecting clean, high-quality video clips that match the script. Once all
+clips are downloaded and saved, we move into the final stage, editing, transitions, captions,
+and music. But from a video generation perspective, this is the complete workflow.

@@ -1,0 +1,158 @@
+# language=en
+# probability=0.9971
+
+Hi, everybody. Welcome back to step seven, chapter seven, setting up SuperBase and OpenAI API.
+This is the last chapter, but also the most exciting and intensive one.
+So let's do a little bit of recap. On step number six, we went through research and planning,
+right? We now know what is .environment as well as gitignore. And basically,
+right now we have our research, we have our plan. Now it is time to go to step two,
+which is implementation. So what I'm going to do is to go back to Cursor, and I'm going to say
+implement. So as you can see, I can implement. And now what I'm going to do is that I will take
+my plan here. I will copy the path and basically just put it in control B. Now, if you do not have
+a plan or a research, now these are all specialized commands, right? They are native
+to my computer, which I will set up entirely new course just for all of you guys. But in case you
+don't have this yet, what you can do is that at the end of the sentence of research and planning,
+so refer that to chapter six, you can just end the sentence with create a document for me for
+this research, right? And then create a document in Markdown for me for this plan. So
+you can achieve the same thing without a command as well. So now I have made implementation,
+and then I'm saying folder plan, let's hit enter. And it's now supposed to start rolling.
+Almost the entire implementation. So if we just scroll down and take a look, it says that
+everything is ready. I just got to set up super base project, configure, so and so forth. And then
+I have to just update the super base URL key alongside with the OpenAI keys, as you guys can
+see here. So I'm going to... Super base is basically sort of a database schema where you
+can store all your data, people logging in, logging out, keep everything in sync. And it's
+basically like making AWS simple, right? So it is a layer sitting on top of Amazon Web Services.
+Super base is really, really simple to set up. Of course, it's going to sound and look complicated.
+This is where I try to help you break it down. So let's go into diving into creating your first
+super base project. All right. So we're going to create a new project. So you always got
+to create a new project. So this is soft Felix wiki landing page. And then I'm going to hit
+head. All right. And we're going to create a new project. Okay. So basically setting up the
+entire project right here. And right now I have the project URL and publishable API key. So if we
+were to look back in terms of what they're looking for, they are looking for the super base
+URL and add-on key. So we do have the project URL here, but now we need to look for add-on key,
+right? If we go back here, so we basically, we're saying, how do we connect super base database to
+your project? And if we go back here, we're saying, how do we connect super base database to your project? And
+the first thing is that, you want to go under project settings under data API or API key,
+depending on the version of your UI. So we're going to go to database. Yeah. Project settings,
+sorry. Project settings under data API. So we will see our project URL as well as the publishable
+API key. Similarly. Okay. So we're going to go into our data API and we will see do is that I'm
+going to say, help me with inside. This is the add-on key and this is the URL.
+And we will kind of get to it in just a bit. Processing the entire database. Now we want to
+set up our Google authentication, right? So we can allow people to sign in. So you want to go to what
+we call the console for Google developers. So basically if you come here, you're able to see
+Google cloud console, cloud.google.com. And here I have like my own project. I can go to Felix Lee
+project and I can create a API and services. Okay. So we're going to see like different pages. But
+the main thing that you kind of want to do here is that you want to create a, an OF client, right?
+So what you want to do is if I were to be do that step, you can go to API and you want to go under
+credentials. So you can click on create credential or client ID. And once you click on this client
+ID, what you want to do is that you say you want to create a web application. Um, it's just
+and then you just click on create. So you don't sign in and providers,
+and you're going to click on Google enable. So once that's done, you just do save it.
+So once you save it, it is now enabled. And if we go back to our cursor, you can now try to test
+the sign in, right? So now it has quite, you know, frankly, a lot of things I'm going to ask it.
+All right. So what it's doing, what I'm doing is that I'm asking if it needs
+my open AI API keys, because everything in super base is now ready. Uh, you don't have to put the
+on the dot environment because it is going to run on each function on super base server.
+So this makes it a lot easier just because you don't have to expose your API key anywhere,
+except for be on super base. So this is how you get into the H functions. Once you click on your
+settings, you come to H functions and here you have it. So you will see the client key as well
+as this is where you put the value of the API key. Please keep the secret. So there might be
+some parts of the video I'm going to cut off, right? So once you come here, this is where,
+okay. So once we're done with this, this is where we set up our open API, open API API key. Um,
+basically we're going to go to this platform called platform.openai.com. And basically you
+can just say, you know, Google or search online, how you get your API keys,
+once you're here, you can click to create the new secret key here called Felix
+Wiki landing page. And I'm putting it as a default project. I'm going to put my value here
+open.ai key
+so now I've saved it as openai key. Um, I'm going to go back there and say, okay,
+I have just set it one super base, and it's going to help me run. It again have
+completed most of our set up, including the opening key set up.
+Speaker 2
+Um, now we are ready to test.
+So it is now running on our local server and we can now check it out.
+So, well, so what I'm seeing is there is an AI chat.
+I can talk to it.
+So now we're seeing our website ready and here it is.
+There is a chat with Felix.
+Hi Felix, tell me about yourself.
+So it's going to search the web and information about me and
+it's going to just answer.
+Oh, this is amazing.
+Okay.
+And let's just test the sign in as well.
+Okay.
+Perfect.
+Oh, perfect.
+It actually works.
+So now I'm signed in as Felix.
+All right.
+And I'm going to see, you can post a comment now.
+Hi Felix, you also bring this post command.
+Oops, the post command doesn't seem to be working.
+So what I'll do is that I will just say the post command button
+does not seem to be getting.
+So whenever you see bugs like that, you could always report it and it
+should be able to fix it for you.
+Okay.
+So a little bit of a sort of a debug story here.
+It says that I'm telling it that the post comment doesn't seem to be
+working, gives me a buzz of solution.
+And I say, Hey, look, I've already signed in, but still
+can't post a comment after.
+So it says, Hey, look, just go to SQL in Superbase and it will
+just give you some quick links.
+Um, basically I come here and it tells me to paste this entire
+section into my SQL so that this is how it looks like and I've already
+ran it, so it says success, no returns.
+Now I'm going to try it again.
+So let's do a hard refresh.
+Okay.
+And I'm going to say, hello Felix.
+You are awesome.
+You are awesome.
+Okay.
+Oh, it works very, very well.
+And I can even like it.
+So now everything works and all I have to do is, you know, I can make some
+adjustments, um, and I can just actually go and commit it to GitHub right now.
+So this is great.
+Perfect.
+So now that everything is working, I'm going to last but not least clear the
+context and what I'm going to do is I'm going to validate, right, the plan.
+So I'm going to validate this and I'm going to take the plans from here.
+Copy path, put it.
+So what validate plan means?
+And you can just write regression tests or validate if
+it's according to plan.
+Is that it looks through a plan and then it runs a manual test to see if it's
+basically going according to what you have planned before, as you can see, it
+is saying I'm reading the plan and getting implementation evidence, testing check.
+So what I'm going to do is I'm going to say, commit this to my
+GitHub repo and deploy it to Vercel.
+So basically what it's going to do is that it's going to commit to the GitHub
+repo and then deploy it on Vercel.
+So now it's going to be available for everyone.
+It's done, push to domain.
+So let's check it out.
+If we're here.
+It's a success one minute ago at AI chat, Google authentication and command system.
+Check Vercel one minute ago.
+Perfect.
+And if we were to open up the website by going here again and we're going to go sign in.
+Perfect.
+It is working.
+And it even has my profile photo.
+This is amazing.
+I'm going to say, Hey, Felix, we're done with this.
+What a great boss.
+And I'm going to put like an emoji.
+Um,
+I'm going to post a comment as you can see, it is done.
+So we're now, we have now finished validating and the full app with
+authentication works super well.
+So congratulations.
+All of you who completed this course and hope you find lots of value and invite
+your friends to join us at the AI first design school.
+So next up, I'm gonna create a lot more great contents around super agents, sub
+agents and skills and many more.
+So stay tuned.

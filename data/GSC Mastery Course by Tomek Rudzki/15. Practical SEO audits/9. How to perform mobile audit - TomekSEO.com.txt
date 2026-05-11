@@ -1,0 +1,54 @@
+# language=en
+# probability=0.9932
+
+Now let's talk about mobile audits. There are two reasons to care about mobile. First,
+mobile friendliness is a ranking factor. Most users browse the web on mobile. As you can see
+there are some statistics from similar web and in terms of traffic shared by platform 66% of
+users use mobile. I don't think that it's the same chart for Google search but it still opens
+my mind. There are three steps for mobile audit. First, you need to check indexing crawler. Now
+the vast majority of websites I think like 99% use mobile crawler but it's still important to
+check the second step analyze mobile versus desktop traffic and see if there is something
+wrong with either mobile or desktop.
+And the first step is to review mobile usability reports. So now let's talk about the first step
+how to check indexing crawler. You can click on settings and then you will see indexing crawler
+in the about section. So as you can see it's mobile because it's Googlebot smartphone. And
+the next step is to analyze mobile versus desktop traffic. In Google search console you can easily
+compare and then you will see this.
+So as you can see there are two charts one for mobile and second for desktop.
+Now we can talk about some red flags of mobile versus desktop. So as you can see the problem is
+that on mobile the average click-through rate is much worse. So yeah this is something that
+you need to care about. You need to investigate it deeper. Another example as you can see just 10%
+of traffic comes from mobile. So when just 10% of traffic
+from mobile you can think if it's good or not and how to check if it's good or not it heavily
+depends on the website some websites barely have mobile traffic while some of them barely have
+desktop traffic yeah this is hugely dependent on the website so the first option is to use
+google search console and here you can check desktop versus mobile traffic for brand queries
+and here you can filter just brand queries and then select comparison between desktop and mobile
+when we talk about brand queries it's quite easy if you do seo for microsoft then brand query could
+be microsoft if you do seo for amazon then brand query could be amazon and like this as you can see
+the number of clicks for desktop is 11 000 and then for mobile 15 000. so now let's sum up
+the facts
+so now let's sum up the facts so for all queries just 10 of traffic comes from mobile while for
+brand queries as much as 55 of traffic comes from mobile so the verdict is clear that website has
+huge problems with ranking on mobile so answering our previous question if 10 is good or bad
+it's bad in this case
+second open
+so the third step is to use google analytics here you can check desktop versus mobile traffic
+but google analytics is beyond the scope of this course so you can check some tutorials on how to
+do that in google analytics now let's come back to red flags of mobile versus desktop so as you
+can see the average position is much worse on desktop so this is something that you need to
+investigate it deeper and then the third and the last step of mobile audience is the search for
+mobile audit is to review mobile usability report so here you need to click on experience and then
+mobile usability so google search console will show you exact problems with mobile usability
+here it's text too small to read clickable elements too close together and content wider
+than screen so when you click on any of these problems then you will see a sample of affected
+pages and then you can check google's documentation because i believe this is the best resource
+for this topic you can check with documentation on how to fix this problem so for instance to fix
+content wider than screen you can use relative values for css elements
+for text too small to read you can specify a viewport and then scale the font size properly
+to the viewport of course you can use google there
+are
+tons of materials online on how to fix specific problems with mobile usability issues.
+So as a summary there are three steps for mobile audit. First check indexing crawler.
+Second analyze mobile versus desktop traffic. I don't think many SEOs do the second step
+but it's very important. And then finally you need to review mobile usability issues.

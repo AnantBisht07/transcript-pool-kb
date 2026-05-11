@@ -1,0 +1,134 @@
+# language=en
+# probability=0.9995
+
+the whole project and now i can pull out the cursor composer and then give instruction help me
+build the ai tutoring app mention specific context for even files website or any documentation that
+you have but in this case i'm just going to reference the instruction.md file i created
+let's firstly build the 3.1 home screen with camera functionality the ui should look similar
+to the home screen at mention image file as well as reference so you can see that i add the image
+file here and then let's sync step by step you can see i start creating a few different files
+based on the instruction given just double confirm on the right on the left side the file is created
+in the right place now i can go back to xcode the new files created by cursor won't be automatically
+added to xcode project so the first thing we need to do is right click and then click on this add
+files to ai tutors and then you will need to
+choose the file that you want to add to the xcode project and then you will need to
+choose two folders that including this new file that we just created and also add a folder making
+sure you choose create groups and click add after that is the error will go away automatically you
+can try to run it when you run it you can choose the right device you can either choose your own
+device or the simulator this time you can see that it gave me that the app has crashed because
+we haven't added the key to info.p list yet what you will need to do is click on the folder
+icon and click on the top projects you need to go to targets which
+you need to go to targets which
+you need to go to targets which
+you need to go to targets which
+you need to go to targets which
+normally the first item go to info and this is where your info.p list exists we actually want to
+activate this so i'll just go to url type and click plus button the moment i add that you can
+see a little thing pop up if i go back to my project folder you can see this new file called
+ai tutors in p list is created so what i can do is ai tutor in p list to the info file here so
+you can see that added a new information here if i
+save this and then go back to xcode try to run this again and this time you can see the app runs
+properly and give me a pop-up ask for camera access i can just click allow and because you're running
+simulator you won't be able to pull up the camera so what i will do is my personal device to
+xcode and click on run again okay you can see that on my phone is running and it also has a
+ui as i request has a text at top as well as button at the bottom and moment if i click on the take photo button
+nothing will happen so now i can continue to next step but before i move on progress so far to github
+so i can do some version control so i will go to github and add existing repository add commit
+set up project plus initial camera screen okay then i'll go back to cursor and continue the
+next step i will go back to instructions and ask it to continue to second step let's implement
+3.1 image review and confirmation functionality next based on the instruction please sync step
+step you can see a few new files into the project and this is what i like to implement
+part by part so there are less and less room for arrows so now it add a few new files if i go back
+to the xcode again i will need to add new files into the folder so i will click on add new files
+to ai tutors we create it or add and also a new view model okay now i can try to run again
+now i can try to take a photo and then it will take me to the screen
+it looks correct but the bounding box at default seem to be in the wrong size and position let me
+try it again okay it's pretty consistent the screen and functionality seem to be implemented
+however the default size and position of bounding box is off bounding box is out of screen and
+at default the bounding box should be centered and size within the screen
+see screen shot below for how it looks like now and i will click accept and let's
+try to run again okay great so the bounding box is working well part of the bounding box
+interaction is a bit off looks like when i drag the bottom right corner seem to working but when
+i drag the top right corner the bottom line also move which is not what i want the same thing for
+the top left corner if i drag in top right corner the bottom left corner it also has some weird
+interaction the size looks okay now but the drag interaction or bounding box corner is a bit off
+only the right corner interaction is correct the top right corner interaction is wrong when i drag
+it vertically currently it kept the height of bounding box instead of increase and decrease
+height the top left corner interaction is wrong when i drag it either vertically horizontally
+it only moves position or bounding box instead of increase and decrease height and width and the
+bottom left corner interaction is also wrong so help me think through root cause and how to fix
+this so the interaction seems correct now great and if i click on plus button nothing
+is going to change for now going to implement the next part of functionality but before i move on
+i'm going to go to github and then add a commit implemented bounding box interaction commit push
+and the next part is that we want to implement the ai tutor answering experience okay so i'll
+give instruction based on the instruction let's think step by step the ui should look similar to
+the mocap that we took earlier here i realized that i need to add in a few more
+details for this part openai api integration as reference doc the ai response is in the json
+schema step structure format and in the ui we want to display final answer first then detail
+breakdown of step reasoning so let's see if this works i will accept all there are a few steps i
+need to do first i will update the api key in the openai service which is in the service folder
+and i need to basically replace the api key here and then i also need to update the info
+dot p list so again to go back to xcode time we need to add a new group which is service
+and making sure you select create groups here and add i believe there are also new files we need to
+add for the view modes as well as views now let's run again okay so this time i got some and what
+i'm going to do is i'm going to copy this over if i open the control panel i'm going to add a new
+single composer so this basically create a new strata of work so it didn't really mess up the
+in this new composer i'm going to add a file which is i'll also copy this part the part
+out is this okay this error has been resolved so i can try to run the code again take a photo
+select this looks like i didn't get any response back my guess is there's something wrong with the
+api endpoint for openai after i run the app and submit the cropped image to openai service it took
+me to a new screen however nothing is displayed back it's stuck at the empty screen what could be
+the root cause help me think step by step it seems that nothing happens still so i'm building this
+app based on this instruction however after sending crop image to open a service i can't
+say anything after i'm taken to a new empty screen no login info on the back end as well
+what could be root cause and what step i should take to resolve this so first i'm going to add a
+few more login information so accept it and save this let's go back to ai tutor view and apply
+changes accept save
+this new one i can see that it has unlocks this view is ai tutor answer view however it's still
+empty i'm going to go back and say i'm can confirm i'm seeing yeah twitter answer view is presented
+however it is empty what could be the root cause after adding a few different logins look like the
+actual arrow is that i failed to crop image okay so i'm going to go back to this and say i got
+arrow back what could be the
+root cause help me think step by step after order i give some instruction that i didn't see any log
+from opening a service does that mean we never call this service at all then add some additional
+logs to gather information cursor does need some level of guidance okay so i add a few new login
+information and let's try to run again after adding more logins it looks like the arrow is
+round open api call i took a look i think it's because response type here is not exactly correct
+so here i'm going to use
+the function of command k where i can highlight specific product code and
+ask cursor to update this part code so i'm going to edit this and then update the code
+base structure below and enter this is basically what i copied from the open ar documents now let
+me run again this time i can see that we got a response back which is great but it didn't display
+the result properly understand why so then i'm going to paste this arrow in and then i still
+get arrow and above is a lock looks like we do get response from ai model however fail to extract
+display properly help me think through how to resolve this step by step okay great so now you
+can see that it will display the answer properly at top it will display the final answer and below
+it will display the step-by-step reasoning next thing is that i want to change the ui a little bit
+so first at top i want to display thumbnail of the image that we sent to openai so our open
+composer that i'm building and ai
+tutoring app based on the instructions now help me update the ai tutor answer ui
+i want to display a thumbnail of cropped image that we send to ai
+for additional context second there should be a back button in this ui clicking on which
+were
+take me back to home screen okay so i got a few arrows what could be the rule cause help fix them
+i'm going to go back to the cursor composer and give feedback that adding a back button for me
+on this screen so i can go back to home screen so i will accept all and then try it again okay
+back button at top which will take me back now of image cropped so at the top of the i tutor answer
+ui i want to display a cell of cropped image that we sent to open ai what are the steps to choose
+this how we think through step by step i need to manually update this sometimes this cursor is a
+bit buggy you need to go to ai tutor view and set as this so i don't know if it's image displaying
+improperly or it crop image improperly so the functionality
+will however the cropped image looks really off i wonder if is if crop image function is not
+implemented correctly help me sync through step by step and i'm going to change the model to
+oh mini see if they deliver better without oh i mean it looks like it didn't support
+streaming but it just spit out some changes let me see if it works so i got this arrow
+I'm going to go back and paste the error message in and enter.
+I found our mini model actually kind of performed not as good as cloud 3.5.
+Not sure if it's because I'm not prompting it properly.
+I got this new one.
+I can take a photo and change the bounding box.
+There it displays a specific answer for me by step-by-step explanation.
+And user can also ask follow-up question like, show me some more examples and
+send to the AI model to get more answers.
+And then it will show me a new example with step-by-step breakdown.
+So here's a quick example.

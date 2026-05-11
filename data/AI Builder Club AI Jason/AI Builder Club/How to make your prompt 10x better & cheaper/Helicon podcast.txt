@@ -1,0 +1,469 @@
+# language=en
+# probability=0.9941
+
+Today we have Justin joining us.
+He is the founder and CEO of Helicon, one of the most popular open-source
+large-language model observability platforms that enable AI developers to
+monitor, debug, and improve production-ready large-language model applications.
+They accumulate a huge amount of experience in terms of what does it
+actually take to build and improve your large-language model applications.
+So, Justin, really keen to talk to you about building iOS app building.
+Thank you so much, Jason, for the intro.
+Super happy to be here and super happy to talk about LLMs.
+Can you tell us a little bit about what is Helicon and what
+inspired you guys to build it?
+Yeah, Helicon is one of the most popular open-source observability
+platforms for large-language models.
+We target LLM developers and initially got into Helicon because we wanted to
+build tooling for ourselves as developers, and we were very familiar with this
+like software developer lifecycle, and we want to build a new LLM developer
+lifecycle for this new wave of engineers building amazing apps on top of LLM.
+Throughout the history of Helicon, we've always focused on data and
+observability at the core.
+Now we're finally bringing in evals, experimentation, agent tracking, all this
+type of stuff that we're super excited about.
+The tech stack is constantly changing.
+I think every couple of months, like a new framework, a new way of doing things
+come up, but I think the way that I've seen the tech stack evolve is broken
+down into four major components.
+The first component is the inference layer.
+This is the first layer a lot of folks get into when developing these LLM apps.
+This is calling OpenAI, Anthropic, or any traditional cloud
+provider that hosts these models.
+The second piece is the observability or logging layer.
+And this is where Helicon fits in.
+We collect all the data that these LLM apps are producing.
+Data is really core.
+It helps improve and maintain our systems to collect that data and monitor it.
+Even
+Helicon's within the space, obviously, but OpenAI is even getting into this to
+have their new store request API.
+And then, so you have the inference layer, you have the observability layer.
+Next is this retrieval layer.
+In classic RAG, you'd embed a bunch of content and then you'd
+store it into a vector database.
+The reason why we're seeing this retrieval layer pop off is because we're
+limited by the context windows within these large language models.
+And we needed to expand these context windows, we needed to pull
+more data into it that we can provide more rich responses.
+And then the last piece is the testing and evaluation layer.
+Once you have an application in production, you have results that are
+inherently random and dynamic due to the nature of these large language models.
+And because of this non-terministic behavior, we need an evaluation and
+testing layer to the results to make sure that we are not adding any regressions
+or any type of degradation in our applications.
+So again, we have the.
+Inference layer, observability, the retrieval layer, and then the testing and evaluation.
+Gotcha.
+I think the first three layer, probably many AI engineer, I saw the
+normally utilize when they start building the larger application.
+I found the testing evaluation layer is one thing that often
+people just neglect at the beginning.
+Do you think it is something that everyone should start adopting at the
+beginning and why it's so important for evaluation testing?
+Yeah, I think if you have an app and you just want to ship it, I'm not going to
+say you shouldn't ship it without testing.
+Especially if you're just trying to get something out the door.
+But the reason why testing is so like in the next phase of, after you get that
+prototype put together, a lot of the user input is completely random.
+So you want to make sure that when you let you can't build test cases
+that capture all of the user behavior.
+So you need to constantly be iterating on this evaluation pipeline and you need to
+constantly be looking at tests because traditionally you would build like golden
+data sets and run evals on it.
+But that's not really something you can do right now because a lot of these
+production apps are, these golden data sets are getting like out of date very
+quickly.
+One question I found a lot of people ask, have this larger than model
+application launched?
+I want to improve the output based on the, let's say user feedback or real
+user data.
+How does that process the pipeline normally look like?
+Yeah.
+So you can think of it as like a tree of decisions when you're trying to figure
+out how you want to evaluate.
+So the first thing you want to ask yourself.
+Am I evaluating online or do I have a predefined set that I need to run these
+evaluations on?
+So these are all offline evals.
+Once you determine the type of evil that you want to run, then you can go to the
+next step and actually figure out like what types of evaluations I want to run.
+So for just to give some examples, if you're running a rag pipeline and you
+want to see if the output of the LM is faithful to the context that the
+retrieval.
+Layer put into the LM prompt that you literally can run like a faithful inch
+check.
+And that would be like, you could do that as an all online eval and these types
+of evaluations you can run at some sampling rate or within your product.
+And once you get these scores, you can move it in the right direction.
+And there is also one more question you need to ask yourself.
+So first question is, do you want to do online or offline evals?
+The next question is, do you want to get your application?
+Better?
+Or do you want to do regression testing?
+So there's like two paths and two different methodologies.
+If I have an app and I'm switching models that might improve a different use case, I
+want to make sure I don't regress these other test cases.
+Whereas in the other case, you might say, Hey, I already have a baseline acceptance
+rate.
+That's pretty good, but I want to improve everything, which is actually a lot harder
+to do.
+Regression testing is easier.
+Another thing I want to ask is that you guys help a lot of people launch production ready
+application.
+The, I know you mentioned before that normally is, it will be always good to doing a lot of
+testing to figure out what's the best prompt and modular model.
+Do you have some best practice about how to choose the right model and prompts for
+people when they're getting started?
+Yeah.
+Choosing the right model is pretty hard.
+We actually just built this comparison page, which I can share with you guys.
+So we recently built this comparison page, which can hopefully help folks compare some
+of the major models.
+If you want to.
+To compare GPT-4 turbo with Claude three Sonnet, we can go here and check the different
+comparisons.
+We actually went through and wrote a handful of notes.
+So like what Claude's recommended for.
+We can also check like the different feedback looks like Claude's the winner.
+When people push scores, we can do Claude three Sonnet versus 4.0 mini 4.0 mini is
+outperforming on user feedback slightly.
+And it's cheaper, which is interesting.
+Latency wise, these are using the top model providers.
+It seems like 4.0 mini is the winner recently.
+But it looks like Claude is more consistent.
+You can feel free to use this open source tool to help decide what model you want to
+pick.
+That's awesome.
+And those are all from the production data you monitor from different clients.
+That's right.
+That's right.
+Yeah.
+So all of this positive feedback.
+This is all from like grab from a bunch of different applications and production.
+Same with latency, same with time to first token.
+We also have this status page.
+So if you go to Helicon AI dot Helicon dot AI slash status, you can see the status of
+all the major providers we support.
+And we clocked open AI's outage.
+A couple of days ago.
+See, when was that?
+That was like, yeah, I think it was on the 11th.
+And also the latency is quite useful information as well.
+It really helps you, especially if you're building something real time, phone call related use case.
+Absolutely.
+This is how you choose the model.
+Another question is the prompt itself.
+For me, it's like what makes a good.
+So when we're talking about what makes a good prompt, we have to break down prompts into their basic components.
+And.
+Nowadays, it's easy to get lost in all of the JSON formatting and everything like that.
+But for folks using BERT models or GPD two or any of the older models, they'll know that it's literally just next token prediction.
+So all you have is just text.
+So the main two components of these texts is the base text that you give it.
+And then the variables.
+You have some task defined and then you have the variables to build a good prompt.
+You'd have to like really.
+Figure out like, what are my variables that I want to input?
+Like, how do I get better variables?
+And then how do I get.
+When I'm talking about variables, we're talking about stuff that's pulled into your prompt from your retrieval pipeline or core data sources.
+You can think of this, let's say for cursor, their variables.
+When you have a better documented code base or well-structured code, those input variables are better.
+So curse is going to work better for you, but you also need a well-defined tasks of like that.
+Like.
+Prompt itself is really important.
+So just making sure that like you're grabbing, you're doing the most you can to improve the variable quality as well as improving that.
+Well-defined task.
+Yeah, gotcha.
+So the variable is almost like you're testing data sets and the task is like your prompt template in there.
+Exactly.
+With observability platform, like how you can define the list of variables and, and, and also experiment with different prompt templates.
+What does it like common process look like for it?
+So it's really a prompt and the variables to get to the stage that's good enough to launch.
+Yeah, I can show you how this is done in Helicon.
+All right.
+So I made an org here.
+Let me bump up this text slightly.
+I made an org here called AI Jason.
+Thanks.
+This is a real fake application where I simulated a real use case, but all the data is mocked.
+This is basically like a bot that would go through code and run different tests on that code.
+So you can imagine this as like an AI agent.
+Your question was around prompt variables and templates and how do we iterate on that and actually understand what's good and what's not.
+I always try to encourage folks to use playgrounds.
+OpenAI has a really good playground to iterate on your prompt.
+I'm sure.
+A lot of your viewers already know about the platform OpenAI has to offer.
+We also have a playground as well.
+It doesn't really matter what you use.
+Just take your prompt, dump it in a playground and iterate here.
+This is the most raw input output iteration you can do.
+If I go into our playground and we're editing this prompt, these were technically the inputs, but I can go here and edit whatever else.
+Some random texts like here.
+Provide a mock execution plan for this.
+Your outputs must be in the following JSON format.
+Maybe I wanted to add some extra rules where we say if there is no status report unknown, something like this, and then maybe we can, maybe we can resubmit this, see how it would respond.
+So just like doing these types of things.
+Maybe this feels pretty rudimentary, but I think this is like.
+Really good as a start starting spot.
+But if you're in here, can I.
+Can I insert the variable in Helicon platform?
+Not right now in the playground, but let me go over to the request that we were in.
+In Helicon, you can tag prompts and their prompt input variables.
+You can scroll down here and click prompt.
+This will bring us to the new prompt page.
+This is a really simple prompt where we just have cases.
+It looks like this would be the input, which was just some test cases.
+And then this was the output.
+In this case, you see all these different inputs for this particular prompt.
+The real power here, once you iterate on your prompt and you want to level up your prompt, or maybe you want to change models, for example, right now we're using 3.5 turbo, but maybe we want to move to four.
+Oh.
+What we could do is.
+Run an experiment using the same production input and just change the model or some of those surrounding texts and run a regression test.
+So I can, I can walk you through what that looks like in Helicon.
+Yeah, that'd be great.
+I think changing model is a great use case.
+A lot of people want to change it, but don't really change it with confidence.
+Exactly.
+So let's say you're tracking this prompt in Helicon.
+You click here, you can go to experiment.
+And then this is basically going to create an experiment where this is your prompt that we were just looking at.
+And I could go here and I could add random, let's say like a random sample of just 10 inputs from prod.
+So I'll go ahead and confirm this.
+I add 10 inputs from prod.
+Yeah.
+If I am using Helicon to log all the things, this will just automatically put 10 random example from the production data, right?
+Exactly.
+And now we can take this, we can fork this and say, Hey, I want to run this on GBD 4.0 mini.
+I'm going to go ahead and save this same exact thing.
+I can run this entire column and we'll just give this a sec to complete.
+All right.
+So this is completing and it looks like 4.0 mini.
+If I was developing, this is actually a really good flag.
+For some reason, it's adding this extra JSON piece right here.
+Yeah.
+Right now we actually hit a really interesting case where we almost had a regression.
+3.5 turbo was actually giving us a better response.
+So what I can do is fork from prompt one.
+I can say, please do not include the markdown backticks in your response.
+I'm going to save this.
+I can just.
+I just run one cell just to quickly test this.
+That's really cool.
+I really like the spreadsheet type of UX here made this iteration in comparison.
+Very easy.
+Thanks.
+We're really proud of this.
+It looks like in order to change your prompt, if we're going to switch models, we can switch to 4.0.
+Gotcha.
+This is currently we are, I basically eyeballing the result to see if it's good or bad.
+Right.
+When you do those regression tests, how big the data set you recommend to do?
+And when the data set became big, is there an easier way to do the evaluation apart from just eyeballing?
+Yes.
+Great question.
+To answer the first question, how big of a data set do you need?
+You actually don't need that big of a data set.
+The reason why you don't need that big of a data set is because we are randomly sampling.
+So if you're randomly sampling, even at 20 examples, that should be what we've seen is 20 random sample requests is usually a high enough.
+Distribution to know with confidence that you're not doing a major regression.
+We recommend keeping your data sets small when doing that random sampling.
+If you want to run evaluations, you make sure that between each prompt, you're not regressing.
+We have this thing called scores.
+You can open up the scores panel and click create a new evaluator.
+So one thing we could do here is.
+Say for this evaluator, does the response contain any markdown?
+Is it formatted in JSON?
+So basically we're using an LLM here to score our LLM output.
+If I create this evaluator and run these evaluators, we can see it'll take a minute to run.
+And then I can click, does it contain any backticks?
+And one is true.
+This is a false positive.
+For some reason, it's showing one, even though it doesn't.
+Here, we're getting a bunch of ones and let me go ahead and run this whole column.
+All right.
+And then I could just rerun my evaluators.
+They're not have any scores here.
+I should just take a sec to populate.
+This is still in beta.
+Some of the UI feedback is not great.
+We should have loading signs and all that stuff here.
+But this is really cool because they can define really customized Quartiro that you care about.
+One part would be making sure the prompt you put in there is good.
+Do you also need to do some iteration and tests on the evaluation prompt quite a lot as well?
+This piece here?
+Yes.
+Yeah.
+Yeah.
+So that's like the next step for a Helicon.
+How do we do?
+Better evaluators and make sure that we can improve upon our evaluators coming up really soon.
+We actually have a big release in a few weeks.
+We're going to be launching a new version of evaluators.
+That's going to have a lot more features around iterating on evaluators, building better evaluators that can run in this experiment flow and for online evals.
+It might be interesting if I can randomly choose some of the requests from production data.
+It almost like.
+Yeah.
+The request and the platform performance that might be something interesting, especially with things like alert.
+Yeah.
+If your app goes haywire, can we detect that?
+If you made a change in your retrieval pipeline, but you don't necessarily run the whole regression test, but it's in production, can we get those results back?
+I think that's where when, before I was mentioning, like you need to decide between online and offline evals.
+That's probably where online evals.
+Gotcha.
+That's probably another thing you want to cover.
+So previously you mentioned that decision tree was online offline.
+This one is more kind of regression testings.
+We are changing the model and we want to making sure that cheaper your model didn't have a regression test.
+But if I'm doing the, I say baseline improvement evaluation, is a process going to be similar or will be slightly different here?
+Oh yeah, that was a really good call.
+Everything we just talked about is for regression testing.
+You can still use experiments to improve.
+I want to just talk about.
+One nuance with regression testing and why it's important.
+When you're doing a regression test, it's usually because in production you have something that is slightly off and want to change a model to improve something that's slightly off.
+Right.
+Or like maybe you want to change your prompt slightly to improve a particular edge case, but while improving that particular edge case, you might accidentally be introducing basically like bugs or regressions and other.
+Tests like in other use cases.
+So when you're doing regression testing, you're iterating and improving the prompt, making sure that nothing regresses.
+There is a distinction there and the vocabulary in this space just doesn't exist yet.
+Like we're still defining this whole thing.
+So that's why it's really hard to talk about because all this stuff is so new.
+The other piece where I mentioned you want to improve the baseline.
+You can use experiments for that.
+But the way that I've typically seen this being done is usually you're downloading a data set.
+You're running your whole pipeline locally.
+You basically reconstruct everything.
+And it's like a lot of manual human, a loop as a judge sort of thing.
+This is really cool.
+Cause I can now start thinking about some kind of use case I have for my experience.
+I'm building agents and there are a lot of questions.
+I always have like, how many tools should I give to the agent is too much.
+And what kind of the right.
+How many.
+Information I need to put into a system prompt to making sure it follows the process.
+There are a lot of questions like that.
+It'll be really interesting to run those tests on platform like
+Helicon to see the results.
+Retention is an issue when you're talking about storing a lot of tools or stuff in this context.
+These are all things that we can test for, but the biggest improvement we've seen customers have is they end up
+building these crazy pipelines to figure out like, Hey, how do I make sure it's holding the most attention?
+And then they end up.
+Building all this stuff to get it to work really well.
+And then four Oh comes out and they're like, Oh, I didn't need to build any of that.
+Cause four Oh has much better retention than 3.5.
+So one thing that I also want to urge your users or folks that are building apps to do is think about the problems that are going to be resolved by the models.
+Just getting better and making sure that you don't over-engineer your stack to solve those problems that are going to get solved by GBD.
+What are things like left?
+You feel like new model wants off that you should probably do a lot.
+Automation.
+Yeah.
+So the new models are going to solve context.
+They're going to solve moderations as well and security concerns.
+So a lot of folks are prompting in especially folks that have like public apps where they're like chat bots and all that type of stuff.
+You can think of it as some filters that they're adding into their prompt context and all these types of things.
+I think a lot of that stuff is going to be baked into the model as well as if you think about if you are going to fine tune a model or you're like adding these extra instructions that feel like you're going to be able to do a lot of things.
+Yeah.
+You're going to have a lot of instructions that feel like they should already exist in the model.
+Is there a message that you tried that really improved the Lightroom model app output that you think other people should know about as well?
+Yeah, there's so much out there.
+You should follow some folks online like Riley Goodside.
+I always recommend following him on Twitter, but there's a lot of like tips and tricks that you can do.
+One of my favorite ones is a lot of times you want to get the assistant to respond a certain way and something that a lot of people don't realize is they can chain assistant messages.
+In the system prompt, respond in a certain way.
+User prompt, here's my question.
+You can attach another assistant message to say, I will respond now with this response and then lead into the initial thing because a lot of people, they'll get a response like, oh, sorry, I can't respond in this way.
+You could chain an extra assistant and be like, okay, here I go doing that response now.
+You just got to get creative.
+You can steer the behavior by inserting a system message.
+That was my favorite one that I discovered recently.
+I was like, oh yeah, that's smart.
+Yeah.
+Yeah.
+Is that meaning useful for like situation when the agent refused to obey certain behavior and you will use this to force it?
+Exactly.
+I see.
+Yeah.
+Gotcha.
+That makes a lot of sense.
+One last thing before we finish, Justin, I know we showcase how people can start optimizing the larger application with information log.
+Can you also just quickly showcase like how easy it is to integrate Helicon into the existing larger learning mode application?
+I would love to.
+The best way to get started is to go to Helicon's website, log in and go through our onboarding flow.
+It really does take a few seconds to integrate Helicon.
+So if you're already using open AI, just add the base URL to point to us instead and you're hooked into Helicon logging.
+If you want to do prompts are also really easy to integrate, you can go over to our doc section, scroll down to features and then go to prompts.
+If you're using TypeScript, add this F in front of.
+Okay.
+So you can just go ahead and add that.
+Okay.
+And then we're automatically tracking your prompts.
+It works right out of the box.
+Not a lot of extra work from a DevEx perspective.
+Nice.
+I remember two things I personally really like about the integrating Helicon apart from logging.
+One is the fallback, especially when there's a situation where the open AI failed, I can set some kind of fallback model routing to that.
+It's also pretty good to use.
+That's right.
+We have a lot of features built in.
+A few other notable ones.
+Caching is actually one of our most popular features.
+So we have LLM caching.
+You can cache your requests to save costs.
+This is very popular.
+And this one is basically if the model and input is the same, then it will just use the latest kind of response instead of generating a can, right?
+That's right.
+Yeah, that's very good.
+I guess it would be particularly useful for pipeline with a lot of rapid repetitive response for.
+For Q and A stuff like that.
+Yeah.
+Or testing.
+We also see this a lot in testing environments or local testing.
+It's really good for that too.
+Gotcha.
+And how does people use custom properties in the, and why it is useful?
+So custom properties are extremely useful in Helicon to segment across different conversations or different segments within your applications.
+If you have different.
+Environments, people will add different properties for those environments, or they'll add different properties for different customer segments.
+So you can say this is a pro user and then it just lets you drill down your data based on these properties.
+Gotcha.
+I see.
+So you can potentially even have different testing data sets or monitoring for different user segments.
+That's pretty cool.
+Exactly.
+I can actually show you really quick.
+If we go to requests.
+You'll be able to.
+Filter on any of these segments.
+We have a few like environment, for example, equals development.
+And then this will just show you all the.
+Requests within the development environment.
+Yeah.
+Gotcha.
+I imagine this can be useful, especially for you.
+Like a globe target, global audience and a different region.
+Like Europe, you might have different models and very different user requests.
+That's right.
+Cool.
+Awesome.
+Yeah.
+Thanks a lot for sharing the insights and taking us through the step-by-step process.
+I think a lot of people start, definitely learn a lot in terms of the actual process
+for improving the, the new pipeline.
+And the last one, people, if people want to keep update about how to do the larger
+remote evaluation properly, or how to, the latest updates from Pelicon, where is the
+best place for them to go?
+You can go to our Twitter.
+So you can go to x.com slash Helicon underscore AI.
+That's our handle.
+If you just Google Helicon will probably be the first or second link.
+You can sign up.
+And as soon as you create an account, you're automatically added to our newsletter.
+We'll push out updates for blogs and everything else that's new within the LLM space.
+We're constantly pushing out content for the newest models and techniques.
+Feel free to take a look at those.
+For people who haven't followed, you can also follow Justin Tor on Twitter as well.
+He shared a lot of interesting insights for building larger than real apps too.
+Thanks a lot for the time, Justin.
+Really appreciate the insights.

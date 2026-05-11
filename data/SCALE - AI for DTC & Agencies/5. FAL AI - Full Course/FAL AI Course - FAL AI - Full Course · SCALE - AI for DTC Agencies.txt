@@ -1,0 +1,145 @@
+# language=en
+# probability=0.9995
+
+Hey in this video and this course I want to go through a tool that we're going to be using and
+honestly if you're going to be doing AI images and AI videos and AI automations you should really
+get familiar with this tool it's called fal AI fal or fall I actually don't know which one
+is correct but in this video I want to tell you what this is why you might use it what are the
+good things about it right so this is basically an aggregation of different AI models that you can
+use in access without paying a subscription right so let's take an example where maybe google vo 3.1
+right really good video model if you want to get a lot of generations out of that you could
+something like that right so let's take an example where maybe google vo 3.1 right really good
+sign up to a google one subscription which is like 175 dollars per month right now on the other
+hand there's another great video model sora right sora 2 right now and to get a lot of generations
+out of that model you would need a paid chat gpt subscription right so to use two different
+tools and two different models you would need two different accounts with two different
+subscriptions right what fal AI does is it aggregates all of these models into one
+interface all right so we can access and use and test a whole bunch of different models and
+we'll kind of go through some examples here and you're not paying a monthly subscription a high
+monthly subscription right it's credit based you only pay for what you use
+so that's number one now we do have a separate course on Higgs field which has somewhat of a
+similar concept and that Higgs field aggregates all of the models as well but Higgs field charges
+a monthly subscription and you are limited to a certain amount of credits now where Higgs field
+and fal AI differ is that Higgs field has a much nicer and cleaner user interface than the other
+interface and Higgs field comes with a lot of presets and templates to get you started fal AI it's
+kind of like here's the model and you can use it right Higgs field's more refined fal AI it's not
+going to give you presets it's not going to give you templates but you can access the models
+cheaply the other thing about fal AI is we can use these in our automations I'm not going to
+mid 10 year excel in my Excel but in certain of our automations in
+this community we can generate images in
+videos in and NN using the fal API so
+it's another great part of this but let's kind of dig in to fall AI and
+actually before we talk about the models again obviously you will need to
+be signed up and you want to put some credits into your account you can see
+in my account. And what you can do is you can go to manage and then usage and manage credits. And
+this is where you can set up automated top-ups. And I do recommend doing this, especially if
+you're going to use these in our automations. So what this allows you to do is not run out
+of credits, right? Because if your credits run out during an automation, the automation is going
+to break because you're not going to have any credits left to run it in FAL. So what you can do
+is set up automated top-ups. You can see that I have mine set up to automatically purchase $20
+when my credit balance reaches 10. So you can do that on the side and, you know, set up your
+billing over here. That's kind of like the only account thing. Quickly, you can access your API
+key over here. I talk about this in other videos, but if you're looking for your API key in FAL,
+you can find it over here. All right, let's talk about kind of the different models, right? So we
+can explore, for example, ChatGPT just came out with its image model, the new one 1.5. So let's
+just do that as a test. I'm going to go to, so there's two different ways to use the model. You
+can just do a text to image prompt, or you can do an image to image prompt, meaning editing an image
+for this. I'm just going to do simple text to image. So I'm going to select, I'm going to
+select that model at the top. So now what we're dealing with here is effectively the ChatGPT image
+model inside of FAL AI without any subscription. And so I have a prompt on my clipboard that I'm
+just going to paste in. So I got my prompt here. This is kind of like a selfie UGC style prompt.
+And then under more, there's additional settings. So for image size, I'm going to select a vertical
+image. I'm going to leave everything else as is.
+And then I'm going to click on run. And what's going to happen is in the background,
+it's going to generate my image, just like if I was using ChatGPT. Now you can see the prices
+here and you can see how quickly that image, by the way, is coming in right now. So it's still
+in progress. And while that comes in, we can see the pricing. So for a medium quality image,
+you know, you're only paying three to five cents depending on your aspect ratio. So, so for this
+vertical image, I'm paying about five cents here, right? So you can see all of the pricing before
+you run it. And now we can see again, what I did was a UGC style prompt and it's still in progress
+here. All right, there it goes. So the prompt I did was, you know, a woman kind of doing a selfie.
+That's why she's so close to the camera. And, you know, this is the brand new ChatGPT image
+model, right? And I can obviously download this image to my computer if I want, right? So through
+file AI, I'm able to access ChatGPT without a ChatGPT subscription. And now let's say we wanted
+to test this prompt in this image against Nano Banana, right? So I might open explore in a new
+tab here. And the way that you can search for models is in this search bar up here, right? So
+if I just search for Nano, we've got Nano Banana Pro, edit, which is image to image, and then Nano
+Banana Pro, text to image. We're going to keep text to image, right? But this is how you search
+for different models. And I have to stress, they have so many different models that you can test
+out, right? Image models, video models, upscaling models, but let's keep going with Nano Banana
+Pro. All right, so now I'm in, you'll notice the interface is pretty much the same thing,
+no matter what AI model you're using, right? So here is our ChatGPT output. Now let's test it
+against Nano Banana.
+So I want to use the exact same prompt, the aspect ratio, let's do 9 to 16. Resolution,
+I'll put it on 2K. Additional settings, I think I'm going to leave these alone. So let's run this
+one. So again, we're able to access ChatGPT and Nano Banana in the same interface with no
+subscriptions, right? We're just getting charged per image. So it looks like for this request,
+it's going to cost me $15.
+So let's see what the output looks like here. All right, so that output is coming in. We've got
+this image here compared to this image here, same exact prompt. You know, they both look pretty
+good. I actually like the ChatGPT one a little bit better just because it's more zoomed in
+on her face. But you know, the point of this video is not to compare the models,
+but to show you that we can access these models all in one interface. All right, so those are
+image models. And again, there's plenty of options. So let's go ahead and test this out.
+So let's go ahead and test this out. All right, so those are image models. And again,
+there's plenty of image models that you can access in here, obviously not just these two,
+but let's talk about video for a second. Again, we can kind of do this through the Explorer
+and you can search by models over here by clicking that search bar. And now what we can do is we can
+filter on certain things. So let's put the filter on text of video, and this is going to give us
+97 different video models, right? So we know the big ones are Google and Sora from OpenAI,
+Cling is another amazing model that you might want to test out in your workflows as well. And
+we can also come up here and search. So if we search for Sora, here we can see the two different
+versions. We've got text to video pro and text to video. Now, again, I have this checkbox on.
+So if I uncheck that, I'm going to see more of the Sora models. So we've got image to video pro.
+So let's open up this one. And so here are the UI for Sora 2. Again, we're on the image,
+text to video. So here you would need to provide a reference image and the UI is the prompt is up
+top. You can select your resolution. So you can choose 1080. The aspect ratio, you know,
+do you want a UGC style aspect ratio? And you can also select your duration, right? So we can
+go from four, eight to 12 seconds. And then below is where you can add your reference image. Now,
+important note on Sora, at least at the time of this filming, I'm hoping they're going to change
+this.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+So if you do not upload a human face and try to animate that image with Sora, you will get rejected.
+They do not allow you uploading a human face, even though Google VO3 allows that again, hopefully Sora
+will change that. So instead of a human here, I'm going to upload an AI image of a dog on the beach
+that I generated now to choose your image and change your image.
+You just click on this choose button. You select your file from wherever it is on your screen.
+Right?
+Yeah.
+your computer so you can see i've now selected this dog so here's our reference image for sora
+2 inside of foul ai and now we need to just prompt the model right what do we want the dog to do so
+we could say something like the dog turns and sprints towards the ocean with the frisbee in his
+mouth and jumps into the water all right so we've got our prompt probably not the best optimized
+prompt there but anyway we do have our reference image down here now we can run this generation
+and again we selected our 1080p resolution we selected the aspect ratio of 9 by 16
+and that reference image by the way is also vertical so that definitely helps and again
+in terms of the pricing we can see what it's going to cost us to run this video inside of
+foul all right so the video just came in over here let's try to play this
+all right so that's sora2 inside of foul now one thing i will note is the speed is definitely a
+little bit slower in here when you're using the playground it's just not going to be quite as fast
+as if you were using native sora2 but that's how you can access
+video models inside of foul ai and again create these videos for just a couple of credits
+instead of paying these monthly subscription fees one other note on the ui if you're trying to check
+your history of generations like if you created something yesterday and you wanted to find it what
+you want to do is go back to home i'm on my dashboard go into generate and then click on recent
+history and now here it's going to show you your history so here are some images that i was
+generating earlier some videos
+that i was generating so that's how you get to your recent history and you can come in here and
+you can download your generations from here so that's pretty much it with foul ai it's a really
+clean interface it's easy to navigate again the main benefits here are you have access to
+effectively every single worthwhile ai model when it comes to especially images in video but they
+also have upscaling they also have voice so you can test out all of these different models without
+having subscriptions to all of these different tools right you're paying only on a credit basis
+and again if you're trying to kind of decide between phalae and hicksfield hicksfield is a
+much cleaner user interface it's got all those presets all of those templates but it's definitely
+more expensive because you're paying a monthly subscription and also paying for credits with that
+subscription whereas phalae is strictly credit based but anyway i do think this is a tool you
+should get familiar with and i think it's going to be a great tool for you to use if you're looking
+for something like phalae and hicksfield it's going to be a great tool to work with and kind of work
+into your different ai workflows

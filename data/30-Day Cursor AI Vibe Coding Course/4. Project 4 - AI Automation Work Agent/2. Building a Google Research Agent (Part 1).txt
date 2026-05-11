@@ -1,0 +1,293 @@
+# language=zh
+# probability=0.9321
+
+我们又是开一个新的folder
+我开一个新的folder叫AI Worker
+然后我又是开一个cursor
+Open Folder
+或者你在这里按Open Project
+我们就选择AI Worker
+都是这样做的
+接着之后我们就看看第一个script
+第一个script就是
+帮我们写一个Nutrax的script
+是找30个Google搜索结果
+为内部设计公司的关键词
+搜索位置是香港
+锁定结果
+告诉我如何先做
+因为其实我都不太熟悉Google的API
+所以我也是叫AI教我
+很多时候你写一些东西你不懂
+你可以叫AI教我
+这个就很明显
+其实我是逐部分逐部分来的
+我直接
+因为例如我搜索完结果
+我就这样叫它锁定锁定就行了
+就是最简单锁定了结果
+让我看到一个结果
+因为下一步其实就是锁定完结果
+我们是要怎样
+我们是要放到Excel里
+我连放到Excel的动作
+我们都不处理
+我们先处理第一部分
+就纯粹锁定结果
+我们复制这一段script
+然后按Enter
+问一下AI可以怎样做
+它就讲了三个方法给我的
+就是一是用一些第三方的服务
+一是搜索Google搜索结果
+就有机会搜索它的语言
+一是就用这个Custom Search JSON API
+Reach As Limitation
+那我就先拒绝了它的东西
+我拒绝了它
+先停止了它
+我呢就
+叫它用这个
+Use Google Custom Search
+Use Google Custom Search API
+我又转了第二个
+就叫它Use Google Custom Search API
+就是我将Expand to me
+How to Search
+解释给我听怎样做
+我就叫它直接用那个Custom API
+它就叫你
+这个Minder
+就是弄一个新的folder
+然后进去那个folder
+然后就Initial的Project
+那么
+就叫它Run
+其实不需要做这一段
+因为我已经开了新的folder给它
+不过不要紧
+它就叫你
+Install这些Package
+那就可以了
+其实跟之前一样
+只不过
+可能我选了Asian Mode
+它这次就有了一些Command
+叫我按Enter
+Run这些Command
+那我就等一等它
+看看它创建了什么
+好了
+那么其实都是Generate了
+Generate了一些东西
+我们都大概知道Package.json
+Main那个Script
+接着之后Environmental Variable
+安装一些API Key
+我全部接收了它
+是的
+我接收完它
+都要看一看
+它的API Key在哪里拿
+它就在Google Cloud Console那里拿
+然后就创建一个Custom的Search Engine ID
+那么我们就要跟它做
+Open这个Google Cloud Console
+是吧
+那么这个Google Cloud Console是什么呢
+其实就是Google Cloud
+那么我们这次其实这个Project
+会用到它两条API的
+第一条就是Google Search的API
+第二条因为我们要用Excel
+是用Excel
+那么就会用到它另外一条Excel API
+那么所以如果你没有Account
+你就登入了先
+那么登入了这个Google Cloud
+其实它就要你填个Credit Card号码
+是的
+那么如果你想做这个Project的话呢
+就没办法了
+你就要申请Google Cloud的Account
+那么你可以填个Credit Card号码
+但是你不用它的Service
+它不扣你钱的
+是的
+就是除了一开始好像Vertify
+你扣你一点点钱之外
+之后它不扣嘛
+那么你如果想跟着我做这个Project
+你就在这个Google Cloud上Sign Up
+申请了这个Account
+行不行
+申请了这个Account之后
+我们进去这个Google Cloud
+当你去了console.googlecloud.com
+你上面这里就可以选择你的Project
+行不行
+那么我们这次新增一个Project
+新增一个Project叫做AI Worker Test
+好吗
+你可以就这样叫AI Worker
+因为我之前申请开过一个Project
+那么我们创建这个Project
+创建完这个Project之后呢
+就都要问一下它
+怎样拿一条Google API Key
+是的
+那么我都要再问它了
+那么我这次就用Ask Mode
+How can I get the Google API Key
+那么我就跟着它的步骤去做
+New Project
+创建完
+然后选择我们的Project
+好吗
+创建了
+我们创建了我们的Project
+AI Worker Test
+我们创建了我们的Project
+AI Worker Test
+然后它就说要去API and Services
+那么我在这里找API and Services
+按下去这里
+接着之后它就说Library
+在这里搜索Custom Search API
+就是它叫你搜索Custom Search API
+按下去
+接着之后它就叫你Enable这个API
+我们就按Enable
+大家等
+好了Enabled
+接着就去API and Services
+Credit Denso这里
+这里可以
+CREATE CREDIT DENSO
+CREATE CREDIT DENSO
+API KEY
+那么就弄了一条API KEY
+那么我就复制了这条API KEY
+就是如果你要更加安全
+你就可以做了这个APPLICATION RESTRICTION
+是的
+就是
+就可以RESTRICT了它
+应该安全点
+那么我们先不搞那么多东西
+我们COPY了这段KEY
+放进来了
+好吗
+放了一条KEY进来
+好了
+放了一条KEY进来
+就要下一个拿这个SEARCH ENGINE ID
+那么我们呢
+按下去这个LINK
+就是它就叫你
+去这个什么PROGRAMMING SEARCH这里
+拿下这个ID
+那么我们在这里就按GET STARTED
+那么我们按了GET STARTED就可以
+没有SEARCH ENGINE
+我们按ADD SEARCH ENGINE
+这里我又叫它
+这个PROGRAMMING SEARCH BY CREATING A NEW SEARCH ENGINE
+就是
+Can you expand
+是的
+就是我都
+一口口我就叫它
+教清楚点怎么做了
+那么我们按
+这里GET STARTED
+CREATE
+PROGRAMMING SEARCH ENGINE
+按ADD
+然后填个FORM
+是的
+那么这里它就
+REP SEARCH API
+READ TO SEARCH
+READ TO SEARCH API
+SEARCH THE ENTIRE WEB
+是的
+全部SEARCH了
+这样
+就I am not a robot
+CREATE
+那CREATE完之后
+它就说有个CX的
+就是应该是这个
+这个我们就COPY
+我们就放在这里
+我们就将
+它需要的GOOGLE API KEY和SEARCH ENGINE ID都做好了
+那我试一下行不行
+这个SCRIPT
+行不行
+我试一下
+那么就
+TERMINAL
+NEW TERMINAL
+那我就NUDE
+INDEX.JS
+行不行
+是的
+那我直接NUDE这个File
+这样就
+ERROR
+为什么不行呢
+因为呢
+它现在弄了一个FOLDER叫GOOGLE SEARCH
+所以我要CD GOOGLE SEARCH
+我要进入这个GOOGLE SEARCH的FOLDER
+LS
+才是我那个
+Software来的
+那我在这里再走一次NPM INSTALL
+然后就NUDE
+INDEX.JS
+这样它就在找
+先看看
+它是找到30个
+资料的
+没问题的
+是找到的
+这里还可以有点set的
+这里应该
+它set了只是找香港的东西
+那你
+喜欢的话可以跟
+即是可以试一下
+例如打这个打两次
+可以comment了它的
+这些Driver打两次
+就comment了它
+你可以试一下
+如果不选HK
+或者这里
+转什么
+转不要这个或者转别的国家
+会是search到什么呢
+你可以自己试一下行不行
+那我们很简单
+就做到第一个功能
+就是呢
+找
+那些result
+是的
+那如果
+有些什么你要
+因为我现在set了script就是找
+这个字
+那也set了个location是在香港的
+那所以如果你不是在香港你就
+转
+就是你叫AI转回来
+我现在不是找香港的result
+是找
+哪个国家的或者是
+要什么语言的
+这些就任你set的
+那我们总之做到第一个功能就是search的

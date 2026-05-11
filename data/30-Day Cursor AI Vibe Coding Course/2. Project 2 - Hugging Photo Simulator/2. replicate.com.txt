@@ -1,0 +1,220 @@
+# language=zh
+# probability=0.9341
+
+我们之前用了OpenRouter
+我今天介绍多一个非常强的API
+叫Replicate
+Replicate其实如果你要做照片的模型
+正常是要有很厉害的显示卡
+然后把模型投放进去
+搞了一大轮
+现在有些公司将这个过程简化了
+就变得很简单
+就这样一个API Call就做到
+好像之前我们用OpenRouter
+或者OpenAID的API
+一Call它就可以做到那些东西回来
+其中一间最大的公司做这些
+就是叫Replicate
+它有很多模型
+其实很多不同的模型是Open Source
+Open Source那些可能
+就没有那么厉害
+但是有些都挺厉害的
+它也有一些收费的模型
+这个是很好的
+其实你用它多少算力就收你多少钱
+就不是很贵而已
+就是可能你用Navidia A100
+一张80GB它就收你多少钱
+就0.001
+美金每一秒
+你可能一张照片就用不知几个秒
+所以就不是很贵
+其实它H100都可以用
+H100应该是用来做AI
+走得最快的显示卡
+所以就非常好用这些
+我们一起
+你可以探索一下
+这里按探索
+探索一下
+你就可以看到它有什么模型
+哇 其实好多东西玩
+我们一起
+或者在探索之前
+不如我想你先注册好吗
+可能注册的时候
+你按Sign Up Sign In
+之后Sign Up Sign In
+它这里逼你一定要用Github去注册
+如果没有Github
+你去Github申请个账户
+Github也是不用钱的
+之后的课堂都会有一部分是讲这个
+它是用来做Version Control的
+就是你有时
+因为我们现在用AI写Software
+经常都会有机会炒粉
+就是它走歪了路
+所以我们经常堆每一个版本
+都会去做一个backup
+这里你可以Sign Up做一个账户
+Github
+然后就可以在这个replicate里
+Sign In了
+OK
+做了这个动作先
+Sign In了
+然后我就给你看一下这个replicate
+有什么模式了
+我可以玩
+如果我们进入了replicate之后
+我们按Explore
+其实很多模式
+可能你看到有些模式是怎样
+做影片的
+有些模式
+我们今天就会用这个K-Link这个模式
+就将一张静态的照片变成动态
+而变成动态的时候
+描述就是根据我们的描述去做
+这些可能做卡通
+这个3.7送是用来做什么
+用来做写Program的
+是
+就是用Core
+Entropic和replicate都有合作
+这个Fuzz
+这个Fuzz其实是一个很厉害的
+的
+Image Model
+是真的前几天
+刚刚CHECKGV才做到一个新Model
+是超越了它
+但是如果不是
+它一向都是最强的
+的Image Model
+我们其实
+这个Course第三个软件都要用它
+因为我们要将我们的样子
+变做
+即是给个Image Model
+Tune到它认得我们的样子
+然后再将我们的样子
+整摆在不同的地方
+暂时来说这个呢
+它还做得好的CHECKGVAT
+因为它可以给你Train的Model
+去认它的样子
+是啦
+那用Fuzz
+那我们迟些会讲
+是啦
+那很多东西
+你可以有兴趣
+你可以问一下
+可以怎么问
+可以Transcript这些Speech
+即是它听到我说话
+它变回文字
+是吧
+可以
+可以怎么说呢?
+可以
+Remove Background
+可以
+弄音乐
+但音乐那些Open Source的Model
+就不是很厉害的
+是啦
+即是很多什么东西都有
+是啦
+那我们呢
+就你有兴趣可以看看
+即是例如
+例如我给一个例子
+我按Generate Image
+有
+很多个Model
+ReCraft都是一个很强的
+的Model
+是啦
+它说SOTA
+什么叫SOTA呢?
+SOTA即是
+State of the Art Model
+是啦
+即是最强的Model
+你可以按下去用
+例如我按ReCraft
+那其实呢
+你可以在这里直接试用的
+即是例如它现在说要一张这样的照片
+那我例如呢
+我说
+Man Partying in Thailand
+是啦
+那我随便打一个Prompt
+然后我按Run
+就将一张照片了
+是啦
+那你那个Account
+你可以连着一张Credit Card
+那就有钱了
+所以你用了多少秒
+就扣多少秒的钱
+是吧
+那它就Generate到一些照片
+说这张照片什么什么的
+但是呢
+这个就是ReCraft
+那我之前用呢
+我之前用什么呢
+用不是用ReCraft
+我用Flush的
+是啦
+Flush呢
+Flush在哪呢
+我用这个啦
+Flush Pro Ultra
+是啦
+我再打一次个Prompt
+Man Partying in Thailand
+是啦
+Run是啦
+就是你直接call它的Model来用
+是啦
+哇这张多漂亮
+是啦
+其实我觉得Flush可能更好一点
+ReCraft也没那么漂亮
+是啦我用它Flush
+是啦那就可以直接用的
+那其实呢
+如果它要
+将这个东西写到你的Program里面
+都很简单的
+是吧
+因为其实它
+做了一条API
+是吧
+做了一条API
+然后呢
+你直接
+又是将这些东西Copy
+放到那个Cursor里面
+然后叫它写
+那就
+做完了
+是超级好用
+那
+那所以很多的AI Software其实就是
+就是用这些Model的
+就这样
+是啦
+那就可以做到很多不同的东西
+是啦
+那就是你有创意的话
+你可以将很多东西串联在一起
+然后做你想做的东西

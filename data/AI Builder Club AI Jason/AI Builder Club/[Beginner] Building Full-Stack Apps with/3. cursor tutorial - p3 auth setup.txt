@@ -1,0 +1,74 @@
+# language=en
+# probability=0.9995
+
+So all the core functionality has been created.
+I'll push this, implement it, like, and download.
+And next thing we want to do is that we want to set up the user authentication,
+which means people will need to sign up to use the application.
+And then I can also build a credit system or a payment system
+to actually charge the user.
+There are a few ways you can build the user sign in and auth flow.
+Superbase also provide default auth integration, but you still need
+to build out a lot of UI yourself.
+That's why I'm going to use Clark, which kind of outbox user management platform
+that you can integrate into a system very easily, and it supports
+all sorts of different auth methods.
+And this process is going to be pretty standard across all
+sorts of different web applications.
+So I'm just going to show you how you can do that.
+Then go to Clark and create account there.
+And then it'll ask you to create application, give a name called EmojiMaker.
+And they provide all sorts of different sign in options out of the box.
+And then I can create an application.
+Then we can just follow the instructions here.
+Firstly, we need to install the Clark.
+Package.
+So I'll go back to cursor and then do NPM install Clark slash Next.js.
+And then I'm going to copy the credential and put it into .env.local.
+And last part is that we want to create a file called middleware.ts.
+So middleware, you can consider this as a piece of code that will be run every
+time whenever some kind of function is going to be called, and this is commonly
+where we implement authentication because otherwise you want to implement
+authentication and feature gating on every single piece of code.
+The default one they provide.
+Here is pretty basic.
+So I'll copy this and then go back to cursor on the root folder.
+I'll create a middleware.ts file.
+Um, and again, you, you probably can also just copy paste a whole documentation
+into a markdown file and ask cursor to do that, but consider authentication
+is pretty standard one across different type of web application.
+Then I will just show you how we can do that directly.
+So I will paste this in.
+This is pretty standard one.
+If you don't understand specific part code, you can just highlight this code.
+And add chat, then it will explain the code to you, but at a high level, whenever
+any URL or route meets those patterns, then those middleware code will be wrong.
+But at the moment it didn't really gate anything.
+So I'm going to update code a little bit here.
+First, I will create a matcher for what are the pages that want to be gated for
+only signup user and add a default endpoint to every single page, but you can also
+change that to gate only specific pages.
+Then I will write logic that if the user ID didn't exist and they are trying to
+visit those type of gated page, then I will redirect them to sign in and after sign in,
+successfully, I will want to take them back to homepage.
+And on the other hand, if the user ID exists, then just proceed to the next action.
+And next, I also want to create a component where it will show the sign in button if they
+haven't signed in and profile component if they already signed in.
+So I'll go to components folder and create a new file called headers.tsx.
+It will look something like this.
+Again, you can just highlight this code, add a chat to get cursor to explain the code to you.
+Last thing is I will go to the layout.tsx.
+Import two things, Clark provider, which is the thing that can enable Clark for us as well as the
+header component that we defined earlier and to activate Clark is actually really easy.
+We just need to wrap this HTML under the Clark provider and that's pretty much it.
+Clark will automatically handle everything else.
+The last thing we want to do is insert the header component here and save.
+So now if I try to access local host again, at default, it will automatically take me to the sign in page,
+sign in to emoji maker, and I can sign in with Google or email address.
+Okay.
+And after I log in, it will take me to the actual app.
+And on top right corner, I have this profile icon where I can manage count or sign out.
+So the authentication also working.
+Last thing we need to do is connect the database and storage to super base so that you can keep track of each user.
+How many credits they have, what kind of emoji they created, and for each emoji, how many likes have been added.
+For the backend, we're going to use super base.

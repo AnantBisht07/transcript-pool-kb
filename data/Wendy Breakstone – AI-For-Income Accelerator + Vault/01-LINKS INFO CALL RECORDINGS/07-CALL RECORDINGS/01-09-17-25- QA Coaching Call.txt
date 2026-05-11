@@ -1,0 +1,736 @@
+# language=en
+# probability=0.9985
+
+hi how are you i'm better how are you oh i'm glad
+talked me off the cliff yesterday yeah get on um okay i didn't know if you wanted me to get on
+oh yeah for sure other people may join these are kind of like q a open call sometimes everybody
+shows up sometimes nobody shows up it's random well i got my questions cool let's get let's dive
+into it so we can get as much as done possible before other people join all right so i think i
+got clear on if if the first foundational one i want to create is for like a chat feature
+like like i think my the thing i wasn't like
+because
+you you know talk so much about business and like your custom gpts are about business it's
+hard sometimes for my brain to like think of other way you know like to put it in my whatever so
+when i want to build because okay so i opened a thing when you talk about brand voice right
+i wouldn't necessarily put that into my knowledge docs i would make i want it to be
+well
+it's sort of me like in other words it needs more of like a coaching voice
+how i want that gpt to speak back to yes and guide them and support them because i got in
+chat and i was like because again i'm type a and it's like i have to follow the directions and i
+have to do step by step so i was like doing that and like printed it out that's what i need to do
+stop like getting all the different things i have um and so i pulled up a thing and then i was all
+right, chat, we're going to talk today. And it actually like kind of pulled that out for me
+because it was like, oh, we're not going to just, you know, pick your target market as like this
+mom who's 34 and dah, dah, dah. It like pulled out this much deeper, like this mom is having
+problem, you know, whatever. Okay. So were you doing brand voice architect? Which one were you
+doing? Offer buzz? Oh, goodness. That idea buzz is not good. That's the problem with chat. Cause
+I was like, keep going, you know, cause it'll be like, do you want me to give you more? And I was
+like, yeah, cause they're just so good. Like it was really good. The idea buzz. Yeah. No, I think
+I just had had like before, like a brand sheet that I had in my Google stock that I had done
+before. And I was kind of looking at that and then that's what came through. But so
+the question is, what are you doing? What are you doing? What are you doing? What are you doing?
+And the question is, do I put that in? Because it started off right. And it was like,
+all right, hold on. Like, okay. It got to like a point where it was talking of
+giving examples of like the conversation flow. Would I, would I make a, um,
+a knowledge doc or is that going to be in my instructions?
+And then the other question is, do I put that in?
+And the other question is, am I breaking the knowledge doc down? Because this GPT is
+basically a chat. What do you want the GPT to do? Let's first identify what do you want that GPT to
+do? What do you, and, and so first answer that question first, I guess, what do you want the GPT
+to do? Well, see, that's where like, I, in my mind, I want there to be a chat feature that
+just guides them when they talk. Like if they just need someone to be like, okay, I just
+flipped out on my kid again. What do I do? Okay. So you want a, you want to create a GPT that
+like similar really, it's going to be the GPT for that. I'm going to put into a chat feature
+thing, wherever I do that.
+That's connected to like open AI, but like, I mean, cause that's really the foundational one
+that I want to do right now. But then yes, my mind goes to, well, do I need to break that down?
+And obviously I can still, but that's like the main one I want to create.
+So you want a coaching, you want a talk mom off the cliff coaching GPT basically, right? Basically.
+Yeah.
+That's great. So the first thing you need is here's how I would do it is I would
+create some.
+Let me think about this. Hang on before I start saying stuff that might.
+Okay.
+What do you have already that you can train the GPT on? Because here's the thing, you could create
+a GPT.
+You could train a GPT that says like, you know, like you have your curriculum, right?
+Yeah. I mean, I have, and it's all in Markdown. It's all ready. All of my courses. And I told you,
+I have like 10 courses. So they're broken down into the nervous system attachment. And then I
+have the smaller ones that go, you know, bring attachment and nervous system into specific
+behavior, specific emotions.
+Um,
+again, I think I just want to see what happens when I do upload all that and see what the chat
+can pull. But that's my kind of question is like, am I. So, okay. So the role, have you gotten to
+the point? Did you watch the little video on the rise framework? Yeah. Role information. Okay. So
+the role is going to be, you know, a, a coach, like a nervous system and, you know, helpful
+coach for moms. I mean, I've been talking to my chat for this for like six months. It's really
+good at like pulling out what, you know, like, I think it'll be fine, the role and all of that.
+But my question is, what am I putting in the knowledge docs? How am I breaking that down?
+Cause I'm kind of, cause I had,
+something happened with chat. Well, kind of with all this app thing where it told me first
+to build it somewhere. And then it was like full on do that. And then I found something else. So
+it's like, we have to also be a little bit careful that just because it tells us to do something
+doesn't always mean that we need, I needed that to happen. I think because it's, it's fine when
+I'm just talking to it personally. Right. Like I don't. Well, yes, because it's learning about
+you, but it's not going to learn about the other person when you put it into an app.
+It's going to be a standalone thing. So take those, take all of my courses in the knowledge
+docs. Okay, great. And then am I going to like have a brand, like a, a doc that is like, this
+is my brand, not my brand voice, but my coaching voice. And then, so I think one of the things that
+would be really helpful for me to be able to understand a little bit more is if you want to
+give me access. Okay. Do you have, you've built the,
+you built the courses somewhere yet? Yeah. But remember I, I, they're not in a platform anymore.
+I switched to empty funnels. Oh yeah. So you haven't rebuilt them. Okay. So
+what I would do then is
+well, first I think before you start thinking about this, like third party app thing that
+you want to build, get it working in ChatGP.
+Right. Right. And then, so if you have all these documents and you wrote the documents,
+right. Or are they, do you have videos also that go along?
+No, my whole course is audio. It's audio. Yeah. Because I was like,
+so great. So take the transcripts. Right. That's all I have. Yeah.
+Of the audio. And they're all in empty format.
+Perfect. And just give those to the custom GPT. Right. And see what it does.
+And then like, okay.
+And see what it does. Because then once you see what it does the first time,
+then you can go from there. Right. But you're trying to solve for something that we don't
+even know what's going to happen yet. I know. That's like my problem.
+And so you need to stop that. I know. I know.
+And that's, that's, I think part of the problem is you want to know what's going to happen,
+but we don't know what's going to happen. But if you think about it systematically,
+like you were just saying, you, if you want it to coach like you tell it,
+the role is the mom, the mom spiral coach. Right. And the information and that the first part of
+that information piece and the instructions is going to be your job is to help the end user
+work through their shit, basically. Right. Whatever is on their mind, whatever they're
+struggling with for the day. And you're going to use based on the knowledge docs you have.
+And these are the knowledge docs. And then what I might consider doing is also in the information
+section, I would say like, these are the, I would say like for your information, these are the 10
+parts of like, you just, you said it's like nervous system regulation, whatever those are.
+Right. And you may even have like a document that defines what,
+what each one of those sections is. Okay. Okay. So besides the knowledge,
+besides the knowledge docs that are the transcripts that are going to train them on your
+voice and train them, train the GPT on how to respond. You also want to give that GPT some
+direction around like, this is, these are what, like if I had, um, hang on a minute, let me
+finish. Okay. So you create the document and you can tell it like, these are the 10
+areas that are probably like firing off in the wrong way for the mom or whatever,
+and give it though that information. And then when you get to the step-by-step section,
+it could very well be that you want the, um, when the mom goes to the app and says like,
+oh my God, I just yelled at my kid. Right. Like the first thing, um, you, the G you may want the
+GPT to do is ask the mom, oh, are you feeling like,
+you have anxiety about it or did it spark anger or did it spark sadness? Like what is the feeling?
+That's what I want. That's what I need. That's what my whole course is about. It's not just
+like, I want to fit, you need to get to why. And that's asking, you're going to need to tell
+the GPT, like what those sections are. So that doesn't go off the reservation. And, um, and it
+thinks about what they're saying back in terms of the 10, um, or whatever. I keep saying 10
+because I keep, I keep thinking, I keep thinking, I keep thinking, I keep thinking, I keep thinking,
+I keep thinking, I keep thinking, I keep thinking, I keep thinking, I keep thinking, I keep thinking,
+you're saying you have 10 courses, but did you say you have 10 courses? I mean,
+it's broken. They're not all the, whatever those sections are. Yeah. Like the two root things of
+what I want is attachment and nervous system. Great. So make sure that you have a document
+that talks about, and very specifically about attachment and nervous system. And in that
+document, it needs to be about, um, like what's the,
+um,
+you know, like if you, whatever you're teaching is on, like, if there's kind of like a, you know,
+a psychological one-on-one one-on-one version of it, like tell it that. Okay. So it doesn't go off
+and try to find it on its own. And then how you Jen think about attachment and nervous system.
+Okay. So like, do I, I think my other thing is like, do I need to give it so many examples?
+Like it, like my,
+chat brought up and it was like, well, if they respond in, or if they're in a state of anxiety,
+then this is how I would tell them. Or if I, if they're in a state of freeze, this is what.
+No, not necessarily. Not depending on the, um, depending on the, um, knowledge docs,
+those transcripts of all the audios, it's probably going to have enough information.
+What you're going to do is in the steps. So in the information section, you're going to tell it
+what it has. And then you're going to tell it what it has. And then you're going to tell it what it has.
+And you're going to tell it like those key definitions. Right. And then in the steps,
+you're going to say, um, this is how you're going to use the information when you're having
+the conversation. Like, first, I want you to ask the user, you know, what brought you here today?
+What's going on for you. Right. And then from there, you can say, but you won't need to give
+it a lot of examples because it's going to be pretty intuitive already. I would. And, and, um,
+and then once you see it, you're going to tell it like those key definitions, right. And then in the steps,
+it in action, then you're going to be able to figure out like, Ooh, I think I want to give it
+an example so that it knows this piece of it. Okay. I know. I just need to get it so that I
+just need to start it and understand that it's not going to be done the first time you test it.
+Right. Like the idea is, is like when I'm building for my clients, I'm thinking about
+it in terms of the first walkthrough I give them is the V one, the version one. And then from there,
+I say to them, like, what do you love? You know, now that you've seen it, what do you, what do you
+want it to do? Or what do you don't want it to do? That's what you want to ask yourself, right? What
+do I, Ooh, I love that it did this or, Ooh, I think it could do this a little bit better. And
+then it's just refining and tweaking it and testing. Okay. You can't, you can't know, like
+you're, you're worried about the outputs, but, or how it's going to respond to everybody. But
+first let's see how it responds to everybody. And then from there, I say to them, like, Ooh, I love
+response to you. And you need to stop having like conversations with your chat GPT about what
+you think it's going to do, because that's not relevant for what it's going to do for other
+people. Once you put it into an app. Right. Okay. Yeah. Cause it doesn't have all that
+information. Right. It's it's, it's like, I find it to be very misleading when people do that.
+Okay. But you're, you're getting really close and you're doing the right work. I want you to know
+that. Do not get discouraged. Like you've got a course and it's taken you a long time to build
+the course. You didn't build the course overnight. So you don't need to build the GPT overnight.
+It feels like, okay, I've done 10 years and now I just want this part. And I know, I know I haven't
+even, but it's not time to give up and feel like, you know, this isn't the right course. This is,
+and you're very close. And that's, I think part of your anxiety around it is that, you know,
+you're close and you want it to happen fast, which is kind of like what happens to me too.
+I'm telling you this. Cause I know exactly when I got your email yesterday, I was like,
+I know that feeling to a T yeah. Deep breath, deep breath. I mean, I'm literally going to
+like, as I'm doing this, I'm healing what like my own pattern, you know? Exactly. I know. And
+that's what, and that's what it takes. And so that's, and it's a really good exercise and it's
+going to be great. And also everything that your chat is telling you may not be 100%
+right. And so that's, and it's a really good exercise and it's going to be great.
+for the GPT you're building for somebody else. Cause keep in mind, your chat is thinking of all
+of this stuff you've talked about for the last year and a half. Yeah. And that's a lot of that
+isn't relevant. Okay. And don't, you know, and also when the G like, this is the blessing and
+the curse of these custom GPTs. Like you mentioned when you did idea buzz, it gave you ideas and it's
+like, you want some more? And you're like, yeah, but we also have to be very careful that
+we're not like, what I find is that it is creating so much content for all of us.
+That's my problem too. In life. I can, that's all I've done is consume. And I need to, I need more.
+I need more. I'm not, it's over. It's giving us too much information because it can, and it can't,
+it doesn't know to stop. Right. And so you need to be the master of your own destiny there.
+Be the mistress of your own destiny. All right. Well, I'm good. I'm going to get, I'm going to do
+it. Okay, cool. And then do, is there not another call until next month?
+No, this month we're having calls every month. So there is one. So typically there's calls on the
+first and third Wednesday. As of next month, we're going back to the first and third Wednesday,
+but there is a call next week on the 24th. And then there actually will be a call on
+Monday, the first, because that's the first,
+Wednesday of the month. Okay. Okay. Thank you so much. Yeah, you're welcome. And then we go back
+to the first and third. Okay. Of the month. All right. Have a good day. I'm going to go.
+Yeah. Okay. Hope you're doing well. Yeah. Okay, cool. Hi friends. Okay. You guys,
+I had this interview, this podcast interview yesterday. It went really well. I'm really
+excited about it. Yeah. Although I do, I, you know, like I was saying to a friend this morning
+that, um, that sometimes, you know, once I start talking, like I get very like passionate and like
+my commander personality comes out and she's like, just be the you-iest you, you could be.
+Cause I, you know, I have this joke that I can talk about like custom GPTs and AI with the same
+passion and vigor that I also talk about like Chipotle, right? Because I love Chipotle. Okay.
+Anyways, who has more,
+stuff that they want to talk about? Yeah. Malika. Hi.
+So I have a couple of questions for you. So I am preparing for launch, um, to the public for
+the brand force. And I was just curious in the marketing that you've done for your own force,
+although it's, I guess it's like a, a GPT cause now you have a GPT to create GPTs, right?
+Um, I want to show like, kind of pull the curtain,
+um, and show the behind the scenes of what it actually is. Right. Cause I think people are
+still not understanding what AI is, what a custom GPT is. And then I have to sell them on it's a
+brand strategy suite of AI. So there's like a lot of layers of like, I feel like education that
+I have to bring them through. And the best way I think is just to show them just to kind of bring
+them right inside. Um, so the question I guess I have in your marketing, have you done that? And
+then, you know, how much is enough? I don't know. I don't know. I don't know. I don't know. I don't
+know. I don't know. I don't know. I don't know. I don't know. I don't know. I don't know. I don't know. I don't
+want to show them the whole thing. I want to show them enough. So hopefully it converts them
+right. So that they can understand. Um, so, and I also, you know, when they do buy, I give them a
+deeper dive video of like what to expect and what it looks like and how to use it. So is it like
+showing them the hub that I have and then clicking in one of the GPTs and then showing
+kind of a mock of what it produces. So they can kind of follow it. It asks you,
+questions and you, you write your own answers. And then this is the output it's customized and
+it's quick and that sort of thing. Um, should it be more of a live where I'm actually doing it with
+them? Um, I guess just curious of what may have worked for you or some of your clients.
+I think people love to see behind the scenes. And I mean, at that price point,
+are you launching it at two 97 or four 97? So it's three 99. Oh, three 99. Okay, great. Um,
+so, I mean, at that point, do you have like a two pay option?
+I don't for that price point. Usually if it's over 500, I do a two pay option, but for
+nine and especially cause I'm promoting it with like a $50 off. I just feel like.
+Is it $50? So is it four 50 and they can get it for three 99 or is it three 99 and they can get
+it for three 50? It's three 99 and they get it for three 49. For three 49.
+So I'm not offering a payment plan. It's a one lump sum.
+Okay. Hear me out. So first of all, I, so let me address your question first.
+I would absolutely, um, show a behind the scenes. So everything that people, I think nowadays really
+want to see, what do they get? Like, are they just getting like a bunch of GPTs or are they
+getting like a bunch of GPTs? Are they just getting like a bunch of GPTs? Are they just getting like a
+training with everyone? Show the hub, right? Show where it is. Do you, did you, where do you
+put it in podio or. No, I have it, um, on my, uh, show it website as a password protected
+member. I should read last time. Yeah. Show it. Yeah. Show that show it in your password
+protected website so that they see that they're getting something a little more elaborate than
+just a bunch of GPTs because while like the, the GPTs are the magic, you know,
+there's so many like, you know, crappy dollar store GPTs out there that you want it to feel like
+they're getting a whole experience. And you're really good at that, right? Like you're everything
+you do is so well branded and everything that I would make that part of the, like behind the
+scenes experience. Like when you go in, you go into this section and it's, you know, the whole,
+it's, it's a, because you're not selling the GPTs again. And you know, this, you are selling
+your 15 years of branding. You're selling your 15 years of branding. You're selling your 15 years of
+brand experience that you've distilled into a way that people can work with you without the
+high price point of having to work with you one-on-one and get the results. And this is how
+you do it. So that's how I would position it. Cause if I was going to buy it, it would be
+because, Oh, I want her strategy. You've built your 15 plus years of proven strategy
+and experience in branding into this suite of AI tools that allow you to get the results.
+If you're not ready to work with me one-on-one.
+Yeah.
+So let me show you behind the scenes of what you get. And then I would walk through each,
+I would tell them not walk through each GPT. I don't even know that you need to,
+show the GPTs. Maybe you want to show one, but I would walk through Lumi cause they all
+have such cool names and describe to them what that, what that assistant does or what
+that AI expert does. I would even call them like the, the, your brand, the brand force
+team or something. And this, this person in the team or this AI in the team does this
+for you. And this is how it helps your whole brand, blah, blah, blah. So when you're doing
+the behind the scenes.
+I would make it almost more like a marketing thing than a real behind the scenes. And then
+maybe show one of the GPTs.
+Actually, that's a great idea. Cause then I can slice and dice it. My social media can
+then take each bot and use that maybe as a content.
+Right. And they can also do something where like I envisioned just when you said that,
+that like, it would be almost like a really cool commercial where they would see like Lumi
+and then they would like zoom.
+Like that would zoom out and they'd see like, tell me another name icon. And then they would
+zoom out and they would see sharp, sharp, sharp, sharp. And then, you know what I mean?
+And then each one would kind of like come in and out. And maybe there's like a voiceover
+of you saying like the brand force AI team is waiting for you. And it's only it's. And
+here's what I would do is a special bonus promotion is in it's only two payments. And
+if you pay in full, you save $50. It's only 3 49. So I would actually think about it like that.
+Like almost give it a, like, let them do a two pay or save if they do the pay in full
+save the 50 bucks, if they pay in full. So what if I kept it at the 3 99, if they pay in full,
+then it would be two payments. You're going to save $50. And then if you pay in full, you're going to
+saying let's say it's of four so you're going to bump it up by 50 then it sounds like
+yeah or bump it down so it's it's um it's like 399 hold on three divided by two so um
+and just because right now just so you know right now all my email sequencers are set
+so that it's at 399 with a 50 coupon but i am not opposed to adding a payment option
+once they get to the processor that says you can do two payments um two payments should be
+obviously more than the 399 in full but they'll still get the 50 off but maybe with the payment
+plan it's more of an incentive to buy yes but the thing the thing that i love about the the 399
+is below 200 and that could be like psychologically it's like oh it's only two
+payments of 198 because like 349 is a great price point and you have to decide like one of my one
+of my friends once said to me like i don't want to do a payment plan all of my clients you know
+should have a credit card like they can just pay it so you could start it at it's 399 but right now
+as the launch bonus and then once you how long is that um how long is that 50
+percent of the time it's 399 and then once you have a payment plan it's 399 and then once you
+have a payment plan it's 399 and then once you have a payment plan it's 399 and then once you have a
+off going to be available so right now it's 50 it's not 50 so the 50 off is going to go to my
+email list but when it goes out to the public it will only be 399 um i might have in my back
+pocket that 50 off coupon if i'm networking or if i just want to offer it when i'm speaking
+that coupon will always be evergreen um but when it goes to the public the real bonus
+is kind of the um sixth gpt which is called vera which is it's like a content humanizer it pulls
+out all the ai language from um whatever content you have so i could offer a payment plan but
+you're saying that the the book the incentive should be that the payment plan is actually less
+than the full price which usually it's the opposite if you get a payment plan to protect yourself with
+a credit card
+fees usually you bump up the price right like i always say and if you pay in full you save 500
+right so it could be down the road it could be um and it's you know it's 450
+or you could say it's two payments of 225 or if you pay in full you save 50 it's 399 right
+that's how i would do it yeah the other thing you may want to do by the way is a bonus down the road
+is when you said when you talked about vera that almost felt a little bit like brand voice
+architect my brand voice architect where they put in a couple of things they've written and
+then it right prints or voice prints you could take you know that's in the um that's in the
+vault by the way um it's called hang on a minute standby
+in the vault and it's called
+let's see did i put it in here um
+oh voice blueprint builder
+you could take that and look at it and just look at the and instructions and see what it outputs
+because it outputs that right print or an outline of their voice um you could take something like
+that and and see if if vera i mean vera is probably great but if you wanted to add another
+thing or have a bonus down the road or whatever right because vera is less about
+it's already assuming that you've done all the work um to create the brand and vera takes all
+that information and makes it already on brand but really removes any signs that ai is writing
+this so like i have already programmed it with like the giveaways um the structure um so i have
+a whole kind of framework so okay then don't touch vera yeah because it
+it's it's a little bit more like like a you're about to do it until when this but
+you get into anything somehow i want to make something available now um right like really
+really important um
+and we totally we do off cam but um i don't expect to every day like almost i mean our
+product is but we have this setup in touch for me where when you go through like a
+weekday like uh something like this like at like a oneulove mechanic and um it's connected
+to like all the people that come for like dział the teachers team members at the party
+parent and so it's I mean i think it's pretty simple right i mean i guess the conference
+ini it happened um when i started publishing did i have like a six year agreement with
+geme up right but it's something that was just so i was like oh well give me you know
+And I can ask later if someone else has a question.
+I don't want to monopolize.
+Go for it.
+So I know that you have like a licensing program, correct?
+Is that a different program than this program
+where people are buying a license
+to use your GPTs for their clients?
+Because I'm trying to think now if I should explore that.
+Like what if a brand strategist comes in, right?
+And they want to use my system as their own.
+I haven't really thought about that.
+And it could happen.
+It probably is going to happen.
+And it is what it is.
+Like I know I've bought courses
+because I want to see what it looks like.
+We buy books and we all borrow from each other.
+And I don't want to worry about that to be quite honest.
+But it could be another offer on the table for me
+where is licensing.
+Is licensing something I should think about
+and how have you approached it?
+So I was first,
+I have kind of like the behind the scenes
+like extended license for people who want to build
+for others like service-based businesses
+who want to build using my RISE framework
+and everything that they've learned.
+And like you said,
+like some people are going to come in and learn
+and just like rip it off and do it and whatever.
+And some people are going to get the licensing.
+For the licensing,
+they're going to have to go through a lot of things.
+And I think that's going to be a big part of it.
+And I think that's going to be a big part of it.
+And I think that's going to be a big part of it.
+I don't know.
+I don't know if I did.
+Okay.
+I'll send you the new agreement
+because in the new agreement I did,
+let me show it to you.
+Let me see where it is.
+Hang on.
+I did new agreements for everybody.
+I can't, I don't know if you signed it or not.
+So when I built the GPT vault,
+which is like a white label, right?
+So like I just said,
+you can, you have access to the vault.
+You can sign it.
+I gave it to everybody
+that was already in a FIA for free.
+And then I raised the price of a FIA
+to like $1,497.
+So it's like $1,500 now for the year.
+For new people coming in.
+For new people coming in.
+So I have new people coming in paying $1,497
+when they pay in full
+or they pay, they have a three pay and a six pay
+that adds on more money, right?
+So they save when they pay full, right?
+So with that, they get the GPT vault.
+And this vault is my white label.
+Did you, have you not been getting my emails?
+No, I got about, to be honest,
+I've just been so busy trying to build my own thing
+that I haven't really dived into the back end.
+I don't blame you.
+Okay, so let me just show you this really quick.
+So what I did is, let's see if I can find it.
+Let me pull this up.
+Can you guys see my Google?
+Yeah.
+Thing, okay.
+Somewhere in here I have contracts.
+Let's see, where's my curriculum?
+Hang on.
+Okay, contracts agreements.
+Okay, so I just created a new,
+agreement, which is the accelerator,
+which is like, here's what you get.
+You get six months of access to me and the coaching
+and 12 months of access to the curriculum
+and the community, right?
+That was the normal agreement.
+And then I added in where I started to put in.
+And that's what we are all in, right?
+Correct.
+And then I added in this,
+the profit ready GPT vault.
+With private label rights added September, 2025.
+And then I said here, see exhibit a for usage license.
+And then in, when people sign it, there's actually a little initial box here.
+Cause I wanted, I wanted to make sure that people saw it and they had to go like,
+oh, there's something new.
+So then all the regular blah, blah, blah, blah, blah.
+And then they get down to, and keep in mind, like, this is not legal advice.
+Here's my disclaimer.
+This is not.
+I'm not giving you legal advice.
+I'm not giving you legal advice.
+I actually wrote this based on some other people's things that I saw.
+I added in the exhibit, a rights and restrictions to use the profit ready GPT vault.
+So if somebody comes into your thing and they want to buy your system and sell it,
+resell it or use it and teach.
+Or use some of your GPTs or whatever you decide to do.
+You're kind of like letting them white label your thing or use it.
+Right.
+And so this is for that.
+This isn't for, if you want to use my system to build for others, which that's a whole
+nother conversation.
+And I'm going to, I'm going to tell you guys a story in just a minute about that, but
+here's what it says that the user can and can't do.
+You have the right to create the custom G's for custom GPTs for your clients and end
+users from the instructions in the vault.
+Into your GPT account and share access or sell access to those GPTs.
+You can edit, you can rename them, you can resell them.
+And I also built them in rad genius and rad genius actually created a new feature for
+me called cloning.
+So now when you go in, you can click a clone button and it'll clone the prebuilt GPT into
+your own rad genius account.
+Okay.
+And then all you need to do is, um, upload the knowledge docs that I give you.
+Okay.
+So then you can, um, modify the content, the design and the digital products.
+I give you also including the workbooks or the worksheets and brand them as your own.
+And then I tell specifically what you do not have the right to do.
+You may not share.
+Distribute the instructions, the knowledge docs or the workbooks as standalone products.
+So you can't give somebody the instructions, but you can give somebody access to the GPT
+because they don't have the instructions when they have the GPT, right?
+They just have the GPT usage.
+Does that make sense?
+But you can't sell the GPT.
+You can sell the GPT.
+You cannot sell my instructions.
+Got it.
+You can't, you can't.
+Um, you can't allow somebody else to clone my GPT into their account.
+You, you only have the right to clone my GPT into your account and then sell it as a GPT
+as a finished product.
+Okay.
+So you can't transfer a sign.
+You can't offer, offer master resale rights.
+You can't trademark it.
+And you cannot use the same brand name that I use for, for the,
+for the Deweyosp.
+Okay.
+Okay.
+So I'm going to change my name.
+I'm going to say I use my name for the original.
+So my original is called, if it's called offer buzz, you can't do that.
+Right.
+You got to call it something else.
+Yeah.
+So it sounds like you haven't looked at the, the stuff that it does, which is totally fine.
+Cause I totally get like not wanting to dive into other people's stuff and get waylaid, but let me just show you quickly what this looks like in practice.
+Okay.
+i show you what each one of these has and how to use it so i do a welcome and this would be
+if somebody wanted to come in and use your entire system and so basically it shows you like here's
+how i laid each one of these out so if we go into voice blueprint builder each one of these looks
+like this it has a what it does a link to the instructions and workbook they all have
+instructions they don't all have a workbook and it says that if it has a workbook it's in
+it's noted inside the instructions that each one has a link to the rad genius clonable link so you
+can click the button and put it in your rad genius account and if i have a sales page i've linked to
+the sales page for inspiration and i noted that like how i talked about it
+so then when you look at the actual
+document you can see here i've organized it for myself in the back end this that in the vault
+sections that match the vault sections in the school community just so i could figure it out
+and then look i'll show you one for instance so we'll go into marketing messaging and we'll look
+at let's look at
+about
+our persona so each one has instructions the check mark is for my own knowledge it says to me that i
+finished it that i didn't just have to do it that i actually completed it it's ready to go into
+the vault and you can see here that each document looks like this and it has this section the name
+of it so that you know what it's called in the vault the category my brand name if it has a
+workbook the link to the workbook
+because sometimes they do if it has knowledge docs it will have links to the knowledge docs
+that the person would need to download and then any notes and then the rules that you just copy
+right in what was your thinking or your motivation for sharing the instructions like i mean that this
+is like your intellectual property right like for all of these what was my thinking on it it's
+all of these i sell as one-offs mostly for but you sell them as gpts you're not selling
+the information well i give you the instructions and i give you the base instructions but
+why did i do this i did this because
+i want to teach people how to build gpts faster
+right and so my intellectual my intellectual property truly is
+teaching you how to build gpts so i've already given you that what what when i decided to build
+this it was because there's still it was to solve a big objection that people have which is
+it's still going to take me so much time to build my custom gpts from scratch even though i give you
+the custom gpt builder even though so these are a starting point and i guess because when i'm
+thinking about you your position you're saying that you're not going to be able to build gpts
+yourself as an ai chat gpt builder expert and so that's why this makes sense if you are selling
+your even though a lot of this is email generate you know email focused or marketing focused or
+branding you're not selling yourself as a correct marketing strategist so that's where i was like
+whoa why are you giving all the goods but now i see yes it's because um yes exactly it's because
+i'm i by by the way i'm not a marketing strategist i'm not a marketing strategist i'm not a marketing
+by buying it i've already taught you my my intellectual property you've already bought
+my intellectual property i wanted to make it easier to use my intellectual property
+right and also the other thing is is that if i don't do what somebody else is going to and i
+didn't want to be um you know pushed out of the market honestly and i think that's a point of
+difference for you because i know there's a lot of people selling their gpts as just a gpt a
+function you use it you
+put it into your sidebar but they're not selling the instructions
+of how they create right now when i first did this i thought like oh maybe i should just put
+the profit the profit the vault into my self-study but i decided that no it's going to
+be very exclusive only to people in the accelerator so it's part of like why i updated the price of
+the accelerator is because i want to be able to sell it to people who are not going to be able to
+sell it to people who are not going to be able to sell it to people who are not going to be able to
+sell it to people who are not going to be able to sell it to people who are not going to be able to
+feel more exclusive and i don't want people building more dollar store shitty gpts
+yeah and so um one of the things that i realized is after having a long conversation is um i don't
+want everybody to have access to my i don't want it to be cheap plr because really this is what it
+is it's it's private label rights right but i wanted it to feel more exclusive um and and
+and knowing that people can come to me and ask and and they can show me how they used it
+gave me a level of like this feels more exclusive so if somebody came to you malika and they said
+like oh i really um want to use this like the first thing is is that i would say to them like
+well first they need to be in your program and learn branding from you like you don't want them
+to just come in and buy your shit and resell it you want them to embody the malika way the brand
+ceo
+way right they almost need to be a disciple of yours or an intern almost you know what i mean
+that's a whole other business model which i'm not interested in at all right exactly so
+in that case then i would say like you don't want to give
+like i wouldn't expect you to want to give what's behind your instructions yeah
+that that's why i guess i'm so i mean i think anna also we're like shocked like
+i don't want to be a disciple of yours or an intern almost you know what i mean
+i didn't even know that was what this was that you're actually sharing your anna shocked yeah
+she said oh my god oh i don't even have my chat open oh my god so um but yeah it's got me thinking
+that i i would not want to do that uh and if i were to do that yes it would be maybe it would
+be like i would become a strategist for strategists and i don't want to be correct
+and that's the thing is that i had to figure out a way for my business
+model to make it faster for people because even with idea buzz and even with the quick start
+builder there's still a disconnect right and jen who came back into the call here um it looks like
+um like she's having that disconnect right because there is that overwhelm and so last week
+we heard it from cheryl um from new zealand who was saying like i've got all these ideas but i
+don't know where to start and i said we'll use one of the use something from the vault
+start there right um and um i realize like if i'm already giving you like the rules the role you
+know what i mean like i'm already giving it all to you how can i make it even easier and you've
+paid you've paid to be in the program and i want it to be easy like i want you to have the best
+custom gpts but you don't necessarily from your perspective you don't want to train other
+brand strategists on the brand strategy you don't want to train other brand strategists on the
+brand ceo way so i would not yeah like if they want to buy it that's fine they want if they want
+to buy brand force that's fine and see how badass it is but i would never if i were you never
+give it away i would never turn it into like a plr play yeah i agree because right now they're
+not that many brand strategists that have like every time i network the other brand strategists
+were like oh my god how did you like i feel like i'm ahead of the game which is what you
+all along right jump on this now right so well and you went bonsai too like a lot of people build
+one or two and they think like oh yay but you like really took it and like went to town and
+created something that's really amazing and it's a it's a true business asset for you now
+yeah right the world understands it because it's i feel like there's still some layers of like i
+don't know what that is and i just have to
+and that's what and that's how you are going to use your own like brand and marketing expertise
+to like we talked about to help them understand that they're getting a whole
+they're hiring a brand strategist when they buy brand force yeah exactly without the four-figure
+price that right yeah right without the high without the high four-figure price and i would
+even say like price anchor you know working with me privately
+it's going to cost you upwards of ten thousand dollars yeah i took my 15 plus years i keep saying
+15 i don't know how many it is but you know and and built and built it all into a complete
+end-to-end brand and messaging system i would call it it's like a system yeah that's what i
+call it a brand strategy system yes perfect um yeah okay this has been so helpful thank you
+i'm so glad yeah i know sometimes it's hard to read the
+label when you're in your own bottle yeah cool and even the pricing i know someone had a on that
+thread um in school they were talking about pricing did you guys did you talk about pricing
+i did i even i even linked to your i linked to your brand force yeah no i saw i didn't know if
+she was here that you talked further about uh that was ellie i think she's not here i have not talked
+to her further i didn't you know said come to the call but um i guess i think it's tricky yeah um well
+that was very vague like how do i price well what are you selling right are you selling like so like
+you can see i built this whole gpt vault but it's part of my bigger thing right but it's a huge
+selling point of it yeah because you lead with the coaching not the gpts i lead with how to build
+custom gpts and oh by the way now i've made it even easier because i gave you pre-built gpts
+because i wish i'm following do you know jemma bon bonham
+something uh-huh jenna bonham carter right so she she leads with her gpts and then she has
+coaching yep um she's making a ton more money than me so she's probably doing it right
+studying everyone in the market how they're doing it just to see if i can
+learn anything and she's good to learn from because her her ai dream team is kind of similar
+to kind of what you've built i think but it's marketing across the board yeah and mine and and
+i don't you know like that's another one i bought wendy you bought that one that and that's like
+1600 right 1900 i don't know i don't know it's talking the ai dream team yeah yeah it was
+probably and i think i bought hers more for because her it like she gives you all of the
+instructions for that like i bought it for more of the marketing piece i'm not marketing so i'm
+like a coach so i don't know i don't know i don't know i don't know i don't know i don't know
+i wanted that piece done for me you know what i mean all of the ones that i gave you but this was
+i know wendy that's what i say i bought that first and then i still think i need more
+but i think you definitely go more into i'm teaching people how to build custom gpt yes
+teaching people how to do marketing with the gpts yeah it's totally different it's a totally
+different thing yeah that's what so yeah that's why it's
+yeah yeah okay just wanted to throw that she's giving you the fishing pole and i'm teaching you
+how to fish right exactly that's what i felt like was missing but i have a question when
+it's there it's open malika are you feeling good okay i'll also make sure that i drop the
+fathom in there because you may want to go back and like look at the transcript for the part where
+we talked about like the walkthrough but it's it's brilliant yeah okay cool
+um anita and jonna do y'all have any questions before i head back over to
+you're just here here listening okay cool jen welcome back okay
+but so i have a lot more knowledge than i thought
+how do i knowledge docs you mean or knowledge in your head no no we all have more than we think
+um the so i wanted to put like all of my
+courses but that's gonna be i think wait but every every like i said is all in audio so there's
+like there's some that are five minutes some are 20 right so but there's like like i would say 20
+in like one module needs first of all only give it what it needs and as you think about starting
+to potentially build out your own um suite of like i envision that you're gonna have a gpt
+that's like step off the cliff right like take it take a deep breath
+step off the cliff well i do want to bring it down but this i just want to be a chat so should
+i just put like the foundational like you said like the um my two things like the nervous system
+and attachment like those foundational things yep and then and i would give it any um yeah i
+wouldn't i don't think it needs everything i think it needs enough to be able to coach really well
+on those two things okay so it's like going through all of it though
+okay but i can only add 20 knowledge docs into a custom gpt but if you're building it someplace
+else you can add more but it shouldn't need it shouldn't honestly it should not that it would
+be it should not need that many right because then it'll be too much for it to go through
+yeah or or you can put you know if you've got two five minute ones put them in one document
+right okay
+all right that's where i just got always like here's the thing only give it what it needs do
+not give it anything extra that it needs to sift through or you know think about it as like a
+really smart five-year-old the more you give it the more sidetracked and adhd it's going to get
+and did it at a debt right so focus on what does it need once you start testing it in real time
+then you're going to see like oh i think it needs a little bit more here but you can always add to it
+it's like salt start with a little and keep adding to taste okay i like your metaphors the
+one you just said about the label is that's how i feel okay yeah all right thank you don't overdo
+it yes okay all right you guys are building amazing things i'm so glad you all are sticking
+with it okay um i'm so excited about brandforce i think i'm gonna have to buy it send me the
+coupon please yeah i'm gonna have to buy it i'm gonna have to buy it i'm gonna have to buy it
+giving money back i'll send you the best coupon don't send me the best coupon you got i um and i
+hope you don't mind that i link to your sales page for that because i want people to see like
+this is what it looks like when you really like understand the power no i appreciate that so much
+i'm trying to yeah any anytime you want to share it share it i'm trying to spread the word so okay
+cool if you ever do have a um you know like a live training or anything on it though like that
+you're going to open it up and you're going to share it with your friends and your family and
+do like a live q a or a live training let me know because i'll put it in the um free group yeah
+and if you're ever looking to interview one of your students to talk about how they created it
+i would love to that's actually something that i do want to start doing for my youtube channel
+and then have like a like do a podcast and just do a couple because first of all it gives me
+you know nice things that people say and it gives you visibility too well it's like evidence like
+i started with you and i'm like i'm gonna do this i'm gonna do this i'm gonna do this i'm gonna do this
+and then i developed this whole thing and this is proof that's what you want right you want people
+to to create good gpts and sell products or even do internal gpts so they run their business
+faster yeah but i mean i want people to to think of them as business assets yeah it's not
+just like a throwaway thing these are like business assets you're building i mean honestly
+i think if this brand forest does well for me and i hope it does so i'm just testing it as its
+product form
+if it does well i'm going to change my whole business model where that is the anchor and
+then i'm going to might have like um a done with you group community so just slack support and
+then i'm already doing one-on-one mentorship which uses the same process but i'm kind of
+selling it separate but i'm going to anchor it together so there's like almost brand force three
+tiers lee diy done with you sort of a group just like a slack and maybe a one call per month and
+then i'm going to change my whole business model where that is the anchor and then i'm going to
+build it even more and kind of like what this is yeah call it brand force accelerator yeah it's
+the premium so but i just want proof of concept first for the brand force before i add those
+other tiers to not complicate it but to add you know more layers to yeah i i think that that's
+great like i love the idea of um being able to buy it and then upgrade into an accelerator with
+some support or go to like a vip version so i've been thinking about a vip version
+Because I have the $1,500 accelerator, and then I have my $7,500 billed for you. And I don't want to bill for people anymore, honestly. You have to hold a lot of space for when you're doing done-for-you work. It's more space than I want to hold.
+I can barely hold that much space for myself. And so there's something in between there, which is private coaching. So I'm actually getting ready to add on another tier above the accelerator, which is three months of private coaching.
+So you buy accelerator, right? You get all this, and you're going to still get everything in the accelerator, but you can add three months of twice-a-month private coaching with me and a one-to-one Slack back and forth.
+I think that'd be great. So for example, I would have been a good candidate for that, maybe. I did everything, but people who are selling them probably want you to look at each of them to see what is missing, what could be done better.
+Correct.
+Right.
+That would be a great offer of you're ready to launch, you've created everything, now have my expertise on it to make sure.
+Right, exactly. Because in this, I'll look at your instructions and stuff, but I don't test your GPTs. I just don't have time to test everybody's. So that's going to be a 5K offer. So it'll sit in between, but it'll kind of be like a behind-the-scenes upgrade for the accelerator.
+So basically what'll happen is you'll pay for it.
+You'll pay $1,500 to get in, and then you can upgrade for another $3,500. So it'll be 5K total, right? But you get that three months, and then that forces you to build in the three months and not sit around and twiddle your thumbs.
+And then I'm looking at it, we're working privately. You still come to these calls, you still get everything else, but you get that. And that's kind of something that I think would be a good model for Brandforce.
+Because, I mean, you can buy my curriculum for $4.97, self-study, which is Brandforce.
+Or you can upgrade into the accelerator group program at Brandforce, or you can work with Malika one-on-one.
+Yeah. So my price points are $399, I think $1,500 or $1,200. I haven't figured that out yet for the group one.
+Then it's 4-brand for a three-month one-on-one, and I just do two calls a month.
+But everything would be like we would do a bot each call to kind of get through my system with you, but it would be done for you.
+Yeah, that's awesome. And then the nice thing is that I love that kind of like $1,500, $1,200 price point, and then you can make it like six months or three months or whatever, right?
+It doesn't need to be a year.
+Yes, exactly. The only thing is that you always have to kick people out and bring people in, but that's fine.
+Well, they're still going to have access to the GPTs, but after six months, they should know how to use the GPTs.
+They should be embodying the brand's CEO.
+You know what I mean?
+And so six months for $1,500 is like a no-brainer.
+Yeah, that's what I'm thinking.
+So I'm thinking 2026 is the year that I'll launch those other tiers, but Q4 and even Q1, I really just want to focus on one thing, which is the brand force.
+Yeah, that's going to be a winner.
+So yeah, like if you ever do interviews, I would love that.
+Oh, my God. Okay, I'm going to start doing it because I've been meaning to ask you, actually, and I need to do it.
+By the way, y'all, I don't know if you have time, tomorrow in my free group, I'm doing this new thing because I want kind of like Clubhouse.
+I miss Clubhouse so much.
+Did you guys do Clubhouse?
+Never.
+Never?
+No.
+You didn't do Clubhouse in COVID?
+No.
+Nope.
+I lived on Clubhouse during COVID in 2021.
+Wow.
+It was amazing.
+So anyways, I'm doing an open, I'm calling it a community chat circle.
+And tomorrow, and it's for everybody in my free group just to get more, and it's not a training, I'm not training, it's a conversation, and hopefully it doesn't like go off the rails because you never know who's going to show up.
+And they don't have, but now school has like built in live, so I can go live and everybody can talk, it's not just me, it's not like Facebook Live where it's just me talking out at people, it's like a conversation, it's like Zoom, but in school.
+So tomorrow's is called, do you need AI automations in your business or is it overkill?
+That's the topic for tomorrow, which I think is such an interesting topic because I think most people don't need AI automations yet if you're running like a, you know, a one person business.
+So, we'll see what people say.
+I mean, it's interesting to see who shows up and wants to, you know, try to usurp the stage from everybody, but we'll see what happens.
+Well, thank you.
+Okay.
+Thank you so much.
+I'm going to bounce.
+Thank you.
+Cool.
+I hope you guys have a great day.
+Anita, good to see you.
+Thanks.
+You too, bye.
+Bye.

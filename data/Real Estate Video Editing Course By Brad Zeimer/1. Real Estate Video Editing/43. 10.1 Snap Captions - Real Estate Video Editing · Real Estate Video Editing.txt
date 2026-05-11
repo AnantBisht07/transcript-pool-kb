@@ -1,0 +1,202 @@
+# language=en
+# probability=0.9995
+
+Now, because we live in a world where so many people watch their videos on mute,
+of course, we need to add captions to our video.
+And I'm going to show a little bit how we do that.
+And it's using a plugin called Snap Captions.
+If you want to learn how to install this,
+we have some of the folder structure already in our project template
+so that you don't have to do a lot of it.
+But you do have to still follow the instructions
+that the person who made Snap Captions gives you.
+And so those constantly update.
+So when you go and download it,
+go ahead and follow their install instructions
+because to get to that point, it's constantly changing.
+And I want them to be the person that you go to
+to get it installed properly.
+So real quick, before we get into it,
+we first have to generate captions for our...
+We have to generate the old-fashioned, boring kind of captions.
+So in order to do that,
+I'm going to go ahead and hit solo on our speaking track.
+Imagine owning...
+And the reason for this is
+it's going to listen to just the person talking
+rather than picking up the lyrics of the song,
+which it sometimes will do.
+And it's kind of a problem sometimes.
+So once we've done that,
+we're going to go up here to timeline.
+And then we're going to go to AI tools.
+We're going to go create subtitles from audio.
+And there's a couple of stuff here.
+I'm just going to leave everything at the default.
+Go ahead and hit create.
+And it's going to scan the audio.
+It's going to listen to it.
+It's going to create.
+It's going to create captions based off of that.
+And it's going to place them.
+Now, the problem with this
+is that a lot of the actual words that it's putting in there,
+a lot of the phrasing is just horrible.
+So we're going to have to do a little bit more
+than just doing snap captions.
+We're going to actually have to go in
+and still adjust it a little bit
+and pay attention to that.
+So what you'll notice is that I've got subtitle here.
+Now, if you do this
+and you create subtitles,
+but you don't see the subtitle track,
+you need to actually show it, right?
+So we're going to go over here
+to our timeline kind of settings.
+And right here, it says display subtitle track.
+So make sure you turn that on.
+It's not on.
+It'll just be completely blank
+and you'll be like, what the heck happened?
+So looking at this,
+let's go through and look at everything here.
+So imagine owning the Miami skyline
+for under four and a half million dollars.
+Now, this one I'm okay with
+because I'm...
+We're going to do a lot more like in-depth text.
+So I'm actually going to delete all of this stuff here
+because we're not going to use it.
+This isn't just a home.
+All right.
+So this is what I'm talking about with the phrasing.
+So this isn't just a home.
+So the phrase is, this isn't just a home.
+Then it says home.
+It's your front row seat to Miami's future.
+So I need, I want to adjust this a little bit.
+So I'm going to say, this isn't just a home.
+A home.
+So I'm going to go ahead
+and I'm going to change this to say,
+this isn't just, enter a home.
+And I'm going to go here
+and then I'm going to pull that out.
+So we need to adjust the timing here.
+This isn't just a home.
+We're going to go here, move this over.
+This isn't just a home.
+It's your front row seat to Miami's future.
+This isn't just a home.
+It's your front row seat.
+It's your front row seat.
+I'm going to do that.
+I'm going to flip this into here.
+It's your front row seat.
+So actually let's split this up.
+So let's split it right here.
+Cut it there.
+We're going to go, it's your.
+So we're going to say, it's your, right here.
+It's your front.
+And right here, we're going to go front row seat.
+So the reason that I'm doing this
+is because I want to make sure that we're seeing,
+we're getting impactful words, right?
+So we've got, this isn't just a home.
+So let's actually change this.
+Let's do, this isn't and do just a home.
+Because that's the phrase.
+This isn't just a home.
+This isn't just a home.
+It's your front row seat.
+That's the important part.
+To Miami's future.
+And then that's the last part.
+To Miami's future.
+Miami's future.
+It's your front row seat to Miami's future.
+So I like that much better.
+I like that phrasing.
+It's got, it's got a little bit more intentionality behind it.
+So we've adjusted that.
+This isn't just a home.
+So we've got that.
+So then now we're going to go over to this last part.
+Step inside it.
+So we're going to move that over.
+Missed the intro.
+Step inside it.
+Step inside.
+Step inside it.
+And then uh is like right there.
+So I'm going to do step inside.
+This.
+Say a chef's dream.
+So we'll say.
+Step inside a chef's dream where thermo.
+Thermo door appliances.
+So I'm going to cut this up and do where I don't often do just, just one word at a time, but where he gives enough time for it.
+So we're going to go thermo door appliances, and then I'm going to get rid of take because take makes sense right here.
+Take center stage.
+There we go.
+So now this one's probably going to have to do a little bit of that.
+We've got this step inside a chef's dream where thermo door appliances take center stage.
+Yeah.
+So we, so you can see how we're adjusting the phrasing of this stream where thermo door appliances take center stage.
+So we've got our intentionality between that we've got blank audio.
+Thanks.
+And then we go through.
+And the heart of Miami's one world center.
+Then right here, we'll just go through and we'll add in the same, same stuff that we did.
+We want to give the key moments, their key moments.
+And we've left us blank because we're going to do some 3d text there.
+Now for the rest of this video, just so you know, I'm adding this in so we can do it.
+But if you want to do the 3d text, the way that we export things, you're going to have the ability to go back and change your mind later.
+If you're like, ah, I really need 3d text, or I really need to be able to do.
+Like the, like cut behind or masking of this text or any of that stuff, you're going to be able to do that later.
+So, uh, we've got this, we've got this pretty much set up.
+And so now what I'm going to do is going to use snap captions.
+Now we do that by going to workspace scripts, comp and snap captions.
+And here I'm going to go and choose, uh, let's do real three.
+See how that looks.
+Now, some of these are presets.
+Some of the ones that came with that, some of the ones that we've done, um, and changed.
+Let's do uppercase and I'm going to remove all punctuation and go ahead and hit generate.
+Boom.
+And there it is just done just like that real quick.
+This isn't just a home.
+It's your front row seat.
+So you'll have to probably adjust some of this and move things around.
+Front row seat to Miami's future.
+And then you can go through and you can adjust the sizing of everything.
+Um, you can use that same paste attributes feature to be able to like move stuff.
+And if you want to move all of them to.
+That same thing.
+Uh, but that's how snap captions work.
+Right.
+Um, it's pretty straightforward.
+It just goes ahead and turns all of those boring captions into captions that you can
+actually use.
+Um, this isn't just a home and just add that into what you're doing.
+Um, and so like, we've got some presets that will include in our, in our templated project.
+Um, you can experiment with and see what you like and just go through and just see all
+of the stuff that you can do with it.
+Um, it's pretty straightforward.
+But again, the, the, the key is.
+Yeah.
+The key things to making this look good.
+Are going to be how you edit those texts, how you change those lines so that they make
+sense.
+Uh, you want to have emphasis on the things that you need emphasis on and make the phrasing
+just more clear.
+Don't just leave it as is because it's going to spit out garbage.
+Um, you want to actually adjust those subtitles so that it makes sense to what they're talking
+about and the phrasing that they're using.
+So.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.

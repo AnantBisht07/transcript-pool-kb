@@ -1,0 +1,188 @@
+# language=en
+# probability=0.9980
+
+what's up guys so today we're going to be talking about the abandoned checkout series i'm going to
+show you exactly how to set it up what the intentions behind it with i'll go over some
+content ideas and i'm also going to show you how to build it out live within a real account so
+let's dive into it right so abandoned checkout series the goal is to convert abandoned checkouts
+into dollars right and one of the biggest common mistakes people make is they confuse the abandoned
+checkout with the abandoned cart right because if you go into klaviyo flows and you can see you
+create a flow they have ideas right if you just type in abandoned cart you're going to see that
+the default and this is the most common one abandoned cart reminder standard right you can
+see that the trigger is actually checkout started right obviously this is not the abandoned cart
+reminder this is the abandoned checkout reminder they just called it the same thing as
+the abandoned checkout reminder so if you go into klaviyo flows and you go into the abandoned
+cart for some weird reason the real abandoned cart is you're going to see the little cog wheel
+right here abandoned cart reminder added to cart trigger so that is going to be the real abandoned
+cart which is going to be you know talked about in another video but basically the metric setups
+should already be done if you're at this point in the program so we're just going to dive right into
+it so by default with the integration this is already in place so you wouldn't need to worry
+too much about that
+but yeah this is the trigger i'll show you the filters later
+essentially the only filter that's actually really needed is just place order zero times
+and starting the flow and pretty much every email marketing platform calls this the abandoned cart
+when in reality it's been abandoned checkout right so from a content perspective it's actually
+quite easy the whole point of this is to redirect traffic back into the person's purchase uh
+purchasing journey right so most of these you're going to see they're reminder based because a lot
+of customers need to be reminded more than they need to be sold to and email one it's a very linear
+straightforward email it's basically just like hey have you forgotten something maybe you want
+to come back complete order it's basic and it's timeless and it works really really well right
+you can typically expect a three percent to fifteen percent conversion rate
+so basically every hundred emails that you send you're going to be able to convert between three
+percent to fifteen percent of those people right typically we see a between a four to eight percent
+conversion rate the fifteen percent conversion rates are incredibly high right so one common
+mistake brands make here is they prematurely introduce offers and discounts so this is
+something that i see really common with um brands that offer like evergreen uh offers right
+so some brands might have like a site-wide discount it might be buy two get one free
+something that they always have on there right and yes i know it can be tempting if you're already a
+discount brand to be constantly introducing new offers and things along those lines but sometimes
+it could actually hurt the conversion rate and actually not hurt the conversion rate it's going
+to improve it but it's going to hurt your revenue right so imagine you have a bucket of a hundred
+people let's say pretend 10 of those people are going to convert already you throw an offer in
+there you might have caused a lot of people to convert but you're not going to be able to convert
+an additional i don't know two or three people but you've just given that discount to the additional
+10 people that would have purchased anyways right which is why i don't recommend personally to
+introduce a offer in email one you might want to mention something like free shipping or whatever
+but nothing crazy from like a percentage discount standpoint or like giving away free products
+things along those lines right so very much reminder based keep it short keep it sweet right
+email two this is where we want to be introducing some more kind of like
+email features so it's purely reminder based for the most part but you want to add some content to
+it right so it's very similar to the messaging in email one in terms of hey come back you know
+complete your order but you want to add some content to it whether it be talking about unique
+selling points in the copy whether it be talking about uh including some reviews maybe to build
+some credibility um any pr that you guys have had right offers objection handles that's the idea
+you can introduce an offer starting an email too right because this is only going to be sent to
+people who have not purchased already right filters in place personally here's what i would recommend
+right so when it comes to ecom stores in general i know there's like a ton of niches like pets
+fashion jewelry skincare all of that stuff right i've kind of broken it down into two categories
+number one category is visual stores right so this would be your jewelry fashion and you're going to
+talk about visual stores versus utilitarian stores throughout the float building videos
+but basically with visual stores you want to talk more so about unique selling points
+so for example if it's like a fashion brand you might want to talk about the quality of the
+fabric that you guys use right how it's like i don't know silk pure cotton whatever whatever
+right with visual stores it's more so about convincing the person that you're selling them
+on like a lifestyle right that's why you know premium materials is really good to talk about
+any pr any ugc any influences you've collabed with stuff like that you might want to objection
+handle returns so i know with fashion industry right like there's a huge huge return rate
+so you're going to want to make sure to make it very obvious that it's not easy not only easy to
+return the products in case it doesn't fit but also you know the customer service is really good
+for example right whereas with utilitarian stores like supplements skincare that kind of stuff
+where it's more so consumable or
+like a cleaning product for example right this is where reviews really comes in handy because
+the idea behind people purchasing these products is they want to make sure it works right and what
+better way to convince someone that some something works than to provide reviews and
+other external non-biased perspectives right you might also want to bring in some benefits
+introduce some offers so if it's like a consumable product you know buy two get one free
+that kind of stuff works incredibly well you might also want to handle some objections around
+like i don't know like ingredients that's probably in your um products so for example i know you
+know when it comes to supplements including certain oils or using certain chemicals in them
+doesn't like that that creates a lot of friction for purchasing you might want to be preemptively
+handling those objections again you know don't be afraid to introduce that offer here
+so content email 3 is kind of like generally speaking i like to keep this flow you know between
+email 3 and email 4 right you want to introduce some urgency behind the offer that you've just
+presented so this would be you know introducing countdown timers reminding them that this is the
+expiration date that kind of stuff right from a content perspective you're going to want to
+introduce something that you haven't already used in the previous email because obviously you're not
+going to use unique selling points talk about pr and handle objections in one email right so just
+take the points that you haven't done yet slap them in email three same with email four right so
+email four is more so of a similar reminder type kind of uh email now i don't really recommend
+going past email four for abandoned checkout or to be honest for any series uh or flows in the
+post-purchase stage reason being is because if you have the funnel set up properly what i mean
+by that is like uh let me zoom out so it's like when it comes to uh funnels right it's kind of
+like your welcome series at the top and then all of the abandoned stuff right eventually
+goes to the next step of like converting them into dollars if after four emails they haven't
+at least engaged and progressed to the next step of like the purchasing activity
+the the purchasing intent drops off massively right so you don't necessarily always want to
+be following up with people like that um and also if you make the series too long it could
+actually increase the spam rates and obviously that's something that we don't want uh happen
+right so the only case where i would recommend going past email five and more
+is if you're selling something with a super long purchasing cycle so typically longer purchasing
+cycles just is directly proportional to the average order values so if you're selling something that's
+like high ticket like 750 or more on uh on your store then that's when you might want to increase
+this to like email five six and seven but the way you do it is not by constantly reminding people
+hey come back and buy come back and complete your
+checkout all of that right the way you want to do this is you want to be sending campaign
+style emails and how do you actually send those campaigns well you would look at all of the
+campaigns you guys have sent in the past look at what the highest performing ones are and then
+just plug those right into the abandoned checkouts you can also do the same thing with welcome series
+to extend it by the way so yeah now if you want the more advanced stuff i'm going to show you that
+in just a second but basically to to briefly sum it up right for all of the re-targeting flows
+what you can do is you can split it off based on conditional logic based on you know if they start
+to check out for a specific bestseller right or certain product categories collections or if it's
+a single product store then you might want to get rid of the dynamic segments completely and just
+design around that right in general the reason why you want to do this is you want to tailor the
+page that way it's going to open up- swap the page forward and really share the conversation
+in just a few minutes now i do not recommend you guys do this for any store that's 250k a month or
+less because to be honest as a founder there's going to be better places for you to spend your
+time right because you know this is probably going to make a cumulative five percent difference to
+the overall store revenue whereas you should be focused on blowing up to by like 10x right
+now if your store is
+it's probably worth it to create it for specific product categories or best
+sellers only right so that might mean looking at I don't know if you're
+selling 10 SKUs for example right there has to be that one leading product that
+is like 80% of your revenue right so you're gonna have want to have a
+conditional branch of logic that splits off for that specific product and if
+you're a store that's under 50k a month just honestly just don't bother with any
+of this don't bother spicing it up just have the basic setup and you're gonna be
+able to generate like a ton of revenue through it right so I'm gonna show you
+how I'm implementing in this in one of the brands that I actually have equity
+in and we recently started email marketing for them because they they
+found product market fill and tick-tock so
+so essentially
+essentially in the first place you're gonna be able to generate a ton of revenue
+in the first place you're gonna be able to generate a ton of revenue
+in terms of designs we've kept it really really simple this is the design so far
+we've yet to finish implementing the actual designs itself but we actually
+have proper designs already laid out for this but essentially it's kind of
+like checkout started as a trigger flow filter placed order zero times in
+starting this flow checkout started zero times in starting this flow right you're
+gonna want to take people who are starting checkout already now
+right you're gonna want to take people who are starting checkout already now
+right you're gonna want to take people who are starting checkout already now one thing is this filter you could probably get rid
+one thing is this filter you could probably get rid
+one thing is this filter you could probably get rid of this the the only filter that's enabled
+of this the the only filter that's enabled
+of this the the only filter that's enabled by default is those two but I would
+by default is those two but I would
+by default is those two but I would recommend getting rid of those and then
+recommend getting rid of those and then
+recommend getting rid of those and then including a has not been in flow in the
+including a has not been in flow in the
+including a has not been in flow in the last 14 days so reason why you want to
+last 14 days so reason why you want to
+last 14 days so reason why you want to have this is because if someone starts
+another checkout you don't want them to go through the flow again that's that's literally the entire
+point of it right and also if they've been in through this flow fairly recently you don't want
+to have them go through it again so essentially those are the two flow filters generally for the
+delay i like to keep this between 30 minutes to two hours anything longer than three hours i tend
+to find like buying intent starts to go down a little bit and also engagement starts to go down
+a little bit just because imagine if someone starts a checkout at like i don't know like
+8 p.m at night right you don't really want to be sending them emails past 10 right because
+most likely they're going to be in bed and they're not just they're just not in the best
+mind frame to make purchasing decisions so i like to keep that and then in terms of the formula for
+the delay this is just 24 hours minus whatever number is in here because they people typically
+have habits of checking their phones right so you want to hit them around the same time every day
+you want to do this also for pretty much all of the abandoned series right so basically when it
+comes to the conditional splits right i like to put them right here oops let me just delete the
+load path but basically with conditional splits you want to chuck them right here
+and what this would do is you would do check out started
+and then you want to add additional filters where you can either again filter by collection
+by product and that's how you would essentially do it right so let's say you know the items
+contains a natal let's just put capricorn right it contains a capricorn necklace at least once
+in the last let's say
+i'll just put seven days because yeah they wouldn't be in the flow otherwise so where the
+checkout items contain one of these if it's yes they're going to go down that path if it's no
+they're going to go down that path how you would use this is you would pick the product as your
+best seller so if the if they started a checkout with your best seller they would go down this
+path in which case you would try your best and tailor the content towards upselling them
+onto the best seller specifically whereas
+if it was on the no path you know then you would do it based uh as more of a general abandoned
+checkout right whereas if you're a really really huge brand doing i don't know like
+250 to kind of like 500k a month or more right then you're going to want to create
+additional conditional splits based on maybe collections other leading products that you
+guys sell things along those lines right but generally speaking with this store we're around
+20k a month which is why we're not really paying attention to this so in terms of email delivery
+designs i'm going to show you guys me building this out live right so i'm going to be inserting
+the content into these emails live with you guys so you know exactly how the setup goes
+but i think this would probably come as a separate video
+so yeah that's how you build the abandoned checkouts i'll see you guys in the next tutorial

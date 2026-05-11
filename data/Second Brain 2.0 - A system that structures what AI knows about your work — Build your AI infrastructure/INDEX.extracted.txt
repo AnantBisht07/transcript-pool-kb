@@ -1,0 +1,153 @@
+# processor=native_text
+# source_kind=document
+
+# Second Brain Navigation Hub
+
+Your complete guide to everything in this repository.
+
+---
+
+## Quick Links
+
+| I Want To... | Go Here |
+|--------------|---------|
+| Get started immediately | Run `/start [task]` |
+| Configure my brain | Run `/setup` |
+| Understand the system | `CLAUDE.md` |
+| Learn the architecture | `agent_docs/skills-vs-projects-guide.md` |
+| Fix something | `agent_docs/troubleshooting.md` |
+
+---
+
+## Commands Reference
+
+### Essential Commands
+| Command | Purpose | Time |
+|---------|---------|------|
+| `/start [task]` | Quick win, no setup required | 30 sec |
+| `/setup` | Guided brain configuration | 10 min |
+| `/simple-cycle [task]` | Beginner-friendly workflow | 5 min |
+
+### Core Workflow
+| Command | Purpose | Time |
+|---------|---------|------|
+| `/plan [task]` | Research + create execution plan | 2-3 min |
+| `/work` | Execute with todo tracking | Varies |
+| `/review` | 6-agent parallel quality check | 30 sec |
+| `/learn` | Extract patterns to memory | 3 min |
+
+### Utilities
+| Command | Purpose | Time |
+|---------|---------|------|
+| `/recall [topic]` | Search memory for context | 10 sec |
+| `/grow` | View brain health metrics | 5 sec |
+
+---
+
+## Repository Structure
+
+### Configuration
+```
+CLAUDE.md         # Main brain context (start here)
+INDEX.md          # This navigation file
+.claude/          # Commands, skills, agents
+```
+
+### Knowledge Base
+```
+memory/
+├── company/           # Your business context
+│   ├── products.md
+│   └── differentiators.md
+├── customers/         # Who you serve
+│   └── ideal-customer-profile.md
+├── patterns/          # Extracted wisdom (grows with /learn)
+├── examples/          # Reference artifacts
+├── workflows/         # Reusable processes
+│   └── prospect-research/
+└── style-voice/       # Communication templates
+```
+
+### Brain Health
+```
+brain-health/
+├── growth-log.md          # Timeline of updates
+├── pattern-confidence.md  # Pattern strength tracking
+└── quality-metrics.md     # Review score trends
+```
+
+### Documentation
+```
+agent_docs/
+├── README.md                  # Documentation index
+├── skills-vs-projects-guide.md   # Architecture explained
+├── mcp-setup-guide.md         # Tool integrations
+├── troubleshooting.md         # Common issues + fixes
+└── TEMPLATE-profile.md        # Customization templates
+```
+
+---
+
+## Skills & Agents
+
+### Available Skills (in `.claude/skills/`)
+| Skill | Purpose |
+|-------|---------|
+| `second-brain-coach.md` | Progress analytics & coaching |
+| `first-week-onboarding.md` | 7-day guided onboarding |
+
+### Available Agents (in `.claude/agents/`)
+*Add custom agents here as you grow*
+
+---
+
+## Progression Path
+
+### Week 1: Foundation
+1. Run `/start` for first win
+2. Fill out `CLAUDE.md` About Me section
+3. Add basics to `memory/company/`
+4. Complete 3 `/simple-cycle` workflows
+
+### Week 2-3: Core Mastery
+1. Graduate to full `/plan → /work → /review → /learn` cycle
+2. Build 10+ patterns in `memory/patterns/`
+3. Set up 1 MCP integration
+
+### Month 2+: Power User
+1. Create custom workflows in `memory/workflows/`
+2. Build custom agents for recurring tasks
+3. Achieve consistent 9+ quality scores
+
+---
+
+## Customization Points
+
+### Must Customize (Day 1)
+- `CLAUDE.md` - About Me section
+- `memory/company/products.md`
+- `memory/customers/ideal-customer-profile.md`
+
+### Should Customize (Week 1)
+- `memory/company/differentiators.md`
+- `memory/style-voice/` (when created)
+- Add examples to `memory/examples/`
+
+### Can Customize (As Needed)
+- Create new workflows in `memory/workflows/`
+- Add custom skills in `.claude/skills/`
+- Build agents in `.claude/agents/`
+
+---
+
+## Getting Help
+
+| Resource | Purpose |
+|----------|---------|
+| `agent_docs/troubleshooting.md` | Common issues & fixes |
+| `agent_docs/mcp-setup-guide.md` | Tool integration help |
+| `/grow` command | Check what might be missing |
+
+---
+
+*This file is your map. Bookmark it and return when you're lost.*

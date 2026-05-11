@@ -1,0 +1,71 @@
+# language=en
+# probability=1.0000
+
+Like I mentioned at the start, there is a separate Google CoLab, which includes some
+practical exercises.
+Grab a copy of it, complete the exercises.
+These are mostly for you to start interacting with the knowledge graph API.
+Let's go through the exercises.
+You can explore the knowledge graph for a particular entity.
+You essentially query the knowledge graph for entity information.
+You can specify how many related entities you can get, as shown in the Google CoLab.
+You can modify this query in order to extract all of the information related to these different
+entities and have a detailed set of data exported as a CSV file.
+You can discover related entities to an entity that you are already aware of via the knowledge
+graph.
+So for instance, for a keyword that's marketing, what are the related entities that are contained
+in the knowledge graph?
+And you can choose how many to include.
+Or exclude from the function.
+You can measure the knowledge graph popularity of certain keywords or entities with this
+function.
+You can see, for instance, for digital marketing as an entity, what the popularity score is.
+And this can be quite useful in order to prioritize the importance of some of the entities
+that you are identifying in the entity analysis exercises that you have hopefully completed
+from the previous lesson.
+And it can be a great way for you to prioritize the entities that you are identifying in the
+knowledge graph.
+And you can also prioritize which entities that you should go after whenever you are
+building your topical map.
+Another thing that you can do is keyword clustering based on knowledge graph information.
+With this exercise, we are essentially grouping keywords into clusters based on the related
+entities within them that we can find from the knowledge graph.
+And this is what it can look like if you give it a list.
+But of course, you can edit the function to make sure that that loops through the keywords
+that you have in your keyword universe.
+Depending on how well you're able to do this, you can also do a lot of other things.
+So for example, if you're able to do a lot of other things, you can also do a lot of other
+You might also have the need to edit the script in order to handle any quotas that
+this API has.
+Definitely do check quotas if you are trying to use the API for your entire set of 100,000
+or even more keywords that you have.
+But essentially, this function takes each individual keyword and it highlights the
+related entities to this keyword.
+Hopefully, this is enough to get you started playing with the API.
+As mentioned, you will need to do some specifications.
+So if you're able to do a lot of other things, you can edit the functions to these functions
+in order to make them a little bit more useful.
+A summary of the practical ways to integrate these into your process.
+Edit the function to import-export CSV format as opposed to working with text entries in
+Google Colab.
+Or you can also do the same importing from Google Sheets and exporting to Google Sheets
+as well.
+You can edit the functions to export more information from the knowledge graph based
+on whatever your research needs are.
+And some of this, again, like I mentioned, has already been demonstrated in exercise
+one from Google Colab Notebook.
+Definitely check out this as a sample and see how that might be done.
+You can also work with a different input.
+For instance, working with Google Search Console queries ranked or maybe working with
+competitor keywords or even working with your content found on your competitor websites
+in order to identify entities from it and then query their popularity, for instance,
+based on the content found on your competitor website.
+You can also incorporate regular monitoring of particular aspects of the knowledge graph
+that are important to your project and needs via Apps Script integration.
+There's a lot of different ways that you can incorporate automation with Google Cloud's
+APIs via Apps Script.
+So definitely, if you need to regularly update the popularity, for instance, for some of
+the entities, that might be something to regularly monitor and incorporate in your
+reports.
+So do that too.
+If you don't recommend a всп

@@ -1,0 +1,216 @@
+# language=en
+# probability=0.9966
+
+so today i've got a sick video for you so i'm going to show you how to build this ai trading
+agent from scratch even as a complete beginner so i know it can look pretty intimidating looking at
+all these weird nodes and everything right now but i promise you i'm not a coder you know i'm
+not someone who's hugely technical and i was able to build this thing and you're going to be able
+to build this thing within like 10 or 15 minutes actually that's quite optimistic we'll see how
+long this takes me to actually build this live for you guys but yeah let's jump in i'm gonna
+show you how to build this thing from scratch and what it's going to do it's basically going
+to analyze the 15 minute charts for you whatever symbol whatever stock you're looking at you're
+going to input it on telegram so i'll show you in a second so i'm going to analyze 100 candlesticks
+candlesticks are like the green and red things you see on a trading chart 100 of the 15 minute
+ones 100 of the one minute ones 100 of the one hour ones it's then going to combine this data
+with any news articles from that symbol from the last 24 hours merge all this data together it's
+going to give it to an ai agent that's trained to act as a trading expert it's then going to output
+you a trade that will look something like this
+and it'll be ready to enter that's if it sees an entry so it's either going to tell you to buy a
+trade sell a trade or hold if it thinks that there's no good entry it's going to tell you to
+not enter essentially but let's just get in so i'm going to show you quickly how it works so
+you're going to set up this telegram bot which all you do to do that is you'll go in telegram
+type in bot father at the top in the search bar it's going to take you to this chart and then
+you're just going to put forward slash new bot and then you're going to name it you're going to
+go from there and it's going to create you a bot like this i'm not going to go over it
+in this demonstration super simple loads of tutorials on it but essentially what you would
+do you just input the symbol you're looking at so let's say we're looking at gold which is the
+symbol for gold is xau usd we're going to go and press execute workflow we're going to send this
+and then we can see this thing working and then what it's going to do with these news articles
+as well it's going to perform sentiment analysis it's going to tell you whether the news is
+positive negative neutral and then it's going to output a trade so it's going to say hold
+and that's because it's sunday night right now so you shouldn't be trading gold
+at nine o'clock 9 p.m on sunday night that would be a very bad trading time but here you can see
+it's outputting a trade so let's just get in i'm going to show you how to build this thing from
+scratch first off we're just going to go to add workflow personal and then the first step is
+telegram message so we're going to do telegram on message and then you should connect your telegram
+account here so you're going to use your api key super simple you would just put your api key in
+here and the obviously the link for telegram is going to connect you up so that's going to be
+the first step
+then we need to go and grab the chart data so the candlestick data from the charts so candlestick
+just represents the high and low price of a stock or a currency pair within a certain time period so
+the way we're going to make this easier is because we're just going to change one variable
+between them which is the time frame we're going to make one and then we're just going to duplicate
+it so we're going to add a http request so for this we're going to be using 12 data which you
+can just sign up and get a free account and then you just go to this api key section here it's
+completely free
+i don't want to do that
+i don't want you paying for any api keys at all in this entire workflow you won't pay for a thing
+but i'm not going to reveal my api keys you can all steal it and run it up it's free come on don't be
+mince bag just make your own account but once you've made an account with them you're going to
+copy your api key and we're going to need that in a second so we're going to go back to here and
+then i've got this cheat sheet for you guys here so i'm going to leave this in the description below
+you're going to copy and paste this api here not this api this url i'm going to go back to any n
+we're going to put this url in here and then what we need to do is
+then query parameters so we're going to turn this on first one is going to be symbol and we're going
+to drag this value in a second so if we go one node back so once once we test this in a minute
+we'll be able to drag this value into the first one is symbol and then the next one is interval
+so this one is going to be the one minute chart so we're going to do one min and then the next
+one we need to do is add our api key it's going to be api with a capital k key and then you're
+going to paste this api key in here so i'm going to paste that in cut that out and then we're going to
+do that and then what we want to do just to pull some data through to add into that value where it
+says symbol we're going to give it a symbol to work with so we can do x au i know i'm not being
+very creative here just using the same symbol over and over again but it's just for purely for
+speed do that and then this should pull some data through now there we go and what we're going to do
+is drag this symbol here so where it says text we need to drag that into this box and then this is
+pretty much nearly ready to go so we're going to rename this to one min and then we're going to
+go back and we're going to duplicate this three times and we're just going to change one thing
+so we're going to use the one minute charts 15 minute and one hour so we're going to duplicate
+this copy paste copy paste and then we're just going to change this name so we're going to change
+this to 15 min and then we're going to change the interval to 15 try not to show you my api key here
+15 min back out of that and then we're going to change this to one hour so this is just going to
+be one h so we're going to change that to one h i'm going to rename that to one hour one h and then
+what we need to do is connect these to the trigger but now we now have essentially 300 pieces of data
+coming in so we've got 100 candlesticks for one minute 100 candlesticks for 15 minute and 100
+candlesticks for one hour so we need to merge this all into one piece of data so i'm going to add a
+merge node
+and now we need to add one more http request and this is for the news so we're going to also add
+any news data to this analysis so let's go to http request and this is where we're going to use the
+second api and i promise you it doesn't really get much more complicated than api so and they're
+not that complicated to be honest so i'm going to drag this over here and this is going to be
+connected to this node here the telegram trigger so i'm going to go into here and i'm going to go
+back to the cheat sheet which is going to be below on this video
+and i'm going to go back to the cheat sheet and i'm going to go back to the cheat sheet
+and we're going to grab this news api url here we're going to paste this in here
+and also you're going to need to get an api key so you're going to go to this website here
+newsapi.org you're going to create an account where it's completely free it's always free i'm
+going to press get api key then it's going to give you api key i'm not going to press it and
+you're going to copy that api key so you're going to paste that url in and then we're going to send
+a query parameter so it's just going to be q and then the query is going to be this message so the
+message that we sent on telegram which was xau usd i'm going to drag this over here and then
+we're going to add another parameter and this is where we want the agent to grab the news from so
+you want it to be for the last 24 hours to be the most relevant so we're going to put from and then
+we're just going to use this simple piece of json i'll put this in the the cheat the sheet for you
+as well just to make it a bit simpler and quicker for you but all this basically does is tells the
+agent i want you to grab news articles only from the last 24 hours and then the last step we have
+one more parameter this is going to be api this time with a capital k and then you're going to
+put your api key in here i'm not going to show you that and i've just realized i made a mistake
+so what you need to do actually is go back to where we've done these ones here and the api key
+needs to be spelled with a lowercase k so we're going to change that to lowercase so you'll need
+to do that for each of the charts so we need to do it for this one i'm going to change that to
+lowercase so it's only an uppercase k on the news article api so just be careful because that will
+cause you an error down the line so let's change that to lowercase and the only reason for this is
+because that's the way that that website uses the api it doesn't have any capitals in stupid
+but
+just the way it is so htp request news article does have a capital k just to clarify and then
+i'm going to paste my api key in here so that's done and now we need to do the sentiment analysis
+part of the news so once we get the news articles we then want to figure out if these are positive
+negative or neutral so the way we're going to do this is we're going to add a message a model
+which we're going to use open ai so we're going to do open ai then we're going to do message a
+model so this is if you imagine just like speaking the word message a model and then we're going to
+use the chat gpt do messenger model and then what we're going to do is we're going to use we're going
+to use gpt5 and then we're going to add the user prompt from the cheat sheet here so if we go down
+to the sentiment analysis grab this user prompt here we're going to copy and paste this in
+and then we're going to add a message which is going to be a system prompt we're going to change
+this to system and then we're going to go back to the cheat sheet i'm going to find this one here
+copy and paste that in
+and then that's pretty much ready to go so now we've merged these three data sources we now need
+to aggregate it into one which basically just means we've got three outputs and now we've got
+them put together but now we need to merge it into one piece of data so we're going to add
+a aggregate which as it says it combines a field from many items into a single list item so
+aggregate and we're going to change this to all data into a single list and then we're just going
+to do one more thing which is we're going to add a code node so don't be freaking out thinking you
+need to know code or anything like that i'm going to put this in the cheat sheet as well so you
+don't need to write it i figured this out with chat gpt as i said i don't write code and i'm
+pretty terrible at it you know i've never wrote any code in my life so don't even listen to me i
+don't know why you're watching my youtube videos but but this is a no code tutorial so i'm going
+to put it that way but we're going to add a code node so we're going to add this code node then
+we're going to go back to the cheat sheet we're going to go down to this
+code node and we're going to copy and paste this copy and paste this go back to the code node
+delete this out and paste and what we need to do now is add another merge node so the only reason
+we're doing this is because we now have the data from the charts and the candlesticks and we also
+have this separate data source from the news article so we need to merge them back together
+into one answer so we're going to add another merge but this time it's only going to be two
+inputs so merge we've got two inputs here
+so that's going to be input one and then input two is here and then if you imagine like in the
+english language where you have to put a u after a q same with these merge nodes it always needs
+one of these aggregates after it so i'm going to add another aggregate aggregate aggregate am i
+saying that wrong again change this to all data into a single data single list and now we get to
+the fun bit so now we can actually add the ai agents we're going to put plus ai ai agent and
+we're going to define below and we're going to put the user message so we're going to go back to the
+cheat sheet we're going to find our agent user message that's the system prompt we can do that
+first actually so we do the system prompt so we're going to copy and paste the ai agent system
+prompt which is huge which you can thank me later that i wrote this thing out for i didn't write it
+out i used chat gpt but it took me a while to play around with this as i'm going to have a little bit
+of trading knowledge for this which i do have but luckily you've now built an agent that can trade
+there we go so that's where it finishes so let's go up i don't know if this is the most effective way
+to copy and paste but it's going to have to do for the purpose of the video so this is the system
+prompt to clarify let's go back to any end so it's not going to be this one we're going to add
+another one and it's going to be system message so we're going to put this in here and then we're
+going to add the user prompt now so we're going to go back to this we're going to go down to the
+bottom i think it's at the very bottom i know i've messed up so that was no so it doesn't go in this
+system message is the one we're going to put in now which is the smaller one at the bottom
+so i'm just going to delete this big thing out i'm going to go back i'm going to get this system
+message from the bottom and this is just like overkill but it just gives it a little bit more
+context so we're going to copy this go back to this put it in the system message here and then
+there's one thing that we're going to need to change in a minute so where this says json.data
+we need to pull this through from the data that comes in in a minute so all this is it needs to
+be expression by the way because this symbol is going to be different every time you're going to
+imagine fixed you're always inputting the same thing so we always only use gold but if we use
+expression we can use any symbol then so we're going to need to test this thing to drag the data
+through here to then copy and paste this into here and we need to give this thing a model as
+well so i'm going to use open ai you can use however you want but i actually quite like open
+ai and for some reason it wasn't let me use gpt5 for this when i tested it so we're just going to
+use this for our latest and we're going to give it a simple memory which just gives it a little
+bit of context so it doesn't
+so it knows what it did a few steps before exactly five steps before and then we have one
+more step which is just to return the message to telegram so we're going to type telegram
+and this is where it always seems to break but you know you're going to see me troubleshoot
+this live so you know that's what you want you don't want it to be picture perfect because
+most people see all these you know gurus on youtube build these perfect super over complicated
+workflows which i think is ridiculous i've seen some massive youtubers who like you probably know
+who they are you've seen them building these useless workflows that are over
+complicated for no reason just to make you buy the course it should be as simple as possible
+this is as lean as simple as it can possibly be but we're going to add a send a text message i
+can't find it oh there it is send the text message there we go and we're going to get these in a
+minute when we pull some data through so we're going to come across some errors when we test
+this but don't panic that's how we get the data and how we problem solve so let's try this thing
+out so i'm going to execute oh so we need to disconnect this first execute and let's try
+another currency pair gb
+jpy and now we'll get ready for some errors so let's do it so now we've got some data come
+through we're now going to fix this agent node so where i showed you before we're now going to
+change it oh it seems to be working already but we are going to change this i think is that the
+same let's drag this over here i'm just going to put this next to it yeah okay so that's already
+right because that was in the prompt already luckily i provided it for you guys so we don't
+need to change that but what we do need to do is go down to this memory and change this to
+find below so what the key is are basically it's just what identifies each time the workflow runs
+if you imagine it's like the identifier the piece of data that runs through the entire workflow so
+it can keep a sort of linear track of the workflow that was probably the worst explanation
+you've probably ever heard but that's how i imagine it in my head you know it's just like
+the identifier it's like the specific number that identifies that workflow or that run of the
+workflow so for this we're just going to use the symbol that we inputted as the key so we're going
+to do that and then if we connect this here we need to find the chat id so we're going to need to
+so if we execute this step we might need to run this one more time just to make it work let's try
+this yeah so we're going to need to go back and we're going to execute one more time oh some
+reason so some reason this is a little bit janky should we say so we're going to have to connect
+this telecom node while it's executing the workflow so one last try so let's do xou again you
+symbol actually let's do apple a a p l i think that's the ticker symbol little tip you need to
+make sure you put input in the correct symbol otherwise it's not going to do anything so we're
+going to put this in here send execute workflow and we're going to connect this before it gets to
+it i'm perfect so what we need to do now is input this chat id and text so how we find the chat id
+we're going to go to schema we're going to go down to telegram trigger and we're going to find the
+the section that says chat here and we can see this id so we're just going to simply
+drag that in here and then the text this is the output so if we go back to json here at the top
+drag this output into text here and we press execute step we're going to get our trade
+position output so let's press this and if we go back to the telegram bot we now have a trade which
+says hold on apple not looking too good right now but there you go you know i hope that was a simple
+tutorial for you guys this is i've actually tested this out and this is really profitable right now
+i think it's got like a 60 70 win rate obviously you're going to want to make sure that you're not
+going to want to make sure that you're not
+that's not realistic to be like that forever but you know that's pretty amazing so go and try this
+thing out for yourself or if you can't be bothered building this then you can go to my community the
+link to my bio and you can literally just import this entire workflow ready made ready to use and
+it costs less than the price of lunch to join and we'll be doing weekly calls on it jump on calls
+with me or the you can join other people in the community they're interested in ai and we'll be
+doing meetups and there's over 10 hours of courses in there as well so you can get more in-depth
+understanding of ai but if you enjoyed this video leave a like or if there's any agents you want me to
+make please drop in the comments and i'll make it for you guys so see you guys in the next one

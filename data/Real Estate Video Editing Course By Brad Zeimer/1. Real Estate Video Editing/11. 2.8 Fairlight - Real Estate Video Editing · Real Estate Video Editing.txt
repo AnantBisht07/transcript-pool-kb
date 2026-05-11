@@ -1,0 +1,254 @@
+# language=en
+# probability=0.9995
+
+This is the place that you want to be handling audio when it comes to DaVinci.
+At least that's what you're supposed to do.
+I find it a little bit difficult and I do most of it in the edit page.
+However, I do want to go over it because there are some useful things
+and some very niche cases that this becomes really useful for
+if you're wanting to do certain stuff.
+So let's dive into it.
+The first thing that you're going to notice across the top
+is going to be all of your levels.
+You'll notice as we play, it's got everything all across the top here.
+It's going to show a lot of, you know, everything over here.
+You've got your control schemes over here.
+You've got all of your tracks over here from the video.
+You'll have the video playing over here.
+Do that. You'll see it over there.
+There's lots of stuff going on all at the same time.
+Now, if you come from an audio background,
+if you come from a live sound background,
+this probably will look very similar.
+Most digital sound boards are going to operate
+on a lot of the same functionality of what this is doing.
+However,
+we're editing videos here, so it's slightly different,
+but a lot of the basics are all the same.
+So what we're looking at over here,
+these are all of our clips from our video.
+If I jump over to the edit page, you'll notice it's the exact same as here.
+Again, this is DaVinci.
+So every time you go between all the different modes,
+you're just looking at the same timeline,
+just in a different way with different tools.
+So looking at this, we've got a couple things going on.
+We've got all of our tracks, all of our audio tracks.
+You've got the ability to arm for record.
+You can solo, mute.
+Just like any other editor, right?
+So if I want to solo this, right, we listen.
+All right, we've got just the drums.
+Now, what I've done here is I've taken one track
+and I've actually gone through and used the AI Music Remixer
+and muted everything except for that one.
+So right here, this one says I've labeled it voice.
+So notice in the AI Music Mixer, I've muted everything except voice.
+This doesn't sound great.
+I don't normally recommend doing it to this extent.
+However, for this example, it's a really good way
+to be able to quickly talk about how you can deal with multiple tracks.
+So bear with me as we're going through this.
+So we've got our voice on one track, drums, bass, guitar, other,
+all on these separate tracks.
+And then we've got our agent talking over here.
+So if I solo this, you can listen.
+Imagine owning the Miami...
+So we've got the agent talking.
+So we've got that line all over top.
+Now, when we're working with music and we're working with somebody talking,
+the big thing that we're always going to run into, right,
+is that we want to be able to...
+adjust the music or we want to adjust the volume of them talking
+or, you know, whatever.
+But what happens when we have a whole bunch of tracks, right?
+If we're going into the sound design, if we're doing a lot of that stuff,
+a lot of what the Fairlight page is capable of
+is going to make those workflows a lot easier.
+So rather than going through here and putting a point on each one
+and keyframing every single one of these to like duck down
+and then duck back up, that's going to be 20 different clicks plus another five.
+So 25 clicks in order to get that to all work just like that.
+So what you can do is something very interesting.
+You can actually assign these all to what's called a bus.
+Now, I'm going to show you setting up the bus real quick,
+but then I'm going to explain that a little bit more once we have it set up
+because otherwise it's not going to make a whole lot of sense.
+So we're going to go ahead and what you see is I went to Fairlight
+because we're in Fairlight and we're going to go to bus format
+and it's going to show up here.
+And now what we're going to do is we're going to add another bus
+and that's bus two.
+And let's see if we can...
+Rename this to music.
+And so now what I'm going to do is I've taken all...
+I've called this bus music.
+Now, what you'll do is when you look at our mixer,
+what you'll notice is that audio one, two, three, four, five, and six,
+which is what we were working with earlier,
+our voice, drums, bass, guitar, and other are all going to bus one.
+So what I'm going to do is I'm actually going to change this
+and change these buses
+to music.
+Now, if I play this,
+what's going to happen is it's all going to be showing up.
+We're all going to see the plane,
+but you'll notice we don't hear anything.
+Imagine owning the Miami skyline for...
+But the audio is still working because we can hear the agent, right?
+So why can we see everything?
+We can see all the stuff that are moving.
+It's because we're sending it to that bus,
+but that bus isn't going anywhere yet.
+So we're going to go to bus two to music.
+We're going to go ahead and hit add
+and we're going to add that to bus one.
+So now what's going to happen is all of those
+channels are going to go into one channel,
+one bus called music.
+And then music is now then going to end up into bus one
+because bus one is our primary output that the whole video is going through.
+So now if we press play,
+we hear everything again.
+So it's just a little bit of routing.
+You want to think of each channel as its own thing.
+Every bus has an ability to group channels.
+And then we have one primary that's going to be our output.
+And that's bus one.
+So if we create other buses,
+we can do a lot of different stuff.
+Say that we want all of our vocals,
+all of our vocal channels or all of our ambient channels
+or all of our sound effect channels to all be on different buses.
+So rather than working with 16 different faders or 16 different volumes,
+we're actually working with four different volumes
+because they've all been grouped together
+so that we can adjust things in a much more simplified way, right?
+So that's what we're doing here.
+So now,
+say I want to move.
+I want to lower the volume of the music.
+I can just grab the fader music and lower it and we listen to it.
+And it's way quieter.
+It will come back in.
+Imagine owning the Miami Skyline.
+Now we can do things like programming our faders to do stuff.
+So how do we want to do that?
+We go ahead and hit this little gear icon.
+There's a couple other stuff up here as far as like how you want to
+arm this stuff to be able to work.
+You'll hear me say this a lot of times but there's a lot of people that are really good at these
+individual things.
+I always say that on stuff that we don't use very often
+or we use it just enough to for what our needs are but nothing beyond that.
+So this stuff is something that I don't use very often.
+But when I use it,
+it's really fun.
+But what I'm going to do is I'm going to go ahead.
+I hit the settings.
+I've got right.
+I've got touch as off.
+I've got on stop.
+I'm going to say hold and then I'm going to enable.
+The fader.
+So now I'm choosing what I'm going to record when I start recording here.
+Now what's going to happen is I'm going to click this and now this bus is ready for us to start programming it.
+So I'm going to go ahead and put it at zero.
+I'm going to press play and then I'm going to adjust the fader live.
+And when we play it back, you'll see what happens.
+Watch this.
+We got it going to go live here.
+Imagine owning the Miami Skyline.
+Under four and a half million dollars.
+All right, so now we've done that, right?
+I'm not it's no longer armed for recording.
+So now as we play it back, look, look as we're see how that fader is moving up and down as I move this.
+It's we've programmed the fader to do that in time with the video.
+So now when we listen to it, we play back.
+Imagine owning the Miami Skyline for under four and a half.
+It automatically redid exactly the movement that we already did.
+So you can program this you can have this be programmed with your actual video.
+And so what we've done is instead of having to adjust a whole bunch of things.
+We've created a bus to simplify that procedure for a whole bunch of different tracks.
+Now when you're retiming your music and we'll talk about that later when you're making or shortening your music and you've got three different tracks that are all, you know, behaving a certain way or whatever.
+You can send all three of those.
+Those tracks to one bus so that no matter what channel that track is on at that given time, you can just use the same bus to program the whole thing and it makes those things really simple.
+Now, that's just one use case of what I like to use Fairlight for now.
+There's a couple other things that you can do looking at our actual mixer.
+And if you don't know too much about the mixer, it's a soundboard in the corner of your screen.
+That's the best way that I can say it.
+But every single.
+Individual channel has to do with one channel of audio.
+So right here, A1, if we go down and we look at everything right, that's our A1 agent going across the timeline.
+So all of this stack are all of these effects that we can do to it or all these adjustments that we can make to it.
+Right?
+So track effects.
+We don't have anything on it right now.
+We don't have any effects here.
+We don't have any effects in coming in.
+We don't have any adjustments to the dynamics or EQ.
+If I click on this, I can actually pull up the EQ and I can make an.
+Adjustment like this.
+Boom.
+And you see how my adjustment here has made that adjustment here.
+So now watch when we go and listen to this guy talking.
+Let's solo it.
+Imagine owning the Miami.
+So we've adjusted that EQ.
+So now what if I do this and I make it sound horrible.
+Skyline for under four and a half million.
+Like that.
+So you can see how our EQ right there is affecting only that channel.
+Now, what's really cool is say that we want to adjust our music.
+And again, we've got it on different channels.
+Our bus allows us to do an EQ for the whole thing.
+So say we want to create a space in the mix for the voice.
+Owning the mind.
+Let's go ahead and solo this.
+Skyline for under four and a half million.
+Yeah.
+So what we can do is we can create a hole in that music so that our agents voice can punch through a lot more cleanly.
+Imagine owning the Miami Skyline for under four and a half million dollars.
+So that's one way we can do it right now.
+What we've done though, is we've created an EQ for the entire bus for the entire length of the video.
+Now, if you want to have different EQs at different points of the music.
+So you want to do an EQ drop in order to make it feel like the music's coming from inside the house or something like that.
+This is not the way to do it because these are channel wide.
+This are the whole channel for the whole video.
+So with that being said, use these tools with that in mind.
+What I will sometimes do is maybe on a certain.
+Maybe I'll add in another track.
+Let's add in a stereo track down here.
+Say I add in another track.
+I can go ahead and I can put an effect on here and let's go and put reverb.
+I like to do this sometimes say I want the end of the end of my let's pick a Cathedral something crazy.
+Let's say when I cut music, I want to have reverb on that.
+But what I what I don't want is I don't want reverb the rest of the time.
+I only want it on certain things.
+So now this track is going to be my reverb track.
+I'm going to call it reverb.
+And so now that I have a reverb track whenever I want to add reverb to something.
+What I'll do is I'll drag that clip onto that channel.
+So when I'm in editing because again, it shows reverb right here.
+Now if I want to grab that and I want to put it here and have it reverb half million dollars.
+Now listen, it sounds like.
+It sounds terrible.
+Don't don't get me wrong, but you'll notice that because I put it on that reverb track that I enabled that effect on anything that shows up in that track is going to have that effect.
+And so you can use that to your advantage when you're trying to do different stuff.
+So we can put different effects so you can see where we've got the reverb up there.
+You've got all of your bus sends.
+So if you want to send a bus to another bus or you want to send like you've got lots of different stuff that you can do.
+You've got your pan.
+You've got your.
+Outputs that we talked about the outputs earlier.
+We got groups if you want to group stuff if you want to move one fader and move multiple faders at the same time.
+There's lots of different ways that you can control everything just like you would a normal soundboard.
+So that's the way that this is functioning.
+And I don't I really can't go too much in depth because we don't utilize this function a lot except for those two things, right?
+If we're grouping things into a bus if we're programming faders.
+Or if we are putting effects on to a whole channel for the entire song or the entire I'm sorry the entire video, right?
+Those are the amazing things that we're using Fairlight for there is so much that you can do in here that I am not touching on and I highly recommend that you seek out more information when if and when you're needing more stuff to do on the audio side.
+This is a lot more powerful than what meets the eye because of the amount of effects that you can do on stuff.
+So make sure you look into this more.
+Then let's jump into the last.
+And final module of DaVinci.

@@ -1,0 +1,65 @@
+# language=en
+# probability=0.9990
+
+Alright, we are officially going to be covering workflows. This is a pretty important part inside of NADN, considering the fact that most of what you do inside of NADN is going to be through these, which, well, they're called workflows.
+Some other automation builders might refer to these as like projects or, you know, workflow optimizations or automations. They call it workflows inside of NADN, and that's kind of where we're going to be spending most of our time here, kind of playing around with these.
+Now, first things first, what is a workflow? Well, the workflow is the actual automation itself. As you can see, we have a ton of different things that are already listed inside of here, a ton of different automations and workflows that we've built, and a ton of them, again, we've built these over the last couple of months, and we even have a second page.
+There's so many of them. This is basically how NADN, you know, takes your automation and makes it this individualized thing that you can access.
+Actually, kind of make changes to, right, and do work to. Just to show you right here, at the top, we have this little orange, kind of reddish button that says create workflow.
+Then we have this little dropdown that says create credential. We'll cover that in a separate module, so don't worry about that quite yet.
+We're just focusing on workflows for now inside of this video. I'm going to hit that create workflow button.
+Once I hit that create workflow button, it's going to take me inside of NADN, and it's basically going to open up the...
+Workflow builder. This is what it's going to look like for you if you've never opened a workflow before, just to give you guys a very, very, you know, broad overview of how this looks.
+This is what the workflow builder looks like. If you've seen any of the previous videos, right, you can go ahead and name your workflow.
+You can call it whatever you want. So let's say you're building a AI invoice agent, right? You would just call it the AI invoice agent, name it up there, add some tags to it if you're interested.
+And then that's basically all you have to do.
+Next thing you're going to want to do is hit this plus button here to start adding your first steps.
+That's how you kind of sequentially go down the line of building your workflow and getting started with actually having a functioning workflow.
+Now I'm going to hit that home button here, and I want to go back and show you guys a workflow as it is in its finished state.
+So this is a ready to go, ready for production workflow.
+And essentially what this workflow does is that it is a what's called a UGC generalization.
+It's basically a workflow generator where basically you can make UGC style ads with Sora 2, which is an AI video generation software, which is really, really good.
+It's like cutting edge right now, depending on when you're watching this video, something new might have come out to replace it.
+But at the time of making this video, this is like the most advanced AI video generation software out there.
+And then this is basically the finished workflow.
+Now, if you want to activate your workflow, if you want to actually start using the workflow, you see this little button.
+On here that says execute workflow just as simple as you might make it or might, you know, think it is you literally just click execute workflow and then it will start taking you through the workflow and start executing each individual node step by step.
+I have to upload a file here, so I can't really show you exactly how that goes.
+Let's go to one that I can show you here.
+Let's try this AI calendar agent.
+This one actually might be a little bit too much.
+Let's go try this content script.
+Writer.
+That might be a little easier.
+Nope.
+And we just need something that isn't like hooked up to an API endpoint.
+We have a ton of automations, obviously.
+And you've, if you've been inside of RNA and volt, you've probably seen a couple of those.
+Let's see.
+Let's try.
+I don't know.
+I G reels generator.
+Okay.
+This one, this one might actually work.
+Uh, as you can see, this kind of goes through schedule trigger, get rows from an Excel sheet template picker.
+Then it goes into the captions, AI agents, storyboard agent, and so on and so forth.
+We're gonna hit that execute workflow button here.
+As you can see, it does this little, uh, kind of assessing animation.
+And then once those individual nodes process, they turn green, which basically means that it was successful.
+No, just to show you this, cause I don't have my, I hooked up, or I don't think I have my API credits updated on this specific API endpoint.
+Uh, if any of the nodes aren't functioning or have an issue with them, uh, they'll turn red like this one and have this little X right here, which signals that.
+That node failed to run.
+This is how you know, you need to fix that node before it can kind of continue and finish the automation and everything else can turn green and get that little check mark.
+Like you see right there, which means workflow successfully ran how it was supposed to.
+That's pretty much it.
+If you guys also, just to give you a little bonus tip here, um, if you ever find yourself with an AI automation that you built, uh, and you want to either import that inside of somebody's business, or you just want to give it to other people, or if you just want.
+Just want to give it to other people, or if you just want.
+To save it for yourself.
+So you don't lose it on a separate platform.
+Super, super easy.
+Hit these little three dots up here, and then go ahead and hit this download button, which is how you can download that AI automation workflow or yourself.
+And then you can use it in a variety of different ways across different platforms.
+And that's how you can kind of save it as like a template.
+Basically.
+That's pretty much it for work.
+Well, if you guys have any questions about workflows, please let me know me personally, or just post them in the community and I'll go and answer them.

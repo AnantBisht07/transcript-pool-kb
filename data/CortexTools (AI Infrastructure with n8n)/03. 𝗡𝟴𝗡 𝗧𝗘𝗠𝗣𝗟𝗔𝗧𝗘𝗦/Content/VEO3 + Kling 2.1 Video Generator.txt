@@ -1,0 +1,148 @@
+# language=en
+# probability=0.9985
+
+All right, we just dropped this brand new automation inside of our school community, guys.
+And this one I think you guys are really going to enjoy.
+So Google V03 has been one of the most standout releases lately in AI video generation.
+But most people are really, really upset with either how expensive it is or how difficult it is to actually use.
+And a lot of other people are saying it just takes too long to make some of these videos in the first place.
+And that's why I went ahead and created a really useful AI automation that specifically will help you figure out how to actually get over those issues you might be facing,
+whether it's with how expensive the actual video model is or just how difficult it is to make a good output.
+This specific automation that I've created right here should fix that.
+We're going to go through this automation.
+I'm going to show you how to build it step by step and make sure you guys have full tech support throughout this process.
+That way there's no issues and you can figure out how to actually send.
+This up yourself first things first, though, this will be fully updated inside of the school community.
+So make sure to download the JSON file, which will be at the bottom of this module right here.
+You'll download the JSON file and then next big thing you'll need to do is head over to this Google sheet right here, which will also be linked on the module.
+And then you'll basically do file, make a copy and make a copy for yourself inside of your own Google drive.
+But without further ado, let's get into it.
+First thing we're going to do here is zoom in a little bit here.
+So we have a better kind of view of everything.
+We're going to be starting this on Asian with a basic select or click to test a trigger, which this is a classic trigger, really easy to use.
+And you basically just do that by hitting the plus button here, look up, uh, you know, triggers.
+And then inside of the triggers, you're actually, I believe we need to go.
+That's not how you look for it.
+We need to add another trigger and you want to trigger manually.
+This is the one that we used right there.
+So you'll go ahead and drag that in there and that'll be the first step.
+Second step here is going to be this.
+Uh,
+Google sheets node, which you're once again, going to hop into here, go to Google sheets, and then you'll be dragging in specifically the read the sheet portion or the read the sheet command, which is going to be right.
+Let's find it right here.
+Append or update row in sheet, uh, which is going to be this one right here or get, or sorry, get row and sheet is actually is what we're looking for.
+So it'll be this one right here.
+Um, get row in sheet.
+Let's go ahead and get rid of that though.
+Once you have that installed.
+The next thing.
+Here is going to be your image source.
+But before we get into that, we're actually going to go ahead and show you how to set up this Google sheets one, which is really simple.
+Basically set up your Google sheets credentials.
+And then inside of that, you'll basically pick the document, which this case is going to be, uh, this one right here, which is the VO three cling at 2.1 video editor, uh, which I'll add it right here.
+And then the next thing you'll add is this little sheet icon, which will be inside of that as well.
+Now, next big thing, pay attention here.
+This is what you're going to need to update.
+You're going to want to go to the column section right here, and then go ahead and add it and make it status and then below that, add the value to do as you can see inside of this Google sheet.
+This is where we're going to be doing most of the prompting to make these videos happen in the first place.
+They have the actual prompt right here, which as you can see, I wrote ASMR cutting video of a Lego being sliced in half by a knife, uh, kind of interesting there, but we're going to see what it generates.
+You'll see in a second.
+And then we have a status bar here where we can choose what it is.
+Whether it's.
+To do if it hasn't been done yet, or if it's done in the video has been created for it, which will cycle onto, which will happen in the later part of the automation, which you'll see in a little bit here, once that's all good to go though, uh, basically you'll do the status for the column here.
+The value will be to do, and then that's pretty much good for that.
+And you'll hit the test step button here, which will then output, uh, the actual info that's inside your Google sheets.
+This thing will read your Google sheet and output these important outputs right here, which will help you kind of see this whole thing.
+Uh, and get the info that you need.
+Now, next thing here is going to be creating an image source that we're going to actually be using to animate, which this part is actually pretty easy to do.
+I'm going to click into this inside of the school community.
+This will already be preset up for you.
+So you don't have to worry about going through and making any changes.
+But as you can see right down here, the real big change you're going to need to make is add your authorization for your API key, which is going to be the key to actually doing most of this generation in the first place.
+Now,
+what you will see on your end are going to be something like header auth or just creating a new credential in general.
+You won't have any of this set up yet.
+I'm going to walk you through step by step how to do this.
+So it's super easy.
+First thing you need to do, head over to F a L dot AI, and then inside of F a L data, you're going to want to make an account.
+You can connect it with your get hub, make your own new account, whatever that might be, just create an account with them.
+And then you'll basically put inside of this specific platform where you can actually start accessing these video models a lot easier and a lot cheaper.
+No.
+Once you're inside of this and you have an account inside of here, the first thing you're going to want to do is create an API key.
+If we had over to API keys here, this is where we can create a fully fledged API key by hitting the add key button.
+And then once you do that, you can then copy that API key, head back over to your automation.
+And then inside of the header off part, this is where the important part happens.
+You're going to hit this little edit button, go ahead and name it authorization.
+I named this one F a L just to make it easier so I could find it.
+And then go to the value part and then basically type in the words or rather the letters key or K E W key, hit the space bar and then paste in your API key.
+So K E W space, and then your API key.
+Hopefully that makes sense.
+I don't want to expose my API key, so I'm trying to be careful there.
+But if you guys have any questions about that, don't be afraid to comment them or just let me know if you're inside of the community, which by the way, if you want to skip all these steps, you can just join the school community, which is what I highly recommend you do in the first place.
+Now, once that's all set up, this will be your header off, and then basically you're going to, Oh, you won't have to do that any other time inside of this automation, you'll switch over to the F a L that you just created right there.
+And that's pretty much all you have to do.
+The rest of this is all set up with the send body here, Jason.
+And then for the value, we're just pulling in the prompt value, which is basically like that.
+You just kind of drag it into that super easy to do.
+Now, once that's all good, you'll go ahead and test that step here, which will output basically your Google sheet.
+We'll take the prompt and then create an image that we will be animating, which is really helpful for kind of how cheap this overall process is, which will then give us this response right here, which is going to be the actual output of that image.
+Now, next step here is going to be at the weight part where we're basically just kind of making sure that this doesn't fail.
+This could take a little bit of time to create the image, so we don't want it to like try to overdo itself or redo itself.
+So this kind of stops that from happening.
+And we go to the video creation.
+Now, inside of this one, there's really not much going on.
+Here, it's a get method.
+The URL, we're just basically pulling the JSON response, which in this case is this little guy right here.
+We're just dropping that right into there.
+Super easy to do and very easy to implement.
+And then once again, guys, for this one, make sure inside of your generic auth type, header auth, and then go to your header auth and then do FAL that we just created there.
+That's really important.
+Make sure you switch that over.
+Hit the test step button, and then you'll see this output right here, which will be our next step.
+Once we have that get image part.
+The next part here will be actually generating the video based on that image.
+Once again, make sure to set up your header auths.
+Go to the FAL one like we did before.
+Add that onto there, and then you'll be good to go.
+Hit the test step button here, which will then basically call on the cling 2.1 image to video model.
+And then we'll be sending some JSON down here, which for this value, it's going to be from the prompt.
+And then it's going to be pulling.
+If we look right here, it'll be pulling the item JSON prompt or get video.
+Idea, which will be basically on this side right here.
+But once again, this is already all put in for you, so you don't have to make any changes here.
+The only thing you need to worry about is changing this header off to the FAL, so that way your API key is actually being used.
+Hit that test step button, and it should output our video.
+Now, we can't really download that video quite yet, so we need to convert that video into a downloadable format,
+which easiest way to go about doing that is running it through something like this, which is going to be a wait node, a get video node,
+and then once again, set up that FAL inside of there.
+As you can see, we have a very simple URL with a JSON request ID, which is going to be coming from this little guy right here, as you can see.
+And that will be getting us all that.
+Set up your FAL.
+Everything else here should be good.
+Then it will go through an if, and that's just in case anything fails in the process.
+So that way, we don't have to worry about it looping over and over again.
+And then once it's all good to go, we'll finally get the URL for that video, which once again, we're pulling from a JSON response URL here, which will be this one here.
+And then once it's all good to go, we'll finally get the URL for that video, which once again, we're pulling from a JSON response URL here, which will be this one here.
+And then once it's all good to go, we'll finally get the URL for that video, which once again, we'll finally get the URL for that video, which will be this one here.
+And then the header auth, which is going to be the FAL here.
+Once again, make sure you change that so that way that's set up properly.
+And then for the very last one, it will output into our Google Sheets and update ours to done, which will be this little green guy right there.
+Also, one of the other things that I really want to mention is that you need to make sure that your overall balance, if you see right here at the top right, make sure that's updated.
+So that way, you know, you have a credit card in here, and it will actually have enough money to do some of these things.
+If you have a test that you might want to run with this, it is still very, very cheap guys, like per video.
+I want to say it's only a couple of cents per video, which is incredibly cost effective and affordable.
+So make sure you have a credit card and put it in here with a little bit of money just to top it off.
+So that way the API can actually generate the videos.
+And then now let's actually show you the outcome of this and show you what it generates.
+So this is the video of the Lego being sliced in half by a knife.
+As you can see, this is pretty impressive.
+How?
+hyper realistic this looks and just kind of how good it looks too right it's kind of slicing it
+right perfectly down it'll pretty satisfying and again there's so many different things you can do
+with this there's so much potential and honestly let me know what you guys end up creating i always
+love seeing kind of the stuff you guys end up making with automations just like this one once
+again guys if you have questions don't be afraid to ask them if you're inside of the school community
+you can basically just hop into this module download this and set this up and you should
+be pretty much ready to go hopefully this was helpful once again if you have questions hit that
+subscribe button if you're watching on youtube if you're inside of the school community i'll
+see you guys back inside there make sure to join if you haven't already

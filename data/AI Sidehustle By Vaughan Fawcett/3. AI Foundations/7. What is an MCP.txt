@@ -1,0 +1,100 @@
+# language=en
+# probability=0.9922
+
+Today, we're diving into the Model Context Protocol, or MCP,
+one of the most significant advancements in LLM integration
+released by Anthropic in late 2024.
+So what exactly is MCP?
+At its core, the Model Context Protocol is an open standard
+that enables seamless integration between AI models like cloud
+and external data sources or tools.
+It's addressing a fundamental limitation
+that has held back AI assistants from reaching their potential.
+Before MCP, connecting models to each new data source
+required custom implementations, which can get expensive.
+MCP solves this by providing a universal, open standard
+for connecting AI systems with data sources,
+replacing fragmented integrations with a single protocol.
+This means we can give AI systems access to databases,
+file systems, APIs, and other tools
+in the future.
+in a standardized way.
+Let's break down the architecture.
+MCP follows a client-server model with three key components,
+hosts, clients, and servers.
+Hosts are LLM applications like Cloud Desktop
+that provide an environment for connections.
+Clients are components within the host
+that establish and maintain one-to-one connections
+with external servers.
+Servers are separate processes
+that provide contacts, tools, and prompts to these clients
+exposing specific capabilities through the standardized protocol.
+Let's dive deeper into the five core primitives that power MCP.
+These primitives are the building blocks
+that enable standardized communication
+between AI models and external systems.
+Servers support three primitives.
+First, prompts.
+These are instructions or templates
+that can be injected into the LLM context.
+They guide how the model should approach certain tasks or data.
+Second, resources.
+Structured data objects that can be included
+in the LLM's context window.
+They allow the model to reference external information.
+Third, tools.
+Executable functions that the LLM can call
+to retrieve information
+or perform actions outside its context
+like querying a database or modifying a file.
+On the client side,
+there are two primitives that are equally important.
+First, the roots primitive.
+Think of it as creating a secure channel for file access.
+It allows the AI application to safely work with files
+on your local system,
+like opening documents, reading code,
+or analyzing data files
+without giving unrestricted access to your entire file system.
+Second, the sampling primitive.
+This enables a server to request the LLM's help when needed.
+For example, if an MCP server is analyzing your database schema
+and needs to generate a data,
+you can ask the LLM to generate a relevant query.
+It can ask the LLM to help formulate that query
+through the sampling primitive.
+This creates a two-way interaction
+where both the AI and the external tools
+can initiate requests to each other,
+making the whole system more flexible and powerful.
+Now the real power of MCP becomes clear
+when we consider the n-by-n problem it solves.
+Previously, integrating n different LLMs with n different tools
+required n-by-n different integrations.
+With MCP, tool builders will implement one protocol,
+and LLM vendors like Anthropic implement the same protocol,
+dramatically simplifying the integration landscape.
+Let's look at a practical example using Cloud.
+When we need Cloud to analyze data from our Postgres database,
+we don't need to build a custom integration.
+Instead, we can use an MCP server for Postgres
+that exposes database connections through the protocol's primitives.
+Cloud.
+Through an MCP client, can then query the database via MCP server,
+process the results, and incorporate an insight into its responses,
+all while maintaining security and context.
+The ecosystem is growing rapidly.
+Developers have already created many integrations using MCP
+for systems like Google Drive, Slack, GitHub, Git, and Postgres.
+There are SDKs available in multiple languages,
+including TypeScript and Python, making it easier
+to implement in various environments.
+Looking ahead, MCP is positioned to become a foundational technology
+in the AI landscape, particularly for building sophisticated AI applications
+that interact with diverse data sources and tools.
+The open-source nature and growing ecosystem make it accessible
+to developers of all sizes.
+If you like our videos, you might like our system design newsletter as well.
+It covers topics and trends in large-scale system design.
+Trusted by one million readers, subscribed at blog.bybaiko.com.

@@ -1,0 +1,158 @@
+# language=en
+# probability=1.0000
+
+Hello and welcome to this lesson.
+We're going to be using Google's Natural Language API
+in order to extract entities from our queries.
+Before diving in, let's start by explaining
+what entity extraction actually is.
+We did cover most of this in a previous lesson,
+but just to kind of summarize,
+entity extraction is supervised machine learning problem
+and it involves feeding a model with labeled examples.
+The outcome of the model is to enable the API
+or the model itself to be able to read text
+and understand real-world concepts.
+And those could be people, locations, organizations, events,
+in other words, extract entities from the text.
+And this is the third phase of natural language processing
+and building compiler systems,
+actually understanding the text to a degree
+of mapping it to real-world entities.
+When we're training a model,
+we could do a customized training set
+to find names of people in news articles, for instance.
+And the training data would include articles
+where names are already highlighted.
+By analyzing these examples,
+the model learns to identify patterns
+and replicate them to find similar entities
+in new text that it hasn't seen before.
+And that's how entity extraction models work.
+They have seen enough text that now when they see new text,
+they know what entities to pull within their database.
+And this is extended, of course, to other types of entities,
+and constantly evolving to include
+what we consider real-world entities.
+And it is amplified to include more training examples
+and more data,
+so the model has reinforcement learning as well.
+For us as digital marketers, that can be very useful
+because we can actually understand the different entities
+that make up a topic.
+We can tie in with something that the user types,
+different real-world concepts that exist
+that are very relevant to their query.
+Google's Natural Language API draws from a vast library filled,
+Google's Natural Language API draws from a vast library filled,
+with knowledge about language structure,
+grammar structure, sentiment, and real-world entities.
+With that API, you can analyze entities
+and also analyze entity sentiment.
+The analyze entities model identifies and classifies
+named entities within the text that you provide.
+These entities can be people, organizations, locations,
+dates, events, works of art, and more.
+The API response of each call also provides additional data,
+things like the entity types.
+So for each entity, the API maps a type that can be a personal organization and so on.
+It provides a salience score or otherwise a prominence.
+So this is a score that indicates the relative importance of this entity
+within the context of the analyzed text.
+And scores typically mean that the entity is more prominent.
+One caveat here, this is more important whenever you have a longer piece of text
+to analyze, like a news article or a content piece, whenever we are working with
+queries or short form text, the prominence is not as important of a metric
+because essentially our text is very short.
+So while it can be a very prominent entity, it's just in terms of what, right?
+If it's only five words long and this entity is a prominent word within those five words,
+that means one thing.
+But if that score is the same for a piece that's 1000 words long,
+obviously that makes it a lot more important in the scale of the text that is being analyzed.
+There's also from the API,
+a number of APIs,
+entity mentions and mention variations,
+which means that essentially the API understands how a different entity can be referenced throughout the text.
+So Barack Obama, for instance, could be referenced like the former president.
+It could be referenced as Mr. Obama and so on.
+And all of these will be recognized.
+Again, this is something that's very useful for long form text and not as useful when we're doing query entity extraction.
+And there's also Wikipedia links or other data,
+which can be very useful for us to understand the overall,
+the overall importance in the real world for the entity that we have discovered in the queries.
+Now let's go through the process of extracting entities using the Google natural language API.
+The first thing that we need to do is to get our API key.
+Essentially, whenever you open a Google cloud project,
+you can navigate to the APIs and services menu and then navigate to credentials.
+Very important note in order for you to be able to create credentials for, you know,
+for the API,
+for the API,
+for the API,
+for a particular API,
+it has to be enabled beforehand for that project.
+And that project also has to have billing enabled.
+So you need to be able to be charged for it and you need to have a project.
+Then you choose which APIs are going to be used in that project.
+And then you create an API key.
+You click on create credentials and create an API key.
+Once your key is created, you just copy it.
+So there are actually two ways that I want to show you.
+On the ML for SEO website, there is already a template for you to do entity extraction
+no code.
+So the template is there.
+You can just grab it and enter your keywords.
+But of course there are other data points that you can use and we will have other lessons
+on the academy that walks you through how you could potentially extract entities from
+all of these different data points.
+The process to follow along on using the no code template is in a blog that's already
+on the ML for SEO website.
+But essentially, it's just a simple process.
+You input your keywords, you run the script via the menu to extract the entities from
+the content and you get the entity data automatically.
+You don't need to do anything.
+The only thing that you need to do is to go into the app script as is explained in the
+blog post and to actually put in your API key so that you can be appropriately charged
+for this.
+You would put in the content column, your keywords, and you would press mark entities
+and sentiment beforehand.
+My tip would also be to ensure that your ID column.
+Is also duplicated with the keywords that you're analyzing and that way, once you get
+the data in the next step, you will actually have an ID that is your keyword and you will
+have the entity that is identified from that keyword.
+As you can see here, we are actually receiving entities for each of the keywords that we
+have provided.
+And we're also getting the type of entity it is, whether it's an organization, whether
+it's an event and so on.
+Yeah.
+And that's great.
+So now let's look at some of the things that we can do.
+So let's say we have a keyword and we want to do a lot of work with it.
+So we can look at, you know, the number of links, the number of values, the number of
+aliens, the sentiment score sentiment magnitude, the number of mentions and the metadata and
+the type of mentions that have been identified in the keywords.
+In terms of limitations for this approach, the first one, obviously is the lack of scalability
+is also slower to perform this kind of analysis whenever you're working with a big keyword
+really recommended whenever you're working with a big keyword universe if you do just need a very
+quick and dirty quick way to just run it through like maybe 1000 or 2000 keywords then this is a
+good approach by working with google sheets you might also run into maximum execution time limits
+but essentially it takes about 10-15 minutes to analyze the entities of about 500 keywords which
+is not ideal whenever you are working with a big project let's talk about how to do this
+programmatically we're going to work with python and google colab so very beginner friendly still
+you're not going to be required to code you're just going to be running the code that's provided
+and we're going to make the same type of connection with the api getting the same type of data the
+google colab is linked from the slides below essentially we're doing exactly the same thing
+we are providing a list of keywords and we are getting exactly the same fields organized into a
+csv file so we are downloading entity sentiment
+programatically we're going to work with python and google colab so very beginner friendly still
+output and it will automatically download once that has been completed and as you can see we're
+opening this in excel and we're seeing the same id entity organization salience sentiment score
+sentiment magnitude number of mentions metadata and so the difference here is that it took us
+less than five minutes to get this data and it was for about 4000 keywords when it comes to this api
+analyzing about 8 000 keywords costs around seven to eight dollars or something like that
+but you can check the specifics on their website you can improve the speed by adjusting your
+quotas you can adjust and set up the quotas from the api and service details from your google cloud
+project these are the quotas that i have used and based on those i had no limitations in executing
+the script you might also bump into errors when extracting entity and entity sentiment in keywords
+from other languages in which case you will get an error that looks like this but this will be
+automatically deleted and you can also see that this is a wrong way of doing it and you can also
+skipped and you will still get your data regardless of whether that shows or not.

@@ -1,0 +1,159 @@
+# language=zh
+# probability=0.9785
+
+好了 接着我们可以做到这个
+我硬件一些的网站给他 他就拿那些资料
+我现在可以直接叫他
+不如你读这个Excel 然后拿些资料
+放进去Excel里面
+所以我最新的一个提示
+就是
+nowinextract.js
+instead of hardcode
+这些网站inarray
+I want to get all the link
+from the research result in the Google Sheet
+from index.js
+因为我之前Google search过在index.js
+之后就加多两个field
+in each of the row of the data on Google Sheet
+就是在最尾完了之后
+加多两个field
+就是给company name和contact email
+我就
+贴这句
+我就要给他index.js
+就是两个
+两个file
+我们就run
+其实应该给他sheets.js
+因为我这个program
+他load了sheets.js
+就是他index.js
+他load了sheets.js
+这里他说editing
+我accept了他
+他就做了什么
+他就
+收拾了一大堆东西
+然后呢
+environmental variable没转到
+package.json
+转了一点点的
+不过这些很小事
+全部accept all
+他又帮你做什么readme
+其实这些不需要
+他现在这个model很喜欢自己
+做一些多余的东西
+不过不要紧
+我们再走一次
+node extract.js
+node extract.js
+node extract.js
+node extract.js
+那就有30个website去extract
+其实他读到excel
+当我run到第11个
+他就说有error
+with status code 400
+那我就跟他讲了
+when i loop till11
+when i loop till11
+when i loop till11
+it
+or
+对了
+maybe add retry function
+对了
+可能可以加个retry fun Her
+if failed and skip
+and move to the next one
+就是你别fail了
+整个script停了
+还有
+also piece
+Write to Excel Spreadsheet immediately after getting the data
+即是我想叫它
+你lock了一个result
+你就立刻写到Excel sheet里
+不需要等到全部写完才写
+它做完一轮
+它就可以让它看看是否真的有效
+它就说Header now update with new columns
+update了
+真的可以
+结束了
+因为它contact email没有
+第二个
+又update了
+OK
+我们一直看
+等它继续update
+update到会不会停了
+刚才它无端端有个404 error
+可能我不知道API是不是有些rate limit
+还是
+因为我们Fly call现在没有付钱
+但应该它就可以用500个call一个月
+是不是
+好像是
+它free plan都可以用到多少
+500个credit而已
+我不知道会不会用完
+应该没那么快
+但是理论上是做到的了
+整个program
+我见它已经不断地update
+有些contact email拿不到
+都没办法
+现在去到第11页
+它就要retry
+我知道为什么不行了
+因为这个link in
+原来link in它应该block了这些bot
+不让你Fly call拿资料
+所以它就error了
+所以我retry了三次
+叫它还retry
+不行就move on了
+我们再等一会
+等它load完一大堆
+逢在link in都load不到
+它不让你scrap content在link in
+是做到的没有问题的
+可能有一半
+要么它是因为link in
+要么它有时有些网站
+它就
+它就拿不到email下来
+没办法了
+但是大致上是做到的
+OK
+做到的话我们最后怎样
+我们最后当然是
+push回到github
+github.github.commit-m
+就是这个是什么
+extract to spreadsheet
+然后kid push origin main
+把这些东西save回到github
+我们每做完一个大功能
+又work
+就放回来
+因为AI有机会
+始终它不是经常写得好
+有时又会写错
+那你有什么事
+都有一个save在这里
+你可以拿回code来看
+行不行
+我们做完这个
+就差最后一个功能
+最后一个功能就是
+我们现在找到一些lead
+找到一些lead
+然后extract了它的email
+然后就draft一封salesemail
+send给它
+我们就会做完最后一个步骤

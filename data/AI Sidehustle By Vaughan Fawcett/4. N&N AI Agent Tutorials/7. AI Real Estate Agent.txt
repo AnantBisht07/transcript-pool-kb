@@ -1,0 +1,203 @@
+# language=en
+# probability=0.9995
+
+So I've just built this real estate slash property investment agent which is super simple to make
+and what this thing is going to do is I'm going to give you a quick demo and then I'm going to
+show you how to build this thing from scratch so you can go sell this thing to real estate agents
+or you can even sell this thing to property investors because this is going to make their
+life 10 times easier which means you can charge them a lot of money for it. So stick around grab
+a coffee I'm going to build this thing from scratch. So quick demo what this is doing is
+grabbing the Zillow API which is like a property listing website it then cleans this data up a
+little bit puts it into a spreadsheet with all the top properties that are based on the criteria
+that we put in this edit fields node here it then uses this AI agent to work out which ones are
+going to be the best investment for us. It's going to work out cash on cash ROI it's going to give us
+an investment opportunity score it's then going to send us an email with the top three properties
+for that day and it's going to look something like this. So as you can see here it's send me a real
+estate daily updates report this is for Houston because a lot of my audience actually are in
+America and then it's give us the
+top overall properties to look at and then it's give us properties that actually have a negative
+cash flow so we should probably avoid these then give us the market averages so you know the average
+cap rate the average cash from cash monthly cash flow and then it recommends the next step so it's
+in prioritized due diligence and top performing properties reassess pricing strategies or expense
+structures for properties with a negative cash flow and we can even add a step into this where
+it'll go and book in viewings to go and see these property but for now i'm going to keep it super
+simple and i'm going to build this thing from scratch so the first step we're going to add two
+triggers this thing so we're going to add a trigger manually just so we can actually test
+this thing we can go in and press it whenever we want and we're also going to add a schedule
+trigger so we go to add another trigger we're going to go to on schedule and we're going to
+leave it as one day and it's going to trigger at the hour or midnight so i'm just going to put
+these side by side and then the next node that we're going to add is a edit fields node now
+don't let this confuse you an edit fields node is basically just to tell the next step which is
+when we use the api to go and grab data from these property listing websites what things
+we're actually looking for so if we're looking for max price minimum price how many bedrooms how
+many bathrooms so we're just going to fill these fields out now and the way we know what to fill
+these fields out with is we're going to go and get the api for zillow so this is zillow it's an
+online like property market we can list houses for sale or for rent but in order to get an api for
+this you actually have to apply for it it actually takes a few weeks but don't worry i've got a
+little cheat code for you guys to get the access to the api straight away so we're going to go to
+this website so i'm going to go to rapid api and you're going to want to make an account but we'll
+do that in a second you're going to go to api hub and then you're just going to search zillow and
+we're going to go to this second one here the one by sabri and then it's going to give you your api
+key i'm going to have to blur this out so everyone doesn't run up my api key but we're going to need
+this api key in a second to make sure you copy this and put it somewhere and then we're going
+to go to this we're going to look at the end points at end points are you know what specifically we're
+using that api for so we're going to go to search because we're going to be using the search function
+for this and then we're going to go to parameters and parameters don't worry you know big words a
+lot of people don't explain this
+properly but parameters are just like the things from the website that we want to go and grab and
+use inside our agent so we're going to use things like location and we're going to use things like
+max price minimum price so we just scroll down a little bit so we can see this price max and we
+also have price minimum we're going to grab these so when we're inputting these in a minute and
+you'll see what i mean make sure we have the fields exactly the same so no capsules or anything
+or make sure we put the underline here otherwise this isn't going to work but you'll see exactly
+the same so the first field we're going to add is location so we obviously you know want to know
+where the property is so for just for the purpose of the example on here the location is houston
+texas so we're just going to put houston texas in this field here and we're going to drag these
+in in a minute once we put the next one in and then for sale so whether it's just fail or for
+rent we're going to put status so we're going to put it exactly as it is their status then we're
+going to add another field and we're going to put price min another field price or max then we're
+going to put price max and let's have a little look at some more so let's look for bathrooms
+so baths max here we can see in baths min so let's copy and paste this in baths min i'm going to put
+two and in price max so this is what we're you know max willing to pay for a property so we're
+going to go 400 000 price mean let's go with 150 000 and we're going to put for sales so let's
+just make sure we're putting this for sale correct how do they spell it inside here so they put four
+with a capital s sale so let's do it exactly as it is for sale and then we're going to put
+sale and then we can have a look and see is it a multi-family property so let's have a look here
+and then we're going to use this one so it is multi-family so i'm just going to copy and paste
+this add another field and with these ones as well because these are numbers we're going to
+change these to number same with this one and then for multi-family we're going to put true
+and then we're going to click out of this this can be enough for now and then the next one we're
+going to add the http request we're going to add a http request node and then the url we're going
+to copy and paste this in and i will just you know you can just look at it in the video if you
+can't find it inside the rapid api account we're then going to add an authentication so we're
+going to add a generic type we're going to add a header auth and this is going to be our api key
+so we're going to add new credential we're going to put the name is going to be this here so it's
+going to be x rapid api.host we're going to go back we're going to put this in and then obviously
+this api key is going to be what is below it so i'm going to change this api key so there's no
+point trying to run it up and then you're going to press save i've already added mine so we don't
+need to do this we're then going to send some query parameters so this is what we want the api
+to go and grab essentially these are just going to be exactly the same as what we put in the edit
+fields node so first we add location so we're just going to test this to grab these and put these
+through and the next one was price so let's just we're going to run the node and test it to grab
+some data so we're going to do location
+and then the next one was status then price min price max so let's do that we're just going to add
+these as separate queries by the way so it's going to be status and then add another one price or
+min and then add parameter price max and then we had what was it it was baths min and is multifamily
+so baths on min is multifamily was how it's spelled let's have a little quick look yeah so
+that's correct so let's try this now let's execute the step
+let's see if we got this wrong ah it's because we didn't put the htp request before so let's copy
+the whole thing try that again see if this works okay so the issue was we forgot to put this search
+question mark at the end um but it's working now so as you can see here we've got these
+come through let me put in the last one and this has
+automatically filled them out for us which is perfect so we've got some data coming through now
+just copy this url as it is and then we now need to drag this location into location we now need to
+grab this um status and put it to status and then we need to do the rest for the the rest of them
+as well so price min price Max and then bassman we're going to add two is a multifamily true and
+then we're going to execute this step and we should get loads of data coming through now so
+here I think maybe more so we now need to clean this data up because you know we don't need all
+these things like lot area unit we're going to need some of them like price change price the
+hdp these are irrelevant to us we don't need all this data so we just want to clean it up and only
+select the piece of data that we want out of this and feed that to our AI agent so next in order to
+clean this day you're up we're just going to add a split node so we're going to go split out I'm
+going to leave it as results I'm going to drag these results in here and we're going to pour no
+fields I mean execute this and we now have 41 items coming through instead of about 100 on this
+side so that's cleaned up quite a bit and now we've only got like relevant pieces of data so
+now we're just going to add another edit fields though because we want to get a little bit more
+data from this API that's pulled through in order to make good investment decisions so we can pick
+some of these for example you know this one where it says there's one called zestimate which is like
+the estimated rent that Zillow suggests that they might charge this property that's useful
+data to us so we want to map this into here so we can feed this to the agent so it's got enough
+data to make decisions because what we give it before when we did the first edit fields we just
+give it like location bathrooms price main price Max which isn't enough data for the agent to make
+a good decision so now we've got this data back from Zillow such as address and everything like
+that we can now map this out and give it to the agent in a much better form so let's do that so
+first we're going to do address and it's going to be a string and the value because we've got like
+we've got like zip code country all separately we can aggregate this into one sort of field instead
+of having the address all separate so I'm just going to open this box up here and what we're
+going to do is we're going to click on this and we're going to drag these fields into it so we're
+going to create add a field we're going to drag street address first so it's going to be street
+address we're then going to do I don't know you guys in America actually for adjusted so it'd
+be zip code next I think then we're going to do state afterwards so it's going to like that
+and then we're going to do and we can do country as well see country USA so let's do that so now
+we've got all these under one form now so it's going to look like this so we look at it you can
+see the full address like that which is much better than them all coming in a separate piece
+of data if that makes sense so the next one state is home state is for sale we want to know whether
+it's for sale or not so we're going to put home status and we're going to drag this value in here
+a size and then because we have these square thoughts separately so we've got the measurement
+and the actual lot area separately we can do the same as we've done with address we could put the
+lot area value and then we can put the unit next to it so we know exactly so then it's going to
+come through looking like this it tells you exact square thought I'm going to add another field
+let's add price so the price let's look for that so here's price another field we're going to do
+rent now Zillow doesn't actually explicitly say this is a run estimate but it that's exactly
+what it is where it says Zestimate here I think it makes sense zesty actually means something else
+in the UK but let's not get into that then we're going to add three more fields so we're going to
+do price reduction so we want to know if it's been recently reduced in price so we're going
+to do price reduction I'm going to drag this one in here so we can see it's been reduced by five
+thousand dollars price reduction and this will come up red sometimes as well as you know not
+all properties would have a price reduction but we want to know if it has because it's going to
+indicate to us that this might be a price reduction and then we're going to drag this one in here so
+it'll be a good investment if we're in our baths so this can tell us the number of baths we've got
+so we've got two and then we're going to add bedrooms so we're going to put beds drag this
+in here and then that should be it for this node so let's execute this step and here we go we've
+got some data coming through so we still got 41 items coming through if we look at the table so
+the next node this is just so we can do our calculations so we're going to add a code node
+now don't get scared because it says code I'm going to give you this already wrote but basically what
+this code is doing is working out all
+the calculations that a property investor might do such as ROI on property the cash flow net cash
+flow cash on cash and the cap you know the market averages things like that so you can see here I've
+just put it in so it's going to tell you the interest rate the long term closing cost percentage
+maintenance rate property tax rate so this is all information that we want to work out essentially
+the number of monthly payments the mortgage and then this just formats it in a way that the agent
+can easily understand and then what we want to do once we've got this information we then want to
+fill this out inside a Google Sheet so we're going to go in here and we're going to go in here and
+we're going to go Google Sheets we're going to do append or update rowing sheet and then you're going
+to create a sheet I've already created this but we're just going to go I've created one called
+real estate deals I'm going to do it from scratch just so you guys can see so I'm going to go to
+sheets don't want to leave anything out for you guys now do I so let's just show you from scratch
+so I'm going to do real estate test so let's call it and then we're just going to back out of this
+because it probably won't refresh so let's just let it refresh go back to it we're going to leave
+this as it is we're going to choose a list you can see it here real estate test oh I'm absolutely
+messed up just going to select it and then sheet one is just like what it automatically does so
+just select that and then we're going to map these manually so I'm going to execute the previous nodes
+and then we're going to map them automatically so I'm going to keep all these because these are
+what I actually want to look at so I'm going to map it automatically execute step and then we
+should see this Google sheet get filled out with all this data here so let's have a look
+and there we go so we can look through the sheet we can even give the sheet to AI and you know get
+it to refine the state or even further but it's got all the best properties
+it's got the rent estimate down payment the interest rate the loan amount the costing amount
+total cash required one every all the values you want basically to look whether we should invest
+in these properties we're not done just yet we then want to add another node that goes from here
+and this is going to be the AI agent node so we're going to add AI agent we're going to do define
+below and then we're going to add another node now first of all we need to clean this data up in order
+for the AI agent to understand this we need to add an aggregate node and we're going to put individual
+fields all into one date
+data list so it puts all this data under one list right to understand we're then going to add an AI
+agent so we're going to add it here I'm going to define this below and then we're just going to go
+to this add option here add system message and this is just to make sure it knows who it is
+so it doesn't forget who it is and said you're a professional real estate investment analyst
+generates concise daily reports gives it its role basically tells it you know you keep it concise
+use the date and time in this format and this thing is almost ready to go and if you just
+want this thing ready built already I'll leave the link in to my school community
+below we can get this template just ready to plug and play you can download this without all the
+hassle but I did want to show you guys I didn't want to you know hide the source from you I want
+to show you how to build it from scratch as well but you want to take you know a quicker route you
+can literally just download this thing straight from our school community and it'll be ready to
+use we're ready to go sell to businesses but let's execute a step now and test it so we haven't given
+it a brain yet so that's why I'm cutting this error so we need to give it a chat model so we're
+going to use open AI because that's what I like to go with and then we can use any of these 4.1 mini
+is fine too
+as it is we need to give it a memory a simple memory of five and I'm going to do this as defined
+below and we're going to give it the key of data here we're then going to give it access to the
+Gmail tool so we're going to search Gmail we're going to do it leave it as send message we're
+going to put your email in here so we're just going to use my email and then we're going to
+press automatically select so we're going to let turn this to text as well if you don't want the
+email coming through as HTML you can leave the message as automatically defined by the model
+and then we're going to execute the step oh wait we need to go back and we need to
+execute
+this and then this should work from here so it's saying the email has been sent so let's double
+check this thing actually worked and as we can see it has sent us the email that I showed you
+at the beginning of this video so this thing works beautifully and it's a super simple build
+so there's not much technicality to this at all I'll give you the prompts for this you can go build
+this yourself but I hope you guys enjoyed this video you can sell this for a lot of money to
+people if you want more videos like this drop them in the comments and I'll make them for you
+so see you guys in the next one

@@ -1,0 +1,38 @@
+# language=en
+# probability=1.0000
+
+Okay, let's go through this other example here. Now this is an example of an email
+copywriter custom GPT that's also created for the AI Year Summit GPT bundle that I've created.
+One thing to note that makes this a little bit different from the other example is that it has
+an attached knowledge doc that goes with it. So we want to make sure that we reference it by name
+when we go through and start to give it instructions. So let's see here what we've done.
+First and foremost, we've done the rules, copy and paste it in. Then we open up with that opening
+tag, exact instructions, and those alligator mouth brackets. And then we go into part one,
+details. And here I've said, you're a professional email copywriter GPT for hosts of virtual summits
+or bundles. I've told it for its information, what is a summit or bundle? Then I've told it,
+the host will give you this information about themself and the summit or bundle.
+Which you will use to write the emails below. This all comes from the workbook that the user has.
+So they have filled out a workbook with the basic information and then they can copy and paste it
+and put it directly into this custom GPT. But it's important that we let the custom GPT know what
+it's going to get and what it can expect. It will take liberties and it will kind of like fill in
+the blanks if you forget something or spell a word wrong, but you want to really be clear about what
+the intent is of the user and what the user expects to get back. So I've told it what it's
+going to get. And then I move into the step-by-step tasks. And again, before you begin writing,
+take a deep breath and review the attached document called and I've named what it is,
+along with the tone of email, which I've noted up here, which the user will give them.
+And the content the host gives you, please write these emails for the host. Number one,
+you're just going to be reading as the content of the email and the content of the host will give you these emails for the host.
+job is to write five distinct and friendly emails with three subject lines in the host tone. Then
+I've given it some directions on what I want it to do and what I don't want it to do. And then
+I've outlined specifically the emails that it's going to write, what they do, what the expectation
+is of each one. And I've even said, list all the speakers. So I've given it some directives so that
+it doesn't cut corners. Sometimes it'll cut corners or if it sees a list of something, it'll take like
+two or three as an example. It'll just pick and choose. So I wanted to make sure that it lists
+all of the speakers. And then number two, after you write the emails, ask the host if they want
+a few more email options or any editorial changes in tone or language. Then I move on to the next
+section, avoid using these words or phrases, then the consequences, and then I close the exact
+instructions tag. And that
+is it. So that's the second example that I wanted to show you, because again, this one has a
+knowledge base and it's really important to refer to the knowledge base by name so that the GPT
+knows what to do with the information that you're going to give it. Okay. I'll see you in the next
+lesson.

@@ -1,0 +1,15 @@
+# language=en
+# probability=0.9976
+
+There is a long discussion whether or not you should use robots.txt versus noindex.
+Let's imagine the following case. So Google index thousands of empty pages and then you
+want to avoid treating your website as low quality. So you want to deindex them. In such
+a case blocking them in robots.txt will be very poor solution because these pages will
+still be indexed in Google. And in such a case it's much better solution to put a noindex
+tag. So this is a short summary of robots.txt versus noindex. Blocking in robots.txt is
+used to block crawling and noindex.tag is used to block indexing. This is a very important
+difference between two of them.
+So yes.
+If you want to
+deindex your page put a noindex tag. Don't block it by robots.txt. It's very important.
+Yet it's still commonly a misunderstood concept.

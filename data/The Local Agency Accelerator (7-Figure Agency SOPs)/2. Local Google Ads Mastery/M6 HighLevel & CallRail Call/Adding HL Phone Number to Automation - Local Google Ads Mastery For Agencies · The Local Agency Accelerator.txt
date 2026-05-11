@@ -1,0 +1,34 @@
+# language=en
+# probability=0.9995
+
+all right you guys in this video I'm gonna go over how to set up an
+automation for your high-level dynamic tracking numbers now if you don't use
+high-level you can go ahead and skip this video this is just for high-level
+users out of track conversions for your dynamic tracking numbers for Google Ads
+so what you're gonna do is go ahead and set up an automation so if you use
+high-level you already know how to do this you're gonna go to automation then
+click create new from here you're gonna get into your workflow and you're gonna
+click add new trigger and you're gonna type in call status which is right here
+then you're gonna do add a filter you're gonna do call direction is incoming
+because you only want to track conversions for people of incoming phone
+calls then you're gonna add another filter and you're gonna do in number
+pool and then here you would select your clients dynamic tracking numbers so
+we're gonna hit save trigger now whenever somebody calls those numbers
+from your landing page you're gonna get to you're gonna set up actions for
+whatever
+you want to happen then the main thing we want to happen is for a conversion to
+trigger inside of Google Ads so what you're gonna do is type in add to Google
+AdWords so right here okay and here once you set up lads that should pop up
+here so we can see here phone call lead you can just click it high-level wants
+you to do other and then you have to type it in exactly as the name is
+spelled out in your Google Ads account trick here is if you have it already
+there just click it first and then click other and it's already spelled out
+there for you and then just click save action and that is how you set up
+conversion tracking in another video we show you how to create the actual
+conversion action but for high level users this is all you have to do is up
+to you and your agency whether you want to like send a text or use pipelines and
+stuff and but this is essentially how you track conversion actions other things
+you can do with high level is like send a text to your client or send a text to the person to call it
+calling or you know trigger a slack action or whatever you want the possibilities are
+endless here so again this is just a brief overview of what you can do with
+high level if you guys have any questions please let me know

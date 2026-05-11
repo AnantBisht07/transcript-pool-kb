@@ -1,0 +1,59 @@
+# language=en
+# probability=0.9995
+
+All right, so the first thing that we're going to want to do is get our DaVinci set up so that we
+can use it. Now, if this is your first time using DaVinci, it's going to prompt you and ask if you
+want to copy over your shortcuts from another program like Premiere or Final Cut. Look, the
+best thing that I can say is learn the DaVinci shortcuts. Even though it might be faster at first
+to use stuff, when it comes to looking up tutorials online and you want to learn how to do something,
+all of those shortcuts are going to be DaVinci shortcuts. So if yours are mixed up and some of
+them are like Premiere and some of them are, it's just going to be confusing in the long run. So
+trust me, when you're setting it up, stick with the DaVinci shortcuts. Now, the next thing I want
+to talk about are some of the preferences that we have to make sure that our editors have so that we
+can get consistent colors or consistent, you know, just a bunch of different stuff. So the first thing
+that we're going to do is you're going to go over to your system settings. Now, all the stuff that
+we're talking about, we're using Mac. If you're using PC, it'll be a little bit different. If you
+want to look up those shortcuts, just look it up online. You'll be able to find that conversion
+pretty easily. So first thing that I want to talk about is the DaVinci shortcuts. So if you're
+going to want to do is go and set up our DaVinci preferences. So we're going to go to DaVinci
+Resolve preferences. And on this left side here, we're going to go to general. And the very first
+thing that we want to make sure we have checked is use Mac display color profiles for viewers.
+And then underneath that, this is new. This just came out in this most recent version that we're
+using. Viewers match QuickTime player when using Rec. 709 scene. Now, these are the stuff that
+we're going to need in order to make sure that when we're playing back our footage,
+like after we've exported it, it's using the right color profile. I don't want to get into it
+too much, but ultimately this is going to help your timeline look like your export so that when
+you export everything, it's going to match with the colors. Because if we spend all of this time
+learning this cool software, and then it just looks different when we export it, that's not
+useful to us, right? Now, those are one of the only things that we actually go in and change
+as far as the settings go. Everything else, we pretty much leave to default. If you have
+different settings that you're wanting to use, of course, you can go ahead and change that yourself.
+But again, for the most part, we just use our default settings. Now, another thing you'll find
+with DaVinci is that it'll start using up a lot of space. As you're rendering out stuff, as you're
+editing things, you're going to have this huge render cache that's going to fill up hundreds of
+gigabytes of space on your computer. And you're not going to know where to find it or where to
+clear it. So let me show you how to do that. First, we're going to go over into playback.
+And then down here, there's a little setting that says render cache. This is going to change
+when DaVinci actually renders stuff. So you can use smart, you can use user, just depends on the
+length of your machine as far as what you want to use. So just play around with the different
+ones. Now, if you want to actually delete your render cache, you're going to see this button
+that says delete render cache, all or unused. This seems like such a great option. You can
+just click it and it'll just handle it for you, right? But for some reason, it doesn't. It doesn't
+just handle it for you. It doesn't clear everything. So what I like to do is I like to go
+to manage render cache. Now you're going to pull this up. Once you pull it up, it's going to have
+a list of all of your projects. And on the right side, it's going to have all of the render
+cache. As you can see, I've just wiped this. So I have nothing in this category, but you will
+find projects that are like 300 gigabytes or just an insane amount of cache, right? Now, one thing
+to note, if you are using DaVinci cloud, there's this little tab right here that says all local
+network cloud. So make sure you're clicking all so that you can see all of your render cache and
+you can see all of the render cache. And you can see on my machine, I have no render cache for any
+project right now, because again, I just wiped it before this. So this is where you're going to
+find a lot of that stuff. And you can go ahead and delete the render cache by clicking the box.
+You can go ahead and you'll click which ones you want to delete. And then you'll do clear
+selected cache. Once you do that, it'll be nice and easy. It'll go down to zero and you will have
+way more space on your computer. Now you're going to have to do this pretty regularly. So don't
+worry though. Clearing the cache isn't going to have any negative effect on your projects. It's
+not going to delete files or anything like that. At the very worst,
+if you delete something that you weren't meaning to, it's just your timeline is going to be slow
+for a little bit while it's rebuilding that render cache. Again, it's not a big deal. It's okay.
+DaVinci is really stable when it comes to this stuff. So it'll easily just rebuild everything.

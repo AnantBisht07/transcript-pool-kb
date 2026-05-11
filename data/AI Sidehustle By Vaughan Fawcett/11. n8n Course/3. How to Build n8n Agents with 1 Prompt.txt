@@ -1,0 +1,66 @@
+# language=en
+# probability=0.9990
+
+So today I'm going to show you how to build NAN agents with one single prompt and we're going to
+use this using the Claude MCP for NAN. Now this might seem a little bit technical but I promise
+you a complete beginner or 11 year old can do this with the right instructions which you're
+going to get today. So I'm going to show you how to do that. So I'll drop this link below the video
+but first of all we've got to install Node.js. Now I don't exactly know what Node.js is but
+essentially it means that we can use this coding language called Node anywhere on our Mac so you
+don't need to know anything about it but you can press get Node.js. You're going to make sure it's
+on your version whatever you're running on whether it's Windows, Linux, Mac. I'm on Mac. I already
+have this installed but you would literally press install there and then once you've installed it
+will show up in your downloads up here and then what we need to do next if you're on a Mac you're
+going to open up the terminal app. Now this might seem a little bit technical but I promise you it's
+super simple. So we're going to open up terminal and then once you've got Node.js installed we're
+just going to follow these instructions. So you're going to first off you're going to take this
+command here.
+And you're going to copy and paste it into your terminal. So we're going to open up the terminal.
+We're going to paste it like that and then we're going to go to the next one and we're going to copy
+and paste this and then we go to the terminal again, paste, press enter and then we're going to go
+to the next one, nvm install. Now I already have this installed so I'm not sure what it's going to do
+whether it's going to break my existing version but it's redownloaded and it looks like. And then
+the next one we're going to do it again and then we're just going to go with the last one and then
+that is all set up.
+There we go. Now we can get to the fun part. So next in order to use the NAN MCP, we're going to have to use
+Claude. So Claude is $20 a month for the version that we need that's going to allow us to run this. But all we're
+going to do is type in Claude download and then you're going to download this app from wherever
+computer you're on onto your computer and then you're going to have something that looks a little bit like
+this. And then once you're inside, we're going to go into here. We're going to go to settings. We're going to
+go to developer and then we're going to edit this config. So you can see mine's already running here, but you would
+want to edit this and then you're going to paste this piece of code and it's going to show up now and press edit
+config. Then you're going to open this folder up and you can open it with a text, a simple text box or whatever
+platform you want to use. And you're going to take this piece of text here. So you're going to put your own
+details in. So what we're using is from this. So if we go back to the where we actually found the guy who
+shared this how to make the NAN MCP, you're going to copy and paste this full config here. So not this one. We
+want the full mode.
+So you're going to take this.
+You're going to put your NAN URL. So we're going to NAN. I'll show you what that is. So it's everything before
+workflow. So for me, it's this URL before workflow. You're going to take that. You're going to put it in this
+section here. Mine's already in there. And then you're going to get your API key from NAN here. So we go to
+settings, NAN API key, and then you're going to create your API key. You're going to copy and paste the long
+number it gives you. And then you're going to paste it here. And then we're just going to press file and then save.
+We're going to click out of this.
+And then you might need to
+restart Claude. So I'm not going to need to already have installed, but restart Claude the app. And then when you go
+in a chat, you'll be able to see this. So we just go in a random chat here. For example, you're going to see this NAN
+MCP here, but we're not done just yet. We're nearly done. So what we need to do now is create a custom project. And
+we're going to call this and go to new project. We're going to call it NAN builder. I'm going to create the
+project. And then we need to give it some custom instructions to make sure it doesn't run into any errors. So the
+instruction we're going to use, we're going to use the ones from the website that are provided. So we go down here, scroll down a
+little bit. It gives us this full instructions to give to the Claude projects. It basically just says, you know, execute tools
+without commentary. You must validate them first to make sure it doesn't give us any errors in the build. And it basically tells it
+what tools to use and just make sure that it actually works before it gives it to us. Now, don't get me wrong, you will get
+times with the template won't work straight away. What I found is you just go, it's not working and it fixes it almost 99% of the time
+straight away. But it doesn't work. And it fixes it almost 99% of the time straight away. And it fixes it almost 99% of the time straight away. And it fixes it almost 99% of the time
+straight away. And it fixes it almost 99% of the time straight away. And it fixes it almost 99% of the time straight away. So you're going to copy this off this
+GitHub repository. Just press copy. We're going to go back to Claude. We're going to put this in the instructions. We put that in here. We're going to save
+instructions. And then we can literally just type what agent we build now. So quick outfit change to the camera died. But now I'm going to show you exactly how to do this. So I've just put this one prompt in. I want to build an agent that creates football data and creates bets. Now this is super simple. What I would usually do to build a better prompt is I would use the GPT voice mode on my phone. So it's the white button in the corner. And then what I'll do, I'll just say I want to build an agent that does this blah, blah, blah. It's then going to give me a prompt which I can then put into here and it's going to give me much better answers. But for the purpose of the video, I just wanted to show you what agent I'm going to use. And I'm going to use the GPT voice mode on my phone. So it's the white button in the corner. And then what I'll do, I'll just say I want to build an agent that does this
+one line prompt to create an agent. And what we can see here, because it's got the NAN MCP installed here, what you used to do in the past is hallucinate, but now it has direct access to everything that's inside NAN. So it's going to validate it against the nodes that actually exist in NAN. And we can also see what it does with the MCP is it searches any templates that might be similar to what we want to build already. So it will save us a lot of time. So that's what it's doing here. And you'll see it go through these. And then once it's finished, it's going to give you a setup guide. And it's also going to give you the complete
+some file for it. So we click on this, we can download this file directly. So we press download as JSON. And then what you do with this file, it already exists, but I'm going to redownload it. But then what we do is we go to NAN, we go to add workflow personal and open up a blank workflow for you just like this. And then we're going to do import from file. And then that file that we just downloaded from Claude that it built for us, we can import into here. And we have a agent that is ready to go. Now this might need a little bit of configuring, you might need to put your API keys in, you might need to change some things. But
+as a start, you don't need to build this in from scratch anymore. You can just sort of edit it and troubleshoot with an already built workflow, which is absolutely amazing. So to summarize the whole video, install NodeJS, install the packages on terminal, you just copy and paste the commands from the NodeJS website, download Claude, make sure you're on the 20 quid a month or 20,000 month subscription, you're going to go to your settings here, you're going to go to developer, edit config, paste that piece of text from here that I'll show you. So you're going to put this in, make sure you put your NAN URL and your API key in. And then you're
+key from NAN which I just showed you press save restart the app go to make a custom project the
+NAN up here projects you're going to put them instructions that you copy and paste here
+save it and this thing is ready to go you'll be able to build an agent with one prompt and it's
+as simple as that if you have any issues or you struck them with anything put them in the comments
+and I'll answer every single one so see you guys in the next one

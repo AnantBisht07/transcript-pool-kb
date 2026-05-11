@@ -1,0 +1,134 @@
+# language=en
+# probability=1.0000
+
+All right, guys, this is V2 of the static ads generator
+where we're able to generate new concepts, okay?
+So you can see now we have these two panels.
+So version one focused on remixing existing ads like this.
+So you would take an ad
+and get just variations of the same ad, okay?
+Now we have a new tab, which is called concepts.
+So before I get into that,
+what I want to do is show you the brand setup.
+And what you'll see over here is this concept library.
+So the app is gonna come pre-loaded
+with these 17 different concepts, okay?
+That have different images.
+So for example, if we scroll down here to the bottom,
+these X reasons why slash listicle.
+If I click into this,
+we can see there are five examples
+so I manually uploaded these examples here.
+And so this is what the app is using right now.
+Now, if you want, you can disable these
+and then the AI will not use these in the concepts, right?
+So it's possible you don't want some of these for your ads.
+Like maybe you don't want this doctor, right?
+So you would just turn it off like that.
+Now you can add, of course, your own concepts.
+I got a lot of requests,
+around, well, I wanna have these type of ads, all right?
+So you click on add concept, you give it a name,
+you upload the specific image.
+You should be able to upload 10,
+up to 10 examples of that concept.
+So the AI can learn.
+And when you do that,
+you should have something that looks like this, right?
+So we've got the concept name, we've got the example images,
+and then this is AI is gonna analyze the images.
+Okay, so that's how you disable the concepts
+that this ships with,
+and that's how you add your own concepts, okay?
+So going back to campaigns, I'm in the concepts tab.
+So the first thing that you're gonna do is choose a product.
+So you can either upload a product manually,
+or you can find it in your brand assets.
+So I'm gonna select this heater,
+the one that I've been using in this example right here.
+So it's this space heater here.
+You can try to put in a CTA or an offer.
+I'm gonna leave that blank.
+Now, below, you're gonna find the concept strategy.
+And so what this is gonna do,
+number one, if you want,
+you can choose specific ones manually
+if you only want specific concepts.
+Or if you unselect, it's gonna auto-pick,
+and the AI is gonna choose
+kind of the best,
+the best mix of concepts for your campaign.
+Based on the product that you upload,
+the profiles of your avatars,
+and the number of ads that you select,
+you'll be able to review this.
+So under the concept strategy,
+you'll be able to load in your brand profile.
+So this is from the first video or the first version,
+if you haven't watched this.
+So these are kind of the customer avatars
+for this specific brand.
+So I'm gonna load all 10 in just by clicking import.
+Now I'm gonna go below, and here's,
+you can enter how many ads.
+I'll leave it at 20.
+Here's the aspect ratio.
+And now what you can do is click on preview concept plan.
+And what it's gonna do is it's gonna clear out
+what we're looking at over here,
+and it's gonna give you kind of the breakdown
+of what it intends to generate
+in terms of the new concepts.
+All right, so since I had all of the concepts selected,
+what it's doing is it's taking those 17 formats
+and it's applying it across,
+the 20 ads that I selected, right?
+So if I scroll down here,
+we can see there's 17 concepts.
+And now since we have 20 ads, right,
+it's kind of an uneven number, right?
+So for a couple of them,
+there will be more than one ad, right?
+So for the press authority, that's gonna get two ads.
+For the feature callout, that's gonna get two ads.
+You can remove these if you want,
+or you can regenerate if you want as well.
+So I'm gonna leave that as is,
+and then down here,
+I'm gonna click on generate concepts.
+And now it's gonna generate those images.
+Same again as version one of the app.
+All right, and so you can see the app come back
+and now we've got a decent amount of variation, all right?
+So this is kind of an us versus them.
+This is one of those kind of iPhone or iMessage thing.
+Here is what we're calling a bold billboard.
+Here is an authority figure.
+Someone, I can't remember,
+dropped this in school as an example.
+Here is the iPhone nodes.
+Here's kind of a feature or claim callout.
+Now, this is gonna be heavily influenced
+by the examples that I have in here already
+and any that you add.
+So a lot of the examples that I included are, you know,
+these listicles and these kind of feature callouts,
+which is why some of these kind of look similar,
+to be honest.
+But it's gonna all depend on what you enable
+and what examples you have.
+So, it's gonna be really helpful to try this out.
+You upload right? I think this is a really good one right here this problem call out and when you open every image
+There's one bug that I have to fix. But what it's gonna do is give you the format give you an angle a target
+Persona, this is the bug that I need to fix and hopefully it will be fixed by the time I upload this video
+Is it's gonna give you a hook it's gonna give you a body copy
+It's gonna give you the prompt that was used and all these other details as well
+There's a couple more demos down here. This I think is kind of an ugly ad. There's a UGC product in hand again
+I've got 17 different concepts with probably 50 plus examples in the library
+You can turn those off if you want and you can upload your own
+But hopefully this is a little bit closer to getting unique
+Concepts again if you want to customize this even further have at it inside of
+Replit replit
+Made basically all of these changes for me
+I went back and forth a little bit with Claude code and then paste it in the prompts to replit
+But this should get you started on the right foot

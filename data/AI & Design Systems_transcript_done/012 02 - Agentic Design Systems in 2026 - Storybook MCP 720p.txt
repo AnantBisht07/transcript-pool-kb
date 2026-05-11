@@ -1,0 +1,183 @@
+# language=en
+# probability=1.0000
+
+With that, I want to welcome my teammate who's actually working on building
+Storybook MCP to demo this full loop to you all.
+We're pretty early on.
+We just launched early access like last week.
+So what you're seeing is a research preview and we'll continue to be iterating
+on this over the next two or three months.
+Kyle, with that, do you want to get on stage and show us what you got?
+Good thing.
+Thanks Dom.
+Yeah, I'm Kyle.
+I'm a DX engineer on the Storybook team, and we've been building an MCP server
+for Storybook that will look at your components, extract their prop types,
+their API, and especially the stories that you have, which kind of tells the
+agent, here's how to use the component.
+So if you think about it, you've put all this work into your Storybook to make
+your stories and really make sure those stories are good and well-tested and now
+the agent can take advantage of that work too.
+So I'm going to.
+I'm going to show you a demo.
+So let me share my screen.
+All right.
+So you might be seeing some Q and a in chat.
+Let me move that out of the way.
+Okay.
+You should see an app called meal drop.
+I hope.
+Yep.
+Somebody.
+Okay, great.
+If you've been in our webinars before, you've very likely seen this application.
+It's like an Uber eats or DoorDash clone that Yon, one of our Storybook engineers
+built to demo Storybook and Chromatic.
+And I've, I've modified it a little bit.
+I made it a monocode.
+I made it a repo so that the shared components are in a package, like a UI
+package, and then the rest of the app, like the pages itself is in an app.
+And I did that so that I could show you how the MCP server can work
+like across packages like that.
+So first I've got a Storybook running for my shared components packages.
+So this has like some design tokens in it.
+Of course, the button that everybody knows and loves and a whole bunch of other stuff.
+And then it is running an MCP server.
+So when you use this MCP add on, it adds a slash MCP route to your Storybook, which is
+going to redirect to the component manifest in a second.
+And so this is really the heart and soul of the work is it only works with react right now, but after we get
+through with this experimental phase, we're going to expand it to other renderers, of course.
+But anyway, what it does is this is, this is extracting all the information from it.
+And.
+The, the engineers really went ham on this thing and they built not just a JSON output, which is what the agent reads, but this nice HTML viewer.
+And so we can see, for example, like it's I'll filter down to just the infos.
+And so it's telling me, Hey, this component doesn't have a description.
+You should write a JS dot comment above the export, giving a, giving it a description so that the agent can know what this component is for, which is great advice.
+And I wish it would have had time to do it, but I think the agent will do okay.
+With that.
+Let's see.
+That's the UI package.
+That's that storybook.
+I also have a storybook for the app.
+And so you can see, this is like really just pages.
+We've got like a homepage here and we have, it looks like I have some missing global styles and we have a restaurant detail page and many others, but let's just look at that for a second.
+Okay.
+So that's our setup that we're working within this one also, by the way.
+Has a.
+Running MCP server.
+Let's just go straight to the component manifest.
+Yeah.
+So this one.
+Confirm there are two separate storybooks, one for components that are, that is a design system basically.
+And the other is like your project storybook.
+Yeah, exactly.
+And because there's two different storybooks, there's actually two different MCP servers.
+I'm going to show you that's configured in a second, but you can see that this one has like pages and then some page specific components.
+So when I'm doing this development work, then I'm about to show you should have context for.
+All of those things as it does its work.
+So let's switch to my editor here.
+So in my editor, I'm using, VS code with copilot and Claude Sonnet 4.5 as my agent.
+And so I've configured two MCP servers, one for the app.
+So that's that local server there.
+And then one for the UI that's that local server there.
+And these MCP servers, just the concept in general is a set of tools and ours have two different.
+Tool sets.
+We call them.
+So groups of tools, one of those tools is for documentation.
+And so that's going to look at the list of components that are available just in the whole thing, and then detailed information about each of those components.
+And you're going to see the agent call both of those in a second.
+There's also a development tool set, and that basically makes the agent an expert storybook developer.
+And so it can write stories like the best of us.
+All right.
+So I have a prompt here.
+Do I need to zoom in a little bit?
+Yeah.
+Can you zoom in a little bit?
+How about that?
+That's good.
+Okay.
+It's a little tight, but I think we can make it work.
+Oh, and then I also just have this really basic agents file, just telling it how to work.
+And I basically just say, Hey, use that MCP server, and then make sure to create stories.
+And then this is my personal preference, but I get the you're absolutely right.
+And all that stuff drives me nuts.
+Okay.
+It absolutely drives me nuts.
+So I have a, I have a prompt here, add a code to the MCP server and then create a story.
+Add a customer reviews component.
+It should contain multiple reviews.
+Each review should display an avatar name, star rating and review text use placeholder images and friendly content.
+So I'm going to do that so you can see right away, it's going to run the list, all components from my mail drop UI.
+And I go ahead and do that allow each time just to make sure that we actually catch that it's happening.
+So now it's going to get detailed documentation for the components that it thinks it needs.
+So it looks like it needs.
+Stars.
+I can't scroll sideways.
+Typography.
+Yeah.
+Stars and typography.
+So the list part, like it's gets you the list and now it's asking for follow-up metadata.
+So it's optimizing its own context what it asks for to to deliver the best result the fastest.
+Well, it's working up.
+Explain that a little bit.
+Without the MCP server, what it would have to do is actually go like spelunking into your node modules and just do grep searches across raw source code with the MCP.
+It has.
+Structured data that is optimized for this exact purpose.
+And so to get the broad picture, it just gets a list with bare minimum of metadata, but then to actually get like the API and the usage examples or the stories of the component, it looks at, uh, uses a different tool for that.
+And it just makes it like as optimized as possible, both in terms of time and in terms of the tokens that are consumed by the work.
+Yeah.
+And we've done a bit of research on like further token optimization with formatting too.
+Exploring.
+Yeah.
+Yeah.
+Like things as trivial or that sound as trivial as formatting, like XML versus Markdown versus tune versus JSON.
+Um, that has a pretty distinct impact in our evals on like how quickly and how many tokens an agent uses an agent uses.
+That's all included in Storybook MCP as well.
+Yeah.
+Are those okay.
+So now, so up until now, we've seen it use the documentation tool set instead of tool.
+Now this is the development one.
+So it not only made stories, you can see over here, it created a review.stories.tsx.
+It not only did that, but now it's going to actually give me links to those stories.
+So this is where like the human validation, like validation occurs or verification occurs at the first step.
+And I think for me, the utility here is this gives me directional correctness.
+Like once the local test pass and I get to see all this stuff, I'm like, oh, okay.
+This is about right.
+Yeah.
+But Kyle, yeah.
+Click on one of these.
+Yeah.
+So this did a great job.
+It not only made.
+Customer reviews.
+It made an individual review and it made stories for both of them.
+So let's go look.
+All right.
+Yeah.
+We've never run this before.
+Yeah.
+We were saying that we're doing this all like lab.
+We're doing it live.
+So it made a story.
+It made it a default story and made one to display just a single review, two reviews.
+You can change what the title is apparently.
+And then for single review, there's like a high rating, a medium rating, short review and longer.
+Yeah.
+It's exactly what I.
+I would say.
+Do as a developer, this is really great.
+And look at the controls.
+Yeah.
+And that's just storybook doing its thing, but yeah, it like hooked it up.
+Can you edit one of those?
+I'm sure I can.
+Jessica Thompson rules.
+I'll go.
+There we go.
+It's using placeholder images.
+Let's see, I can change the rating in there.
+It changes in live time.
+Oh, dang.
+That's awesome.
+This is the first time I've seen it.
+All right.

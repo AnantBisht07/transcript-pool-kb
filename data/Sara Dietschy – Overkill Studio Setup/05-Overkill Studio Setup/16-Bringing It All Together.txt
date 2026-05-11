@@ -1,0 +1,103 @@
+# language=en
+# probability=1.0000
+
+Okay everyone, we've made it. It's time to put everything together. Some of you guys are going
+to be ready to start. You watch the individual modules and hey, happy podcasting. You're good.
+But some need some reminders on how to hook everything up and bring it together
+in Zoom, Google Meet, Riverside, wherever you are doing your remote podcasting or meetings.
+So I have Google Meet pulled up here to use as an example. As you can tell,
+it's just using my webcam right now. So first step is we want to connect the video
+from the camera that you're recording with. So it should be plugged into the Blackmagic
+design video switcher, right? And we want to make sure that we are outputting the ACAM right here.
+You're going to take a USB-C to USB-C cable, take one end and plug it in to USB 1 in the Blackmagic
+design ATEM, and then take the other end and plug it in to your computer. And then we're going to
+go into the video settings here. It's very similar in Zoom.
+And other programs. And you're going to select instead of the MacBook Pro camera,
+select Blackmagic design. Boom. Huh. This is interesting. Google Meet now automatically
+crops the image if you're in this tiled view. So it's not showing the full screen.
+Anyways, we got the video set up to the main camera, to the good camera. Yay.
+Okay. So we have the video set up. Now it's time for the audio. The audio is a little bit
+more complicated. So stick with me, but I'm going to tell you the exact settings to change.
+To make this work. And of course, I'm going to demo it for you. I mentioned everything I'm about
+to say in the RODECaster Duo module. So you might have already dialed in these settings. I just want
+to remind you. So step number one, you want to turn on multi-track recording. This ensures that
+the audio that you get from your SD card isn't going to be a mix of all of your inputs. It's
+going to record multi-tracks. It's going to record a track per input. So your microphone is going to
+be one track. Your guest microphone is going to be another. So go to settings, the gear icon in the
+top right. We're going to go to outputs, multi-track. And then for both recording and USB,
+make sure post fader is selected. By default, it's going to be turned off. So post fader,
+post fader. Up next, go to settings, outputs again, and then routing. And then for USB 1,
+make sure to select mix minus. This is just going to make sure that there's not a crazy echo loop
+when you start recording your guest audio from your video conferencing software. If this isn't
+turned on, you're essentially going to output the guest audio and it's just going to create
+a loop and it's not going to be fun. Last setting, go to faders. And by default,
+here, I'll change it. By default, Bluetooth is going to be right here. We're going to replace
+it with this chat bubble that says one. And now we've assigned that USB 1 chat bubble to
+this fader right here. So we're going to be able to control the guest audio. It's going to be
+coming into this fader. Okay. Now that we've changed the settings on the RODECaster Duo,
+it is time to come in here in Google Meet. We're going to change the audio settings,
+change the mic to RODECaster Duo main multi-track, and then the speaker to RODECaster
+Duo chat. And then in order to hear your guests, you're going to have to plug in headphones
+directly into the RODECaster Duo, not via Bluetooth to your computer. So if you're
+going to use something like AirPods, you're going to have to buy one of those headphone jack to
+Bluetooth dongle type things to use your AirPods with the RODECaster. But I'm just going to use
+my Sony headphones here. All right. And we're ready to pod. Let me walk you through
+what things look like here on the RODECaster. So I'm going to turn up my headphones here
+where I can monitor everything. So today we will be chatting with my brother's computer,
+as you can see there, John DiCi, but he's not with us right now. So I am,
+I'm broadcasting my podcast. This is the episode with Linus. So Linus is just going to be our
+podcast dummy. Well, he's not a dummy, but you know, he's going to act like my podcast guest
+in real life. Okay. So I full screen Linus. So it's not as confusing. So you want to make sure
+that you're getting audio in this third channel with the chat. I have it muted right now just
+because I don't want to listen to it, but I'm going to hit record. I'm going to unmute each
+other. Bill and Ted, like that's, that's the
+core philosophy of LinusTechTips.com. And so. So I'm going to turn Linus down real quick,
+but as you can see, we have both my audio coming in. So my microphone is being recorded
+and we have Linus's audio coming in on this third channel here.
+Hiring writers. So we were looking into even poaching some well-known,
+some well-known writers. And what we wanted to do was kind of, I actually love what Hardware
+Connects does. So they've got their written site and they've got their, you know,
+And so both of those tracks are going to be recorded independently. And so the reason why
+it's really good to also record your podcast guests audio as well is because technical issues come up
+all of the time. Best case scenario, they're using their own microphone and they're recording
+locally on their side. And then they can send you the audio after the fact, and you can sync that up
+when you're editing it. So many times though, something has gone wrong or you just don't hear
+the right, or the correct sound. It's really good for you to have a copy of the audio.
+So it's really handy to have your own copy of the audio. Granted the audio is going to be a little
+bit more crunchy because it's coming through the interwebs, right, but it's better than nothing.
+When I first set this up, the computer audio was super loud in comparison to my microphone.
+Remember, this is the only control that you have when turning the audio up or down in your
+headphones. So you can select this channel, just like it's a microphone channel and turn those
+levels down.
+And so when I turned both of these up,
+the zero mark. Yeah. I prefer written content. I don't watch videos. It's very comparable to my
+microphone. So you don't sit there on YouTube for hours just watching and watching and watching.
+Wow. I watch almost no YouTube. Exposed. And then remember, if you want sound effects,
+that's what this fader is for. So you're ready to podcast. Make sure that you're recording locally
+with audio. So that record button is going here. Make sure you're recording on your camera
+directly to the SD card on the camera. And then make sure you're recording on the video
+conferencing software that you use. That video recording is so important for your editor or if
+you're editing it. It's going to be the base layer of everything because it's where everything comes
+together. Your guest video and audio and your video and audio. Even though the quality isn't
+going to be the best, right? You're not going to actually use that video or audio. It's just
+really great to line everything up in post. Did we do it? We did it, guys. Good job.
+I am so excited to see y'all's setups. I don't want to make this part too confusing. So I was
+debating whether or not to even share it. But if you want more control over how much that you hear
+your microphone versus your guest audio, you can go in here to settings, outputs, multi-track,
+and you can select pre-fader instead of post-fader. Now, what this is going to do is it'll bypass
+whatever levels you set.
+For the faders. And so essentially it records all of the audio at full volume, but then the
+faders essentially become volume controls for your headphones. So if you barely want to hear
+your microphone, you just turn it down like that. And then if you really want to hear your guest
+microphone, you crank it up like that. Now, if we were in the post-fader settings instead of
+pre-fader, it would turn down my microphone volume by that much. We wouldn't want that reflected
+on the SD card on our final recording.
+It's fine if you select pre-fader. So it really comes down to your preferences. I think just doing
+it post-fader is the least complicated for most people because it's just like, hey, whatever your
+settings are dialed here, how you hear them in your headphones, that is what the final audio is
+going to reflect when you offload it to your computer. But remember, since we're in multi-track,
+everything is recorded independently. So if you have to go in and turn down or turn up a certain
+input, you can do that. This is the part that can get really confusing,
+but if you just dial in those settings, do it exactly how I told you, you should be good to go.
+This gets kind of dorky, you know? I love this stuff. Happy podcasting, everyone. Good job.
+You made it to the end. Proud of you.

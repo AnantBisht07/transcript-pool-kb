@@ -1,0 +1,112 @@
+# language=en
+# probability=0.9961
+
+Hey, welcome back to Chapter 2, Research Phase.
+So, diving into Context Engineering, we are going to dive deeper into the first phase,
+which is what we call Research, aka the Compression of Truth.
+Now, you should have already downloaded your Context Engineering commands from the previous chapter.
+If you have not, please revisit the previous chapter and download it.
+I will be putting the link in the previous chapter so all of you can download the command.
+Now, for Research, it's really pretty straightforward, right?
+I'm going to take all of you on the tour to understand what the Research command actually does when you execute it, right?
+So, it happens in four phases, and what we want to do is to first research our code base
+and to help.
+You know, reduce the context on actually trying to understand everything all at once,
+but just really, really the important things, right?
+So, if we look at this command here that we have downloaded, it is basically Research Code Base.
+It is asking the AI coding agent to conduct comprehensive research across the code base
+to answer user questions by spawning parallel sub-agents, right?
+So, it's going to, you know, tell it what to do, what not to do.
+So, do not suggest improvements.
+Unless user explicitly asks for them, do not perform root cause, so on and so forth.
+So, it is a bunch of information, but what I find most, most impressive is that what it's going to do is that
+it actually is going to generate a research document in a certain structure like this, as you can see,
+and we're going to do it, demo it just a bit, and it's going to tell you the most important thing you need to know of this project.
+Now, usually, this is going to take a long time.
+But with this command, it's able to help you to take the most important information just right when you need it.
+And this research is later on going to go to planning and using the plan going to go for implementation.
+So, you know how important this step is.
+Now, before we go into the demo, I want to show you how this actually work.
+So, we're going to run a prompt, and I'm going to demo it later.
+But what it actually does, which is really magical behind the scenes,
+is that it's running a demo.
+It's running several agents simultaneously, right?
+It's running a code-based locator agent, a code-based analyzer agent to examine how current implementation works.
+It is also running an agent called thoughts collector, searches for any existing documentations in the past research.
+This is like searching for memory, right?
+And it's going to feed the new document, the new research document, the past memories,
+and then a thoughts analyzer agent, and that extracts insights from relevant documents.
+So, if you have already downloaded all the commands and this entire package,
+you should be able to see all of these things as well.
+And these are the agents, as you can see, code-based analyzer, code-based locator,
+code-based pattern finder, thoughts analyzer, so on and so forth.
+And these are actually extremely, extremely useful from a context engineering point of view.
+So, without further ado, let's dive into demo.
+Now, I want to make improvements to this website right now, right?
+So, this is the website that we have used for demo all along.
+So, I'm going to try to improve two things here.
+One, we want to add a dark mode toggle.
+And secondly, we only want to show these images when it is being hovered upon, right?
+So, what I'm going to do here is I'm going to go to cursor and activate my cloud.
+It is already activated.
+So, I'm going to run.
+I'm going to run the command on research first, right?
+So, it's going to tell me how everything works.
+And I'm also going to tell it what I want to do so that it researches the most important part
+when it comes to dark mode and whatnot, right?
+So, this is the command.
+And don't worry, I'm going to put it down in this course.
+It's slash research underscore code-based plus, right?
+You're going to put a plus icon, what you want to research or build
+or what feature you want to implement.
+So, here's a quick demo of how you do it.
+So, we're going to run the research code base here.
+All right.
+Plus, I want to build a dark version of it.
+And also images.
+The picture only shows when I forward.
+Now, what it's doing is that it is researching the code base
+and also taking in consideration what I want to build in this project.
+And it's going to give me a research document.
+So, as you can see, it is saying I will research the code base
+to understand the current model toggle structure and hover image functionality.
+So, you can build a dark mode toggle.
+Now, we have our research document ready, right?
+So, it's sharing everything that, hey, research is complete.
+Here's what I found about your code base.
+Every single thing is done, the hover images.
+And so, it looks perfect.
+And if you see, it is all here, right?
+These are all the research that he has done.
+If you want to see it in a little bit, you can.
+See it in a little bit better format, you can do it here.
+So, basically, everything has been researched on.
+And it is very, very clear as to what are the most important parts of the code base
+that he needs to change, override, every single thing, right?
+So, usually, I just take a quick look on the research document and that's about it.
+So, you can find this research document
+and the command has basically helped created this thoughts slash share.
+And slash research folder, right?
+You're going to see this and it's always going to be dated as of the day that you execute this.
+Now, it's 21st January, 2026, as you can see.
+And this is something that it produced, right?
+So, this is an example of what it has produced.
+The summary of the findings, the code references, very, very important.
+And you have already seen it.
+The architecture insights and open questions that need clarification.
+Now, don't worry about it.
+Because this will be clarified when you start to make the plan.
+So, once you're done, clear your context, right?
+So, what I'm going to do is I'm going to go back to cursor.
+I said, okay, this plan is great.
+So, now, I'm going to check context first, right?
+So, I'm going to say context check.
+Okay.
+So, yep, my context is about 47.3.
+I'm just going to clear it.
+Okay.
+So, now, once it's clear, we are back to about 30%.
+And we will continue this in the next chapter, which is planning.
+Now, you see how efficient it is because we are using one markdown file to pass on to another face.
+So, you do not have to stack context.
+You are always creating new context window.

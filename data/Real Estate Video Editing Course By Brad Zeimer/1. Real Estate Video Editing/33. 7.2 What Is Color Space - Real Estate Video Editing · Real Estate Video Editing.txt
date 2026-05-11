@@ -1,0 +1,64 @@
+# language=en
+# probability=1.0000
+
+So color space is one of those things that until you've had to deal with it, you probably haven't spent any amount of time thinking about it or really looking into it.
+And let me tell you, it is quite the topic and it just feels like it's never ending.
+The further you go down the rabbit hole, you just realize that there's more to the rabbit hole.
+Um, so in order for me to go further into this discussion and kind of like show you where, uh, show you at least the information that you need to know as we go through all of this.
+Um, I want to give you this kind of simple explanation of what color space is, because again, there's, there's so much to it and so many schools of thought and theories and just all of that.
+I want to give you a kind of simple understanding of, of what it is that we're talking about.
+Um, so that you can kind of at least have a base.
+Knowledge to, to build off of, as we talk about our color grading and color correcting process.
+So you want to think about this as like a scale.
+So if we start over here and we have this line going over here, we have this line going over here, right?
+If we can simplify our idea of what color space is, we want to think about it as this line.
+Now, color space is a little bit more complicated than just a simple line, but for this.
+For this explanation.
+Right?
+We're going to pretend that this is zero and that we're going to pretend this is the number 50.
+Um, now this represents our camera.
+This is what our camera captures.
+Now, if you're shooting in log, especially, um, your camera is capturing, let's call it zero to 50, but it's capturing it in this weird way that it's making better use of that zero to 50 scale.
+Now, what happens is when we want to talk about using a larger color space or a wider color space, we're going to do something like this.
+Where we have a scale that's much wider, we have, uh, much more that we can work with.
+Maybe we can say zero, we can say 100.
+Now, when we have more steps, we have, um, higher quality of the color, or we have, uh, more colors in between different colors, or it can mean a lot of different things.
+But the main thing that we're doing when we're color grading, we're going to talk about the different color spaces that we use because right here, we're talking about how our camera's capturing.
+It, and then when we're editing the current workflow that we have, that we're going to be sharing with you guys uses a much wider color space.
+This is that scale of zero to 100.
+Now, what happens is if you don't properly utilize the color space, or you don't properly transform what you shot into what you're editing on, what's going to happen is that data is just going to come through as 50.
+And so now what used to be, let's say that this is your brightest point.
+Uh, what used to be.
+Pure.
+White now is showing up as a really gross, young, just really gross gray in the middle.
+Um, and we're missing all of this data right here.
+So if we don't transform it, that's, what's going to happen.
+It's just going to say zero zero and 50 is 50.
+But if we use the proper transform, we're going to say zero equals zero and 50 now equals a hundred.
+And so what's going to happen is anything that was like at 25, not maybe not 25 is going to go to 50.
+And then over here, what was the, maybe like 38 or something is going to go over to 75.
+It's going to.
+Properly adjust all of the things, all of the different values so that when we are editing it, we have the advantage to be able to move things around more and create more precise adjustments to our color.
+Now, the problem with that is, is when we export and we're going to show it on a screen, that screen is not going to have that really wide space.
+It's going to go right back to that zero to 50 type of scale, um, or even worse sometimes.
+So not then what we have to do is we have to tell that 100 is now 50.
+Again, we have to do that transform again, to bring it back down to this color space.
+It's going to be good for those screens that people are going to watch this on.
+Cause if we don't do this right now, all of a sudden, what was the middle and everything above that middle is now going to be completely blown out and be solid white.
+And it's going to throw everything off.
+I'm oversimplifying this.
+Of course, there's so much more to it than this, but this is a great example of if we.
+Don't transform it properly.
+If we don't take that move from 50 to a hundred back down to 50, uh, a lot of data can get lost.
+A lot of, um, information that we could have been using in our editing is now just going to be completely blown out.
+This happens a lot.
+If you're not aware of your color space.
+Now we're going to give you what we learned and what we like to use and exactly how we do it.
+But what you're probably going to be missing in this course is why we got to that.
+So if you're interested in that, why?
+Like.
+Why we're using this color space, why we're filming this way or why, you know, any of that stuff, what I highly encourage you to do is go out and do the research on like, what exactly is color space?
+Because this is a very in-depth, uh, topic to, to cover.
+And so if you're going to co if you want to learn more about this, like, please do the research.
+Um, it's a very interesting topic if this kind of thing interests you.
+So yeah, just wanted to share that.

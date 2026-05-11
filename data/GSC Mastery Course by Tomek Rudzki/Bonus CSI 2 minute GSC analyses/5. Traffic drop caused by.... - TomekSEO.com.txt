@@ -1,0 +1,14 @@
+# language=en
+# probability=0.9995
+
+In this case, the website lost over 30% of clicks and over 35% of impressions.
+We could possibly explain these differences by changes in the average position, like the
+average position is getting worse, but there is no such a huge change in the average position
+that could potentially explain the changes in the URL clicks and impressions.
+My initial idea is that it's caused by indexing problems.
+I checked Google Search Console and I was right.
+These changes in the number of clicks and impressions were caused by indexing problems.
+As you can see, previously this website had over 15,000 of indexed pages
+and then now
+it's more or less six and a half thousand.
+So there was a huge change that could potentially explain this decrease in the number of clicks.

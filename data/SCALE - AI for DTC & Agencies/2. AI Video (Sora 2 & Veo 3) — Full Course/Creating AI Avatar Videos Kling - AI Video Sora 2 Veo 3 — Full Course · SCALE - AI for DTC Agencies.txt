@@ -1,0 +1,222 @@
+# language=en
+# probability=0.9995
+
+Hey, so in this video, I want to talk about how we can manually create these longer AI avatar talking videos.
+Now, this is not a HeyGen tutorial. I do have a separate video on this in the HeyGen course.
+If you want to use HeyGen, this is not going to use HeyGen.
+But what I'm going to try to do is, and this is one of my kind of favorite AI avatar accounts and AI avatar videos.
+What we're going to do in this video is try to recreate at least part of this video.
+So let me just play what I have here. Just a few seconds.
+Before you roll your eyes, let me tell you a secret most people don't know.
+This is the real reason Korean women are walking around looking half their age.
+All right. So this is a classic HeyGen style AI avatar, right?
+It's one character. She's in kind of a podcast studio and she's just talking directly to the camera, right?
+There's not a lot of motion.
+There's no products.
+There's no different cuts to different scenes.
+It's AI avatar effectively reading a script and it looks pretty good, right?
+It's not quite as good as VO3 and Sora 2 because they're using a different model to get the longer output.
+But the quality is really good.
+And that is the benefit of the method that I'm going to tell you.
+And it's also separately a benefit of HeyGen is that we can get longer outputs with these other models, right?
+VO3, Sora 2, they cap out anywhere between 8 to 15 seconds, which is really good for short clips and especially for hooks.
+But it's not great if you're trying to run videos like this.
+All right. So in this video, we're going to try to recreate part of this video.
+So the first thing we're going to want to do is generate our actor or our character.
+Now, if you have a base actor like this, it makes it a lot easier.
+Because what I'm going to do is take a screenshot of her.
+If you do not have a base actor, you can just do it based on a prompt from the different videos in this course, especially the nano banana course.
+But what I'm going to do is take a screenshot of this image.
+Let me find kind of a better still image.
+All right. This still is slightly better.
+I just want to get a high quality still image.
+So I'm going to go to my screen grab tool and I'm just going to take a screen grab.
+Of most of this image, I'm going to copy it to my clipboard and then let's hop into Higgs field.
+So I'm in Higgs field.
+You could use whatever tool you want really.
+All right. So inside of Higgs field.
+And again you can use any tool that acts that has access to nano banana.
+I just have a paid Higgs field account.
+I'm gonna go to image, I'm going to go to nano banana pro, and then I'm going to paste in the reference image.
+Write the screenshot I took of the woman in the podcast studio.
+I'm gonna do my settings, nine to 16,
+4K resolution, four outputs.
+Let's just take a look at what we have here.
+So I'm just gonna say something like,
+please recreate this image exactly as is.
+Do not change anything except please remove the captions
+or the text on the image.
+So I want this image or an image similar to this character,
+but I don't want those captions, obviously.
+I hope Nano Banana is able to figure that out.
+So let's send off that request
+and we'll wait for Nano Banana to get back to us.
+All right, so you can see those images
+are starting to come in.
+And when we compare it to the original image,
+I mean, that's basically a perfect match.
+So I'm gonna just pick one of these.
+They all basically look the same.
+Let me just take this third one
+and I'm just gonna download this file
+to my desktop right now.
+So I have the image saved as a reference.
+And now the,
+second thing that we need to do is clone a voice
+or create a voice from scratch in Eleven Labs.
+And to do that,
+what we need is the transcripts from the video
+or whatever script you are using, right?
+So if you're creating your video from scratch,
+obviously you need your script.
+I am gonna try to recreate this video.
+So what I did is I took the URL,
+I went into this tool called TalkScript,
+I pasted in the URL and it has the full transcript right here.
+So what I'm gonna do is copy this to my clipboard
+and let me actually put this in a new Google doc.
+All right, so here is the full script.
+All right, the next step is we need to generate a voice
+to read out that script.
+So I am in Eleven Labs and there's many different ways
+to create audio scripts in Eleven Labs.
+You can create your own voice.
+You can clone a voice.
+And there is a separate Eleven Labs course
+teaching you how to do that.
+For the purposes of time,
+I'm simply gonna use the text to speech option
+and I'm gonna select just a random voice in here.
+But if you're trying to truly replicate this,
+you would probably download this as an MP3 file
+and then clone it as a new voice inside of Eleven Labs.
+Again, there's a separate video on how to do that
+in the Eleven Labs.
+Of course, but again, for the purposes of time,
+I'm gonna go to the text to speech option in Eleven Labs
+and I'm gonna grab my script here.
+So let's grab the whole script,
+go into Eleven Labs and then let's paste that in.
+Now, what we can do here is select our voice, of course,
+in the right side, there's the voice dropdown.
+So let me play a couple of these off screen
+to see which one sounds good.
+All right, so honestly, there's almost too many voices
+in Eleven Labs.
+I'm gonna pick this Adeline one.
+So let me try clicking into there
+and then I'm gonna click add to my voices.
+I'm not sure why I actually have to add it to my library,
+but let's see if that allows it to work.
+All right, so now I've got Adeline selected up here.
+And of course, if you wanna preview the voice,
+you can do it in this view just by clicking on play preview.
+So let me just play this for a second.
+It has been said that storytelling
+is the most powerful way to share ideas.
+All right, good enough for this demo.
+So let's go with Adeline.
+Now I've got her selected.
+I've got my full text in here.
+And so what I'm gonna do is click on generate speech
+and Eleven Labs is gonna create the audio
+of Adeline reading our script here.
+So we can see they're still generating here.
+And now Eleven Labs is giving us two generations.
+So we can listen to each one and see which one is better.
+So let's play a few seconds of each one.
+Guys, let me tell you a secret.
+Most people don't know.
+This is the real reason Korean women are walking.
+All right, that one's pretty good.
+I'm 68 years old and I look like I'm 30.
+And before you roll your eyes, let me tell you a secret.
+All right, I think they actually sound pretty similar.
+I like the second one slightly better.
+So what I'm gonna do is download that audio file.
+So now I've got that MP3 on my computer as well.
+All right, so we have the image of our avatar
+and now we have the voice of our avatar reading our script.
+What we're gonna do now is we're gonna go ahead and do this.
+All right, so we have the voice of our avatar reading our script.
+All right, so we have the voice of our avatar reading our script.
+All right, so we have the voice of our avatar reading our script.
+So what we're gonna do next is,
+I'm gonna go back into Higgsfield.
+And under video, you can see this model
+called Kling Avatars 2.0.
+Now this is also available in FAL AI
+if you're using that instead,
+but I'm gonna use Higgsfield.
+So the way that this works is,
+let me just X out my previous generation.
+You need to upload the image of our character.
+So let me do that first.
+All right, that's uploaded.
+And I should have taken a step back
+to explain what this model does is that this model
+This is obviously an AI avatar model.
+The way that it works is you feed it a still image
+and then you feed it an audio
+and it's gonna lip sync that, right?
+So it's gonna make the character read
+and talk through the script.
+So you can see it's asking for our audio.
+So I'm gonna click here to upload.
+So let me click on the upload button here
+and then I'm gonna upload that 11 labs file
+that we just generated.
+All right, so that audio finally finished uploading.
+I don't know if Hicksfield is having traffic issues,
+but that took much, much longer than it needed to.
+All right, so I've got my audio in here.
+I can play it.
+Years old and I look like I'm 30.
+All right, so I'm gonna X out
+now that we've got our audio selected over here.
+So we've got our avatar, we've got our audio.
+That's really all we need.
+You could put in a little prompt.
+So you could say something like,
+she speaks naturally and uses natural body language
+and natural motions.
+Something like that if you want.
+But again, she's really just sitting there
+in the podcast studio, effectively reading a script.
+So you don't really have to do much
+in the way of the prompt.
+So I'm gonna click on generate
+and we will come back when that video is finished.
+All right, so cling appears to be down,
+which is unfortunate.
+You can see I tried this many, many, many times.
+I also tried it in Thal AI as well.
+So it looks like the service is down,
+but we're not gonna let that stop us.
+What I can do is show you a separate,
+separate video that I generated
+using the exact same process, right?
+So here's the AI image that I uploaded.
+I'll play you the audio in a second,
+but this is what a cling AI avatar looks like.
+Okay, I have to tell you about this
+because I've literally been gatekeeping it for weeks.
+So I started using this about a month ago, right?
+And at first I was like, hey, whatever,
+I've tried everything.
+But then after like two weeks,
+I started noticing my skin was actually glowing.
+Like my coworkers were asking me
+what I was doing differently.
+All right, so we've got that one AI avatar.
+We've got the script and she's reading it,
+you know, pretty naturally, right?
+This is the type of result that you can expect
+out of cling with an AI avatar.
+So I'll try to keep generating this video off screen.
+If it does eventually succeed,
+I'll try to come back and edit this video
+and provide an update.
+But that is the process.
+That's how you do it step-by-step.
+And here is a typical video that you can expect at a cling.

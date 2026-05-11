@@ -1,0 +1,318 @@
+# language=en
+# probability=1.0000
+
+Sellers are making hundreds of thousands of dollars selling digital art prints on Etsy.
+Shops like Lexington Prints have sold over 40,000 art images in just a year and a half of being in
+business. And shops like NorthPrints have sold over 430,000 art files in four and a half years.
+At $3 to $4 per sale, that puts Lexington Prints at about $113,000 and NorthPrints at an estimated
+$1,210,000. All with PNG images that can sell infinitely many times with no extra work.
+I've been in business for about a year at this point, but still just one image from my own shop
+has brought in over $1,700. And in just the last 30 days, I've sold almost $3,000 worth of AI art
+images on Etsy. So you might be asking, why isn't everyone doing this? And what's stopping me from
+jumping on Etsy and building the next six-figure business?
+Well, there's actually a lot of people who are doing this. And I'm not the only one.
+There's actually a ton of slow and tedious steps involved to get even just one art image listed for
+sale. After we generate a breathtaking AI art design, we then need to crop and resize our file
+into five sizes so buyers can hang it on any picture frame they want. Then we need to prep
+our mock-ups one at a time with our art design to create our listing images on Etsy. And on top
+of all that, we need to design a title for each listing, 13 tags, and of course, upload all these
+puzzle pieces to Etsy at the very end. When I started this business, I was a big fan of
+this. I was immediately slapped in the face by the harsh reality of all this tedious work. It felt
+like being back in the 1400s when books had to be copied by hand, one page at a time, before the
+printing press was ever invented. Well, fortunately for me, I've spent my entire professional career
+as a programmer. And within the first few months after starting my own shop, I built a much better
+way. Today, as I've scaled my shop to almost $3,000 a month, I've decided to make this automation
+system public. This system is the printing press. It's the printing press. It's the printing press.
+It's the printing press of this business. It allows me to create all my listing images and files all on
+autopilot and upload hundreds of listings in a single day with just one motion. Sit back, grab a
+snack or sparkling water, and without further ado, let's get right into it. We'll be walking through
+the entire process in this video, going from nothing to a fully complete listing,
+sitting on Etsy, ready to publish. To help visualize this, I have put together the Etsy
+automation roadmap. When I started this business myself, I had no idea what to do or where to start.
+So I watched videos, paid for courses, and stumbled around in the dark on my own.
+But today, I want to open the door for excited entrepreneurs hoping to get started selling on
+Etsy. So I've created this Etsy automation roadmap, and the entire automation system
+it will walk us through, all from the ground up. And trust me,
+there's nothing else like it out there. So let's dive into our very first step in the roadmap,
+mid-journey. Let's begin by entering a prompt. We use this prompt to create a nice vintage bird print
+in a five by four aspect ratio. So we'll paste it into mid-journey and let it generate.
+Then we'll check out the four options, select our winner and upscale it. Then finally use upscale
+subtle to get it to its max resolution. Now that it's ready, let's hit the middle mouse button over
+our final art design, then hit control.
+Then we'll save it to a folder where we'll remember it later. Mid-journey step completed.
+Now it's time for the first extremely powerful and exclusive tool to automate our business,
+Tempest. So we'll go into the AI Art Sellers Collective community,
+then find Tempest and download the file. Now let's make a special folder where we can work
+with all of our art and mock-ups. I'll call it the name of my shop. So evergreen prints as an
+example. And we're going to call it the name of my shop. So evergreen prints as an example. And we
+And we're going to call it the name of my shop. So evergreen prints as an example. And we
+just need to move the Tempest script into this folder. Then all we need to do is run it. Tempest
+is a Photoshop script. So we can head over to Photoshop, click file, then scripts, then browse
+and find the Tempest script in that new folder we created and hit run. In less than a second,
+Tempest has prepared everything for the automation. It created an input folder for
+our mid-journey designs, a mock-ups folder for our mock-up files, a video folder if we want to use
+video mock-ups, and finally, the output folder for all of our finished files. Tempest is ready
+for its first run, but we need to move two more sets of files in before we're ready.
+First, we'll copy the mid-journey bird file into the input folder. Make sure you copy this
+from another folder or copy it into one of these backup folders Tempest creates automatically.
+Also, take notice that the file name is pretty ugly and honestly barely readable.
+And on top of that, we need a way to track down our files once we post them to Etsy. So we've got
+a very simple way to do this. We want our art files to have a number attached to them that we call an
+index. Think of it as our file's home address, but at this very moment our art file is completely
+homeless. We'll get back to that later, but for now let's copy in our mock-ups. I have 10 mock-ups
+here that I want to use for this 5x4 horizontal print, so let's go to the mock-ups folder Tempest
+created and simply drag and drop these mock-ups into the 5x4 horizontal folder. At this point,
+we're ready to run our art through Tempest and get every file ready,
+for posting on Etsy. So without further ado, let's go into Photoshop and run the script.
+After I run my script in Photoshop, I'll first select my orientation,
+5x4. Then enter in my Discord name to help Tempest rename that ugly file name.
+Then I can enter an index. But since it's my first run, I'll actually leave it at 1.
+Then we'll hit OK. And now we let the Tempest automation work. In a flash before our eyes,
+we'll see that the art file is now ready to be used. We'll also see that we can now save the
+art file into every single one of our mock-ups at the perfect position and size, and saving them as
+brand new files into the output folder. If we go back to our folders, we can see that the output
+mock-ups folder is slowly growing with all 10 of our mock-up files, each with our vintage bird
+print sitting inside. And not only that, if we go back a folder and check out the cropped images
+folder, we can see our five picture frame sized files are also popping into existence,
+and Tempest even does one more thing. If you haven't noticed, this folder has a much more
+readable folder name, plus a nice index in the name so we can keep track of it later.
+But if we go back to our input folder, our actual art file is now also beautifully renamed to have
+this nice cleaned up file name with an index included. This is the power of Tempest.
+And remember that we could have put any number of mid-journey files into input,
+and it would have ran all of them through every mock-up,
+cropped the five sizes for each, and renamed them with a nice file name with a unique index,
+one after the other, on autopilot. We've just done a ton of work that might have taken 20
+minutes or more to do ourselves. And that is saying something, because when I say 20 minutes,
+that's just for one art file. Imagine if we had to do this manually for 50 or 100 different designs.
+But if you think that was the printing press of this business,
+we're not even close to the most high-tech and automated tool that we're covering in this video.
+This tool is highly exclusive, and it lets us upload everything Tempest just generated into Etsy
+in literally just one drag and drop. Stay tuned, you don't want to miss the rest of this.
+So with these Tempest steps done, let's go back and take a look at our automation roadmap
+once again. We started with mid-journey, then ran Tempest to get not only our cleaned up art file,
+but also our five cropped picture frame files, plus our 10 filled in mock-ups,
+all prepped and ready to go. Now, there are just two more
+pieces we need before our art is ready for Etsy, the title and the tags. And luckily,
+we can use two AI art masters who have been trained on everything Etsy to help us out.
+Starting with titles, we'll want to pay a visit to Orion, the title architect.
+We can find him in the resources tab of this community,
+and we can click his custom GPT link to get right to him. Using Orion is very simple.
+First, we go back into our folders and check out that input folder we originally used for our files.
+Now, all we need to do is take a screenshot. So hit print screen on the keyboard and drag the
+little window over our art file, getting both the image of our art plus the file name with the index.
+Then we can go into Orion and hit control V to paste in the screenshot we just copied.
+The very last step is to give Orion a prompt. You can come up with one, or you can use the
+pre-made one that's already prepped and ready to go in his resources page at the bottom. Just copy
+that and paste it in. Then hit enter and watch Orion calculate the perfect title based on
+all his training data and search engine optimization algorithms.
+And in just a few seconds, we get an Etsy optimized title handed to us on a silver platter,
+with the index of the art included as well. This will make it extremely easy once we post
+the listing to Etsy to connect it back to our files on the computer. So this index is extremely
+important. To keep everything organized, we'll insert some parts, some dis citrus, and some with capitals.
+Let's touch up to our laisser go down where we want the text under here. Then for example, with some hints and points, we can move from here to where we like to go.
+Next we can enter ourdotation tags to share the single file against the file. So we'll just select all of the links
+I'll make a new Google Sheets document with columns for title and tags, and then I'll copy
+our title that was graciously created by Orion into that document. By the way, if you look in
+the description of this video, I'll link my custom Google Sheets document with code to make sure all
+titles and tags are the exact right length and format. This is the exact spreadsheet I used for
+my shop, so feel free to check it out and use it for your shop. Okay, now we can say thank you to
+Orion for all of his help and move to the next and final step to collect all the pieces of our
+listing, and that is actually recruiting the help of another AI assistant, Nova, the tag strategist.
+Just like Orion, we can find Nova in the resources tab of this community. Just click his link at the
+very top to access him in another tab, and for Nova, things are actually even easier than with
+Orion. Let's go to the resources page for Nova and copy the simple example prompt here at the bottom,
+then go back and paste it into his chat box. Now, the last step is to go to our Google Sheet and
+copy the title we just copied.
+Let's go to our Google Sheet and paste it into our Google Sheet document, and with that, we've just
+gathered every last piece of our brand new listing on Etsy. If we review the roadmap,
+we now have the Etsy optimized title, 13 tags for our listing, and the title we just copied.
+Plus the five cropped files and 10 mock-ups from Tempest. Now, the very last step of this
+entire system is to upload our brand new art listing to Etsy and prepare for the sales that
+follow. However, what's the best way to upload our listings to Etsy? Hopefully, it's quick and
+easy and not a huge pain that requires a ton of manual work and headache. Well, as it stands today,
+there are three options for uploading. The first is to directly upload a listing to Etsy right from
+Etsy. For this, we're going to go to our Google Sheet and copy the title we just copied.
+To do this, we'll need to go into Etsy, click add a listing, and then we can move through the
+setup listing window and start filling out all the forms to get our product ready. We can set
+our quantity as 999, set our price as $4.16, then copy over our title, then our tags, and then we
+can use a pre-made description that works for any five by four horizontal listing that we prepped
+ahead of time. Then we can upload all 10 of our mock-ups into the listing image that we just
+uploaded, then upload our five cropped files into the digital files section. And now we wait.
+After everything has finally uploaded, most of the time the images will be in the wrong order.
+So we can reorder them until we get things looking the way we want. And finally, we are
+ready to save our listing to Etsy. So that wasn't terrible, but we'll have to do all of that work
+for each and every listing we upload. So it's not my first choice. Let's walk through a second
+option to upload our files to Etsy. So let's go ahead and upload our five cropped files into the
+Etsy, which is a popular one online right now that uses an entirely separate software app
+called Vela. The app costs anywhere from $10 to $40 a month or more depending on the number of
+listings in your shop. And before today, this has actually been the best way to bulk upload
+listings to Etsy. So let's try it out. After we get to the Vela home screen, we can go into
+profiles here on the left and hit create at the top. These profiles are essentially static
+templates for a listing. Let's call our new one five by four horizontal prints.
+Then choose everything that will be the same for each listing. This is where Vela falls short,
+in my opinion. For example, our photos are all different for each listing. So we won't want to
+check that. Our video will be different. Our title will be different. But our description might be
+the same. So let's check that. Tags will be different. Details will be the same. Price will
+be the same. Inventory will select because quantity will be the same. And variation,
+personalization, and shipping, we don't want to have to work with that. So let's go ahead and
+create a new one. And finally, digital files will be different for every listing. So we can't
+templatize that. Let's fill out the template with everything we want for our listing, similar to
+how we did this on Etsy. Then we can take a look at our completed Vela template here with our
+description, the listing details, and the price and quantity all set up. At this point, we're
+ready to upload our listing. So let's go back to the Vela home screen. Then we can hit create a
+listing on the top right and choose our new template from the profile dropdown.
+As we can see, it filled in all these sections that light up green here automatically,
+which is cool. But now let's finish this listing off. So I'll copy over my title and my tags.
+Then I'll upload all my 10 mockups into the listing images section.
+Right away, a few of these are in the wrong order,
+but Vela doesn't let me rearrange them until they're all done uploading.
+But while that's uploading, I'll also upload a new one. So let's go ahead and do that.
+I'll upload my digital files here at the bottom.
+After everything is done uploading, I can spend some time rearranging things so they're in the
+right order. And we are finally complete. Now we can hit publish on the bottom right to upload
+our listing to Etsy. Using Vela definitely made things easier. But what if instead of one art
+listing, I had 10 here? I'd still have to go one by one and upload all the images into each listing,
+wait for them all to upload,
+order them, then upload the digital files in the same way. And not to mention having to copy and
+paste the titles and tags into each of these listings as well. Ultimately, it's a bit faster
+than doing everything directly on Etsy. But it's still very tedious and manual. But if you'll
+recall, I said there was a third option to upload our listings to Etsy. And this one is the most
+automated Etsy upload tool that exists in the world today. It was actually custom made for this
+community to solve the problem that exists across Etsy.
+And the other Etsy apps, which is that uploading just isn't smart enough. We need a solution that
+knows the order we want our images and digital files. Plus, it'd be great if it could automatically
+fill in our titles and tags. And it'd be even more perfect if we didn't have to click so many
+buttons for every listing. Lucky for us this solution exists. It's another Etsy software
+tool that is completely unique and built entirely from the ground up for this exact purpose. And
+it's called Downpour.
+Downpour is the latest, most intelligent bulk upload tool that cuts through all the noise and
+makes uploading as seamless as possible. With this software, we will still create a template. But
+once we do, we'll never have to do any work ever again for as many listings as we want.
+If this seems too good to be true, then let's walk through it together and upload our vintage
+bird listing one last time. Once we're on the Downpour home screen, we'll want to click the
+button at the top left that says bulk upload.
+This takes us to a brand new screen, and right away, it prompts us to create a template.
+So let's call this one 5x4 Horizontal Prints like we did in Vella.
+But unlike Vella, we are now presented with a lot of new and unique things to fill out.
+First, we see this listing image file name section. Here, we can prepare the order of
+our listing images ahead of time. So we don't have to worry about reordering anything like
+with the other two methods. So I'll type in my image names in the order I want them
+to display on Etsy for each of these image boxes.
+And Downpour makes it easy to do a quick switch, as we can just click and move these tiles around
+if we want to change up the order. Next, we'll move down to the digital file section.
+This is actually the exact same as the images, where we can just type in our file names to
+prep the order our digital files will upload. So I'll enter those in as well. Then, there are
+two more fields, the listing details and the description. Let's fill out the listing details
+with the same values we've been using.
+So quantity, price, category.
+Finally, we'll copy our listing descriptions
+that we use for all of our five by four listings
+into this description box.
+Now, the one thing it might seem like I'm skipping here
+is the title and tags.
+Well, if we go back up to the top of the page,
+we'll see this big blue upload CSV button here.
+Let's actually click it
+and upload our Google Sheets document
+where we typed in our title and tags earlier.
+We can go into Google Sheets
+and download it as a CSV file.
+Then upload it to Downpour with that big blue button.
+And finally, we can click Save on our template
+and Downpour is now locked and loaded
+to create our listings.
+So let's see what the software can do.
+We'll go back into our listing folders
+we created with Tempest before,
+but instead of manually uploading our images
+or our digital files,
+what if we just grab the entire folder
+with all that stuff in it
+and just drag it right into Downpour
+and release it over the drop area at the bottom.
+After a second process,
+like magic Downpour lights up the screen
+with our perfectly formed listing
+with the right title, the right tags
+and the right order of all of our listing images and files.
+You might think that there's some extra steps
+we still need to do here,
+but we're completely done.
+The one other thing we can do
+is check this auto upload box at the top
+so that once our files upload,
+the software immediately creates
+the completed draft listing on Etsy.
+But otherwise we just uploaded an entire listing to Etsy.
+And just one drag and drop.
+Now you might think that all that setup work
+seemed to be similar to the template prep
+we did with Etsy or Vela,
+but that was all a one-time thing in Downpour.
+For example,
+check out these 25 listings I prepped ahead of time.
+They've already been ran through the Tempest script
+and I've also created this updated Google sheet
+with their titles and tags.
+So let's see if this is easier or harder
+than uploading with Etsy or Vela.
+First, I'll go back a folder and drag and drop
+this entire folder into Downpour
+and I'm actually already done.
+Downpour will cross-reference my Google spreadsheet
+with each of my folders
+and figure out exactly how to group each of my art listings
+with the images and files in the perfect order.
+And after just a second of processing,
+we can scroll through these listings
+and see exactly what we're gonna get on Etsy.
+Again, I can just check the auto upload box
+so that once these files all upload,
+Downpour kicks off creating these
+as draft listings on Etsy.
+We just walked through Downpour
+in the entire Etsy automation system for the very first time.
+This tool is a totally unique, game-changing piece of tech.
+And I've been using an alpha version of this software
+for months with my own shop
+and it's gotten me where I am in a fraction of the time.
+But today I'm making it available as a beta
+for everyone inside of the AI Art Sellers Collective community.
+So if you wanna use it for your own shop right now,
+click the link in the description to get started.
+The Downpour software combined with the Tempest script,
+and the two custom GPTs is the secret weapon
+for Etsy entrepreneurs.
+It turns hours of work into minutes.
+And for most of the system,
+you can quite literally walk away from the computer
+while the automation works for you.
+This system is built for creators,
+so you can focus on creating,
+not uploading or Photoshopping.
+Personally, I've used Downpour to upload
+over 200 listings at once,
+which ended up uploading over 2,500 images and files
+in one go.
+It takes more time to upload that many files,
+but I just dragged, dropped and walked away
+and went on with my day.
+And when I came back to my computer 2,500 files later,
+I had 200 brand new listings sitting in my Etsy shop,
+ready for me to publish.
+And as a side note, Downpour only creates draft listings.
+So it will never charge you listing fees
+or anything like that.
+This system is the next chapter in Etsy productivity
+with Downpour as the flagship.
+And that is why here
+on the Automation Roadmap,
+it is the very last step that all roads lead to.
+If you wanna unlock the power of bulk uploads,
+as well as access the Tempest script,
+the custom GPTs,
+and even more exclusive tools on top of that,
+then click the link in the description
+to join the AI Art Sellers Collective.
+Don't get left behind.
+I'll see you in there.

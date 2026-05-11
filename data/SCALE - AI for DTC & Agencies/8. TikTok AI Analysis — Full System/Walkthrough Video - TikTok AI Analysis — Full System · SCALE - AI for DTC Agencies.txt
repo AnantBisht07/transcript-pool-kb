@@ -1,0 +1,457 @@
+# language=en
+# probability=1.0000
+
+All right. So this is the tick tock scraping system. So in this video, I'm going to demo what this automation is capable of. And then the videos after this, I'll show you how to get it all set up inside your account.
+But the big idea behind this automation is it allows you to find videos on tick tock and analyze those videos and pull in those metrics, analyze them with AI at scale right through a system.
+So the old way or the manual way of trying to find trending videos on tick tock in your niche so you can see what's resonating with you.
+Your audience, obviously, the manual way is to have one of your strategists pull up their phone or maybe go on desktop and search for videos and find videos that are doing well and maybe pulling the hook manually.
+Right. So the point of this is to go find and search videos at scale, pulling all those metrics, be able to look at them, be able to analyze the video with AI, be able to analyze the videos with or analyze the comments with AI as well if you want.
+So again, let me just demo what we're doing here. And don't worry in the videos after I'll show you how to actually set it up. So this is going to work through an air table interface that obviously you will have access to.
+You'll have to set up inside your account, but the interface is through air table, right? It's through this kind of form system I have set up here. So let me just demo it for you. It'll make sense as we kind of go through it. Right.
+So the first thing you want to do is get.
+Give your search a name, right? And this is kind of for like internal use. So if I'm searching for, in my example, Alex Hormozy videos, I might just name it Alex Hormozy videos or Alex Hormozy or whatever.
+It doesn't really matter. Now there's two different ways to search this system on Tik TOK. You can search by a keyword or you can search by an account, right? So in this example, I want to search Alex Hormozy's latest videos.
+So.
+I'm going to do an account search. So what I can do here is enter his name actually without the symbol, excuse me, as it says here without the app. So it's just a Hormozy and I can select the max results, right? So for this, you know, I want this to go relatively quickly. I'll do five. Now the date range, I will say. So we're using Appify for the scraper, by the way, the date range with Appify can get a little funny.
+Right.
+So I'm going to do an account search.
+I'll do the last 30 days just to see what it produces, but this is how you submit your search, right? So all of my fields look good. I'm going to click on create. Now what that's going to do in the back end, but I will show you the N8N, you know, I'll walk you through these nodes in more detail later. But what happens when I click on success, excuse me, when I click on submit, you know, I'll see that it's going to show me that I've already created an account search.
+Okay.
+So.
+I'll click on submit.
+Okay.
+is that triggers the automation, right?
+And so you can see this one,
+I ran one earlier, obviously,
+and you can see it's completed,
+but the one that I just ran, right?
+And so this is the second page here,
+this search history.
+So this is gonna show you the search description,
+which is kind of the title of the search that you gave it.
+And with Airtable,
+you can kind of manipulate these columns.
+We've got the search type.
+So I did an account search.
+So therefore the keyword column is empty.
+TikTok account.
+So what was the account that I searched?
+It was Alex Hormozy.
+It said it just completed.
+So we'll take a look,
+but we have the status here.
+It was created by me
+and we have the date that it was searched.
+Now, I don't know how familiar you guys are with Airtable,
+but if you want,
+you can do some sorting in here.
+You can do some filtering.
+If you're really good at Airtable,
+you can go crazy and change this entire layout
+if you want, right?
+It's,
+it's customizable to however you want to do it,
+but it says that search was completed.
+So I'm gonna come into this scraped content page.
+And now you can see we have some videos.
+So again,
+you can kind of manipulate these columns,
+but what this is doing or what this is showing us are
+those videos that we just went out and scraped.
+So you can see,
+we have an ID here,
+which is just a TikTok ID.
+You don't have to worry about that.
+The search type,
+there was no keyword,
+the user,
+how many followers Alex has the published date.
+I do have this virality score,
+which is kind of a equation based on the metrics here in terms of the views and the likes and the comments.
+It's not a science,
+but it is in there.
+So it's basically taking,
+you know,
+how old is the video?
+How much engagement does it have?
+How many followers does the creator have?
+And it's going to come up with this score and we've got all of the metrics.
+Here,
+right?
+The,
+the views on the video,
+the likes.
+And again,
+you can kind of play with these columns if you want,
+how many comments,
+the shares,
+the bookmarks,
+right?
+So it's pulling in all of the raw data from TikTok.
+It's got the caption.
+It's got the transcript of the video.
+It's got the URL of the video.
+It's got the image.
+It's got the duration,
+right?
+How long is the video?
+And then I'll get to these two kind of AI steps in a second.
+We have,
+we have a status over here.
+And then we have,
+when I ran the search.
+All right.
+So actually there was a bug that I just found in the status.
+So those are now showing correctly as scraped.
+The one that is showing is analyzed is the one that I analyzed before,
+when I was running this earlier,
+but this view is your raw content,
+right?
+It's what Appify went out and scraped based on your request.
+So for this search,
+you know,
+I did for only one creator.
+So it's only showing obviously Alex Hermosi's video.
+But if I did a keyword search,
+there would be obviously different creators in here with different follower accounts.
+Okay.
+And you know,
+different accounts and the videos would be a bigger mix of videos.
+But since I did an account search,
+obviously it's just Alex's videos,
+right?
+So this is again,
+the scraping part based on my request,
+which is pretty cool.
+We've got all of this raw data.
+We've got all the metrics.
+It's easy to see.
+It's easy to view.
+Now,
+the next step here is if I want,
+I can have AI analyze the video.
+It will watch the video based on a prompt that I have.
+So let's take this one.
+Okay.
+So this 40 second,
+46 second video that is about,
+you have to have a data business before you have an AI business.
+So what I can do,
+right?
+If I have a video that looks interesting or it has really good engagement metrics,
+and I kind of want to get an idea of what that video is about,
+but I don't want to watch it.
+I can click on analyze video.
+Okay.
+And now what that's going to do is it's going to kick off a second automation,
+which is this over here.
+So this is going to go out and we're going to use Gemini to analyze that video.
+So I'm going to come into this video and comment analysis.
+Which is the next page.
+So this first one is the one that I did earlier,
+but I'll just show you this page.
+So again,
+what I did is I found an interesting video that I wanted to have AI analyze.
+So I clicked that button and then I came into the second page here.
+And what this is going to do when that one finishes up,
+which it just did is it's going to show us a couple of things.
+So again,
+we've got this kind of virality score in here.
+You can use that or not,
+but it's going to pull in a couple of things.
+Right?
+So number one is it's going to pull in the visual hook.
+Okay.
+So it's a muscular bearded man with an intense expression,
+gestures at the camera while speaking about AI business.
+Then we've got,
+you know,
+the undeniable proof,
+maybe not great for an Alex Formosi video,
+maybe better for a product video or someone's demoing a product.
+But the idea behind this insight is where in the video is the creator,
+demonstrating that the product is the thing,
+or the product is solving the problem.
+Again,
+the Alex Formosi example,
+probably not a great,
+a great example.
+Then we've got just the general theme,
+right?
+Like what is this video about?
+Okay.
+So we've got AI analyzing these three things.
+And again,
+all I did here was kind of click in and we also,
+by the way,
+which I don't have in this card,
+but I can fix is it's trying to guess the funnel again,
+maybe in a Formosi,
+educational video,
+not the best example,
+but it's trying to guess is this video top of funnel?
+Is it middle?
+Is it bottom of funnel?
+And so you can see we have this funnel stage here.
+And again,
+I can add this to the card here when you click in.
+And so that's the AI analysis step in terms of the content.
+And we've got a second step in here in terms of the analyzing
+content.
+So again,
+if there's,
+and I don't know if there's going to be comments on here,
+let me open this video.
+If you have an AI business,
+it's important.
+All right.
+So there's 11 comments in here.
+We can try this.
+So what I can do again,
+a lot of value and insights,
+especially when we're talking about products in the comments,
+like what are users saying about this product,
+right?
+So the old way is to manually go through the video,
+manually scroll through the comments,
+and then go through the comments.
+And again,
+if you have an AI business,
+it's important.
+If you have an AI business,
+it's important.
+All right.
+So there's 11 comments in here.
+We can try this.
+Let me scroll through the comments and write down notes.
+Now we can have AI do this with the click of a button.
+So again,
+I can come back into my interface here and I've got this checkbox.
+So I'm going to click on that.
+And again,
+when I finish or when it finishes,
+these two fields should populate.
+So if I go back to the one that I did earlier,
+we have this comments.
+So there's,
+it's looking at two things,
+right?
+So are there any questions being asked and are there any,
+you know,
+insights like AI is reading the comments,
+it's coming up with the questions and the key insights.
+So for this first video,
+the questions were,
+did you do what that lady said,
+which is in this video,
+his wife,
+why are people mad at this guy?
+Okay.
+It's Alex Ramozy video.
+Then the key insights,
+this is pretty funny.
+Dominant sentiment is negative due to an alleged breach of trust regarding nonpayment of affiliate commissions.
+So it's people complaining under Alex Ramozy's video,
+but the AI is going in.
+It's analyzing the comments.
+It's summarizing the comments.
+What are the questions?
+What are the insights?
+And then in the video that I just,
+that I just analyzed the comments.
+So you can see this one filled in.
+So we've got the question.
+Why are people mad at this guy?
+Who is he talking to?
+And the key insights is,
+I guess this,
+this affiliate commissions for his books.
+No idea what that is about,
+but apparently people are commenting.
+These things under Alex's videos.
+And actually,
+if we go into that TikTok video just to show you,
+right?
+So this first comment is about commissions,
+affiliate commissions for his book,
+right?
+That one there.
+And then how you remove the commission opportunity for influencers,
+right?
+Here's this question.
+Who was he talking to?
+And then another comment about the commissions.
+So you can see the AI is actually going to the comments,
+pulling out these questions and pulling out the comments.
+And pulling out these insights.
+All right.
+So let's come back in here and run a keyword search instead.
+So I'm going to do an electrolytes search.
+So let me do a keyword search.
+And then for the keyword,
+that's the electro L Y T S.
+Now for the results,
+let's just bring in 10.
+Now for the date range on keyword search,
+my recommendation would be to go wide.
+With,
+with the last 90 days,
+because the way that this.
+Appify scraper works.
+It's going to pull in top.
+Results,
+not the most recent posts,
+right?
+So if a video was released yesterday on Tik TOK about electrolytes,
+and it has zero engagement,
+it's not going to show up in this search.
+And so you can test it,
+but I would recommend doing the longer date filter because you'll get more videos.
+In other words,
+it's possible that an electrolytes.
+Search here.
+If I did the last seven or 30 days,
+it's possible.
+The top 10 most popular videos were posted.
+Longer than 30 days ago.
+Right?
+And so therefore it would actually return zero results,
+right?
+If all of the popular videos around electrolytes were older than 30 days and we had a 30 day filter,
+it would actually come back with zero.
+Okay.
+So just be careful.
+About the date range.
+If you're not getting the results that you want,
+I would again,
+go 90 days just to be safe.
+Again,
+feel free to tag me in the group if you're running into that issue,
+but I'm going to do 90 days again.
+When doing keyword search,
+I would do 90 days.
+So let's hit create on that one.
+It's going to come into again,
+our search history page here.
+I've got my description.
+So it's showing the keyword search as the search type keyword.
+It's showing as best electrolytes.
+So account is blank because it's not an account.
+So you can see we're running here and this is calling a new workflow inside of NNN.
+So let's come back when there.
+Yeah,
+it's already completed.
+So let's go into the scraped content and now we can see it pulled in two videos around electrolytes.
+Now remember we did a search for 10.
+So what that means is that eight of the top 10 videos are actually longer than 90 days.
+So one tip around that is to actually search for more videos,
+right?
+So if I search for a hundred videos here and did a keyword search for best electrolytes and then do a date range of 90 days,
+hopefully that'll get us more videos.
+Again,
+I just want to be clear on how the appify scraper is working.
+If you're not getting enough results,
+increase the number of scraped results.
+So let's run that one and see what it gives us.
+All right.
+So now with that search,
+you can see we got many,
+many more results.
+So I wanted to show you the difference with the settings here in terms of the results and the date range.
+Again,
+if you're looking to get a lot of results,
+go higher on match results and go with a longer date range.
+But when I go now into my script content,
+you can see my keyword best electrolytes.
+We've got a ton of videos here.
+And again,
+this is totally configurable in terms of a filter.
+So you can click this filter.
+If you only want to look at those videos that have electrolytes,
+just put it into the filter.
+And so now you're only viewing those videos,
+but now you can see we've got a bunch more videos and now the metrics really make sense here.
+So we're sorting by this virality score again.
+So it's looking at the views.
+I mean,
+this one got almost 11,000 likes.
+It's also taking into account how old the video is,
+right?
+So this video is actually only three weeks old and he only has 948 followers and he got 684,000 views.
+So if I'm in the hydration or electrolytes niche,
+this is probably a video that I want to pay attention to.
+And again,
+the same thing applies.
+I can click these analyze video buttons over here and you can see the status is changing.
+And now when I come in here,
+it should pop in where AI is going to actually watch that video for us.
+It's going to analyze the hook.
+It's going to analyze the proof point of the video and the overall theme of the video.
+All right.
+So you can see that analysis come in right there.
+And again,
+we can pop this open.
+We've got the visual hook.
+The video opens with the provocative headline rating,
+the worst electrolytes and an immediate two of 10 rating for the well-known brand of Gatorade.
+The speaker positions himself as an expert.
+And then the theme is the hydration drink showdown.
+And then if we open up this video,
+Gatorade,
+two out of 10 people drink this thinking it's hydration and it's literally melted candy with food dye.
+All right.
+So you can see that AI correctly analyzed that video.
+And by the way,
+I swear this was not planned at all.
+That's an AI video.
+That is definitely an AI video from an account with,
+again,
+less than a thousand followers posted three weeks ago.
+And it's got 11,000 likes.
+We'll get into AI video and other parts of this community.
+I just think that's pretty funny.
+But anyway,
+you can see the AI did the video analysis.
+It did the funnel.
+It identified the funnel as,
+the middle.
+And then if we want to analyze the comments again,
+you come back here.
+Let me find that video by the checkbox.
+Let's click on analyze comments.
+And again,
+it's going to do the same thing.
+It's going to go in and into the comments section.
+And how many comments does this one have?
+360 comments.
+Hopefully we get some decent insight.
+I want to make sure to save this video as an example of a good AI video that does well on TikTok.
+But these comments analysis should come in a second.
+Again,
+it's going to look at the common questions.
+It's going to look at the key insights.
+So you can see it come in right there.
+So you can see the common questions are asking about other brands like Elements and Liquid IV.
+Is the ad sponsored?
+Why not just drink water?
+What about sugar free options?
+Does sugar aid hydration,
+right?
+So several questions in there about sugar.
+And then we've got the key insights.
+Users inquire about alternative hydration products.
+Debates around Gatorade's efficacy and sugar content.
+So this must be entirely video on Gatorade.
+Many advocate for plain water.
+So you got the AI.
+It's going in there.
+It's analyzing the comments for you.
+Picking out the questions.
+Picking out the key insights.
+So that is the walkthrough video on how to use this.
+Again,
+one of the key takeaways,
+if you are searching by keyword and you want a lot of results,
+make sure you request a lot of results and put that date range to 90 days.
+So in the videos after this,
+I'll show you how to actually get this set up inside of Airtable and also inside of NANN.

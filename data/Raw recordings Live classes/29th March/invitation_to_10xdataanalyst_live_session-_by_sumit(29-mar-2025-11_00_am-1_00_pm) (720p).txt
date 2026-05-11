@@ -1,0 +1,1437 @@
+# language=en
+# probability=0.3950
+
+you
+you
+you
+hi guys welcome everyone uh you can see a lot of people joining in so
+how are you guys doing guys uh let me know in the chat if you guys can hear me
+hi elizabeth and also like see me hi shipra reikha akash
+you guys can hear me okay great
+hi kashai
+hi who's this let me see
+hi felimeen
+then we have honest how are you
+ansi tabassum
+hi guys i hope you are doing good guys how is it going
+great
+ajicef so not too good by elizabeth it should go good
+so what we are going to do is guys we are going to wait for a few minutes
+we're going to wait for other learners to connect and probably we'll start in a couple of minutes
+oils
+elizabeth uh you can reach out to us on this particular mail let me
+share it with you just a second good morning mohammed
+to be a first class for sql i'm just going to wait for other learners to connect then we will start
+uh elizabeth you can loop me into those conversations this is my email id let me share it
+and hopefully we'll find
+so i've shared it
+you can't see chats okay i think the chat is right now on to the host and panelists let me
+just change it marcus is asking is sql also data warehousing uh sql is a language marcus
+will talk about what data warehousing is what sql is and what are the differences it's not same
+with sql
+can't see chat just guys just give me a moment guys let me
+i think now you will you should be able to
+see each other's chat
+so i'm just going to wait for a couple of
+more minutes guys uh oh would you i think now you can see uh in the chat
+and uh i'm sorry if i mispronounce any names guys just bear with me
+and let's start in a couple of minutes okay let's start in a few minutes guys
+i'm just going to wait for other learners
+do it one more time do what
+all right the mail says data erosion
+yeah we'll discuss about it
+look at my email address this is my email address case if you want
+hi anthony
+thank you
+all right
+you can see my email address and an email address
+so now we will do a bit of a cleanup
+if people want to get a bit more information on the data warehousing
+here i have a text that you can see from the email address
+so all of the data that i have here is a map of all of today's conversations
+come from a lot of other social media sites
+and have been found in these social media websites
+and you can see all of the information that we've got here
+good morning yeah so guys uh today in today's session we'll be discussing about sql what sql
+is also we'll be looking towards installation of the software that we'll need uh to work with sql
+that is my sql uh and i'll give you a brief introduction then we'll go into the installation
+part also we'll do it uh right now and okay let me share the zoom link in the chat also if you want
+to see so what we guys will be doing we will be talking about in the upcoming lectures the agenda
+for the upcoming lectures would be uh getting our hands on on sql
+so we'll try to be really good at sql and we'll start by writing queries we'll be writing
+different queries in sql we'll be learning the different commands that are there can the
+okay let me see if i can i don't think it is enabled right now and
+uh raghavendra i am not sure let me just check if i can
+okay i don't have that option right now but yeah so what we will be doing is in the upcoming lectures
+we'll be talking about the uh different queries and how you can use sql and it is the go-to tool
+for you guys so we'll also be looking at the installation of sql and we'll be talking about
+the installation and also you guys uh if you guys have any queries related to any of the
+things that we are going to cover in today's session and the upcoming sessions feel free
+to write it immediately in the chat don't wait for uh don't ask to if you can ask or not you
+can immediately write your query in the chat i constantly go through the chat and I'll try to
+resolve the query as soon as possible if uh some some of the chats are missed I'll try to answer
+towards the end of the session so we'll have a small q a at the end of the session also so
+let's all right i think most of you guys are connected but let's see let's wait for a couple
+of more minutes to see if more people join uh yeah may well have shared the uh meet the
+meeting link for some of the person who wanted to join from the
+phone i guess so if you want this is the meeting link
+yes before we start uh do anyone know if you have any questions
+on sequel on i mean obviously there will be a lot of questions but
+any any other uh questions that you guys have you can like ask
+we'll take a minute or two and then we'll begin
+don't worry if you are a complete beginner or if you have like previously also seen sequel
+so don't worry about it uh you'll you'll get to know everything about it and it will be a hands-on
+hands-on class you'll see most probably the major things that we are going to do in today's class
+are it's going to be more of theory we'll see a few queries also but from tomorrow in tomorrow's
+lesson i would be expecting you guys to have mysql which is a tool which you should be having
+and you'll be also doing it on your own it's it's going to be hands-on live so i'd recommend if you
+could sit with two screens one screen you can watch one screen you can do hands-on if that
+is not there it's absolutely fine and uh yes we'll help you with the installation also if
+ragvinder in case i'll just give you a demo in the live class how you can install mysql in your
+system if that is uh something still you are not able to do so don't worry those who are not able
+to do installation in the class don't worry about it you will be able to get it
+you
+can connect with our team we will help you out okay
+so most of you guys have let me just give you a quick introduction before we start guys
+so my name is sumit kumar and i have been a data scientist and i have been a teacher
+an educator in the so i have taught the concepts of data science and uh what we we are going to
+do in the
+upcoming classes is the major agenda will be about sql only so let me give you a quick
+introduction about what sql is and what does it do what benefits it would have uh when you
+learn it and what are the tools you can use uh to write the sql language okay keep your
+uh keep your chat running guys and let me know in the chat if there is any questions
+so
+nothing
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+so
+just
+so
+now
+most of you have joined so we are going to start we have discussed about nothing right now this is going to be a recorded class so even if you missed something definitely you can catch up with it later on so don't worry about like don't get anxious i have missed this step of download what should i do that's alright guys go back to the recording and watch it
+Those who are not able to, don't worry about it too much.
+And for now, we have not done anything yet.
+So, we are going to begin just now.
+Let me just share my screen with you.
+So, we are going to learn, it's a language that you are going to learn guys.
+And the language you are going to learn is SQL.
+Some people read it SQL, some say it is SQL, S-E-Q.
+Because the initial name was this for the language, SQL.
+S-E-Q-U-E-L.
+But later on, it got converted to SQL.
+But people may just say, SQL.
+SQL.
+I usually call it SQL.
+I call it SQL.
+You can call it SQL or SQL.
+But I prefer you to call it SQL.
+The whole form is structured query language.
+So, it's a query.
+What is a query?
+You might have done some query on Google.
+When you are searching something, that is a query.
+So, you are basically asking for a result.
+Sorry.
+You are basically looking out for something.
+You are looking for answer.
+You are looking for some data.
+You are looking for some data points.
+So, maybe you are searching for anything on Google.
+That is a Google query that you do.
+So, what we are going to do is we are going to store the data in a structured format.
+And then we are going to query the data.
+We are going to ask questions from it.
+We are going to talk to it basically.
+So, it's just a language with which you can communicate with the data.
+And what type of data you can communicate with?
+You can communicate with a structure.
+structured data. And what do I mean by structured data? Anyone who wants to answer? What is
+the structured data? Let me see. What do you think guys? What is structured data? Correct
+Aarti. Others also please. Data in the form of rows and columns. Correct. Formatted data.
+Okay. In proper format, arranged in columns and rows, organized, no missing values. Not
+necessarily missing values can be there. But the data which is in Excel format, correct
+Tavasum, which is basically in the form of rows and columns. So,
+this thing is called as a row. The horizontal things that you see here, it's a row. And
+these are called as columns, the vertical ones. So, let me highlight it. This is a column
+and this one is a row. A structured data will have multiple rows and multiple columns. Okay.
+And we are only going to talk about structured data. There can be other types of data. Maybe
+right now that is not the discussion, but we can have data which is not structured data.
+Not in a tabular form. But in SQL, whenever we have data in tabular form, we can talk
+to the data. We can do whatever we want. We can do data manipulation. We can access
+data. We can change it. All sort of things we can do with the help of SQL. So, it's
+a language which gives that power to you. So, assume it like, let's say, right now
+you guys are able to connect with me. The thing is because you guys understand English.
+What if I did not know how to speak English?
+You did not know how to understand it. There would be no communication. Same with the case of
+data. Especially the tabular data. If you need to have a conversation, if you need to
+do something that you want to do with the data, which is in tabular form, you need to know SQL.
+Then there might be a question. What about Excel? Then what about Google Sheets? They are also in
+tabular form. We don't need SQL to communicate with that. Definitely, Google Sheets is also
+there, which is tabular.
+Excel is also there, but they have their own limitations. The amount of data they can handle
+is, SQL can handle is comparatively very high as compared to Google Sheets and Excel. So,
+after a certain limit, it becomes really slow. The Google Sheets and Excel, you might have seen
+that also. And there are a lot of operations. It gives you a lot more flexibility. Since it is
+going to be a language, you can write commands. Obviously, it is not going to be English language.
+It's going to be,
+language of data that is going to be SQL. You're going to write commands in your SQL and then it is
+going to give you results. So, in SQL, this is called as a table and this is a structured data.
+So, let's focus here. Generally, this is called as a row or we also call this tuple. So, anywhere
+if you see in your MySQL or the tool, you'll see tuple if you understand that this is a row.
+Or we might also call this as a record. You might have heard this term record. Give me the records of
+the people who have joined after 2024. So, records is something which is going to be the rows.
+Okay. Then column also have some names. Obviously, one of the name is column. So,
+you call it column. And you can also call it attribute. And you can also call it field.
+So, if you have names like,
+column, attribute or field, you immediately understand that we are talking about the
+column name. Okay. So, basically, when I say that I have the ID attribute, it means I have
+the ID column. Whenever I say I have the name attribute or name field, I have a name column.
+Okay. So, we'll have a collection of rows and columns that is going to be this collection of
+rows and columns. It is going to be called as table. Or sometimes we also refer to it as relation.
+Okay. Table or a relation. Now,
+this is a structured data. And we call this as relational data.
+Relational means which is connected to each other through columns and all sort of keys we'll discuss
+in the upcoming classes also. So, this is called as relational data. The data which is in the form
+of table.
+We also call this as relational data. So, this is called as relational data. The data which is in the form of table.
+We also have non-relational data, guys, which is not in the form of tables.
+Which would be anything but not a table.
+What, for example, there could be JSON data. It's not a tabular form. The data could be in some other form,
+but not in table. It could be in textual form, but not audio images.
+Audio images are actually, the format is going to be different. But again, it is structured only because
+ultimately how images are stored in computers, they are stored as an array, which is a structured array,
+which is in the form of rows and columns. So, charts, correct. Charts can be there. Graphs.
+I mean, it's the graphs, we are not talking about the graphs. Obviously, those graphs that you draw,
+bar graphs, other graphs, etc.
+and we are talking about different sort of graphs here but these are some different ways of storing
+data in computer you can store it in a structured way you can store it in a unstructured structured
+way like json key value pair anything but not a table that is it guys that is going to be
+non-relational not a table why do we store it like this uh just because it has its own benefits
+speed is very fast you can access it really quickly uh it takes less memory in the
+computer and other advantages also structured data takes more memory and but how you can access
+the data it's arranged so i think you would be also able to access it very fast here
+but the memory it takes is going to be much more than unstructured data
+what of csv files
+what of csv files
+what of csv files
+where do they fall csv files earnest again uh when you look at csv files they're comma
+separated values and comma separated values once you open it in google sheets or excel it's going
+to be in a tabular form only so it has a separator again it looks in form of rows and column only
+so it falls under the category of relational data okay now i need a tool i have told you
+relational non-relational data i need a tool with which non-relational is something which is
+which we are not going to have a discussion upon but i need a tool with which i can manage the
+relational database so i need a tool for managing relational database and that tool is called as
+relational database management system obviously i need a database management system and i need a
+relational database management system rdbms so i'll call it relational database management system
+what of recordings or like this lecture or tell us uh recordings will be there uh someone for this
+it's all the lectures are recorded okay so we'll have a relational database management system
+and that system is going to be basically where you will do all sort of things maybe accessing
+maybe manipulating maybe finding how many null values are there maybe getting some uh some
+memory of the data all sort of things you'll do in the relational database management system which
+is a software which is a set of software in application now there are multiple relational
+database management systems i told you that sql is a language just to communicate with data now
+you need some tool some place where you can give commands with this language like obviously i know
+english but i need a tool to speak that is my vocal codes with which i am speaking so i need
+to know where i can write these commands like uh
+i mean are recordings relational or non-relational uh recordings how recordings are stored again
+video data is going to be something different uh it comes and it does not comes in the relational
+database everything is data your recordings from your recordings to your uh telephonic
+visualization everything is data definitely it's not a relational data though
+so akash we are talking about relational and non-relational relational is something with
+tables rows and columns non-relational is something without a table json format graphs
+all these things so our focus will be only on relational database systems and sql can only
+talk to relational databases sql can't talk to non-relational systems
+this is what sql is built for only talking to the relational database management systems
+can anyone tell me a relational database management tool you might have heard of like people use this
+tool i use this rdbms i use this particular rdms there are different companies who build
+these different tools so any any guesses guys any relational databases chetan is saying mongodb
+will fall in this category okay excel is again a file system tabasum excel is not a relational
+database management system okay okay there are a lot of answers which shows the oracle very good
+oracle is one so let's write here oracle ms access is one sqlite is one very good
+postgres is one very good
+um
+one very good you guys are like pretty much aware about all these things if those who don't know
+also that is also fine you'll know what this is these are just applications from different companies
+mysql is there
+which we will be learning guys we'll be focusing on this tool okay
+we'll talk about the advantages why we are using this one what are the advantages also we'll
+discuss that these are the major relational database tools try to look for others what
+all major ones are there but when you learn sql you can write sql in all of these okay
+sql server is one could be very good you can write sql in all of these tools
+and the commands majorly would be same there might be very small syntax difference between all these
+and that also you can quickly google or use chat gpt for it like how do i do this particular
+thing
+in postscript you know how to do it in mysql the syntax difference there will be only minus
+syntax difference how you write the command that will be only there very mind some of the
+non-relational database systems are which are not in tabular form obviously we're not going to talk
+about it we'll only be figuring focusing on the relational databases but examples are mongodb
+and no sql obviously
+as the name is suggesting no sql so it's not going to be sql
+t sql pl sql all these are there but your focus should be on
+relational databases okay we'll focus on relational databases
+now i think you have a you have some kind of idea what sql does how much strong it is it it it can
+be a very complex data set and you can query on huge data set which obviously excel cannot handle
+and excel is like a file system so you can't give too many rows it has limitations when
+the data becomes huge it starts uh to slow down also and with mysql or with sql to be precise you
+can uh you can work with like huge data sets okay so what we will be focusing is we'll be focusing
+on mysql2 now what i want you guys to do is i
+only talk about csv so really how many of you have warmed up in my practice
+how many of you have already downloaded or have used it or have you have it in your systems if
+yes or no tell me yes or no if you don't have it uh tell me no no most of you won't have it
+some of you might have it okay great so what we are going to do is we'll just quickly download it
+i'll just i would just want one volunteer since i already have it in my system so uh
+volunteer who can help me out here we'll share screens we'll talk to each other and we'll we'll
+download the download it let's let's let's take you okay so I'm going to give you access here
+let me just yeah uh we're going to download MySQL Andrew which is a tool on which we are going to
+write SQL language okay so don't worry if you're not able to do it right now for those guys who
+don't have systems or not sitting on the system or you you might not be able to do it right now
+it's it's okay or you're missing on a certain step don't uh like ask again and again I am at
+this step how should I do it you'll have the recording of this lecture go back and see it
+tomorrow or whenever you get time and just uh come back in tomorrow's class with the
+with the tool download so let me take me and so just a second guess
+I have SQL server does it work John is asking uh John John is having another relational database
+tool so he's asking whether he can work with that or not I I recommend you to use MySQL it can work
+definitely no limitations but since we are going to work on the same platform some minor syntax
+differences will be there which might not work in SQL server
+but again that is like solvable but I'd recommend you to do it on MySQL only
+uh Andrew's asking is this free yes I'll share just in a second so I have
+taken Mihul as one of the volunteers let me just quickly
+hey
+so can you share your screen I think you have all you should have screen share access
+can you hear me now yeah I can hear you now right
+right so I hope you guys can also
+in the recordings do we have the link for uh link will be there in the slides the slides will be
+there in the LMS so this download link will be there I'll also share it in the chat then
+sorry um I seems to get what oh yeah there's a share option sorry
+uh do you see your shell I think I have to make a co-host I think no no I mean yes um I have a
+sharing option and um what do you want me to share like our LMS no no share your uh go to Google
+just go to your browser any browser you are using
+uh right
+what system you are using is it a Windows or a Mac Windows okay so guys those who are
+using Mac for that installation process will be different and you guys can connect uh with
+our team I'll share the link so I we we can help you out in the installation process okay
+so uh search here uh MySQL download yeah search MySQL download on Google
+just Google search it
+no I think your screen is not no oh that's weird um one second I can see your
+bestest GPT screen I think okay
+yeah
+yeah I can see it now but you have to search on Google
+I think I have this link
+search just type in MySQL download
+yeah yeah okay so you got this link directly guys uh this is the link that has been shared in the
+chat so you guys can oh you have done that cool yeah you guys can use this link
+uh in the chat let me share it with you guys also
+and I'm going to share my screen for a second so yeah I'll just replace your for one second
+so guys just you have to go to your Google you have to type MySQL download you'll be ending up on
+the first link you click this and
+um
+then when you scroll down here you will see MySQL Community GPL downloads a little down don't worry
+I'll share this link also when you click on this you'll get the screen on which Mihul is currently
+on so I'll just share this particular link only directly so you guys can directly go to this link
+let me share it with everyone okay
+this is the download link
+now what we are going to do is we will we see the option of my SQL installer for Windows at the
+bottom left right let's click here so guys again for those who are using Mac just relax for today
+just sit back uh I'll share a link towards the end of the class connect with us our team is going to
+help you out in the installation process
+and like it's almost similar uh uh but the the the download option you have to use it's it's going
+to be a different yeah okay so I think you you can see the screen so you have to download the one
+this which is 352 MB Windows MSI installer 352 MB you click on download when you click on download
+the download is not going to start
+then you click on
+thanks just start my download when i click on no thanks to start my download then my download will
+start so let me go back to the steps how i reach the screen so you search for on your google you
+search for mysql downloads then you end up on this home page you click on this downloads button which
+already is clicked i scroll down i see mysql community gpl downloads i click on this
+i get on this screen and this is where i'm going to share this link so you
+can directly go to the downloads option
+okay you got it from lms it it should be also there in your lms
+i mean you can directly get it i've shared it in the chat only so no need to go to your lms
+right right now then you go to mysql installer for windows this is the particular link which
+you need to be
+at last okay
+and then you download the second one which is the larger it says
+for mac uh yang you have to do the same process uh you have to uh you'll get multiple options but one
+of the options that you need to select is let me quickly check which one you have to select for mac
+okay one second i hope you guys are on the uh did you download it uh yes it's downloading okay it
+has done but i'm installation is going right now okay okay so you have already installed it no no
+so that's i can go back yeah yeah just go back because i think i have to we have to select certain
+things here right one second okay you can share your screen for mac also i'll tell you what is the
+uh yes marcus you download the the larger file the 30 352 mb file so should i share my screen now
+or it is visible uh you know it's not visible share it again do we need to click on sign up
+now no you don't need to click on sign up just click on no thanks start my download it will
+start your download yes either we are coming to that yeah where is the download uh where is your
+installation yeah yeah you can open this this is what you will get after your download which is
+the installer for mysql so once you click it you'll get multiple options uh i think you need
+to allow it yeah
+yeah
+and i can't see your installer because we are on your other screen so you have to share your entire
+screen oh it is or right when you share your screen you'll get the option of it's asking me
+to sign up for oracle andrew no need to do that uh there is a no thanks to start my download
+option at the bottom so just click on that
+can you
+see my entire screen or not yeah i can see now i can see yeah
+so guys when the installation guys uh just focus for now those who are not able to do it for now
+it's okay you will get the recording for this just go through the steps again okay so you'll get the
+installer here and there will be a few options uh andrew will focus we'll we'll talk about it so
+for those who are not able to download let's let's discuss
+it towards the end of the class okay so you'll get a setup type what setup type is there
+so you have to select custom from here because custom we can select what particular things we want
+which is the last one okay go to custom click next
+then you have to select the products the products that you want so if you can click
+on the plus button mysql server plus yeah click plus again again then you select the last one and
+drag it towards the right again you go to applications click on my sequel
+workbench we don't want anything else we don't just want these two things just
+we will try to be a little slow here okay oh sorry that's okay we want other
+learners to see also okay right so what i'm going to do is you give me the step i'll do accordingly
+yeah so we've got uh the two of the products here we want to allow this app to make changes yes
+click on allow you have to allow it now we've we have selected these two things that is my sequels
+uh i think server is selected and my sequel workbench right correct server is the one which
+helps you connect with the
+you
+database server and mysql workbench is your application where you will be writing your
+queries wherein you will be typing everything and this is your graphical user interface where
+you will be doing your stuff so workbench is the important stuff here but you need to select the
+server and workbench both now click on next
+so again now click on execute it's going to download it let's just wait for a few
+seconds
+and again guys i'm going to tell this again and again for those who are not able to do it
+i will be sharing a link towards the end of the class wherein you can connect with our team
+they'll help you download or i'll also connect at the end of the session for those who are not
+able to download i'll help you in the installation
+so after selecting the two products uh kalpana we go to custom option after custom option we select mysql workbench and we select mysql server we there will be a green arrow you drag it on the right hand side using the green arrow like how mehul did so we're just waiting for the installation step now it's getting downloaded
+meanwhile mehul i think uh anyone if you want uh anyone else can come into come here as well and show the next thing okay so if anyone else wants to volunteer you guys can come okay
+so thank you mehul thank you for connecting and showing us a few of the steps
+shall i remove myself yeah oh you have to do it i believe i i'll just uh send you to the
+attendees again so yeah anyone else who wants to come guys
+for mac also i'll be uh sharing uh yang towards the end uh i don't have the current link for it
+but i'll be
+telling you another way how you can download it
+for anyone who has windows and has done the download part the software is download
+so we can start again okay anyone who wants
+do we have anyone who has done the installation of the
+software it's downloaded now you have to run mysql installer where you get the download type
+let me share the link okay this is the download link where from where you can download and don't
+sign up for it just click no thanks start my download so kuldeep has already done it very good
+yes who wants to connect who is having any problems who wants to connect here quickly
+no one
+let me see
+for mac not right now we'll do it for windows right now we'll come back to mac uh
+okay let's let's have shipra
+what is the difference between the two download uh
+the main package the main software that is going to be there it's
+going to be the bigger file so that is the one you need to select
+so ship i'm just going to promote you to the panelist so you can come and share your screen
+yes marcus we're going to repeat steps don't worry
+yeah shabra can you hear me
+yes i can hear you okay can you like share your screen and let all of us see where you are yes
+just bear with me a few seconds and let me just share the screen
+we get the option to share the screen
+we'll have a green arrow screen okay so i have two screens so if i click on entire screen will
+you be able to see both the screens then yes i'll be able to see your the screen that you're going to see
+will be presenting yeah so this is the option that shipper is on shipper can you click on back
+here back so we can start from very beginning so when we are choosing the setup type the setup
+type is going to be custom for us custom is basically we are going to modify it according
+to our needs so that is the reason for selecting custom and after selecting custom click on yeah
+next click on next yeah and shabra just try to be a little slow and okay like also try to
+show with your mouse where you are currently over your mouse so learners can see you can see
+products available products my sql server application documentation and there is a
+plus option there so click on the plus button that is there yeah again click on the plus button
+until you get you keep getting plus click keep clicking it yeah the last is the product my sql
+server click on this last one and then you see a green uh drag it towards the right
+arrow okay so we tap on it okay right okay so you can drag it also you tap on it yeah you can
+just click on the green and then you get it on the right hand side now we have selected it to download
+now you click on applications do the same with applications uh the application we want is work
+bench we don't want shell we don't want any other so just click on workbench again click on the plus
+icon there's one more plus i guess yeah and this one is the one that we're going to drag towards
+okay so like clicking on the plus buttons means that we are downloading the latest one
+yeah clicking on the plus button means uh basically we are going inside the thing and there are
+multiple things and this is the latest one that you're downloading okay makes sense so you you
+have uh drag two products these are the two products we want uh so sql server and the
+workbench we got both of them now click on the next button documentation no no we don't want any
+documentation okay no nothing no shell no router nothing just click on next okay next okay
+click on execute so this is the option execute at the bottom right yeah so it will download all
+these two so again guys uh we'll do more of hands-on from tomorrow's session so if anyone is
+not able to download i'll help you down in the installation towards the end of the session so
+just wait for some time
+and also if you still are not able to download if some people are still there you guys can
+book a session with us our team will help you out according to the available slots book a doubt
+session with us our team is going to help you out in the installation process especially specifically
+for mac users uh just book us a session with us our team is going to help you click on next okay
+uh next like how you install any other
+app next again no need to change any default settings so see guys we are not changing any
+settings at any stage we are just going to go next next next no yes go next again
+uh now it's asking for you for the password so give us give any password uh it might say it's a
+weak password but give a password that you will be able to remember because if you forget it
+then resetting it is a tricky
+part so keep it simple
+it's up to you how much long you want to keep it okay and it has no nothing no capitals no
+smalls whatever you want numbers you want alphabets anything you want keep it simple
+that is my recommendation keep it simple because if you forget resetting is quite tricky even if
+you uninstall the program the file of the password remains there so after an installing
+also if you install it uh the password i think would remain same it might say weak but that's
+all right click on next all right okay i'm just writing yeah i was just writing it in case i
+forget it okay definitely do everyone do that write your password okay do i need to no no no
+just click next
+okay andrew is asking a question what is the disadvantage of not downloading all the files
+so you have the first option if you saw in during the installation process we had the first option
+to which will basically download on its own all the files but the problem android sometimes during
+that process your server does not get downloaded and without the server you will not be able to run
+mysql so that is some issue that might happen during that step so that is the reason we are
+choosing to go for the custom
+download click on next again okay
+okay now uh yes uh grand texas don't change any setting click on next again okay
+click on execute
+it will do some installations and
+let's wait this is probably the last step you can see okay so it's automatically selecting all the
+app it's going to start the server basically it's starting the server uh behind the scenes and
+making sure your server is up and running applying the settings and everything and now you're done
+click on finish okay next
+uh finish this will open up your mysql okay okay so this is the installation
+uh now the workbench opens this is the mysql workbench now let's come back and thank you
+shibra for giving us a good demo on this hopefully the people who will be watching
+this recording uh will be thanking you also okay so let's i'll just uh make you go to attendees
+again let me see yeah
+all right guys so i'll
+marcus everything is going to be default just click next next next don't change any settings
+keep your password easy that's it so i'm going to share how mysql workbench looks like
+now i since i already have it so i'll just directly share it
+okay
+so once the installation is done you'll see a window pop-up like this which is the tool that
+we will be working on this is the relational database management system and specifically
+talking this is mysql so you have postgre sql you have oracle and other tools as well
+so this is one of the tools we'll be using and you'll see a few options here but
+for now we'll not focus on these options what these are what are connections and all the things
+we will not focus on this you will see a local instance mysql 80 and uh default you
+root user is created for you and the local host and the port number on currently which port
+on the system your server is running so your server is running on this particular port
+this has no meaning trust me this it's fine for you to not know what all this is
+just click on this root user that's it when you click on it it will take you inside the okay it's
+me for the password hopefully i remember it i really keep it simple again not to forget
+so it's going to take me inside the mysql which is right here so a lot of files are
+already open for me so all these files are opening so let's just wait okay so we have
+so many files opened here but i'll show you what initially it's going to look like for
+you there will be no files which are going to be here so i'm just going to quickly close
+all my files so it's like multiple files i have i can write a different so this is this
+is one file which is not saved so giving me a warning to save the file so i don't want
+to save it i can just close all
+okay so it might be possible there is no files
+or it might be possible you might be having a single file here which is like i just i
+have opened it so you see a small file icon is there below the file button and those who
+don't have it guys those who don't have the tool right now just focus on the screen okay
+just focus on the screen and watch here you might have this plus sql with which you can
+add multiple files like this so file 15 file 16 and then i can close also let me add by
+clicking on this button it will add this
+the file
+so do we need to add a user louis by default there will be a root user so you don't need
+to add any user don't just click on next steps and then automatically by default the
+root user is added so you don't need to add anything
+so you'll see something like this and by default your icon will be clicked on administration
+so you'll see all these settings management server status this is something
+we're not interested in to be honest and what we are interested in is this
+schemas button so i'll click on schemas when i click on schemas i see these are my databases
+that i have i have different databases i have mint classics i have music library spotify
+i have this you might not have all these because these are created by me in the uh
+my sql environment so hopefully you'll see maybe a system database assist which is called
+it's one of my all-takener tools or um croisid ТемEX for this particular device which is
+a site where i'll remember which my French language is and which i am familiar with it but in the
+uh dependencies if we open up added sqlим todas those stories we will basically have uh roman
+not just anacji jakim and we'll just copy the different packages also in my nem policies
+they will be created in my screen so these are the bulk and of course i'm able to is the last option
+which is a system database which comes by default your page is also going to have something
+which which these icons might also be on so don't worry if this is there so this is going
+to be there you can close this because this is not required you can close this by clicking
+this blue icon okay so these are the icons three icons you see you can close the left
+one don't close the left one please for now you can close the right one by clicking the
+rightmost icon and you can get back again by clicking it so i'm going to remove it for
+now so guys today we are just going to familiarize ourselves with this tool since upcoming few
+classes are going to be on this only we will just do a major time we'll be spending on
+writing queries on this tool only sorry so let me just focus here
+i'm on welcome to mysql workbench how do i log in
+there will be root user that will be clicked so click on the root user this option local
+instance mysql so click on this and enter the password you'll get here
+let me just
+take you to xcalibra where i'll show you what the left window will be looking like
+so i'm going to take this left window from here and i'm going to take this this part
+only again i'm going to focus on the different parts which are important for you
+so you'll see something like this and by default guys you will be you the administrations
+will be selected so
+instead of taking on this icon so don't click on administrations by default it will be there
+you need to click on the schemas button so click on this button
+once you click on it you'll see these uh cylindrical things which are actually your
+schemas your databases and i'll tell you what these database are what they mean couldn't
+click on this schemas button schemas so i'll tell you what what this means and what all
+these are
+databases and everything but let's first focus on the
+uh options here you'll have multiple databases like this okay i think my complete screen is
+not shared sorry guys my bad thank you for not doing it i hope you can see it now
+you see my other screen now
+so by default you will be on administrations click on schemas guys click on this button
+you will see some databases uh which will be your system databases so you have no data right now so
+i hope tell me guess what you are seeing tell me what what databases you are seeing some might see
+cis some might see some some others so that's fine only this is okay so this is basically the system
+of the system of the system of the system of the system of the system of the system of the system
+of the system of the system of the system requirements and the databases so all the
+system related things the time related things all these will be there
+the bus is asking can you keep adding to these databases and is there a limit to it
+no the system you can keep adding to these databases as many databases as you want
+and guess
+these cylindrical shape objects that you see are your database okay so this represents a database
+now let's say the one of the database i have is spotify
+okay first of all you can see spotify is written in bold if you can notice here it is written in
+bold so it means the current database which is selected i have multiple databases the current
+one which i have selected right now it's the spotify this is the highlighted one i'll tell
+you how we can select how we can deselect and all these but the current one that is there is 45
+now remember guys sql is a case insensitive language what do i what do i mean by case
+instance insensitive it means when i write small spotify in lowercase that is also same if i write
+spotify in uppercase that is also same no difference between upper and uh lower letters
+olive uh ob you you won't have the spotify data it's it's i have created it so you won't have
+the spotify can we mix the cases goodwin you can mix like if you write a spotify like this
+then also
+it is the same if you write spotify like this then also it is same it is case insensitive it does not
+matter how the case you write it in so so don't worry about writing it in capital or small and
+this is something which you will worry a lot of times in python when you learn python this is
+something which might uh i mean it's a small detail but uh you don't have to worry about it here okay
+if it were python it would be two different things this would be a different thing this
+would be a different thing but here it is the same thing it means whether you write it in
+capital whether you write it in small nothing matters here okay so it's going to be same so
+i have a database inside the database so this is the structure i'll have a database now what
+is a database first of all we need to discuss anyone who wants to answer this what is the database
+all right
+collection of data okay collection of information collection of data collection of tables
+a phone diary where we have phone numbers that is a database not when we talk about databases
+in computers that is something different okay that is again collection of data only where you
+store information in a structured or in a particular way that is where we talk about
+that database is there in computers computers in database are specifically when we are talking
+at we are talking about relational databases right now so sayada is asking what is the
+difference between a database and a data warehouse data warehouse is a database is a smaller version
+of data warehouse for now you can imagine it like this a data warehouse is a big place
+as the name is suggesting it's going to be a warehouse where you store multiple data points
+and it's going to be a collection of large data points and it's going to be a collection of large
+data points and major of the data is historical data so and obviously you don't do some optimization
+things and all the things before storing that data you do a lot of thinking before storing it
+how you are going to store it yang is asking what about a data lake data lake is something
+which in which we store data in different levels in layers it's like how lake is there so you go
+deep you'll find data but you don't store data in layers you store data in layers you store data
+more data so that is like we store data in layers in data lake and there are different layers so
+you might hear someone in your peer or in your colleague say like you can find this data in
+this particular layer of the data lake so again the data is stored in multiple layers in a data
+lake again a huge collection of data okay now the database is going to have tables inside it
+multiple tables maybe t1 maybe t2 maybe t3 and maybe t4 as many as you want in a database
+so you have you can have as many databases as you want so i can have another one let's have another
+one variable names file names table names uh yes kalpana everything is case insensitive
+file name is not file uh name
+is something different so variables is case insensitive insensitive tables everything
+okay so we'll have multiple databases like this and we can have as many databases as i've told you
+but remember guys we can't have two databases with the same name okay so if i already have
+a spotify i can't have another spotify
+with me i can have spotify two maybe or three or whatever i like but i can't have another spotify
+so there can't be two databases with the same name similarly in one database there cannot be
+two tables with the same name so i cannot have t1 again not possible if one table is already there
+i cannot have it repeated inside the database again
+yeah okay that is fine you can have uh that is the sometimes you might get different databases
+it's it's okay so will a data lake uh what was the question so will a data lake be in a data
+warehouse or is it the other way okay again different structures of storing the data so
+it's not something like data warehouse is going to have a data like a database
+lake so completely different things can be built rafay you can directly write your questions don't
+wait for um don't ask before i might not be able to answer all of the questions guys so
+for some of you if i miss any question please do get back to us or wait for the end of the class
+or do get back to us on the doubt sessions and we will help you
+what schema signifies for uh is it a category in data base okay so schema is basically the
+database only for now you can imagine it as the top layer inside the schema you are going to
+design your schema in such a way you can have multiple tables in it so you have the database
+inside the database you have multiple tables
+okay
+if i downloaded different things how can i delete it from start and begin
+uh what different things rafi i did not get
+okay about the software mysql
+that's fine i'll have a look you might not be able to need to download so
+uh it's uninstalled this don't need to delete it let me i'll have a look
+oh it's there
+end okay yes uh goodwin xcalit draw is free you can use it for free some of the features are
+so
+uh yeah mostly we have multiple databases we have uh and this is the major work of this is like
+this is a database some someone a database administrator is the one who designs these
+databases how they are going to be looking like how many tables will be there how many tables will
+be there how their tables will be interconnected with each other how you're going to access it
+what is the metadata what is the description of the columns all these will be designed by a
+database administrator what you will get is you'll straight away get these tables and databases to
+work with so you might get a task give me this particular thing from this find out why this is
+happening in the data so we'll straight away get the data but to work upon these data sets
+and work upon with these tables and databases we need to understand how these are stored what is
+the structure that is the important thing that is why the reason for discussing all these okay
+so you can't have two tables with the same name similarly if you have a table
+and you have id column you cannot have another id column
+two column names can't be seen
+okay
+which database shall we shall connect earth is asking uh we'll create a new database arty
+we'll create uh the our own database today so what i'm going to do is
+let's go back to the workbench and share that screen
+okay so from here we started our discussion what this panel looks like what it holds so i hope
+everyone is now clear what this holds and if i click on this drop down icon guys i'll see
+this icon of tables views stored procedures functions a lot of options
+but obviously i have some tables inside it i have only one table inside it okay if you can see
+you will not have it but we'll create our own database we'll look at how it is
+so let's let's let me just zoom into it a little now by adding a new file you can start
+typing your queries here and you can run your query to get results instantly
+so i'm going to write a simple query first you guys also follow along if you want
+and i'm going to write create database and you tell me guys what shall we call our first database
+what shall we call it let's give it a name
+test 10x
+okay let's let's call it 10x 10x so let's say 10x この的话は10x10x
+it 10 x 10 x is 1 to 10 x okay let's call it 1 to 10 x now you see uh
+this appears a little different when i'm writing this name since i've started with the number
+so i can directly write what i'm going to do is i'm going to keep it in a special symbol
+what if why i'm going to use the symbol this symbol can be found under your back
+under the escape button this symbol is called as back tick okay so you can find it under your
+escape key try to look for it guys let me share it how it looks like in the chat probably won't
+be able to see but this is back tick it is under the escape button so i'll keep it in the back tick
+symbol
+i'll tell you the reason why i'm keeping this in back tick symbol
+and you can see that this was in blue color this is also in blue color this is something different
+okay because it is in back tick even if it was not in back tick the color would be different
+the reason is the things that you see in blue color they are your keywords okay they are your
+keywords so whenever i'm going to explain some new things new words new terminologies
+what i'm going to do is in this file i'm going to create a comment
+and what a comment is can we use square brackets no uh you have to use these only
+so whenever i'm going to introduce a new terminology or anything that i
+like i want to make the note of it or i want to explain it to you i'm going to
+write two double hyphens and
+i'll write it as a comment and what is a comment comment is the part of the code that explains
+what is going on in the code right now our comments are going to be novice since we guys
+are learning so right now i'll put comments to explain what uh these things are doing so it's
+it's a text basically that i write and this is not going to be it's like it's only there for you
+it's not there for the computer its computer is going to ignore it this is not the part of the
+program for computer computer it is not going to be the part of the program so i can even write hi
+how are you or how are you guys doing i can write anything here so it's a comment that is for my
+reference so usually coders do this kind of a practice when they read their code later later on
+they know what is going on in their code
+yeah backtick is the key left to the number one yes
+thank you for this
+it's not a code but explains what is code about like yes explains the code what it does
+so i'm going to write a small comments since we talked about keywords
+so the blue ones that you see guys like create like database these are keywords and what are
+keywords keywords are some special reserved words that you can use to create a code or you can also
+in a language that has special meaning they do a specific task only
+so they are reserved for something okay so they are reserved words
+with a special meaning
+so obviously create is having a special meaning here
+database is having a special meaning here and so on
+so for example now what i feel is i feel i need to write comments in multiple lines
+must the database name be enclosed in the back ticks yeah so i've not run this command if you
+notice this i have not run it for now guys i've just written it and obviously you can leave as
+many lines as you want i can write the next line anywhere i want so i can leave as many lines as i
+wanted okay
+but this is a single line comment a single line comment means it will end after one line so i
+can't keep writing it so it will not be a comment you can see a small cross is there it means there
+is an error so you use double hyphens to create a single line comment and a space give a space also
+i'll show you multi-line comments later on okay so a small homework for you figure out
+how multi-line comments are written
+see i have to do it again and again in every line so because it's a single line comment if i had a
+multi-line comment i'll put a symbol i'll put a symbol in the end i can write multiple lines
+this is a small homework for you okay guys
+now what i need to do is i need to run this command this is my command i need to run
+there are multiple ways to run a command so you can see the few three options here
+at the top so i'm going to just quickly show you what these options are and how they are used
+let me change my screen guys
+i hope you guys are with me don't drift away sometimes you you might drift away
+after one what sin after one what symbol
+i'm getting a syntax idea i'll look into it why you're getting it
+so guys uh this is the first option you can use to run the
+run your program or run the command this is the command
+this is basically select and run it so you select the line
+then you run it with the first run option this is the easiest
+and the quickest way we'll use this initially but we'll not use it ini uh after sometime we'll
+be using this second option we'll this space will be used in한데 we're going to run this recipe
+only use this option and then after some time you'll be using this option and this specific
+basically is going to run the command up till the delimiter.
+Delimiter is semicolon.
+So, every command, it's not mandatory.
+It's not a syntax.
+What is syntax?
+Syntax is how you are supposed to write it.
+So, you are not going to get error or it's not going to be wrong if you don't put it,
+but it's recommended to put it.
+So, I will just recommend you to put it.
+I will tell you the reason why.
+Let's go back.
+And let's just put these delimiter.
+Since our command has ended, my query has ended.
+I'm going to put it.
+So, this is my query.
+Okay.
+This is my query.
+Now, one way of running is select it, run it with the first run option.
+Do it, guys.
+So, I'm going to click it.
+Okay.
+Just click once.
+Don't click it twice, thrice.
+Don't do it multiple times.
+So, I'm just going to click it once.
+Now, after I click it, you see the bottom action output is there.
+And there's a green tick, which means, what does the green tick indicate?
+The query is successfully executed.
+And how many rows affected?
+One row affected.
+How much time it took?
+This much time it took.
+Yes, it was successful.
+What if I run it again, guys?
+What will happen?
+Anyone wants to answer this?
+Okay.
+Let's, before that, you might be wondering, where is this database?
+It says it is created.
+It is done.
+It's successful.
+Mihul, yours is not successful.
+What is the error you guys are getting?
+Are you not getting this green tick?
+Look for the green tick, everyone.
+Did you get the green tick or not?
+No.
+Okay.
+I'll look, I'll look.
+After one in your screen.
+Okay.
+Second time.
+Yeah, when executed second time, you'll get it.
+error that is for sure obviously you'll get an error that is sure guys uh when you execute it
+second time i'll tell you the reason for that i've not done it second time remember i've just
+done it once now you might be wondering are you able to see this database in your schemas no you
+won't be able to right do you see the database in on the left hand side yes or no here you you
+you might not be able to see it some might be able to see it some might not because you need
+to refresh here so you see the small icon here where my cursor is this is the refresh icon when
+i click on this refresh icon let me refresh now i see a database where it is here it is the first
+one this is the refresh icon refresh and tell me if you are able to see the database
+so it's clearly showing my data and the index doesn't show the data meaning god hope
+this message is dead okay very good guys very good and now it's what i'll do is i'll run it
+again for you guys since you guys you guys are getting an error like this when you run it
+second time and you will tell me why you are getting read the error and tell me the número
+me why you are getting it very good lastly because guys can't create a database 1 to 10x
+database exists it already exists i cannot have two databases with the same name right i told you
+this so i can't create same database again it's already there that is the reason i'm getting an
+error here so that's fine we don't want to create any databases two times also
+let me see arati is getting a different error so guys let's just quickly see her screen
+so guys any questions are there up till this point i hope uh i'm going to be a little slow
+for today so but from tomorrow we'll just catch up okay
+i have removed the action output is that okay no mihul i mean you should look at the action output
+you should look at what your errors are is it successfully executed how much time it took
+so you should have a vision of it if you want like if you're very comfortable in running queries you
+could remove it let me see others
+hi arati
+shouldn't we talk about care where and so on yes marcus we're going to talk about what those are
+these are data types we'll come back to that
+okay just make it a little big i can't see your screen
+the mistake you have done is you are using single quotes
+arati these are not back tick symbol the symbols you have used is not back tick
+uh one two ten x is not in a back tick symbol so the back tick symbol is under your escape key
+just under your escape key or left to the one button the one button on your screen on your
+keyboard just left to it okay yeah this is the symbol so now you could run it okay
+this will work now just select select and run it
+okay it has done
+is it essential to use back tick symbol good question.
+let me tell you what is the reason we use it and
+how it is important so i'm just going to just quickly
+uh send you to attendees
+let's come back
+you don't need to use backtick to be honest guys i can create a database like this create
+create
+database
+uh let's call it uh contentauvo.com
+call it 10x only it's a different name obviously but I think with numbers it might let's see
+let's see what happens so we are able to create it successfully done even without using a backtick
+symbol why we use it I recommend you to use it but for initial sometime if you want to be quick
+you you can avoid it even sometimes I will avoid it to be quick to not put these again and again
+the reason for using using it is if I refresh I'll get it again so here is it it is 10x okay
+the reason for using it is what if my column name or my table name is clashing with a keyword for
+example what if I want to create a database and the name of the database itself is create okay
+now the computer gets confused what is going on here create database create create is something
+special right
+create has a special meaning so it gets confused now now what I do is I keep it in backtick now it's
+relaxed okay now I know that this is a database name this is not a keyword and I'm supposed to
+use it as a name so now I run it by selecting this line completely running it and I should
+have a database here which is what about double single quotes we'll discuss about that for now
+double single quotes should not be used
+at least in the names how to delete database mule will come back to everything we'll come back
+deleting everything we'll do don't worry how do you show the databases a lot of commands are there
+rafi we'll discuss all these but for now I want you to know that I hope we are on the same page
+we'll come back to it so again guys we'll not do too much of practical
+today I mean too much of writing queries but from tomorrow it would be majority of that only
+and I want you guys to have it downloaded by tomorrow if not by tomorrow take tomorrow's
+time as well and connect with our support team they'll help you out in our installation
+Pratibha is asking can you explain once again yes Pratibha whenever you have keywords like
+these like create is itself a keyword and obviously if I write create data
+database create so it gets confused that it's showing you an error you can see there's a cross
+here and it's confused it does not know what create is now if I keep it in a back tick symbol
+it knows it's a name for database it's not a keyword anymore it's not something special
+uh keywords are some words which have special meanings like create has a special meaning
+let's come back to our Excalibur once more
+now guys uh I before we start I want to discuss about the few types of commands we have
+these are the two major commands we'll be discussing
+ddl stands for data definition language
+we use one of the DDL commands just now
+which is create create is one of the DDL commands DML stands for data manipulation language
+how do I know database is created uh on the left hand side of the schemas see it will be appearing
+if not refresh it
+there is a small icon arrows two arrows which helps you to refresh it
+and the query is successfully executed it means database should be clear
+okay we have two types of command DDL and DML
+uh so majorly these are the two types of commands we'll also be learning
+let's say we have a table we'll come back to these two types of command let's say we have a table
+okay let's start it like this what do we need to create a table okay what what all things do we need
+let's say you said create a one to 10x table so one to the next database so first thing we did was
+we created a database called as one to 10x now let's take it further a little further guys what
+is the next thing you will do here
+I want you to have a table here okay obviously we'll create a table
+what all things how you will go about proceeding if let's think about what all things do you need
+table name column name
+row row is something which is a data
+data that can come later on I want you to design a structure first so just design the structure for
+me of this table don't talk talk about rows guys this is the data which can come later on I want
+you to design a structure layout yes I want you to design the layout of this table how it will look like
+what what is the first thing you will tell me like come to a general
+consensus guys what is the first thing you should do let's give this table a name right
+can we you know forget about primary key anything about this or just give me once in English
+what is the one thing that we need we need a table name right so let's let's give it a table
+name what what do you want let's let's create a student's table student this is the table name
+what is the next thing
+you will design the layout you have to design tell me number of rows now forget about rows
+forget about data inside it data can be filled later on I'll fill the data later on I'm just
+asking for the layout student each data forget about data so you have you'll have columns right
+you'll have fields you'll have attributes so let's have first column what what should have first
+column be you tell me you want ID let's have a student ID here looks to be a good thing to have
+what's the next thing we want let's take the names uh anything else scores okay let's take us okay
+let's take us maybe age let's take your age let's have only these three we decide we only want these
+three now uh I need to tell a few more things
+obviously there are a lot more things I need to tell but I'm just designing it so while designing
+there can be more things that can come to your mind but these are immense things that you have to
+first you have to tell what type of value this column is going to have
+so you have to tell the data type data type is a type of value that this column
+is going to hold and there can be different data types uh one of the data type that I uh the that is
+in sql is integer so integer is whole numbers integers are numbers without decimals okay
+we'll discuss more about data types but for now let's focus on uh we call it end okay
+so these are numbers without decimals right is is this a suitable data type what do you think
+yes or no what do you think is yes or should it be yeah auto incrementing it can be there
+it's again something design choice yes it should be integer what about name names are not numbers now
+names are not one two three whole numbers no
+id could be string but
+not uh we avoid it let's let's for now it could be string let's let's keep it this way it can be
+string holds names are text data text so it's going to have a sequence of characters uh some
+people also have numbers in their name so that is also fine like uh king uh two that is also there
+some people have special characters in their name that can be also there
+but in this case uh the name is a sequence of characters and that when you have a sequence
+of characters you store it in vare care okay where care where care means carries character
+where is variable so variable character length it means the character length can vary
+and then you put parenthesis like this and you tell the number of characters it can hold let's say it can hold up to hundred characters maybe
+Okay, so let's take an example so seems a decent choice now. Let's come to age
+What type of value will will age be?
+Again numbers
+Correct and for numbers for whole numbers. We have integers and for decimal we have
+Float, okay, we have load
+Sorry is for just a moment. I went into Python. We also have data types in all the languages. So just forgive me here
+It's decimal
+It's decimal actually
+So the name can be different, but the things are same. Okay decimal my bad
+The decimal values or the floating point numbers are represented with the decimal data type. We'll look at that also
+Let's create
+a building
+Okay, now this is the layout right? This is the building layout now. I have created a building. I
+Have created the structure of the building. This is how it is going to be looking like
+Let's say we have four walls
+it will have a ceiling it will have a door here it will have
+Maybe a roof or something like that. So I have created a structure of the building
+Now
+these structure designing parts
+But any command that is related to the structure or that is going to create the structure,
+that is going to change the structure, that is going to delete the structure,
+that command will come under data definition language.
+Because you are defining how your data looks like.
+That is data definition language.
+Did you get it? No? Yes? Confused?
+Confused? Some of you? All of you? No? Got it. Most of you got it.
+I will repeat it again.
+So, anything which is related to designing the structure,
+any command that will create the structure, that will change the structure,
+that will do any update in the structure changes,
+any structural changes that are going to happen,
+that command will come under DDL.
+And what is the structure? I hope you got the point.
+The overall structure is the column names, the column data types,
+the table names, the maybe the column name is one.
+The number of columns you want, all this is the layout.
+Okay, this is the layout.
+So, this is the skeleton, the outer skeleton, I would say.
+Now, we will have some data inside it also.
+We will have some data here, right?
+That data can be put later on.
+What all things can be done with the data?
+I am only talking about the data.
+What all things will you do?
+After you have the table, what will be the next step?
+What will be your next step when you have the layout?
+Let us say you have the layout.
+Now, what will be the next step?
+Which is obviously done by DDL.
+Input the data, correct?
+You will add rows.
+You will add rows.
+Add rows.
+Let us say you have filled all the rows.
+And remember, the rows are not the part of structure.
+That is the reason I stopped you when you said columns and rows will be there.
+Rows are something that is not a part of the structure of the table.
+Okay?
+Data inside the table is not the part of its structure, its layout.
+That is something that is not like you decided previously.
+So, usually what happens is you are given headers.
+You just enter the values.
+That is it.
+So, that is not a design choice.
+Okay.
+You could add rows.
+What else you could do with these rows?
+Change-wise, like what all things you can do, change-wise, I mean, that should have a change.
+You could update these rows.
+Very good.
+I mean, you could update an existing data point.
+You could delete a row.
+Delete an existing data point.
+And whenever you add a row, rename them.
+Rows do not have any name.
+Terms.
+So, you basically mean update them.
+So, that is, I think, what you mean.
+Rows don't have any name.
+Right?
+So, you basically mean update the data point.
+Change.
+Make any change.
+We can manipulate column or alter it.
+Now, column is something.
+Don't talk about column for now.
+We are talking about only rows.
+So, whenever we do edit, whenever we add rows, delete rows,
+update rows, or whenever we do anything related to the rows inside the table,
+that is part of DML.
+Data manipulation.
+We are manipulating the data.
+Data manipulation language.
+Yes.
+Clear.
+So, there are a few commands.
+Like, one of the commands that we used was,
+create database.
+So, can you tell me what type of command create is?
+It's an EDL command.
+Drop is there.
+It's again a keyword.
+Drop is used to delete a table.
+Completely.
+Completely delete a table.
+Completely delete a database.
+Completely delete it.
+What type of command this would be?
+Okay.
+You are just deleting.
+You are deleting structure.
+Okay.
+You are getting rid of the structure.
+So, it's TDL.
+Then, there is a command which is called as insert, which is used to add rows.
+What type of command is this?
+Then we have a command called as update, which is used to update the existing rows.
+Again.
+Then we have delete.
+Delete.
+Delete.
+Which is used to delete rows.
+This is delete rows guys.
+Delete rows.
+Listen to me when I have not completed.
+Delete rows.
+Not the structure.
+We are not deleting the structure.
+What if I want to add another column to this table?
+Am I changing the structure or layout of the table?
+No.
+Yes. In that case also, if you want to change the layout of the table, if you want to delete a column, add a column, rename the columns, change the table name, then you have to use alter command.
+Alter means like do some alteration in the structure, in the structure, not in the rows. Do some alteration in the structure. This is a ADL command.
+These are the types of commands that majorly we'll focus upon, especially in tomorrow's class.
+Like these are the major commands we'll look at. All of these commands we'll have a look.
+Any questions so far, guys?
+So this is this outside part is a structure. This is not the structure. OK, so just remember the data is not structure. This is not the structure.
+So I'm going to just put a cross here.
+The data is not the structure.
+The data is not the structure. So I'm going to just put a cross here.
+The data inside the table is not the part of its structure. And anything, whenever you're changing the structure, that is DDL. If you're not changing it, that is, if you're changing data, that is DML.
+How is drop DDL, Marcus is asking? Drop actually gets rid of the complete table.
+So you're just basically throwing the entire layout.
+Drop can get rid of the complete database. You're completely throwing out database.
+So you define.
+So you define the data, then you define that you don't want it. So it's again, you're defining something. So data definition is something you're doing again.
+What is the difference between drop and delete? We'll come to that, Yang.
+We'll come back to that.
+Drop is for entire table, entire, entire database.
+And delete is for rows, individual rows.
+So two different things.
+Okay.
+Let's just try out.
+Okay.
+So just for the sake of, for the sake of, for the sake of, for the sake of, for the sake of, for the sake of, for the sake of, for the sake of.
+Kalpana is asking what is BigQuery?
+We'll come.
+I think it is there.
+We're going to come to that.
+We have one class for it.
+So we'll discuss it during that session.
+Let's now for now, I'm going to share my other window.
+And let me tell you how to use the different one.
+Or for those who don't know.
+select it like this and don't want to run it like this obviously i don't want to do it like this
+i want to run it using shortcuts so there are shortcuts for that also
+i'll tell you how to do it but before that do we need to save this file and yeah how i'll tell you
+so dm ddl stands for data definition language
+i'll just i'm just writing a few comments for you so it can be helpful
+i'll share this file with you so this file will contain all this information
+what does it do guys it it helps you define the structure or layout
+and we have dml which helps you to change manipulate rows
+and you can check the author's file here
+must we necessarily use semicolon no there's no need you can remove it it's still okay
+i'll tell you the reason for it
+when we look at the other run button i'll tell you
+are not part of the structure. This is important. Okay.
+L is the reason for putting the semicolon. I have created a few databases. Now, you can see
+currently I have multiple databases here. Let me refresh to look at it again. So, these are the
+databases. Now, currently which database is selected for me? What do you think? Which one I
+am currently working upon or I have selected currently? No, it's highlighted. This one
+highlighted, but no, it's not selected. The one that is appearing in bold color, it is actually
+the one that is highlighted. So, this is the one that is highlighted. So, this is the one that
+is selected. So, Spotify is the one which is selected right now. Okay. So, I am currently
+inside Spotify. All these are there, but I am currently working inside Spotify. This is what
+I have selected. So, what I am going to do is I am going to select a different one. To select a
+different database, you write a command use. Use is used to select a database. Then write the name
+of the database that you want. So, let's select the 10x, use 10x.
+I can keep it in backtick. And if I want to not keep it in backtick, I can do that also. But
+remember guys, use is a keyword. Don't put this in a backtick. You can put database name, column
+names, table names, all these things you have to put in backtick. And you know when to not put in
+backtick. If I want, I can ignore it. For now, it's not a keyword. It's not going to clash with
+it. So, that's fine for me. And I'll run it. So, one way of running it, select run.
+Now, you can see it's highlighted 10x now and selected 10x. Other ways, I can press control. I
+think control enter. When I press control enter, it has again executed. Let me write another one.
+Use 1 to 10x. And I'll press semicolon again. Let's press control enter. So, again, now it has
+this button. It's like whenever you're pressing control enter, you're using this one, this run
+button. And I'll tell you what it does. Both are same. Both will do the job for you. Both will run
+the program. But how they're running, it's different. Now, when I press control enter, and
+let's say I don't have semicolons here. I have this. I have use 10x. And you see there is an
+error. Because these two are now treated as same query. And I cannot have use two times in one
+query. So, I cannot have that. So, since this is a different query, and this is a different query
+to separate between queries, I need to put a semicolon here. Now, it is a different query. Now,
+there is no problem. No need for semicolon now. It is a different query. Computer is treating it
+as a new query. Yeah. Syntax error is there because of this. So, I can press control enter.
+The colons will, because of the semicolon will look at that. But when I press control enter here,
+this is going to select 10x for me. Again, this one. So, it is going to select
+the thing from colons, from the semicolon, the current query basically. So, it knows which
+query I am upon. For example, my cursor is here right now. And I press control enter. So, this
+will run. My cursor is here right now. I press control enter. One, two, three, four, five, six,
+10x will run. So, whichever query I want to run, I will just take my cursor there. And I will
+press control enter. That is it. I can also keep my cursor here, here, here. Still, it will run
+one, two, 10x. When I keep it here, it will run use 10x. So, if I want to run this, I can keep
+my cursor here, run it. Obviously, it will give me an error. If I want to run this, I can keep
+my cursor here. I can run this. Separate queries. Take your cursor there. And I will run this. So,
+I can press control enter. Everything from here till it finds the last, it will run. So,
+obviously, this is the only thing that is there from here till the last delimiter. It will get a
+hang of it one or two times of practicing around. Amit is asking, I do not see any database. Amit,
+I will look into it. But guys,
+any questions so far? Is it clear? Just give me yes or no or anything you want to ask. For now,
+I think we are going to keep it to this, guys. Do not leave the class yet. I will show you one
+more thing. And then I will take doubts. So, let us say we are done with this file. And now, I
+want to share it with you guys. So, let us say we are done with this file. And now, I want to share
+it with you guys. So, let us say we are done with this file. And now, I want to share it with
+you. Now, what is the use for you to, when this file reaches you, you run these queries. You run
+this query, select it, run it, then only your databases will be created. Or you can read it,
+okay, what is happening here? What is going on? What these are? So, it is a very small file for
+now. From tomorrow, we will have more content than these files. Okay. So, let me just, so,
+what I will do is, I will go to file. You can see there is a asterisk, small asterisk here. SQL file
+17 is the name. I do not want this to be the name. So, I am going to click on, let me share the
+entire screen with you first. So, I am going to click on the file option. Now, I will go to save
+SQL script as. You do not need it. But obviously, if you want to save your files, whatever you have
+done, you can do that. So, I am going to click on the file. And now, I am going to click on the
+file. You could do it this way. And guys, remember, even if you close your MySQL workbench,
+your data which you have created, it is not going to go anywhere. Your queries might get lost.
+Sometimes it might get lost. The commands that you wrote to create the data, that might get
+lost. But once the data is created, it is created. Do not worry about it. Even if you close it,
+your commands might be lost, but not. I am saving the command files, whatever commands I gave to
+create the data. So, I am going to click on the file. And now, I am going to click on the file.
+That file currently I am saving. So, save SQL script as. Let us click here. And let us save it
+on my desktop. And let us give it a name. So, let us call it. Let us keep it like this. Let us
+say since today is 29th March. So, I am going to keep it 29th March. And let us give it a time
+like this, 9 p.m.
+So, it is a file name that I have given. By default, the SQL file has the file extension
+of .sql, .sql. So, that is the file extension like a text file has .txt. Excel has its own
+extension. Images have their own extension. Similarly, a SQL file has a .sql file.
+So, let us save it. Now, the file is saved in my system, which I am going to share with you on
+the chat right now. You guys can download this from the chat.
+And it is not a big file. So, you might not even have it on your LMS. So, you can directly
+download it from the chat right now. So, I am going to share just in a second. We have
+it on desktop. It is 29th March. So, you guys can download it from your. Come into
+it, Malik. Come into it. Yes, please download it. Download the file. Come into it. Come
+into it. Come into it. Come into it. Come into it. Come into it. Come into it. Come into
+it. And now you might wonder. Let us say once you have downloaded.
+How would I open it in my system. So, click on file. Click on open SQL script. Because
+you want to open a script. And then select the particular script you want to open. Okay.
+This is the one. Okay. So, what you can do is run the commands. Try to see what is happening.
+And see if it works for you or not. Some of the commands are not going to work because you can't
+be duplicating the databases they'll be running it multiple times so it might not work
+oh how do we connect with support team for a mac installation okay so i'm going to
+keep it up till this point guys so i think this is this is for today
+for tomorrow we already have ddl and dml commands that we are going to discuss
+this if you guys have any queries you guys can stay those who don't have any queries
+thank you for joining guys i'm going to share a small link with you if you have any questions
+later on while your learning is going on and you want to ask something you want to
+do the installation you're not able to do it anything you want you can connect with us on
+this particular link that i'm going to share in the chat this is where you can book okay
+just a second
+this is where you can book sessions with us according to the slots availability
+can we also save the file yes you can open the file markers and then you have to run
+those commands that i gave in the file so this is where you will be able to
+book your sessions guys and thank you for joining everyone
+i think you guys are a wonderful audience and excited to to continue and uh let's
+let's see guys we'll be doing more of hands-on from tomorrow so make sure you download it uh
+yeah about mac uh yank uh use the same link that i've shared most mostly our team is going to be
+to help you in the mac installation right now i don't have the direct link but i think there's a
+small difference in the file that you download the same process is there in the download option
+the file that you're going to download uh that is the uh i'm not sure which exact file you are
+supposed to download take use of chat gpt if you want to do it quickly go to chat gpt i'm
+installing mysql i'm doing this and that and for a mac how should i do it it will divide it in steps
+thank you
+nothing available until next week okay
+thank you also guys you will have a feedback link towards the end of the session
+so those who want to leave can leave and those who have doubt can stay in the session i will
+take a few doubts here and then i'll end the session i do uh get the link and also i will
+provide uh some more videos to those who are not familiar with mac sql i have already solved
+them also i will provide a link about mac sql in the description section of this video so
+if you have any questions regarding mac sql, it is still there as always leave the link in the
+video description box i will share them with you Okay so I will see you guys in the next
+session um and then i'll end this session do give the link in the description for if you
+want to as well as we are done with the session please share the link at the end of the
+then I'll end the session. Do give in the feedbacks after the class.
+My name is Sumit Kumar. You can provide the feedback under that name
+and also your feedbacks are very important for us to keep improving the quality of the
+classes we give. Thank you everyone. Thank you for joining.
+Let's have some doubts guys.
+There's no slots available for today. You can book
+for futures. Let's see whenever it is available. Then probably
+you can book. Or I'll also recommend those who are not able to
+download guys, please watch the recording of this session for Windows. It is very
+good. We did it live in the class. So I think you will be able to.
+Any questions sir?
+I want to have the slot to get the setup.
+As I have Mac. Okay. So
+let me
+again for Mac
+what the process is, it is going to be same.
+Go to your downloads. This is the I think when you go to your
+downloads, this is the same link up to this point, I guess.
+But when once you go to downloads, you'll see a screen like this.
+Then you get a few options.
+Or what you can do is, let me let me show you what other options you have just for the time being, obviously, for now, the slots are not there. So you can quickly go for the chat GPT option, which is really good. So let me show you what you can do.
+So let me show you what you can do.
+Let me.
+Just one second, me.
+Once you will be on the downloads page.
+Once you will be on the downloads page,
+take the screenshot from there.
+Put it in chat, Gbt, ask.
+I have these downloads.
+Which one should I download, or
+give me I'm installing
+give me I'm installing
+MySQL
+MySQL
+Andحت
+Got
+Mac. Give me detailed steps, very detailed. Also, give me links, direct links, wherever
+possible. Not sure if the same version for Windows. I can use as well the command line
+SQL. You can use it, but for the course, Rafi, we're going to use the workbench only. So
+definitely the command line also works. So I think we have a couple of download links.
+Let me
+So it also tells which all which all packages you're supposed to download. So I think you can
+take a look. So probably let me see. I'll just quickly take these screenshots and share with
+you. Or you can do it on your own as well, I suppose. If the slots are not available for now.
+Okay.
+So
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+I think what was the file name screenshot so this is first step for Mac guys don't need
+to download okay there are three four steps I think you need to do it you need to check
+the steps a few steps are there check it on your own and also like do one thing if you're
+not able to do it connect with our team for probably for tomorrow it is not available
+after that connect with us will help you in the installation process it's not that difficult
+do a little research on your own if you're not able to do it will help you yes and now
+I'll take some questions if anyone has
+any questions yes yeah and I think because there are multiple pages just try to do research
+on your own go to chat GPT go to Gemini ask the same prompt I am just installing Mac my
+sequel in my Mac and give me the details tips give me links to the direct links wherever
+you can so it will do the same thing for you most of the tools are free try to use these
+LM tools okay
+okay any other doubts guys anyone has any any questions
+can you take a look at my screen and tell what I did wrong okay let's see so I'm going
+to take
+I'm
+going to take a look here
+yes Amit I think you'll be able to come to panelists and then we'll be able to share
+hey
+Hi Amit
+okay
+Yes
+Hey, I can't hear you, Amit. You're not audible.
+I can see you.
+Can't hear you though.
+You can share your screen, Amit, though, if that works.
+I'll just try to guide you what is the mistake you're making.
+You'll see a share button, green button on your screen.
+When you click it, you'll see a window pop up and there will be an option to share an entire screen.
+Click on the screen and click on share button. You'll be able to share it.
+Amit, can you hear me?
+Okay, I think.
+Amit, am I audible?
+Amit, can you hear me?
+Okay, from what lip sync I can do, I think you're saying you can hear me.
+Amit, can you hear me?
+Because I can't hear you.
+You're not audible.
+I can see your screen, I guess now.
+Yeah.
+Okay.
+Now run the commands. Amit, you've not run the commands yet because your action output is empty.
+You've not run any commands.
+So just select the lines.
+Yeah.
+Select it.
+Then you will see the first flash symbol.
+The first flash symbol you see.
+Click on this.
+And now you see the action output located at the bottom of your screen.
+You see a green tick, right?
+It means query successfully executed.
+But still you don't see the databases.
+So go to your refresh button.
+Yeah.
+Here it is now.
+Now the database is created, Amit.
+Okay, you want to create another one? You can create another one.
+Yeah.
+Create it again. Refresh.
+Now we have database.
+The next step is...
+What do we do?
+We select one of the database.
+So you can write another command in the next line, probably.
+Use.
+And then write the name of the database you want to use.
+This is what case insensitive means.
+See, Amit has written US capital, but still he will be able to run the command.
+See, Amit, because create is a keyword.
+Now you have to keep it.
+You can write it in back tick symbol.
+Otherwise, you can write it directly.
+Now you can write U as capital, S as capital, whatever you like.
+Small capital does not matter.
+So that is what I was saying.
+It is case insensitive.
+Yeah, you can write 1, 2, 10, X.
+Put a semicolon.
+Run it.
+Yeah.
+I think this is a colon you have put.
+Put a semicolon. Yeah. This one.
+Select it. Run it.
+Again, guys, those who want to leave can leave.
+Those who have any doubts can stay.
+And wants to look at other people's doubts can stay.
+We won't cover anything new.
+We are just discussing on what we have already touched upon.
+Yeah.
+So, Amit, you can see now your 1, 2, 10, X is selected.
+The database that you have highlighted.
+So it's selected now.
+Now you are inside that.
+Tomorrow we will be looking at what all things we can do more.
+Okay.
+Great.
+Okay.
+Thanks.
+Hopefully,
+we will hear from you tomorrow.
+I think your
+something is not working.
+Anyone else, guys?
+Anyone else?
+Thank you everyone for joining the session again.
+I will see you guys tomorrow.
+Till then, have fun.
+Enjoy your week. Enjoy your day.
+And I will see you guys tomorrow. Bye bye everyone.
+Good to see you.
+Bye guys.
+Thank you sure.
+Aarti. Varsha.
+I will see you guys.
+Have a good day.

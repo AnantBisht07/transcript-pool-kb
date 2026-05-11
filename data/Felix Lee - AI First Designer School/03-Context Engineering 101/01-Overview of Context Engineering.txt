@@ -1,0 +1,138 @@
+# language=en
+# probability=0.9980
+
+Hey, welcome back to an entirely new series, and this time we're talking about Context
+Engineering 101.
+Context Engineering can be applied throughout Cloud Code, Cursor, and many other more.
+And that means that Context Engineering, it is a way of working, it is a framework of
+working with vibe coding.
+So we're going to use five different chapters to walk you through how you can do that.
+And by the end of five chapters, hopefully you are already a master of Context Engineering.
+Now, today we're going to talk about the first chapter, which is the overview of Context
+Engineering.
+What is it?
+Why it's so important?
+And how you can get started with it.
+So let's dive in.
+So welcome to chapter one, the overview of Context Engineering.
+So I always love to start with problem.
+The problem right now that every vibe coders is facing.
+Is what we call Context Crisis.
+Now, if you've ever seen this screen here that says your cloud usage limit has been
+reached, you are not alone.
+And that is because every coding agent and AI agent has a context limit.
+And that means that all the tokens that's being used, it adds up to a certain percentage.
+After a certain percentage of being used, after 99% and 100% being used, it's going to
+compact itself and restart the system.
+Now that is not good because when it compacts, it loses a lot of context from what you've
+done before, and it might not have memory to store that, right?
+So it is really bad because you don't want to lose your context of what you've done so
+far, right?
+You don't want to have to repeat yourself all the time.
+And this is also why AI agents and coding agents fail on very complex tasks, because
+there are many prompts, many things that you've done, right?
+So the context crisis is three.
+Different things.
+One is due to incorrect information.
+So AI is given faulty information leading to flawed knowledge.
+Second is missing information.
+So the AI lacks critical pieces of information of the puzzle and cannot suggest and do the
+right solution.
+And thirdly, just too much noise, right?
+So that means that you prompt too much.
+There's too much things inside.
+You have junk data.
+And it is...
+They call it, you know, garbage in, garbage out, right?
+And so the correct data actually gets buried under irrelevant data, and it's confusing
+the model.
+So this is what we call a context crisis.
+Now, I'm going to quote one of the best context engineers, I believe, in the world.
+His name is Dex Horty.
+I follow him.
+And this is what he says, right?
+Performance is the function of context quality.
+And this is a little bit of a nerd equation.
+That he has shared, which is performance equal to correctness square times completeness divided by size.
+And so what it means is that correctness means the accuracy of the information provided times the
+completeness, meaning ensuring all relevant information is present at the right time divided by the
+size of the context, right?
+So what you want to do is that you always want to minimize the size, which is the
+denominator, hence the context, right? And how
+important this is, it has been mentioned by the OpenAI co-founder
+Andre Capati to say, plus one, context engineering
+over prompt engineering, right? Context engineering is really the new thing and
+all of you should be learning right now. So
+exactly what is context engineering, right? Context engineering
+is moving from your ad hoc prompts to a structured
+process, right? And that is called context engineering. So it always comes
+in four phases in which you will learn throughout this entire module. One,
+research, second, plan, third, implement, and fourth, validate.
+Now, context engineering
+creates leverage, right? So what we talk about here
+is that ad hoc prompts to structured process, meaning right now your process might look
+like, hey, AI, I want you to iterate this design, I want you
+to do that. So you're doing it one prompt at a time.
+Now, that adds up a lot of context, right? It adds up a lot of
+context and after five prompts, you realize you reached your context window, a lot of
+unnecessary information. So what context engineering does is that it allows
+you to have a leverage to plan it in phases,
+right? To do it accurately, giving the AI
+coding agent the right information at the right time. So it doesn't
+overwhelm the system, it's giving it
+a higher quality output, right? So the way I put it is that
+vibe coding is like Mario, and if
+you're using context engineering framework to vibe code, it's like Mario
+with power up, right? And that's really kind of what you want. So
+there is two main phases that are really important before
+implementation. One, research. And research is basically
+compressing the truth, right? This is to help research the most
+important information that you want to implement. And this is to help research the most important information that you want to implement.
+work on at that time, right? And next is planning. Planning is the
+compression of
+intention, of intent, right? So that means that it takes your research
+and it plan it into an actionable blueprint, right? And shout
+out to Dex Hardy as well. You know, these are quotes from him, right?
+And so what you really want to be doing is to give AI the right information
+at the right time, right? At the highest quality input
+so that your output
+is also high quality so on cloud code your context usually starts around 30 so usually what you do is
+that you run this uh this exact uh command slash context you can try it now um and you could see
+that you know you're going to start with like uh you know like a sort of like 30 context right so
+mine is about 22.5 i've taken some stuff out so it's a it's a lot lesser for me but usually it
+starts around 31 32 percent when you start a project now the best practice is to never let
+context go beyond 70 because once it's go 70 it has risk uh that is getting compact it loses its
+context before and you have to repeat yourself and ai starts to hallucinate and you do not want that
+so one of the best practices is to always check context along the way don't let it get to 70
+percent more than 70 percent right so check using slash context um along every project so this is
+the first takeaway now my personal cloud code workflow i rely on human layers uh github and
+cloud folder so it looks like that i'm going to show you to you right now um on my screen so let's
+dive into it so this is an
+open source cloud code workflow so this is an open source cloud code workflow so this is an
+open source uh you know sort of like a by dex hody um basically you're able to use the context
+engineering command so you don't have to build all these context engineering stuff systems
+yourself it is already available right so as you can see you can go to cloud here and there are
+many many different commands as you can see so we are going to walk through all of this command
+uh throughout this entire course but you you know we even have a founder mode command which is
+uh quite interesting right uh and we the but the main ones that we'll be going through would be
+you know we have to create plan command we also have the implement uh plan command uh we also have
+the research command right so all of these commands are already written and what you want to
+do is that you want your cloud code uh or your cursor to be able to read these commands and then
+immediately perform it for you right so you just have to go to your obviously you can have it written
+things to go from there to what you want to do right so if you want to go to your cursor to be able to read these commands
+right? So how you do it, we're going to, it's going to be really simple. You're going to copy
+this, go back here, and we are going to prompt to our exec, you know, using this prompt, we're
+going to prompt on Cloud Code, download all the Cloud Code commands from this GitHub. So I can
+use forward, and then I'm going to put the link here, and that's it, right? So it's very straightforward.
+Okay, I'm going to unlink this, just copy this, put it here, and you put it right in front, right?
+So I'm not going to run it, because it's already done on my computer, but when you run it, it's
+going to ask you to set some permission, and you should be able to run it very successfully. Now,
+once it's good, just restart, you know, clear everything, restart the terminal, and you should
+be able to see certain things like this.
+So when you run it, you can have like research code base, as you can see, you have, you would be
+able to have create plan slash implement plan, and then you have a plan, right? So these are going to
+be the four main ones that we will be using in this course. So once you download it, let me know
+if any questions or problem downloading it should be pretty fast. But once you've downloaded, you are
+ready to go into phase one. So I will see you in the next chapter. But this is going to be really,
+really fun, because you will see the benefit the moment we get to chapter one. All right,
+I'll see all of you there, and see you at the research phase. Thank you.

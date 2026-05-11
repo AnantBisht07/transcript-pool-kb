@@ -1,0 +1,58 @@
+# language=en
+# probability=0.9990
+
+I hope that you're enjoying learning a little bit more about a tiny tiny bit of like programming
+language or coding language here as we start to think about how we're going to build out our
+custom GPTs. Now remember like I said in the last lesson this is not complicated and it's not meant
+to be complicated and when you have just a few of these basic like tags and hashtags to use you're
+going to be so much farther along and your custom GPTs are going to be oh they're going to work so
+well. So there's one more thing that we want to talk about when we're thinking about like the
+markdown language or the types of formatting and that is unique delimiters and unique delimiters
+can be something that you use in all sorts of conversations that you have with GPTs. I use
+unique delimiters every time I'm having a conversation with a GPT and we will also
+potentially want to use them in our custom GPTs or in the knowledge-based documents that we are
+going to create for our custom GPTs. So what is a unique delimiter? It's nothing more than a special
+character or two or three that you
+use to say to the custom GPT hey this is a section that I want you to look at separately from this.
+This is like an example or this is a place where you need to fill in the blank. So let's go over
+this. Using delimiters in your custom GPTs will help it kind of parse or separate the information
+even a little bit more just so that it can understand it. It can understand like where
+there's a basically like a stop sign or a boundary that it needs to follow. So for example if I was
+to do if they're on a special gut diet then I'm going to use a unique delimiter right above the
+example and right below the example. And this is something that you can also use in other areas of
+like your your life with communicating with GPTs and large language models. So there's two types
+specifically of delimiters that I want you to use. Number one is the square brackets. Okay it's
+found on your keyboard next to the letter P. You may already have these in some of your templates.
+If you're a person that has templates that you've given people to fill in or you want somebody to
+oftentimes people will use brackets. One thing that I want to tell you if you have templates and
+instead of brackets you use those open and close alligator mouths I want you to do a find and
+replace in your templates and change them to brackets because I don't want the custom GPT
+to confuse a square bracket with an open close mouth. So these are some of the little nuances
+that you want to start thinking about. Okay the worst case scenario is you do the wrong bracket
+and something happens and you see like why is that output wonky and then you go back and you look and
+you think oh I need to change that bracket. So if you're a person that has templates that you
+want to change the brackets. So here's what I like to do. I use square brackets for anything that
+the custom GPT needs to put info into. So for instance if I tell somebody put the tone of voice
+into this sentence tone of voice might be in those brackets. Somewhere in your custom GPT or
+in the input that the GPT has received it's going to see a place where tone of voice equals bright
+and cheery for instance. So it's going to know how to kind of match up instructions that you
+give it in your custom GPT of what the brackets mean and what they should do with the stuff in
+the brackets and the input from the user. And so that's why brackets are going to become very
+important. So that's delimiter number one. Brackets for sections where the GPT output needs
+to kind of fill in that blank. Delimiter number two sets apart a block of content from the other
+instructions. So for example like in the example I gave a moment ago if I was telling a custom GPT
+that you are going to create a custom GPT that you are going to create a custom GPT that you are
+going to create a unique menu for this person you're going to get their limitations their
+dietary limitations and you're going to output a menu and I want the menu to look like this example
+and that example would be split apart in your directions or in your knowledge base document
+with a unique delimiter and I always want you to use the same unique delimiter. Okay you're going
+to start to use this all the time. This could be three equal signs. This could be three slash marks.
+This could be three slash marks. This could be three slash marks. This could be three slash marks.
+This could be something that isn't used anywhere else. Do not use a double slash because two slashes
+is in every single URL. Do not use asterisks because like we saw in the markdown language
+examples in the last lesson two asterisks mean bold. Do not use quotes and do not use the square
+brackets or the alligator mouth brackets. Okay these characters are used in other ways and so
+we just want to make sure that we have a really clear concise way that we're always communicating
+with the custom GPT because the clearer the way that we're communicating with the custom GPT
+because the clearer we can be with our logical instructions the much better the output.
+That's unique delimiters. Let me know if you have any questions and I'll see you in the next lesson.

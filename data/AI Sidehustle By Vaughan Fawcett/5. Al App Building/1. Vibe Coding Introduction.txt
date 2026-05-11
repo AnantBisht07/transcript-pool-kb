@@ -1,0 +1,175 @@
+# language=en
+# probability=0.9985
+
+So welcome to the most valuable module in this course and this is on app building. Now this is
+so valuable because this is the skill that is actually going to get you to that 10 million
+and even 100 million year mark if you manage to get an idea that actually works and it's so easy
+to get funding for your ideas these days because companies and venture capitalists are just dying
+to throw money at any AI projects. So in this module I'm quickly going to go over the tools,
+give you an introduction to them and then I'm going to build an app live with you so you can
+even follow along and build an app alongside me and this thing will take less than a day to do.
+So you'll go from someone who's never ever even tried anything like this in their life to someone
+who has their own app that is live on the internet that you can go and use and you can go and connect
+to softwares and make something useful out of. So introduction to vibe coding. So vibe coding is
+building AI apps without writing a single line of code and yes I'm just like you, I don't write
+code, I don't come from a computer science background or anything like that. I'm just
+going to show you how you can turn ideas into real apps using tools like Lovable, Claude, Code,
+Rourke and Manus. You do not need to be a coder anymore. You can literally write every single
+aspect of an app, a code, how it works without ever writing a line of code and the games just
+change. It's unbelievable especially if you're in the older generations. There is literally
+limitless potential now. You can write a simple text prompt like you're speaking to a friend and
+this software can build an app for you which would have taught teams,
+of you know developers and coders and product managers and it would have took you know at least
+50 grand to develop a basic app. Now you can do for basically free. So what is vibe coding? Now
+vibe coding is no syntax which in plain English means that there's no coding involved. You would
+literally speak this thing in basic English or you know whatever language you're in,
+it can translate it and this will build the thing for you. Now there's no frameworks,
+you don't need to use specific coding languages or specific you know database
+or anything like that. This is all handled for you within Lovable, within Claude, whatever platform
+you're using and I will give you a tutorial on each of them in this in this module. And the vibe
+coding term comes from the fact that you can just literally think of an idea, type it into this
+thing and it builds it. So that's where vibe code comes from. Whatever you're feeling, whatever you're
+thinking about, you can now bring to life with these softwares. You describe it, it builds it,
+you refine it and then you can literally press one button and it's going to make this thing live and
+available to other people to use as well. And so that's what it's all about. So if you want to
+test this thing out. Now a little quick definition, vibe coding equals building apps intuitively with
+AI that understands natural language. The goal is to turn your concept into live working apps fast.
+So you know just a few examples of what you can build with these things and you can build things
+for personal projects, so stuff that would help your daily life or help you in work, do things
+better. Or you can take this one step further and find a problem which I'm going to show you how to
+find these issues on the internet in real life and you can go and build an app to solve this issue
+and you can get paid a lot of money for it.
+If you don't have the money to initially market this thing, you can even build a simple MVP with these
+things. MVP meaning minimal viable products, just a basic version. Pitch it to an investor and you can
+have a full business out of this thing. You can have a full startup. Now a few examples of things
+I've built. So you can build an AI tutor app which integrates AI voice with text learning, prompts
+correctly, connect to APIs, add logic and memory. We can create an AI daily planner. So this would be
+like a scheduling assistant which is completely managed by AI. We can do a blog post, we can do a
+blog writer app, AI traveller system and basically all you do is you would prompt and even in the
+past you have to connect the logic so you might have to build the back end in something like
+NEM but you don't need to do that anymore. Lovable have just introduced something called
+Lovable code and this allows you to do the entire process with simple text and then you can just
+publish it. Now in module one you're going to be understanding how to translate your ideas into
+reality and the first layer of that is the UI layer. So this is what it looks like. UI stands
+for user interface. So this is what it looks like.
+On the front end you want it to look clean and like something that someone would use. You want it to look
+like Apple like sleek because if it doesn't look good people aren't going to use it. So it's going
+to look nice initially. And then your logic layer. So this is how it actually works on the back end.
+Now don't let this scare you. The app in almost all cases will cover this for you. You can build
+logic yourself if you feel confident in this and I'll show you how to do that in the end section.
+But the logic layer gets handled for you so you don't need to worry about that. And then your API
+layer. Now this is something you might have to do yourself. Although Lovable one of the
+apps are going to be using has introduced it. We don't need to add your own API. You can just use
+those. But most apps are going to require you to get an API. So I'll show you how to get them.
+So key topic. Understanding AI builders and how they work. How AI translates plain English into
+working logic and the difference between UI logic and APIs. The goal is to understand how
+AI creates real web pages behind the scenes. So module two. Now this is app ideation and design.
+So finding ideas. Now the worst thing you can do is build an app that no one wants.
+And it's the same with the people that go and start a clothing brand before they've validated
+the idea of the clothing. So they buy all this off in stock and nobody even wants it. It's the same
+with an app. Now you need to do this. And I've got a little cheat code for you. I did build.
+I did. I have built a software that would give you pre validated ideas. You don't need to worry
+about this too much. But you want to validate your idea. You want to make sure it solves a
+real problem in the world and that you can find data on the internet or in real life. If that's
+where you see the issue. Maybe it's in your workplace. Maybe it's something you've had in
+personal experience. But you want to find something that can solve or where AI can
+massively improve the outcome for someone. Now validation. Now you can use code code.
+You can train it to like venture capitalists or like a startup idea generator. And you can validate
+this idea before you can build it. And then you use a flow for this as well. I like to use AI.
+So I like to just speak to AI and help it have a conversation with me. And it plans out this whole
+input process output flow, which we will get into as well. And then wireframe is where we can quit
+prototype something in lovable. But the key here is you always start with a problem. You use the
+app to create the solution and also automate the idea. I promise you by the end of this,
+you will be an expert in making apps. There is nothing you won't understand. And you will go
+from someone, a complete beginner who's probably only ever used ChatGPT to someone who is an expert
+app builder. The first one we're going to go over is lovable, which I actually built this
+presentation inside. You can see in the corner, it says edit with lovable. So I give it, you know,
+my transcript for what I wanted to do. And he built an entire beautiful,
+full presentation that you're looking at right now, which is unbelievable. You know,
+this would have took hours of work on Microsoft PowerPoint in the past to do,
+but now you can do it in seconds. So first off, you know, you're going to get a shit
+app if you're asking shit questions. So I'm going to teach you how to ask the right questions
+through prompt engineering. I've even got a little free resource for you at the end,
+but I'm going to show you how to use natural language prompts to create your app structure.
+And I'm going to show you the language and how to edit these things. And I'm going to show you
+how to enhance it with something like an API or integrations. And then I'm going to show you how to
+create a text prompt that you can share with your friends, your family, or even share with a
+potential investor. Now, one of the examples I will show you is something I'm going to give you,
+which I built a content idea generated from a single text prompt in under five minutes.
+I'll show you this later on, but as you can see it one, a five minute build time for an app,
+one text prompt, and I already have a venture capitalist who wants to use this thing for their
+own company. Um, so huge potential already. So the possibility is limitless with this thing.
+Now, this is a slightly more technical
+platform to use Claude code. It takes a little bit more to just set it up on the front end.
+It can look a little bit more confusing, but when you get your head around this thing,
+it is the best platform out there by far is the best at writing code.
+You can get the best user interface, the best backend logic out of it.
+With this, we would run this locally on a Mac. So the way we would use lovable,
+which I've just shown you in the last slide, we would use on a cloud server
+with Claude code. We download an app on our laptop, which I'm going to show you how to set up.
+And we would run it from that. And then we would deploy it from that. And then we would use
+Excel, which is a hosting platform to host the app, whereas lovable has that built in already.
+So lovable is a lot easier. Claude code is a lot smarter. It's definitely my favorite out of all
+of them. Although for pure simplicity, lovable is going to be the winner all the way.
+And then we have something like Rourke and Manus. Now Rourke is, you know,
+it's not necessarily best for writing code, but this is something that's going to allow you to
+create a mobile app straight away. So it's specifically designed for creating mobile apps,
+which in other platforms, we might need to do a little bit of tweaking to make it fit
+in with a mobile because they use a slightly different type of code. It's called Xcode,
+which is what iOS apps use. But this is going to be perfect if you're initially just looking
+to build a mobile app and you don't want a web app. And things with these is they are built
+for beginners. So they're very easy user interface, all text. Now you don't see any
+code and it's not going to confuse you. And it's going to create a very natural and engaging user
+experience. Now Manus is not necessarily an app builder, but it's a general AI agent.
+But this is going to allow you to create a prototype in seconds. Like you're speaking
+at GBT and then we can take this code and put it somewhere else and turn it into an app.
+But with something like Manus, this just stores everything for you automatically. So it's very much
+a hands off platform. So that's why I've mentioned that although it's not a traditional
+app building platform, it can build apps for you. And then monetization and scaling. So this is
+actually making our app production ready. So for it to be production ready, we want an app that
+can collect payments. We want it to be able to have simple checkout flows, automated invoicing,
+monetization models. We need free trial periods to get people involved. So
+we're going to create a custom subscription tiers and one time purchase, which is super
+simple to integrate. Now, even, you know, last year trying to get Stripe integrated with the
+website was pretty difficult, but now you can just simply drop a link in and this will build all
+your checkout pages or your payment pages out for you. Now, client services. So this is something a
+little bit more complex, but basically we can have a feature that will create white label
+solutions for people. So what's important in the SaaS world, SaaS standing for software as a service,
+is that we want to be able to integrate this into what people are already using. Because if your
+app doesn't tie into a business's existing systems, then it's going to be useful. It's useless. It's
+going to be clunky. It's not going to be a very good product that they want. So we want to be able
+to have an app that is dynamic and is able to integrate with the client's existing software.
+And they could even potentially white label this. And we could look at a licensing model then to
+let them put their own logo on it. We would charge them a licensing fee. Now automation. Now this is
+a little bit different. So automation is how the app would run in the background. So if we
+have a more complex app, then we're probably going to use something like NEN to actually
+build the backend for it, where we can have these huge agentic workflows, agent workflows, where it
+can do multiple actions in the background. And that would just simply be triggered by someone
+clicking a button on the app that we built, say in Liverpool or Claude. It triggers the NEN
+automation in the background, and it's going to run this huge workflow for us, which doesn't even
+happen inside the app. This allows us to have so much more control and power over the app.
+So in terms of the
+strategy for launch, we're going to build and launch the app. And then the goal is to get two
+paying users. And then once we get them, we can validate this thing and scale even further.
+And just some case studies of apps that I've built. So this is an AI travel app. So we've got
+5,000 users on it in three days. Sorry, it took three days to build, and it's doing over £2,000
+a month in revenue. An AI fitness coach. This is one that one of my students made,
+which basically designs daily meal plans and personalized workout generation.
+And this has 3,000 users already, and they're doing over £1,000 a month.
+So this is an app I built as well. So it's an AI therapist, which basically uses APIs from ChatGPT
+to use the voice function. And this is extremely, extremely useful. I'll let you guys play around
+with this app as well and see what you think. So modulate the next steps. Now your journey so far,
+we've got the idea of how we're going to do it. Then I'm going to give you tutorials in the next
+lessons on how to build these things, but we're going to do it live together. And then in the last
+lesson, we'll go over how to actually monetize these things and get them to the market.
+But the goal with this thing is to ship fast, because now that anyone has access to these
+platforms or anyone can build an app, the key to it is getting that thing out there and testing
+whether it works and iterating from there, because anyone can build an app these days.
+So you need to get it to market as fast as possible. So the challenge for this course
+module, you're going to build your first app in the next 48 hours. And I promise you,
+all of you will be able to do this. So it's going to be an exciting
+app. You're going to have your own app by the time you finish this course section.
+And you know, in 2025, you don't need to learn how to code. You just need to learn
+how to talk to AI or how to ask the right questions. And that is what you're going
+to learn from this module. The future is here. So let's start building today.
+Let's start building together. So I'll see you guys in the next one.

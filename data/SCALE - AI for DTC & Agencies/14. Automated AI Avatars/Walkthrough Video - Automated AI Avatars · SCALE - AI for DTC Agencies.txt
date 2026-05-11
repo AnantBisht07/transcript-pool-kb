@@ -1,0 +1,364 @@
+# language=en
+# probability=0.9995
+
+Today I'm going to show you how you can create these viral AI avatar videos that are going crazy
+viral on Instagram. Silence is the best answer to many questions not because you are weak but
+because peace does not argue. And automate the entire process inside of N8N and Airtable. So
+there was a tweet that went super viral the other day highlighting this AI account giving out life
+advice disguised as a monk and then selling an ebook in their sales funnel. Now if you haven't
+checked out this page it's got two and a half a million followers on Instagram and all it is is
+this AI monk who's reading a script and giving philosophical life advice. So here's a sample
+video. She is carrying too much. Her nervous system has been awake for a long time. Longer
+than the body was meant to stay alert. All right so you can see it's an AI avatar but the commenters
+are interacting with this as if it's real and as if they're actually connecting with it. This
+person said this almost made me cry. Now in terms of monetization options you can
+see that there are a lot of people who are using this as if it's real and as if they're
+selling a product on WAP and then he's really promoting this 30-day healing journey which
+according to SimilarWeb is getting 50,000 pages per month. So in this video I want to walk you
+through how we can set up this entire system step by step and automate all of it inside of N8N.
+So let's dive in. So to be clear I don't know who runs this account. I have nothing to do with
+this account but here is what I think is going on. So clearly there's an AI avatar. It's being fed
+some kind of script. It's reading that script. There's captions being applied to the video and
+it's being scheduled across Instagram, TikTok, and Facebook. Now each one of those parts can be
+automated. The only manual work really is initially creating your AI avatar and I'll show you how to
+do that. But if we look at the automation at a high level what's going to happen here is we're
+going to schedule this daily as a trigger so it runs and posts every single day. Then our automation
+is going to rotate through our content pillars and avatar settings automatically. I'll talk you
+through that. Then we're going to have Claude AI write a unique script based on the character persona
+in the audience that we're targeting. Then we're going to send that script to our AI avatar that we
+can create in HeyGen. So once the HeyGen video is created we're then going to send that to a tool
+called Creatomate to add the captions automatically. And then if you want we can use
+Blotato to auto publish these videos every single day across social media. And then finally we're
+going to log everything in one nice Airtable database. So I'm going to walk you through some
+of these nodes inside of N8N. So you can build this out yourself if you want. If you want access
+full system and the Airtable database you can find it inside my AI and automation community for
+DTC brands, creative agencies, and folks who want to make really cool AI videos. So we just launched
+this week and inside you can find a classroom full of different AI courses on different tools
+and then AI systems around creative research, ideation, scripting, and content generation.
+Again mostly for e-commerce brands, creative agencies, and brands who are experimenting with
+AI video. So again if you want the full N8N workflow and Airtable
+database be sure to check out the community link below. Now the first thing that we need to think
+about is what is your character going to be. Right so in the monk example it's this you know
+Tibetan monk I think. And so it's a consistent character that they're featuring in every single
+video. So whether you're trying to replicate something similar to this or you just want to
+create a talking AI avatar it doesn't have to be a monk. First thing that we need to do is create
+an AI image of our avatar. So you can see in the example that I'm running with I have some kind of
+N8N like figure that I went with for this example. And I started generating some variations of this
+character inside of Higgs field using nano banana pro. And I went back and forth with Gemini kind
+of just talking back and forth ideating saying the type of character that I wanted to build using
+this account as a reference. Instead I wanted to land in the Christian niche. Could Gemini help me
+come up with a similar character and a prompt for the image. And so you can see the the generations
+that we got and I ended up settling on one of these for the main character. So I'm going to
+create a new character. Now importantly what you'll notice about their account is that the character is in
+different outfits and different settings. So you can see when we scroll he's not always in the same
+spot. He's wearing different outfits. And so if you're trying to replicate this with an automation
+you need to create many variations of the same character in different settings. So where I landed
+on my character if we go into Airtable actually and I'll talk about this later is that just for
+example we're going to start off with six different settings. Right. So these are six different variations of the
+avatar in Hey Jen which I'll show you. So one variation of them he's just sitting outside another he's in a
+temple one he's by a lake another one he's in an olive garden. Right. So the idea here is we want to cycle
+through these different avatars. So he's just not always in the exact same outfit in the exact same setting for
+every single video. And you can see on the test account when I was testing out this automation after the first two is when we
+did the kind of let's put him in different settings. So you can see here he's outside here he's by the lake here I think this is the olive garden and here he's in the desert.
+And so that was accomplished in nano banana just by just by taking the main reference image of the character and saying OK keep the exact same character but this time put him in a desert or this time put him in a lake or this time put him in an olive garden.
+Right. So you can create as many different variations with different settings and different clothing as you want. And all of that will be controlled by the AI.
+agent When you set them up in AI.
+Table and in agent. So let me just show you an example. So I have one
+of the images of
+our character. So this is one of him sitting outside of a lake.
+So let's say I wanted to create another scene of him.
+I might say something like please place the man.
+Sitting in a church pew but maintain
+all other details of the image and
+the person. So here I'm just trying to
+put him in a different setting but having him in the same outfit looking exactly.
+The. Same. So using Higgs Fields for this I'm.
+it generate with nano banana pro 9 by 16 4k resolution and it's going to give me four outputs
+all right so you can see those images coming in and now i have a new variation of my avatar that
+i can also use inside of hey gen all right now that we have our avatar we have an image of that
+avatar we need to turn it into a talking avatar now let me just say at the top there are different
+tools that you can use for this you do not have to use hey gen i think the quality is really good
+but there's definitely other models feel free to use whatever model you want but how do we turn
+that image that i just created of him in the church pew into a talking avatar so in my hey
+gen account i am in the avatar section and i'm just going to click on create new and then i'm
+going to go from start from photo and then i'm going to upload the photo of him in the pew all
+right so you can see i've uploaded the photo there i'm just going to click on upload
+all right so here hey gen and this is a little tricky it's going to ask you if this is a new
+generation but for the same avatar i tested this out when i tried to do this and it makes sense
+right you want to have one avatar with just different settings right so it will group it
+more effectively i tried this several times hey gen rejected it and told me it wasn't the same
+character which was super annoying so you can try it if you want by selecting your character this is
+a multi-functional avatar so you can try it if you want by selecting your character this is a
+multi-functional avatar so you can try it if you want by selecting your character this is a
+multi-generation but for this i'm going to click on new avatar and i'm going to give him a name
+and i'm going to click on continue now it comes to the voice design and this is where you can select
+a voice i believe this is an 11 lab integration you can also upload your own voice so if you're
+trying to clone an existing voice if you're trying to use your voice what you can do is come into this
+new voice button press on create new voice and here you can upload an audio file of what you
+want your voice to sound like
+sound like and it will make an ai generated voice so i'm going to select the voice for this character
+which i did create but again you can use the hey gen library which i think is 11 labs whatever you
+want to do i'm going to click on next all right so now i've created the avatar and i've assigned
+the voice and by the way obviously when you're choosing your voice you can obviously preview
+those so i can even preview mine now that i've selected it hey there here's how i sound hope
+you like it so you can get an idea of what your character is going to sound like and then you can
+as well have aые document link in there for your voice so these are some of the tips that great
+guys have to let you know in the future whether you want to do add information or do a lecture that
+means that that works or what all the benefits out of for one had Bur剸 Bio is marketing
+by fnx� president first way to little really like before you decide on all right next i want
+to talk about the content pillars
+quierenHelp Media
+because if you think about it your be posting videos every single day
+a big thanks to Patrick
+this avatar and so one of the biggest things that you need to think about from a manual process
+and that's going to be this serious work going to stand out another way with them will be
+building a feature and since we didn't click on everything in advance but i think this is going to
+change our charts how we're going to be able to free track of voucer
+talk about. So the way that I have this system set up in Airtable is we have the first table here,
+which I'm calling the content pillars. Okay. And so what I have here is just pay attention to the
+first two columns is the broad topic. Okay. Well, what are some broad topics that your avatar
+should talk about? And then beside that, what's the core message of that topic? So you can see
+for this avatar, we're going to talk about anxiety, letting go, self-worth and patience.
+And then the core message is just two to three sentences here about what that means. Now,
+if you're struggling to come up with these topics and core messages, of course, just use AI,
+right. To, to help you ideate. And again, this is just a dummy example. So I popped the Instagram
+example into Claude explained what my character was supposed to be.
+And then I popped the Instagram example into Claude explained what my character was supposed to be.
+And then I popped the Instagram example into Claude explained what my character was supposed to be.
+And then it helped me populate the content pillars. It gave me both the topic name and the
+core message. So I just piped this into air table and that's how I populated this, but this is
+obviously going to depend on your avatar and your audience and what you're trying to do. But this is
+something that you're going to have to generate in your air table. And again, if you're posting a
+video every day, I would recommend at least 10 different topics. So your character, your
+character doesn't get repetitive. All right. The second thing that we want to change inside of air
+table is the avatar settings. And so all this is, and again, just pay attention to the first two
+fields here. The first column is a setting name. It can just be straightforward and descriptive,
+right? So again, this is based on the avatars that you created in Haygen, right? So in this
+example, you can see, I now have seven different avatars for this character. And the one I just
+created was in the church pew, right? So I might come back into the setting name and call this
+church pew, right? So each app, each avatar variation that you make in Haygen, you want to
+add to this table avatar settings. Now, now that I have my setting name, importantly, I need to add
+the avatar ID from Haygen. So if I go back into my account and I hover over the one that I just
+made him in the church pew, you'll see when I hit these three dots,
+I can copy this avatar ID. So copy that ID, go back into air table and paste the ID in there.
+Now the automation is going to pull on these IDs and it's going to shuffle through, right? It's
+going to shuffle through the content pillars and it's going to shuffle through the avatar settings.
+So we're getting a good mixture of the character in different places, talking about different
+things, but you need to fill out these two columns in air table. Now to show you what this looks
+like, we're going to go to the production log. So this is the third table that is auto populated.
+And so you can see this is from my testing, but it's going to give us a title, which includes the
+date and the topic. Then we've got the topic name, the date it was generated, the topic that
+was used. And then these fields were automatically generating with N8N, which is the script text,
+the social caption, which is going to get posted to Instagram and TikTok. We've got the raw video
+file. So this is the actual Haygen file. And then we've got the final
+video URL, which includes the auto caption from creato me. And then we've got a couple of other
+columns here that are being auto generated as well. So that's basically the whole air table
+setup and the steps that you need to do. Now I'm going to talk you through the N8N nodes at a high
+level. Again, if you want access to the complete system, be sure to check out scale AI. You'll get
+all of my systems, AI training and direct support from me. All right. So the air table system,
+the first thing we're doing is a daily schedule.
+Trigger. So for me, I'm running this once per day at 9am because I want it posting every day.
+So you can change this schedule if you want in here and determine how often you want this to
+run. Now we're doing a little date code node over here. And then after that, we've got an air
+table node. That's just fetching all of the pillars, right? So this is pulling in the table
+that I showed you earlier, which is the content pillars with the topic name and the core message,
+because we need to randomly or choose the next.
+Topic. So the character is not repeating itself. So we're just fetching that information in this
+node over here. Then we have a code node. That's going to select the days pillar based on some
+code that I got from Claude here. So you can see the output here. It's going to give me
+the topic is going to be forgiveness. And then the core message is forgiveness is not for them.
+It's the key that frees you from the prison of resentment. Then after that, we're pulling in
+the avatar setting table, which is this one. And then we're using another code node, which is
+the random avatar for that and combine it with the topic for that day's video. So you can see the
+character I've selected here is when he's sitting in the olive Grove and it's matching it with the
+topic and message that we pulled in previously, which is forgiveness. So now we're gonna be able
+to feed this information further on in the automation. We've got where the character is
+setting for this video and the topic that we're talking about next, we have an air table node,
+where we're going to update the date for when.
+This avatar is being used. So again, if you go back into air table, we have an avatar setting
+here with a column, that's just keeping track of when's the last time we used this setting or this
+avatar in a video just to keep track. And so all this node is doing is writing this date for this
+character to that table. All right. Then we have our AI step. I am using Claude here. You could use
+whatever AI you want. So you do need to change this because you're going to be able to see the
+data that you're going to be able to use in this particular video. So you can see that when you're
+going to go to the setting, you're going to be able to see the data that you're going to use in this
+video. So you don't have to do that. You're going to be able to see the data that you're going to be able to
+as well. I'll show you in a second. Let me open this up. So this is the prompt that is going to
+generate both the scripts that's going to be sent to Hey Jen, right? So our character will read the
+script and it's also going to generate the caption that we're going to post through blow Tato to
+Tik TOK and Instagram. So if I open up the prompt here, all we're doing is first we're feeding it
+the topic, which is forgiveness and then the core message, right? So for this one, again,
+forgiveness is not for them. It's the key that frees you from the prison of resentment. So that's
+the context that we're going to feed to the AI, right? And again, it's just pulling in from the
+previous code notes. Now below in the system message, this is where you need to come in and
+change this to match your character. So what you need to do is change this very first paragraph
+up here.
+So here we go.
+Here is the description of my character, the shepherd, a wise, calm, deeply compassionate
+spiritual guide. Your voice carries ancient wisdom, but speaks in simple, accessible language.
+You help people find peace, purpose, and clarity, right? You need to update this with whoever your
+character is. Now for the rest of the prompt, you could definitely leave this alone. Your task is
+to create content for short term video. And I would leave the rest of the prompt alone. The
+duration or length of the script. So right now this is hard coded to roughly generate a script of
+200 to 220 words, which comes out to about 90 seconds on average. So if you want your video
+shorter or you want them a little bit longer, you can change that over here, but otherwise leave
+everything else exactly as it. And you can see when this node is running, it generates an output
+here, right? So here is the script that's going to be sent to the script. And you can see that it's
+sent to Haygen, right? That's the full script that the character is going to read. And then
+after that, we have the caption. Now, if I go back into Airtable here in the production log,
+this data will be sent in a further node in an Airtable node to our database, right? So here is
+the script and here's the caption. And you can see that's this Airtable node over here. I'm going
+to skip over some of these code nodes here. This is where we are calling on Haygen. So you can
+leave all of these settings as is. And then you can go back to the production log. And you can
+see that it is obviously you will need to change the credential to your Haygen credential. So there
+is one thing actually in this JSON down here that you do need to change importantly, right? So I'm
+going to open this up. Now this is an expression, but you can see there's one hard-coded piece of
+information right here, which is the voice ID of your character. So I'm just going to go back to
+Haygen here. Again, I'm in my avatars and I'm going to click into one of them. They're all
+using the same voice ID. And I'm going to click on the name of the character. And I'm going to
+name over the voice. So you can see my voice is pulled up over here. And then I've got these
+three dots. Here I'm going to select get voice ID. So it's copied to my clipboard. So you want
+to go back into the Haygen node, delete my voice ID, and paste yours in exactly like that between
+the two quotes. So that's the only change that you need to make to this node because it's pulling
+everything else in dynamically, including the character ID, the full script, and the
+script that we're going to send to Haygen, as well as the dimensions. And obviously we're doing
+nine by 16 here. And now when that runs from Haygen, we're going to get a video ID. Now after
+that generates, we're just using a code node to extract that voice ID. And we're going to save
+the video ID back into Airtable just to keep track of it. So if we go back to Airtable in the
+production log, you'll see that Haygen video ID column right here. So that's writing it back
+to Airtable.
+I'm going to go back to my Airtable, and I'm going to paste it here. So if I click here,
+it's going to take me to a lot of different places. I'm going to type in the word I'm going to type
+in. I'm going to type in the word I'm going to type in. So, let's say I'm going to type in
+my first and last name, but you can see that if you do that, it just gives you a process. So
+I'm going to type in my first and last name here. You can see that it takes me about a minute to
+process that one video. You can increase the time on this if you want, just by clicking in here and
+changing the count here. And so all of this node is doing, you don't have to touch it at all. It's
+pulling Haygen. It's basically checking in on your video every 30 seconds and say, is it done? Is
+node again you don't have to touch this node but what this is doing is basically saying if the
+video is not done it's going to send it back to the wait node we're going to wait again and then
+we're going to check the status again and if it's done then it's going to go through the if node on
+the true branch and it's going to continue if it's not done it's going to follow the false path
+again back up to wait and then we're going to pull it again right so that's all these three
+nodes are doing we're just checking in on the video to see if it's done and once it is finally
+done then it's going to continue on through the rest of the automation so after it's done we're
+going to use a code node to just extract the hay gen url like the final video url from hay gen
+and we're going to send that to air table so again going back to air table when we look at the raw
+video url you can see these are all hay gen video files and so if you to open this up so
+here's what we're going to do here's what we're going to do here's what we're going to do here's
+is the hey gen there's a voice in your head that keeps score it whispers that you're only as good
+as your last so that's what that field is doing storing the final hey gen video right there all
+right now let me pause at this point right this node right here so up until this point we have a
+finished hey gen video automatically i think for a decent amount of folks that's probably good enough
+if you don't want to pay for these extra tools right so at this point you have a system that is
+generating you these hey gen videos automatically every single day with a new script with your
+character in a new setting and if you want you can upload these manually to tiktok or instagram
+you can use the auto caption on those apps and you're 100 set so again if that's your use case
+you can stop at here and you can deactivate the rest of these notes now if you want to
+keep going there are two more steps that we're going to do the first one is we're going to use
+a tool called create omate it's going to take our hey gen video and automatically apply the
+captions now this is a paid tool and on the monthly plan it is 54 per month so you have to
+decide for yourself if you're going to run these videos every single day is it worth 54 bucks a
+month to have this tool apply the captions for you automatically that's totally up to you so
+what you can do is well number one if you want to create your own create omate template from
+scratch if you are skilled in that area you can definitely do that i would probably not recommend
+that it's not the easiest interface so to solve for that what i have done is i'm going to provide
+you with the code to my template so you can get my template in your account and then use my template
+with your video so i'll show you how to do that real quick but just to show you how to do that
+you know this guy's videos what i was trying to replicate was this type of caption right where
+it's we've got a white background box and we've got black text so very simple so if you if you
+go back to my videos you can see that right here so let me just play one on mute so this is what
+the caption is going to look like just a fair heads up you can tweak it in create omate if
+you want to and spend a little time doing that but the template that i'm going to give you is
+the captions are going to look exactly like this all right so once you are signed up to your create
+omate account what you want to do is go into the templates tab over here and you want to click on
+new and you want to click down here start from scratch and you can pick 9 by 16 though it doesn't
+really matter and then click on create template and this if you are brave you can design your
+own one from scratch it's not as i said the best interface so how do you import my template so
+again inside of the community
+you are going to find this document which is the full json code so what you want to do is come in
+here and highlight this entire code bracket here do not include the title of the document obviously
+so copy this to your clipboard go back to create omate and you'll see towards the top right there
+is this source editor if you click that it's going to open this side panel here and there's
+some json in here that we're going to highlight just delete everything that's in there so now
+it's blank and paste in
+my json right and so now you effectively have my template inside of your account so come up here
+and definitely give this a name so i'm going to call this aig scale and what we're going to do
+is grab your template id and put it inside of n8n so first let's go back to n8n and again the
+node that we are on is the http create omate render so you want to double click and open
+that up you'll need to create your authentication credential here and just fyi to find your create
+omate api key when you click the three dots up here and go to project settings you'll see your
+api key here and you just click on this to reveal it and you add it as a new header auth credential
+inside of n8n so once you've got your credential set up what you need to do is come into the json
+body here click this arrow to
+open this up and you need to change this template id so you can see i have mine in here right now
+what you need to do is go back to the create omate template so this is the one that you
+created based off of my template and you want to click on this use template the blue button here
+and then at the bottom click on api integration and you'll see if i zoom in right here you'll
+see this template id so you want to copy this template id go back to
+n8n remove my template id and paste yours in between those two quotes i'm not going to do it
+because i want to keep mine in there as is but this is where you update your create omate template id
+all right so once you have that we'll try to go through this a little bit quicker because it's
+generally the same process as it was for hey gen we're going to extract the create omate id we're
+just going to save that to air table as a record we're going to have another wait node here so
+this is waiting for create omate to actually generate the final video video so we're going to
+create a new video same thing as hey gen this is an http request that's polling that video when
+it's just asking is it done yet is it done yet is it done yet once it's done we're going to
+extract the final create omate url and that url is going to get sent to air table so again going
+back into the production log the final video url you'll see this is a create omate file so let me
+try to open this up in a new browser there's a voice in your head that keeps score
+it whispers that you're only as good as your last success all right so we've got our hey gen video
+that now has our caption which matches our script all automatically all right so at this point we
+have the video with the caption now the last step and of course this is optional as well if you want
+to manually post these videos have at it but if we want we can use a service called blow tato which
+allows you to auto post videos to your video so if you want to do that you can do that by
+connecting to different social media networks all right so this is a paid tool just to be fair i
+think it's 29 per month again that's your decision is 29 per month worth it to have these videos
+automatically posted if you want to do that manually do it manually you do not have to use
+this part of the automation but if you choose to do so in your blow tato account what you want to
+do at the very bottom here is go to settings and the first thing that you need to do is connect
+your social accounts where you're going to auto post it so for example if you're going to post a
+video for this demo i connected mine to my instagram account so you can see i have it
+connected here and all you do is click these buttons follow the instructions on screen and
+after you link an account you'll see at the very bottom you'll see these connected accounts so
+here's the ig account and i've got an account id all right so now my ig account for this avatar
+is connected to blo tato if i go back inside of n8n there is going to be a blo tato node here now
+for you 99 percent of your video is going to be in blo tato and that's going to be the most important thing
+to consider once you'veciasd n8n nodes to be expected of your video editor
+you have to install this somewhat manually so n8n this is a community node which means
+you kind of have to authorize the installation of it so i already have blo tato installed so
+it's tough to say what yours is going to look like so you may have to install it or reinstall
+it however n8n prompts you but let me just show you an example of what this looks like with a
+completely different node right a different community node so if i search for this scraping
+node here, you'll see that I'm not allowed to add it to my workspace yet because I have to manually
+install this, right? So you'll have to do the same thing for BloTato. You'll have to click on this
+install node before you're able to use it in the workflow. Now, since the BloTato node is already
+in my template, I'm just not sure how N8n is going to treat that. But again, if you're inside
+the community, just tag me and I'll help you troubleshoot. So back inside of N8n, let's go
+open up this BloTato node. The first thing you'll need to do is add your credential, of course. So
+in BloTato, again, I'm still in settings. Now, if we go to this API key, you can copy your API key
+here, go back and add it as a new credential in BloTato. Now, the resource I have is post. The
+operation is create. And here's where you can select your platform. So for me, again, for this
+demo, I'm choosing Instagram. So you can see I have Instagram chosen.
+From the dropdown here. Now, once your account, your Instagram account in this example is linked
+to BloTato, you should see it in this dropdown here, this from list. So you can see the ancient
+shepherd account is available in the dropdown. So I have it selected in the account. Now the text
+and the media URLs, you can leave alone with the expressions that are already in here. And now for
+IG specifically under options and media type, I did select real. So it knows specifically
+to post the real, but you can see here, this is the caption field that it's going to post.
+And here is the actual video file. That's going to post. Now, if you want to duplicate this
+for Tik TOK or Facebook, what you can do is duplicate this node, come back in here,
+change the platform that you're linked to select your account. And again, leave text and media URL
+as is at least for Tik TOK. And I believe Facebook. And again, you can control your
+account. So you can see here, I'm going to click on this and I'm going to click on this.
+So you can see here, I'm going to click on this and I'm going to click on this and I'm going to
+right here under the account setting. So once that is configured, it will now auto post that
+video according to your schedule on whatever account you selected. And then finally, the last
+step is we are going to mark this as posted inside of air table. So you can see in the status
+column here for this fourth one, these other ones where I was testing around this fourth one,
+you can see the status is posted. So that means you can come in,
+here and know that it's been posted to social media. So that is how you can automate the entire
+creation of an Instagram AI avatar account like this one using N8N and air table. Again, if you
+want access to all the workflows, the N8N, the air table, feel free to check out my community,
+which just launched scale AI. So again, this is AI for e-commerce DTC brands, creative agencies,
+ad agencies, and any folks who are playing around with AI video.

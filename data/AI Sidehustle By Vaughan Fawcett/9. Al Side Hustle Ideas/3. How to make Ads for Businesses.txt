@@ -1,0 +1,403 @@
+# language=en
+# probability=0.9951
+
+So I've got a super valuable video for you guys today. I'm going to show you how to create
+amazing production level advertisements for businesses, whether that's local or whether
+that's online businesses. And we're going to do this thing completely using AI. So I'm going to
+show you how to build the creatives, how to build the ad copy. I'm going to show you my entire
+process. This is actually a live ad that I'm working on for a client right now. And I'm going
+to show you exactly how to rebuild these things. But step one, the first thing I like to do is
+use an app called Claude. So I'll show you what it looks like just to make sure you can find it.
+But you can download this app for your computer, whether you're on Windows, Mac, whatever, it
+doesn't matter. And the reason I like to use this is ChatGPT, if you've used that before, these two
+are exactly the same. But imagine Claude's a little bit smarter, less agreeable, and is better at
+writing text. So this is Claude. That's a website. It's like orange and black themed. And basically
+what you can do is you can go into a new chat, just speak to it like you would use ChatGPT.
+So I'm going to press new chat.
+And then I like to use a tool called WhisperFlow. Now this is just a voice dictation tool. You don't
+have to use this. This isn't part of the process, but this is going to make your life 10 times
+easier. This is the logo for it. It's spelled W-I-S-P-R-Flow. Download the app. And then
+whenever you press the FN key, or you can choose whatever key you want, this is going to voice
+dictate for you using AI. So I've already got one of these previously made for this particular client,
+but I'm going to show you how to do this or what I would say to it from scratch. You might say,
+Hi there, I'm working.
+I'm working with a team of financial advisors to create a retirement plan and advertisement.
+Essentially, these are going to be ads that I'm running on Meta. I want you to come up with five
+different versions of the ad, and you're going to give me the VO3 prompt, and you're going to
+break it down scene by scene so I can give these to VO3 to create these visuals. Now, don't worry
+if you don't understand what I've just said. VO3 is the thing we're going to use to actually
+generate these creatives. So this is what you're looking at here. And we're basically just going to
+tell it exactly what we want it to do. So I'm going to go ahead and press the FN key. And then
+we'll say, we just said, Hi there. We're creating ads. I want you to create me five different angles,
+and you're going to do this so I can just copy and paste these into VO3. And we've asked it to
+break it down scene by scene because something like VO3, and this is Google's video generation
+model. So I'll show you how to get access to this in a second. But it basically, you want to
+do it scene by scene because you want to make sure that the same character is showing up in each
+video. I'm going to show you how to do that because that used to be an issue with AI,
+but there's a way around it now. But the reason we do it scene by scene, because if you do it all
+at once, the videos are limited to like eight seconds, I think. So it's going to rush here,
+it's going to cut it off, you're not going to get the best results. So I'm going to show you
+actually how to build this thing out in parts. And that's the best way to do it. So I'm not going
+to press that because I've already done that. But you're going to tell Claude in a chat everything
+you're doing about it. And then you're going to ask it to create you how many ever versions or
+variations you want of the ad. With one that I'm going with, I am doing eight different versions,
+but I'm going to show you two different versions.
+So it's then going to break it down into these prompts for you. So let me just find the first
+version. So this is the first one it gave me. So it gave me a prompt to create it. This is an equity
+release ad for this client specifically. And then we've got scene one, we've got scene two,
+scene three, scene four. And what I've done, I've just copy and pasted each of these into this box,
+create the first scene and then press plus to create the next scene. But because I've already
+done this variation, I'm going to do it from scratch and show you how to do it from scratch
+as well. So
+this is what it looks like. I'm going to go to the second variation. So you're going to take
+the prompt that it's given you in the project chat that I've just shown you before. And then
+it's even given me a voiceover, which I'm going to show you how to do after we've done this as
+well. But for now, we are going to go with, so I'm just going to say to it, give me the full
+VO prompt broken down scene by scene for ad variation two. So it's given me the prompt now,
+and as you can see, it's broken it down for me. So it's like the first eight seconds, 16 seconds,
+So VO3 does actually do this in eight-second clips.
+But, you know, we're not going to use the full eight seconds because this would be too long.
+So it's given us this now.
+Now I'm going to show you how to actually make these videos.
+So we're going to go to something called Flow by Google Labs.
+So if you just go on any internet browser, whatever you're using, you're going to go to this address.
+It's flow by labs.googlefxflow.
+And you're going to see a dashboard like this.
+You won't have all these because these have already been created by me.
+But you're going to press New Project, and then we are going to go.
+It's going to open up a screen like this for you.
+And now inside here, we have a few options.
+We can do text-to-video, so we can just take this prompt.
+And for the first one, we're going to do text-to-video.
+But then once we've generated one video, if we want to keep that person in the next video, we're going to save that image.
+So I'm going to show you how to do that.
+But I'm going to do it inside my existing project.
+So we're going to go back.
+We're going to take Scene 1 here.
+And it's actually given us a text overlay here.
+But we're not going to be using text overlays because Google VO3 model doesn't get text very well.
+So we're going to take this bit out.
+I'm going to say, give me it.
+I'm going to use the whisper flow instead of typing.
+I'm going to say, give me this.
+It's actually the same but without the text overlay as Google VO3 is not very good at this.
+So that's writing it for us now.
+But the feature we're going to use is something called Scene Builder.
+So when you open this up in VO3, it's going to open a screen like this.
+But we're going to go and press Scene Builder here.
+Now, this allows us to stitch multiple clips together.
+Now, we don't have to do this in here.
+We could create the clips all separately and do this in a video editor afterwards.
+But this just gives me a better sort of look at sort of visually putting it together.
+So we're going to go up here, press Scene Builder, and then it's going to open this for you.
+And you'll see this screen that looks like this.
+Now, we're going to take the first prompt.
+So let's take this first prompt it's just given me here.
+So here it is.
+So we're going to take Scene 1.
+We're just going to copy this.
+We're going to paste it in here, and we're going to let this thing run, and then I'll pause the video and catch up with you once it's made.
+It usually takes about a minute to make this video.
+And the version I've got it under actually is VO3.1 Fast.
+I'd recommend using this version.
+You know, they do have a quality version as well, but the fast versions, you know, just as good, and it uses way less credit.
+So we're going to leave it with that, and then we're just going to press this white button here.
+Let that run, and I'll catch up with you when it's done that first video.
+Okay, so it's built the first one.
+Now, we're going to go ahead and paste this in here.
+So let's have a little look at the video it's made.
+I'll turn this down so I don't ruin everyone's ears.
+But this looks pretty good, first off.
+And, you know, the weird sound, don't worry about it, because we are going to be putting a voiceover on it.
+But I like that.
+That looks good.
+So now we're going to go with Scene 2.
+Now, there's a few different ways we can do this.
+If we wanted to use these same characters, we can just press this plus button here.
+We can save this frame.
+So whatever frame we're looking at, say it was this, that, it's going to save this picture to our, you know,
+database, whatever, to the flow editor.
+So we'd save this like that.
+And then once it's saved, we can actually use this to create a video.
+So this is going to be the start frame.
+So it's going to use the same characters.
+And sometimes it's a little bit glitchy in the fact that it will start the frame on exactly the same one,
+then switch to a different scene.
+But all we do is just cut that bit out.
+But I'll show you exactly what I mean in a second.
+So we can take this and we just press save.
+And now whatever we put in here, it's going to start the scene with this, and it's going to use these characters.
+So that's a little life hack to get the same people to shoot.
+To show up in each scene.
+But let's have a look at the, the actual prompt this give us for a, for the second one.
+So a close up shot of grandmother's hand.
+So grandmother is in the first one here.
+So we are going to use this picture because we want this same grandmother to show up.
+So let's use this as the first frame.
+And then we're going to take this prompt for scene two again.
+I'm just going to paste this in and I'm going to show you exactly what I mean.
+So hopefully this actually works.
+Okay.
+So it's finished.
+The scene.
+I can see now I'm going to show you exactly what I mean.
+So let's play this thing through.
+And then that's the scene we want.
+So when we use the first frame of the video, it almost like duplicates that into the start of the video.
+So you can see at this bit, we've got like this scene again with a satin limb ring.
+So we would just simply cut this bit off and just keep the bit where it goes to the hand, because that's what we want in the scene.
+So all we do is grab this little white thing, slide it to where, get rid of that.
+And then we can start from there to then the scene cuts directly to that.
+Just like that.
+So for some reason, the first scene is now switched.
+So we're going to change this because we did have the grandmother with.
+So let's have a look.
+Oh, there we go.
+So I'd accidentally.
+So it gives us two versions for each video.
+So you can switch between whatever you've got selected and switch between the two versions there.
+So if we play this again, we can see we've got this grandmother with the flowery top on and then the flowery top in the second video.
+So it's the same grandmother.
+And then.
+Obviously, ignore the sound because we are going to do a voiceover, so let's go to the next scene.
+So we're going to press plus and we can do jump to or extend to, but really, we're just going to press this again.
+And if we need to use this person, the last scene, we'll also take a screenshot of this.
+But let's check what the last the next scene actually is to quit.
+Montage showing positive family moments enabled by financial help, young couple, daughter, partner standing in front of a sold sign.
+So let's take this and then because it does use the same characters, we are going to take a screenshot of the.
+Characters from the previous videos who can use this as the starting reference frame, so let's take that we're going to take a screenshot of this with the young daughter.
+Just like that.
+I'm going to press on, say, frames that are so same frame as I said, and then we're going to drop this prompt in here like that, and we're going to do, and if you want to use a video, you're going to change this to frames to video here.
+So it's going to be on frames video.
+And then we'll press this little plus button.
+I'm going to add these scenes of the daughter, then we'll let this run now.
+Hopefully this should work.
+So it's finished now.
+So initially the video it come back with.
+I didn't like too much because it is, you know, multi scenes.
+It's saying we go to run scene three.
+No quick montage showing positive family moments.
+It doesn't actually specifically say to use the same grandparents or grandchildren from the previous picture.
+So it's having a little bit of a hard time, but it doesn't matter that we honestly I did this twice.
+I.
+So she, the first version it made, and so we'd obviously caught that bit, but I didn't really quite like this.
+It looks a bit like Americany and it needs to be a British family.
+So then this is the second version that's going to go to now, which looks a lot better, a quick little montage.
+And so I think that looks amazing.
+Then we got the dad sort of, you know, teaching the granddaughter how to ride the bike, which I really like.
+So we're going to all we would do if we didn't like this scene in the previous, we press these three dots arrange going to get rid of this scene.
+I'm going to use this second version that we generated.
+So now we have three scenes all put together.
+Now let's do the next one.
+So let's do scene four is going to copy this from the Claude from Claude that we were using before.
+And with this, the more context you give to Claude, the better the ad is going to be.
+So make sure you use the voice function and speak to it.
+Give it as much information about the client or if it's your own business that you're actually, you know, about your business or the client's business that you're working with.
+I'm going to get much better answer on this thing.
+So I'm going to take scene four, going to drop it in here and return to grandparents in their comfortable home.
+So this.
+This is actually saying the same grandparents.
+So for this, we're going to take the first screenshot we used, which was in this scene here.
+I'm going to use this as the starting frame.
+So this one here, so we're going to do frames to video.
+We're going to leave the prompt still, and then we're going to just take this screenshot that we took earlier of the family.
+I'm going to press go.
+OK, so scene four is now done.
+Now the overlap, because when we, as I said to you earlier in the video, when we use frames to video, it gives us a slight overlap in terms.
+It's going to show us that frame again.
+But I'm going to show you how to cut this out afterwards in video editing software.
+It's super simple to use and free as well.
+So you're going to get everything.
+You can get the full completion from ideation that we use Claude for to actually get the idea for the scenes to build in the scenes inside the VO3.
+VO3 is inside labs, Google Labs, which is the flow editor.
+And then we show you how to edit it and add the voiceover.
+So we've got scene four.
+Let's have a look at this.
+It looks straightforward enough.
+I think we should proceed.
+I agree.
+It gives us peace of mind.
+So that looks good.
+So the scene was returned to grandparents in a comfortable home, now sitting in a dining table, modern tablets showing equity release information on the screen.
+They look confident and informed.
+So that's perfect.
+That's exactly what we wanted.
+So we're going to take scene five now.
+And the one thing I would say, whenever you go to do graphics and stuff or anything with text and it doesn't work too well on this.
+So this is something we'll do afterwards and I'll make a separate video.
+But really, we just want to use imagery or video, sorry, videos only of people and scenes, not graphics and text.
+So this last scene we might not do, but we'll have a little look at it now.
+So it says icon of house with a heart symbol.
+So I'll show you what I mean.
+I'm just going to make this now and you'll see what I mean by it actually not doing too well.
+So, in fact, I'm not going to because I know this isn't going to work well.
+It's not going to get these FCA badges.
+I'm going to skip this one.
+I'm going to go to the final shot of all three generations together.
+Grandparents, beautiful garden, golden hour, grandchildren playing.
+We're going to take this.
+I'm going to drop it in here.
+I'm going to do two versions again.
+So I'm going to take this last paper, it says warning symbol appears briefly, no text, just a symbol.
+Actually, we can leave that on because it's not text.
+We're going to do a text to video and then I'm going to use the frame as well.
+So we're going to see how this actually works.
+I'm going to see the difference between using an image as a starting reference or using purely text.
+We run this with text to video first.
+And then we'll run it with the image and we can actually see the total length of the scene here.
+So this is 30 seconds, which is getting there about right when we add this eight seconds, that'll be 38 seconds, which, you know, you want to be around about 40 seconds to a minute when you're doing an ad on Meta or on Facebook.
+So we've got the first version back.
+Let's have a little look at this.
+OK, I'm not going to use that because that looks very American.
+And that warning sign, I don't think that's quite it's not quite done it right.
+So let's have a little one.
+Let's have a look at the second version.
+We've created this version.
+So let's go back.
+OK, yeah, so they're pretty similar.
+I'd say they're almost identical.
+So we're not going to use that because that does not look British.
+So we're going to ask it. We're going to change this prompt slightly.
+We're going to get rid of this and we are going to use the frames this time.
+And I'm going to specifically say a British family.
+So we're going to say final shot, all three generations and grandparent.
+And well.
+I'm going to say final shot.
+British, family, all three generations.
+We're going to do frames to video.
+We're going to add that frame we took of the first video, which is this one.
+And then we're going to get rid of this warning sign because I don't quite like it.
+I'm not sure what it was trying to do with this.
+Maybe there's something in the voiceover.
+I'm just going to get rid of it.
+We're going to run that.
+We'll leave this for now, but we'll delete this in a minute.
+And then once we've done all the scenes, we're going to download it.
+Then we're going to add the voiceover.
+This is where things get exciting because we used to do voiceover.
+we can now create a voiceover that looks that sounds super professional and you know just this
+ad alone is something like the quality of like john lewis would create and they spend like
+hundreds of thousands if not millions making them ads and we can now do something very similar very
+cinematic very professional and this i think this costs about one pound in total to make because
+each video costs about 20 cents well maybe just about two pounds to make this video which is
+absolutely insane of this quality and we can always change these videos later as well if we
+want to change certain scenes or certain aspects we can go in and edit this thing so i'll catch up
+with you in a sec so it's generated the second version where we use the family picture the
+frames to video and this looks way better so let's have a little look
+so we cut this bit off and then this is the scene we want
+and that is perfect so we've now created the visual aspect of the ad so we're going to download this
+i'm going to take it into capcom which i'll show you in a second i'm going to add the voiceover so
+i'm going to show you how to do that
+next so the video is exported now so we just need to press download
+and then this is going to take a minute to download and now what we're going to use to
+actually edit this thing is something called cap cut so you can get this app on your phone or on
+your laptop it's a free app to use and this is going to give us all the functionality of video
+editing but it's super easy for someone who's never used 64 you can be an expert in this thing
+in you know an hour or two so this is what it looks like and then so once you've logged in
+and you don't have to log in we're going to create a new project and then we're going to
+import that video that we just created and then we're going to import that video that we just
+downloaded so this is the video so it's 46 seconds and then we're just going to drag so
+when you've imported it you drag it onto the timeline here and then this little button with
+the volume this is just to mute the track so anything on this track it'll mute we obviously
+don't want the weird audio the ai's generated coming from it's going to mute this track
+and then we're going to go and generate the voiceover so the way we would cut with this
+you just press command b so we're going to every overlapping we're going to cut
+that out and then we're gonna so we'll do that afterwards but let's go and generate
+the voiceover so we're going to go back to claude it's actually given us a voiceover script
+script here as well so the caring british female voice mature not elderly late 40s 50s and then it
+gives us this full script now we're going to have to take where the time stamps are out because the
+software we're using i'm going to use something called 11 labs and so this is it that's how you
+if you want to look it up on the internet 11 labs and we're going to go into the creative platform
+and then we're just going to do text to speech now with this section we can actually pick whatever
+voice we want so we just i'm going to drop the script in first i'm going to get rid of this one
+i'm going to paste this script in and we need to make sure we get rid of these timestamps or it's
+literally going to read 8 to 16 seconds out it just reads literally whatever's in front of it
+so we'll take these out and what i would recommend as well is putting this on creative so this is
+going to give us more sort of tonality in the voice versus robust we get more of a predictable
+voice that comes out of it but we want it to have a little bit of emotion behind this voice
+so we're going to pick a voice and i've picked one already but just to show you some options so
+i'll just show you some options so i'll just show you some options so i'll just show you some options
+turn this up a little bit and so we've got elizabeth hello i'm elizabeth a warm and
+friendly studio produced voice that works wonderfully for most narration projects go on
+close your eyes let me tell you what my grandpa told me when i was just sick you don't have to
+choose my voice but let's be honest it was a pretty great as you can see here we've got
+multiple ways you can choose one obviously pick one which suits you the most but in terms of what
+it's told us here which is a female warm
+voice mature 40s 50s i think the one we had pre-selected already which was the elizabeth let's
+play that again i think this sounds good hello i'm elizabeth i think that's perfect so we're going
+to use that and so we've selected that voice here and then we're just literally going to press
+generate speech now i'll show you two versions i'll show you what the robust one looks like
+you've worked so it's going to give us two versions so this is the one where it's very
+robust very the same so we'll listen to this first off you've worked your whole life to build
+something but what have you done you've worked your whole life to build something but what have
+you could share it now i've just forgot i've actually forgot to take the rest of the time
+stamps out with them i'll show you the example of the voice help your family when they need it most
+not years from now but today a deposit for their first home university fees starting a business
+making memories together so you know that sounds pretty like very similar a little bit monotone it
+gives a different version as well you've worked your whole life to build something but what if
+you could share it now i've just forgot i've actually forgot to take the rest of the time
+share it now help your family when they need it most so they're not that bad but what we're gonna
+do we're gonna play around with this put it to creative and we're gonna regenerate the speech
+and you'll see the difference in result so that was less expressive more monotone so let's listen
+to this you've worked so sometimes you know you've got to find the balance because it might not be
+right straight away let's give it a go late 40s you've worked your whole life to build something
+but what if you could okay so that's going a bit weird so let's maybe try this one
+if we've actually whole life to build
+so it doesn't seem to have loaded fully yet so let's just give it a second okay let's try it
+again share it now help your family when they need it most not years from now but today a deposit for
+their first home university fees starting a business making memories together okay so i
+like that a lot so we're going to stick it on that creative now i'm going to get rid of these time
+stamps because we don't want it to read these out i'm going to regenerate it so let's regenerate one
+more time
+and then we're gonna actually just download this straight away and this is super cheap
+there is a free version of eleven labs you've worked your whole life to the and i think i'm
+on the pay version which costs like i think about 10 pound a month which is not if you
+don't need it all the time you can just you know use it whenever you want with your credit
+um but we'll let this load and then we'll download it and i'll show you how to overlay it onto
+the video that we've made build something but what if you could share it now okay let's listen
+to the second one just to make sure you've worked your whole life to build something build something
+something but what if you could share it now help your family when they need it most not years from
+now okay i quite like that one so we're going to download so we've got it here and then we would
+simply go back to catcult press this little import button and we're going to import this
+voice here so i think that is the one what's it called um british professional so i actually have
+two called the same so i'm assuming it's the latest one we can actually find out if we just
+go back to here go to download show in finder so it's um let's rename it i'm going to call it
+let's call it voiceover voice over just so we know which one it is we're going to go back to
+catcult we're going to import again find the one we just called voiceover and now all we do is just
+you're going to drag this underneath it like that now this is needs to fit so there is a lot of gaps
+in what she's saying so we are going to cut this sound you
+would
+just go command b and cut you can see the gaps in the audio here we would go in and cut all these
+out and also where it's redlining here this means that it's too loud so we can just adjust this
+volume and i would recommend doing this before you start editing otherwise you're gonna have to
+edit do it for each bit but when we do this whole piece at once it's going to adjust the whole
+volume so we're going to take the volume and we're going to do it until we see no more red so let's
+have a little scan through and that will fix it so we can see these together now let's have a little
+look this will need editing but just so you can see a first quick look at it
+look at the screen and you can see the
+can help your family while you're building something your whole life to build something
+you're here to see it you keep living in your home no monthly repayments and inheritance protection
+options are available equity release is a loan secured on your home and will reduce your estate
+value okay so it's as simple as that so we've used three tools here we've used claude to actually
+sort of come up with the ideas come up with the variations the prompt for bo3 we've then used the
+flow editor i keep calling it vo3 vo3 is the software that the flow editor has that is made
+by google and we get this inside labs.google the flow editor i'm going to use scene builder
+showing you how to use that and then we use the tool called 11 labs so if we just go in google
+11 labs like this it's going to be this first one here and then you're just going to go in make an
+account and you're going to do the text to speech and you can create any voiceover you want and
+it's as simple as that and this is the actual process that i use to actually generate ads for
+clients so i hope this comes
+you
+player to you i could do a video on editing as well all you do with editing we're just going to
+cut you know like for example this scene that we don't want with the american looking home we would
+just go to this scene like this just before it so it starts here so we go just before we press
+command b cut it we'd find the end of where this scene you know ends like that so it ends here
+we just press command b and then we just cut it out like that and we do the same for the audio
+as well so we cut any gaps out in the audio so we can make it play a lot quicker so we can
+make it play a lot quicker but it's as simple as that this is how you can make amazing advertisements
+completely using ai and this is an absolute game changer because advertisers like this as i said
+you know professional companies and huge companies pay hundreds of thousands to create things like
+this and we can create almost unlimited versions of this thing and this costs like two pounds
+overall to make a video like this so i hope you guys enjoyed this video and i'll see you guys in
+the next one
+you

@@ -1,0 +1,109 @@
+# language=en
+# probability=0.9980
+
+Alrighty guys, this is going to be a quick little overview here of the HeyGen AI Avatar automation that we just added to our school community.
+Just want to give you guys a brief overview of kind of how this works, how to kind of set it up, some of the pitfalls that you might run into while setting it up, and just kind of how to do it in the first place.
+So, without further ado, let's get right into it.
+First thing you're going to want to do to actually get this inside of your NAN instance is head over to the school community, scroll to the very bottom here, and then click on this little HeyGen AI Avatar template.
+Once you click on that, it'll start downloading to your community, or to your computer rather, and then you'll be able to actually import it inside of NAN by hitting these little three dots right here, import from file, and then you'll upload that file inside of your NAN instance.
+Now, as you can see, we've included some basic steps here that you can follow on the left side.
+These will get you pretty much most of the way to complete it, and then there's just some few little things that you might not be super familiar with, which is kind of why I'm making this video.
+That way it's a little easier for you to go about actually importing.
+And kind of getting all the credentials all set up, and just setting up everything properly.
+But, if we go by the school guide here, the first step here is going to be signing up for HeyGen, which you can do with this link right here.
+And then you're basically just going to make your AI avatar, which is going to take about 120 seconds.
+You can do a little bit longer if you want to actually create your AI avatar.
+Then you record the permission line, and then basically you'll finish the AI avatar, and you'll have a fully ready-to-go voice clone, which you can start using inside of this.
+So, that's kind of the first step.
+The second step there is heading over to HeyGen and making sure that that's all taken care of.
+Next step here is going to be collecting the details you're going to need.
+So, you're going to need a couple of things here in order to link your HeyGen AI avatar with your AI automation.
+And those are going to include the copy avatar AI part.
+You're going to get your voice ID, and then those two specific things you're going to be taking inside of the settings, the API, and then you'll copy your API token for HeyGen.
+And then you'll be pasting it inside of some of the stuff.
+So, that's what we'll be doing inside of here.
+Now, the places you're going to be pasting and getting your credentials all set up are going to be as follows.
+You're going to be looking at this HTTP request right here, where you're basically going to be adding your credential, adding your header off and your off account and everything like that.
+And then basically going through this.
+This is all already set up and everything, so you don't really have to worry too much about this.
+This is all taken care of.
+You just have to worry about adding your credentials with this authentication, generic off, and then header off, and then making sure you're all set up with HeyGen.
+The same thing goes for this one, too.
+Once again, generic off, header off, make sure all your generic headers and just overall credentials are taken care of inside of there.
+And then the same for these down here, too, for HeyGen as well, for creating the final video.
+Again, make sure it's all set up.
+As far as JSON goes, I have all the JSON already written out for you, so you don't have to worry about any of that.
+Big benefit of being inside of the community is obviously these templates pretty much are fully set up, if not for a couple of credentials that you just have to work out and get set up.
+But once you have all
+that, you'll get the HeyGen thing all good to go.
+The next step here is going to be adding your HeyGen credentials like we just talked about.
+Again, inside of the header name, you're just going to use your XAPI key, which is going to be the API key for your HeyGen account.
+You'll paste that inside of there, obviously your token, and then go about doing that.
+Make sure you pick the header off option, too.
+Makes it a little easier.
+Step five is going to be inserting your avatar and your voice ID.
+So in the generated video part, you're going to replace the placeholder avatar ID with your avatar ID.
+So let's head back over there.
+I'll show you guys how that works again inside of the generate video part, which is going to be this one right here.
+You're going to click into it.
+And then if we scroll down just a little bit here, you'll see an avatar ID icon, which will be this little guy right there.
+You're going to replace that with the ID of your avatar, which you can pull directly in from HeyGen.
+It's very easy to do.
+And then once that's all good to go, you'll be good to go on that front.
+And then the next thing is going to be your voice ID, which once again, you'll go down into here and then find the voice ID, which should be that one.
+Right.
+Once you have that voice ID, you'll once again copy and paste that over from HeyGen into there.
+And then that will be all good to go on that front.
+Also to make sure you do it for this generate video one, because this one has those avatar ID and also those voice ID.
+So make sure do it for both this one, this generate video one and also this create final video, generate one as well.
+That way there's no mistake in the creating of that.
+Once that's all good to go, you'll move on to step six, which is actually just going
+to be basically testing the
+basic flow. Oh, and then also just to go back really quick to step five here,
+I would recommend obviously in the script fields, test the line or map and dynamic
+text if you want to kind of play around with that a little bit.
+But step six, you're going to be executing the node and generate video should return
+a video ID, the get video polls, that video ID until the status is complete.
+And then it opens the return download URL to watch your first clip.
+And pretty much that's it.
+There's a couple of optional things here on as well.
+If you want to add some other things, one of the things we added was
+the API five node to scrape morning brew, which I've seen a bunch of other
+automators out there kind of do something similar to this in their own avatar
+information. So I wanted to kind of add this in.
+Just shout out to Nate Herc and a couple
+of other people who I saw doing this and I thought it was really brilliant.
+So shouts out. Very cool.
+I wanted to add it to my own avatar
+automation and kind of add that as well. So good stuff there.
+And then basically this kind of walks you through how to do that.
+You basically send the text to an L.M.
+node, which is going to be an open router, shortens the script, and then they have
+to maps the LLM output into script in a generating video.
+And there's also the ability to build
+a polling loop to where you can add a wait node, start with 30 seconds.
+You connect to get video ad and all that good stuff.
+Once again, just some kind of safety notices here.
+Make sure to store every token in the end
+credential store or an environment file, please, please, please, please, please,
+please, please, please, never, never, never post your API keys
+to a public reproduction or repo for short.
+I've seen so many people get their entire API keys.
+Absolutely.
+Just blown up by people who end up stealing them when they either recreate
+this kind of automation or if they publish this reproduction or repo
+to an actual repository, I'm not saying reproduction repository.
+Just make sure your API keys are in a safe place to store them on publicly
+available places because people will use them and they will use them a lot
+and obviously spend money that isn't there.
+So just be very careful with that.
+But that should cover it for kind of setting this whole thing up.
+I'll probably drop a full YouTube
+video eventually where I go through step by step how to build this from scratch.
+But considering the fact that this is
+a pretty valuable automation, I don't want to kind of give away too much in the YouTube.
+I want to save all the value for you guys.
+So if you guys have any questions about
+this, don't be afraid to drop them in the community.
+And hopefully this video kind of helps
+clear some things up and make this a little bit easier.

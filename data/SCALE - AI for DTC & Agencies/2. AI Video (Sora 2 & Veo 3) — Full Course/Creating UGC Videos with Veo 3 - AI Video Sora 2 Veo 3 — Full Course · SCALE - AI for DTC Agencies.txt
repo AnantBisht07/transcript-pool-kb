@@ -1,0 +1,51 @@
+# language=en
+# probability=0.9995
+
+Alright, so super quick video here. I just want to show the result using the same prompt with VO3 so we can kind of compare head-to-head.
+So again, we're going to use the exact same prompt that we used for SOAR 2.
+I'm back in Higgs field. One of the things that I do like about Higgs field is that it saves the prompt that you have.
+It saves the image that I uploaded.
+So all I have to do really is actually go into the model selector down here and let's go to VO3.
+We'll use VO3.1 and now in the settings, the duration here, again, the max video length with VO3 is 8 seconds, which is definitely a drawback.
+So we'll do 8 seconds. We'll do quality 1080p ratio 9 by 16 and let's just hit generate so we can compare the two models side by side.
+All right, so a couple things happened after I hit generate.
+So number one, Higgs field through VO3 rejected the prompt for sensitive content.
+I'm.
+In the progress of trying to clean up that prompt and I'll keep you posted because it's going right now.
+Now, very interestingly, fall AI, which there's a separate course on using fall AI if you have not seen it yet, but they allow you to access Google VO3 as well.
+And what's very interesting is I use the exact same prompt with the exact same reference image and it was not rejected.
+So I'm not sure what's going on there.
+But anyway, I want to show you this result and really show you the difference.
+Between the quality of the UGC style videos between VO3 and Sora 2.
+So let me try to play this video on my screen like this.
+So what I started doing the last few years is starting some of my healthy habits a few weeks early.
+One of the things I've wanted to do is get back into the routine of getting my greens in.
+But so what I started doing the last.
+So the quality of the realism on that video is not good.
+I'm going to be honest now.
+Compare this to Sora 2.
+Now again, I'm.
+Talking about realism, right?
+We're dealing with UGC here.
+Look at the realism of this character right here.
+I mean, that, that looks like a real human.
+When we go to VO3.1, I mean, look at the plasticky result.
+I mean, the difference is actually insane.
+And the rest of the video actually didn't do that.
+Well, either a few years is starting some of my healthy habits a few weeks early.
+One of the things I've wanted to do is get back into the routine of getting my green.
+So right there, you can see she is eating.
+But also talking in the background at the same time.
+But if we look at just the quality of the images here, same exact prompt.
+So in terms of realism, when you're prompting from scratch without a reference image of the character.
+Okay.
+That's a huge distinction between these two models.
+Now, remember we prompted from scratch, meaning because Sora 2 does not allow you to upload a reference image of a person.
+We're doing a comparison on just a raw prompt, Sora 2 significantly better, at least in this example, in terms of realism.
+So going back to Higgs field, I tried to clean up the prompt by giving it to Gemini and asking it to clean it up.
+It did not work.
+I don't know if this is a Higgs field thing, because as I mentioned, the exact same prompt worked using foul AI, just something to keep in mind.
+But if we're judging these two models in terms of realism.
+Okay.
+Okay.
+In terms of the realism and really the quality of the video output with just a raw prompt, clearly Sora 2 wins in this example, but the process is the same.

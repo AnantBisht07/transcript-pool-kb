@@ -1,0 +1,1217 @@
+# language=en
+# probability=0.9980
+
+so nice to see you hello it's been a crazy year but i have a pause i thought let me actually
+do this thing that i purchased once upon a time that's a great idea that is such a surprise
+um okay so let me spit my gum out um
+okay let's um let's dive in who has um questions today who's i know frank does
+frank you want you know what if it's okay i'm going to start with frank because frank and i
+are in the middle of building a gpt for him and i'd love to know where he's at and what his
+questions are so um frank how are you the mic is yours
+um
+oh you're on mute
+i must have started out muted and didn't know it yes i always have everybody um try to
+start out muted thank you especially in my case that's a smart move
+people come in talking about like kids and stuff like that so you know they're talking
+to somebody else and don't realize it so in any case how's it going
+great great i um i know that i'm
+looking out for you. there's a really special zero dollar store in Charlotte I found this
+learning and growing. And when I feel I'm stretching and my brain's on fire and I just
+don't know which way to turn. So let me ask a very simple question first. Is it true that
+people with free chat GPT accounts can access custom GPTs, including genius GPTs?
+So those are two separate things. So first of all, for the most part, yes. If you build your
+GPTs in chat GPT and you share the link with somebody else and they have a free account,
+they will be able to use it. Now, sometimes, and I don't know if it's like a United States thing or
+just the end user problem or what, I have heard a lot of people say, well, I don't know. I don't
+know. I don't know. I don't know. I don't know. I don't know. I don't know. I don't know. I don't
+know. I've heard people say, oh, my users can't use my GPT. And they either didn't share it right
+or there may be some like geographic limitation. But yes, in theory, anybody should be able to
+use your GPT inside their chat GPT account. Okay. Now, that's the genius. Obviously,
+it's actually, you definitely can share it because in Rad Genius, you either embed the GPT
+into a webpage, you embed the GPT into a course, you have the GPT as a little pop up on your
+website. So Rad Genius is made for sharing. And there's the way to do that as well. So the answer,
+that was a long answer to...
+Yes. Well, it wasn't as simple a question as I thought it was.
+Yeah, but think about it separately, because what you build on Rad Genius is a little bit
+distinct from what you build on ChatGPT. Okay. Now, a big thing that you and I ran into when
+you reviewed my framework was what should go in a knowledge document versus what should
+go in instructions. Yeah. And so that's my question. How would you, personally, Wendy,
+where would you draw the line? And part of that is, when I upload a new knowledge document,
+can I sort of sprinkle some directions at the top, instructions at the top, and say,
+here's what this is, and here's how I want you to use it? Yes, you can do that. Absolutely. So
+your GPT instructions were quite lengthy.
+And a lot of the GPT instructions were about your background, which isn't as relevant to the GPT
+as you may think it is. What's more relevant to the GPT is, how does Frank communicate?
+It doesn't need your resume. It needs to know how it should communicate and how it should respond
+based on the information. So I think a little bit of, and I think I said that in the video,
+so everybody listening, I did an audit of Frank's GPT yesterday. And one of the things is that
+there was quite a bit of information in the roles section that was pertaining to your background.
+But the GPT doesn't need as much of that as you may think. What it needs more of is,
+how do you want it to communicate? What do you sound like when you communicate?
+Right.
+So I would take the majority of that stuff that you put in there about your background and what
+you've done. And I might create a document that's called Frank's background. And I would
+take all that out. And then the role is very specific to how should the GPT act?
+What is the role that it wants to take? It's going to take the role of a sales trainer
+in the voice of,
+frank basically and then in the information that's where you're going to start to in the
+information section the i and rise is is all about the details it needs in order to go to the steps
+the next part which is that steps and accurately answer the steps so the information section is
+about what does it have to call on it has your knowledge docs how should it use the knowledge
+docs is there a framework that it's always going to use so i'll give you an example christina
+recently built a gpt and her gpt is a method and so in the information section she described
+that step-by-step method so that the gpt can always go back and refer to that section in the
+in the
+and
+and
+the instructions when it's going through the steps it needs to perform interesting so for
+instance i have a gpt and it helps you figure out what gpt is to build and so um in my information
+section i've given it a description of what a foundational gpt is what a standalone gpt is
+and what an add-on gpt is and then i say in your knowledge base you have this information
+example and i tell it the file name
+great okay um and with that in mind relative to my voice how would i and i will be working with the
+brand voice creator and i love how you have different your written voice versus your spoken
+voice um how would i then integrate what comes out of the brand voice creator into this gpt as
+instructions as
+a knowledge document how would that work yeah probably what i would do or how i have used it
+in the past is i would create a google doc right so i'd open up the brand voice architect and i
+would first you're going to first choose do you want it to map your writing style or map your
+speaking style so it's going to tell you which one you click the button right and then if you
+and then you're going to give it something that you've written and it's going to create your
+outline and then you're going to give it something that you've written and it's going to create your outline
+so i always use emails because emails that i write are the closest thing to my own voice
+even though chat gpt writes most of them for me now it's still very close to my voice
+so i'll take my finished email and i'll drop it into the brand voice architect and i'll say
+write print these for me and a right print is just a word for it's like a fingerprint it's
+like my distinct writing style outline so then it gives me the outline okay so i'm going to
+put the outline in that google doc but i'm going to say this is my writing style outline i see and
+i'm going to put it in there and then below it i'm probably also going to say here's an example
+of a few emails i've written but again is that a doc a knowledge doc or an instruction
+it's a knowledge doc because all that is not going to fit into the instructions
+you only have like 8 000 characters or something in the instructions
+and you hit that because i pasted it in to see because it seemed long
+and the closer you get to that 8 000 characters in that instructions
+block the less it's going to follow the instructions you only want to get to
+like anyone else like 7 000 you don't want to manage instructions are just
+what the you're telling the gpt to do for the user and the knowledge base is what it
+pulls that information from like
+information right yeah was that jana is that correct that's correct can you hear me
+yeah yeah we heard that oh that's great thank you all right well i still have a thousand questions
+but i'll sign off but i thought it's up to you wendy i have here uh a quick uh what i built
+one page of that gpt embedded in a web page uh from rad genius if you if you thought it would
+be of any value to people
+see um i'd love to see it yeah show it to us and that was another thing i was
+hiding it from wendy i didn't know that she wanted to see what i'd you know help
+her yeah always send it to me hi bud can you okay so here
+stop i'm sorry my screen's messing with me okay that's okay um that's messing
+with me so i have this said i've already put a prompt into it
+i tried to keep it as clean as possible this is just a
+where there'll be a video that explains how to use it and then there'll be some bullet points
+this video will talk about what knowledge set is pulling from and then i haven't decided yet
+whether i'm even going to have this registration form here or not but in any event then this is
+where you would you know type in your question and get your response but it all stays within
+this frame yep so that's great great that's perfect um yeah that's exactly
+this is so good it's exactly right you did it
+you were you did it it looks great and then yeah if that's your colors
+that's great um i can show you guys my most recent one too and i did a little i did a little um
+special thing hold on let me see if i can find it
+i'm getting ready for this next workshop i'm doing and so
+okay so i'll kind of jump to the Jayla's
+so
+here we go
+i created
+this page but i can't remember the url
+i want to show you guys what i did it's pretty nifty
+okay now i'm going to share my screen
+a URL to it in the, it's a paid workshop, but you guys don't pay. You guys come for free if you want
+to. Um, okay. Check this out. Okay. So see here how it has a little password thing. This is like
+a super basic way to do password protection on a webpage that doesn't have any password
+protection. So, you know, like sometimes if you build a GPT, you can build in a password,
+but I wanted this to have password protection. Now this is by no means robust. Um,
+but you put in a little password and then it unlocks the page. And so it just basically
+gives it a little more, um, safety and control over it. And so then you can see here that what
+I've done is I've embedded just like Frank did,
+my,
+my, um, GPT idea brainstorming assistant from rad genius right into the page. So, um, mine is
+going to work a little bit differently, but you can see that it's basically the same thing. This
+is going to give people ideas about, um, what to build. So I don't have to think about it all
+from scratch. So same idea, just with a little password protection added to it.
+How do you, how do they get the password?
+I'm going to give them the password.
+Like in an email or something?
+Well, no, I'm going to give them the password. Well, they pay for the workshop. Then they're
+going to, then during the workshop, they're going to have a little workbook.
+Okay. I get it. I didn't understand it was tied into the workshop. Okay.
+Yeah. It's tied to the workshop. So this one I built specific to the workshop. Other times when
+I build in a password, I do it like this. Watch. Um, if I, if I do password protection directly
+in a GPT, then I do it like this, where the very first lesson, I will tell them what the password
+is. Right. So did you build that other thing in using rad genius center? Is that, yeah.
+Mm-hmm. So anything that you build in rad genius, then you need to,
+have it not come out of, uh, chat GPT because being different components, that's where you
+really need to have a focus on a website basically. Is that correct? Am I understanding you? Right?
+Well, so edit on the website or whatever. So for this, you know, you just, this is like a
+straight GPT. You click on it. It brings you right to the GPT. Right. Right. This is GPT.
+This is just in chat GPT. But if you go into, um, rad genius, it's embedded. So the rad,
+the nice thing about rad genius is, um, is you get to embed it wherever you want it to be.
+Okay. Does that make sense? So just remember embeds when you're dealing with rad genius and
+chat GPT is just within its own little category. Correct. To use. Okay. Correct. Awesome. And,
+you know, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the,
+the pros and cons to both. And one of the biggest cons of using anything besides chat GPT is
+that the outputs are never as creative. We've talked about this. Um, but the problem is,
+and Frank is nodding his head, which is why Frank, you need to add your knowledge docs
+that talk specifically about your, the, the way you write and the way that you speak.
+Um, so that it always, so that anytime the GPT starts, it always looks at those,
+it goes, oh yeah, I need to, I need to answer like Frank would basically. And because when you
+go through that API, it's never going to be as fine tuned as it is when you're in chat GPT.
+Is that why in the instructions you say like, you'll see the example in my knowledge base. It's,
+it's this knowledge doc. I heard you mention that earlier. Like,
+well, you always have to tell a GPT,
+how to use the knowledge documents that you give it. Okay. So basically you can hand it a, uh,
+like I'm always like overly specific with the GPT, with the instructions on how to use,
+um, the knowledge docs and I'll, and I'll define how to use the knowledge docs in the information.
+Like you have this set of knowledge docs. And then in the steps, I'll say,
+you know, again, if there's a specific step that, you know, says like respond, I'll say,
+make sure to respond using, um, the, you know, the way that I respond in knowledge doc. And then
+I'll give it the name of the knowledge doc again to remind it because otherwise I'll,
+I'll tell you what it's doing. It doesn't have context of how to use the knowledge docs.
+And so I don't know if I'm doing that and if I'm not being specific enough like that.
+Hmm.
+I don't want to have to do that. I mean, it's easy to do, but it's very easy to do.
+And if you do it once, it'll follow it all the time.
+Okay. Thanks for making that clear for me.
+Yeah. It's, it's very important.
+Otherwise it's like handing a child a bunch of ingredients and say, cook the recipe,
+but you didn't give him what to cook or you didn't give the child the recipe.
+So what it's like answering or giving the user an output.
+And I don't specifically say, Hey, when you answer that,
+this is a knowledge doc you need to refer to, it could just do whatever.
+Yeah. If they're specific or it won't refer to them at all.
+Okay.
+It's going to use its best guess. Now, obviously it's smarter than a five year old,
+but it's sometimes it will. And sometimes it won't,
+it's going to just guess on what you're wanting. So specificity there is, is key.
+I mean, cause I've been building the time and they're working well,
+but I don't have it as specific as that, but I think I'm going to do that.
+Yeah. I mean,
+if it's not broken, don't fix it. But, um,
+if you find that there's an area where you're kind of like, huh,
+this doesn't seem as on the money as it could be,
+then probably it needs a little more direction on how to,
+um, use the knowledge docs that you've given it.
+Okay. Thanks Mindy.
+Yeah, for sure. Okay. Um,
+does it,
+who else has questions? Who else wants to raise their hand?
+You can either use the react,
+you click on react and then there's like a raise hand button and there's not
+that many people here.
+So you can also come off mute and ask me questions if you want to.
+Okay. Frank, you're up again.
+Okay. Um,
+when I'm changing the instructions,
+do I upload additional instructions?
+Do I delete the old instructions and replace them? What's,
+how do I do that?
+Yeah, you're going to anything that you remove out and put into a knowledge
+doc.
+So you're going to have to remove stuff from those instructions cause they're
+just too long right now.
+But will it automatically be updated if all I've done is delete stuff?
+You'll hit save.
+I see. Okay.
+And you'll, yeah, you'll have to publish it.
+Publish it again and then it'll update it on the front end once you refresh
+the page. Yes. And, um,
+so you're going to go into, hang on,
+I'm going to show you actually,
+I'm going to show you my screen.
+Let's go to rad genius.
+Hmm.
+Oh, okay.
+So this is my hooks genius one.
+So you can see here that I've got the role.
+Look at how short my role is just like super basic.
+You can make it more robust than that.
+Um,
+but really the role is just to set the set.
+Its mindset said it like,
+Oh, okay.
+I'm going to be a social media copywriter.
+And then in the information,
+like,
+look here,
+the knowledge docs are called and then I've told it what the knowledge
+docs are called specifically.
+I've told it what the user will get.
+And then the step-by-step instructions and then,
+Oh,
+Jonna check this out.
+And then I said here,
+right?
+10 introduction line hooks using the knowledge doc called.
+And I referred again to that.
+To the specific knowledge doc.
+Okay.
+So that's how I would do it in like specifically.
+I love hooks.
+Genius hooks.
+Genius is super fun.
+Okay.
+So I use that one a lot.
+Yeah,
+it's super good.
+I should probably use it more.
+Um,
+and then look at this.
+I have a document that has all of the hooks.
+So instead of putting the hooks in the,
+um,
+and it doesn't even look like I did this properly because as you can see
+here,
+I've told it,
+it's got a different document for each,
+um,
+hook category,
+but I've only uploaded one document.
+So this is probably not working so great,
+but that's okay.
+I don't share this one.
+Um,
+so then you're going to add all of the documents here and then you're going to
+come over here when you make the change and you're going to hit,
+hang on a minute.
+My little bar is in the way.
+You can test it or you can go move on and then hit,
+you know,
+any save changes,
+but it's going to kind of save the changes as it goes.
+Okay.
+So I don't have to clean it all out and put something new in.
+No,
+you can just edit what's in there.
+Okay.
+Edit down and then put in what's new.
+My next question is relative to,
+uh,
+just to,
+a bot that just answered questions and that was an area where you and I,
+I wasn't communicating clearly.
+What would the step by step be if all it's going to do is answer a question?
+What questions?
+For example,
+here's what sales team builder,
+how much do I have to pay a sales person?
+People are going to put in whatever random question comes to their mind.
+But you are going to give them,
+some examples of questions that they can ask.
+I had not intended to.
+I would.
+Well,
+I do have some conversation starters.
+I have four of those at the top.
+I guess I could put that in my sidebar examples of questions you might ask.
+Yes,
+I think it needs that because otherwise it's like,
+okay,
+well they're just staring at a blank GPT and they don't know what they don't know
+to ask.
+Right.
+Um,
+okay,
+great.
+That's a great way.
+And so if you wanted to answer your questions the way that you would answer your questions and only the way that you would answer your questions without it going out into the web and giving a bunch of random answers,
+you will need to tell it how to,
+um,
+you'll need to give it some context around that.
+Well,
+I have to give it specific questions and answers.
+Um,
+not specific,
+but,
+um,
+if there's a number that you want it to refer to,
+but if it's more vague than that,
+are you giving it your book to refer to?
+Yes,
+I've uploaded my,
+all my books to it.
+You've uploaded all your books to it.
+How did you upload the books?
+Well,
+uh,
+first time,
+the time I did a chat GPT,
+I did PDF,
+but then this time I did Markdown.
+Okay,
+good.
+I would,
+I'll give you an example.
+I asked it yesterday.
+A question that I was just curious to see what it would say,
+which was how much would I have to pay?
+Okay.
+And I thought I was asking for a number,
+a dollar figure.
+And instead it did reference my knowledge docs and say,
+these are the types of commission amounts,
+percentages that you would typically pay.
+So that was a good answer.
+Yeah.
+So in rad genius,
+I think they,
+he added a feature,
+I believe where you can turn on or off.
+Yes.
+I don't want it going to the web.
+And in fact,
+it's part of what I'm going to market it is.
+It only draws from the knowledge set that I've shared with it.
+Yeah.
+I don't even know how he did that.
+Actually.
+It's down in the lower left corner.
+I'd have to open it up settings.
+I believe.
+Oh,
+hold on.
+Oh,
+you know what?
+I bet it's,
+um,
+hold on.
+I want to find it now.
+And you can also turn on and off where the people can upload documents.
+And also I like,
+I like the upload documents.
+Yeah,
+I have that,
+but that's under appearance.
+I wonder if I don't have that because this is,
+I built this one before he added that.
+Maybe so,
+but could very well be.
+Okay.
+Anyways,
+that's okay.
+Okay.
+Um,
+so I get this throw one last question out to the group and then I will stop asking questions.
+Okay.
+Go for it.
+Okay.
+So I want this thing.
+I'm concerned about it saying things that I wouldn't say in my name.
+Uh,
+in other words,
+it's saying things in my name,
+but it might say things that I wouldn't say.
+And so I had been having it speak in the third person.
+You know,
+Frank says this,
+or Frank tries to do this,
+or whatever,
+you know,
+speaking for myself in the third person,
+but I would prefer if it just,
+instead of it just took that whole thing out and said,
+you should do this,
+you should do that.
+I recommend this.
+I recommend that.
+And so my question to the group is,
+should it speak in the first person or the third person?
+And the adjunct is I put here in the initial prompt,
+hello,
+I am AI Frank.
+If you prefer to speak to real Frank,
+you can text him at this number.
+Mm hmm.
+But in the meantime,
+how can I help you?
+Yeah,
+that's the good way to do it.
+And so I guess my question though,
+is would you either for yourself or for a chat GPT you were in interacting
+with prefer that it spoke in the first person or the third person?
+It should speak in the second person.
+It should say,
+you will want to,
+or you should charge or typically I recommend you charge.
+Well,
+that for me,
+that would be the first person I recommend.
+Right?
+That piece.
+But you,
+when you say you would charge,
+I just usually have them speak directly to the person.
+Okay.
+I don't,
+I don't,
+I don't usually say Wendy would say,
+I usually just say,
+do this.
+Okay.
+Great.
+That's how I do it.
+Yeah.
+Cool.
+Great.
+That was a big one for me.
+I wasn't just couldn't get the way I like to do it.
+Because when you tell them what to do,
+the end user,
+like people need to be told what to do.
+So I would just program it to speak to the person.
+Directly.
+Great.
+Everybody else agree with that.
+Feel the same way.
+I mean,
+I do.
+I agree with what Wendy said.
+Well,
+thank you.
+Okay.
+All right.
+Thank you.
+Okay,
+cool.
+EJ.
+How are you?
+Hello.
+I apologize in advance.
+I'm actually outside in transit,
+so I'm going to stay off camera and it may get loud.
+It's okay.
+I know.
+I hear sirens going on.
+Like I'm in New York city.
+So,
+oh,
+how fabulous though it would be New York if you didn't hear a siren.
+So what's happening?
+How can I help you?
+Okay.
+Okay.
+I'll ask my question.
+One of the things that I was playing around with or wanted to put on
+with,
+and I wanted to take on the best way to do it is in
+I'm to add an,
+an instruction to have the GPT think like me,
+but include a knowledge doc.
+It's kind of like a breakdown of my like human design and like
+cardiology chart so that it can kind of break down on like my
+skills and strengths from that lens and use that in its responses.
+Is that something that you've ever done or seen done and any
+recommendations on how to set that up?
+So,
+yeah,
+again,
+I don't know if,
+if you got here in time,
+for me that when I was talking to Frank about his knowledge
+docs like the nice thing about knowledge docs is that they're very,
+very flexible and so you can create a knowledge doc and say in
+the knowledge doc,
+this is my human design reading.
+This is how I think about the world and you need to
+review this anytime you respond to somebody using the GPT.
+Is this a GPT?
+Okay.
+Okay.
+Is this for yourself or for your clients?
+Both.
+I want,
+I want to play.
+I want it definitely for myself,
+but I want to play around with being able to use it for the
+ones with my clients.
+Yeah.
+Um,
+just keep in mind that if you program the GPT with your specific
+information and then you want to turn around and upload somebody else's
+specific information,
+you're going to need to make sure you may want to have two
+separate GPTs.
+One that's like your private GPT that's that's trained for you.
+Um,
+or that's trained for that's trained to let me think how to say this.
+Okay.
+So basically like you could create a GPT that's the GPT you use and you might put
+in,
+what,
+tell me exactly what you do with your clients.
+Um,
+I kind of,
+I help them identify where they're getting stuck,
+like how the problem that they're facing is connected to an issue.
+And so how to get to the root of the energetic issue and,
+and start there and coming up with their solution.
+Okay.
+And you read their cartology,
+right?
+Yeah.
+Cardology and human design.
+Okay.
+Okay.
+So,
+um,
+you can create the GPT.
+So for the,
+the GPT that you use for them is probably going to require that they,
+that they,
+that they,
+that they,
+that they,
+that they,
+that they,
+that they,
+that they,
+that they,
+that they,
+that they,
+that they,
+that they,
+that you,
+or they upload a document,
+their human design or cartology reading.
+And then the GPT itself would be able to,
+um,
+you know,
+answer the questions,
+go through the steps,
+help them get unstuck.
+Right.
+Now,
+what you could do is two,
+a couple different ideas.
+Um,
+number one is you could create yourself a GPT that you use to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+to,
+But typically, if you were going to give them a GPT and, like, some sort of, like, exercise where they, you know, they create their human design, they put it into the human design thing, they get the chart, they get the report, they upload it, and then it starts to help them kind of, like, move through their day or move through a crappy week they're having or whatever it is, right?
+Right.
+They're going to need to upload there.
+You're just using the little upload or attach link.
+Mm-hmm.
+Mm-hmm.
+And then the knowledge docs for that one would be more about how human design and cartology works.
+Right.
+Versus your specific reading.
+Yes.
+Does that make sense?
+Did I answer your question?
+No, that makes a lot of sense.
+Yes.
+Yes.
+Yeah.
+Yeah.
+That's really helpful because I think I was thinking about just adding my chart across the board to add to the voice, but I understand what you're saying, and I think it makes more sense.
+For it to be my internal GTD with my thinking, kind of what I use to prep for sessions.
+So, yes.
+That's helpful.
+Mm-hmm.
+Okay.
+If anything, I would do, when you, if you wanted to respond, kind of like similarly to what we were talking about with Frank, if you wanted to respond in your voice, and your voice also kind of takes into account your human design, the way that you move through the world and all that stuff.
+Yes.
+Then you will want to have kind of like a brand voice document that instructs them, that instructs the GPT on how it should respond.
+Does it respond in like a, yo, that ain't cool?
+Or is it like, oh, I see you.
+I feel you.
+You know what I mean?
+Like, it needs to know what vibe you have.
+Like, mine knows that I always respond with like a little bit of sass and like no nonsense.
+But yours might be a little bit.
+Softer and more, you know, smooth around the edges.
+Does that make sense?
+Yes.
+Very helpful.
+Cool.
+Thank you, Wendy.
+Yeah.
+And then feel free to submit it through the form, and I'll take a look at it if you want.
+I'll upload my human design and see how it does.
+Okay.
+Suzette, hello.
+You're on mute.
+Yep.
+Yeah.
+Two questions.
+One, it would actually tie directly to Frank's project, but it would also be informative for other things that I'm doing.
+So if I'm understanding Frank on his project, he's trying to, when they're saying how much should I pay a salesperson, right?
+Okay.
+I would think it would actually be imperative that you.
+Use the labor statistic things of where people are getting their current market, not just what you think in your area, because different areas charge different things.
+You're going to get paid more for the same job in California than you are in, say, Minnesota, right?
+So I think it's imperative that you use the local market and have an option where they have to add.
+What city or state, rather, that they're in so that that can give them the correct information and then maybe have it backed, you know, based upon this, you know, of what's in Frank's thing.
+This is what the current market is.
+This is what I'm suggesting.
+And then you make the decisions.
+So you're still putting it back on the person, but you're giving them live data.
+And that's current because that can change from year to year of how much somebody gets paid for a different position.
+That's the problem.
+That's the problem right there is that that's going to be a lot of work to keep up with.
+Here's the only thing I would say about that is that in the sales profession, it's generally a percentage.
+It's not a dollar figure.
+And it varies more by industry and the size of the average deal.
+For example, if your average deal is $10 million, you're not going to get a 10% commission.
+And if you're working in the computer industry or the insurance industry or the home improvement industry, there are basic standard percentages by industry.
+So I think you're absolutely right.
+I wouldn't want to give suggestion if it were, for example, a printing press operator position.
+But if it's a sales position, it's a lot more constant based on the factors that I described rather than geography.
+The other thing, too, is that I want.
+To find out, you know, you can still do I would think you can still do the web search, tell it not just in general, just say to pull from this one location, the labor from the workforce service in that area, for example, they're the ones that are tracking that.
+And that's the one that most of the employers are going to to find out if they're within the market.
+Right.
+And so you can still put that in there.
+I would think correct me if I'm wrong, Wendy, but I would think that you can put only pull.
+From this one link for this current year worded in there.
+So it's only the current year.
+So it doesn't go back too far.
+And also for that particular location, I think that would actually be informative because then they feel like they're getting, you know, the latest information and still put your your caveat.
+Say this is what the current market is.
+However, keep this in mind is based upon usually here's the standard.
+Right so that they get the best of both worlds.
+But the reason why I'm also bringing that up, Wendy, is because there's some things I wanted to know if there's a particular way that I can, I don't want to go to all areas in the web, but specific domains.
+I want them to pull key information on is there something that I can do or put in there that would actually dedicate only that?
+Or would I just say in the instructions only pull from this?
+And that would be good enough.
+I would.
+Yeah.
+I mean, for example, hang on a second.
+So let me close the loop on the Frank thing really quick, because I think like the situation with Frank is, is like with within the sales thing, there's a commission structure and it's usually between five and 12% or whatever.
+Right.
+And that's not going to change pretty much.
+That's kind of what it is for the foreseeable future.
+The numbers behind that might change the price that they sell it for.
+But what he's thinking of is specifically like, how do I pay a salesperson?
+It's not, it's almost not even based on region or cost of it's, it's based on the percentage.
+And so I think it's a little bit different.
+So I wanted to just close the loop on that.
+So going over here to.
+What you're thinking of Suzette, which is, can I tell a GPT to only look at this particular website?
+Absolutely.
+You'll just have to be very clear and specific with it in its instructions.
+Okay.
+So, and the other thing is, is that it may not have access to that website if that data is protected or there's a login or something like that, it's not going to have access to that data.
+Yeah.
+Well, the, I would be giving the information that I can pull up generally anyway.
+Yeah.
+Then you can do that.
+Yes.
+Then you can say, look on this particular page for that information and view the, you know, what's on this page before you, um, respond with your answer.
+Now, the other thing too, because first they would have to create like the search of a company because you're trying to see what they look like, right.
+On, on the company.
+So I guess on the instructions, I would have to tell it to go to search, insert, and then the brackets of whatever they're looking for.
+Okay.
+Whatever the current name is, and then tell it to go to the next page to find it, if they can find the location, see what it's looking like.
+Right.
+You'll have to test it.
+I don't, I, I mean, I'd have to see your instructions and you're, it's going to require some testing.
+Yeah.
+Um, cause sometimes it doesn't understand, go to the next page.
+Right.
+That's why I was asking you for specifics.
+Yeah.
+Like that's the.
+And also if it's pulling from a database where you're sending it to the GPT may have trouble since it's not connected directly to the API of that database.
+Mm-hmm.
+So you're going to have to play around with it.
+We're going to have to test it and see a little bit.
+Okay.
+Um, because if you think about it, go to the next page isn't, um, the GPT can't click a button and go to the next page.
+Right.
+You have to tell it what the next page is, what the next URL is.
+So how are.
+It's not an agent.
+It's not an agent.
+Like an agent would be like, go and do this, this, this, this, and this, and it'll figure it out.
+Right.
+It actually is doing tasks.
+Uh-huh.
+A GPT is just responding the way it, it thinks you want to hear the response.
+So.
+It's predictive versus.
+If that, that being the case, would I be able to incorporate the work of an agent?
+Yeah.
+The work of an agent and GPT because the, they would have to put the name in, pull the search, and then what shows up on the search is what's going to be what I need it to pull back on.
+So are you, I was thinking kind of like the agent and the GPT were basically one of the same, just one was a little bit more, you know, had more instructions.
+A GPT cannot.
+A GPT does not do agentic work.
+So it can't, it can follow the steps in your instructions, but it needs like specifics on those steps.
+So step one would be go look at this page.
+Step two would be go look at this page.
+Step three would be respond to this.
+Uh-huh.
+Based on the instructions.
+It's not actually in the, in an API of somebody's website.
+So you would need to use more like an agentic software to do that.
+Right.
+More agentic software to do what you're, I think what you're thinking.
+Agentics except, is that what you're saying?
+Like agent-based software and automation.
+Yeah.
+That, that can pull, that can connect to an API.
+I would try it and see.
+Okay.
+Because we're talking a little bit about the theory, but I would try it and see what it can do.
+Okay.
+And what it can't do, and then go from there.
+All right.
+That's kind of the way that I like to do it.
+Like I always tell people, before you send me your GPT, test it and see if it's working.
+Because I can't, I don't, you know, I can't give you input until we know what it's doing great and what it's not doing great.
+Right.
+All right.
+Cool.
+Can I ask something?
+Yeah.
+When she's wanting specific information, you know, on the web or wherever.
+Uh-huh.
+Could you use a tool like Manus or Perplexity to do like a deep research for you?
+And then upload that as a knowledge base?
+She could, but the problem is, is that everybody's inquiry is going to be different.
+Oh, okay.
+That's the thing, is that everybody that puts in a company or something is going to be different.
+And that's where the...
+Challenges.
+Yeah.
+Okay.
+It was just a thought.
+I thought that would make it easier, but I don't get it.
+But, you know, she could build a tool in Manus.
+To do that?
+You could build it in Manus instead of ChatGPT.
+And it could do that, absolutely.
+Because Manus is a little bit more flexible that way.
+I just discovered it recently and it's awesome.
+I like Genspark, too.
+Genspark or Manus.
+What did you say?
+Manus?
+Manus.
+M-A-N-U-S.
+Oh, good.
+And they even made images for me, Wendy, and they were gorgeous.
+I didn't know it could do imagery, but I was just playing with it for deep research and stuff.
+But yeah, it's a cool tool.
+You know, what are these 4.5 for deep research or just the deep research tool also in ChatGPT?
+Have you done...
+I'll sometimes run like a deep research, the same deep research on ChatGPT's deep research
+and then like Claude or...
+Right.
+...Manus or something.
+And, you know, I'm always pretty happy with ChatGPT.
+Like, I always feel like it's, you know, a solid B plus.
+Yeah, it does good.
+Somebody had just recommended Manus to me for deep research.
+They said it was a little better than Chat.
+Now, I know I can't tell you really if one's better than the other.
+It's just once I started playing with it, I was impressed.
+That's all.
+Kind of like, yeah.
+I just thought it might could help.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Exactly.
+Yeah, exactly.
+I just thought it might could help.
+Yeah.
+Beauty is in the eye of the beholder, and also in the subscription per month amount.
+That's true.
+The email that I sent out today was called, Strategy Beats Software Hopping Any Day.
+So, that's the thing is like, there's so many awesome tools, but each tool comes with
+its own set of subscription costs.
+So, you know, if you're like me, you want to try them all.
+But then you end up spending like so much in subscriptions per month, you're like, wait
+a minute, where's my profit?
+Yeah, I don't do the perplexity really.
+No, I don't use perplexity.
+I do like Manus.
+I'm kind of interested in James Smart right now.
+Anyhow.
+You know what's really cool about that Manus is that,
+and this is really helpful for somebody that has a lot of HR people or HR
+tasks,
+is that one of the biggest challenges is when you're trying to hire somebody
+is to go through all of these different resumes, right?
+And find out actually what works and you can actually tell it, okay,
+this is my, this is what I'm looking for.
+List your own job title,
+then load all of the resumes in all at once and then it scores them.
+It can score them and tell you what, you know,
+which one would be the best fit based upon what they have done in the past
+and what you have.
+It's really quite remarkable.
+I saw a demo done on Manus.
+That dealt with just the employer resumes and holy cow,
+what used to,
+cause I used to work in HR and what would normally take you several hours to
+go through that many, you're done like in 10 minutes.
+Yeah.
+And it pulls out the best ones, you know?
+Yeah.
+Okay.
+Does anybody else?
+Hey, Frank.
+One last question.
+The,
+I had asked you about,
+the step-by-step and that brought forth the question about,
+do I show a list of questions,
+potential questions that people could ask,
+which I will put in and this can be an iterative process,
+but I,
+I think I misunderstood what those step-by-steps are.
+So let's say I have a list of perspective questions and then I would,
+in my instructions,
+a step-by-step is consider the question,
+search the knowledge documents for,
+you know,
+appropriate,
+references,
+what have you.
+Then you had something about stop,
+take a breath,
+make sure you're giving the best possible answer,
+something like that,
+that you had,
+and then respond.
+Is that the kind of step-by-step that I'd be looking for here?
+I still not clear on that.
+So,
+when you start that,
+the section in the instructions,
+I'd say step-by-step tasks,
+yeah,
+step-by-step tasks,
+you know,
+you say,
+first you're going to say review what the,
+what the user has given you and then go through the steps and step one may be,
+you know,
+the user is going to ask you general questions about sales team building and your job is to always,
+you know,
+give the best response basically.
+I mean,
+if it's only going to answer questions,
+it's not,
+you're not going to have a bunch of steps.
+Okay.
+That's what I was thinking.
+Yeah.
+Okay.
+Like the thing is,
+is that you basically,
+you can just say the,
+um,
+the user is going to ask you questions,
+general use questions regarding sales team.
+Should I give examples of questions that it might ask?
+No,
+you don't even need to.
+You just need to remind it to remember to go look at the knowledge docs and the book or whatever it is.
+Okay.
+Thank you.
+Yeah.
+That cleared that up.
+And then like step I noticed in your steps though,
+you did do something really cool where you said like step two is you can always say,
+Hey,
+if you want to talk to real Frank,
+that's right here.
+If you want to buy my book on Amazon,
+you go to this,
+right?
+Exactly.
+Yeah.
+I like that quite a bit.
+If you want to talk to real Frank book,
+a call here.
+So that's good.
+Those are always good steps to add is the marketing part of it.
+Or is this GPT you're building for?
+How are you going to sell it?
+Well,
+here's the most amazing thing is I'm just doing this as a learning experiment because I've got all kinds of other applications,
+but I do know that sales is a huge challenge for everyone.
+And and I have a lot of experience in some unique perspectives on it.
+And so I haven't really thought that through Wendy.
+I have to say,
+as far as how I would sell it right now,
+I'm just using it as an object lesson.
+Mm hmm.
+It would be really cool.
+You know how sometimes people do like book launches and book sales or and then you like send me the copy of your then you have like a form.
+It's like,
+okay,
+you bought the book,
+go to this form,
+tell me you bought the book and then you're going to get an email with the with access to the supporting GPT.
+So then you're starting to build your email list.
+Well,
+see,
+that's it.
+I just launched my most recent book.
+Right.
+And I'm really looking to build stuff around this,
+but I've learned through painful experience.
+Don't be a rookie trying this on what you really want to make something work.
+So I'm trying to make my rookie mistakes on the sales team thing and then I will be building and this one is going to have all kinds.
+It'll have standalones and foundational and all kinds of stuff.
+Okay,
+but that's it.
+And I thought about something was like,
+go to page 153 and tell me,
+what the first word on that page is and that's how you'll prove that you have the book.
+Yeah,
+except if they buy the Kindle version,
+it might not be page 153.
+Well,
+that's true.
+In which case I'll have to come up with a better solution.
+Yeah,
+I would just tell them to make a copy of the Amazon purchase and and it really it's okay if they're going to register and give me their contact information.
+It's okay with me if they haven't purchased the book.
+Yeah,
+exactly.
+Because the book,
+you're not making a ton of money on the book.
+You're going to make a ton of people upgrading on the back end.
+Anyways,
+I will say,
+though,
+that if you've put all of your knowledge,
+everything in your one GPT,
+you may you may not want to give it out because you may cannibalize like if you put all of your books into one GPT,
+then those are only the books I've written about sales.
+Um,
+well,
+but still if they can get everything they need from the GPT,
+then why do they upgrade?
+Just make sure you don't cannibalize your own.
+No,
+this would be behind a paywall.
+My mistake.
+Okay.
+Yeah.
+Yeah.
+Okay,
+cool.
+Okay.
+Great.
+I've learned so much.
+Wendy,
+thank you so much for your patience with me.
+Oh,
+yeah,
+it's super fun.
+It's going great.
+Pearl.
+Great.
+Do you have thoughts?
+Questions?
+Well,
+I do.
+I mean,
+it was great just listening to everyone.
+For me,
+it's just where do I start?
+Because I'm trying to remember the beginning what I purchased in my beginning so that I just decided to jump on to listen.
+But I think I found my courses to begin with to get started with.
+Okay.
+Um,
+I think we'll see.
+Let me let me look really quick and just make sure that you're in the right group.
+Yeah,
+I have.
+I did.
+I did.
+I was listening.
+I just and I just did the two two groups.
+So I'm pending and it wouldn't let me upload a picture,
+but I promise.
+That's me.
+Um,
+yeah,
+I see.
+I just let you into the accelerator group.
+Let me share my screen really quick and just kind of give you a quick.
+So when you're in the accelerator,
+the AI for income accelerator,
+this is like the the other group is my free group.
+Where?
+Okay.
+But this is the group that you really want to like,
+spend your focus on because this is where when you go into the classroom,
+everything is ready and unlocked for you.
+So first things first,
+make sure you go through the important information just so you know where to find stuff.
+And then the core.
+Training around like how to build GPT is thinking about the strategy and stuff is all under here.
+Okay,
+so focus on this.
+If you want to build some things for,
+if you want the marketing side of things and you want to thinking about how you're going to market,
+then you're going to start to go into like the email profit framework,
+offer buzz,
+brand voice architect.
+But there is a recording when you go into this information section in May.
+Let me see if this is it.
+Nope.
+One of these.
+Oh,
+yeah.
+Watch this video from this call on May.
+Fourteenth because I walked through the accelerator,
+the important information section.
+I talked through how to use the AI marketing tools,
+et cetera,
+et cetera.
+This was a really good lesson.
+Okay,
+awesome.
+Yeah.
+Okay,
+friends.
+I hope you all have a great day.
+So,
+okay.
+Okay,
+couple of announcements next week on Thursday at 11 a.m.
+Pacific 2 p.m.
+Eastern.
+I'm hosting the GPT,
+planning workshop.
+You do not need to attend.
+It's basically a top of funnel workshop where I'm going to talk a little bit
+about the three types of custom GPTs you can build and then I'm doing kind of
+like a pared down exercise and workshop on how to how to figure out what to
+build not how to build but what to build because you don't learn how to build.
+You don't learn how I build unless you're in my paid program,
+right?
+So but if you're thinking like,
+oh,
+I want to start thinking about my next set of GPTs and really just have a little bit
+of structure around it.
+You may want to come to that workshop.
+It's not mandatory.
+And then after that,
+the doors are opening to the accelerator for a week or so we couple of weeks.
+So hopefully we'll get some new people that join us but then on August 6th,
+which is actually our next call.
+Starting on August 6 every Wednesday through August and September.
+I'm hosting this call.
+So instead of twice a month,
+it's going to be every week so you can Sprint and get into building mode.
+So if you are if you haven't been doing as much as you like,
+but you're ready Pearl then then this is for you.
+You have time to go.
+Go through the curriculum and watch some of the training and then hit the ground running
+and build with us.
+And the goal is that way and you know,
+Q4 you're going to have some really great launches.
+You may have a new Black Friday offer.
+You can either build,
+you know,
+standalones you can build whatever you want,
+but you're going to have a little bit more support for me.
+So you can show up every week and if nothing else like get ideas and stuff like that.
+So awesome.
+Okay, so that is that are you going to post the link in the chat for that?
+Or you send us out an email.
+So she said that we wouldn't have to pay for it.
+But so that we can have access.
+How how do we do that?
+I did post about it,
+but maybe I forgot there is a post in the community called one hour GPT planning workshop,
+July 24th.
+Okay,
+and that has the link without having to make the payment.
+Yeah.
+Okay.
+So I remember seeing the post.
+I just couldn't remember it had,
+you know,
+record the payment or not.
+No, it doesn't require the payment and it's just the link directly to it said you get free access to my upcoming live workshop.
+And then it says here's the zoom link.
+So I'll pin.
+It soon.
+And then let me see.
+It's also on the calendar.
+So if you guys ever feel like you need to know what's coming up the calendar link in or the calendar page in the school community,
+I'm trying to keep it updated with the zoom links and all that good stuff.
+So it's in there.
+Yeah, it's in two places.
+Okay.
+So in any case,
+I hope y'all are doing great.
+Have a great rest of your week.
+I'm still playing catch up from vacay,
+but it was fun.
+It was well worth it and hit me with any questions that you have.
+I hope y'all are doing great.
+All right.
+Have a great thank you.
+Bye.

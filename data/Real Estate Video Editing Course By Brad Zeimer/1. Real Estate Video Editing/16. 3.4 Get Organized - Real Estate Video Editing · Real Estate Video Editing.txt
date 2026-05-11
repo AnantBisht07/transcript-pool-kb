@@ -1,0 +1,136 @@
+# language=en
+# probability=0.9995
+
+I feel like so much of the beginning of this course has been talking about the not fun stuff,
+like getting things set up, getting this, all of this stuff. I promise you we're getting to
+editing really quickly, but these are all such important foundation that we require it at our
+company. We require it for all of our editors to use the same formats. We require all of this stuff
+so that we can all be on the same page and we can all collaborate and work together effectively.
+And one of the big drivers of this, one of the big tools that we use for this is our folder
+structure. We use a very consistent folder structure for all of our projects. We use the
+same things, the same abbreviations, the same folders, because if any single person, you know,
+goes on vacation or gets sick and they have to get replaced, or they were really bad. So we fired
+them and we need somebody else to pick up the project they were working on. We have to have
+the same folder structure so that we can come in and know where everything is, know where the tools
+are, get everything synced to the new project quickly and be able to use all of this stuff
+without having to dig around.
+In the downloads folder or just any number of stuff that can go wrong, where you're trying to
+look for this one file that is magically not synced for some reason. So I've been using the
+same folder structure for well over a decade now. And every single time I come back to it and want
+to change something or adjust something or make some sort of adjustments to how I'm, you know,
+laying this out, because maybe it works better for this workflow or whatever. Every time I try
+to change it, I always end up coming back to this folder structure because it's just worked
+so well. It's been able to keep us so organized without having to spend a lot of time and
+subfolders. So here's some of the main basics of what we're trying to do. First, we want to have
+the entire project in one folder. So anything that we have in any given project has to be contained
+in one project folder, everything that you can need so that if somebody else has to come back
+and make an edit to that or make a change to it, everything that you need is right there and you
+don't have to go digging in other folders for sound effects or a song or whatever logo somewhere
+else. So everything that's used in that project has to be contained in that folder. The second
+rule for this is never have a folder and a file in the same folder. So if you have a folder and a
+same section, you want to be able to dig into the folders and know that there's files in that
+folder. You should never have empty folders and you should never have layers of weird stuff going
+on. Rule number three is we use abbreviations for all of our types of folders. Now this makes
+it way easier to be able to find what you're looking for once you know these abbreviations
+because no matter what you see on your screen, no matter what view or thumbnail size or text size
+or whatever, you're able to see the entire folder and know what that folder is supposed to contain.
+And the last rule is you don't want too many subfolders. If I have to go into three layers
+of subfolders, I've probably gone too far and I'm going to be more annoyed with trying to find stuff
+and it just becomes more of a hassle. If you're going more than two subfolders into a single
+project, you need a good reason for it. You should be having hundreds upon hundreds of a single type
+and you need to separate it out for some reason. That's the main structure. That's how we created
+this folder structure from the beginning. So remember those four rules when you're creating
+your folder structure in your projects.
+And on your server or on your hard drive or whatever it is that you're doing that you're
+storing your footage on. But if you don't want to build your own system from the ground up,
+you can just use our set folder structure. We're going to have a link down below where you can see
+exactly how we have everything organized and some of the explanations behind that. And now I want
+to quickly talk about kind of the hidden cost of editing and that's storage. It's not fun to talk
+about. Everyone hates having to pay for expanding their storage because they need it. But at the end
+of the day, we need to do this. It's just a part of business. It's a part of what we do. So I want
+five tiers of solutions for storage that start out with beginner and go all the way to expert so that
+you can see kind of where you're at currently and maybe look at what that next step is so you can have
+a better idea when you need to cross over. Now, the beginning here is pretty straightforward. It's
+getting one of these SSDs or hard drives and just plugging it directly into your computer and editing
+right off of that or storing stuff right off of that. And then the next time you get another one once
+this is full and then you get another one and get another one and everything has a label to it. And
+you have to remember what
+project is on what drive. It's really good starting out. But once you start getting to more than three
+drives, it's probably time to start thinking about the next step. Now, the next step is definitely
+more expensive than this, but it's way more convenient because it relies on cloud services.
+So if you've got some sort of subscription for storing stuff online, this is like Dropbox, Google
+Drive, OneDrive, these kinds of things, right? Those are really good for having a safe place
+where your data is not going to disappear. However, there's a big cost to this, right? As you start
+getting to more and more and more, that price keeps going up and you're locked into that
+subscription to be able to keep all of that data up there. A lot of these platforms actually have a
+lot of restrictions about downloading mass amounts of data. So it's makes it even harder for you to
+get rid of those subscriptions in the future. So if you plan on moving to this step, just know
+that you're going to have to cross that bridge eventually and it might take multiple months for
+you to get all of your data off of those services. But that's one thing that I want to show you
+guys because that's a very clear next step.
+The downside of those next steps is that the upload speed, it's pretty slow.
+This next one, much, much faster.
+And this service is Blackmagic Cloud.
+They have cloud storage that you can integrate with your projects directly using DaVinci
+Resolve.
+It's a separate subscription.
+Yes, you still have to pay for it.
+It's still a subscription, but it integrates directly in Resolve.
+It might have some timeline performance issues.
+It's mostly seems fixed.
+We've had it in the past, but it's mostly fixed now from what I can tell.
+But what's really mind blowing about the DaVinci Cloud services is that you're not
+limited in your upload speed, at least from what I've been able to tell based on their
+servers, right?
+If you upload a Dropbox, I think you're limited somewhere to like 200 megabits per second
+or somewhere around there.
+That's about as fast as you can go.
+Same with Google Drive, same with OneDrive.
+But on DaVinci Cloud, we can upload at full gigabit and we haven't been able to reach
+the limit of their servers.
+It's just the limit of our internet connection, which is really great for working on large
+projects.
+And it makes things really fast.
+And there's lots of really cool features to it.
+I won't go into it too much more, but that's another option.
+Now, both of those last solutions were paying someone else to hold your data.
+But what if you start wanting to own your own data and have multiple editors in the
+same office or having data redundancy taken care of in your own office?
+That's where network attached storage comes in.
+Some people call it NAS.
+All it is, it's basically a computer with a bunch of hard drives in it or a bunch of
+SSDs in it, whatever it is that you're trying to do in order to store your footage on site.
+And have any computer attached to your network also access those files.
+It's really great.
+It's really convenient.
+There's a couple of downsides that you should probably know about.
+If you're using hard drives in your NAS, it's cheap.
+You can get a lot of storage, but they're slow and you can't really edit off of it.
+But it's great for archives.
+And number two, if you're trying to take that NAS and sync it somewhere else or access it
+from a computer that's not on your network and from some other service, it's really,
+really, really slow.
+So it's useful in a lot of ways.
+You can own your own storage, but if you're trying to sync across multiple locations,
+it's not really the thing you want to rely on for any kind of speed.
+And then finally, we're actually in the process of building this ourselves is having a server
+in your own system.
+We're talking SSDs.
+We're talking fast response times.
+We're talking a NAS on steroids, pretty much.
+You can do a lot more with it.
+You can have petabytes worth of data onto just one device.
+Everyone can have access to it.
+Remote people can have access to it.
+It's really great.
+You get a lot of flexibility and control over how the files are handled, but it comes at
+a cost and that is its cost.
+So if you're on a NAS currently and you're starting to reach those limitations and you're
+like, man, I need to be faster so I can edit more off of it, I need to be able to do so.
+And maybe it's time to start thinking about actually creating a server, putting it on the
+rack and getting it actually deployed for your office.
+So this is kind of just a long talking video.
+But the thing that you want to make sure that you're doing is keeping everyone organized so
+that you're not wasting time in the edits.
+This is going to be key to getting those turnaround times down and getting all those
+clients their video at a reasonable time.

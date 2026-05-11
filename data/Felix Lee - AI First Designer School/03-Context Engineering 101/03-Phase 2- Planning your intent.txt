@@ -1,0 +1,43 @@
+# language=en
+# probability=0.9976
+
+Hi welcome back to chapter 3 planning phase and today we are going to talk
+about phase 2 planning aka engineering your intent so let's go back to our
+github command center let's look at creating a plan command right so you're
+gonna see this and I'm just gonna walk you through very very quickly on this so
+this command for phase 2 is creating a plan it's this entire command is
+basically saying creating a detailed implementation plan and based on the
+research that you have done earlier right so it's taking the research what
+you want to do and create a plan for it so at the end of the day it's going to
+have a little bit of a questions that is going to ask you just to clarify
+what you are trying to do and it's also going to have a proposed structure from
+a blueprint perspective it might split into different phases of implementation
+so that it doesn't overwhelm the context and it's gonna look a markdown file like
+this almost very similar to the markdown file for the research now we're gonna do
+one for the plan without further ado let's proceed with the demo alright so
+you have cleared context earlier what you're gonna do is that you're gonna
+come here to copy path of your previous research all right this is the my
+previous research I'm gonna copy path and here's what I'm gonna do I'm gonna
+run a command for it to create a plan based on this research all right and I'm
+just gonna simply put the research markdown file here and it's going to run
+on the path now if you can remember earlier during the research phase it has produced some
+questions now during the planning phase it is going to ask you those questions to further
+clarify so that it can give you the best output so they have a couple of questions
+from system preference to button style image link color so I'm going to answer them right
+so it's gonna I'm gonna just go with the default recommended recommended recommended
+um I'm just gonna say lighter blue right it's fine submit answers and it's now going to
+generate the plan based on these answers perfect now the plan is done and what we're seeing is
+that cloud code is telling us implementation plan is completed it has created this document
+among MD file so we're gonna go check it out it's right here and it is going to do it in five
+phases this is a lot of phases so we're gonna do it one by one maybe what I'm gonna do is to ask it
+to suggest what phases can we combine and what should we remove right so I'm gonna ask it don't
+implement but tell me what phases should we combine or do it solo and my concern is just context
+so now I'm telling it it's context window that is the problem that I'm trying to solve so it's
+going to help me plan to see if there's a need to do all phases at once or do it one by one and
+that's what it may maybe combine you know two to three together so it's going to tell us what we
+need all right this is great
+perfect so
+it's two to five combined so that's that's kind of what we're gonna do it later as well which is we
+can see our implementation plan here it is all already set up by different phases as you can see
+so this is really good and what we're gonna do is to go and proceed with implementation in just a
+bit we'll come back to that

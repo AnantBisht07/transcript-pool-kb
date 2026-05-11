@@ -1,0 +1,44 @@
+# language=en
+# probability=1.0000
+
+All right. Lastly, I want to show you how to export GIFs right from Premiere Pro.
+So first, let's find a little portion of our clip that would make a good GIF. GIF, GIF.
+Hmm. Ooh. Oh, now that is cute. That is much deserving to be on the Giphy.
+Okay. So now let's create a new sequence for our GIF. I'm going to say GIF. Okay. I don't want to
+say GIF. I know that's right, but I'm going to say GIF. Select the project panel and hit command N
+for new sequence. The window will pop up and let's name it GIF. And now go into the settings tab.
+See here where?
+It says editing mode. Change that to custom. And then under time base, change the frame rate to
+15 FPS. We're lowering the frame rate here because frames per second means more information.
+For an optimized GIF, you want to consider the output media and you don't even need to bother
+with an FPS above the highest possible rate. Usually videos are fine with a 15 FPS,
+although they will not be as smooth as the actual video, which is totally chill because it's a GIF.
+You know what? However, if you do find it's like too choppy for you, like, ooh, chop, chop, chop,
+that's too much. You can always increase this, but I, you know, I really wouldn't recommend going
+above 24 FPS or the file size is going to be crazy. And people are going to be like, what am I
+loading? It's just a picture.
+Let's also set the frame size.
+To 500 by 500. So it's not too big. And then set the pixel aspect ratio to square pixels and then
+set fields to no fields, progressive scan. And then you're going to set the display format to
+frames since our sequence is in 30 FPS or 60 FPS and hit. Okay. All right. So now let's go back to
+our other sequence and grab that portion.
+of the clip we selected earlier. So you're going to select and copy it. Command C. And then let's
+get back over to our GIF sequence and paste the clip in. Beautiful. All right. Now it's clear
+that we need to make some adjustments here in order to match the clip to the size of the
+sequence. So we're going to select the clip and then let's go into our effects control panel up
+here and adjust.
+And we're going to scale. That looks mighty perfect if you ask me. And once we've done that, let's just
+watch it back and make sure it's going to loop how we want it to. So to help us out, we can enable a
+setting that actually allows us to loop the video. You're going to go into the preview panel and
+click the plus sign in the bottom right corner. See right here. And this is called the button editor.
+And we can add and or remove buttons to our preview panel that do different things. So we're
+looking for the button that says loop playback. It's this one right here with the play icon that
+has the square around it. Beautiful. You're going to click and drag it into the preview panel bar.
+Fantastic. Now we can automatically have our video clip loop and make any adjustments by trimming or
+editing the clip as needed. Oh, all right. You like that right here? You expand it. Trim it. Trim that.
+Okay. Sweet. I think we're good. And now we're ready to export. So you're going to hit that command M.
+That's right. Command M. Change the format to animated GIF right here at the top. Beautiful. And then
+change the name to indicate that this is a GIF.
+Like this. And there you have it. Hit that export button, baby. It's a GIF. All right. That is it.
+So after you've exported, take a little water break. And we're going to see you in level five.
+Bye-bye.

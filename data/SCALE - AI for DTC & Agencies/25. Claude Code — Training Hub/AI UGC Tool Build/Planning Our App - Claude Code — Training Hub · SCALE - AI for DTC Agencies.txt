@@ -1,0 +1,135 @@
+# language=en
+# probability=0.9995
+
+Hey and welcome to a new build here. So for this project I want to get slightly more complex and I
+want to create kind of a mini arc ads clone or one of those AI UGC tools. So I have one of these
+tools pulled up it's called the yapper there's like a million of these tools. So we're going to
+use this as a reference just because I don't have an account for arc ads and I want to be able to
+take screenshots of a reference but you know how these tools generally work. This allows you to
+create images with nano banana and then it allows you then we have the video creator here as well.
+So we're going to try to kind of recreate this right where we can create images and then turn
+those images into videos so we can create these kind of UGC style videos. So that's what we're
+going to do in this project in this video.
+We are going to do the planning part right so we're going to kind of vibe chat back and forth
+with clawed chat so we can kind of come together on a plan. So before that just very quickly I want
+to talk about deployment just for a second I'm not going to get into this right now. In the last
+project with the Higgs field clone we deployed and hosted it on replit. For this I'm going to
+deploy this on something called
+Vercel and the really cool thing about Vercel is it's pricing. It's only $20 per month and there's
+no credit charges like replit. One of the biggest complaints about replit is that you have to pay
+to publish your app and if you're trying to vibe code it back and forth with the replit agent it
+burns a lot of credits and it gets expensive. So Vercel is strictly a hosting solution. It is not
+a wide coding solution. But again I'm gonna talk about Vercel much later on I just wanted to mention
+it at the top because when we vibe chat with clawed right now I am gonna mention that we want to host
+our app on Vercel all right so I mean regular clawed chat I'm using the opus model and you
+know me I like to take screenshots of what we're trying to recreate. So the first thing I'm going to do is just take a john
+sitting at a Mayo Field university we want to get random customers to interest on the
+Sapphire integrations app so that when we сall the links into our app on Act.
+I'm going to do is just take a screenshot of this user interface let me copy that I'm just
+going to paste it into cloud chat as a reference and then also the video screen as well so let me
+take an image let me take a screenshot of this copy that over because this will help us when
+we're trying to build out the user interface now with yapper let's see what the kind of results
+page looks like actually I have some assets I think over here so this is where all of our
+assets kind of live after they've been generated so let's paste that in as well and let's pull up
+one of the results so if you watch the higgs field build in the previous module it looks like
+you have a user interface that's going to be able to paste that into cloud chat so let's
+see what that looks like so let's go ahead and paste that into cloud chat so let's paste that into cloud chat so
+Yapper is getting some inspiration from Higgs field because this looks very, very, very similar
+to that. I think we're good to start with those four reference images. And now we're just going
+to go back in fourth and I'm going to just vibe code into my microphone a little bit here. All
+right. I want to vibe code a UGC style video tool, basically a version one of tools like arc
+ads or Yapper. So I've attached a couple of screenshots of the Yapper interface. And what
+we want to focus on are really two main areas. So number one is image generation. So we want to be
+able to generate AI actor images using Google nano banana two via the Gemini API. So you can
+see in the reference image there, and I can provide my Gemini API.
+Then we also have a video tab. So we effectively want to take the generated image or really any
+uploaded image and then turn it into an eight second video clip using Google VEO 3.1. And I
+believe I can use the Gemini API for that as well. So the user can provide a starting frame
+and a text prompt describing what the actor should do.
+And what they should say. So again, I've attached screenshots for your reference. Now I will say
+we're going to deploy this project on Vercel. So it needs to be a next.js project. Also importantly,
+this is just going to be an internal tool. So we don't need authorization. We don't need
+billing. We don't need Stripe or any of that kind of stuff. Again, I already have a Gemini API key.
+So I'm just going to go back and forth on the plan and maybe any questions you have.
+All right. I know that was a very long prompt, but this is how I vibe code, right? I have an idea.
+I have a visual idea of what I want. And then I just go back and forth with Claude and we're
+kind of just iterate on the plan before we actually go into Claude code. So Claude is
+going to spin up, I think one of those kind of question boxes. So I'm just going to go back and
+look at the question boxes that it's been doing recently. All right. So it's asking about
+storage, right? So where should all of this storage live? So I actually don't know the answer.
+So think about it this way. This is going to be an internal tool that people are going to want to
+run at various points, right? So if they generate images in video today, they want to be able to
+come back tomorrow and those images and videos should be in their account. I shared an image
+from Yapper on their assets.
+Page that shows where all of the generations live. So I don't even know if that's answering
+the question, but I wanted to be clear there for the video tab. VO 3.1 can take a while. How should
+we handle the weight? Let's just do a simple spinner. What features from the UI do you actually
+want? So let's have the image and video gen, and we do need the asset gallery. We want to control
+aspect ratio. So yeah, let's just do all three of these. All right. So it's thinking through the
+storage options. So let's just do all three of these. All right. So it's thinking through the
+storage options. Since we're deploying this on Vercel. So I'm just going to select Vercel blob
+because it says it's the simplest since assets need to persist per user, but you don't have
+full auth. How should we identify users? This is just going to be a published app in the user's
+own Vercel account, right? So they're going to log into Vercel and they're going to open the
+project and they're going to use the app. So there shouldn't be a need for any of this, correct? So
+it's asking about database. We'll just use Vercel.
+All right. So it came back with its response. We're going to use single user mode in Vercel. So
+we don't need user password. And now it's going to build out or kind of talk through the V1
+architecture here. It's researching what it needs for hosting this inside of Vercel. It's doing
+research on the API and it's coming up with a final build plan. So I'm going to say, yeah,
+dark theme is good. Let's try to match Yapper. To be clear, you're not going to build this right now
+in chat. What I need is kind of a build plan. So I'm going to say, yeah, dark theme is good. Let's
+kind of a starting prompt because I'm going to move over to Claude code. So I need you to kind of
+outline this project in full so I could just paste it over to Claude code. All right. So I'm going
+to fire off that prompt. And again, chat is going to come back with kind of a big project plan,
+and then we'll move over to Claude code after that to get moving. All right. So Claude came
+up with this very, very, very detailed plan. This is why I love doing this. I love doing this.
+I love doing this step just with regular Claude chat. So I'm going to pull this into Claude code.
+But before that, let's create that folder on our desktop. All right. So I'm on my desktop. I'm
+going to do new folder. Let's do it. Claude course UGC tool. And now let's hop into the
+Claude desktop app. All right. So I am inside of Claude code. I've got a fresh session. I just
+need to select that folder down here. So let me go grab that folder. All right.
+So I'm in that empty folder. I'm going to click on open. Let's switch over to plan mode in Claude
+code. And now let me go grab that spec doc from Claude chat. All right. Let's copy this,
+go back to Claude code, paste it in and trust the workspace. And now Claude is going to read
+this and probably have a bunch of questions for us. And then after that, it's going to get to
+work. So actually I just hit the start button and it's going to start working. So I'm going to
+hit stop on it because what I want to do, I think it's going to try to find those API docs
+on its own. I think I've mentioned this before in other videos. If you have the API docs,
+like if you know what you're trying to do, it's significantly easier to just feed those docs
+directly to Claude. So it's not trying to guess. Okay. So I'm in the Gemini API docs right here.
+You should get familiar with these if you're actually going to try to build things.
+Under core capabilities, we can see image and then image generation. So all we really have to
+do here is copy this page, right? So it's going to copy all of this information, right? And I
+don't know what any of this means, but Claude code does. So what I'm going to say here is
+actually hold on. I want to give you the Gemini API documents first. So you have them. So what
+I'm going to give you first,
+is the image generation docs. After I've given you that, ask me for the video docs. So I'm going
+to paste in that whole doc. And then what I need to do before I send this off is actually specify
+the model. Because if you go into the docs at the top, what you can see is Google is going to tell
+Claude, Hey, there's actually three different models and Claude might not know which one to
+pick.
+So I'm going to paste in this one that we want, which is nano banana two, which is the latest one is this.
+It's called this, this model, Gemini 3.1 flash image preview. So I'm going to copy that, go back to
+Claude. And I'm going to say for images, we want to use this model name and just paste that in so
+that Claude will know to use this. But again, I'm just giving them, I'm just giving it all of the
+docs.
+Let it digest that.
+And hopefully it
+comes back and asked me about the video API docs. All right, you can see how smart Claude is. So it
+ingested all of that information in about five seconds. And now it's asking me for the video
+generation docs 3.1. Again, not to repeat myself, this will save you a lot of time and headache
+because as good as Claude is, it's not great at hunting down API docs on the internet. But back
+in the Gemini docs, again, core capabilities.
+Now, I'm on video and video generation. So this is how you create videos with Google VO, 3.1. So I'm
+just going to copy the entire page. Again, this is a gigantic document. And let's go back to Claude,
+paste that in. And now, Claude is not going to have to search the internet, try to find outdated information
+about the Gemini API.
+It has
+exactly what it needs so again this should make the build significantly faster and easier all
+right so claude digested all of that documentation and now it's going to write the implementation
+plan for us all right so claude came up with its plan we can open this up here you know truthfully
+you can review this if you want we're vibe coding we're gonna trust claude and just kind of go
+together on this plan so let's approve the plan start coding and i think we'll pick up in the next
+video so in the next video we'll actually iterate back and forth with claude and actually build this
+out

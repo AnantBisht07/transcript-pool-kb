@@ -1,0 +1,104 @@
+# language=en
+# probability=0.9985
+
+Yo guys, so let's talk about customer thank you flows, right?
+So I think there's probably templates already created in here.
+I think maybe I just call it post-purchase.
+Yeah, placed order post-purchase.
+Now, this is basically the customer thank you flow,
+and this is like the old structure that I used to do, right?
+Which is like whenever someone places an order,
+provided they don't place an order again,
+or cancel the order, or refund the order,
+they go through this flow, right?
+So essentially, it's like, are they a new customer?
+If they're a first-time buyer,
+you thank them in a slightly different way.
+If they're a repeat purchaser,
+then you thank them again in a slightly different way.
+I like this system of keeping it really simple.
+So this is what I call the linear variation of customer thank you, right?
+So, you know, make sure the trigger is the right one in place.
+I like to keep a one-day delay, right?
+Because, I mean, you can send it straight away,
+but as soon as someone places,
+they receive at least two emails, I believe,
+already through Shopify by default.
+So I wouldn't recommend, you know,
+increasing that frequency too much
+to like three, four emails straight away, right?
+So instead, what I like to do is,
+I like to have a one-day delay, as I mentioned.
+Are they a repeat customer, new customer?
+You thank them in a slightly different way.
+Another really cool thing is,
+you can use this opportunity to actually upsell right away,
+and it converts incredibly, incredibly well.
+Which kind of sounds like a good thing,
+but it doesn't sound stupid, right?
+So how would you actually upsell right away?
+Well, it's post-purchase upselling.
+And, you know, a lot of the time,
+it's just about getting the right offer in place,
+because most of the time, surprisingly,
+and it actually makes sense from a psychological perspective,
+it's like when you place an order with a store, right?
+A lot of people are on a budget.
+So you might pick a bunch of things that you want into your cart, right?
+And then just start removing to meet your budget, right?
+But this would be basically retargeting people
+with an additional offer that is still profitable for you, right?
+For them to buy again right away.
+Now, I can give some offer suggestions, right?
+If it's, it depends on the product category that you're in.
+If it's visual, so fashion, jewelry, that kind of stuff, cosmetics, right?
+Then you're going to be wanting to upsell adjacent products.
+So for example,
+if you're a fashion brand,
+they ordered something from the men's collection,
+then this email is going to contain the best sellers
+and the staples and the essentials of the men's collections.
+Whereas if you're a consumable slash utilitarian product,
+then you're going to want to upsell more of the exact same thing, right?
+Which is hilarious because,
+so for example, what that would look like is
+if they've just purchased,
+I don't know,
+I don't know,
+I don't know,
+I don't know,
+I don't know,
+I don't know,
+I don't know,
+I don't know,
+purchased a protein powder,
+right?
+You would hit them with the offer of,
+hey, order more of your product name
+and we'll give you a 25% discount right on your next order.
+Valid for only 48 hours.
+You want to add some emphasis on to the urgency of these offers.
+So that's kind of like one way of doing the direct upsells another way,
+and then you're going to want some delays to make sure they receive the product,
+ask for a review, things along those lines.
+Depending on the review platform,
+you might want to take this to another entirely new flow.
+So for example, I know with, I think it's like Yopo,
+Lux, they kind of sync with Klaviyo.
+So they have those individual triggers.
+I think same with Stamped as well.
+But anyways, when it comes to review requests,
+you might want to take it to a completely separate flow
+and also ask for things like UGC as well, right?
+In here, I like to focus on upselling.
+So this is kind of like the linear variation.
+There's also the slightly more complicated variation
+where it's kind of like spicing it up
+with what we did in the abandoned checkout,
+which involves us branching off from this section onwards
+into product-specific customer thank you emails.
+So I'm going to go over it.
+We're going to jump into the next tutorial.
+I'm going to show you how to create that variation
+and what are the various use cases for that.
+See you in the next one.

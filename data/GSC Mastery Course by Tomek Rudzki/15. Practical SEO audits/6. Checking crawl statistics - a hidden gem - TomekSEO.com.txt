@@ -1,0 +1,25 @@
+# language=en
+# probability=0.9927
+
+Now it's time to discuss some very, very important topic. The crawl stats report. Even very experienced
+SEOs don't commonly visit that report, but trust me, it's so much valuable information here that
+you need to check it regularly. So in Google Search Console you need to scroll down to settings
+and then in the crawling section you need to click on the open report. So here lots of valuable
+information. First of all, it shows you how many requests comes to your website. Then you can
+scroll down to see crawl requests breakdown. So as you can see, just 36% of the requests comes to
+200. Okay, this is totally weird because normally you would assume that it will be
+way above 90%. So 34% of the requests comes to pages not found, but also lots of requests comes
+to pages and resources that are moved. Also, there is a section crawl requests by purpose,
+and as you can see, refresh is 37%. On average, 90% of the requests comes to refresh,
+so you can see information about Googlebot types. You can easily narrow down specific reports to,
+let's say, only 200 OK pages. Then you can see a sample of crawled pages. I won't scroll down
+because this way I will show some data about some of my clients, but yeah, you will see some
+examples when you scroll down.
+So here you can easily filter to only HTML pages, and then you can analyze specific issues just with
+HTML pages. So here you can easily filter to specific pages. You can easily filter to only HTML
+pages, only PDF, etcetera. You just click on a specific report. And same with Googlebot type.
+Same with bypass, so you can easily filter to all pages. And that's it. Now if I want to show you
+purpose you just click on specific report and then you get all the information.
+But also what's very important is the host status section.
+So here you can see if there were some crucial problems with your server, such as problems
+with fetching robots.txt file, problems with DNS, problems with server connectivity.

@@ -1,0 +1,173 @@
+# language=en
+# probability=1.0000
+
+In this video, I'm going to be showing you exactly the process that I follow to write
+amazing scripts for my UGC ads and just video ads in general. So whether you are just starting out
+and you haven't written scripts before on your own, or if you are already a veteran script writer,
+which is only going to make this process even smoother for you, follow along. This is going
+to be step-by-step. And to be completely transparent with everyone, this is kind of
+a concept that I've shared before with AI UGC, but I'm going to be giving you all the exact
+templates that I use so you can copy and paste them. And I'll take you all through it. The most
+important part about this is that you're getting a script that you believe is valuable. It doesn't
+need to be word for word. You could always modify and adjust. So let's do it. So the first part of
+this whole thing is we need to find other ads that we really like. The best thing to do in this
+is to actually use your existing ads.
+Find videos that have done super well for you with hooks that have done super well for you.
+The other approach to this is you find your competitors ads that have done apparently
+super well from them, from what we're able to see. And then we take the information and the
+transcripts from those videos. So we're going to be using a lot of tools for this. Everything's
+a hundred percent free. Let's go. I'm going to be using first off a tool called magic brief.
+This is actually not a free tool, so I'd apologize for that, but it's going to make this video quicker.
+You could use the Facebook ads library. It doesn't matter. This just allows me to see the same stuff.
+You can see just faster with filters in magic brief. I'm going to be looking at true classic
+because we're going to be making an ad for a brand called talent lists, which I just love.
+I like their shirts. Um, so we're going to be creating an ad specifically for that. Now in
+this example, what I'm trying to find is video ads that true classic currently has running.
+And I'm going to literally just watch a bunch of ads, find the ones that I think are going to be
+doing the best job. So we're going to go to format. We're going to only look at videos and
+I'm just going to go down this list and watch. I'm going to pause this video to save you all 10
+minutes. Okay. So I found two concepts that I really like, and these are the ones that we're
+going to focus on. First concept is right here. I'm going to play it for you guys and you'll notice
+it follows a pretty solid three act structure with open loops and closed loops. And let's go ahead
+and play it.
+I finally convinced him to try these premium fitted tees from true classic and you won't believe
+the results. He was super skeptical at first, but everyone online was raving that these tees are
+specifically designed to make men look better. They're fitted up top to show off your chest and
+arms with enough space in the midsection to hide your belly. It's actually impossible to have a
+dad buy these shirts. I've never seen my man look this confident. Plus he said they're the most
+comfortable shirts we've ever worn. If you need to find a gift for a man in your life, you can't
+go wrong with true classic and they're running a huge sale right now.
+Okay. It's literally as good as it gets. If we break this down, I won't go too hard here,
+but if we break this down, Hey, I got a gift. We're building intrigue. This is problem. Number
+one is old stuff was baggy. Here's more examples of baggy t-shirts his whole life. Introduction of
+our product, AKA the resolution. And then he was skeptical. So we still have problems, right?
+Conflict, conflict, conflict. And then we start to talk about the value of our product, which in
+this case is our product. And then we start to talk about the value of our product, which in this case is
+everyone's raving online about these. And then we start to show the final result. And then inside of
+this final result, we get not just him looking like good and his wife looking happy about it,
+but we get some like sexual innuendos here, which is very strong in this specific case where we're
+trying to do things like make ourselves look better. Um, we also have some other objections
+that would be common. Like it's impossible to have a dad bod in these t-shirts. And then most
+important,
+we have the call to action, which is you can't go wrong and boom, they're 50% off right now. I love
+this. I think it's super good. So what we are going to do is we're just going to, um, copy this
+link. I'm going to open up this in a different tab. I'm going to download this, which you can do
+in the Facebook ad library as well. I'm going to download this and then we're going to open up
+Gemini. Now within Gemini, really simple here. We just need to add our file first and the
+reason we use Gemini, by the way, is because it's the only AI platform right now that could
+actually get our transcripts for us. And we're just going to tell it to pull the transcript
+from this video. It's going to take a minute. We're going to get the transcript pulled,
+and then we're going to use that transcript for the next part of this. So that is our first one.
+We're going to do this a second time. And I found another one that I actually liked right here. This
+actually wasn't as good, but to be honest, you're going to spend a lot of time on it. So we're going to
+more time actually figuring out which ones you like. Uh, it's just more about me showing you a
+true example of how this process works. Um, I just noticed here in magic brief, there is a copy
+script button, which is incredibly helpful. If you don't have magic brief, then just download the ad
+from the Facebook ad library, or look, if you're having trouble with this, just write it out. It's
+not a big deal. It'll take five minutes. Okay. Anyway, we have the script copied. I'm just going
+to drop it in here just so we have it for safe keepings for right now. The next part of this
+is we need to get this into a prompt. So what I've done here is I've created two prompts that
+you will have in the description. You could steal these. They're free to use. They're all yours.
+Tell your friends a little bit, maybe not too much because, uh, this stuff is very valuable.
+So I'll read through the base of this prompt. Um, you may have seen this before. I've, I've
+used parts of this prompt before. This is just a little bit more dialed in. Um, so
+what I'm going to do is I'm going to go ahead and I'm going to go ahead and I'm going to go ahead
+and I'm going to go ahead and I'm going to go ahead and I'm going to go ahead and I'm going to
+actually want to talk to Claude here in a weird way, um, where we're actually not just like
+asking for a task to be done. We want to have some enthusiasm as weird as it sounds. You get a better
+result. I don't know why, but you do. So it's a little hack for you. Um, anyway, the script
+itself that we are, the prompt we're giving Claude is, Hey, I need your help building a transcript
+for an ad that I'm going to produce. Here are two examples of transcripts that I like. They're very
+simple and I'd like for you to expand on these. So I have different versions available for to
+myself. This ad is for insert your product name, insert your brand name below. I've attached all
+possible details, including the page of this product so that you can use and call out any
+important details that you would find necessary for a UGC ad. Keep in mind, this is a user
+generated content ad and should feel very natural in tone. So whatever you write to me as a script
+is going to be read verbatim back to the advertiser. I've tested this one a lot and it works super
+well. After this, you've noticed I've included four pieces. Piece number one is product
+information. I'll show you how we do that. Then we have product reviews, links to the products
+and transcripts. So let's pop into Claude here and we're going to start with our first part.
+The reason we use Claude is because it writes the best copy. I don't know why. I wish I made
+one of these AI tools and was a multi-trillionaire, but it just does the best job. So we're going to
+like I said, we're going to be using Talentless. So I'm going to use the, we're not going to use
+the exact same item because I think that's a little bit cheating. Like a true classic and
+Talentless sell like the same premium tees. That feels a little bit like cheating to me.
+So I'm going to use like a hoodie. We're going to use a heavyweight hoodie. Okay. So this ad is
+four.
+A men's heavy weight hoodie by the brand Talentless. Okay. Add some spaces here. By the
+way, a little secret. If you hold shift and enter, you could actually not send this and you
+can create that space that I just created. All right. Next part here is including all product
+information. So I like to say literally,
+here is all the product information.
+We're going to give them the link to the product and we're going to copy and paste. I'm talking
+everything, everything possible on this website. So here's the description. We're going to take
+this word for word. Back to cloud shipping. I'm not going to go. Actually, we're going to skip
+shipping. We're going to skip return. We're going to skip return. We're going to skip return.
+turns and exchanges. That's fine. And then we're going to take this heavyweight hoodie features.
+Just trying to get everything in here.
+And then we're going to go back. We're going to go, as you can see through my prompt here,
+I say product reviews. So same thing. Here are a few product reviews.
+Back to talent list. Let's go to our reviews. Okay. Five stars. Perfection.
+Copy and paste that in there.
+Beautiful.
+Number two. Let's just stop with that. We can go as much as we want, but I'll just go with two there.
+Next piece of this is links, which we already included at the top. And then
+the track.
+Transcripts. And that's what we're going to say. Here are the transcripts.
+We're going to go back to our Gemini. So we have the first one pulled directly from Gemini.
+Go back to Claude.
+Second one.
+We pulled this one directly from Magic Brief. Boom.
+Send this over to Claude and the magic of AI. We're going to get some really good
+examples right off the rip. Keep in mind, this is the very first prompt I've done. I've given it no
+feedback, nothing at all. We're going to read these one by one so you can see how good this is.
+You're going to see it follows that hook structure that we really want.
+Okay. Right off the bat, first version right here, the gift that changed everything. My boyfriend
+has been living in cheap hoodies from Target his whole life. I finally convinced him to try this
+heavyweight hoodie from Talentless and honestly, I cannot believe the difference. He was skeptical
+at first. I mean, it's pricier than what he's used to, but the thing is built different. It's
+made from 500 GSM cotton fleece. That's just a description we put in there, which is way heavier
+than regular hoodies, but it doesn't feel bulky at all. It fits incredible. It's got that perfect
+oversized look without looking sloppy and the quality, the double stitch of seams and metal
+grommets mean that this thing is going to last forever. He's literally worn it
+three times in a row. I mean, it's going to last forever. I mean, it's going to last forever.
+Keep saying it's the most comfortable hoodie he's ever owned. If you need a gift for the guy in
+your life, trust me on this one. Talentless hoodies are worth every penny. That is good. And notice
+how they use the same angle from the transcript that we provided, but they didn't say like,
+my husband says this is the best gift he's ever gotten. We didn't even say that
+we bought it for him in this case. We just said that he's got it and he likes it.
+In version two here, I won't read this verbatim, but you could see
+the hook is a little bit different. Let me show you why this talentless heavyweight hoodie is a
+total game changer. Next, we start to get into their own versions, which I love.
+Okay. So I've owned literally every hoodie brand you can think of. You might not want to say
+champion Nike, but if you want to be my guest, champion Nike, whatever's at the mall, they all
+have issues. Too thin, weird fits. So good. It's so good. Like I could sit here all day and talk
+through these, but the point now is you have a script as a baseline. Now, the next piece of
+this is there's an option that I've included here to include that three act structure. This is very
+applicable. If you didn't get the exact result that you wanted possibly, or if you just want to
+try a different version of this out, these are so good to send to UGC creators that normally
+send you back like really crappy videos. It's a really amazing way to get different variations
+of similar ads. So what we're going to do is we're going to keep this one.
+But I don't want to have to go through that same process again. So I'm going to copy everything
+into a new chat. We're just going to edit a very important part of this, which is we're going to
+tell it to use the three act structure. So right after I say examples of the transcripts that I'd
+like, I say, I would like for you to follow a classic three act structure. I'm going to copy
+this. We're going to drop this into Claude. Boom. I would like you to follow the three act structure
+and we're going to paste again or send again. And in this version,
+what you're going to notice is we're going to get it broken down into the structure that we
+wanted. Um, the three act structure like is a fantastic way to get the same result broken down
+with micro segments, keeping it really simple for you guys to amazing ways to prompt very,
+very, very high quality scripts, push them into your own tone. And if you don't like
+my exact prompt, instead of going back and forth and trying to edit all of this,
+tweak the prompt a little bit and watch as you slowly get better and better results.
+And then obviously save this, like save the stream, whatever we call this, save the chat
+with Claude. So you can go back and say, awesome, do the same thing again in the same tone,
+in the same way for this instead for this kind of ad instead. Um, or you could just say, great,
+generate 10,
+more concepts. Like you can keep ripping on this. And not only does this serve as a way to get
+scripts, but it serves as a way to get completely different concepts. You didn't even think about
+like, for example, this one is my girlfriend brought, bought me this and I haven't taken it
+off. Now Claude was so smart that it took the original concept, which was the woman speaking
+and change it to the man speaking. Now, like this stuff is brilliant. So definitely use it. And I
+really hope that you guys got value out of this one. Cause again, I'm saying this a lot, but this
+is a value bomb for everyone that's trying to create video scripts out there.

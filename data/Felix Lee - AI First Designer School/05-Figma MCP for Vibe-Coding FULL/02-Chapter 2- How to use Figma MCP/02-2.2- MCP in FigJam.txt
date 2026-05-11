@@ -1,0 +1,97 @@
+# language=en
+# probability=0.9976
+
+Hi, welcome back to Figma MCP chapter 2.2.
+Today, we're going to talk about FigJam.
+So as in the previous chapter, you've already seen that we can do beautiful, amazing things
+with Figma design using Figma MCP on cursor or plot code.
+Today, we're going to dive another step deeper into FigJam.
+Now, this is where really your imaginations can come to life from just flowcharts, right?
+So as a lot of you might know, you know, FigJam is really this brainstorming app and this
+whiteboarding tool that allows you to put flowcharts and maybe discussion notes and
+everything.
+Now, today, we're going to talk about one of the most practical use case for designers,
+which is flowcharts.
+But before that, first of all, what are some of the common use cases for
+FigJam and using Figma MCP?
+One, it turns your whiteboard sessions, your wireframes, your flowcharts into actionable
+outputs.
+And these outputs can come in the form of prototype, websites, apps, anything that you
+prompt for it to be.
+And today, we're going to demo one of the user flow that we have into a working prototype.
+This one is really particularly awesome, and I am very excited to demo this.
+And the reason for that is because.
+In many instances, you know, as a designer or when I was working as a design lead, I think
+one of the things that we see a lot is that there's so many flowcharts, but it takes a
+huge amount of time to one, turn it into the design and second, you know, just even
+a working prototype, right?
+And we all know clear well that flowcharts are meant to, you know, quickly help us visualize.
+But the irony is that flowcharts are just words.
+And in order to visualize, you have to, you know, design an entire Figma design.
+Again, what if you could just ask the AI to design something based on a flowchart that is
+working and can be used?
+How amazing would that be?
+Because after all, the next step after flowcharts are simply just a stage where we want to see how it
+works and how it looks like, you know, we don't need to create design systems just for that.
+Right.
+And so today I'm going to demo a use case, which is the Figma MCP to FigJam.
+And we're going to demo a Tetris app.
+We're going to try to build a Tetris app right here, of course, using this flowchart.
+Now, in case you think that I made this flowchart, I did not, because the power of FigJam is that
+you are able to leverage on AI.
+And so there is, you know, there is, you can, you can rewrite everything using FigJam AI.
+And it helps you to just generate new things, right?
+So if you were to create, let's say, a new file, FigJam, you can actually just ask it to create a
+simple app flowchart for a game of, you know, like a black and white or something of parts.
+Against humanity, keep it very simple, no sign in.
+Right.
+So it, as you can see, right, you can really just generate flowcharts using Figma, FigJam, and really
+just produce incredible output.
+Look at that.
+It's incredible, right?
+So we won't be using this today, of course, but what we will be doing is we will be trying to
+replicate this flowchart here.
+And I think a lot of you.
+Have asked me, how do I use, um, plot code terminal without cursor, right?
+Of course we've been demoing cursor.
+So for this chapter in particular, I want to show you that it's the exact same thing.
+You'd have to do much, um, and we're going to try to run it on the terminal.
+Okay.
+So let's go to terminal.
+Let me do plot here.
+And what I'll do is that I'll copy this link.
+Copy link to selection.
+And I'll say, I want you to view a simple web app based on this flowchart.
+Use Figma MCP to read it.
+Um, once you're done building, let me preview it.
+And as simple as that, it's going to start reading this flowchart because Figma MCP allows it to read it.
+And thereafter, as you can see, it's already reading the FigJam board.
+And thereafter, it's going to get context and start building.
+While I am quite frankly blown away by the entire output of, um, just from the entire FigJam and using Figma MCP, as you can see, the Tetris app is now open in my browser.
+I'll show you in a bit, um, the screen, flow, pause, scoreboard, every single thing, um, that follows the full flow chart.
+It's, it's ready, right?
+It says right here.
+I did not.
+I did not even provide any elements or design system.
+So this is kind of really what you want right after putting in your flowchart, right?
+Because you don't want to go to Figma and design like 10, 20, 50 different screens just to get here.
+So you can just directly use Figma MCP flowcharts on FigJam and get to a working prototype to show your managers, your boss, your colleagues, friends, just kind of what is in your head, right?
+And you can play.
+Of course.
+Oh my God.
+Oh my God.
+I'm actually getting really addicted to this.
+So what do you guys think?
+Okay.
+Ooh.
+Okay.
+I am, uh, actually getting addicted, so I'm going to pause it for now and we're going to come back later.
+So this is how powerful Figma MCP is.
+And all I'm using is just the Cloud Code Terminal.
+Some of you have been asking why not use Cursor.
+Cursor would have had a totally different output, even with the same model.
+And this is exactly why I trust Cloud Code.
+But this is how good Cloud Code can be using alongside with Figma MCP.
+So I hope you love this episode and we're going to go to the final 2.3 next one, which is Figma Make as well as using Figma MCP on that.
+See you in the next chapter.
+Bye.

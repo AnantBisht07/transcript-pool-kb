@@ -1,0 +1,29 @@
+# language=en
+# probability=0.9951
+
+Commonly problems with Core Web Vitals, especially with Largest Contentful Paint, are related
+to problems with the server.
+So what you can do is to scroll down, then click on the settings and then scroll statistics.
+Finally you can click on average response time.
+So this way both total requests and average response time are enabled.
+As you can see the average response time is very high.
+So Google says that anything below 800 is good.
+But I remember the old recommendations that they were recommending the first 200 ms.
+Back then a lot of websites had problems with achieving that threshold.
+Then they were recommending 500 ms.
+In my opinion any website should make sure that the response
+time is 100 ms.
+So this way both total requests and average response time are enabled. As you can see the average response time is very high. So Google says that anything below 800 ms.
+Time is below 500 ms.
+They need to keep that threshold.
+Looking at the charts, when you put a mirror here you can see it works this way.
+So this goes up, then this goes down, this goes down, if this goes up, the same here,
+here, here, here, same with place over here.
+So as you can see that website has huge problems with the server.
+Then anything that is based on the server time and metrics like
+the largest contentful paint are based on the server time.
+Then if the server is really slow, then you can have problems with Core Web Vitals.
+Here we notice that you've got a huge problem with the server and that needs to be fixed.
+First of all, because it's negatively affect other metrics like largest contentful paint.
+And the second, I have a specific videos on web performance, on server performance, as it's quite common pattern that your server response time
+goes up, then Google grows less because Google just want to be a good citizen of the web.

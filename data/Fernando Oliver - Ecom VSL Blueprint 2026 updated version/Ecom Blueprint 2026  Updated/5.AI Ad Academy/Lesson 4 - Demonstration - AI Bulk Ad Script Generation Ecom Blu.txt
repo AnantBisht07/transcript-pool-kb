@@ -1,0 +1,61 @@
+# language=en
+# probability=0.9995
+
+this document is linked for you so it contains the system prompt and all of the archetype templates
+over here so if i were you what i would do is make a copy of this so that you have it
+then we'll run through and generate some vsl scripts from scratch just to make sure that you
+know how to deploy the first thing that you'll notice is in the system prompt there are areas
+that are highlighted these are areas that you need to change they are just placeholders so
+these top ones are product inputs and this bottom one is where you're going to insert the archetype
+that you so what we're actually going to do for the purpose of this demonstration is i'm just
+going to use nibru and pretend that that is my product i'm actually just going to have ai
+do this part for me if it was one of my own products i would actually write it out myself
+and if you choose to use ai
+for your product make sure that you actually read it and touch it up or improve it if it needs so
+we've got all that we're going to run over i'm going to use gemini here so we will say
+analyze this advertorial and following in the form of advertorial just control a
+control c control the paste the whole thing in there and it should all right that's complete
+so the product
+seems to have gotten everything correct a small in ear canal hearing aid designed to be nearly
+invisible highlights the desires of the people the core transformation the pricing yeah this is
+all good so what i would do is when you're getting ready to utilize these prompts go ahead
+and make a copy of the system within the document so we'll go to duplicate and then i'm just going
+to paste in that product input now we have a copy of the system prompt i'll just do say nibru so i know
+that this is like the base that has all of my product details and i can duplicate this for the
+archetypes that i want to duplicate this one and our first archetype is a direct offer template
+maybe i'll name this direct offer and what i'm going to do is i'm going to go to the archetype
+templates tab find the direct offer template and copy the whole thing and scroll down to the bottom
+where it says insert archetype template here and then just paste that in then we're good
+all we need to do is copy this entire thing and run over to our llm of choice paste it in
+so we've got our direct offer vsl script this first little section is going to tell you what the
+approach is we'll give an out or Smart Surfer plugin a few ways of doing that i'm going to try
+outline for visuals you can choose to disregard this or have your editor follow it or and then
+it breaks each of them down into the beats so from 0 to 15 seconds is our opening from 15 to 45
+is our benefit stack 45 to 60 is a social proof sprinkle 60 to 90 urgency amplification
+90 to 120 risk reversal and 120 to 180 is the closing so what i like to do is when i'm working
+with these for a project and paste my outputs in as i accumulate them and it's labeled here so i
+know that it's direct you optionally so you can stack all of them in this one tab or you can make
+a new tab for each of them you can organize it however you like so if we go back so we have all
+the information for our product in here but the archetype section is let's go down and rename this
+so it's okay then we'll go over to gemini you can do it in the same chat or a new chat if you want
+to keep it organized so it's done the same thing here it's going to tell us kind of the primary
+approach a breakdown of the visuals i'm going to each one of them follow different beats something
+that i put into the templates so you can see the beats here are a little different than they were
+for the direct offer we go from a learning hook to myth busting to education delivery to common
+mistakes to a tool introduction to a value cta that part's not super important for you you just
+copy and paste this stuff in and it's going to give you a very good product like as an example
+here's the real reason you keep missing parts of conversations in noisy rooms and it has very
+little to do with just getting old most people think that hearing is just fading and can't be
+helped without spending a fortune but after helping over 125 000 americans here clearly again
+i can tell you that's not the whole story so on and so forth so that's very high quality it's
+great for a mini bsl and we created it in a matter of another thing that you can do is so what i did
+i paused the recording
+so you didn't have to wait on the generation and i just pasted the exact same prompt and again
+it's the same education prompt and it gave me a brand new script within the education archetype
+but it's unique so this one is focused on explain how this really works the real reason that you
+can't here's the real reason you can hear people talking but can't understand the words most people
+think they just need to turn up the sound you can tell it's the same theme but it's not the same theme
+we're still using the same archetype but it's unique enough to be valid as its own individual
+and so you can just do this over and over and over again and get a huge selection of different
+and obviously there's eight archetypes so if you do it 10 times for each archetype you've got 80
+unique ads that you

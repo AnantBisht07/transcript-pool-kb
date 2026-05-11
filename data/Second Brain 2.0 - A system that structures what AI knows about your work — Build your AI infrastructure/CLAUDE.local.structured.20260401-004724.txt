@@ -1,0 +1,13 @@
+# processor=native_text
+# source_kind=document
+# content_mode=structured
+
+line 001: # Local Overrides
+line 003: This file is for your personal settings that should NOT be shared with others.
+line 004: Add it to `.gitignore` if you use this repository with a team.
+line 006: ## Personal Preferences
+line 008: - Preferred language: English
+line 009: - Time zone: (set your timezone)
+line 010: - Working hours: (set your typical working hours)
+line 012: ## Local Tool Configuration
+line 014: Add any machine-specific tool paths or configurations here.

@@ -1,0 +1,43 @@
+# language=en
+# probability=0.9980
+
+How do we build a graph? The first step is reviewing the entity inventory that we created
+in the bridge framework. So you need the entity blueprint, legal name, founding date, locations,
+mission, person entities list, leadership team, key employees, founders, product and service
+entities, what you offer, what are the key features and the pricing tiers of your products
+and services, concept entities, these are the topics typical of your industry, the methodologies,
+any intellectual property, initial relationship map, so we want to start with a mapping like
+so who works where, who founded what, who knows whom, how products are related and here is a
+checklist for you to see if your inventory is ready for implementation. Not all entities are
+equal, we also mentioned that last time, so we need prioritization. We can divide the entities
+into three main tiers, so we have the core brand entities, primary organization entities,
+founders, CEO, leadership, primary location, these go to established branded entity and
+are cited most frequently by LLMs. We should start here.
+Tier 2, authority signals, the core products and services with pricing, availability, key
+team members, intellectual properties, industry concepts that you own, these demonstrate the
+expertise step and also contribute to the creation of sedation-worthy content.
+Then we have Tier 3, the extended network.
+All team members and roles, all product features, specifications, processes, general industry
+concepts that you want to discuss, the goal of this tier is to expand the discovery surface.
+But before going here and optimizing for Tier 3, it is required to build the core foundation
+first. So we have core, authority, extended. And you can use this decision framework. So
+if an entity is brand critical, so it's essential to building your organization identity, how
+do you build it?
+If it has external authority, so it exists on Wikidata or Linkedin and generates high
+traffic, then this entity is definitely a Tier 1, like your organization, HQ, your
+CEO, your founder, your core products, typically these should fall into Tier 1 or 2.
+And then for example, the blog owners, the product features, which are less critical
+and may have no external authority outside of your website, they are Tier 3.
+Once you've prioritized, you can gather your data.
+We can start with assignments.
+schema.org types, so organization, schema type organization, people, schema type person,
+product, schema type product or schema type service, articles, schema type article and
+location schema type base. Once you have assigned the type, we can map the relationships. So the
+person works for organization, person knows another person, organization offers a product,
+article, author, a person, article about a concept or once we have defined the mapping,
+we can prepare the attributes. So you have to collect all the dates, the addresses, the job
+title, email addresses, external links, URLs of the images for logos and headshot of people,
+same as candidates like the Wikidata IDs. You have to first assign a type, map the relationship
+between the entities and then go filling in the details.
+That each attribute requires. To make this easier, I have provided a downloadable template
+spreadsheet for this data gathering process and you'll find the link in the resource section.

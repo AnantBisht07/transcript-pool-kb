@@ -1,0 +1,26 @@
+# language=en
+# probability=0.9995
+
+imagine you can start building automation a web page that require login as well because we can
+get the ai to simulate the interaction so here example of how can we create automation to log
+in to a website so i will define the url the email address and the password that will be used to
+log in and then we will allocate the login button as well as a form which is sign in form email
+input password import and login button and we'll have a first function defined called save sign
+in state so this will go to the website and then get the login button click on the login button and
+get the login form by filling the email password and clicking the login button and we're going to
+wait for the page to fully load it which means it will wait for the login to be successful and then
+we'll do this browser.contact storage state pass your plugin.json so what this actually means it
+will save the sign state so next time we can just call this function called load sign in state we
+give it contacts
+by point to the yelp login.json and then we'll go to this url and you should be able to see that
+this time it is automaking login so let's try this out i'll do python login.py so it open yelp
+and click on the login page view the detail and try to log in and now you can see that it
+successfully logged in on my yelp account it will close it and next time when open this browser you
+can see it still keep it as a login state so it doesn't need to repeat this process again so here
+is some quick example of how to log in to the yelp login.json so let's go ahead and log in to the
+yelp login.json how can you utilize agent ql and i think this is a really interesting one to
+learn because you can imagine you can start automate a lot of tasks on let's say freelance
+or upwards that people are asking for scraping certain website with tools like those ones you
+should be able to build this automation really really fast later i'll probably introduce a more
+detailed example of how to let's say take some of the upworked job with agent ql if
+you are interested please leave a comment thank you and i'll see you next time

@@ -1,0 +1,47 @@
+# language=en
+# probability=0.9932
+
+How do we monitor the success of the dimension coming from the structured data and the content
+and all the strategies that we have been building up with our lessons? We can monitor
+and divide the monitoring in four categories. Graph health, performance, recognition,
+branded queries. Graph health is about the structural integrity of the graph. Checking
+the number of total entities, the relationship density, so how strong are the connections.
+Check on orphan entities and check on the schema completeness. We have already seen this in the
+previous lessons, so always checking on graph health is also part of the monitoring system
+of success. Performance is about how a schema is deployed and also it is encompassed in the
+monitoring of the graph. So schema coverage reach results eligible if your schema is ever
+3 entity page views and validation errors targets should always be zero then we have the recognition
+about external acknowledgement are we triggering the knowledge panel are we being cited by llm so
+always tracking dimensions across the different llms ai overview inclusion so are we being
+mentioned by a overview or ai mode then the branded queries which is about what people are
+actually searching for we should track weekly what people ask so top 20 branded query deposition
+target should be the top three and then the click-through rate these four categories give
+a comprehensive view of the health of the graph of its implementation and of how much users are
+engaged we don't need to set up any fancy dashboard but a spreadsheet that gets updated monthly can
+also work perfectly where do we get the data
+google search console for the branded key queries the ctr the position reach results this is a free
+tool and gives real user search behavior the schema validators we have covered them enough
+and they are also free analytic platforms like google analytics or a preferred tool like adobe
+analytics this helps us tracking how people are discovering and interacting with your entity pages
+and then there's manual monitoring actually testing the key queries on the different
+llms and documenting which entities are being cited and in what context check for the knowledge
+panels on google look for ai overviews in the a mode and so on manual monitoring is critical
+the target is to set aside like 10 to 15 minutes weekly or be weekly and have a list of the 10 core
+queries about your industry this analysis will give us a qualitative insight that no other
+analytic tool can provide at least not right now here is an example of how to
+track you should ideally track your top 20 branded queries let's say so queries that include your
+brand or key people name and for each query you can track the impressions the click-through rate
+the position the trend and the action so you can check the example we're not just collecting data
+but we are turning the data into insights this systematic tracking is how we can stay ahead of
+problems before they become crisis but how do we measure visibility beside this for
+layer checks we know that llms are becoming like one of the primary discovery layer we have to make
+sure that we are visible there because users are more and more interrogating lms and using them as
+search engines and this is our new seo in lesson one i said that seo has many names now and
+optimizing for llms is one and it's what we should really all be focusing on right now so how do we
+actually track this i have set up a four step framework so testing with prompts monitoring and
+scoring comparing with the competition and and automating this citation framework the key is to
+start with a manual monitoring to understand the patterns then gradually automating the repetitive
+parts while keeping some manual spot checks for quality control and also here in this case i have
+created a detailed step-by-step guide that was
+created for this entire citation tracking framework with code examples prompt templates and tracking
+the spreadsheet tables that you can use you can download the step-by-step guide in the resources

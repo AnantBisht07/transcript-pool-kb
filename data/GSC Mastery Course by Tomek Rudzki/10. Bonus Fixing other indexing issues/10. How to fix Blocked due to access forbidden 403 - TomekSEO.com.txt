@@ -1,0 +1,25 @@
+# language=en
+# probability=0.9980
+
+Now we can discuss blocked due to access forbidden 403.
+So basically here Google wanted to visit the page but encountered 403 error.
+So Google is forbidden to access a specific website.
+And how to check whether it's classified as blocked due to access forbidden?
+So first, as always, indexing pages and then you click on blocked due to.
+And then how to deal with blocked due to access forbidden?
+So first you need to analyze a sample of affected pages.
+And then if these pages are important, then you need to tell your developers about the
+blockage.
+So usually it's a technical problem like Google is crawling too much and Google is not
+recognized.
+As a valid crawler, this still happens.
+It's also quite common that for users, everything is fine.
+Gary Ilsh posted a warning that it's quite common that firewalls or content delivery
+networks they block Googlebot traffic.
+So yeah, in such a case, you need to ensure that your website is not blocking Googlebot.
+And one of the ways to unblock a specific crawler.
+Is to whitelist IP that belongs to Googlebot.
+So yeah, this is a potential solution.
+It's important to check if some of the URLs of your website are blocked.
+Because normally they could bring you a lot of traffic, but they don't.
+They're blocking Googlebot.

@@ -1,0 +1,412 @@
+# language=en
+# probability=1.0000
+
+All right, let's actually get to the point now where we're actually doing some color grading.
+But first, we're starting with color correction.
+Now, what's the difference between color correction and color grading?
+Color correction is where we're correcting mistakes that the camera made.
+This would be like your exposure mistakes.
+This would be your color balance, your white balance mistakes.
+A lot of what we're doing here is just in preparation for doing color grading down the road.
+Um, so if I, if we get our color correction, right, um, it's going to make our color grading
+process way easier because all of our shots are going to be pretty well matched and we can do
+more creative stuff down the road.
+So our, the primary thing that we're focused on with color correction is everything on this side
+of our, of our, uh, power grade.
+Of course, we already have our color space transform.
+We've already fixed that because again, we're working in Sony S-Log3.
+So if you are not, um, if you're typically using a different camera, what you can do
+is go ahead and change that.
+And then just every single time, just copy that still over to the next clip and just
+keep using that instead of ours.
+Um, and that's totally okay.
+So the next thing that I like to do in order is going to be exposure.
+Now I know that these are all numbered, but we're going a little bit out of order.
+We want to start with certain tools and then we like to use those tools first.
+Now, personally, the way that I like to color correct is that I stick with one tool and I
+just keep.
+Doing that tool and fixing it on all of the, um, all of the clips, right?
+So if we're starting with exposure, I'm going to go to clip one and I'm going to do exposure
+on clip one, and then I'm going to go to clip two and I'm going to do exposure on clip
+two, all of that stuff.
+That's all the kind of stuff that, uh, for me, it seems to work because I'm in that
+mind space.
+I've already got the scopes up.
+I've got the waveform up.
+And so I don't have to jump around to different stuff while I'm color correcting.
+Uh, that's, that's helpful for me.
+Now.
+Now, before we go any further, I want to say how much the adjustment clips can mess you
+up here.
+Uh, we've, we, I've mentioned it a couple of times.
+I've talked about it a couple of times, but if you don't have all of your adjustment clips
+on a single layer here on a single video channel, uh, you have to go in and disable them all
+manually.
+Now, because I have them all in the same video channel, I can just turn it off right here.
+And I'm going to come back to this right here.
+And you can see that we have those grayed out.
+In our timeline view, we have those grayed out.
+Now, the reason we want that grayed out is because right here, if you notice, if I click
+on this look adjustment clip right now, I could be adjusting the color on the wrong
+thing.
+You can end up in a situation where you have this clip being color graded, and then you're
+doubling it up on the next clip.
+And it's just not going to look great because again, it's expecting log.
+But if we already converted it from log to rec seven Oh nine, then we take that rec seven
+Oh nine.
+And make it more rec seven Oh nine.
+It's going to look horrible.
+So if you have issues, check that out because that might be the reason.
+So I'm going to go ahead and turn off that channel so that we don't accidentally color grade the wrong thing.
+Now, another thing too, when I was talking about our, when we were going over the power grade here, what I
+didn't talk about is this is not actually where I want to color grade for this clip specifically.
+Now I'm going to explain that here in a second.
+At the very beginning of this video, we have this clip here where we do the disappearing agent.
+And we go into the next clip, right?
+So this clip and this clip are virtually identical.
+So we don't want to have to color grade twice.
+We want to color grade once.
+And these are both the same clip.
+It's both literally the same exact recording.
+We just made a cut and made some changes to it.
+So I want to only record, or I want to only color correct those once.
+So I'm going to go through here, going to delete everything.
+Now I want to point you up here to this little.
+Drop down arrow right here.
+You see where it's on clip.
+That means that we're color grading the clip.
+If I click on this, we've got clip and timeline.
+Okay.
+So there's different levels.
+I can color grade the whole timeline if I wanted to.
+I don't recommend doing that unless you're trying to do like one overarching look for the whole thing.
+And that's more in color grading.
+And even then I still probably wouldn't do it.
+But anyway, what I want to introduce you to is the idea of groups.
+And what's really cool is you can grab this group.
+I'm holding shift.
+I clicking this.
+And I'm.
+Clicking this.
+And these are both highlighted now, and I can right click and do this where it says, add into a new group.
+There we go.
+Group one.
+You can name it if you want, but I just usually leave it with that.
+So now both of these are in a group.
+You can see this little green link icon.
+Now, if I go up here, watch this, I have group pre-clip and group post clip.
+So how does this work in our chain of color grading?
+You can do some changes and then you have the clip.
+And then you can do some other group changes and then you have the timeline.
+So it's the order of which you're trying to do stuff.
+Now, because we're color grading these together as a group, and they're just the exact same shot, it really doesn't really matter if you're going to do pre-clip or post clip, because you're not going to go in and make any changes to the clip itself.
+Well, now if you were going to make some changes to the clip itself and needed to do some, something different on the first half and something different on the second half.
+Then it's going to start mattering whether you do pre-clip or post clip.
+So I'm just going to go ahead and hit group post clip, and I'm going to now make a change.
+If I bring this in here, just how they work.
+But what you'll see is I drag that in once.
+And now both of these clips have that color grade on it.
+So as I make one change to one side of it, it'll make a change to both sides.
+That's really good.
+That means that we can make our workflow more efficient.
+Um,
+if you use one clip at the beginning of the video, and then you reuse that clip later on in the video, this is another way you can do that.
+You can create a group so that you don't have to color grade that clip twice.
+So keep that in mind when you're doing stuff.
+Or if you're making a bunch of cuts, like sometimes I like to do a stutter where I, I, you know, have a bunch of cuts and it cuts to black in between those.
+And, but it's actually just the same clip the whole time.
+Just go ahead and grab all of those and put them into a group.
+And it's going to make your life a lot easier.
+When you're color grading those, the other option is you can color grade it before you start cutting it.
+And then it just has that all on all of the individual clips.
+But then if you make a change, it's bad.
+Look, there's so many different ways that you can do stuff in this.
+All right.
+But here's what I want to talk about right now.
+So, uh, going back, we're going to go to group post clip and we can see where our, uh, power grade is.
+And I'm going to start with exposure.
+Now I'm going to use the waveform scope to be able to look at our exposure.
+I'm looking up here in the clouds and we aren't, we don't necessarily have anything blowing out.
+We're getting up there, which is good.
+We're getting a pretty, a pretty good shot here, but I want to do a little bit more.
+Now I'm going to go over here in my primaries and I'm going to adjust my gain, which is think of your gain, like your highlights.
+I'm going to bring those up a little bit and I'm looking at my scopes and I can see that they're getting close, but they're not.
+I don't want to blow them out, right?
+Like that would be bad.
+So I'm going to bring those up and I think that's pretty good, but now my blacks are, well, pretty lifted.
+So I'm going to go ahead and take my blacks and bring those back down.
+And you'll notice that my highlights for the most part are kind of staying, staying where they're at.
+And now we have a pretty good, pretty good image.
+I think that for my vignette, I'm going to get distracted here for a second.
+I think the vignette for this, for my, for vertical is, I think I want to actually.
+Do something with this.
+I think I want to bring it down and just, just look at it just to see if this is kind of the, I'm going to preview this.
+Yeah, I think that's good.
+I don't want to bring my blacks too far off.
+I'm not going to worry about that quite yet, but I don't want to get my blacks super dark.
+Or if I'm going to be introducing a vignette later.
+So this is pretty good.
+I'm pretty happy with, with where this is.
+And let's see here over on this side.
+Where are we getting this?
+Okay.
+Shadow.
+It's like maybe there or right here.
+Yeah.
+So this is, this is the shadow that's talking about over here.
+Where are his shoes at?
+Yeah, they're pretty good.
+I'm pretty happy with that.
+That's right where they should be.
+So overall, we've got some good con, contrast.
+If we wanted to make a dramatic adjustment to our image, I would probably use gamma.
+I would use gamma to make an adjustment to the, to the majority of stuff.
+So now to show this off a little bit.
+More, I'm going to go into this shot.
+Let's go and grab this in here and go to exposure.
+Now, if I'm adjusting my exposure for this shot, right.
+We've got these, these highlights over here, but maybe I'm, you know, I'm not loving this right here.
+Actually, you know what?
+This one might be even better.
+We go and look at this.
+Yeah.
+You can see how dark it is.
+We're going into here.
+So I probably would color grade when I'm actually looking at this part rather than this part.
+So we'll come back over here.
+All right, taking exposure, I am going to bring the blacks down a little bit, darks down, bring up the highlights, but I don't want to too much because look at, look at what's, what's happening over here, right?
+We have some, we have some highlights that are just about to blow out.
+So if I want to make this room brighter, I'm going to take my gamma.
+I'm going to shift the room brighter and it's not affecting those highlights.
+I can make.
+This brighter without worrying about the rest of it, right?
+A lot of this stuff is just to taste.
+I tend to color grade a little bit darker than most.
+Um, I try to get things a little bit more moody.
+Um, I like the majority of my room to be somewhere around this, like five 12 mark, if not the three 84, that's a little bit dark.
+And sometimes, uh, agents will come back and, and be upset about that.
+And they'll want it to be bright and airy and all this kind of stuff.
+It really depends on the project.
+So.
+Fair warning.
+If you're going to go with that, uh, you might have some people not want that, um, you might run into some issues there.
+So, uh, I'm going to adjust a little bit.
+I think, I think this is looking good to me.
+So there we go.
+Kind of a little bit of right there.
+I think overall, I'm pretty pleased with the exposure now of this image.
+Um, and so that's where I'm going to start.
+I'm going to start with the exposure.
+I'm going to look at my waveform.
+I want to make sure that I have my blacks.
+You know, down in this lower bar here, and then up here in my, my highlights, it depends on the image, right?
+Um, if you're looking at it and you're like, yeah, that looks good.
+I like the way that it looks.
+Okay, cool.
+Then sometimes it doesn't matter what the scopes say, right?
+If it looks good and it looks good to you, that's ultimately what you're trying to go for.
+Now, if you're trying to get more contrast, if you're, if you look at other people's stuff and you're like, man, it looks so punchy.
+It looks so good.
+Uh, then maybe you need to look at your scopes and reference that a little bit more, and maybe your taste isn't actually reflecting to what it is that your workflow is providing for you.
+So looking at our exposure, we're doing that.
+Now, the next thing that I'm going to do after exposure is I'm going to manage the colors.
+I'm going to do the color balance.
+So I'm going to go ahead and click on color balance after I would have gone through and done all of my exposures, because again, that's how I like to work.
+We're going to go into color balance.
+Okay.
+Okay.
+Okay.
+I'm going to switch from waveform to vector scope.
+Now, if you watch the overview that I did on the color page.
+Now, if you watch the overview that I did on the color page, we talked a little bit about what the vector scope is, some of the settings that I like to have it at.
+Um, so if you are wondering why your vector scope isn't looking like mine, go ahead and check that video out.
+It was in the intro to DaVinci resolve section.
+So, um, look at that first, watch that, and then come back here and we can talk about this.
+So the main thing that we're going to be doing in real estate is for our color balance.
+We're going to be using the gain primary right here, and we're going to just kind of move this around.
+Now you can see, as I pull it out, you can start to see kind of where the middle is.
+Um, so you can actually white balance just by looking at the scope.
+So I'm going to say the majority of the image, I'm going to ignore this whole trail over here because that's something that I'm going to try to fix later.
+Um, but if I'm looking at this, go, I would say this is probably the most balanced right about here.
+I would say this would be pretty balanced.
+So when we go back and we check actually what we're looking at, I would say, yeah, that's pretty balanced.
+Now you have a couple of options too.
+You can choose to balance it more blue or more yellow.
+And the reason that you'd want to do that is if you're going to correct your distracting colors, it's much
+better.
+For you, correct for one distracting color rather than two.
+So if I put this in the middle, I've got some really strong yellows and I've got some really strong blues that I'm going to have to deal with later.
+So it's sometimes I like to do is move things a little bit more blue or more yellow to get more of the image into that and get more of the stuff that is hard to correct into a, a more usable range.
+Does that make sense?
+I don't know how to explain that any differently.
+Um,
+if you can get your windows to look natural, and then right now I have it where the windows are looking pretty natural.
+They're not overly blue, but then I've got a lot of yellow to fix.
+All I have to do is fix the yellow, right?
+If I kept this kind of in the middle, now I'm like, okay, I have to deal with some of these blues.
+Like this looks kind of weird.
+And then I've got these really ugly yellows over here.
+So I'm limited in what I can do with the blues because of this.
+And this is the, this is kind of like the trade-off.
+So when I'm color balancing, I'm going to have to do a little bit more blue.
+I like to balance it with the idea that I'm going to go in and I'm going to fix the distracting colors.
+So for here, I'm actually going to, I'm trying to decide if I want to warm it up or if I want to, I think I'm going to warm this whole room up here and do that.
+And I'm going to actually turn on my window fix and kind of check some of this.
+Now, I actually do think that that is going to give us a little bit better.
+Of a.
+Result.
+It's going to get more of our room into a usable window.
+I can see really clearly out of the window with that.
+So I'm actually going to use that window.
+And I know that normally the window fix is something that we add in and we adjust it.
+But for this, I'm actually pretty happy with the adjustments that it's making here.
+Um, by the way, if you want it to adjust your window, you can do that by clicking on the window and going right here.
+This is going to change what part of the image is affected.
+By the color grading that's going on with it.
+So we can bring it down.
+Like that.
+I'm just going to go ahead and undo and just leave it where it was.
+Cause I was pretty happy with where it was.
+So it's, it's mostly just handling some of the weird colors.
+It's, it's giving us a little bit more yellow in, in the light, but I'm honestly, I'm okay with that.
+I'm okay with that.
+It's going to get this image a lot closer to where I'm, I'm really wanting it to be.
+For a saturation.
+I'm pretty good with where a saturation is at.
+So I don't think I need to increase or decrease any of the saturation.
+So now I'm going to go down to my secondary adjustments.
+Um, and I am going to use the color slicer.
+Now the color slicer is a pretty cool tool.
+This is kind of like your HSL.
+I want to say it's no, this is kind of like your color sliders in Lightroom.
+If you're used to using something like Lightroom and, uh, you liked playing around with like the
+luminance and the saturation and, and all of that stuff in Lightroom, um, this is going to be a pretty
+similar to that.
+It's just a simple slider.
+Um, and it makes some of these adjustments really easy to do.
+So now I'm going to go to skin tones.
+Um, obviously these aren't actual, like it's not actual skin that we're doing, but the color of skin tones is
+pretty much where most of that yellow is going to be.
+Um, so this is where I'm going to fix a lot of that stuff.
+So I'm going to go ahead and bring this.
+Bring this down.
+Right here.
+And you'll notice that I am, I'm a hesitant to completely wipe it out.
+Obviously I want to make sure that gold looks gold, but what we can do is we can really limit the issue that we're
+having with the saturation.
+And then here I can, you know, change some of the brightness of it.
+You can bring, we can make it a little bit darker.
+That's good.
+And also what you can do is you can adjust the center.
+Now, adjusting the center will adjust exactly what color.
+You're targeting.
+And so you can, you can just play around with this and see which one you're wanting to affect.
+And I think that's it.
+I think that's, that's where I want it to be.
+Um, that's going to have a much better result for us.
+Now I'm going to go back and I'm going to go back to the color balance and see if I'm happy with where it's at, or if I play around with it, if I can find maybe a, um, color that a color balance that is, is more.
+Um, color that a color balance that is, is more.
+Natural because we've, we've taken out that color.
+Now let's see if that changes how we want this to look right.
+There we go.
+I would say, I would say we're pretty, pretty much spot on there.
+Um, so now we've gone through and we've added all of these changes to our image.
+So let's go ahead and we can look at where we started.
+Now we're going through, we've changed up some of our exposure.
+We've also changed it so that we can see out of the window.
+And I would say that's a pretty good, a pretty good.
+Final image for what we're, for what we're going for here.
+Um, as far as our color correction goes, right.
+I don't have anything that I'm wanting to do in our power windows.
+And I'm, and I definitely don't think I need to vignette this yet.
+Um, I might go through and do around a vignette at the end for what I think needs it, but that's the process for color correcting.
+That's it.
+We're just fixing a lot of really simple stuff.
+Um, I went in a little bit more in depth than I normally would.
+That's just because I wanted to show you guys.
+There's all of the tools that we have available to us here.
+Um, but let's keep going.
+Let's go on to another one.
+Let's, uh, I know we put this on here.
+Let's go to our actual subject here.
+So be careful when you're color grading.
+Of course, we don't want to color grade these colors because the rest of the shot that we're actually focusing on and slowing down for is going to be this.
+So if we're color grading for everything back there, we don't want that.
+That's not what we want to do.
+Um, okay.
+So this is what we're.
+This is what we got going on.
+We're going to go ahead and switch to our waveform.
+Our highlights are getting real close, so we're probably going to have to do another window fix here.
+Um, I don't love that.
+I don't love that.
+We might actually just fix this in exposure.
+So I'm going to go to exposure and I need to bring my blacks down like this.
+Maybe roll the highlights down a little bit too.
+And then I want to bring.
+The overall room up again, you have to, might, you might have to walk back and forth on some of this stuff.
+So bring the lift down, bring the gamma back up, this kind of stuff here, blacks down gamma up.
+If you got used to using the HDR primaries, um, you would have a little bit more finer control and you wouldn't have to do this kind of like walking back and forth through one and then the other, and then, then back to this one.
+And, um,
+Um, but I am used to using these and I so far have enjoyed using these instead.
+So I think that's going to get our exposure a little bit better.
+Yeah.
+I'm pretty happy with that.
+I would say that exposure is pretty accurate to what I'm trying to do.
+Color balance wise.
+Um, I'm pretty happy actually with the color balance.
+It's some of these yellows that I think we're going to, um, have to deal with, but for the color balance, at least.
+I think we're pretty good.
+Let's go ahead and check our vector scope just in case.
+Yeah, I would say we're, we're pretty much right there.
+Um, and let's go to our secondary adjustments and bring down some of our saturation, bring down some of those distracting yellows like that.
+So go back and watch it.
+So now what you're probably going to notice is that we have a little bit of a, we're going from a, a mostly blue to a little bit of a warmer.
+So this is going to show you the color grading.
+So if you're trying to get multiple shots to all line up, I want to show you something here.
+If you click on split screen, you've got version, but let's go to neighbor clips.
+Oops.
+I clicked the wrong one.
+Neighbor clips.
+Now this is going to show you all of the clips around this clip in order to show you how the clips are interacting with each other.
+Right?
+So here I've got this one.
+This is the one that we're color grading.
+The white outline here is telling us that this is the one that we are color grading.
+Um, so if we look around and we look at this one and look at this one, we can tell this one's a little bit more green.
+This one's a little bit more magenta.
+So now we can do something about that, right?
+We can go over here.
+We can select this clip, go to here.
+And now you can see, we've got two shots that are pretty close.
+So now you see these two, these two clips very quickly.
+We've gotten them to match up.
+They're both of the same room.
+So obviously that makes it a little bit easy, but now we've got these two clips that are going to be very accurate.
+So here, let's go ahead.
+And turn this mode off.
+We've got this shot, that shot, boom.
+Oh, they look so good together.
+Look at those clips and they're matching really, really well.
+Um, that's your color correction process right there.
+But this is also kind of why I like to deal with all of my exposure.
+First, I go through all of the exposure and then I go into my neighbor clips.
+And when I'm changing my white balance and everything, I can see how that white balance is interacting with everything else.
+Right?
+I can see how that white balance is interacting with everything else.
+Um, and it doesn't need me to flip back and forth as often.
+Um, that's why my, I like to do that for my workflow.
+Um, I use neighbor clips a lot.
+And even if say this, say, this is the, um, say this is the actual like color that I want to get the whole project to look like.
+Uh, I can even use some other tools here, like this wipe tool to be able to compare it.
+Um, and I can really compare it even in the scope because this is also reflected in the scope.
+Um, and I can really compare it even in the scope because this is also reflected in the scope.
+Um, you can do a lot of that stuff to be able to tell what's going on.
+We're going to talk a little bit more about that tool, the image wipe tool and using stills to, um, influence your color grade, uh, in the like copy any look lesson.
+Uh, so if you go and look at that lesson, that's where we're going to talk about some of that stuff.
+Um, I won't go into it too much, but that's this right here.
+This is the basis of our color correction.
+Um, using these right here, these tools.
+Um, are pretty much all.
+You're going to be doing to be able to, uh, create a much more, uh, polished look on your videos, even before you get into anything fancy like color grading.
+So yeah, go, go try it out.

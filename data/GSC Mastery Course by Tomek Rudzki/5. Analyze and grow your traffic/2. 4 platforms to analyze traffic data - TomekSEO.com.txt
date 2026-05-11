@@ -1,0 +1,40 @@
+# language=en
+# probability=0.9990
+
+There are four various platforms to analyze Google Search Console data.
+The first platform that we discuss is Google Search Console itself,
+like the main dashboard of Google Search Console,
+where you can click through various reports and get data from it.
+And the second is Looker Studio dashboards.
+So basically, Looker Studio, previously known as Google Data Studio,
+allows you to connect to Google Search Console and create some visual dashboards.
+So this way you can create your own dashboard for the purpose of other people in your organization
+or just for yourself to analyze the data in a more convenient way.
+So I prepared my own Looker Studio dashboard to let you analyze the data easier, faster, in a more efficient way.
+This is the topic that I covered in the Entering the Cheat Mode chapter.
+And the third platform is API.
+So basically, what you can do is to use any programming language
+to get data from Google Search Console and then analyze this data on your own.
+And then write some scripts to analyze.
+So basically, it's much more powerful than the previous methods,
+but it has a quality.
+Because you have to know programming.
+You have to know how to analyze this data,
+because basically it's the raw data that you need to analyze using computer scripts,
+mostly using Python.
+If you want to go this way, you can watch the videos created by Mihir Naik.
+So guys, you can watch the videos created by Mihir.
+It will make the process much easier for you.
+And the fourth, known as the geekiest method, but also the most powerful one is exporting to BigQuery.
+I would say this method is very similar to connecting to API, but it's much more powerful.
+First of all, Google Search Console API has a lot of limits, such as 50,000 rows.
+Exporting to BigQuery bypasses these limitations.
+This is the first step.
+The second step is the biggest advantage of BigQuery over Google Search Console API.
+And the second offers much more data, much more information about specific queries, pages,
+basically offers you much more.
+So by exporting to BigQuery, you are getting much more data than simply using Google Search Console API.
+So I strongly recommend you exporting
+your Google Search Console API to BigQuery.
+So I strongly recommend you exporting your Google Search Console API to BigQuery.
+consolidated to BigQuery it will take you just 10 minutes

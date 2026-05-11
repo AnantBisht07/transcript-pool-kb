@@ -1,0 +1,381 @@
+# language=en
+# probability=0.9478
+
+It's how to create this complete SaaS product that you can sell from between 5 to 10k.
+The way it works is that leads go to this page, they want to get a valuation of their SaaS product,
+but you can literally build this in whatever industry. Fitness coaching could be a custom
+fitness program, debt consolidation could be a custom get out of debt plan, solar, it could be
+a solar code, etc. What then happens is that the lead goes through this flow, they write in how
+much their company is doing, right in their profit, in this example. They then choose what
+kind of SaaS business they have, they then fill in their name, email address, and phone number,
+and they then get a custom valuation to them for how much their SaaS business are worth.
+Where they afterwards can book a free consultation. But what will also happen is that we will get this
+information and we will add it to our high-level account. And all of a sudden we have a lead.
+Then we can move on. However, this is a very difficult job and we won't be able to do it right now.
+So what we do is we say, Hey, we want to add this information and we want to add it to our high-level account and all of a sudden we have a lead.
+Then we say, Hey, we want to add this information and we want to add this information and then we will add it to our high-level account.
+this is called an ai lead magnet and in this video i'll show you how to build it completely from
+scratch using no code platforms like v0 what if i told you that with the tools that you have access
+to today you can literally create anything that you want any app that you can imagine and this
+is really what's going to take your ai business to the next level this is some of the things that
+i have created myself i created a habit tracking app for my school group i did that in a couple
+of hours i created a full ai agent app that's currently making 60 000 a month only using ai
+tools with no previous coding experience created custom quizzes that uses ai to give answers on on
+what supplements to use custom website widgets and way way more and the reason that someone like me
+that dropped out of university never studied computer science or coding whatsoever can go in
+and build things like these are because of the tools that we have access to today and if you
+run an ai agency and you haven't already learned these tools then you're already falling behind
+so this video will be a full master class of how to actually use these no code ai tools i'll create
+a full application just to show you how to use them and to do that i'll use v0 as the front end
+and i'll use make.com as the back end and then i'll show you how to use vessel to actually take
+your project and host it on a live website and i'll do it all in front of your eyes so you can
+learn exactly from me and just follow me one to one because that's the way you're going to learn
+these ai tools the fastest way possible if you learn this then you go from having an ai agency
+where you can only create automations on the back end to actually where you can create things and
+you can create applications for your customers where the perceived
+value is just so much higher they know that creating a software can be worth 10 20 50 k
+and the perceived value from your services will just skyrocket i'll show you what we will be
+building and i got inspired by acquire.com which is which is a marketplace where you can buy and
+sell startups mostly sas companies up in the top right corner they have free sas evaluation
+they have a free sas
+evaluation and if i click get free evaluation it pops up with this i can then write in my email
+and my name
+and my name
+and then it asks for some information about what my company is like it's a sas platform
+the startup the startup is called build my
+in the sas region.io
+country is it's a copyrighted in the us
+monthly yearly revenue would then be sixty thousand dollars times twelve
+and from that that's about five hundred thousand dollars in profits
+i want to sell a venture
+then it loads and it creates a valuation for how much this startup is worth and this is obviously
+a bit inflated but what it makes me but what it makes me want to do is book a call with them
+and this is called a lead magnet they can advertise this they can say get your free
+SaaS valuation on their web page which now they have my name they have my phone number
+they can now reach out to me they can send emails to me and all of a sudden I all of a sudden I'm
+a lead in their system this is actually quite easy to build and I'll show you exactly how to
+build the front end that takes this information and I'll show you how to build the back end that
+actually can capture the information and insert it into something like high level where we can
+actually store the information the first thing I'll do is that I'll head over to chat gpt and
+I'll get it to describe this in MVP terms I want to create a lead magnet for a free
+SaaS valuation and I'll get it to describe this in MVP terms I want to create a lead magnet
+SaaS valuation the lead will fill in their revenue profit kind of business
+type of business is more accurate what else did we fill in name phone number email
+and I actually think a better way of doing it is like right now acquire gets the name and email
+first you should get this afterwards you want to get value first that's going to get you more
+more engage leads name phone number email at the end something like this
+the lead magnet should then calculate
+how much the industry average of a company like this
+it's worth and provide the results pretty much what we want the lead magnet should then calculate how much the industry average of a company like this is worth and
+provide the results back into the Discord line first with a very low interest rate relationship to try androzano what services can not still be being generated in feudalization'll try to create a lead magnet which until we have to design a lead magnet like this like this right now I'llста with a partner from cloudcast that's so it shows up in the from cloudcast right here instance something like this etc
+to and describe, create a detailed description for v0 for how to create this company's worth
+and provide the eventually calculate how much the industry average of a company like this
+is worth and provide the results back to them.
+Just like that.
+Let's see if there's anything I want you to instruct it to include a lot of animations,
+make it look modern and enterprise.
+Okay.
+Let's see what it cooks up.
+Can you?
+So this is really good.
+I want to copy this entire thing.
+And I'll insert it into a new project on v0.
+So I'll create a new chat and I'll insert this.
+I'll add the large model and I'll insert it just like this.
+And then I'll also get it to create the logic.
+Can you please create the logic that can calculate this?
+Thank you.
+Okay.
+Great.
+Okay.
+Let's create a detailed description for how v0 can include this logic.
+There we go.
+Okay.
+Great.
+Thank you.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Okay.
+So now I copy this logic for the SAS valuation and I give that to our v0 agent as well.
+So now it has everything it needs in order to be able to create this.
+So I just hit, we can also include what kind of styling we want.
+Make it dark blue and actually make it dark mode and blue.
+Okay.
+glue
+Let's see what it cooks up
+Hmm that is weird it didn't create the actual
+It created like a plan for it didn't create the actual code. So i'll try and refresh it
+and
+This happens sometimes you just gotta create a new chat and then do the exact same thing again. We'll just copy in the prompt
+We needed to actually create the code
+There we go now you can see it actually starts creating the code
+and
+You can see it's creating all of the individual files for us
+oh
+And now it wants us to install
+base. So we just click accept and create.
+I'm just gonna choose the free plan. Just call it company evaluation heat magnet.
+And we click done.
+Now we run the super base.
+So we literally just follow the instructions in the chat. And now we can go back to it.
+Start free SaaS valuation. Annual revenue, let's say $700,000. Annual profits, $500,000.
+Type of business. You can see here it already fucked up. So that's something we can fix.
+We say it's an AI SaaS. Fill full name, write in something random. Get my valuation.
+This is to be expected. You can see it says, $0 SaaS valuation, which isn't true.
+So what I'll do is that I'll paste just this in. Paste it into the chat.
+just tell it it gives a zero dollar valuation no matter what please fix the logic to
+I instructed you in like this
+you might have to iterate a bit on the on the product if there's anything you want to change
+like the colors or the fonts you can also literally just tell it in the chat how you
+want to change it you can see now it updates the animated counter so let's try again
+I'm just going to write in the exact same
+you can see now it gives an accurate SAS valuation this is an industry standard estimate based on
+the data you provided and then it allows us to book a free consultation but right now this
+link
+doesn't actually go anywhere so what we could do is we can go in and we can create a calendar link
+just create a new one-to-one call it says valuation meeting
+30 minutes you can set your availability we don't want to do that now then click create
+and then I share the link and I can give it so I just say for the book free consultation
+button please link so this calendar in just like that
+right now it's saving our information name and phone number and email in the Superbase which is
+a database but let's save you also wanted to add it to a CN cooperation website which is like even spicy
+well we did it but let's see if you want that for most things a lot of people remember to check
+upload secure and standardEt�s but let's say you also want it to add it to a Cam which is a
+super base but let's say we also wanted to add it to a C L M
+I'll show you the with my ROSALY.com link but that's theход mark center put that was just too
+important to add to a CRM I'll show you right now that's a public đấy and that's just this free service
+it any normal email link that's available you just enter them in the service and a card system gardeiro
+i'll show you how to do that now if i go through this again
+you can also see this we also need to fix that
+and if i then click book a free consultation
+now i can see it goes to this meeting right here which is perfect
+now we already have a lead magnet that will book appointments automatically because people are
+going to see this this is what my software is worth let me let me book the free consultation
+but we want to make sure if we actually want to sell this and if you want to sell it for more
+than like a couple of thousand dollars you will need to make sure that it actually works
+like intended so let's see if we can fix this bug that pops up with the dialog
+this one so if i try and fill this out and then instantly click on it
+see it still has
+the error happens
+the error happens if
+if the SAS variation isn't fully loaded
+and i click on the drop down then it shows up in front
+the drop down fix could potentially be
+actually below the default state so this one shows up now
+really important to note that the drop down loads after the dialog
+the issue right now is that if i fill in this and then i click next and i
+instant click on this then sometimes i can manage to
+to click it so the drop down goes behind this dialog right here in this div
+let's see if it can fix it so you can see the way i want to solve it is include a cover in front of the folder that'd be underneath here here in the bottom and now go over it and you can see that the dialog is currently loaded and i can see it's loaded by default so you can see that this is loaded and i and i can click on it and i can select 친구 and i can just click on this and it just work on it and that's it so you can see that this is loaded so yeah, i don't really know what's happening here.
+So you can see the way it wants to solve it is include a cover in front of the form for 300 milliseconds, so they can't click the drop down.
+Let's see if I can fuck it up again.
+Go fill this out and instantly click on it.
+You can see it still happened.
+And it doesn't happen the second time. So if I click refresh up here, I can try it again.
+Just go to the.
+Refresh this, it's going to load the regular one.
+So if I try again.
+See, still happens this weird bug.
+Still happens.
+I can still click on the drop down.
+It's actually good that we have a couple of bugs, then you can see how I think about fixing it.
+Because when you start coding with AI, you're going to have a lot of these bugs.
+So he now tries to fix it again.
+Let's see if it works this time.
+I click on it again.
+Go through the exact same.
+Instantly click on it.
+Still happens.
+Sometimes this will just like loop over and over and over and try and fix itself.
+It's about being being creative.
+I'm going to do this instead of a drop down.
+Yeah.
+Make it four button cards.
+Five button cards include an image icon.
+Make it look pro.
+So I'm literally just going to remove this drop down because it's bugging out and I'm going to fix it by.
+The back button doesn't actually go back.
+I'm going to fix it by removing the drop down.
+Let's see.
+Let's see how it looks.
+There we go.
+That looks even better, doesn't it?
+So if I click this, click next.
+Goes to the calendar.
+Nice.
+There was one more bug that I found, which is that if I click back, it actually doesn't take me back.
+Click.
+See if I click back.
+It just.
+Here it does.
+Yeah, it doesn't.
+Oh, never mind.
+It works.
+That's a high SAS valuation right there.
+All right.
+Cool.
+Now we have a working lead magnet.
+The one thing I want to add now is that when it triggers, instead of adding it to super base, I think that's what it added by by default.
+I want to trigger a webhook.
+So I'm actually going to say instead of the super base.
+Integration, remove that.
+I want to trigger a webhook with this information instead.
+Then I'll go head over to make and I'll click on create a new scenario.
+And I'm going to call it from SAS lead magnet to high level.
+Well, let me explain.
+So we will create a webhook, just a custom webhook like this at it.
+And then we'll copy it.
+Click save.
+I'll then go back and I'll insert this webhook.
+So include the lead information here.
+Because then what will happen is that when they book, when they fill in the information, I want to trigger this webhook to go directly to this flow right here.
+So let's see if we can make that work.
+There we go.
+So let's see if it works.
+I'm going to trigger this webhook.
+I'm going to go through the flow once again.
+Phone number, et cetera.
+Click get my evaluation.
+And then you can see it triggers with all of the information that I filled in.
+That's pretty cool, huh?
+Because this means that we can now create inside of go high level.
+We can create a contact.
+So if I go inside of high level.
+By the way, if you are a member of the 1%, then inside of classroom, you can get unlimited free high level accounts.
+Just remember to use that.
+And I then head into settings and business profile and I create the API key like this.
+And then in back end to make and I create a new module that creates a contact.
+Call it SaaS evaluation.
+Insert the API key.
+Click save.
+It says this sometimes.
+You just have to click save and then you need to load it again.
+And you can see now it loads successfully.
+I can then insert the email.
+I can insert the phone number.
+I can insert the name.
+Like this.
+I can click save.
+If I wanted to save the other information as well, like business name, URL, whatever else you want to, like company name.
+Like it.
+Insert the business title.
+I can make custom fields for all of this and then insert it into this year.
+But for now, I just want to show you how it works.
+Well, then take a run once.
+Write this.
+And I then refresh it to go through it again.
+Start free evaluation.
+Let's say a million five hundred thousand dollars.
+It's SaaS B2C.
+Name, phone number.
+Get my evaluation.
+You can see it generates evaluation.
+I click book free consultation.
+Takes me to the calendar.
+But it also triggered this right here.
+You can see it triggered the newest one.
+And if I then hit into high level inside of contacts.
+You can see this new contact has just been created.
+I can now reach out to this contact and I've generated a lead.
+The cool thing about this is that you can install this for companies.
+Just like they have this one on Acquire.com.
+Acquire.com is a huge business, by the way.
+There's obviously a reason they have this is because it generates them leads.
+So the way it works is that instead of just running ads directly to a lead form.
+They run the ads to a lead magnet instead.
+And the important thing is that this lead magnet needs to play.
+Provide value.
+Like our lead magnet, for example, calculated how much the company is worth based on industry
+average.
+Provide value.
+And what this will do is that let's say they have a 2% click through rate on the lead
+form.
+And they then have a, I don't know, 10% people that fill out the lead form.
+Now you will have a 10% click through rate.
+And a 20% click through rate.
+And a 20% lead form, for example.
+Which when you multiply these up is like a crazy return.
+Not going to do the math.
+I'm not that good at math.
+But you get the point.
+So adding a lead magnet can multiply the conversion like crazy.
+You can build an entire business around creating lead magnets like this because the perceived
+value, even though it didn't take me more than an hour to make, is huge because it is
+custom coded.
+And you can do this.
+And you can create a lead magnet for every single client.
+You can sell this for upwards of 10K.
+Because it's going to be worth that.
+If they are spending, let's say, 10K a month on ads, adding this lead magnet can multiply
+their results like crazy.
+And that's exactly what you want to provide.
+You want to provide an AI solution that just multiplies the response.
+That just crushes.
+So now we have this.
+Let me show you how to actually deploy it.
+If I click, you click the share button top right.
+And then you click publish and you click deploy to production.
+And you can see sometimes it says some deployment warnings.
+You can fix those with v0 like this.
+It'll basically just fix the build errors or the things that needs to be fixed before
+it can be published.
+There we go.
+And then I can just click deploy to production.
+And now it will deploy.
+And I can actually get a deployed version of this.
+And now it's live.
+If I click visit site, you can see we have this sasvacil.app domain, but it's actually
+live now.
+Now you can go to this website and you can see this SaaS tool, which is pretty fucking
+cool.
+What I can then do is that I can create this as an iframe.
+So I can actually install this on my own website.
+So if I go to create a new chat GPT window.
+And I say, can you please create this as an iframe?
+And I insert the URL.
+It is a lead magnet.
+And I will install it in the middle of my website.
+It'll then create the iframe for us.
+Just like this.
+So I can take this iframe.
+I can head over to where I have my website.
+Let's say I want to install it to my shiny.ai website.
+This is the website for my AI agency.
+I can then head over.
+This is hosted on high level.
+I can then head over to this right here.
+I can go to sites.
+So my main website.
+Shiny website right here.
+Click edit.
+And let's say I want to embed it right in the middle of this.
+I can then search for code.
+Insert a code field right here.
+Insert the code that I've created.
+Click save.
+Click.
+If I then go to shiny.ai like this.
+Did not update yet.
+There you have it.
+Find out what your SaaS is with.
+Pretty cool right?
+Let's say I want rounded corners.
+So I can get ChatGPT to do this.
+Can you please do rounded corners.
+Yeah.
+It gives me a new iframe script, just go in and I update that like this, publish it, make
+sure that it's published, now I can see it has rounded corners, doesn't really fit with
+my website, but you get the point, you can customize the styling on this to fit the client's
+website that you're interested in.

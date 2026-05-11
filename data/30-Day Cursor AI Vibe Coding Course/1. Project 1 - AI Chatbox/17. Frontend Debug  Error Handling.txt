@@ -1,0 +1,114 @@
+# language=zh
+# probability=0.9692
+
+我就想讲一讲
+在frontend做开发
+我们如果有bug怎样算
+有分frontend和backend
+我们下一个就会把这个checkbox
+变成一个backend的方法去做
+现在我们先讲frontend
+frontend其实就可以怎样
+我可以右在这里调去
+can you log all the data
+so I can debug
+这里变回agent mode
+我这个model变回3.7送呢
+算了不用thinking mode了
+我们通常做debug就是
+叫它log所有data去debug
+我们会做一次过程
+我就叫它加一些log
+我一会儿会教你在哪里看这些log
+那么
+有什么用呢
+就是你看到
+如果有时候有些bug fix不到
+你就叫它log所有data
+然后你就可以copy
+那些debug的variables
+给AI去fix的
+所以就非常之有用的
+我觉得debug
+我们就是讲frontend debug
+这个层面
+好了
+那我accept了它
+accept了它之后
+我们refresh了
+它又跟我变回checkv0324
+不要紧了
+那我refresh了
+我们试下
+high它几时先
+hausen
+好
+enm
+好
+好
+它就做到
+那么我们试下right click
+在昤找
+结果ads
+flip
+click
+�้
+ز
+了
+所以
+我们在这里
+很混亂的鎖定器
+還有它為何要轉換成
+CHECK V03
+只是叫它鎖定AI反應器
+其實這個3.7我覺得有點跳脫
+因為我以前用3.5它很聽話
+我做什麼它就叫我做什麼
+它又做什麼
+之後這個3.7它寫的東西變強了
+但是它是很跳脫的
+它是跳脫了一點
+它是有時候很喜歡給你加一些無聊東西
+又無緣無故做了很多東西
+所以有時候我會用回3.5
+但是它智力來說3.7是強一點
+所以其實最好就是你去看一看它寫的東西
+就是最穩妥的
+我們現在ACCEPT FILE
+這樣再試一次它DEBUG那裡
+是OK的
+那麼我們RIGHT KICK INSPECT ELEMENT
+CONSOLE
+行了
+就是這樣DEBUG的程序
+就是在其中一個空的位置
+RIGHT KICK
+按INSPECT ELEMENT
+然後按CONSOLE
+你見它就LOCK了一個這樣的OBJECT下來
+就是這個AI的反應器
+其實我們是想講這個DEBUG的方法
+就是因為有時候你做的東西卡住了
+AI可能又未必知道怎樣fix
+你就叫它來
+就用它某些的數字
+給我DEBUG
+DEBUG完之後你就COPY
+就是這些東西你就直接COPY
+丟給AI說
+那個LOCK是這個
+你有什麼啟發
+行不行
+那麼如果在Coding的層面
+就是其實是應該叫CONSOLE LOCK的
+這個它SEND MESSAGE
+就會將RESPONSELOCK住了
+OK
+就是這樣
+我們是想講這件事
+就是可能你有時候有些BUG
+就是就算你沒有叫它DEBUG
+你有時候有些ERROR
+你按FRONTLINE的INSPECT CONSOLE
+它這裡都會出彈ERROR出來
+這些ERROR都是可以給你做一個DEBUG的方向

@@ -1,0 +1,60 @@
+# language=en
+# probability=0.9990
+
+Welcome to your first lesson. We're diving straight into the most important thing you need to set up for your Facebook ads.
+It's the Facebook pixel. So this is a piece of tracking code that we install on our websites, landing pages, and sales pages.
+And what this does is it collects data to help you measure the effectiveness of Facebook and Instagram ads.
+And you want to make sure that it's installed so you can track everything and make informed decisions about your ads based on the data that it gathers and not just based on guesswork.
+So to get this done, we need to go to business.facebook.com.
+Select your ad account or your page.
+And then you have to go to settings.
+I have multiple pages, so I have to select mine every now and then.
+And under the settings, you need to go to data sources.
+So in the past, pixels are under the pixels tab, but they have been moved inside data sets.
+So click on data sets now.
+And if you have created Facebook ads before, if you've run Facebook ads before, or you have an ad account, you will see your data sets right here.
+But if you are new to Facebook ads, you have to create a data set.
+So.
+Click add here, type in the name of the data set.
+I'm not going to type in any.
+So, okay.
+I'm, for example, I type in my delay on 2024.
+If you want to request the test drive for the conversion API, you can go ahead and do that.
+If you're not comfortable doing this, I will just leave it unchecked and then click create.
+So once you click create, there will be a data set right here.
+So right now I am.
+Using, um, these active data set for my delay on, and I am actively using my Facebook ID.
+So what you will see here is a number, your ID.
+This is now your pixel ID, other websites like thrive cart.
+They only require the pixel ID and not the entire code, but in the event that you need to install code, like for example, in my website, I have manually.
+Installed the Facebook pixel code right here.
+So it tracks the movement of every visitor on my website.
+When that happens, you need to go to events manager and one site and the events manager go to data sources and you will find a button in here that says add events.
+So all you have to do, okay.
+I'm going to select the right ad account.
+First click on add events.
+Here and click new integration.
+So when you are adding a new integration, because we're getting the pixel code, select the meta pixel and then click set up.
+And then you have to select manually add code to your website so you can actually get the code.
+Click, get started in here and you will, um, if you don't find the code right away, just click on this install base code on the left side.
+And.
+You.
+Can see the code right here.
+So all you have to do is copy this code and then copy it in the header of your website header section or the head tag.
+Okay.
+So if you don't know how to do it, you can hire someone in Fiverr to do it for you.
+I will add links to other tutorials and how you can install this.
+If you have a different website for show it, it's very easy because I'm using show it website.
+It's very easy and very, very simple, but just.
+Copy this code again, copy the code and you can just close this section right after.
+Okay.
+Now to test, if your pixel has been installed, you can install the meta pixel helper.
+So this is right here.
+I'm using Chrome.
+You can install the meta pixel helper extension on Chrome.
+So if you see green here, that means the pixels are installed properly, but if it's gray out or grayed out.
+That means that the pixel is not working or it's not properly installed and you have to do it all over again.
+Okay.
+And again, if you don't know how to do it, and if you're scared that you might not do things right, you can hire someone on fiverr.com and pay them a very small fee to do the pixel installation for you.
+Okay.
+When you're ready, let's go over to the next training and I'll see you there.

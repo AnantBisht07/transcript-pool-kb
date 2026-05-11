@@ -1,0 +1,90 @@
+# language=en
+# probability=0.9971
+
+Now that we understand how to architect a brand narrative, we can talk about something more practical.
+How to turn your knowledge graph into citations.
+If you built a knowledge graph following the earlier lessons, you have a structured representation of your entities.
+That structure alone does not guarantee LLM citations. It will be that easy.
+We need to activate the entities across the web.
+LLM cite entities that they see used in real content.
+If you are an LLM, you wouldn't just scan your schema markup and say, oh, okay, John Smith is the CTO, let me cite him.
+But you will need to see John Smith actually demonstrating the expertise in published content.
+So we need to publish articles, interviews, appear on podcasts and webinars, and build and demonstrate the expertise.
+Showcase that your person entities are solving real problems.
+Content makes entities discoverable.
+So what works is blog posts authored by your person entities, guest articles on industry publication, conference presentations, tutorials, webinars, roundups with other experts where your people can be quoted.
+The key is that the entity's name needs to be associated with substantive expertise signals, not just promotional content.
+What can you do right now?
+So write one article attributed.
+To your top person entity, include their name in the title, mention their name throughout the content, and then implement the full author schema markup with person type linking to their entity page.
+So that's the foundation.
+One piece of great content per entity is much better than 10 pieces of content.
+That's meh.
+We also stated this during our earlier lessons, and it's still foundational for emerging in AI visibility.
+LLM synthesis.
+The key is to analyze from multiple sources for confidence.
+If LLMs only see your entity on your own website, it's only one data point, but if they see the same name of your entity on website, LinkedIn, Wikidata, other industry publication, on speaker bias, because some of your people in your organization have spoken at conferences, you have enough of corroborating evidence.
+So multiple sources means stronger authority signal.
+So it's important that for each person entities.
+You have to optimize their LinkedIn profile, create a Wikidata entry.
+You can do this for notable people, get them profile on industry specific sites, add the speaker profile from conference website to the same as of the person entity.
+And author profiles on publication where they contribute.
+This cross-platform consistency is how you build recognition that LLMs simply won't be.
+Their principle is building association through co-citation.
+So LLMs learn authority through association.
+So if your CTO is frequently mentioned in the same content as the CTOs of other big companies, then the LLM learned that these people belong to the same category of experts.
+This is called the co-citation and it's powerful because it transfers the credibility.
+So the goal is to get brand entities mentioned alongside well-established authorities in different contexts, for example, comparisons, alternatives, category content.
+You can use proper schema to declare this relationship because when we create a comparison page, you can use your schema to state that your product as a competitor and mention their product, or that your person knows another person.
+This explicitly create entity connections in the structured data that LLMs will understand.
+Co-citation is one of the fastest way to accelerate authority building because we are borrowing credibility from well-established players.
+It creates a foundation for the answers.
+So what makes content sedition worthy, the perspective of another LLM?
+It answers directly a very specific question.
+It provides a clear anti-attribution, includes specific data, not bad claims, and solves a real problem that someone is actually searching for.
+This is where the FAQ sections become valuable.
+They don't have to be generic FAQs, but strategic question and answer content where each answer is attributed to a specific project.
+This is where the FAQ sections become valuable. They don't have to be generic FAQs, but strategic question and answer content where each answer is attributed to a specific project.
+person entity in your organization and you implement this with the FAQ page schema markup
+where each answer has the author property pointing to the person entity who cited and answer a
+specific question. This is one of the highest ROI activities that can be done for LLM visibility
+and in general all the Q&A format content is. Now I would like to zoom in on a critical topic
+how to create content that is entity rich. This is where the strategy meets the execution. So for
+each tier one entity in your knowledge graph you remember the three tier from lesson three
+you're going to follow a pattern defining the expertise scope. If John Smith is your CTO
+you can just say that is a tech guy because that would be too big. You need to define
+three to five specific expertise areas that are concrete and searchable.
+Cloud infrastructure optimization, AI powered DevOps. So this needs to be specific enough
+that someone would actually search for them but still broad enough that there's content to create.
+How do we connect the knowledge graph? So these expertise areas become the about properties in
+your person entity schema. So we are linking John Smith to the concept of cloud infrastructure
+optimization. This creates a semantic web that declares that John Smith is about cloud
+infrastructure optimization.
+When you do this in your schema you're giving LLM explicit signals about the topics that this
+person has authority on. But schema alone won't be enough. You also need to create the content
+that demonstrates this expertise which leads us to the next step. For each expertise area
+that's been defined you need to create hub content. Comprehensive pieces of content that serve
+as the definitive resource from your entity on that topic.
+For example John Smith's guide to cloud infrastructure optimization.
+I have some synthesized requirements for the hub content that you can see here in the slides.
+The hub content serves multiple purposes so it's the most sedation worthy piece for the LLMs.
+It's also an anchor that other content links back to and it demonstrates genuine expertise
+not just claims of expertise. This is how we can build genuine authority. One entity at a
+time. Let's remember we can start small but still scale. Once you have your hub content you need
+to build a supporting ecosystem around it. You can create supporting content clusters,
+shorter pieces that reference the hub and demonstrate ongoing expertise.
+So if your hub is John Smith's guide to cloud infrastructure optimization then supporting
+pieces can be John Smith on the latest Kubernetes updates and link back to the app or three cloud
+cost optimization, linking back to the app.
+Which piece goes to reinforce the expertise
+that uses the entity's name and links back to the app.
+Then always add Q&A format content.
+So create FAQ pages or Q&A content in general
+that answer these specific questions.
+And you should use FAQ page schema
+with each question and answer.
+The combination of hub content supporting cluster Q&A format
+creates the comprehensive content ecosystem
+that LLMs can easily parse.
+And this is similar to the content structure
+that we mentioned in lesson two.

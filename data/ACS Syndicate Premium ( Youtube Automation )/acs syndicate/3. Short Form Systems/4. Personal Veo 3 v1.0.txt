@@ -1,0 +1,66 @@
+# language=en
+# probability=0.9980
+
+Hey guys, this is the quick setup guide for the personal VO3 V1.0 for the short form content.
+This one there's not too many to add here. I'm also going to be adding the YouTube video link
+right here so you can follow along with that if you would like. This is just going to be the quick
+setup guide. So once you've downloaded it down here at the bottom, you can download that file,
+come here, import from file, choose the file, and then it will be imported into your workflow.
+Okay, so OpenAI and Anthropic, those are just chat models. If you're making a lot of
+end-to-end workflows, you should have those set up already. If you don't, you can go to the
+beginner guide on my YouTube channel, one of my first videos, that will show you how to set those
+up. Okay, because once you set those up, you'll use them again and again and again. Okay, now
+let's do Telegram first, and then we're going to do the image link,
+and KeyAI. Okay, so for Telegram, on Telegram, you've just got to search up Botfather. Okay,
+once you search up Botfather, you're going to want to come here and type slash start.
+After you type slash start, you can click on, let's see, where is it? Slash new bot,
+click new bot. It's going to ask you to create a name for the bot, as well as a username for the
+bot. Okay, the username needs to be unique. You can use like underscores and stuff like that.
+And then once you have your bot on Telegram, you can come to it and just chat with it like this.
+See, mine's fastagentbot, right? But on Botfather, if you type slash token, it'll pop up with the
+names down here. You can click this, and it's going to give you your token. All right, once
+you have your token, you come into NNN. There's three here that you have to add it to. So we can
+come here, click credential to connect with, create new credential, paste it right there, hit save,
+remember the name, and you're done. You can do the same thing for this one, get file, same thing
+right here. And for the final message to receive the message right here. You're also going to need
+your chat ID. Okay, so let's have a look here. So once you activate this node for the first time,
+send a message to your bot. And then in the input here, it's going to give you your chat ID.
+Actually, why don't we do that right now? So I'm going to execute this step.
+And I'm going to say hi. As you can see, okay, it's on the output side. Here is the chat ID right
+here. You're going to want to copy that. And then I'm into this last node down here. Paste it right
+there. Now your chat ID is synced up to receive the messages. Okay. That is Telegram all done.
+Now, you need to create an or upload an image of yourself,
+or a character that you want to this website. And that what that's going to do is it's going to
+allow us to have a link that is publicly accessible so that any Dan can reference it.
+Alright, so you can click this link right here, just make an account on this website. You can
+upload a file top right. Once you've uploaded it, like here, direct links, make sure you set
+this to direct links and then click copy. Once you've copied it, I'm here and to create image,
+paste it,
+right here in between these two quotes. And you're done for that. Okay. Now generate vo3 video.
+Actually, we got to get replicate first, you can click replica this link right here to go to the
+API. This is replicate. But once you make an account, I believe you have to log in with GitHub
+for this. You can come to the API tokens right here, create a token, I already have one. So I
+would click this copy token. And then if you look here, in for the name,
+and value, this is what you need authorization spelled exactly like that. And then bearer your
+API key. So what that means is when we open this node header off right here. Great new credential.
+We're going to put the name authorization. Make sure you double check the spelling.
+Click on expression so it doesn't blur it. Bearer face, Ctrl V, paste it right there. And now you're
+done. You can click Save.
+And that will be authenticated, maybe name it something up here, right, like replicate,
+so you know which one it is. That's replicate authenticated. And now you have your image,
+which will be put into the prompts as well. The final two nodes here, we're going to do this one
+and this one, this is key AI, you can click this link here. And by the way, on replicate, on billing
+here, make sure you add a little bit of credit so that the images can be created. So on key AI,
+this link right here, key AI. Once you've added again in billing over here on the left,
+once you've added a little bit of credit, then you can come to API key, click Create API key.
+Once you've made it, you can copy it right here.
+Right, come back into NNN with that key copied. If you look here, I have it all written under
+header off for the name use authorization for the value use bearer your API key, we're going to open
+this up.
+header off, create new credential, again, authorization, make sure it's spelled correctly,
+value, switch to expression bearer. And then you're going to go space and paste it right
+there, paste it right there. And then just name this like key AI for you hit save.
+And then once you've saved it, all you gotta do is come over here to get video which uses the
+same API to get the video back, open that up. And then in here, you'll find it saved under whatever
+you saved it, and you just got to click on it, and then it is automatically synced up.
+So I believe that is everything. And that is how you can quickly set up the personal vo3 workflow.

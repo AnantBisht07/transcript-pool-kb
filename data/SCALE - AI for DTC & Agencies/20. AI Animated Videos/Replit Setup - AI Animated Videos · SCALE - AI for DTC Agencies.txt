@@ -1,0 +1,80 @@
+# language=en
+# probability=0.9995
+
+Hey guys, so here's how to get the app set up and running in your Repl.it account.
+So on the Repl.it setup page inside of school, you'll find a link to download the Repl.it zip.
+So you want to download this file to your computer.
+Once that has been downloaded, go into your Repl.it account, go to import code or design,
+select zip file, and then go find the zip file that you just downloaded.
+So I'm going to click this button to go find my zip file.
+You can see I've uploaded it here.
+Give your app a name.
+So maybe AI animated videos, keep it on private, then click import from zip.
+All right, so you can click on view app.
+And now this is going to open up a new window in Repl.it.
+All right, next, you want to go back to school.
+And I just added this, by the way, you want to grab this initial prompt for Repl.it.
+So just copy and paste this entire thing.
+Like that on your clipboard, go into your Repl.it, and you're going to paste it right
+into the agent box like that and send it off.
+And hopefully what it should do is initially it's going to prompt you to enter your two
+API keys, right?
+File AI, which is generating the images and the video and your Gemini API key, which is
+writing the script.
+So you're going to need those two API keys handy.
+There are setup guides inside.
+If you have not set those up yet, but Repl.it will prompt you to enter your keys.
+So let's just give Repl.it a second here.
+All right, so you can see Repl.it is prompting for your file and Gemini keys.
+I already have mine saved in my vault.
+I'm going to click continue.
+If you don't have your saved, obviously just paste them into these two boxes.
+I'm going to click on continue.
+All right, so here it's saying it needs to install node.
+So let it do that.
+If it needs to run anything or install anything, just let it do what it has to do.
+All right.
+So you can see it's prompting for your file and Gemini keys.
+All right, so you can see it's prompting for your file and Gemini keys.
+You can see Repl.it has said it installed whatever it had to install.
+We can see the app is showing over here.
+It's got to finish up a couple of other things.
+So let's just let it do its thing here.
+All right, so it's telling us everything is set up and running.
+So you can come in here if you want and test this.
+So we can just say food you should never leave in the fridge.
+Let's click on generate script.
+So this is going to be the first test.
+So again, we're using our Gemini API key to have.
+The app generate a script for our video for the animation.
+All right, great.
+So we can see our scripts come in over here and these are editable.
+So you can come in here and you can change any of these boxes.
+You can change these scripts if you want.
+So what you want to test next is the actual video.
+So I'm going to click on generation and this page as you saw in the overview is going to actually generate two different steps on this one page.
+So first,
+as you can see,
+it's running the images so the images need to get generated first with nano banana that's using your foul API key with the nano banana model so it's going to generate an image of the tomato and the potato and the onion and the bread so you can see those characters are coming in looking very very good with nano banana and now after the images are created it's going to automatically start trying to run the videos with VO 3.1.
+So I mentioned,
+this in the overview I was testing this extensively I ran into some issues hopefully the zip file is at a point now where it's in good shape if you get any issues with the video failing well number one it could just be Gemini rejecting our prompt but number two always come back to your replete agent if you have an error screenshot the error send it to the agent explain what happened and you know nine and a half times out of ten replete will be will be able to fix the issue.
+There are lots to do.
+Just a heads up there but let's wait for these videos to finish again it's going to send one video at a time each video might take I don't know up to a minute at least to run.
+So give it some time to finish.
+All right,
+we can see the first videos coming in We've got the onion video it's eight seconds we've got the bread video this one is eight seconds.
+All right,
+it looks like all four videos are a and then what should happen immediately after which is pretty cool is it's going to put these videos together automatically.
+So,
+what it's going to do,
+it's going to set this up.
+So,
+it should take a little while.
+doing now is assembling these four clips into one video so give that a second to run as well
+all right so you can see the final video come in and let me just play it to test it i feel a strange
+chill creeping into my very core all right so that worked very well if you want to download this
+if you click download it's just going to load it directly to my desktop and that is basically how
+it works if you want to publish this app to your own replet you just come in here you click on
+publish you can set this to public or private and when you're publishing the app in my experience
+replet can get a little buggy you may run into some issues just go back and forth with the agent
+again and you should be able to get it published to your account

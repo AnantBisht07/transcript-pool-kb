@@ -1,0 +1,26 @@
+# language=en
+# probability=0.9995
+
+next if that still hasn't worked you can send a screenshot to chat GPT okay so if
+this is open and chat GPT reads this in your screenshot it might mess up the
+answer so I usually like to close this or you can leave it open if you want
+chat GPT you read that as well okay I'm just gonna close it on Windows it's
+gonna come down here click here snipping tool like that like new and then I'm
+gonna drag across the entire workflow like that and now it's automatically
+copied so I'm just gonna minimize this I'm over to chat GPT they said in and
+say and you help me what's wrong with my workflow I'm trying to get it
+authorized right so you can say what you're trying to do and that will give
+chat GPT
+you
+more context on your end goal that you want okay so let's give that a shot
+so in your create video node for the agent API your authorization header is
+missing or incorrect it appears the file AI header value is not valid or not set
+up properly likely the API key is missing okay so it's letting us know
+what the problem likely is the API key is not set up properly it's going to
+give you the
+fix go to your agent account and copy your API key in your HTTP request node
+under headers add this and it's going to walk you through the potential
+solution okay so we come in here as you can see it's on the wrong one so it
+would be agent 3 or our credential right and I also always give these purple
+notes right here or information on how to set these up properly okay so that's
+how you use chat gpt to fix your technical issues

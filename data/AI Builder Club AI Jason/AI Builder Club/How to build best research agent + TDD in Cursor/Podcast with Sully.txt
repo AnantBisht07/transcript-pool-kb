@@ -1,0 +1,394 @@
+# language=en
+# probability=0.9990
+
+If you don't know who Sully is, he's probably one of the most interesting
+tech builders I want to talk to for a couple of reasons.
+One is that he's founder of AutoGrade and previously Cognizance.
+And they are one of the most interesting AI research agent platform out there,
+which we'll probably dive deeper.
+But on the other hand, if you're not following Sully on Twitter,
+please do because you just keep pumping and sharing what they have been learning
+as a team when building production-ready, large-language model applications
+that are used by hundreds of thousands of people.
+So there are a lot of good gems there.
+I'm pretty excited to be on here.
+I've actually been following you as well, Jason.
+I know you've tested a lot of AI agent products, and I know you're also a builder.
+So I'm excited to talk with you, share sort of the things that I'm working on,
+what I'm building.
+The AI builders who are actually in here and trying to build things
+is not as big as initially you might think.
+There's a lot of people who I think would get value from learning how to use AI,
+whether it's how to use AI to do research, how to use AI to code.
+Basically, anything you can think of, you can use AI.
+So I'm excited to...
+To dive in today.
+Yeah, totally.
+And maybe for people who are not familiar with Autogrid,
+can you just give us a quick, understand what Autogrid is
+and what's your guys' journey of how you iterate the whole product to where it is now?
+Yeah.
+So for those of you who are not familiar, Autogrid is basically,
+we took what everyone is familiar with, which is a spreadsheet slash table,
+and then we basically put an AI agent in every single column.
+So basically what happens is when you're using Autogrid,
+you create an agent.
+in the column with a prompt and tools. And then you have your your rows. And what you can do is
+you can have basically cell level agents. So what that means is people can really easily create
+their agents, have them run, do whatever sorts of tasks. And then you get this really nice output
+in a table. And it's a very, in my opinion, intuitive interface, because who doesn't know
+how to use a spreadsheet. And we handle anything and everything to do with orchestration agent,
+you come in, you just write your prompt, and we try our best to handle all of that for you. So
+that's like the quick explanation of auto grid. And there's a lot of different use cases that we
+can dive into. But the simplest form factor is table agents, and it's gonna go automate a bunch
+of stuff for you. Yeah, totally. It's actually quite interesting. I tried it out. Great. And
+what's really interesting is that even though one single API call is interesting, but it's not
+impressive. But when you run in bulk, in such a UI is like, wow, this is actually something very
+different. Yeah, that's really cool.
+And I'm glad that you actually touched point in that, because that's really actually where
+the product's goal is. I think, for us, we started building Cognosys about a year and a half ago. So
+we were actually one of the first companies to put out this autonomous agent with like around
+the time auto GPT came out. And for those of you who don't know, auto GPT was this repo that came
+out in March 2023, right around the time GPT-4 came out and went viral and went just crazy on
+the internet at the time. And the premise of it was an autonomous agent, you would give it a task,
+and it would go out and do this. Now, looking back at it, I think everyone realizes it wasn't that
+good. But we basically built a version of that, put it on the web. And then that was Cognosys.
+But since then, we've iterated a lot. And we've built all kinds of agents, multi step agents,
+multi orchestration, multi step reasoning. And we started to realize that there was a couple of
+downsides to having a chatbot. Like you were very limited to what you could do. Like chatbots are
+great, don't get me wrong. You have chat GPT, you have Claude, they're good for coding, they're good
+for a lot of things. But what they start to fail at is where you're trying to automate very repetitive
+tasks. Now, you when you talk to people, and you ask them what their workflows are, okay, I can go
+to chat GPT, and I can ask you one question, I can ask you two questions, right, I have this back
+and forth. But if I want to automate things in bulk, I have 10 things, or I have 20 things, or 30
+things. And I'm asking an agent to help me out automate this, it's really annoying to do that
+with chat GPT, right? You like imagine, you're researching a PDF, and you want to know for a
+specific company or your specific their financial findings, but then you also want to know that for
+all of their financial documents now. So really, what we did is we initially started off as an AI
+chatbot. And then we've moved away from that into what you mentioned was just autogrid. And it's
+because you can do tasks in bulk, you can
+give it
+50
+rows of data, and then you can have it run against all those all the data points. And you don't have
+to sit there, watch it go back and forth to just click run, maybe go grab a coffee and come back
+and it's done.
+Yeah, exactly. And because of the spacious UI, you naturally can do this kind of waterfall,
+waterfall flow that you normally try to do with chat GPT, ask question one by one. But that just
+so naturally blend in as a part of UX.
+Yes, that was exactly why we did it like that. So
+Yeah, nice. And I know you guys launched a couple of months ago, with autogrid. Can you share like what kind of use case you actually saw people continue using with big volume?
+Yeah, sure.
+Like a few use case and potentially even just showing the product as well just for people never saw autogrid before.
+Yeah, no, we can dive into a demo. I think everyone gets really excited about AI agents,
+but then you're like, what's the use case? And then you're like, what are you using it for? And
+then people are like, Oh, I think I use it for this. So we've seen a couple of really concrete
+use cases pop up. One is obviously the very simple one is lead enrichment, scraping websites and web
+research. So obviously, those are the table stakes. And especially enriching lists, we see a lot of
+people what they'll have is they'll have giant lists of 1000 companies, they need to research,
+they need to know when was their most recent product launch? Who are the founders? What did
+the founder recently tweet? Or what did they say on LinkedIn, we see that a lot of the users right
+now are coming in, they're uploading these, and then they're basically running these agents,
+right. So we see like people spinning up 2030 50,000 agents at the expense of our servers.
+And that's what we see today where people coming in, there are other use cases as well with like
+files.
+And documents where it's very easy to take unstructured data and turn it into structured
+information. So it's really useful. For example, another one is like lawyers. So lawyers, they have
+a lot of documents, they have to read, God knows how many documents they have to find out what
+happens in those documents. And so for them, if they found that they've saved a lot of time,
+because again, the nice part is you can upload all of these PDFs at once and have it run. So those
+are a couple of the use cases, there's a lot of like smaller ones. But I would say the majority
+of it is people using it.
+For web scraping for crawling. And then I think you mentioned it earlier, too, is because of the way that we have the
+product set up, people can use it for multi step workflows. And I really like to think of the product is like, you're
+basically able to orchestrate agents and chain them together very easily, and then have this nice table output.
+That makes a lot of sense. It's like those type of use cases where each individual tasks are simple enough that
+agent can handle. But when it goes volume, the star became really, really valuable. Yes. For leads enrichment, I
+actually
+quite curious, because when there are like, let's say, pre AI products for leads enrichment, but obviously, the use case that those
+platform couldn't handle, how does it fit into like their existing needs enrichment workflow? And why do they need an agentic
+solution for this?
+That's a great question. So I think a lot of existing ones are non agentic. And there's a lot of products out there that are, when
+you look at enriching lists, there's two main elements. So there's contact information, people working at companies. So
+for example, someone will do prospecting, right, if you're looking to outbound, they'll say, hey, I'm looking for CEOs of companies
+that are so they give some criteria, right. And then a lot of these kind of solutions will give you maybe their phone number and
+maybe their email. But a lot of time when you're in the outbound cycle, and you're looking to do that you want to add more
+personal kind of touches to your outbound, right, you want to say, hey, I saw that you're on a Jason podcast, or you were on this, and you
+talked about this, right, I think. And so for a lot of existing teams, that's all manual. So they'll go in and they'll have that. So the
+agentic solution is nice, because now the agent can do all that for you. So the things where you would look on their site, you would see
+what's the summary of the blog posts, what companies they have partnerships with, these are things that are traditionally not so up to
+date in databases that you can't really query. So that's why people will say, they'll do their prospecting on some platform, Apollo, or
+whatever, there's a bunch. And then they'll say, Okay,
+I want to know, does this company have a mobile app? What are the app reviews and things like that. So that's where we come in right now for the
+products and help customers.
+Gotcha. Because those traditional enrichment platform where it has to be focused on high volume, high frequent repetitive use case, but I
+guess the ones left out kind of long tail, you each company just want to know a little bit unique information that helps them structure the value
+proposition. Exactly. So can you like give us demo? Yeah, let's do it. Let's do that in the autogrid.
+Yes. So this is autogrid.
+And the easiest way to get really started is you come here, create a new project. And you can import a CSV, you can build from scratch. But us being an AI native
+company, and we don't guys, we have an agent here to build your table for you. So we'll go ahead and go through like one of the example use cases here. And
+what we do, again, we have an AI that will build the table for you and build the columns. So here, we'll let it run. Cool. And here I asked it, I
+know, help me research AI startups, it's like a common use case. And the nice part is, too, is you have an AI assistant here to help build the table. And we try to do that a lot where we want to make this product as simple to use as possible. And as easy as intuitive as we possibly can. And one of the ways I find is you just have a chat assistant that can update tables, create columns and things like that. Well, I'll show you how the columns work in a second. But I always like to show people just it working. Because when you see it filling out and
+running, it is a bit of a magical experience. So a lot of times we see people will come in and they'll add companies from their existing list from their CRM. But we also have ways to add data. So like one of the ways you can do it is you can just do like a company search like this, we have a database. So let's say for example, I'm looking for companies in San Francisco. Here, I'm looking for maybe company, whatever. And then industry, we'll just say this is AI. So we'll say AI. And it'll say search. So here, I'm going to search for some companies.
+And this is what like sort of part of the prospecting, which it's not something we normally specialize in, because a lot of people have other platforms. But for a lot of people, it's easier as well, if they just want to come here, so I could go save and run. Cool. And now what we'll do, as this is running in the background, I'll explain to you how the product works. And we actually handle all of the logic, all of the queuing, stuff like that. And we built out our own sort of like internal research agent. But the nice part about this is pretty much the gist of the product. So you
+have your name, you have your output type. And this is actually where we do a lot of taking unstructured data. Sometimes you'll have an LLM. And you'll notice that like, some people in the prompts will put, please output this number in this format. And or they'll say if it's this, if it's that, and I'll explain to you how that works is we try to take away all of that headache. So for example, here, you can do something like a select. And yeah, so you can actually structure a lot of this information. So then here we have
+the tool. So there's a bunch of different tools, you can answer using AI, you can do web search, you can scrape URLs, you can do data enrichment, this is where if people want to find contact information and things like that. And then you have your inputs. And the inputs is actually the way that you can chain columns together. And it's a really, in my opinion, it's actually a very powerful way to create really strong research, or any sort of workflow that's really reliable. Because one of the issues I'm sure you've built a lot of agents, I'm sure you run into this a lot.
+Is an agent can go out and do a bunch of things, but it's really hard to trust 10 out of 10 times that the agent is doing the right thing, right? Yeah, maybe on step two, it messes up, or it's not quite the answer. And then like on step nine, and by creating these sort of inputs, which is basically like a workflow, you give the agent a very simple task. So for example, find me the website for this company, that's a very thing to do, right? That's actually not that
+hard. But then I will give me the estimate ARR. And then here, I can click on the column gives me the output gives me the sources. And then I say, give me the funding stage. So here in this workflow, and this is a really good example of if you were to go run this for an agent, it would actually, you would start to see some mistakes. Because here we say for this company, I want you to go find the website, then use the company name and the company website to go find their estimate ARR. And now the reason that
+we do this is because here's a great example. This company named Galileo might have, there's a lot of companies called Galileo, like there's a there's so many names. Now a traditional research agent, if you say, Hey, please research me the company Galileo, it'll go in, and you don't actually know what Galileo it's going to research, right? You say, Galileo AI. So by creating this sort of like workflow, we actually have a significantly higher accuracy rate in our internal eval.
+Because now here, if it doesn't run, I know, okay, look, this thing didn't run, because it didn't have the right name, I can go in, I can fix this, I say, I think it's Galileo AI, I can click here and run everything again. And this is all done for you in the back end. So here, it found me the funding stage, give me this nice structured output, give me the CEO, and then it gave me the recent news, which is all pretty nice. But then the nice thing is, there is no limitations on how you can chain columns together.
+So now what I can do is I say, Okay, look at this, I'm happy. Oh, this all looks good. I actually what I want to do is I want to create cold outreach email. For example, now I say, I go here, I don't want to use this. Now I have access to all of this context. I no longer need to worry about whether the context I can say email the at CEO, and use the at recent news to create a nice
+personalized outreach, email, email, promoting auto grid. And then here, I can say like auto grid is a AI research agent. And obviously, you could configure this to how your company would, blah, blah, dot. And then you can also even say, and then you can say, customize based on their at funding stage. You can say, okay, based on their funding stage. So now you can create these, they're basically pipelines, where the agent generates
+you a very strong outreach email. Now, this can be applied to anything, you can chain as many columns as you want, you can do things where you can create very complex workflows. So here's another example, actually, if I can find it. So here's like a business list. So this is another example of how a traditional research agent would have failed at this. Whereas for us, by creating the agent inside of the table, it does well. So here I say I have this name of these companies. Now,
+I want you to go find this link for them, I want you to find the link, which is like a it's like a site that has a bunch of company information about like brokers and business exits. And then what I want you to do is scrape that page. Then I want you to extract the business company name, the location, and then there's a bunch of other things. Find me the investment bank size, find me the founder, find me the founder email, and stuff like that. So you can create these very in depth research agents to help you go out and explore. And you can apply this concept to
+anything, you don't have to do it just for what's it called researching companies, you can also do it for some people use it for protein analysis. So here, they have some proteins, go do some research on proteins, find the protein mutations, and then actually give me like an in depth analysis of those protein summary and protein mutations. So it's a very powerful product. And you can actually also upload documents to columns. So what you can do is upload a document to a column.
+And that's actually very cool, because I
+feel like one part you guys really know is how kind of collaborative this this experience is, like quite often, you just build either fully autonomous agent, like you give a task, you just start doing, but you guys look like start introducing a really good human in the loop experience. First, the agent knows when to stop, which is really cool. And also, like it can just if I saw something error, I can dive in to a specific cell change something, then it can fix this behavior almost exactly. That's exactly it. And it's, it lets the
+human verify the output. And it's very easy to verify because it's in a spreadsheet. So that's something we tried a lot to do. Because a lot of when you take this stuff to production, people are upset when the data is not right, it's wrong, it hallucinates. So we tried really hard to figure out, like, what's the best way to get around that.
+On that note, actually, it's quite interesting how you guys actually build a research agent in quite an effective way.
+Because I have been trying to build a research agent before.
+I think back then I was trying to build a basic tool calling agent.
+But I found it's actually very hard to build a really good research agent.
+Either it couldn't find the information, or let's say you have five data points you want to find, but it might forget, oh, I already got these data points.
+Or how do you effectively retrieve all the websites it's created for?
+It's actually very hard to create such an effective research agent.
+And there are frameworks like AutoGPT, as you mentioned, or GPT Researcher, where at the beginning, like multiple planning.
+Like there are a lot of fancy kind of methods people are pulling out.
+And I just care, because from your guys' experience, what are the best practices of building research?
+What worked actually and what didn't work?
+Yeah, so I think there's a lot of existing APIs that you can use.
+And like I've been down the researching agent rabbit hole.
+I think building a good research agent is really tough because you have to balance.
+And manage context.
+So web pages have God knows how much when you convert it from HTML to Markdown using whatever library you have to figure out, like, how can you take that?
+And then how can you fit that into the right LLM?
+How can you make sure that it has all the right relevant context?
+And I think the other part is making sure that the content, like the sites that you're scraping, you don't get blocked on those sites, because that's one other thing where it's like, if I'm researching something and then one of the sites get blocked and that has the answer.
+Yeah.
+Yeah.
+So the challenge that we faced was like, first, at any given moment within the research agent, you're trying to do different things, right?
+Whether it's creating Google search, because you're going to go use Google search, whether it's if you're using some sort of re-ranking library, how accurate is that?
+How to properly build that context for the agent to answer.
+So the best practices I found was like building the simplest research agent you can to start.
+And it's not hard to build a basic one.
+And then creating, and I think we can talk about, I've been speaking about this is creating a set of evals that and setting a threshold so that you're happy and you can actually benchmark the performance of your research agent.
+And then also trying different sort of methods, right?
+Whether it's multi-step research, a multi-step planning, Hey, I'm going to step one, step two, step three, figuring out how you're going to manage the context there.
+Is it a challenging part?
+Or do you do what we did where we created something that's maybe.
+In of itself, it's not doing seven, eight, nine, 10 steps of research, but within the product that we have, you can do those six, seven, eight steps of research, and then it's very verifiable.
+So I think you have to break it down into what you're trying to accomplish and then applying the best concept and figuring out like the simplest implementation that you possibly can, and then having evals, because like I said, it's very easy to get 80%.
+And then the last 20%.
+Yeah.
+Yeah.
+It's really hard.
+And the best way to, to know if you're going to get that last 20% is having some metric that you're succeeding towards that instead of trying to going and doing it based off of vibes.
+Yeah.
+That's actually a great way to evolve.
+Cause I feel like agent evaluation, firstly, there's no great, great standard and many people, they probably still at an early stage of building agents.
+So don't have very good process about how can I systematically improve the agent by setting up the eval process.
+Can you like talk us through how did you guys do it and what kind of best practice there?
+Yeah, I feel like eval.
+Honestly, it's one of those things where it's easy, but also not easy.
+It's very, it's a lot of work, I would say, because you first need to understand the domain that you're in.
+So for us researching specifically web search, and then you need to know what are the different kinds of like data that you're dealing with.
+And then also understand what is a good output, right?
+And that's like the biggest challenges for the evals portion.
+But once you're running the eval, it's very easy input output.
+How accurate is it relative to that?
+Now agents get a little bit more challenging, because you can do evals end to end, so like, input to the agent, find me the best shoes, and then output.
+Now, you could do that, which is like an end to end, you can think of it as an end to end integration test, but that's for evals.
+Or if you really want to have you really want to dive into it, you can create evals for every step of your agent.
+So you can say, Okay, did it do the right plan?
+Then did it create the right search queries?
+Okay, then did I re rank correctly?
+And then did I pull it?
+Did I pull in the right context?
+So that's how I like to think about building evals for agents is you can do an end to end one, which is pretty good, because you can see the input and the output.
+And then if you have a lot of time on your hands, you can do every single kind of sub component and see is sub component A working B working, okay, I'm good, I can move on to the next step.
+That makes a lot of sense.
+And I remember a post you did before, around like, how do you actually reduce large minimal costs as well?
+I'm sure that's probably something you guys could add, because researchers just run so much context.
+And yeah.
+How do you guys actually manage the cost?
+And do you have figured out ways to reduce costs as well?
+Yeah, so one of the things that we do a lot on the engineering side is we try to build this, you can say it's a good thing, you say it's a bad thing, we build a lot of the stuff ourselves.
+So we have our own scraper, we don't use external API, because like you said, it's just going to balloon the costs.
+The other thing I like to do is, when you give a large language model a very specific task, you can give it to a dumber model.
+If I tell GPT-40-Mini,
+Yeah,
+GPT-40-Mini, hey, what is the name of my company, or who is Jason, or like these very clear, direct tasks, more often than not, it's not going to mess it up.
+I made a video about this, and I called it, I thought, I said, it's like this three-tiered system for large language models.
+I don't know if you've seen it.
+It's how I like to think about language models.
+And it's basically, I've separated them into three tiers, and how I use them, and putting them into production as well.
+So the three tiers you have are the first tier.
+These are like your workhorses.
+These are like dumb, so GPT-40-Mini, Gemini Flash, A8B, Gemini Flash, Hiku, Llama, Llama 3, what is it, whatever the B is.
+There's the 70B, but not really, there's the smaller one.
+So these are the models that are really fast.
+They're really cheap.
+You're more than happy to put these into production.
+But you have to know is the caveat is they're stupid, and they're going to make mistakes.
+And if you don't have a good understanding of where you're putting them to.
+It's probably going to ruin your app, and people are going to be like, this is terrible.
+Then you have the middle tier.
+And the middle tier is what I think a lot of people probably use.
+So Cloud 3.5, Cloud 3.6, GPT-40, Gemini Pro, Mistral, there's a bunch, right?
+And those are like the medium-sized models.
+And what these are good at is a lot of people use them for coding, right?
+Cursor, stuff like that.
+They'll use it for more reasoning tasks that they need in their application.
+And these are the ones that I like to use in production.
+For tasks that I need to rely on that they can think.
+Like I can't afford the model making a dumb mistake.
+And they have their high touchpoint with the user.
+So what I mean is that if a user is constantly chatting, we don't use any cheap model.
+We use GPT-40 or Cloud 3.5.
+Because first of all, like we talked about, they could ask anything.
+And the smarter models generally will understand what the user is asking.
+The third tier is what I like is the new tiers.
+The reasoning models.
+So 01 Mini, 01 Preview.
+And these are the ones that you use very sparingly in production, especially.
+Because you can imagine a user using this is going to cost you like thousands of dollars.
+The way I like to have this one run is I am using it in an agent.
+I'm creating the plan.
+It's the planning section or it's the orchestration.
+Or it's like these very high level work where I need to make sure that it's creating a very good kind of plan.
+So the other sort of models can take control.
+So.
+But really, like in production, you're not going to want to use 01 to summarize a web page.
+That's just a waste of money.
+Unless you want to burn money on fire.
+You're going to use Gemini Flash.
+And then on the same note, I'm not going to use Gemini Flash to take to make a plan because I'm not I'm not going to be doing that often.
+Like, how often is the user going to create a multi-step plan?
+They're only going to do it once.
+I like to taking models to production.
+I like to look at the use case.
+How many times am I using it?
+How often are users planning on interfacing with it?
+And how good do I need the output?
+And so that's how we bring models into production is we mix and match simple tasks.
+All right.
+And you're going to the workhorses.
+Okay.
+More reasoning.
+We're going to go up the sort of like compute cost per task for based on the model.
+Yeah, that's totally interesting.
+You brought up the 01 because 01 is the one model that I saw people actually use it for the personal use.
+Like I said here, like do some strategy planning, but I haven't saw people actually building two products.
+Did you ask?
+Do you actually, do you guys actually use all one model in the production as well?
+No, we don't actually, I think it's mainly because there's no tool calling and there's once I think, Oh, one has two calling and I think they're going to launch it soon.
+I don't know when that's when I think we're going to use it in production, but it's hard to justify for the user if it takes a while.
+Cause a lot of users expect that when you go to Oh one, I guarantee you, I'm sorry if you go to chat GPT, I think the only.
+People who are using, Oh, one are people like you and I, like people who know what AI models are.
+I don't think the average consumer or average user has any clue.
+I don't know.
+I don't know.
+I use anthropic, right?
+Like they don't know.
+So it's hard for a builder to come in and say, Hey, you're going to use our chat bot, but it's going to take six times longer to respond.
+And the users your, your site sucks.
+It's lagging.
+We've had a difficult time using it in production and I'm the same as you.
+As I use it for personal use.
+I use it for strategic planning.
+Ideation it's really good at that.
+I can give it, like, I can write a voice note and I, we can talk about this as my workflow that I have.
+And then I can copy paste, I can have my other agents go and turn all of, get all the data for me.
+I throw it into Oh one and then I'm like, okay, what do I do?
+How do I run my company?
+What are the next steps?
+And it has all of this context and it's really good at taking all of that reasoning through the context and giving me that output.
+But again, the hard part is putting that into production.
+I haven't found a use case for a product just yet.
+Yeah, totally.
+That makes a lot of sense.
+I think last part I want to touch base is that one of the work for I saw extremely interesting.
+It's about the AI coding space.
+Like you have a kind of interesting way of do you call it a test driven development for.
+Yeah.
+Yeah.
+Yeah.
+I actually, I like, it's something that I've, I use it when I have a hard time with an LLM, like when it can't, when it's, I'm trying to get it to do something and it just, every time it messes up the code.
+And I'm like, okay.
+I'm like, okay, why does it keep messing up?
+I use oh one.
+I use every single model.
+I'm like, it literally can't do this.
+And then the thing is I've gotten so lazy.
+I'm like, okay.
+I don't want to sit here and figure this problem out.
+So I'm like, okay, why don't I ask it to make the test cases?
+I'll verify the test cases and then I'll again, tell it to write the code.
+And then once it writes the test cases, it writes the code.
+If it messes up.
+Well, nice.
+I can take the output of.
+The test case and say, Hey, you messed up on this and just feed it back.
+So it's very like a, like a feedback loop.
+And I found that I don't use it all the time, but it's whenever I'm like trying to solve like a really hard or really like maybe algorithmic style question where it connects to other APIs and stuff.
+I'm like, okay, I'm going to write the test for it.
+And then I'm going to get the agent or the AI, sorry, the model to write the code.
+And it works pretty well here.
+I have, I just quickly made a app here.
+So in it here, I have a couple of.
+Files and actually what I'm going to do is actually, I'm going to delete this entirely and I'm going to delete all of these sort of files.
+And I've been using a cursor.
+I think a lot of people probably watching use cursor now.
+And then you can use a composer for those of you who don't know composer, you go command I, and it's like a multi-file editor.
+And what I like to do again is I'll come into here and I will basically start by explaining what the problem is and then saying, right.
+The test, write the code so that it passes a test.
+And I, this other thing I do in my workflow a lot is I will actually start with voice and I'll just say out loud what I want to do, because I find for maybe more long form tasks where the agent is on this case, cursor is making multiple file edits.
+It's a lot quicker for me to dictate it.
+And there's a bunch of different kind of like products they can use, but I'm just using the Mac one and I'll basically say out loud what I want it to do.
+Hey, I want you to.
+Help me code, a couple of functions and files within my app.
+But what I want you to do is actually write the tests first and then write the code.
+So for this, we're just going to be doing a quick demo.
+And the task that I want you to do is to create two different sorting algorithms.
+And you can use the variety of the ones that are available, but I want you to implement it yourself.
+So first create the test cases, then write the code.
+So now it's actually fast.
+Yeah, you can imagine, especially like in a big code base where you need to give the agent, like the, I keep saying agent, but you need to give the IDE a ton of context way quicker.
+So we'll go here and then we just let it run.
+So it's going to go ahead and it's just going to write all the tests for me.
+And you can go grab coffee, go do whatever you want.
+So it looks good.
+It looks good.
+And it's going to go ahead and say, Oh, I'm going to do a button test.
+Okay.
+Let's go accept all.
+Now go button test.
+So everything passed and we'll save this pass here.
+And then again, I can say something I can go here and I can actually go and maybe I'll like accidentally maybe make it like this.
+Right?
+So th the tests fail and it says, Oh, it failed.
+Obviously, then I can actually add to composer.
+I can say literally clicking on it.
+So, oh no, it messed up.
+Please fix.
+And it'll look good.
+at it it looks as oh there's an issue because of the left and right partition obviously here
+and it's going to fix it for me and now i can accept i can save it and obviously this is a
+relatively straightforward example but you can imagine if you have a big code base where you're
+touching how many god knows how many different functions and files it gives you the peace of
+mind that at least the code that you wrote whether or not the ai wrote it in spaghetti code or not
+you can be happy that there is some tests i find this very valuable not in greenfield projects the
+ones that have no code but the ones that are an existing code base it's a mature code base
+and you can't afford the lm to make a mistake and it's also there's just so many different like
+potential like files and stuff so anything complex you always use this method and it does a pretty
+good job yeah totally so for people listening definitely try out that method for especially
+when you're working on a project and you're like oh i don't know how to do this i don't know how to
+when you are handling with big code base that would be really useful but yeah thanks so much
+sally for sharing all those insights and the workflow has been very present to chat with you
+i thought people who want to learn more about from you where is the best place for them to go
+twitter x i'm sally omar on twitter i like to tweet about all these things i like to post demos
+it's just like things that i've learned so i'll post there i also have a youtube channel that i
+started a couple weeks ago where i do like slightly more long form content and i talk about these
+sorts of workflows so those are two places you can find me and i'll always try to post all the
+things that i learn and building auto grid in my day-to-day and i try to share all as much as i
+can anyways online nice so i'll put the link in the description below so you guys can check out
+awesome thanks a lot sally for the free time yeah yeah i enjoyed it too

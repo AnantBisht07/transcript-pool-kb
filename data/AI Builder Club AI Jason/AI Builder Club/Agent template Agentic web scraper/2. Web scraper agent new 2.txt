@@ -1,0 +1,52 @@
+# language=en
+# probability=0.9990
+
+You can script website and extract specific structured data that you care about.
+So first I will show you how can you use this template and then we will dive
+deep into every single piece of code.
+So to use that, it's actually pretty straightforward.
+You first need to install a few packages that we're going to use.
+You can copy this, open terminal, and just paste in.
+And once it's done, let's firstly create a .env file and we will
+need to put in a few credentials.
+So we're going to use a few service.
+One is OpenAI, another is FileCrawl.
+So FileCrawl is one of the best web scripting service that is going to turn
+the website data into structured markdown file that we can use as well as LamaCloud API.
+So the reason we use LamaCloud is because LamaCloud has the best PDF
+parser, which means it can extract messy PDF file into very clean markdown data.
+You can create an account there and put in the API key here and in the end,
+we're going to put some API for the Lansmith, which is a platform that can
+log every single larger than you know to call and you can easily calculate how
+much the data is.
+It costs to run each run.
+There are a few different platforms you can choose.
+Helicon has more advanced features like it will allow you to cache
+larger than you model call results, but both should work.
+We can put the credentials in this .env file and then just create a new file
+called scraper.py, and then you can copy paste the actual templates we
+have here into the file and save it.
+So the way you can use this template is that I will explain the code above a
+little bit later, but you can replace the data and add a button to define which
+entity or which website you want.
+To research with and put some special instruction to give agents some
+additional context, and you can even give some bit more instruction.
+Like if you know those restaurant website often has image screenshots
+contain information, then I can give those specific instructions to
+tune the agent behavior and we'll also define the specific data structure
+that we want to capture using the pedantic model, which we'll explain a
+little bit later, the rest you don't need to change.
+You can just do Python scraper.py.
+Then in the terminal, you can see that the agents start working.
+Okay.
+So I'm going to go ahead and create a script and script through the internet
+to get the information that you need.
+The research data would be put into a dot JSON file, which should include
+all the information that is scripted this function.
+You can imagine that you can schedule a script every single day to get
+certain information out if you want to monitor certain website, or you can
+upload a CSV of thousands of entities that you want to research and then
+produce results across them.
+So it's really useful.
+I'm going to take you through step by step.
+How did I create this agent?

@@ -1,0 +1,11 @@
+# Step 1
+
+**Source**: `C:\transcript-pool-kb\data\Master Meta Ads\8. 155 FB Ads Guide 1.0\1. FB Ads Guide\Step 1.txt`
+**Status**: READY
+**Word count**: 1
+**Estimated chunks**: 1
+
+## Stripped content preview
+
+https://youtu.be/Fbbk3kmy3gE
+[...]

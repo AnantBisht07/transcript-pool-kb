@@ -1,0 +1,46 @@
+# language=en
+# probability=0.9995
+
+This is going to be so much fun to share with you because now you get the actual custom GPT
+framework. Okay, so before we dive into what it all means, I want to take a minute and ask you
+to think about what you're going to build strategically. So just as we spent time
+thinking about our program and diving in and really auditing where our clients need us to
+build custom GPTs, we really also want to think strategically and long-term about how we build
+our custom GPTs. So you want to keep strategy, structure, and style in mind. Just as you would
+use a naming convention for files and folders in your Google Drive or in your computer, we're also
+going to be adding structure into our custom GPTs as well. And this is where we're going to take
+that XML, those brackets, that open and close. This is where we're going to take those hashtags,
+and this is where we're going to take those unique delimiters, and we're going to bring it all
+together because now we get to start thinking about the build. And I don't want you to start
+from scratch. So what I've done is I've
+given you the exact framework to follow. And again, I said this before, but I want to make
+sure that I say this again, because the better the structure and the better that we can use those
+simple markdown hashtag languages and make sure that we, you know, use our XML open tag and close
+tag, the better the result that is going to be in the output for the end user. So let's take a look
+at this custom GPT framework. It's pretty basic, and we're going to drop a bunch of information in
+it. And so first and foremost, we're always going to open with the rules. Now, the rules are really
+really important because what they do is it protects your IP that you've built into the
+custom GPT from what they call prompt injection hacks, or basically people who try to get the GPT
+to tell them what the instructions of the GPT are. They're basically trying to steal the
+proprietary information and the prompts that are driving the custom GPT. So we're going to go deep
+into the rules in just a minute. But then after you do the rules, you're going to use that opening
+exact instructions. And between this exact instruction and the prompt injection, you're
+going to use the exact instructions and the closing exact instructions is where all the goodness is
+going to be. And this is where we really get into the nitty gritty. So you've got the exact
+instructions opens, and then you're going to work on the details and the information. And this is
+where you're going to tell the GPT what you want it to do, not necessarily the steps, but what it's
+going to be doing for you. Then you're going to get into that number one, number two, number
+three, number four, the exact tasks that you want it to perform. Okay, the directions, the step by
+step instructions or directions.
+Then after that, you can see these are one hashtag, they're very important. Then the secondary
+hashtag is style and personality specifications. So you can say, and I'll give you examples like
+this is where you're going to talk to it about like how you always want the outputs to be
+friendly or professional or formal or informal or a little sassy, right? You can give it some
+specific instructions. You can also add in disallowed words and phrases because we know
+that sometimes GPTs have a tendency to overuse words like transformational. So we're going to
+tell it not to use those.
+We're going to remind it of some disallowed actions. We're going to give it some consequences.
+And I'm going to explain that a little bit more. And the very last thing is always going to be the
+close exact instructions tag.
+So that's the basic framework. Now, let's dive a little bit deeper into what these different sections
+mean.

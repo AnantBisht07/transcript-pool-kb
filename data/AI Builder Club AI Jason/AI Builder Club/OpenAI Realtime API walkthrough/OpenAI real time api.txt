@@ -1,0 +1,289 @@
+# language=en
+# probability=0.9990
+
+Hey everyone, so today we'll check out real-time API released by OpenAI.
+So this real-time API lets you play around with the models using audio
+and build applications that are based on audio.
+So in short, you can say the real-time API takes an audio.
+But the old way was we used to have let's say the audio from the user or the client
+and a transcription model used to convert this audio into a text.
+Then this text was sent to the GPT model
+and GPT model used to produce some sort of output.
+And that output was again converted to audio using text-to-speech models.
+So here you can see there were like three steps involved.
+But now using just the real-time API, only one step is involved.
+And there are more things to it, which we'll discuss.
+So they've also mentioned some of the enterprise applications that have been using this.
+So one is the Healthify API.
+So basically you can talk to a real-time fitness coaching directly,
+as if you're talking to a real person.
+Apart from that, it was also another application by Speak.
+So Speak allows you to learn a new language.
+And when you want to learn a new language,
+interacting with someone using the audio is the best way to learn.
+They've also mentioned the price of these models.
+So if you want to play around with this, you use this model.
+And the pricing is a little bit high in my opinion,
+but it's open and they are eventually going to use it.
+They've also released an SDK, which is an OCS SDK
+that you can use to build any sort of app.
+They've also released an OpenAI Python version of it,
+but that is not real-time yet.
+And probably in the future, they will release that as well.
+So today, we'll check out some applications which are built using Node.js and Python.
+Along with these, we'll also check out the live demo of this application using the console.
+So when they were building this,
+they basically worked with these two companies, LiveKit and Agora.
+Even if you're doing text-based input-output,
+using some sort of VPA, even if it's streaming,
+that can handle using a static protocol.
+But with audio, audio is a stream of bytes.
+And to handle a stream of bytes, usually you use WebSockets.
+But from engineering point of view, WebSocket isn't the best choice for this
+because there's some sort of packet loss.
+Things are going between server to server.
+WebSocket is a good one for audio handling.
+But if it's server-to-client, which means from OpenAI server to your application,
+to the end user, then WebSocket can cause some packet loss
+and it can create some issues.
+So to tackle this, OpenAI uses another protocol called WebRTC.
+And an optimized version of WebRTC was already handled by LiveKit.
+And they basically used some sort of interaction,
+like LiveKit as the basis for this one-on-one interaction using the audio.
+Along with that, they also worked with Agora.
+I guess they worked with Agora to reduce the usage.
+Along with that, they also worked with Agora. I guess they worked with Agora to reduce the usage.
+Along with that, they also worked with Agora. I guess they worked with Agora to reduce the usage.
+So that's the latency and also adding some sort of emotion,
+which we'll see later on, and also noise suppression in the packet.
+So if you want to basically check out the API,
+the API is pretty simple, at least the Python API is pretty simple.
+But if you want to check out the Node.js API, it's a little bit complex
+because it's not as easy as handling text.
+Now, if you check out the simple, let's say, Python API, Python API is pretty simple.
+It's basically just a simple API.
+It's basically just a simple API.
+It's basically the same as that of Text1, but here you see another argument called modalities,
+where you'll mention what sort of modalities you want.
+Is it just text output you want, or do you want audio as well?
+So if you want audio, you can select add audio as well,
+and then you'll get the audio file as bytes, which we can then save it to our Wi-Fi.
+And to have a multi-turn conversation, they have also added how to do that.
+So basically, whenever you receive an audio output, you receive an audio ID as well, which you can use as well.
+So basically, whenever you receive an audio output, you receive an audio ID as well, which you can use as well.
+So basically, whenever you receive an audio output, you receive an audio ID as well, which you can use as well.
+So basically, whenever you receive an audio output, you receive an audio ID as well, which you can use as well.
+And then you can then plug in and send it back to the server, so that you don't have to repeat.
+And what all modalities are supported by this model are mentioned here.
+You can put in text in, which is like the basic one, and get the text and audio output back.
+You can also put in audio.
+You can get text and audio back.
+And mostly all the possible combinations that you can expect from an audio-based model.
+And the real-time API for Node.js is a little bit complex,
+but they've released the SDK so that you don't have to handle a lot of things.
+So the SDK,
+they have released how to play around with the WebSocket.
+WSS means Web Sorting Protocol.
+So how to play around with the WebSocket, they have released an endpoint,
+which you can use by putting your API key as usual.
+And when you're working with audio, it's not that simple as text, right?
+Because possibly when the system is talking,
+you want to speak something as well, right?
+And when you're continuously talking and trying to be real-time
+when you're working with audio,
+like certain methods that need to be
+used to handle the input bytes and the output bytes.
+So you can check out the API over here.
+It's pretty basic.
+But if you want to go into more complex things,
+then they have mentioned all the events that are being released when you work with audio.
+So with text, it's pretty simple, right?
+But in case of audio, you have to handle all of these.
+So these are the events that you send to the server, basically the client events.
+So what happens is if there's a certain session update,
+then you need to update the server.
+If there's an audio buffer going on,
+then you do admin the new byte,
+or let's say a small chunk of your current audio to the existing audio byte session.
+And along with other things, other events are available over here.
+And server also sends you all of these events.
+So these events can be, is let's say a system speaking or not.
+If it's speaking, what bytes, audio bytes are coming from the server.
+If conversation is created, session has been updated,
+all of these stuff are available over there.
+So if you want to go deep dive into build some sort of application,
+then you can check out this.
+Otherwise, we can just hop over to the real time API demo and see how it works.
+You can just go to platformopena.com,
+playground, real time.
+And here you can just start a session and play around with it.
+So let's start a session with, hey, how's it going?
+Hey there, how's it going?
+I'm doing good.
+How was your day?
+I'm doing great.
+Thanks for asking.
+What's up?
+Can you tell me about real time API?
+Sure.
+Real time APIs allow applications to-
+Thank you.
+You're welcome.
+If you have any more questions, feel free to ask.
+So in the last question, if you saw, I didn't complete the response,
+but I started speaking.
+So that's what real time is.
+And if you want to basically change the voice, you can go to console.
+These are configurable using the API as well.
+You can specify the voice you want.
+You can also change the system prompt and you can play around with the model configuration.
+I hope you know what temperature and max open is.
+So if you want the model to be more creative, you increase the temperature.
+And if you want the model to be very deterministic,
+then you can just set the temperature as zero.
+In this case, I don't know if it's why it's not possible,
+but you can set it to zero.
+So this is the whole thing about real time API.
+And now we'll check out some,
+some demos.
+I will use this console that is being released by OpenAI.
+OpenAI is using this SDK that is Node.js SDK for,
+to build the applications basically.
+They might release a Python SDK in future,
+but right now the only Node.js SDK is available.
+So to play around with the console,
+you just git clone this repository, which will see you.
+So what do you have to do?
+You just git clone, copy.
+And when you press enter, it will clone it.
+And then you can just cd into the console and just start playing with it.
+Since this is Node.js application, you need to install Node.js for it,
+which you can go over and install this.
+So just follow the instructions over here and
+just install Node.js on your system based on which system you have.
+Once you have it, Node.js also installed a package manager, which is called NPM.
+So to start with this, they also mentioned everything over here.
+To install the packages that are required to run this locally,
+you just go and type NPMI, which is NPM install.
+And to start the server, you just do NPM start.
+So I've already installed everything.
+So I am not going to run NPMI, I'm going directly to NPM start.
+So NPM start will open up this.
+It will ask you for your API key over here,
+which you can change if you want.
+So let's go and get the API key.
+And we'll paste it.
+Paste it over here.
+Okay.
+So along with, I forgot to mention one thing.
+This real-time API also has access to function calling.
+So function calling, make sure your application can interact with some sort of functions.
+Calling some sort of API, or maybe you want to interact with the web,
+or you want to do crazy stuff.
+So basically connecting your model with outside world in any way possible.
+So this application also has function calling enabled.
+It's mentioned over here.
+Let me show you.
+Yeah, this one.
+So in this case, it has a tool that is called get weather.
+So basically this application is like the base application on the console that you can pair on with.
+So you can talk and like have a normal conversation with the application,
+or if you want to get weather of a specific location,
+then it basically calls the get weather function based on what you need.
+So if I ask for weather for a specific location,
+then it just goes and get fetches the weather of that.
+So it just takes place and gives you the audio code of it.
+So we'll try this.
+And also it has both manual and WAD mode.
+Manual mode is pretty simple.
+You open up our web socket connection.
+Hey there, how can I help you today?
+And you can push to talk.
+So push to talk means you'll say something like, I'm good, how's your day?
+I'm just a bunch of code, but I'm having a great day helping out.
+What about you?
+How's your day going?
+Yeah, so it's pretty basic.
+Okay.
+So if you see, you need to push to talk to it.
+But if you go to WAD mode, WAD mode is basically real time.
+But real time, you can just have similar thing what we saw over here in the background.
+So let's try this as well.
+Hey, how's it going?
+Hey, things are going well here.
+How about you?
+What's your weather in New York?
+Sure, I can help with that.
+Could you tell me the name of your city
+or share your location?
+It's New York City.
+The current temperature in New York City is around 11.8°C.,
+with a light wind speed of about 7.1 km per hour.
+How's that for sweater weather?
+So if you see over here,
+these are all the events that we mentioned before in the API.
+Which are logged over here.
+And if you want to play around with this and see how it works,
+you can see it over here. The client events are mentioned when you're sending something
+and server are like the response that you get. So delta is like the chunk of audio that you get
+which you can play instantly. Along with that, if you see over here, there was a function called
+getWeather and it called the getWeather function and got this kind of output from the function
+and evaluated this output using the GPT model internally and gave you the proper response.
+So this is how the function calling works. We'll also check out a version of this function calling.
+Basically, we'll try to replicate what speak and try to learn some Spanish.
+So I've already created this app translator. So in translator, what I did was I removed this
+tool. This tool is like the basic one, which is saves in the memory. But otherwise, I've removed
+the other tool. I've changed the instruction, which says you're not a Spanish-speaking
+translator. So I've changed the instruction, which says you're not a Spanish-speaking
+translator. Teacher was going to teach Spanish to English-speaking users and teach your users
+Spanish. Let's just start the application. Now, if you see the weather thing has been removed
+and we'll just, it's just an AIS translator. So let's try it out. We'll reconnect the WebSocket
+connection. Hola. Hello. Are you ready to start learning Spanish? Vamos a aprender
+español. Yep. Can you teach me Spanish in a business environment? If I'm working with my
+colleagues, how should I greet them? Of course. In a business environment,
+it's important to use formal greetings. You can say buenos dias, good morning,
+buenas tardes, good afternoon, buenas noches, good evening. For a more formal approach,
+you can add the person's title or surname. Buenos dias, señor, señora, apellido.
+Good morning, Mr. Mrs. Remember, in Spanish. So this is how you can change around with it and
+just replicate speak and maybe create any sort of application you want. There's another application
+that I would like to show you is customer support. So let's say if you're talking to
+any customer support executive and you need to know the location of a nearby Apple store
+from your location. And it's a pretty basic task, right? So basically, you can create a tool.
+That says the name is get nearby stores, you define the description, you define the inputs,
+which takes here it takes latitude and longitude, and then gives you the nearby location, maybe the
+top two locations or whatever you want. So this function has the logic of giving you the nearby
+location based on this latitude and longitude. Here, I've added some dummy data, I'm not calling
+any maps, APRs, anything like that, which you can do. And then gives,
+we've backed the user this functionality using just the audio. So let's try this again. Let's refresh and let's connect.
+Hey, there. How's it going?
+And what can I help you with today?
+I'm doing good. How are you?
+I'm doing great. Thanks for asking. What's on your mind today?
+I live in New York City. Can you help me with the nearby Apple store location?
+Sure.
+The nearest Apple store to you in New York City is the Apple Fifth Avenue,
+which is about 6.37 kilometers away. How can I assist you further?
+So here, if you see, I mentioned I live in New York City, and can you help me with the nearby
+Apple store? So location, I mean, these are latitude and longitude, possibly for New York City.
+And then it just uses the dummy data to find out which is the nearest one based on this.
+So finally, it gives you, okay, this one is the nearest one. And
+then you can go in to whatever you want. So a basic function can enable a very good functionality of any sort of agent that you want.
+So yeah, this was the demo for Node.js. Let's check out the demo for Python as well.
+So Python demo is going to be very basic, because Python doesn't, I mean, right now, the SDK is not released for Python. But you can just use what we discussed to generate any sort of output, like if it's not real time, you can use it.
+So here I have a streamlit app. So in this streamlit app, similar to getting like an AI translator who's going to teach you Spanish, but it's not going to be real time. And overall logic is just here, you record some audio, and if there's something in the audio, you send it for further processing. And once you get the response, you pay it. And here, just use extending the audio bytes and encoding string, calling the open AI, API, and then whatever the response it is getting.
+It is converting it to wave bytes, and then we are just paying this wave after that. So let's try this out to run the streamlit application. We'll do this. But before that, I mean, just like Node.js, you need to install some packages. Here, we just need these three packages. One is open AI, second one is streamlit. And third one is the audio recorder, which is just an extension for streamlit to record audio. So let's try this. We'll record something.
+Hey, can you teach me Spanish?
+So if you see, it's quite slow, right? Because it's not real time. And we are basically first recording something, sending it to the open API, which is again, not real time, and then receiving the full output, and then displaying it. So a lot of latencies mentioned there. Hey, can you teach me Spanish?
+Of course, I'd be happy to help you learn Spanish. Where would you like to start? We can begin with basic greetings, common phrases, or anything specific.
+Yeah, can you teach me how to greet someone in Spanish in a business environment?
+So this is again, my audio input, which is being sent to open AI, and I'll receive some audio which will play.
+Certainly, when greeting someone in a business environment in Spanish, you should keep it formal.
+Here's how you can greet someone. Begin with a greeting.
+In the morning, you would say, buenos dias. In the afternoon, buenas tardes. And in the evening, buenas noches.
+Two, follow with a polite inquiry, such as, como estas usted? How are you?
+Yep, so this is like the demo for audio, or real time audio with Python. And you can build any sort of crazy application that you want, if you have anything in mind.
+But ideally, to leverage the full potential...
+of audio, real time API, it's best to use Torchers right now, at the moment, to make sure your application is real time, and your users have a really good interaction when they play around with your application.
+So yeah, that's all for now. In future, if more things come up, we'll release content, we'll release more demos, we'll release more classroom videos on how to use real time API. And if multimodality is coming, we'll release videos as well for that.
+So, thank you guys.
+That's all for real time API, and have a nice day.

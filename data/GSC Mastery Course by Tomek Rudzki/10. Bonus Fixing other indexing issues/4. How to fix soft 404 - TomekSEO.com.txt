@@ -1,0 +1,54 @@
+# language=en
+# probability=0.9990
+
+So now let's discuss soft 404.
+So basically at the first look, it seems everything is fine with the page.
+It returns 200, okay.
+So yeah, everything is fine, but somehow the content is missing or it's extremely low quality.
+And as a result, the page is not indexed in Google.
+And where to check for affected pages is the same for any indexing problem.
+So when you click on indexing pages and then you select soft 404, and then you can see
+a sample of affected pages up to 1000 URLs.
+And the most common reason is low quality.
+So if you want to get indexed, you need to work on quality, but oftentimes even high
+quality pages can be affected by this.
+This is very issue.
+And this is the perfect example, Disqus.com, how users see the page, everything is fine.
+How Google bot sees the page, empty page.
+And the reason is that Disqus.com is using improper JavaScript SEO implementation.
+So even if the page is very high quality, Google thinks there is nothing on this page.
+Page can be classified as soft 404 because Google's heuristics went wrong.
+And here is a perfect case from Martin Split from Google.
+It may happen that you are writing an article about error pages in general, and you cannot
+get it indexed just because Google's heuristics misdetect your article based on the keywords
+that you use, like error page, there is nothing here and things like that.
+So yeah, you need to be careful when, if your page has phrases like this, page not found,
+out of stock, we couldn't find any matches and zero results found.
+So there are three reasons for soft 404, low quality, like it's obvious.
+Problems with JavaScript SEO, this is still a big thing.
+I have a separate module on JavaScript SEO, so we'll do that step by step.
+And yeah, this is the latest Google algorithm wrongly classified the page.
+Yeah.
+And how to deal with.
+Yeah.
+How to deal with soft 404, well, it's, it's quite slow.
+So first you need to review the list of affected pages.
+This is the list of affected pages, and then you need to review that list.
+So if the page is not important, then you don't need to care.
+But if it's important, then you need to open the page in your browser and see if, if the
+content quality is good, then you need to check how Google renders the page.
+Using mobile friendly tester.
+And also you need to check for sentences like product not found 404 on the page because
+Google heuristics can classify your content as soft 404 based on the keywords that you
+use.
+And if content quality isn't good, then you need to decide.
+So this is the overall algorithm that you need to use in the case you are affected by soft
+404.
+And especially I would focus on this part because if the content quality is good, then
+it needs to be indexed and you need to understand why it's not indexed and you can check how
+Google renders your page.
+And if there are some sentences that may Google things that, okay, this is soft 404.
+Yeah.
+I think this part is the most important one.
+Yeah.
+Yeah.

@@ -1,0 +1,278 @@
+# language=en
+# probability=0.9961
+
+we're at day four and this is where it starts to get exciting so are you ready for the fun part
+we've set up the calendar we've set up your pipeline we've set up domain we've published
+the domain integrated instagram facebook all of that jazz and stripe now we can actually start
+getting into the fun part which is going to be this right here we're going to be uploading leads
+and i'm going to show you how to scrape leads and i mean some resources you can watch to learn how
+to scrape leads in the classroom then we're going to be uploading it to your pipeline and
+seal them very simply it's not confusing it's really easy then i'm going to be walking you
+through some automations just to increase your learning curve and for you to get a grasp on what
+you can sell and use yourself to get clients and then we're going to be launching and i'm going to
+be showing you how to yeah actually send your first campaign out whether it's emails sms calling
+everything like that um so let's jump straight into it so the first thing we're going to be
+doing this is where we left off in day three
+if you remember we actually connected our stripe so you should have that good to go now we can go
+into contacts and the first thing we're going to do is actually upload leads into the cr burner
+just like this now how you would scrape leads there are a few ways now you can actually go
+into the seven figure foundations module and watch this video right here which is two new
+lead generation strategies i basically walk you through a way in which you can scrape google maps
+phone numbers emails facebook pages everything like that and that's amazing you can use that
+method and there's actual timestamps right here or you can use lead hunter to make it really quick
+and easy i've just put a search out in lead hunter for fitness coaches for facebook so it's going to
+give me their facebook url and also their email so let's just download this very easily you can
+see that it's downloaded it and then in terms of uploading that into goal level all you need to do
+is actually yeah click on this button right here which says import contacts once you click on it
+you're going to upload a file now it's very important you follow this correctly so once you
+click on next you can see that it's going to make you map the fields so what this means is it's
+basically aligning the actual column with the correct field so for example this is i believe
+their name so yeah their name is andrea morgan nutrition
+obviously online health coach their url is this so this could just be there let's go down here to
+try and find um yeah we could just put it as like their website this can obviously be changed and
+then this is their email super important you need to map that correctly so that's obviously
+the email and obviously if you use apple find stuff you'd use the exact same thing obviously
+you'd have their phone number and more information so you can put that down here so if this was their
+phone number you would obviously prefer number and so forth um and this is obviously their phone number and so forth um and this is obviously their phone number and so forth um and this is
+really important for giving you more options to personalize your campaign in terms of outreach
+so yeah that's that you can click don't import unmatched columns now this is very important
+once you get to this stage you can obviously call this whatever you want you can call this
+first campaign very easily but very importantly we want to click on advanced right here
+and what we want to do is actually add a tag now this tag is going to be called cold leads
+so cold leads because that's obviously what it is now a tag is basically a way of organizing
+your crm or your client's crm now the reason you'd want tags is because let's say you upload
+leads from lead hunter as an example which you get access to and then let's say you
+uploaded or let's say you had your youtube content and you were doing lead magnets and
+created a funnel like what i showed you in the prior videos you wouldn't want to mix the
+cold leads with your warm leads so if you can have a tag that says cold leads and then like warm
+leads you would then know where the leads came from so it's not going to get confusing and
+likewise we actually use tags when i had multiple sdrs sales development reps basically cold callers
+but more for doing a triage call to qualify the lead and then book them in for an appointment
+we had multiple sdrs multiple callers in the crm
+the same leads we would use tags to actually identify which lead let's say sam has called
+as an example versus john so that would tell the other callers that the person has already
+called that person the prospect so tags are amazing 100 you should use tags um like what
+i'm showing you right here and then very easily we can actually click submit just click confirm
+click submit and what that
+is going to do is if you refresh it in a second we can actually remove this i don't know why that is
+on there um so i think just like that it's actually already you can see it's done the date
+cold leads amazing so now this is perfect because you've imported leads into your sub account but
+we're going to take it a step further what we're going to do is actually go to automation
+and we are going to create
+a workflow so obviously you'll see way more automations in your sub account because
+obviously i've given you um a bunch and what we're going to do is actually have a trigger
+and the trigger is going to be contact tag so what this means is that we can start an automation
+whenever a tag gets uploaded as cold leads so whenever you import yeah your leads it's going
+to do this now obviously make sure you do this automation before uploading leads but let's just
+select cold leads
+and for those that know a trigger is how you would start an automation
+so you can't just start an automation out of thin air there has to be a trigger whether it's
+a form being submitted you know whether it's a contact tag being added whether it's a new
+pipeline stage so i'm going to show you how you do this in a second but let's um yeah let's say
+the contact tag is uploaded what this is going to do is actually put let's do um pipeline
+stage i think it's um what is it i think it's opportunity actually so create update opportunity
+and guess what we can actually put these into our pipeline that we created in the prior video
+so let's select the pipeline uploaded leads opportunity name we can just call this um
+yeah i don't know let's call this lead opportunity source you could put lead hunter because that's
+where you got the leads from and this allows you to split sets different stuff lead value this would
+come later down the road once you actually understand how much you make per appointment
+and you can calculate how much you make per appointment um after you get clients because
+let's say you have a 10 closing rate and your offer is 1 000 per month that means you make
+a hundred dollars per appointment so if you upload 100 leads the lead value would be yeah how much
+you'd make per appointment so 100 you could actually put each lead as one dollar which is
+a good um yeah
+mental thing to do but nonetheless you can put this as whatever you want or leave it blank
+um i recommend just putting let's say a hundred dollars because that's how much you would make
+per appointment so i think actually you don't need the dollar sign so then once you click save
+now make sure you publish this what this means is that whenever in the future you add leads like
+what i showed you with the contact tag as what you put it is going to put them into the pipeline
+so that is amazing because what that means is when you go to opportunities obviously you upload the
+leads after like what i said you would have all your leads right here and then what that means
+is when you call them you can very easily just put them into the call section and then guess what
+you can actually go into automations again and create an automation for this next stage just
+make sure you name each stage so it's not confusing and then you can actually put it
+into a folder which i'll show you how to do in a second but let's say
+we can actually have the trigger as opportunity or let's do stage so i believe pipeline stage
+changed so let's do um yeah let's do in pipeline this pipeline i filters let's do assigned
+oh no maybe not assigned maybe it's a pipeline stage we can do called so this means that whenever
+we put a lead into the called stage and i'm going to be walking you through this in a second
+you can actually have the trigger as opportunity or let's do assigned so i believe pipeline stage
+on how this works but yeah whenever you put a lead into the called stage of the pipeline
+you can now get it to do whatever you want this which this is insane and this is the difference
+between yeah a zero dollar per month agency and a 50k per month agency they have these
+things in place so now let's say when you call a prospect what you could do is i mean you could
+do multiple things um but yeah you can get creative with this you can actually add a tag
+button and then yeah once this happens it can do something like let's say send them an email right
+which would be really cool so we could have something like send email or send sms as well
+so whenever you we can actually do both i'll show you how to do that in a second you put your name
+and guess what because you've added your email in the videos prior i think it was day two that we
+added the video uh sorry the emails you can then just put your name this would be like charlie
+barber you can put the email which is the email that you connected to the email and then you can
+send it to high level earlier the subject line could be something like i don't know a question
+um like yeah it could be whatever i mean you can yeah go into the classroom and go for the
+appointment setting module but the point is you can put a subject line and put some copy here and
+then what that means is whenever you call a prospect whether they answer or don't answer
+it's going to send them an email which is amazing so let me just put something random there just so
+you can put something that you wanted to ask and then smoothly sometimes the video comes back
+or it went um i don't have time to apply or it could be something else i think it's gonna okay
+and then what we can also do is send them an sms so this sms could be something like hey um just
+try to ball about a potential
+opportunity
+another thing you can do is actually a voicemail right there. So obviously you can do SMS, you can
+do voicemail, but you get the point. You can do a bunch of cool stuff and this can actually be
+your file. You can do some really dope stuff if you fill this out and spend maybe 30 minutes
+creating your pipeline and then automations within each stage. So a huge example of this,
+obviously you would call this like, I don't know, like stage two of the pipeline, click save.
+And then if we go back a second, I don't know if I did save the other one. So yeah, you can see
+this one right here. This would be stage one. So let's, let's rename this workflow and call it
+stage, stage one. And then what you can do is I highly recommend creating a folder and you can
+call this like outbound pipeline, something like that.
+Click create. And then what you can do is obviously put these into that folder. So boom, move
+here. So that's the first one. Then do this one. Obviously make sure you publish it if you are
+going to actually start executing and then move to the folder. So you get a point. And what you're
+going to do is create an automation for each stage of your pipeline. So obviously I don't
+want to spend 30 minutes on this call doing it because I think you understand the basics of how
+this would work, but you basically have the trigger as yeah, the,
+the cold leads trigger for the first stage. Once you call them as an example, obviously it could be
+an email. Once you email them, you have automations that do something else once they pick up. And then
+the most important one is that you set a stage or you set an automation for when they book an
+appointment. So what that would look like is in your automations. If I actually go into a different
+sub account, let's go into this one because you will have certain automations in your sub account.
+The, obviously I don't in the support one. So you'll be able to see that if you go down here
+to, I believe, let's go for, it could be this one. No, it's not that one. It is, I think it's
+the high ticket funnel workflows. So let me try and find this. If I can't find it in here,
+let me just search for it. That would be easier. High ticket. So I do have the high ticket funnel
+workflows one. So this is the appointment confirmation. So what you can do,
+is you could actually build it ourselves. So whenever someone books an appointment,
+so the trigger would be appointment status. And then you select the yeah, then type in calendar.
+So this would be joined in the Charlie's calendar appointment stages is confirmed. So whenever
+someone books an appointment, you can actually have whatever you want to. So this could be,
+and you can do this from blank if you really want to. You could very easily just create new workflow.
+flow start on scratch have the trigger as appointment confirmed like what i just showed
+you um so you can just search for appointment uh status yeah you do what i told you with adding
+filters um in calendar obviously your calendar boom you'd select appointment status is yeah
+confirmed and obviously you can do it for cancelled you can do it for no show everything
+like that and then this could be something like send them an email and you can basically send
+them your two-step your the url to the two-step landing page so they can actually watch a video
+before meeting with you which is amazing that's what i told you to do and you know obviously you
+put them into a sequence obviously you would want as a rule of thumb you can write this down
+you would want probably two email reminders one when they book and one 24 hours before and then
+one maybe the time of the meeting and then you'd want two to three sms reminders so that could be
+an hour before and then when the meeting is i think that's perfect
+but definitely have free email reminders free sms reminders which is really easy you can just
+add it right here um i think you should now understand how to actually add yeah email sms
+just make sure you um yeah do it so it's published and then the first thing i'd actually
+add if i was doing this would be send an intel notification so yeah you can just do like an email
+from your name or like from your email to like
+your custom email and then what this would do is send you an email whenever a prospect books an
+appointment if that makes sense so that's just to remind you and obviously you can do sms and stuff
+like that and then you would start the actual post booking reminders which is crucial to actually
+increase ship rates so all of these things are super sick and then what this means is if we go
+back and we go into let's say the sub account that we were just in i think it was this one
+you are now starting to build out your pipeline
+and actually build up the automations within the pipeline um so what this means is that yeah it's
+going to really not let you lose any leads in the process so yeah obviously once they book an
+appointment you would have the reminders like what i showed you just then and then obviously
+once they get cash collected you would start the onboarding workflow and yeah i would probably i'll
+probably put a video below this um or in the same module you're watching this where you can actually
+pipeline. But that is super cool as well. And what you could do is that when you get
+cash collected, right, so you'd basically build an automation for I think this is the
+fourth stage. But hopefully this is making sense. You create an automation for each stage
+of the pipeline, just to really streamline things. But let's say the trigger is invoice
+paid. So invoice, and then this could be paid. So save that as a trigger, you can then
+actually add them. So you would put stage. Well, I think it's an opportunity. So my bad.
+Create an update opportunity. In pipeline this one, you could let's do cash collected
+because that's what they've paid.
+And then
+what you can do is, I believe, or maybe it's, yeah, allow opportunity to move into any previous
+I'm trying to think which one it is. So my point is that you can actually, I think that's
+the wrong one. If we go over here, I'm trying to you'll be able to see all of them right
+here. I think it's, let's just search for pipeline. So I don't see why stage. No, I
+don't.
+It wouldn't be sage, it'd be opportunity. Yeah, so what you can do, actually, to make this really
+easier, you can actually just have a contact tag. So add contact tag. And then you can actually
+have this as like, onboarding. So then what that means is also you'd publish it, whenever they pay
+the invoice, they're going to get added as a tag in the CRM. And that is obviously going to remove
+them. So you can click remove.
+And then you'd remove them from cold leads, because you don't want to keep pitching them once they become a client or customer. But now once you've done this, that can actually trigger if you click publish, that can trigger a different workflow. So obviously, yeah, when they pay the invoice, they get added as a tag called onboarded or something like that. And now you can actually create a new workflow.
+Cooled? Yeah, let's do a tag. So contact tag. And look at this tag added could be onboarded. So whenever they pay an invoice, they get added as
+that tag, and then that spike starts this workflow right here, that would basically put them into your onboarding pipeline. So hopefully this is making sense. And you can play out of
+this and the task that I need you to do. So you've watched this video, what I need you to do is upload a file and then I'm going to input this changes in there.
+And then once I good, that's good.
+óstale
+move down.
+where you want to do and I quickly pull things under exit.
+And then once you're done, you don't need to worry about it. So for our case, I'm just going to pause here a second while this thing is 방 as I'm moving over to the sharing emails that I want to save.
+upload the leads into your CRM, like what I showed you right here, make sure they get added as a tag
+as well. I then need you to obviously make sure you connect the automation beforehand, before you
+upload the leads, so that these leads get put into your pipeline, and you'll be able to see all your
+leads right here, just like what I showed you in my pipeline that has like a million AUD, no, a million,
+I think a million Australian dollars in. And then once you have all your leads right here,
+I now need you, as I explained, to create an automation for each stage of the pipeline, that
+basically allows you to nurture, increase share upgrades, things like that, hit them with different
+touch points, so once you call them, maybe it sends them an SMS, a voicemail, and an email, that is what
+I need you to do. Very, very important. And then once you've done those different stages, and maybe
+you've spent 30 minutes building out the automations for each stage, hopefully this makes
+sense, it will only make sense once you actually do it, and then I need you to create an onboarding
+pipeline as well, which I'll put a video below, or in the same module as this, maybe it'll be a bonus,
+which is pretty exciting, but I'll explain how you'll do that in a second, or not in a second, but in the next
+videos, but hopefully this makes sense. Just to recap, because I'm going to recap it again, because I don't want you to get confused,
+yeah, upload leads, like what I showed you, create an automation that basically has the tag as the
+trigger, that then puts them into your pipeline, which you should have created in the prior video,
+and then just create automation for each stage of the pipeline. And now, what you can do is, once you
+have that set up, obviously don't do this before you've done all the automations in the pipeline,
+you can then put these leads, select, select, all you can do is you can actually filter by a certain
+tag, so let's do cold leads, because obviously you wouldn't want to send emails to, like, onboarding
+people, as an example, and we can actually select the people that we've got right here, so let's just
+say it's 20, and you can basically put them into an automation.
+So, if you click on this, click okay, proceed, put them into, as an example, the world's best email sequence,
+you can add in trip mode, the action doesn't matter, start, you can put the date that you want it to
+start on, so obviously I recommend doing it between working hours, typically the morning would be
+best, so maybe 7am, 8am, 9am, because that's when, like, business owners are going to be checking the
+emails, first thing in the morning, and you can select dates, as I just mentioned, batch quantity,
+I wouldn't recommend sending more than 60 per day on your new email, you can actually start with maybe,
+like, 30, I think, would be reasonable, and then increase by 5 each day, that is probably what I
+would do, and then repeat after one day, and then you can actually make sure you process between
+the hours that I mentioned, so maybe, like, 6am to, let's do, like, 7, yeah, let's do, like, 7.30,
+and then once you add to automation, it's then going to add these leads, which are cold leads,
+because that's what,
+the tag is, and it's going to put them into an automation, like, this one, as an example,
+now, obviously, if you don't have, like, an email sequence, or an SMS sequence,
+you can just message Altus proper posts in the community, actually, and we can just add this
+into your sub-account, you should already have this in your sub-account, just make sure it's
+published, and make sure you tweak the actual copywriting, so you can see that this is an
+example of an actual really solid email sequence, that you can convert leads into actual customers,
+or appointments, so the subject line could be something like, message for Charlie, and then
+the email could be, Charlie, comma, I noticed you were on YouTube, and I've got to say you're
+dominating the niche, so it's very plug and play, like, you basically need to, yeah, very easily
+put a common platform that your niche spends the most time, so if you're helping, like, people in
+the info space, or online coaches, YouTube would be a big platform, or Instagram, so you could say,
+I noticed you were on Instagram, because every online coach,
+on Instagram, well, let's say you're working with roofers, you could say, I noticed your Facebook
+business page, or your Facebook business profile, you get what I mean, it's an evergreen, evergreen
+meaning you do it once, and it's the same for everyone, but it kind of resonates, because
+everyone has that in the niche, and then you could say, yeah, you're dominating the roofing
+space, or coaching space, something like that, and then you have your offer, so this would be your
+plug and play offer, ideally similar to what you have as your landing page headline, and then we
+could use an easy call to action, which is, you're going to send them a video, and something like
+this, so that's a first email, you're just getting your offer across really easily, it's short and
+sweet, and then it's going to wait 26 hours, and then you're going to have system-proof, and
+obviously, make sure you put your email here, and your name on all of these emails, but yeah, you
+can see that this would be, yeah, system-proof, and once again, it's going to do the same thing,
+wait, do the same thing.
+So this would be like a mistake.
+So this would be like a mistake.
+So this would be like a mistake.
+want to have about 10 to 15 emails in the sequence and you can obviously customize this spend a good
+good 45 minutes to an hour working through this and making sure that you filled in the blank
+templates and then yeah you don't actually need a trigger because we're putting leads into this
+from the leads you uploaded earlier so hopefully this makes sense this could be an sms one and an
+email one so you could put them into two different automations that's totally cool i do that over
+time but yeah you should be able to create the automations for each side of the pipeline
+customize this upload leads and then put leads into the workflow so that is your task i need
+you to put leads into this workflow and create the automations yeah hopefully this was valuable
+this was a bit of a longer video so it's starting to get a bit more complex but hopefully you're
+learning the platform you're actually taking action whilst i'm explaining otherwise it's not
+going to make sense and you'll be overwhelmed but nonetheless
+we're here to help well done for making it this far give yourself a pat on the back
+and i'll see you in the next video you're almost there keep watching and have an amazing day

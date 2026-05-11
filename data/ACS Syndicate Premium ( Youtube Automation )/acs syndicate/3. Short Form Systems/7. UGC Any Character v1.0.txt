@@ -1,0 +1,169 @@
+# language=en
+# probability=0.9990
+
+Hey guys, this is going to be the quick setup guide for the UGC character TikTok ads for TikTok shop affiliate.
+Alright?
+So, we're just going to go through these purple notes one by one until we've authenticated everything.
+And my aim for this is to be as quick as possible.
+If you need a more in-depth explanation, you can come over here to the full YouTube video where I go over everything and how everything works.
+So, first is Telegram.
+So, you're going to need to search Botfather on Telegram.
+Right? There's a search bar.
+Search for Botfather.
+Once you're on Botfather, you're going to want to type slash new bot to enter.
+Choose a name.
+I'll just call mine TikTok.
+Choose a username.
+TikTok.
+It needs to be unique.
+So, you can put whatever though.
+I'll just put.
+TikTok.
+A bunch of numbers.
+And then bot.
+Bot has to be at the end.
+Hit enter.
+And that will give you an API.
+So, an API key.
+You're going to want to click on that.
+Alright?
+And yeah, sorry.
+You will need the Telegram desktop app.
+I mean, you could do it from your phone too, but it would be a little bit tedious.
+So, once you've copied your API key, again, you can access the Telegram desktop with this link right here.
+What you're going to need to do is open up.
+You're going to want to open up your Telegram trigger, click here, click create new credential, paste it in here, and hit save.
+Then you're going to need to come into here, into bot ID, delete this, and paste it in right there.
+Next, you're going to need to come down to the final video over here.
+Click on credential to connect with and make sure you pick the same one that you just created.
+Alright, so that is everything for Telegram.
+Now, for OpenAI, you can access the OpenAI API right here.
+So, this is the OpenAI API.
+Once you are logged in, you can click settings.
+And then you're going to want to click on API keys over here on the left.
+And then here is where you can create your new secret key and copy it for inside of NNN.
+And then on the left, you have billing right here to add credit, of course.
+If we come into NNN, as you can see, analyze image.
+We're going to click here, here, create new credential, and paste our key right there.
+And then hit save.
+And that is OpenAI done.
+Then we have Anthropic for the chat model for the two agents.
+So, we are going to come to this link.
+Anthropic.
+API.
+Which should bring you here.
+Then you can click on API keys.
+Over here, API keys.
+And this is where you can get your API key.
+It looks like it's not going to load for me.
+But essentially, right here, it will say create new key.
+You create your key.
+And there's also the billing over here to add credits.
+Right?
+Billing.
+But it will say create key.
+You click create key.
+You copy it.
+Bring it into NNN.
+We're going to open this up.
+Anthropic.
+Click here.
+Create new credential.
+And then you paste it in there.
+Making sure that you also have credits on Anthropic, of course, as well.
+That is everything for this note right here.
+Then you have EAI.
+So, for key AI, you can click right here.
+And that will bring you...
+To key AI.
+Make sure you log in and everything.
+And then, again, it's a pretty similar process.
+You have the billing.
+So, you want to make sure you have a good amount of credits in here.
+And then on the left, API key.
+Right?
+API key.
+And then you can click create new API key.
+Copy this right here.
+And that will give you your API key.
+So, now we can go back into NNN.
+And then we're going to...
+Open this up.
+And then we're going to click here on Hederoth.
+We're going to go create new credential.
+We're going to type authorization.
+Exactly like that.
+With a capital A.
+Then we're going to click expression.
+Type bearer space.
+And then you can paste your key right there.
+And then hit save.
+And that will authenticate key AI.
+Then we can easily just come over here to get VO3.
+Click that.
+Under Hederoth.
+Find your authentication that you just did.
+So, I named mine key AI.
+When you're creating it, you can name it up here in the top left.
+Pick the same one.
+And that will authenticate it for both of those key AI nodes.
+Then finally, we have just these four HTTP requests on the bottom here for file AI.
+So, you can come to this link for file.ai.
+And then once you are signed in here in the top right.
+Click save.
+And then...
+Make sure you add some credits.
+Yet again.
+On here.
+To be used.
+And then you can click on API keys right here.
+Click add key.
+Copy your key on file.
+You can only copy it once.
+So, maybe write it down somewhere.
+And then once you've copied it.
+Come back to N8N.
+Open up this node right here.
+Let me just double check.
+Yes, this one.
+You can see it here as well.
+So, if we open up this node.
+Hederoth.
+Create new credential.
+Authorization.
+And then this one.
+We click expression over here.
+Key.
+Space.
+And then you paste it in right there.
+Again, you can name it right here.
+File AI.
+Hit save.
+And then that will be authenticated for this node.
+And then for each of these nodes.
+So, the get image.
+Make sure you choose it.
+The combined videos.
+Make sure you choose it.
+Under Hederoth right there.
+And for end video.
+Make sure you choose it right there.
+To authenticate.
+All of those nodes.
+Then all you have to do is execute the workflow down here.
+Or you can set it to active.
+At the top up here.
+And it will just run whenever you need it to.
+In the background.
+And then inside of Telegram.
+You just click on your bot right here.
+To start.
+It will run through once when you start it.
+And then from there.
+You can start sending it images.
+Make sure they are 9 by 16 images.
+For best results.
+And it will send you back your final product.
+Feel free to send me a message on school.
+If you are having any troubles with this at all.
+And thank you.

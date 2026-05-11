@@ -1,0 +1,145 @@
+# language=en
+# probability=0.9980
+
+implemented for this reddit analytics platform but the annoying part now is that every time when
+someone click on this subreddit page it will refresh all the subreddit posts and then going
+through the open ai to analyze and categorize posts which is not optimal and going to cost a
+lot of money so what ideally i want to do is that when someone open the page and fetch the data for
+the first time i want to save this data on a database so that next time when someone else
+open this page we can check what is the last time we fetched data from reddit if it is within 24
+hours let's not update again so to do that we actually need cursor to implement a kind of new
+functionality to save the data somewhere i want to showcase this because this is a great example
+to showcase how can you add new features to exist projects they already set up so to do that instead
+of just open cursor and ask it to implement the whole project i will actually open the side panel
+and add code base so this is really powerful feature where
+cursor
+actually allow us to reference the whole code base and i can specify certain files to include
+and exclude for example i probably don't want the node modules folder so i'll put node modules
+folder by the way i don't know if putting the folder name gonna work but i'm just gonna put it
+here if you know the answer please comment below let me know and i'm going to put detail
+instructions so i have this project built based upon the original instruction but currently we
+need to fetch red data and call openai api every time when someone opened the subreddit page which
+is not
+optimal i want a backend engineer to connect it to superbase and save the reddit post data and ai
+analysis data to superbase and only fetch data if the last update time is older than 24 hours ago
+help me generate detailed doc that can help backend developer understand this project
+structure what are core parts to build for super base integration that compatible with
+this current project structure no need to include actual code example just the design doc by the
+way if you don't know what super base is super base is open source project
+that offers complete backend for both mobile and web application it was introduced back 2020 and
+got popularity very very quickly because before super base you basically have two options for
+building backends one is firebase another is aws amplify now the both kind of works but problem is
+they kind of lock you into specific vendors which is not optimal that's why super base grows so fast
+because it allows you to build backhand and host anywhere you want and they provide full
+backend service for database authentication storage and so on and so on and so on and so on and so on
+and even vector storage now and offer front-end sdk to connect to the backend very easily
+and if you haven't built any kind of backend feature before it might feel stunning but it's
+actually easier than you saw what you really need is kind of define what kind of data we actually
+need to store about your application for example in our case you probably always want to have a
+table for profile so that we can track the users you can even add things like tier to tracking the
+pricing tier how many credits they left and stripe customer id and subscription id if you
+are building the payments into the platform as well as subreddits so we want to track the list
+of different subreddits and the last updated time and list of posts for each post we want to track
+title content scores and the list of categories so you can basically think them as spreadsheets
+what kind of sheets you need and what kind of columns you need for each sheet but if you don't
+know what specific columns that will be needed don't worry you can ask ai to help you figure out
+so go back to cursor so first thing i will do is i will open terminal and get file structure so i
+will do a theme command but this time i will use three layers deep so this will give me the latest
+file structure and i'm going to copy this over and i'm just going to the instruction.md and update
+the file structure here and then i'm going to copy this over to the instruction on the right
+side and give instruction i have the project built based on the instruction.md but currently
+we need to fetch the red data and call open api every time which is not optimal i want a back-end
+to super base save each separated data to super base and only fetch data if the last update time
+is older than 24 hours ago help me generate detailed documentations to help back-end developer
+understand project structure what core parts to beautiful super base integration that compatible
+with current project structure and what database should we create and what optimal schema should
+look like let's sync step by step and i actually want to use 01 preview model here directly
+and click enter okay now it
+turns back a very detailed documentation where i talk about how the data currently flow it also
+shows me the actual database schema design and data fetching logic as well as detailed steps
+so this is really good next thing is i actually want to convert this into a markdown file then
+i can get cursor to refer to so i'm going to copy paste the whole thing and go to cursor
+help me convert this into proper markdown format okay great so i can copy this over
+go to instructions folder and create a new one called super base setup.md paste this is in and
+we do need to update one part which is the file structure i will need to copy the latest file
+structure into here and save and before we get into cursor we will need to do a few steps firstly
+we need to install a super base client library our open terminal and paste in and then next we
+can start using cursor composer so i'm going to open cursor composer and then say we need
+to implement super base integration for this current project based on instruction here super
+base firstly to initialize clients so enter so you can accept all and next we need to add the
+credential into dot env dot local and to do that we need to set up the super base project first so
+i'm going to go to super base and create new project i'm going to give a name edit analytics
+and give password
+okay great and after the project is created i will go to project settings and api then here we
+will get the credential we need one is the url another is service row credentials and after that
+we will need to create the two database table as well so there are two ways you can do that either
+you can go to table editor and create a new table by just typing the name of table and adding the
+column based on the instruction or we can actually go to cloud and then give instruction give me the
+command to create all tables in super base directly then it will give me this sql code i can
+copy and go to the sql editor paste it in and then run okay and after it's running you can go to table
+all those tables should be created already according to the instruction so i'm going to
+give the instruction grid i've set up super base project table and added environment variables
+now let's do next step to initialize super base client and modify the data fashion logic and i'm
+going to copy paste a specific part into here as well and click enter so i'm going to click accept
+all and then do let's do step six update parallel now you know accept all uh in the next step now
+let's test data flow okay i can see i got a few arrows so i'll paste those arrow in got this
+arrow after loading sub page you know accept all okay and thanks for the log before i can see that
+fetched data from reddit but got arrow actually observing data so it says couldn't find advice
+request okay so i guess it probably referenced the wrong schema even though it is including in
+the doc so this time i'm going to be more specific copy paste actual specific schema in
+and then copy paste this arrow in i got this arrow seems failed to push data to super base
+please refer to the actual separate red to actual tables and
+вызNetur takes kid myself into the mock scout ok so at this point i am going to
+copy paste this whatever all of that data so i'll click alright and go back into super base
+second step i'm going to open up some example but i have some insight on here that we're are
+here's the second symbol for the largeコス so i'm going to just paste it as here
+so let's say we pulled a direct were is but if you want to save it this is something you can do
+move to select another time you can move it to later to as well all right so i'm going to
+paste this arrow one on top and then select that arrow and here you can see that now the regs in
+see the post has loaded, and there are also posts
+created, subreddit loaded, as well as post
+categories. However, I do get this error, and it looks like
+the issue is that for some reason, it kind of fetched the data twice.
+So I will go back to Cursor, and then copy paste this in.
+Everything seems working now. I can see data sent to SuperBase. The only issue
+is that it seems that somehow we fetched the data twice after the initial
+fetch succeed. This led to error. I paste it. What could be the root cause?
+Okay, great. So now I can see data is loaded properly on the front end,
+and if I quit this page and come in again, you can see
+data load much faster, because the reading data is from the SuperBase.
+The only issue is that the comments data doesn't seem to be loaded, create ad data
+is not loaded, the category is also not loaded. So I'm
+going to go back to Cursor. So here I will give an instruction that there are some issues
+for top-rated posts, comment created category data
+doesn't seem to be loaded on the front end, and for themes, no data is loaded too.
+But I can see in SuperBase the data exists. What could be the root cause?
+Okay, so it gave me the answer, but for some reason, it didn't really update the
+file directly, so I'm just going to manually copy paste in. So you can just copy
+this function name, go to search, and then you will find a specific file.
+So we need to update this part. I'm going to update
+this part, as well as the return value. So I'll save this
+and refresh. Okay, so you can see the comments data and
+the created data has been displayed properly. The only thing is the
+category data still is not pulling through. And let me just double check.
+I do think the post categories are created properly, so
+I will give instruction. Great, the created and
+the comments data are displayed now. However, no
+category data is loaded. What could be
+the root cause? Help me think through
+step by step. And what I also probably do, I will just copy
+paste the comment we have about the schema. Above
+is the table details we used to
+create SuperBase table as reference.
+So I will paste in the actual SQL that we used
+to create table to give it more context. And then tell it to
+no category data is loaded. What could be root cause? Help me think through step by step.
+And above is the reference. Okay, so it asked me to add
+the debugging for, so I just add it. And then try to
+load the data again. So I can see that the post category
+looks something like this. So I will tell it post category
+looks like an array of
+object. However, paste it in like this. Okay, great. So
+everything is working now. I can see that it's
+added to SuperBase and I can go back and click again
+there will be loaded instantly. But if the first time I open something
+it will load the data and sync all the data to SuperBase.

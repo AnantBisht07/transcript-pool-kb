@@ -1,0 +1,23 @@
+# language=en
+# probability=0.9995
+
+hey so in this video i'm going to show you how to get your appify api key now we're going to be using
+appify quite a bit with some of our automations and if you don't know what appify is basically a
+collection of different web scrapers right it's basically an app store for web scrapers so if we
+want to scrape tiktok there's a scraper in here if we want to scrape google maps there's a different
+scraper but they all live in appify so you're definitely going to want an appify account to
+take advantage of your membership in the community so you can definitely start on this starter plan
+here so once you're signed up with an account what i want to do is show you how to get your
+api key because you're going to need that api key inside of n8n
+right so once you have an account once you're logged in you can just go to console here and
+then in the left sidebar you can go down to settings and then across the top here you can
+click on api and integrations and this is where you're going to find your api key now the good
+news is unlike air table which kind of never lets you see the api key after the first time
+with appify you don't have to worry about that you can always come into your appify account
+and your api key will be here and if you want to copy it to your clipboard you just copy it like
+that if you want to create a new token for whatever reason a new api key you can do it up here i've
+never had to create a second token but this is where your api key in appify lives all right and
+i'm showing you this again because in n8n there's going to be several automations where you're going
+to need your api key so you can just keep this in your
+appify account you can keep a document with all of your api keys if you want to do it that way
+but this is how you find your api key for appify

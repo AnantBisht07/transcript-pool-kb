@@ -1,0 +1,108 @@
+# language=en
+# probability=0.9907
+
+welcome back to an entirely new course a lot of you have been requesting and waiting for this
+it is one of the most highly sought after in demand causes for designers and builders today
+around the world and that is how do you vibe code an ios app just for some context
+there are so many people making hundreds and thousands of side income or even millions of
+dollars building new businesses just on the ios app and this has really created a new generation
+of you know entrepreneurs founders builders that are monetizing with ios app and it has all been
+made possible with coding agents like cloud code
+now if you have seen how to vibe code your app on ai first designer school
+this is a follow-up of how do you now use cloud code and cursor to vibe code your first ios app
+so in this and time module course there will be five different chapters and i might add some
+along the way it is five different chapters the first one that we're going to go through today
+is the introduction to xcode and build.io
+let's dive into the eigentlich build condition and what it is really about
+first part 3 is the building and setting up your first project chapter 2 is all about you know the
+needy greedy building inside of xcode and the cloud code workflows chapter 3 is how you run a
+beta test of the app on test flight fourth how do you publish on app store disclaimer if you do
+want to publish you have to pay a 99 a year fee to the apple developer center and chapter five is
+store. And without further ado, let's dive in into the introduction
+of Xcode and setting up your first project.
+So first of all, what is Xcode? I'm going to just open
+up Xcode for you to see. It's a Mac app. And basically
+Xcode is an IDE. It's a developer environment
+but it's owned and built by Apple officially
+and it is Apple's official IDE that you can use to build anything
+Mac related. So your iPhone, iPad, Mac app
+Apple Watch, Apple TV, anything
+should be built on Xcode. You cannot use
+something like Cursor just to do it. So you always have to
+go through Xcode first and that's the cleanest way
+to produce your Mac app. So this is Xcode
+Basically I'll be teaching you how to set it up and download it.
+First of all, you have to install this on your
+Macbook. If you do not have a Macbook, I don't think you can use it
+but correct me if I'm wrong. But this is mostly for Mac users. So this is
+how you can install. So what you want to do is go
+to developer.apple.com slash Xcode and you will see
+all these resources. But don't be daunted. What you need to do is just
+download Xcode. And it will download a sort of a
+folder inside of your Mac.
+And then you can convert it into an application. It's just as simple as
+that. Now going back, some of you might also
+have like a
+app store. So if you have app store as well, you can actually
+directly see it inside. So if you type Xcode
+it is just right here. And of
+course you have some other stuff as well. But this is just what you need for
+building and developing.
+All right. And that's how you install your Xcode. So first of
+all, how do you create your first Xcode project?
+And then also we're going to use Cursor to kind of, Cursor and Cloud Code
+to integrate this. But how do you create your first Xcode project?
+Right. You want to create an iOS app. You should always start from
+Xcode. So I'm going to launch my Xcode right now, right here.
+I'm going to create a new project.
+So I'm going to say app.
+Okay. So I'm going to give it a quick name. So the name would
+be like a
+note taking.
+Because I'm going to build a Kindle note taking app just for the entire
+course series. So I'm just going to build it note taking underscore
+Kindle. Now what I want you to know is that first you want to choose the
+interface as Swift UI. The language check should be Swift. And this is
+the native language that Apple invented.
+All their programs are built on Swift. Make sure you create a Git repository.
+Recommended. I'm going to show you how you can do it. For organization identifier.
+You can put it as your own name or your app name. It doesn't matter.
+You can change it later on. So make sure all of these are in.
+Click next. So I'm going to create a new folder. Right. So I'm going to create it.
+As you can see, I make sure this is on. Create Git repository. So a new folder.
+I am going to say, you know, create and I'm going to create
+it right here. As you can see, it has already created.
+All right. So now we have our first ever Kindle
+note taking Kindle and it is now running on the Xcode. So
+don't worry because we're not going to be coding here just because plot code is
+not able to be used in Xcode. So what we're going to do is that we will now use what we have
+always done throughout the entire AI school, which is going through plot code and cursor.
+Right. So now I'm going to show you how you can auto connect
+slash cursor to Xcode. I'm just going to click on this green. So I'm
+going to launch cursor. Perfect. And I'm going to open the project
+that is also open on thought on Xcode. So.
+I'm going to open it right now.
+As you can see, everything seems to be working similarly. You can see everything
+that, you know, you're seeing on Xcode as well. So what I'm going to do is that I'm going
+to do a very, very quick prompt just to show you how it works. Right.
+So, OK, I'm going to launch plot code here.
+And so as you can see, the default one for this
+is that it is showing some basic stuff like, you know, the content
+and everything. But what I'm going to do is to play it first.
+It's built succeed. So so it's going to launch
+a. Yeah, it's going to launch
+launch what is showing. OK. Now it's showing hello world. Perfect.
+Now I want to change this to, you know, welcome home Felix. Right. So,
+you know, instead of like, you know, going through here, I'm going to show you how you can do it.
+Directly on plot code slash cursor. As long as you're using the
+same directory, a.k.a. folder, it should be able to directly reflect on
+to Xcode. So I'm going to say please change from hello world to
+welcome home. Now it's going to run this
+very quickly and we should be able to see on Xcode again once we play
+it. Now let's take a look and play this. It should be seeing
+OK. So it's going to tell me that there's something already running. So I'm going to replace it. It should
+be showing me. Welcome home Felix. Now build succeed. Great.
+Welcome home Felix. Now. So this is the whole entire flow of creating
+a first project, setting things up and then using cursor and cloud code to code the Mac
+app. Now, the next chapter, I'm going to teach and demo to build an entire complete
+app while also using context engineering. So I'll see you at chapter two.

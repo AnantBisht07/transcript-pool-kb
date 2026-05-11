@@ -1,0 +1,113 @@
+# language=en
+# probability=0.9995
+
+Hello everyone, today I'm going to walk you through the Entity Relationship Planning Workbook
+that I've added to our course materials. This workbook is a practical tool that will help you
+plan and implement proper entity relationships using schema.org markup with an ID for reference
+for any website. Whether you're working on a client project or your own site, this workbook
+will guide you through creating a complete interconnected knowledge graph that search
+engines and AI systems can understand. Let's dive into it. This is your roadmap. The workbook is
+organized into nine tabs and I recommend following them in order. You'll notice there are eight
+number steps here, taking you from defining your organization all the way through the
+implementation. The key concept we need to understand is that the ID URL pattern, you can
+use a subdomain structure like data.yoursite.com followed by the entity type,
+and the unique slag, for example, data.example.com slash person slash John Smith. This goes to create
+a persistent and unique identifier for every entity in your knowledge graph. Let's dive into
+all the tabs. The organization tab is where we start. This is your foundation. Everything else
+connects back to this. You'll fill in the essential details like your legal company name,
+which of course must be consistent everywhere it appears.
+You can notice that the ID URL field at the top is again the unique identifier for your
+organization that will be referenced throughout all other entities. You must fill in the basics,
+so the website URL, the founding date, a description, contact information, then scrolling
+down to the address section. This is important for local SEO and knowledge graph recognition.
+Do not skip the social profile section because these act as external, same as references,
+and they help very much with your organization. If you have any questions, please feel free to
+verify your organization's identity across the web. Fill in complete URLs for LinkedIn,
+X, Facebook, and any other relevant platform. Next is the people tab. This is where you define
+the key team members who will be authors, founders, or just subject matter experts.
+The slag column needs to be URL-friendly, so of course using the usual best practices,
+lowercase letters, hyphens. This slag part becomes
+part of the ID URL, which is automatically generated in the format that you can see here.
+Pay special attention to who is the founder column, because making someone a founder creates
+an important authority signal for search engines and AI systems alike. So each person, again,
+should have a bio URL. This is where a person's schema leaves on the actual website, including,
+again, LinkedIn, X profiles, or whenever possible. Because again,
+these external connections help validating the entity. You'll see in the notes that the
+founder relationships create the authority, which is crucial for entity recognition and trust signals.
+Moving on to the concepts tab is where we define the core topics or areas of expertise. Think of
+this as the subject matter pillars of your content strategy. What makes this powerful is that there
+are Wikidata and Wikipedia URL columns, and by linking internal concepts to
+established entities in Wikidata and Wikipedia, we are basically connecting our knowledge graph
+to the larger semantic web space. This helps AI systems and search engines understand exactly
+what we are talking about. So start with five to 10 core concepts that represent your main topic
+areas. And each concept should have a topic page on your website, of course, where the concept
+schema will live. The description should be concise, one or two sentences that
+clearly define the concept. Product tab. This is your catalog or offerings,
+whether they're physical products, services, or software products. So you can notice how products
+can be related to concepts. There's the related concepts column. You'll enter the slags of the
+relevant concepts separated by commas. This creates a semantic connection that
+helps AI systems and search engines understand what your products are about.
+The billing period uses ISO 8601 duration format. P1M means one month. P1Y means one year.
+This is a standardized format, and it's what schema.org requires for subscription products.
+Of course, if you have a large catalog, then you might want to just copy what you already
+have in the format of an Excel file. But this is just to give a blueprint.
+Product tabs is where everything comes together. This is content planning with
+entity relationship built in from the start. Each article connects to an author using their
+slag from the people tab, and it can reference multiple concepts, mention specific products or
+services. So we are building relationships before we even write the content. The idea
+you are all for articles follows the same pattern. So data.example.com slash article slash
+slag. This means that every piece of content becomes a distinct entity in your graph.
+The status column helps track what's published, what's in draft, and what's planned to go live
+or to be prepared. So this makes the workbook a living content planning document as well.
+Now here's where it gets really interesting. The relationship tab is your entity relationship map,
+showing all the connections that we have created. Let's have a look at how this works.
+The person entities point to the organization through works for. Organization points back to
+its employees and founder. Articles points to their authors, the publisher, organization,
+the concept they're about, any products they mention. Every relationship should use an ID
+reference. That's what the check mark in the uses ID column means. This creates a robust
+interconnected graph rather than just isolated data points. So before we implement anything,
+let's review this tab to ensure that all the critical relationships are properly connected.
+Missing relationships means missed opportunities for entity recognition.
+Before you deploy anything to your website, you will need to complete the validation tab.
+This is your pre-flight checklist. It's organized into sections. Entity inventory,
+checks, relationship validation, ID, URL validation, technical validation,
+consistency checks, and data validation. This is where you will need to complete the validation tab.
+Before you deploy anything to your website, you will need to complete the validation tab.
+Before you deploy anything to your website, you will need to complete the validation tab.
+So work through each item systematically. For example, item 13 asks you to verify that every
+ID URL is unique. No duplicates allowed. Item 17 checks that you've tested your JSON
+LD in both schema or Qualitator and Google rich results. Don't skip this step, because it's much
+easier to fix issues in the planning stage than after you've deployed schema markup across your
+entire website. Finally, the implementation tab gives you a step-by-step deployment guide and a
+realistic timeline. It's broken into 10 steps from generating schema files through monitoring
+recognition in search results and Google Knowledge Graphs. Step 8 is important because configuring
+your data set domain can be as simple as setting up pre-directs, but it creates a clean and
+super-system namespace for all your entity IDs. The timeline at the bottom shows a five-week
+rollout, set up core pages, content products, ongoing monitoring. This phased approach prevents
+you from getting overwhelmed and lets you test and validate as you go. After deployment, step 10
+is crucial because it helps you monitor how your entities are being recognized. Track mentions,
+check knowledge graph presence, pay attention to how AI systems like
+ChatGPT,
+your cloud sites, your content, and all the things we have already mentioned during our lesson.
+A few practical tips on top of the explanation of how the spreadsheet is structured.
+Don't try to fill out everything at once. You can start with organization and people
+to get those solid before everything else because everything else references them.
+Be consistent with naming the exact legal name, job titles, concept names. This needs to match
+across every platform where they appear. Think about relationships as your planned content. Before
+you write an article, decide who the author is and what concepts it covers. This makes
+implementation smoother. The slugs you create here become URLs, so choose them carefully. They
+should be readable, meaningful, permanent, SEO-friendly, and changing them later will break
+your website and also your ID references. And then remember that this is a living document.
+As you add team members, create new content, launch new products, you can come back,
+update the workbook, and it's not just a one-time planning tool. It's your knowledge
+graph management system. The aim of the workbook at the end of the day is to bridge the gap between
+the theory and practice in entity-based SEO. So by the time you will have it complete, you will
+have a blueprint for implementing a professional knowledge graph that will really help search
+engines and the AI systems to understand how to implement professional knowledge graphs.
+To understand your organization and content structure. In your assignments, if you may,
+I will ask you to complete this workbook for either a real or even a hypothetical organization.
+So take your time with it, pay attention to the relationships, use the validation checklist before
+you consider it complete. And then of course, if you have any questions about any of the tabs or
+any of the steps or how to fill them out, please post them or just contact me and I will be more
+than happy to answer them. Thank you.
+Thank you to assist. Happy planning and I look forward to seeing your entity graphs come together.

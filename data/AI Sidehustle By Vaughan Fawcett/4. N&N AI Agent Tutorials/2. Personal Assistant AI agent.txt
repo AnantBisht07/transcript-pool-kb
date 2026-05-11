@@ -1,0 +1,240 @@
+# language=en
+# probability=0.9980
+
+today i'm going to be showing you how to build this telegram personal system from scratch and
+i'm not going to quote anything out because i feel like a lot of these guys on youtube when
+they make these they don't actually work so i'm going to show you all the problem solving all the
+areas i'm going to come across while i build this thing live in front of you and i'm just going to
+jump in give you a quick demo of what this thing actually does so this thing can send emails from
+purely voice notes or text so instead of you going into your gmail or your work email or
+anything like that we can literally send voice notes to our telegram assistant and this will
+send emails for us so i'm going to put this over here um it's been sending voice notes saying i
+want you to send an email to john smith saying i won't be at work today the subject absence and
+i'm just going to press test workflow and we can have a little look at this and i need to sorry i
+need to deactivate it actually it's saying it's already sent the email so let's just double check
+this i will have to cut this out so you can't see my email but i promise you that's all i'm
+cutting out
+i'm not actually doing anything else oh so it did actually work so it said i needed to deactivate
+the workflow because i've already got this live but it did actually work so and we can also do
+this with text we could say you know if we wanted to manually type this but this kind of defeats the
+point of it because this you may as well just go into your email so i like the fact that you can
+send a voice message and that would do it instead but we could say you know i want you to email
+john smith saying i won't be at work and this is probably i'm going to change this name actually
+because you're probably going to say well it'll recognize that we've already sent an email to this
+person so i'm going to say to brooke saying i won't be at work and let's see what this thing
+comes up with and you're not going to be able to actually see the workflow running here because
+i've got it active so you can actually see it here and what it's doing is basically searching
+through all these and it's sent that email so i'll check that again let's have a little look
+and if we just refresh this
+and there we go
+the email has sent right there so let's just jump in and i'm going to show you how to build this thing
+so a quick overview because you might this might look quite confusing to you if you've never built
+something like this before but i promise you i had never wrote like code in my life you know
+i'm not a technical person i wouldn't consider myself a computer scientist or anything like that
+in fact i come from a marking background so not this industry at all and i've pretty much got my
+head around this now i'm going to say that with a pinch of salt because probably there'll be quite
+a few areas i'm going to come across in this in a second but quick overview the telegram trigger so
+this is something that triggers the entire workflow so this is when we have that chart open on telegram
+here whenever we send a message to that that's going to go to this node and this is like and
+if you imagine if it's true it's going to go one way if it's false it's going to go the other
+so we click into this if node here if the json.message.voice don't worry we don't know what
+that means it's just like the code for basically if a voice message is received if the voice message
+exists then it's going to go to this which is going to download that and it's going to transcribe it
+or open ai and that's going to allow us to feed it to the agent because essentially this agent
+can't really understand it as an audio file but this little piece of code here would just make
+sure you know no matter what happens whether it's text or whether it's voice it's going to come
+back to this agent as a text message or as you know a written message so it can understand it
+and know what to do with them instructions and this bit here actually took me about like i'd
+say like 30 minutes on claude sonnet three point five three point seven right in the
+code behind this not like personally writing it but i come up with an error message so i was just
+like can you write me the code there so i did not write any code myself but i'm just going to
+provide you with this so you don't have to do that so i'll put this in the description below
+or i'll leave like a google doc link or something like that but yeah let's build this thing from
+scratch so i'm just going to break this one because i'm not sure if it'll allow you to have two
+telegram triggers at once but i'm going to show you how to do it from scratch so i'm going to do
+that and then all you're going to do is go to this plus at the top we're going to go to workflow
+and i'm just going to save that as it is with the broken and then we're going to go to telegram
+trigger um so we're just going to do on message so we can see here i know not on edited message
+just going to delete that we're going to go to i don't know why i can't see it on message here we
+go um and then we're just going to click out of that and then the next one we need to do is the
+if node so this is basically going to allow us to distinguish between sending it a text message so
+if i'm just manually typed i want to send an email to this person or if i just want to send a voice
+message this is going to allow the agent to figure out you know which path that's going to go down
+so we're going to put an if node now and we're going to do if json so i'm going to execute this
+i might need to send a text first and also i did actually forget to mention so we can it's the
+first issue we need to go back and connect our credentials so if you're doing this for the first
+time then you wouldn't have your telegram credentials here
+we're going to add a new credential and we're going to find this api token i'm going to show you how to find
+this now so all you're going to do is go to open docs and you're going to go to this bot father
+here so there's going to be a link where um here start chat with the bot father and this is where
+telegram allows you to set up a chat where you can basically speak to and use it to make api calls
+api calls you imagine is like allowing this to speak to other platforms or you know or other
+i'm going to press bot father i'm going to open telegram um i'm not going to do this because we've
+already done it but basically it's going to give you this api token here and this is what you
+actually want to copy and paste into your workflow in this section here put that in press save and
+that's ready to go and there is actually instructions on the website for how to go
+through this but it'll basically give you messages you're going to press like start you're going to
+name the bot and then it's going to be ready to go i'm not going to go through that it's actually so
+simple and it's so self-explanatory that it'd be a waste of time it's just going to give you a message
+over here and so i'm going to click out of that and then we're going to go to this if node and
+then we're going to find this so what we need to do is go and test this this node here so i'm going
+to go back to my actual bot so as you can see here as well i've actually got a little bit techy
+with it i don't know what you think about this ai system but one of the prompts was actually can
+you make her a bit sexier um and my girlfriend wasn't too happy about that which is actually
+quite funny because how could you get upset over an ai but let's carry on
+so i'm going to send a voice message here just so we have the voice message present because we need
+that little bit of you know code can you call it code i don't know if it even is code but it's a
+formal code json we need that present so we can actually drag and drop that into that in a second
+which i'm going to show you so hello there this is a test and then we should see hopefully this
+come through so if i press execute previous nodes and we can now see all this data has come through
+so what we need to look for is the json dot voice message so i'm going to find so we need to go to
+voice and then we need to drag this one in yep and that's the right one and then we need to
+object if it exists and then that's pretty much it for that one
+so we're gonna go to the next one and then if it is true so if the voice message exists we then
+need to transcribe this in order for our agent to understand it so what we need to do next is to
+download the file because we can't transcribe it without downloading it first maybe in the future
+but right now that's what we need to do so we're going to go to telegram and we're going to go to
+download a file and we can find it or get a file sorry it's going to be it's going to get
+i'm going to execute previous nodes again i'm going to find the file id of the voice
+so we need to go down to voice and find this file id here
+um and then
+we can go to the next step which is using openai to transcribe this thing
+so we're going to go to openai then we're going to go to transcribe a recording
+and if you don't have your open openai openai account connected then all you're going to do is
+go to platform.openai and you need to make an account here if you don't have one already it is
+a little bit different the chat gpt you're then going to log in so i'm just going to quickly log
+in and then all you would do is go to
+openai and openai account and it's going to lead you to openai app and I'll show you a little bit
+of what it's going to do so today we're going to go into this section here so i'm going to go to
+billing first or because this won't work if you don't have any credit so you will need to put
+I put 10 pound on and i probably tested this like hundreds of times and it's only used like
+what 19 cents um so just put a little £10 on there that should be enough that will will
+definitely be enough and then what we need to do is go to api keys um this one here and you need to
+create a new api key and then make sure you copy it and put it somewhere because once you see this
+because it'll expose my data but once you've got that api key you're going to go back to here
+you're going to go to new credentials and put your api key in here and then your open ai account will
+be connected and then this section will be ready to go but for now i'm just going to leave that as
+it is and we're going to leave all these settings as they are as well and then the next one this
+is the one where i'm going to have to copy and paste it from my old workflow so i will provide
+this for you though so you don't have to go back and forth with claude figuring out but basically
+this little code nodule all it does is essentially what this code is saying here is saying to the
+agent that no matter what format comes through whether it's audio whether it's text i want you
+to format that in a way where it's only text that will ever be received by the agent so it's pretty
+simple piece of code i couldn't write it myself i've never wrote a line of code in my life but
+what i'm going to do i'm just going to copy and paste the code from my other one i'm just going
+to copy and paste that
+and as i said i will provide this for you so don't panic you know all you got to do is copy and paste
+this in it'll work just like that and then we're going to click out of it and then we're going to
+add the actual agent so this is where this thing actually comes together so i'm going to zoom out
+a little bit and we're going to add a open ai agent so we're going to go to advanced ai it's
+going to be an ai agent and we're also going to define below so we're going to go here and add
+an option for assist a message and this is going to act as a prompt and you know what i'm going
+to give you this as well and this took a little bit of playing around with to get it right and
+actually come into some issues but i solved all them for you with this prompt so we're just going
+to copy and paste this in and then this should work perfectly and then what we're going to do
+next is connect this thing up so that's connected to that this needs to be connected to this like
+that so basically no matter you know whether it's voice or text they're going to go through this code
+module then that's going to feed into the agent and then what we have here with the chat model
+this acts as the agent's brain so
+my favorite is chat gpt i don't know why i just so one of you is the longest one that has the
+most information on me and i just find it's one of the easiest to use for beginners which
+i assume a lot of you watching this will be beginners so let's go with that one and we're
+going to use 40 mini so we're going to leave that as it is and then we're going to give it a simple
+window buffer memory and this is going to be so this context window here basically means that it
+can remember the last five things that we said to it in a conversation which is definitely enough
+of agent and i didn't actually demonstrate at the beginning which i'm going to quickly demonstrate
+for you if i go here i can also get this thing to check my calendar so i'm going to say i know
+actually we can't this is the thing about doing it live because i broke it before before i went
+out so i can show you on this one i'll show you at the end but we can give this thing access to
+multiple tools whether it's you know checking google sheets for you's calendars let's just
+carry on building it because i'm going a little bit off topic here so the first thing we're going
+to give it is a gmail tool so i'm going to go to gmail tool and i'm going to go to the gmail tool
+we're going to go to send so the operation is send and then where it says to we're going to
+change this to expression so all this means is fix would mean that it would receive the same
+value every time so that would be the example of you only ever send an email to one person
+whereas expression it means it's going to change based on you know the information you give it so
+it's going to be a different email every time because you're not always going to be emailing
+the same person and na n has got so good in this respect that instead of you sort of dragging and
+dropping in the json you're going to be sending an email to one person and then you're going to
+put your code into here we can now just press this little ai button and it's going to automatically
+define it for us same with the subject and we're going to change this email type there text because
+we don't want to send a html email to someone and we're also going to change the message to
+expression because you know what we want to say is going to depend on what we point to telegram
+and this is the extra little tip as well so we're going to go to sorry this add option at the bottom
+append any n attribution i'm going to turn that off so otherwise it's going to say at the bottom
+of every email that it's going to say it's going to say it's going to say it's going to say it's
+this was sent by any end so if you're using this for work you don't want to get grasped in you know
+or snitched on by any end for not doing your work and using an ai bot to reply to people
+so make sure you turn that off and then this should be pretty much ready to go so we're going
+to rename this one send email and i'm going to do a little bonus one for you for this agent it's a
+little bonus tip um we're going to add the ability to check our calendar so i'm just going to type
+calendar and sorry google calendar
+and what this thing can do for us is actually check if we've got any events on our calendar
+which is so useful because the amount of times i miss sales calls and things like that because
+i use calendly and it just doesn't really notify you that well but i can literally just quickly go
+and telegram like have i got a meeting today and it's going to tell me so we're going to do this
+we're going to leave this as get so it's going to retrieve um the calendar list so i only have
+one calendar so it's going to use that but you would select your calendar here and then you're
+going to go to expression and let the model define that and then that's pretty much it for
+that one we might need to fix this in a minute because we'll see if there's any issues that
+run when we actually run this thing but now this is an important bit as well so unless we wanted
+to provide the email every time in this chat for this agent which you don't want to do we want to
+have a database of you know people that we regularly email or contact so one like this so
+i'm going to show you here so i've just made this little simple
+email list here and you know they're obviously not real names but what this is going to do we're
+going to give this to the agent so then when i say i want you to send an email to david it can
+automatically go into this read this sheet and see that this is this person's email without was
+given it so i'm going to demonstrate that for you in a second but what we're going to do to add this
+is we're going to go back to this tools here i'm going to do sheets and in the prompt i give you
+before for this agent it will know how to use these tools because i've already written out for
+you in there and we're going to do get rows so it can that means it can basically look up and you
+know these other options as well are like we could say i want you to update a spreadsheet or i want
+you to delete something or anything like that but for now we're going to keep it simple we just
+want it to search and then we're going to go from the file that just so the email contacts so be
+good to call this email contacts and then the sheet is basically just like the inside of the
+sheet so you don't need to worry about that and now is the moment of truth so let's see if this
+works or we're going to come into some errors so i'm going to test it now so this is already
+connected to the previous bot that i've made but as i said you will need to make this one so let's
+test this workflow so i'm going to press test and i'm going to back out this we can have both
+of them active and i'm going to say i want you to send an email to john and we seem to have come
+into an error so let's figure out what the error is window buffer memory no session id found so
+what this actually is let's go to window buffer session id
+define below the key so let's try this instead actually let's go back
+let's see connected to right okay so this is the issue so for some reason it doesn't like this
+connects chat you're gonna know so i'm going to define below and we're going to do an expression
+so the expression i'm going to put in is the json.txt which is basically like the code version
+of the message that we sent in so it's how ai likes to read so if you imagine our message we've
+been putting into telegram that but written in a way that the agent can understand so let's
+find that so we need to go for um message we need to find this from telegram um i think we're going
+to go with i think it is this one so let's go with that so it should say json.message no that's a wrong one
+text there you go so let's do that
+and that's the wrong node so you actually see some real real issues from here so let's carry
+on message message id chat input this is the one we want okay so this is come from the code node
+so json.chat input so let's test this now and see if this works and we did actually mess around
+with the window buffer so i'm going to change this to connect it to chat trigger node and let's see if
+that works again I want you to send an email to John Smith
+and we seem to come across an error again so let's have a look so this one seems to be okay so I think
+the issue is coming from the fact that we check we need to change this to define below and then
+we're going to put the key is the chat input to the same as the other one from the code nodule
+so let's try that let's see if that works
+chat input let's test it one more time so this is good that you've seen some live sort of problem
+solver because when someone shows you how to build this perfectly which is probably scripted probably
+practice I find that when i go to build it it never actually works for me so let's try it again
+i want you to send an email to your mum
+and there we go so a little bit of problem solving we managed to get it to work so we go
+back just make sure you've got this as defined below and then we're going to find this chat
+input for the code node i'm going to drag it into this section here i'm going to do the same for the
+window buffer memory so they both match and sorry guys i did actually forget to mention one last
+thing so this little telegram node here which you can just go to add telegram send message
+so it's going to be um this one here i can't find it send a text message so this one here you're
+just going to add that at the end and this is so it can reply to you in your telegram chat the
+demonstration i did actually work because i've already got it set up on a different automation
+but that's the last step so there you go and that is you know pretty much ready to go so
+i hope you found some value in this you know if you want this for free i'll put a link in the
+bio where you can get this where i'll provide the template which you can download but i would
+seriously recommend trying to build this thing yourself you know it's pretty simple you're not
+going to see all these other videos out there you're not going to see ones built like this
+because this is unique i've not copied this off anyone but yeah
+hope you guys have fun with this this is one of the most useful things i've built because
+i don't send the emails anymore i send boys notes so i'll see you guys in the next one
+and let me know in the comments below if there's any type of video that you want me to make

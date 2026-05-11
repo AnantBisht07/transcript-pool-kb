@@ -1,0 +1,77 @@
+# language=en
+# probability=0.9990
+
+Okay, things are getting really fun in this training because this is where we start to talk about structuring our custom GPT so that they work really well.
+Now, when you think about building just about anything or you think about building a web page, there is structure to it.
+And so while custom GPTs are technically no code, we still are going to add a tiny, tiny bit of code in just so the custom GPT can follow our directions in a logical order and understand from us what we deem to be important, middle important, and not so important.
+And so there's two things that I need to explain to you and that you're going to see when we start to actually write out the custom instructions.
+So the first thing we're going to talk about is the XML format.
+Now, it sounds a little scary.
+It's a programming or a coding language, and it's very similar to HTML where you see these what they call these open tags or the like alligator mouths open and close.
+And then also they use a slash to make sure that the code knows when that part ends, that that slash mark denotes the end of the section.
+So we're going to use a very limited amount of XML, but I just want you to know that if you've ever opened up like a WordPress page or you've seen some code.
+You might see some other tags like center tags or bold tags, and they're always like in these little alligator mouths and where you want it to start.
+And then another set of alligator mouths where you want it to end with the slash mark.
+So, again, these are just parameters to help the custom GPT understand and fulfill what we want it to do.
+So let me just give you a quick kind of run through of this.
+XML looks like the formatting opening and closing tags, just like you would expect with HTML.
+This way, it's helping the custom GPT identify certain blocks of text.
+That it may need to do something different with.
+In our case, we're only going to use one set of XML tags.
+We're going to use one called exact instructions, and then we're going to put a bunch of stuff in the middle of it.
+And then we're going to close the exact instructions tag.
+And you're going to see why this is important when we start to write out the rules.
+Now, the trick about this is always making sure that when you close the section, when you use the end section, that it's the exact same name as the opening section.
+But it has that, that slash mark at the beginning, that's really all you need to know, and you're going to see exactly where to put them and you can even copy them in.
+So don't get hung up on feeling like this is more complicated than it is because it's really not complicated.
+And also when you start to use these, you'll see like when you're editing your, a blog post or in WordPress or something like that, anytime you look at a little piece of code, you are now going to start to see these everywhere.
+Like when you get a red car and then you start to see red cars everywhere.
+Now that you're starting to understand.
+Yeah.
+Yeah.
+And a little bit of a programming language, you're going to see it everywhere.
+I promise you.
+Okay.
+So that's the first part.
+Secondly, we're going to use what they call a markdown format.
+So markdown format is part of the markup language.
+They call it the markup language, but markdown is very, very simple.
+And honestly, you see it everywhere.
+They use it in Trello.
+I think you can use it in Slack.
+Um, you can use it for headings.
+So markdown denotes like heading one, heading two, heading three by how many hashtags you use.
+So basically.
+Why it sounds like it might be complicated.
+It's really not because it's one hashtag and then a space for the most important thing.
+You want the custom GPT to know two hashtags and then a space for the middle important, and then three hashtags and a space for the less important.
+You are also going to see examples of that in the lesson called structure and framework of the GPT.
+So all you need to know with respect to markdown language and you can Google it.
+It's really cool.
+It's fun to use, and you're going to feel kind of fancy when you use these one hashtag is most important.
+Two hashtags is middle important.
+Three hashtags is third important.
+The other thing we will use in markdown language is the bold and bold is denoted by two asterisks and then the line of whatever you want bolded or prominent.
+And then two asterisks to close.
+This is important because sometimes in your custom GPT instructions, it might skip over something, or there may be something that you really want it to do, but you find that the outputs aren't doing it enough.
+Or for instance.
+Maybe you say, remember to access and review the knowledge base doc called X, Y, Z, before you create the output, you won't want to use a hashtag because the hashtag is going to denote the sections and the subsections in the directions.
+But what you can do is wrap that in two asterisks and then two asterisks.
+And that way it's going to see that and be like, oh, that's bold.
+That's something I really need to pay attention to.
+It's a little bit more important.
+So this is very, very simple.
+Now there's one other thing.
+Okay.
+That I want to share with you about using Markdown language and these hashtags.
+And that is even if you're just having a conversation or you're testing how to write the directions best by having a conversation with a GPT before you start to create your custom GPT, you can also use hashtags in the prompt.
+Okay.
+So if you're writing a mega prompt or you're giving it prompt and you say, for instance, I'm going to give you this information.
+This is the most important.
+You may decide to put a hashtag and that way it's just going to denote to it.
+Oh, this is important.
+I don't want you to get hung up on this is coding because truly it's not, this is going to be a copy and paste situation for you.
+I promise.
+And you're going to see that in the structure and framework, your GPT overview lesson in just a few minutes.
+Okay.
+Follow me into the next lesson now, and we're going to talk about unique.

@@ -1,0 +1,193 @@
+# language=en
+# probability=0.9976
+
+To give you the general idea of Google Search Console, let's navigate through the basic
+reports of Google Search Console.
+So the first we have Overview, we can click Search Console Insights, then Google shows
+you some insights about the last 28 days, performance, clicks from Google, growing content
+like trending, most popular content, which queries people use to find your website.
+Now it's in beta, but I assume that it will provide more and more useful insights.
+Going back to our Overview section, it gives you the bird's eye view on performance, indexing,
+experience, enhancements.
+And then you can click on any of these reports.
+You'll get more data.
+The performance section is the most important one because it shows you how successful your
+website is in Google search results.
+You can see traffic trends.
+You can see how many times people clicked on your results in Google.
+You can see top queries, top pages bringing your traffic, countries, devices.
+Then the URL inspection tool.
+It gives you more information about specific URLs.
+So let's say I want to search Google search results.
+I want to check the homepage, then I click OK.
+Then I can see if the page is indexed.
+Yes, it is.
+If it's usable on mobile.
+And then I can view crawled page to see the HTML code that Google rendered.
+It's very useful for diagnosing JavaScript SEO issues.
+We can see more information about status code, page resources, this kind of stuff.
+We can ask Google to check the live URL.
+So this way Google will show you the latest version of your website.
+You can see if the page is indexable.
+You can see the screenshot, how your website looks like.
+You can see there is some problems with images.
+Yeah.
+Then we click OK.
+And we can see more info.
+We can see that images are blocked by robots.txt.
+And then we can see why the screenshot is almost empty.
+There is only content.
+There are no images.
+And this is something to be fixed.
+The next report is page indexing.
+So here you can see the number of indexed pages, number of not indexed pages.
+You can see the reasons for the page not being indexed.
+And you can easily narrow down indexing reports to specific sitemaps.
+Because in general, by default, it shows you all known pages.
+But then you can narrow to sitemap.
+And then you will see indexing issues specific to pages included in the sitemaps.
+I love narrowing down to specific sitemaps because I assume that all the URLs that the
+website owner or webmaster uses.
+Yeah.
+If the webmaster or SEO wants to get indexed, these URLs are placed in the sitemaps.
+So this way, by filtering into specific sitemaps, I can remove all the trashy URLs from the
+analysis and try to focus on the URLs that this website wants to get indexed.
+If you have videos on your website, then you can also check videos indexing.
+In this case, there are some videos.
+And we can see the problems with the videos.
+So video outside the viewport, video not found on host devices.
+And those are two reasons for problems with indexing videos.
+Then we have sitemap report.
+So here you can add new sitemaps.
+Or you can see if there are any problems with the previous sitemaps.
+As you can see, there is a problem with sitemap.xml.
+Because Google couldn't fetch.
+So yeah, this is a clear indication to me that I need to investigate it deeper.
+And then we can go to removals.
+Be extremely careful with this report because it can hide specific sections of your website.
+And sometimes it may lead to the whole website being hidden from Google search results.
+Then we go to page experience reports.
+Ask Google.
+Announced.
+While I go.
+Page experience is a ranking factor.
+So they check if Core Web Vitas are fine.
+They check if your website is secure.
+And then it's a small ranking factor.
+So then you can see if you have any issues.
+So it seems everything is fine.
+But there is just little information about Core Web Vitas.
+Because this website is not that popular.
+So Google has not a huge site.
+And that's totally fine.
+Then we can move to Core Web Vitas section.
+And again, Google has no information about your website.
+In the case of mobile, in the case of desktop, you know, this is just like very small sample.
+In this case, I wouldn't take this report into consideration because it has not enough
+data.
+If I want to care about Core Web Vitas, I would use different tools.
+Of course, the situation is different if your website is more popular and Google provides
+more examples.
+Mobile usability and this report will be retired soon.
+Probably while you watch this video, this report won't exist.
+I just want you to know that if you no longer see this report, everything is fine because
+it's retired.
+And Google no longer shows this data.
+Not because it's not important.
+But let's read more.
+So as you can see, this page experience report was intended as a general guidepost if you
+are aligned with page experience, but not as a comprehensive review.
+And Google wants you to take a holistic approach, not just looking at the general data from
+Google Search Console.
+So again, this is not retired because it's not useful, but it's retired because Google
+wants you to take a more holistic approach.
+I think it's more proper because it's either holistic or not holistic, it's not more holistic
+or less holistic.
+Then we can go back to our Google Search Console.
+We can go to HTTPS.
+Then we can see if there is any problem with HTTPS.
+Based on my experience.
+I would say for most of the time.
+I would say for most of the time.
+Most of the websites, you won't find any issues here.
+And then it's time for enhancement report.
+It has a very nice name like enhancements.
+So let's explain what enhancements are.
+When you go to Google and try to find receipts, receipt for chicken, then you can see some
+enhancements.
+Like stars, average rating and how long does it take to cook a specific dish.
+So this is an example of enhancement.
+Enhancements could be very different.
+Like when you go to iPhone 13, then you can buy it online and then you can see the price.
+You can see breadcrumbs.
+If it's a free delivery.
+If it's a return policy.
+All of these are enhancements and they basically let you stand out from other search results
+and get more clicks to your website.
+So generally, it's a good idea to care about enhancements and going back to our reports.
+Here it's IMP, breadcrumbs and videos.
+So you can see which US has problems with this specific enhancements.
+And then you can see.
+By fixing these items, you increase your chances that your website will be shown as
+rich results like here.
+You get some additional information.
+This is called rich results.
+So here when you scroll down, you will see exact reason why it's considered as not
+valid.
+And in this case, this website is using invalid deprecated schema.
+Okay.
+Then we go to videos and then just one video, so nothing to see in this report.
+What's very important is that this report shows if structured data is valid.
+It doesn't show you whether or not the videos are indexed.
+For this, you need to visit indexing and video.
+So it should be here, video pages.
+Then we can go to security and manual actions.
+So this website has no manual actions, but let me quickly show you what manual actions
+are.
+So a human reviewer at Google determined that your website is not compliant with Google
+webmaster guidelines.
+And the risk behind manual actions is that if you got a manual action, you may rank lower
+or be completely omitted from the search results.
+Okay.
+So the stake is high, but I mentioned this website has no manual action.
+Then you can see any security issues.
+Again, no issues detected here.
+Then there is a link to legacy tools and reports.
+I just want you to know that this report doesn't show you all the deprecated, all the legacy
+tools.
+There are much more.
+They are still used, but they're not accessible in this report.
+Okay.
+I just want you to know that this report doesn't show you all the legacy URLs, all
+the legacy reports.
+So going back to Google search console, you can see the links report.
+Now I can see the list of the most linked pages, both externally and internally.
+Then I can see one problem that interviews are heavily linked, and this is probably not
+the best way of using internal links.
+Because there are some other very important pages published on this website.
+Then we have top linking pages, top linking text.
+So basically the anchors, then we can click export links.
+And as I remember, it exports up to 1,000 hundred of URLs, which is a lot.
+And then also you can export the latest links.
+Okay.
+And another report is the settings tab.
+I know the name sounds boring, but there is a hidden gem here.
+So let me open.
+So in the settings tab, you have information about crawl statistics.
+So you can open this report and then you can see how fast your website reacts, how
+many requests Google bot is sending.
+You can also see the status codes that Google bot is getting, like normally you should have
+more or less 85, 90% of 200 okay, if something is off, like you see a server errors, pages
+not found.
+Then there is something that you need to improve.
+Then you can see many other crawl statistics that I discuss in my Google Search Console
+mastery course.
+Like this is a kind of beyond the scope because I just want you to quickly navigate through
+Google Search Console report.
+So that's all from navigation, Google Search Console reports.
+I hope so it's useful at most of the time that you spend on audits in your website will
+be spent on performance.
+Then probably the second most important report for you will be indexing.
+Then if you want to get into technical SEO, you will spend a lot of time in the URL inspection
+tool or in the settings crawl.
+So see you soon.

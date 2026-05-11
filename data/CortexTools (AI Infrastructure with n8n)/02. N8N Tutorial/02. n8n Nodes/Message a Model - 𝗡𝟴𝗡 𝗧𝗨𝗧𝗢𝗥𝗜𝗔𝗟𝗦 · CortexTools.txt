@@ -1,0 +1,82 @@
+# language=en
+# probability=0.9976
+
+in this video we're going to be covering messaging a model inside of n8n this is going to be a really
+popular way that a ton of people out there are going to build workflows that have ai built into
+the workflow and this is how you can contact some of your favorite large language models out there
+like openai's chat gpt series or like anthropics oh my god why am i totally blanking on their name
+uh claude or even google's gemini and these are just a couple examples of the many different
+models that you can contact and use in your workflows i'm going to show you in this video
+how they work how to set them up and some use cases for them that you might find useful inside
+of your own ai automations but first things first let's talk about how this entire node is set up in
+the first place and the way that it looks so this one right here is our message a model i'm going
+to click into that to show you what it looks like on the inside here and you're going to see a
+couple of things that you're going to have to set up first thing at the top here is going to be your
+credentials which is basically going to hook you up with your credentials and then you're going to
+hook up to that api endpoint using your end id in your client secret that way this is all set up
+and you don't have to worry about putting any of the info in later this will always be saved to
+your n8n account so that way everything's just good to go from the moment that you start building
+now next thing is going to be resource which in this case there's a couple of different options
+that we can choose from here we have the assistant option the text option image option audio option
+file option and even this custom api call option which each of these have their purposes but for
+the sake of this video and just to show you guys probably what one of the most useful things you'll
+find is going to be this text option here now next thing is going to be your operation which
+there's a couple of different ones we can choose from here main one being message of model
+the other two being classified text and custom api call we'll stick to message of model considering
+that that is what this video is called now next thing here is you're going to choose a
+um they have you typed this out manually um i'm hoping that at a drop down eventually in the
+future uh there we go from a list there we go now we can choose there so you might have to make that
+little adjustment there if you don't already but you can choose from a huge different variety of
+models out there any model that they have available inside of the api oh i has a ton of stuff that you
+can choose from they have oh one oh three chat gbt 4-0 chat gbt 5 and even some of their video
+models like sora which can be really cool and pretty easy to use so i'm going to go ahead and
+choose that for sharing and i'm going to go ahead and choose the gbt v3 which is actually
+the most efficient of the four to go he's very helpful for most ai automations i like to stick
+with either just 4-0 or 4.1 mini just because it's probably the most efficient for most use
+cases there's not really a need to have like chad gbt 5 hooked up to this or that gbt 5
+thinking protocol hooked up to this unless you're doing something that is really compute intensive
+or you need a lot of really high quality outputs
+thing and this is kind of the very final thing for setting up these message model nodes is setting
+your prompt as you can see here tell me a fun fact about artificial intelligence that's going to be
+our little test uh prompt that we have right here that we can choose from and then there's also the
+rule of the user we'll just say that we're the user you could say you're an assistant or systems
+uh for whatever the rule it is you want this model to take but in this case we'll just say that it's
+a user so let's actually kind of test this and see how this works also there's the ability to
+output content as json and simplify the output and everything if you just want to make the
+overall output that you'll get a little easier there one last thing we have to do is set up our
+little gmail authorization here which we've made a couple other videos on that i'm going to send
+this to just a example email i'm going to pull up temp mail just so that way i can show you guys
+with an example email of how this will work might take a couple seconds for that to load here
+any second now i should be able there we go and copy that and then i can paste that into here
+subject is hi whatever message we will figure that out in a second but let's go back to message
+your model and execute this step to show you how this works i'm going to hit execute step
+it's going to execute the node and boom there you go this little content schema part right here this
+is going to be that fun fact about ai or artificial intelligence it says here the famous
+ai program deep blue developed by ibm was the first computer chess system
+to
+defeat a world chess champion blah blah blah blah blah but that is basically how you can do that
+and you can change this prompt to be anything you could say um you know tell me a funny joke
+or something like that or really anything you can think of let's actually spell joke correctly
+though so that way it actually works we'll hit that execute step button and then boom sure here's
+one for you why don't scientists trust adams hahaha so funny but basically that's how we
+can do it and then just show you the practical use case here let's say i want to send
+whatever funny joke that this ai model tells me let's say i want to send myself an email uh with
+ad i will basically just take this content schema json right here and drop that into the message
+hit the execute step button and then it will send that directly to my email and it will give
+me this funny little joke that it just wrote as you can see right there and it even says
+email is sent automatically with that in it which is cool and that is kind of the basics
+of how messaging of model works and just to show you some other examples too that there are it's a
+you don't have to use chat gpt um that's not the only model that you can choose from right we have
+tons of ones that we can choose from as you can see on the right side here we have anthropic we
+have google gemini i think there is starting to i'm starting to see stuff about deep seek
+what is it xai or rock and then there was one other uh platform that i'm probably forgetting
+about in this video but google gemini is going to be another big one you just go to message
+your model here and then you're going to set this up like you would anything else you'll click into
+it up with your api account and then choose which actual model you want to pick from
+looks like it's not loading i might have to update my credential here but anyways you're going to
+enter the prompt just like you with the other one and it would work the same way as this one
+giving you those outputs hopefully this video is helpful if you guys have any questions let me know
+in the community or dm me personally and this can be really helpful for workflows i've seen tons of
+people use this kind of thing to do important steps that require artificial intelligence in
+a variety of different ways so i'm going to go ahead and show you how to do that in just a
+few different ways so hopefully this is helpful and i'll see you guys in the next one

@@ -1,0 +1,35 @@
+# language=en
+# probability=0.9995
+
+all right so this tutorial is going to show you how you connect the crm to link ninja and what
+that will allow you to do is have data from linkedin ninja and linkedin flowing into your
+crm so this is stuff like messages and dms lead lists and so on so all you need to do is go into
+settings of the crm and then go down to private integrations and we're going to create a new
+integration we're going to call it link ninja you can call it whatever you want you can add
+a descriptor here if you'd like but it's optional and then we'll move to the next step this is where
+we need to set up scopes so for this step we're going to hop over into link ninja and it's going
+to show you which scopes that you need to add so if you go to your settings within link ninja
+and then scroll down settings to near the bottom of the page you have your linkedin connection
+settings as well as your growth mode crm settings and you can see here we're disconnected and we
+want to get connected so view the setup guide and you're going to see here the scopes that are
+required to connect the link ninja to link ninja and you're going to see here the scopes that are
+required to connect the link ninja to link ninja so we need contacts tags opportunities and custom
+fields and we need to edit and view these records so we go back into the crm and first we'll search
+contacts we want to view them we also want to edit contacts we want tags so we want to edit
+and view tags we want opportunities to edit and view opportunities we also want
+custom fields to edit and view custom fields now that's it we have all four types of data
+ready to go set up as scopes so now we press create
+and you're going to be given a key here this is api key to connect the crm to link ninja
+and you're going to want to keep this secret and not share it
+so you're only going to get shown that uh at that point too you can't retrieve it so
+if you do lose it you'll have to go and rotate and expire this token so let's just go ahead and
+do that i'll show you um now you can see here we have the old one which will expire
+but now we've been generated a new one so let's go ahead and copy that
+then we're going to go into link ninja and we're going to say connect growth mode crm
+so now you're going to take that private api key that we've just generated and you're going
+to paste it here. Then we're going to go back into the CRM and we're going to go to business profile
+and in business business profile there's at the very top area here called location id and we're
+going to go and copy that value as well and then we're going to bring it back into link ninja and
+copy it here. Now we're connected so that's all you need to do to connect link ninja to the CRM
+and now your data for dm messages are flowing as well as if you're using the features in link ninja
+to sync leads. Thanks.

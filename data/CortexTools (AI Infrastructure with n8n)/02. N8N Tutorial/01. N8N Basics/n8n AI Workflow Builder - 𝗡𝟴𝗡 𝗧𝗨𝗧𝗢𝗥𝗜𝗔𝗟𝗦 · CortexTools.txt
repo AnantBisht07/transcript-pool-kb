@@ -1,0 +1,109 @@
+# language=en
+# probability=0.9990
+
+In this video, I'm going to show you how you can use N8n's new built-in feature where you can
+essentially build AI workflows and automations with artificial intelligence. That means that
+you don't have to build these yourself. You don't have to really even know what you want to build.
+This can be just a major, major thing in your workflow to make things just that much easier
+on you in terms of building these workflows and AI automations. I'm going to show you how to do
+this, how to get access to this, because there are, from what I've talked to a couple of people
+now, many people out there who actually don't have full access to this yet, which is unfortunate,
+but I'm going to show you how to do that and how you can get started with it as soon and as quickly
+as possible. The first thing you're going to want to do, head over to your admin panel. If you don't
+know how to get here, it's going to be this little button down here, this little cloud icon,
+and I'll make this bigger so you can see. You'll click on your admin panel, and once you click on
+that admin panel, you'll be at this page.
+Or you'll be at this dashboard page, which should say or look something like this. What you're going
+to want to do is make sure that you're running the version of N8n that's going to be listed here,
+which is 1.15 or later than that version. So as long as you're running that specific version of
+N8n or at least later than it, you'll have access to this feature. If you don't have that
+current version on N8n yet, you're going to hit that manage button, head over here to the N8n
+version tab, where it's located right here, and then just make sure you're on whatever that
+latest update is going to be. You'll switch that, and then it'll take a few seconds for your
+server to restart. Once your server restarts, you're officially on that new version of N8n,
+and you can basically start playing around with this and start working with it.
+Now, let's show you how this actually works. So the first thing you're going to see when you
+go inside of N8n is going to be these two options right here. It used to be the fact that you would
+only see this little plus button here, which basically says add new step. Oh, there's a new
+step, which is what we're going to be doing in this video. You're going to go ahead and click
+this. It might take a second. There we go. And this will pop up on the right side of the screen
+here, and it kind of looks like chat GPT box almost, or a text box basically, that you're
+going to essentially be able to type in anything you can think of that you want to build inside of
+N8n. Even have some really helpful suggestions too that they've already pre-populated for you
+that you can start using. Things like invoice processing, daily AI news digest, and a host of
+things. Now, just to show you how this works, and for the sake of this example, we'll go with
+one of these pre-populated ideas. We'll do this daily AI news digest option. We'll go ahead and
+click on that one, and it'll preload this prompt right here, which is pretty cool. And it's super
+detailed, gives kind of the whole idea about this. We'll hit the enter button, and then it will start
+doing some thinking and start building out this automation completely for us. We don't have to
+do anything. We just sit back, relax, and let the AI do its work.
+Now, this is a big deal because before this existed, the only way to build automatic AI
+automations, or to have AI build this for you, was to do so through a really complicated setup
+with ChatGBT, Cloud, or even Grok by feeding it a bunch of context about how N8n automations are
+built, and how they should look, and how they should perform. And once you do that, that was
+kind of what it would do. It would build something out for you, but it wasn't really a sustained,
+sustainable, a actual working automation. Most of the time, it would build you kind of these
+beginning of an idea automations, but they wouldn't really be that usable.
+What this does differently is that this uses N8n's native, actual architecture, so it can
+build something for you that just works. It just works right out of the box. As you can see,
+as I'm talking about this, and as it's building this, that's pretty much exactly what it just did.
+This is a fully functioning AI news digest
+automation that it built in, I think it's only been, what, about 45 seconds since we started doing
+this, which is just insanely quick. And now it's just kind of connecting all the nodes and making
+sure everything works properly. But this is pretty much it. I just built that simply by typing into
+that box what I wanted it to build, and it's basically doing this all completely for me.
+As you can see, we even have the schedule trigger, 8 a.m. every day. And there we go,
+it just finished up. Okay, let's actually read through and see what it did here. So
+first thing it did is configure, and this is actually, it gives you,
+a setup guide, which is another huge, huge benefit to this. It doesn't just kind of drop
+this automation into you, and then you just are left to figure out how to use it. It tells you
+what to do, which is, again, super, super valuable, and something that I haven't really seen
+any other AI automation builder or thing that people have made really be able to do.
+So it gives you this little how to set up thing. First thing is configuring the AI news sources,
+which it gives you three HTTP requests that you can hook up to any of your favorite news sources
+out there.
+News, testing catalog, these all have API endpoints that basically allow you to take
+daily news information and put that in this little code button right here, which will
+aggregate all those news articles using pre-written code here, which actually looks
+really good. And then it will actually summarize the top five stories from that using this
+summarization module, and then it will keep going down the line and eventually just send
+you a telegram with those exact details at the very end of it, which is
+just so insane that you're able to do this now. Some of you might be wondering too, like, well,
+what's this little guy down here? This is a separate AI agent, and let's see if they actually
+give us a little bit of info. And then let's see here, complete these steps before executing
+workflow. And then it actually gives you this little, you know, secondary follow-up step that
+you can do basically once this is all built out for you and ready to go, which is just,
+I keep saying this over and over again, this was not a thing for the last like four or five months
+and being in existence. So it's just really, really cool to see tools like this be available for us
+to use now. This little agent node here, let's actually kind of see your helpful AI assistant
+that can, okay, so this is basically kind of just a AI agent that will talk with you. So after
+it sends that telegram, it will kind of flow through this and it will give you much more of
+kind of a conversational look into the news and kind of give you a much more human touch to the
+responses you're going to get from this agent, which is just really cool. And then it will give
+you a pretty helpful, to be honest, just very, very helpful. But that's pretty much it. It
+basically just tells you how to kind of set up these HTTP requests, make sure to set up the
+telegram node and set up the AP endpoint and the credentials and everything, and then review any of
+the code logic, and then you're pretty much good to go. And then they give you a little recap too
+here and just kind of tells you what this overall automation does, how it functions and kind of what
+to expect with it. And that interactive chat button down there too, which is pretty cool.
+But that's pretty cool. And then you can kind of just kind of set up the telegram node and set up the
+updates. So that's pretty much it guys. And again, if I want to build anything else, I can just
+type into here to make edits, right? I could say like remove any, I don't know, or let's say
+actually let's do this. Let's swap telegram for Slack. Let's say I'm not a telegram user, but I am
+a Slack user. So let's update that and see if it'll make those edits for us. It should make those edits
+for us. Searching nodes, getting node details. Let's see here working. Oh, it's removing the node.
+There you go.
+Remove node. There's the Slack node. And then it should just connect it to the end. And just like
+that, it edited it in real time. And we have a Slack node instead of the telegram node. It'll
+update a few things just to make sure everything stays consistent from a context standpoint. But
+that was all I had to do just to make that simple little edit there. I just typed in what I want
+into that little text box there and it built it for me. This is probably the future of building
+automations, to be honest with you guys. And it's so incredibly exciting to see
+what we can do with this and potentially what you can build with this as well.
+If you guys aren't already, I would highly, highly recommend joining my school community
+with that link down in the description. Once again, we're raising the price sooner rather than later.
+So I'd recommend getting in before we raise the price. If you want to learn how to build the
+automations, building agencies, sell automations, or just in general, have a huge community of
+like-minded individuals on the same path, I'd highly recommend joining Cortex Tools. It's going
+to be that first link down in the description. And if you're already inside of it, hey, what's up?
+Nice to see you.

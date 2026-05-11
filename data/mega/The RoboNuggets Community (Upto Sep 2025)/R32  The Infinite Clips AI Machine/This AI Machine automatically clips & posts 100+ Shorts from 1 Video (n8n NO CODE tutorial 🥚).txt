@@ -1,0 +1,574 @@
+# language=en
+# probability=0.9976
+
+I just built this AI system that automatically clips 100 or even more shorts from any long-form
+video and publishes them to every social media channel that matters to you.
+And this is important because a lot of content creator businesses now are looking to broaden
+their reach and clipping is recently but quickly becoming one of the best ways to do that.
+I paid them out like 140k for a month.
+$140,000 on Clipper?
+Yeah.
+Wow.
+Yeah.
+And that is just one example of a content business, this guy Neon, who is paying Clippers
+regularly to further widen his reach.
+And if you look at this article by roster and consider clipping to be an entry-level
+editor job, that can fetch roughly a rate of $15 per one-minute video, which also aligns
+with the recent data by Upwork.
+So if you're a content creator or someone who wants to clip content as a service that
+you want to sell, then you can build this system once so that you can auto-generate
+those clips on autopilot.
+Because once you set up this system, it will ever...
+Effortlessly generate those clips for you every day or even every hour whenever it
+runs.
+And it will use AI to understand the context of the video, cut your long-form footage so
+that the people speaking are properly framed in place, and even adding subtitles to get
+clips like this.
+In my experience, if you're trying to have a sense of where you are going to end up,
+you shouldn't look at the technology.
+You should look at the people.
+And you can see that goes for roughly a minute long.
+You can also define through this system.
+And the system also automatically publishes those clips to every social media channel
+that you want.
+So you can be present on TikTok, on Instagram, YouTube Shorts, or even LinkedIn.
+And it's also built using this no-code tool.
+So if you have zero technical background or just beginning with AI, as long as you know
+how to operate a mouse and keyboard, then that's pretty much all you need.
+And learning about AI automation is also a good investment of your time, given the demand
+for it, which you can clearly see if you just hop over at Google Trends.
+And if you stick to it, you can also learn how to use it.
+Until the end, I'll also talk about three specific methods of how you can monetize this
+system, along with the business case against the costs to run it, so that you know what
+a reasonable profit margin will look like.
+So if you have the time, invest the next few minutes watching this walkthrough, and
+you might just learn a skill that will set you up to be at the forefront of AI and automation.
+By the way, if you're new here, my name's Jay.
+And our mission here at RoboNuggets is to make AI easy to learn and earn from for anyone
+who wants to.
+We run one of the largest learning communities in the world.
+And we're in fact, to make this tutorial as easy as possible, we've collated all of
+the resources and prompts that you need for this lesson in this page in our community
+with a specific callout for this blueprint file, which you can just download and import
+to the no-code tool that we'll be using.
+And that will generate the workflow for you without you even having to do anything.
+So check out that space just in the link in the description if getting the best education
+on practical AI is your thing.
+It's something that interests you.
+All right, let's dip into this.
+So the framework of what we'll set up is rather simple, because if you break it down into
+steps, there's only really four, where the first step is for you to provide your input,
+which is the long form video in this case, which we then pass along to step two, which
+analyzes that long form video through the AI tool that we'll be using, essentially looking
+at the transcripts of that long form video and identifying which parts of that video
+can be clipped to short form.
+And then once we have that identified, the third step will now be to create a short form
+that will be able to produce or export those short clips and also automatically adds subtitles
+to them, which we now pass along to this final step, which is auto-publishing them to any
+social channel that you want.
+So what I'll do is I'll go over this per node so that you can follow along and also
+understand some of the principles with creating an AI system like this one.
+And the tool that we'll be using to orchestrate this whole system is called N8n, which if
+you click on this link just in the video description, that will take you to N8n's page where you
+can get a free trial.
+And just in case you're new to this and it's your first time hearing of N8n, what it is,
+it's basically a no-code tool similar to Zapier or Wink.com.
+But if you just look over at Google Trends, you'll see that it shot up in demand quite
+recently because of how flexible it is with implementing AI systems like the one we're
+about to set up.
+So it's definitely a good time to learn.
+And it's also not that complicated if you have someone guiding you.
+Because once you sign up, what you just need to do is to click create workflow here at
+the top right, and then just go ahead and rename this workflow with whatever that you
+want.
+And then add your first step here, which is going to be a trigger.
+So for this one, we'll set up the trigger to be a schedule.
+So if you click that, you'll see that this just displays the frequency by which this
+automation will run.
+Right now, we have it set once per day.
+And if we click away, that's basically your first node setup.
+And the trigger is a special node in N8n because it is basically going to dictate how this
+system is triggered and the regularity and frequency by which it runs.
+So now if we just look at our end in mind automation here.
+You'll see that our next node is a Google Sheet node.
+So to add that, just click on this plus icon and find the Google Sheet, specifically the
+get row in sheet action.
+And once you open that, you'll see here N8n's common design of working across every node,
+which in case you're new to N8n, it's probably good to step back and just go through what
+each of these sections mean.
+Because it's very simple.
+At the very left here in the yellow section, you just have all of the inputs that are coming
+from previous nodes.
+And you'll see later this contains all of the data that are getting passed along to
+the node that you are configuring.
+And this green section varies for every node, but this region houses the configuration of
+your node specifically and what it's going to do with this input data, which once it's
+done with its action, it will now pass along the transform values into this output section,
+which is pushed towards all succeeding nodes after this one that you're configuring.
+So if we go back to the system we're setting up, it is the same thing where you have the
+input here, the configuration and the output.
+And you can also resize this as you see fit.
+So now with Google Sheets, what you want to do first is to just rename this node into
+something like get long form so that you know what it does.
+And to connect to your Google Sheets, it's rather simple with N8n because you just need
+to click here and create a new credential and you'll be able to sign in with Google
+here, which is quite simple.
+And once you have that connected, the next step would just be for you to find your Google
+Sheet template here, which if you go back to our community page, you can just click
+on this link and that will take you to this template, which you can just click on file
+and click make a copy.
+And that will create a copy of that template in your Google Drive.
+Or you can also just set this up yourself because there's only really four columns,
+quite easy.
+And we'll go through these columns in a bit.
+But the most important part is just this column B, which is going to contain all of
+the links to your long form videos that you want to get clips out of.
+And for this exercise, we'll use this video as an example.
+And this is just a long form video interview of Sergey Brin that this content creator Kat
+GPT has done recently.
+And her content is great because she also talks about AI in non-technical terms.
+So check out her stuff if you haven't yet.
+But basically what we'll need here is this YouTube URL, which you can just go ahead and
+paste here in long form link.
+And under production status, you just want to change this to for production.
+And if you have a long list of YouTube videos, you can just do this once in less than a minute
+so that once you've set up your system, every time it runs, it's just going to run through
+each and every video that you put here.
+So now if you go back to N8n, now in our document, we can find that template that we
+just copied, which for me would be this one.
+And then the sheet would be sheet one.
+Which is where this initial template is located.
+And then you just want to add a filter so that N8n knows which row you want in particular
+from that Google sheet.
+So under column here, just look for production status and type in the value as for production,
+which is matching with what you just had here.
+And then the final thing you want to add here is to add an option for return only first
+matching row and toggle that as on.
+And what that will do is just allow us to work with one long form video every time this
+N8n system runs.
+So now if you click on test step, you'll see that it returned one item to us corresponding
+to that YouTube link that we're about to make clips out of.
+So that's good.
+And that is step one actually already done.
+So if you want to add those notes that we had similar to the ending workflow that we
+showed, you can just do a right click and add a sticky note there and change this accordingly
+and also change the color here.
+Cool.
+So now if we go to step two, now that we've loaded our long form video in N8n, we can now
+analyze it using the AI tool that we're going to use.
+So if we just go back to the N8n tool, we can see that we've added the long form video here.
+So now if we go back to the N8n tool, we can now analyze it using the AI tool that we're going to use.
+So now if we go back to the workflow we're setting up, you can just drag this so that
+it continues at the bottom and then find the node called HTTP request and then just rename
+this as analyze long form so that you can remember what it does just for good hygiene.
+And the HTTP request node in N8n is actually one of the most used because it's the main
+way by which you can call on other third party tools, just like the AI model that we're about
+to use.
+So to use this node, just change this method from get to post because we'll be posting a
+request to that third party.
+And then in this URL is where you'll input the special URL of the tool that we're about
+to request from.
+And if you go back to our page here, you can just grab the URL there and copy it here.
+And you can see that the tool that we're going to use is called clap, which if you
+go to their website, you'll immediately see that it's essentially an AI tool that provides
+this service where you provide it a long form video and turns it into shorts.
+But what is different about clap versus other providers similar to it is that they don't
+actually have an API now available, which stands for an application programming interface
+that simply explained just allows us to connect to it using N8n to automate the process and
+use their service under the hood, even without a person logging into clap to manually clip
+these videos.
+So for you to use it, you'll just need to have an authentication or a passkey that
+you need to pass along to clap every time, which is sort of going to be your password
+so that you can use their service.
+So to set that up, just click on authentication here and find generic credential.
+So that's it.
+And for the authorization type, you would want this header authorization.
+There's multiple ways to do this, but this is what I recommend because it's easy and
+it will save you a lot of time later on.
+But under this header auth, just go ahead and create a new credential and then name
+this credential to something like clap credential so that you know what it is.
+And under name here, type this out exactly authorization, making sure that the capitalization
+is correct.
+And there's no extra trailing spaces because this is just the value that clap accepts for
+us to use their service.
+So it needs to be typed out exactly, or it won't work.
+Now you can see it's requesting for a value here, and this is where your API key or passkey
+comes in.
+And for you to get one, you can just go to this URL, click on, get started to sign up.
+And once you're in your dashboard, just scroll down to the bottom and find this API link,
+which takes you to your API page where you can just click on new API key.
+And what that will do is ask you to set up your API billing, which you can just click
+on continue.
+And to use clap, they do just require a credit card to be logged.
+But the good news is to use their API, you don't really need to subscribe to their monthly
+recurring plans because their API is charged on a per usage basis, which just helps to
+keep your costs low.
+And if you're curious about their pricing structure, we have the documentation here
+and these operations you'll understand in a bit, but in a nutshell, each clip will roughly
+be around one USD, which is still very competitive versus hiring someone to do it manually for
+you.
+And I mentioned this because as we set it up, we're only going to generate just a few
+clips so that you don't end up generating 50.
+Okay.
+50 clips, which would just result to higher costs for you as you test it out.
+But once you do that step, you'll now have access to their API, which if you create an
+API key, you'll see it here.
+And if you're new to using APIs, this is actually sort of like a password.
+So you can see, I have it blurred out here because if people have access to your API,
+then they'll be able to use your account as well.
+So make sure to safeguard that.
+But if you go back to any end, you can just paste that API key here under the value and
+click on save.
+And so with that, you now have the configuration of where you'll.
+Send this request and also the authority so that you can make that request with claps
+permission.
+But the remaining question is how do we define what requests we are actually making in the
+first place?
+And to do that, you just want to toggle this ascent body as on, because the body is where
+it will be outlining or defining that request.
+And under here, you just want to keep this as Jason, which stands for JavaScript object
+notation.
+Essentially, it's just a standard way of passing along a request to APIs, at least for our
+use case.
+That's what it is.
+You can also specify the body using Jason as well, and you'll see it's waiting for some
+input here and to make it easy.
+You can just copy this whole piece in our community page, change this to expression
+and paste it here.
+And the reason why we want to change this to expression is if we open that up through
+this button at the bottom right, you'll see that we have a couple parameters here, which
+is outlined in this Jason format with all the brackets and formatting essentials.
+But the key piece here is this source video URL, which is in green text.
+Because in N8n, that's a dynamic value.
+And so it's referencing your long form link from this previous node that you just set
+up.
+And so it's getting this value and what it's going to do in reality for this specific run
+is it's going to pass along the YouTube URL that we originally had in our Google Sheet,
+which we just loaded in the previous node.
+So that's important that that is green.
+And then obviously, if your column name in Google Sheets is not named as long form underscore
+links, then it won't be able to reference that properly as well.
+So just make sure to watch out for that.
+We have the caption set as true so that we get captions, reframe set as true, which just
+lets Claps AI crop the video properly depending on where the speaker's face is at.
+You have emojis here removing silences or pauses and this intro title, which we kept
+as true just so you can see it and some self-explanatory parameters here, which you can just read through
+in Claps documentation.
+But cool.
+Now that is fully set up.
+It's actually going to be much easier for us to use Claps service down the line.
+And if you just click on test step here.
+And we size that a bit, you'll see that the output says that we are now successful in
+sending that request to Clap.
+And they are now processing that on their side.
+And obviously they're running this analysis.
+So if I now go to Clap and look at my videos here, you'll see that for this particular
+run, there is this instance that we just passed, which if we click on that, it's now telling
+us that it's currently analyzing the video.
+And obviously the time it takes to do this depends on the length of our video.
+And so if we go back.
+To N8n, what we want to do as a next node would be to literally wait for that processing
+to finish.
+So just type in wait and later on, we'll be setting this as something like five minutes,
+which is usually enough.
+But as we set it up, it's actually good to just set this as one second for now so that
+we can click on test step and just pass along those values from input to output so that
+we can continue setting this up.
+So that's good.
+Now, before we go to the next node, a good tip is to just highlight all of these nodes
+and do a right click.
+You can pin the nodes or you can also just press on P as a shortcut.
+And what that will do, it will turn these nodes to violet, which means the data within
+them is pinned.
+And that is useful because if you need to close this automation and come back to it
+on a later time, you'll find that this run that you are working with will retain this
+data that you have, which is useful so that you don't have to keep on making these requests
+and spend extra credits as you test it out and learn.
+So that's just a good tip to do now for the next node to make it easy, what you can do
+is to just click on this.
+So you can just go ahead and unpin the data here because it's going to be a new node altogether
+and rename the node to be get status because that's exactly what it will be doing.
+Because this time, instead of posting a new request, we'll just be getting the status
+of the request that we posted and we clap.
+We just need to change this URL, which to make it easy, you can just copy this from
+the course page, change this again to expression and paste it.
+And what that essentially is is claps URL for getting the status of your specific task,
+which has this ID that is coming from our previous node pointing to that analysis job
+that we have asked it to do.
+So now these credentials will remain the same, which is good to save you time.
+And all you just need to do is to remove this body because we're actually not posting
+a request.
+We'll just be getting the status of the request that we posted.
+So I just hit test step there and you can see here that the output is now ready instead
+of processing.
+This tells us that it is now possible to get details of the results of claps analysis.
+But before that, if you look at our end in mind workflow here, you can see that after
+the get status, yes, we'll be getting the details of the analysis that we just did.
+But prior to that, we have this node called an if node that if we just zoom in there,
+all it really does is check if the analysis job that we posted is already ready or not.
+So to set that up is very simple.
+Just click on plus, find if, click on that.
+You can rename this if you want.
+And click on rename.
+And you can see it asks for a condition here where you just want to set value one and drag
+the status parameter from this previous node into there.
+And it will be returned as true if it's equal to ready, which is our signal that this analysis
+is ready.
+So if you just click away, what you now see is there are now two pathways here.
+This is the true pathway.
+So if the analysis by clap is ready, then we can proceed as intended to this next node,
+which we're about to set up.
+But if it's not yet ready.
+Then what we'll basically do is map that route and bring it back to the wait node because
+clap for some reason is taking a long time for it to do the analysis.
+And so what will happen here is we'll just wait for that request to finish again.
+And then we get status again.
+Hopefully that time it's ready.
+If it's not, it will just loop back.
+So that's a very easy way to handle processing times from third party tools.
+But anyway, since we know the analysis is ready, the next step now is to get the details
+of that analysis.
+So if we copy this get status node and place that there.
+And map it accordingly, we can then double click on this and set it up and name it as
+something like get shorts details, which under this URL is going to be a different URL.
+Once again, which if you go back to the community page, you can just copy this, change that,
+make sure that's under expression and place that accordingly.
+Now you can see this is still grayed out because we don't have input data here yet.
+And that is because we haven't really run this if node yet.
+So just click on play that has run properly and we've identified that the analysis is
+ready.
+And if we click on this, you'll now see that we are mapping the output ID coming from that
+status of the analysis and placing it here.
+Now all of this can remain the same.
+So now if you click test step that now return to you two items, which is the number of clips
+that we asked clap for in the earlier node.
+And if we click on this table view and zoom out a bit, you'll see those two items.
+And now you'll find the name of the clip that we just generated, which would be useful
+for a title.
+And also some customized captions that are specific.
+For each social channel, which is pretty good.
+And a few other details here, which you can peruse in your own time.
+And apart from those, we also now have these ID for the shorts, which is pretty much what
+we need to proceed to the next step of exporting them so that we can get those final videos.
+So now if we look at our end in my workflow here again, you'll see that is now step two
+already done.
+And now it's time for us to proceed to the third part, which is actually producing the
+shorts and previewing them for the first time.
+But just to fully save your time.
+Well, first off, you just need to hit save so that those changes are properly saved.
+And if you select all of this and select P, you now have that data pinned again so that
+if you come back to it, you'll be able to retain your clips without having to request
+again, which is always good to save on costs.
+But basically to continue this, the easy way is to just click on this post request
+that you did and click control D to duplicate that and connect it like so, because this
+is once again going to be a request to clap.
+But this time if you rename this, it will just be to export our shorts.
+And once again, we have a different URL.
+So this is just as per a collapse documentation.
+For some reason they have so many URLs.
+But same as for the others.
+You can just copy that URL here, change that to expression and paste that accordingly.
+So now you can see that once again, it contains some dynamic values specifically this folder
+idea, which is this value.
+Again, we're getting from the previous note, so now we have a location where we'll be
+posting this request to our credential.
+Remains the same.
+is good but the only thing remaining to be changed is this body of the request itself which you can
+just delete that and copy this short snippet make sure that's under expression and paste it there
+so now this preset id is a required field with clap but i think they're still building this out
+so you can literally type whatever here and it will still work i think in the future they hope
+to have some templates where you can just input the id of the template here and it will allow you
+to change the font of the captions and all that but as of the time of this recording when i tested
+it it wasn't working as intended yet so you can just type in one two three that's good so if you
+click on test step it will probably ask us to remove the pinned data because remember we just
+copied this from the previous pinned node but just go ahead and confirm that and what it just did for
+us is process those two shorts and export them so you can see the status is now processing and
+once again if we go back to clap you'll see that in real time it is exporting those shorts for you
+because of that request that you just did
+so it doesn't matter if it's a short or a long short
+it doesn't take a while a couple of seconds and it's done but if we just click away similar to
+last time you just want to set a wait node here because obviously it still takes a few seconds
+to finish and then once again we just put this as one second for now once we're fully set up we can
+just change that to something like five minutes again and then if you click test step all that
+really does is allow us to continue the workflow and then for the next node to make it easy just
+hit ctrl d on this export shorts and connect that properly and if we open that up you can just rename
+this to get shorts because that's what it will do it will give you the final video files and then
+change the method to get and then just copy that snippet under the get shorts url here and paste
+that there and that should map your values dynamically correctly so everything here remains
+the same but since it's a get request we don't really need to send any body there because all
+we're doing is asking clap how this job is doing and what is the status so if you see this as ready
+what you can now do is to preview your clipboard and you can see that it's already set up for you
+if you want to get your clips through this source url which you can just copy and paste in any tab in
+your browser and you'll be able to preview the clip that it just generated for you and i think
+these models will be capable of producing really compelling videos
+they'll be able to and there you can see that it has the intro title it has the captions it
+properly framed the speaker correctly and it was also able to get a pretty interesting section of
+that 24 minute clip automatically and then if you go to the table view you'll be able
+to preview that second video i would love if you could compare the moment which got the second
+highlight of this interview all on autopilot as well so that is good and you now have your clips
+ready now same as before you just want to add an if node here just in case the processing time from
+clap requires more time than the time that you have set so just drag the status here and check
+if it's equal to ready which we know it already is and then click on test step and all that really
+comes down to the true branch which you can see visually represented here by this green line but
+this false branch it's just important to map it back to the weight node here so that it maps back
+properly and it can loop back if in case it requires more processing time so now to complete
+this step you actually just want to add in a final google sheets node here and then find the action
+called update row and sheet and what this node will be doing is update the status of our long
+form video so you can just rename it as
+such because if we go back to our template here you remember that we pasted our long form video
+here on this list we've marked it as for production what this node step will do we'll
+just change this for production into done so that the next time your workflow runs it's now going
+to skip this long form video because you just converted that into clips and then look for the
+next row which has for production in its status if any so let's just undo that so that we can let
+the automation do that instead of us so here all you really need to do is to once again
+find that Google sheet that you were working with find the sheet which is sheet one for my case and
+then it will automatically load the columns for you and what you just need to do here is to update
+the production status as done but of course you need to instruct n8n on which row to update
+specifically and so this using to match column is how you would do that so if we go back to our very
+first Google sheet by scrolling down you'll find the ID of that specific long form video is one so
+you'll see it's red here because with n8n if you work with multiple items in this case we did two
+clips right so there's two items sometimes it has trouble identifying which item to work with so to
+resolve this we just replace that with something like first open close parentheses and that will
+just map the ID of one properly and also just for good practice I usually add a column here for date
+produced so that we have a proper log of when we actually produce clips out of this long form video
+so your intention here is to return today's date and to do that
+basically you can just copy this script change that to expression and paste it there so you can
+see that it's returning today's date which is May 28th now before you click on test step just make
+sure that you pin these nodes just so that they keep the data that you already ran so if I click
+on P there now we can go back to our Google sheet and click on test step you'll see an output here
+but more importantly if you go back to our Google sheet it has updated this specific row in our
+logging as done and have logged the date by which we produce this video
+there you now have part 3 completed so now to proceed to our final step there's just a couple
+more nodes here with the first one being this Google sheet node again and to set that up what
+we can just do is to duplicate this same Google sheet and map that accordingly and as you configure
+this you can just rename it into something like log shorts because what this will basically do
+is to make sure that we don't lose this URLs of the shorts that we just generated so that we have
+access to them right in our Google sheet and so here the piece you want to change is this
+operation which you want to change as append row your document will be the same but you can just
+change the sheet from one to two because if we go back to our template from before if you go to
+sheet two you'll see that this is now where you will store all of your generated clips so you can
+see two here that are already markets published because it came from a previous run that I did
+while testing this out but the end in mind for this node is for it to update the URLs provide
+us the captions for each of the specific channels and then have a status here for publishing which
+is going to be useful so that we can track which clip has been already published to the social
+channels and which ones are still for publishing so once you have those columns set up the columns
+here in n8n's workflow side should appear automatically and now it's just a matter of
+mapping the right attributes to these values so if we go back to this get shorts node you'll see
+the URL for the clip is there so just drag it here for these captions you remember it was coming from
+YouTube this one is for LinkedIn and then you want to change this publishing status to for
+publishing because that's just useful so we can identify which ones haven't been published yet
+and then under this date published you can just copy that same script from before place that here
+make sure that is expression and that will just return today's date now there's one column we skip
+which is this ID and what I like to do is to just type in this very simple Excel formula so if you
+go in and change that to equals row open close parenthesis minus one if we now click on test
+step here you'll see it succeeded and if we go back to our Google sheet here it just logged all
+of those details for us mark these clips as for publishing and that Excel formula that we type
+it just goes here and it is returning to us that ID properly so this is going to be the third video
+and this is going to be the fourth video and so on so now that you have those clips properly loaded
+in your Google sheet they're now ready to go and be published in the social
+media channels of your choice the step that really remains is setting up these nodes which
+are all using a tool called blotato so if we open up this next node you'll see that it's another
+post request where the tool that we are requesting form is blotato and what blotato is is basically
+an AI content engine so it lets you manage a lot of your content and also auto publish them across
+any social media channel of your choice so to get a free trial in potato you can just use this link
+and if you're part of the community you can also get a discount code on potato to give you a
+discount for life but essentially to set up all of these nodes all you'll really need to follow is
+this step-by-step tutorial which teaches how to use blotato more in depth so you can just find
+that in our community or in our YouTube channel because all this really does if we open that up
+is it loads all of those clips that we generated into blotato's servers so if we click on test step
+here it generated two items for us which just contains URLs of those same clips but now in
+potato servers which is important because the way these social channels
+work is with automations like these they're quite sensitive and they only want an accredited
+third party to be auto posting to them which potato is one of them and is also one of the
+cheapest options that you can find and then if we open up TikTok for example you'll see that this
+is just another post request again using blotato with our API key for blotato set up here and then
+the request that we are passing along if we open that up is just this text parameter which is the
+caption that clap has generated for us so you can see here it is mapping correctly and then
+we have this media URL which is the URL that we just generated in the previous step mapping to
+that clip the only call out I have here is that you can also add this option for batching so if
+you add option click on batching if you change this to one and something like 60 000 what that
+will basically do is pass along your items in this case your videos your clips one by one every
+60 seconds which is 60 000 milliseconds in this parlance so now if we click on test step here
+publish to our test TikTok account along with the caption to go with it and then if we inspect these
+nodes for Instagram YouTube and LinkedIn it's pretty much the same thing where we are passing
+along a request to potato to post those clips for us one by one which again if you want to set
+up you can just watch this tutorial and that'll teach you step by step how to set up those nodes
+properly and finally with those set up the last node here is just another Google Sheets node which
+you can just add name it as update shorts status and you can see here that the operation that
+we're doing is just updating our row
+for the same template and again for sheet 2 which houses our shorts so the job of this note is to
+just Mark these ones that we just published and change them from for publishing into done and
+to do that you just need to match on the column of the short form links so that you can properly
+attribute which row to update specifically and so here under short form links all you really need
+to do is to map the one you have from this Google Sheet node the previous one and map it here so
+that it will look for the clip that you just published in the other channels
+and then change this one to done for the publishing status and the date published would be
+the same expression as before to return today's date and if I click on test step there you'll
+see that that just succeeded and if we go back to our template those two clips that we just
+generated have been now marked as done so there you go you just set up the AI clip Factory and
+when you're ready to toggle this as on you just need to set this as active and make sure to change
+the weight nodes from your one second into something like five minutes so that there's
+time for it to generate and same with this second
+wait node here and now you're done and as a final tip what you can actually do if you want to set
+this up in practice is you can also split this workflow into two where you have this workflow
+that produces the shorts for you and you can schedule that to run let's say every day and then
+you have this second workflow which is just around publishing and all that really does is connect to
+your list of clips and you have another schedule trigger here which you can set to run let's say
+every three hours if you want to post a clip every three hours so that's just a simple way
+by which you can better control the posting and the schedule of those clips being published while
+also still having this workflow produce those clips for you whenever you have a new long-form
+video to feed it so now the question is how do you monetize an automation like this and the first way
+would be to build it for a business in fact this was why we built this automation in the first
+place because we have a content business client who was looking for a solution like this and over
+at youtube there's lots of content creators here who have long-form content who are interested in
+broadcasters and you can see here that we have a few amazing interviews that we have showed
+broadening their reach through short-form channels like TikTok, Instagram Reels, and even YouTube
+Shorts. And remember, for each YouTube channel, most of the creators, if you just go through their
+info, you can find their email address here, which you can use to connect with them. And if you
+already run a clipping business, then congratulations because you just learned how to make those clips
+automatically. And if they're paying you $15 per clip, then you can use this system behind the
+scenes to auto-generate those clips, thus giving you a wider profit margin. The second method you
+can think about is through this platform called WAP. And this platform, if you haven't heard of
+it, in a nutshell, basically this is where creators post jobs like this, where you submit clips that
+you have posted. And if those clips get a certain amount of views, they will provide you monetary
+rewards in return, which makes sense for them because these content creators, they're also
+looking to expand their reach. And so WAP has systemized that through their platform here. So
+you can see it's very transparent on how much budget each of these businesses have. And you
+can see there's also some AI tools here like Bolt.new.
+Fireflies is here as well as Lovable. So in here, it's not just content creators who are looking for
+clips. It's also some of these new AI tools and softwares who are looking to recruit for their
+user base. I haven't tried WAP personally, but it seems to be a pretty interesting platform to try
+out. And if you're anyway already publishing clips for these content creators, then the third way
+that you can monetize this is through affiliate programs that they may have. So to give one
+example, for school communities, usually the affiliate commissions are pretty high. In our
+community, for example, we've just set the code for the content creators. So if you're a content
+creator, you may want to set the code for the content creators to be the highest possible
+percentage allowed, which is 50% for life, which is quite significant. So if you just explore some
+of the communities here in school, then you may be able to find a few of them that are offering
+affiliate commissions, as well as a content channel that you can use to grab clips from.
+There's probably more ways to monetize this, but those are just three thought starters. And you can
+also do all three of them if you want to. And finally, if you're curious on costs, we just have
+them clearly broken down here, where here at the top, you have the variable costs per clip. And
+Clap AI has a kind of complex
+charging structure here. But roughly, if you're going to get 10 clips for one long-form video,
+that will translate to around 85 cents per clip, which is still much more economical versus creating
+the clips manually. And it's just important to separate out those variable costs are fixed per
+month. So what that means is that they're non-incremental if you're already using these
+tools anyway for other automations. But it is true that after their free trials, N8n charges $24 per
+month for their starter plan and Plotato $29 per month, which you can reduce if you
+use the discount in our community. But the good news is they do have free trials, so you can test
+it out and learn and see if they're for you before you fully commit. And that's it. Hope you learned
+something from this video. Feel free to give a like or subscribe because that helps the channel a
+lot so that we can provide more tutorials like this. And if you're not yet part of the RoboNuggets
+community, you can just check that out in the link in the description. It's a strong community of
+AI practitioners. We have something like 1,400 members now, which if you're getting started in
+this space and are looking for partners, here in the community, we have a section exactly for that,
+as you can see. We regularly post paid opportunities here, either by myself or by other members of the
+community. And then we also have tons of other lessons around artificial intelligence, which are
+all step-by-step. And each of them have the resources and prompts and even the blueprint
+templates cleanly organized across each one. And we also have a lot of events so that you can meet
+cool people in the space. And in fact, this automation solution was co-created by one of
+our most active members. So this guy, Savi, who is amazing. And if you want to see more of his
+stuff, then check out his website just below. And there, check out the RoboNuggets.com.
+If you're looking for a group where you can learn AI and connect with more people in the space.
+That's it for this one. See you guys next time. Thank you.

@@ -1,0 +1,273 @@
+# language=en
+# probability=0.9995
+
+hey what's going on everyone so this is a really cool automation that i am excited about in this
+video i'm going to show you and just demonstrate what this is how it works what it does so this
+is the advertorial generator or the listicle generator now obviously you guys know what these
+are but just to show you a few examples because there's different ways of creating these obviously
+so you can see ridge is wanting running one here six reasons to get the ridge wallet for black
+friday this is a very straightforward listicle here just six reasons hex clad runs these as well
+five reasons home chefs are making the switch to hex clad so again these are you know what i would
+call pretty straightforward pretty basic listicles but then we get ones that are more in depth right
+so this one from javi
+right 11 reasons why this high protein ice coffee is the number one trending drink this holiday
+season okay so it's basically just a big list of benefits it's just a little bit more in depth
+then we have i don't know what i would call the more affiliate style pre-sale pages or the kind
+of drop shipping style pages that are more classic direct response a little bit more
+aggressive right dermatologists are furious this device delivers better results than three
+thousand dollar hair transplants this one is more of like a long form sales page and and in the
+automation that i'm going to show you there's a couple of different options that you can generate
+i just want to show you some of the examples that the automation is based on right so this is much
+more uh in depth much longer this one's probably in between okay seven reasons why
+celebrities are ditching invasive surgeries and choosing this sculpting device instead right very
+detailed classic direct response and so the purpose of this automation there's another one
+here why americans over 50 are switching to these pain relieving barefoot shoes this is kind of more
+of an in-betweener listicle these pages are great for getting people to convert to a sale but they
+can be a pain in the butt
+to generate and so what we're going to do with this automation is generate these pages
+with ai but it's not going to be as basic as just you know describing our product and having chat
+gpt write a description it's a lot more in depth and detailed than that so let me just show you an
+example and then i'll tell you exactly what's going on and how you can use this as well so what
+we need is a product okay so i'm going to take
+this product it's a dental powder from pet lab co so let me copy that i'm going to come in and first
+put the product name in so the dental powder then we do need the product url because we're going to
+go out and we're going to scrape the page here and then there's two more fields that you want
+to fill in here now we're going to pass these details to the ai when it's generating the
+pre-sale page so take the time to fill it in right so who is the
+actual customer avatar for this product. Okay.
+And so I've got a description here for this product,
+dog owners aged 30 to 60 who struggled to brush their dog's teeth and feel
+guilty about their pet's dental health.
+Then we want a description of the product. And again,
+be as detailed as you want here,
+but I'm going to paste in this description here and then below you can choose
+from three different advertorial formulas.
+So the first one is the more classical direct response transformation story.
+It's the longer kind of long form sales page.
+Then we have a problem solution listicle,
+which again is a little more in depth.
+And then we have the premium brand listicle, which I'm calling it,
+which is kind of the more straightforward examples that I showed you from
+bridge and hex clad.
+So I will show you what these,
+these kind of templates look like a little bit later on the back end.
+So you can get an idea of what you're getting yourself into,
+but I'm going to pick the transformation story again,
+which is the longer, more in depth template.
+So once I have decided on my formula,
+what I'm going to do is click on this create job button.
+And in the background,
+this is sending the automation to an eight N and what's
+going to happen. And you can look at the second row here.
+So the first one is a hex clad product that I was testing earlier,
+but this is the one that I just submitted, right?
+So it's bringing the product name, the product URL, the avatar.
+You can see the status is drafting.
+And now what this is doing is it's not yet drafting the final
+page. What it's going to do instead is create these different parts of
+these, of, of the page, different components of the page, right?
+And so what the AI is,
+what it's going to do is going to take all that information we submitted in
+the form.
+It's going to crawl the actual product URL and you can see it just pulled it
+in. So it's going to pull in all of these different pieces of information.
+So we've got the target audience, which we submitted the core problem, right?
+The failed alternatives that they've tried for the
+unique mechanism of the product,
+the key benefits of the product,
+any social proof that we can get from that page.
+If it's on,
+your page again,
+we're using fire crawl to scrape your page there.
+Any trust signals that we can pull out from your page.
+Again, we're going to try to pipe this into the advertorial,
+a price justification field and a call to action.
+Now, what you'll notice about all of these fields is that when
+I click into them,
+these are editable fields.
+So this gives you an opportunity before generating your page to come
+in here and make,
+edit. So if you want to edit the target audience,
+or you want to edit the core problem,
+or you want to edit the failed alternatives or any other field,
+right? You can type in these fields.
+Okay. So you can make these changes in here.
+And when you do those changes will be reflected in the final output.
+Now I'm going to just leave all of these generations,
+all of these components as is.
+So once I'm happy with this,
+well, I'm going to go to,
+I'm going to do next is go to this generate final page page.
+So this is the one that was generated when I was testing this
+earlier for a frying pan from hex clad.
+And what I'm going to do next is go into this dental lab,
+co dental powder,
+by the way,
+you can search these,
+you can filter these if you're running into a lot of pages.
+But when I go into the one that we're trying to generate
+now,
+you can see.
+That there's this button here.
+That's going to say generate final page.
+So I'm going to click on that button and that's going to trigger a
+second and eight N automation.
+So it's taking all of the information that the AI provided
+that you reviewed and updated and edited.
+And it's also taking the formula.
+Remember we picked that formula in our form,
+and I'm going to show you the different formulas on the backend in
+just a second.
+So we can take all of that information.
+And some prompts that I've put in there,
+and it's going to generate an advertorial based on that kind of
+transformation template.
+So it is going to take a second.
+So we'll come back when it finishes up.
+All right.
+So you can see it pull in right there.
+So we've got our headline and right.
+This is following that classic direct response,
+advertorial headline.
+I finally found a way to clean my dog's teeth without the fight and save my
+self from a $1,200 vet bill.
+Then we've got a sub headline,
+and then we're building out this page based on those components.
+And then based on the template that I selected,
+and I'm going to again,
+show you those templates on the backend,
+but we've got the problem.
+No one talks about what I tried that didn't work the moment.
+Everything changed how pet lab code dental powder actually
+works.
+The results I never expected what others are.
+Are saying,
+so some testimonials there,
+why I trust pet lab dental powder,
+is it worth it?
+So that's the price angle and then the call to action ready to try it.
+So now we've got a draft of an advertorial page that was generated in just a
+couple of minutes.
+So again,
+this will be a draft.
+You'll want to pass this on to a member of your team to,
+you know,
+edit this up and maybe tweak it a little bit.
+But in terms of,
+not having to start from scratch generating these advertorial pages,
+I think this is a really cool workflow.
+Now I'll do a separate video below on how to get this set up
+inside of air table and an N,
+but I just want to walk you very quickly through the air table.
+So it's just two tables.
+Okay.
+So the first table is the jobs table,
+meaning the job that you submit through that form.
+And you can see,
+this is the information that we submitted.
+Okay.
+So we submitted right at the product name,
+the product URL,
+the customer avatar and the product description.
+We've got our status.
+So when it's running,
+this is the formula that we selected.
+The generate final page is that button that I selected.
+Here is the final page.
+If you ever want to come in here and open this up,
+right here is the final page right there.
+And here are the different components that the AI generated.
+And then we tweaked right the audience,
+the problem,
+the failed alternatives.
+So all of these fields,
+over here,
+that's this table.
+Now,
+the second table are the formulas.
+So these are the three formulas that I decided to ship this automation with.
+And remember,
+we've got the transformation story.
+We've got the problem solution listicle,
+and we've got the premium brand listicle.
+Now,
+if you want to come in here and first see what these prompts actually are,
+what these templates actually look like,
+and by the way,
+once it's in your Airtable account,
+you can definitely tweak this prompt and these prompts if you want,
+meaning you can change kind of the way that the output is driven.
+The only thing that I would be aware of is you'll see we've got these double curly brackets here.
+Now,
+these double curly brackets are calling back specifically,
+to these fields.
+So you don't want to mess with the curly brackets,
+or if you do add one,
+make sure that it matches the name and it matches the formatting of those curly brackets that we have in here.
+So you can see core problem,
+target audience.
+That's specifically going to pull in that piece of information.
+So if you're going to try to tweak this to make it more custom,
+which is totally fine,
+just be aware of the,
+just be aware of the curly brackets.
+But when you come in here,
+you can see kind of the formula or the template that's being followed for each of the formulas in here,
+right?
+So each one is going to be a little bit different following a different template.
+Each one will have the curly brackets.
+So it's referring to those fields.
+And again,
+if you want to come in here and tweak these and tweak the prompt,
+it should be no problem.
+If you're running into any issues,
+if you're trying to kind of customize this and you're running into any issues,
+just tag me inside the community and I'll help you out.
+But I just wanted to show you the back end,
+right?
+Where these formulas are being pulled from,
+what the templates look like,
+and how you can open these up once you have this inside your own air table and tweak these if you want.
+And again,
+just a quick explanation of what's kind of happening in.
+And again,
+in the next video,
+I'll talk to you about getting this set up in your account,
+but it's two different or two separate workflows that I demoed,
+right?
+So the first one is when we're generating those fields or generating those components.
+So once you submit that form,
+it's going to trigger a web hook and then air table is going to pull in the information or we're going to pull in the information from air table.
+Then we're going to use fire crawl.
+So just a heads up for the next video,
+you're going to want a fire crawl API account.
+It's pretty cheap.
+It's a very,
+very powerful node for web scraping.
+Then we're going to build a prompt.
+This is,
+this node is just kind of structuring the prompt that we're then going to pass in to the LLM to generate the components based on all of the context.
+We're going to clean the output up a little bit,
+and then we're going to update air table with all of those different components that you're able to edit.
+Now,
+the second generation is generating that pre-sale page,
+right?
+So when I click that button to generate,
+it kicks off this automation.
+So we're going to get the information from air table all about that record and that product and the formula that you selected.
+We're going to build another prompt up here,
+and then we're going to generate the final output in Markdown,
+using this AI node.
+So this is the node that's creating the advertorial page based on all of the context from your website,
+from fire crawl,
+based on all of the context that you provided inside of air table.
+And then once that AI is done creating that page,
+it's going to update it back inside of air table.
+So this,
+I think is a very cool use case.
+I know a lot of people,
+a lot of brands are testing out these listicle style or advertorial style pages.
+So give it a shot and give it a try.
+Try to tweak those formulas if you want to customize it more to your style.
+But if you have any questions,
+let me know inside the community.

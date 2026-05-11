@@ -1,0 +1,120 @@
+# processor=native_text
+# source_kind=document
+# content_mode=structured
+
+line 001: # Second Brain Navigation Hub
+line 003: Your complete guide to everything in this repository.
+line 005: ---
+line 007: ## Quick Links
+line 009: | I Want To... | Go Here |
+line 010: |--------------|---------|
+line 011: | Get started immediately | Run `/start [task]` |
+line 012: | Configure my brain | Run `/setup` |
+line 013: | Understand the system | `CLAUDE.md` |
+line 014: | Learn the architecture | `agent_docs/skills-vs-projects-guide.md` |
+line 015: | Fix something | `agent_docs/troubleshooting.md` |
+line 017: ---
+line 019: ## Commands Reference
+line 021: ### Essential Commands
+line 022: | Command | Purpose | Time |
+line 023: |---------|---------|------|
+line 024: | `/start [task]` | Quick win, no setup required | 30 sec |
+line 025: | `/setup` | Guided brain configuration | 10 min |
+line 026: | `/simple-cycle [task]` | Beginner-friendly workflow | 5 min |
+line 028: ### Core Workflow
+line 029: | Command | Purpose | Time |
+line 030: |---------|---------|------|
+line 031: | `/plan [task]` | Research + create execution plan | 2-3 min |
+line 032: | `/work` | Execute with todo tracking | Varies |
+line 033: | `/review` | 6-agent parallel quality check | 30 sec |
+line 034: | `/learn` | Extract patterns to memory | 3 min |
+line 036: ### Utilities
+line 037: | Command | Purpose | Time |
+line 038: |---------|---------|------|
+line 039: | `/recall [topic]` | Search memory for context | 10 sec |
+line 040: | `/grow` | View brain health metrics | 5 sec |
+line 042: ---
+line 044: ## Repository Structure
+line 046: ### Configuration
+line 047: ```
+line 048: CLAUDE.md         # Main brain context (start here)
+line 049: INDEX.md          # This navigation file
+line 050: .claude/          # Commands, skills, agents
+line 051: ```
+line 053: ### Knowledge Base
+line 054: ```
+line 055: memory/
+line 056: ├── company/           # Your business context
+line 057: │   ├── products.md
+line 058: │   └── differentiators.md
+line 059: ├── customers/         # Who you serve
+line 060: │   └── ideal-customer-profile.md
+line 061: ├── patterns/          # Extracted wisdom (grows with /learn)
+line 062: ├── examples/          # Reference artifacts
+line 063: ├── workflows/         # Reusable processes
+line 064: │   └── prospect-research/
+line 065: └── style-voice/       # Communication templates
+line 066: ```
+line 068: ### Brain Health
+line 069: ```
+line 070: brain-health/
+line 071: ├── growth-log.md          # Timeline of updates
+line 072: ├── pattern-confidence.md  # Pattern strength tracking
+line 073: └── quality-metrics.md     # Review score trends
+line 074: ```
+line 076: ### Documentation
+line 077: ```
+line 078: agent_docs/
+line 079: ├── README.md                  # Documentation index
+line 080: ├── skills-vs-projects-guide.md   # Architecture explained
+line 081: ├── mcp-setup-guide.md         # Tool integrations
+line 082: ├── troubleshooting.md         # Common issues + fixes
+line 083: └── TEMPLATE-profile.md        # Customization templates
+line 084: ```
+line 086: ---
+line 088: ## Skills & Agents
+line 090: ### Available Skills (in `.claude/skills/`)
+line 091: | Skill | Purpose |
+line 092: |-------|---------|
+line 093: | `second-brain-coach.md` | Progress analytics & coaching |
+line 094: | `first-week-onboarding.md` | 7-day guided onboarding |
+line 096: ### Available Agents (in `.claude/agents/`)
+line 097: *Add custom agents here as you grow*
+line 099: ---
+line 101: ## Progression Path
+line 103: ### Week 1: Foundation
+line 104: 1. Run `/start` for first win
+line 105: 2. Fill out `CLAUDE.md` About Me section
+line 106: 3. Add basics to `memory/company/`
+line 107: 4. Complete 3 `/simple-cycle` workflows
+line 109: ### Week 2-3: Core Mastery
+line 110: 1. Graduate to full `/plan → /work → /review → /learn` cycle
+line 111: 2. Build 10+ patterns in `memory/patterns/`
+line 112: 3. Set up 1 MCP integration
+line 114: ### Month 2+: Power User
+line 115: 1. Create custom workflows in `memory/workflows/`
+line 116: 2. Build custom agents for recurring tasks
+line 117: 3. Achieve consistent 9+ quality scores
+line 119: ---
+line 121: ## Customization Points
+line 123: ### Must Customize (Day 1)
+line 124: - `CLAUDE.md` - About Me section
+line 125: - `memory/company/products.md`
+line 126: - `memory/customers/ideal-customer-profile.md`
+line 128: ### Should Customize (Week 1)
+line 129: - `memory/company/differentiators.md`
+line 130: - `memory/style-voice/` (when created)
+line 131: - Add examples to `memory/examples/`
+line 133: ### Can Customize (As Needed)
+line 134: - Create new workflows in `memory/workflows/`
+line 135: - Add custom skills in `.claude/skills/`
+line 136: - Build agents in `.claude/agents/`
+line 138: ---
+line 140: ## Getting Help
+line 142: | Resource | Purpose |
+line 143: |----------|---------|
+line 144: | `agent_docs/troubleshooting.md` | Common issues & fixes |
+line 145: | `agent_docs/mcp-setup-guide.md` | Tool integration help |
+line 146: | `/grow` command | Check what might be missing |
+line 148: ---
+line 150: *This file is your map. Bookmark it and return when you're lost.*

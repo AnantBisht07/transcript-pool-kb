@@ -1,0 +1,20 @@
+# language=en
+# probability=0.9966
+
+Now let's discuss another indexing status logged by robots.txt.
+Robots.txt is a file that tells sentient gene crawlers which URLs the crawler can access.
+So this way you can disallow any URL, any catalog on your website.
+It's very powerful, yet it can lead to some unexpected results.
+Basically when the page is blocked by robots.txt, then Google cannot visit the page.
+Then it's classified as blocked by robots.txt and the page is not indexed.
+So where to check for pages blocked by robots.txt?
+As always, click on indexing the pages and then select blocked by robots.txt.
+And then you will be able to see.
+A sample of affected pages.
+The question is how to deal with blocked by robots.txt.
+So first of all, you need to review a list of affected pages.
+This is the list and then you can review that if there are some important pages blocked
+by robots.txt.
+You need to ensure that there are no pages that are blocked by robots.txt by a mistake.
+And then you need to check robots.txt to ensure it doesn't block important resources like
+javascript files, css files and other resources needed to properly render your content.

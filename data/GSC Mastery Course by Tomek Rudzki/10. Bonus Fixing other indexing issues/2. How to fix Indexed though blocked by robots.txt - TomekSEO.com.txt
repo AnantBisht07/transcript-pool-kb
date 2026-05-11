@@ -1,0 +1,26 @@
+# language=en
+# probability=0.9946
+
+Okay, now let's discuss another indexing issue, index.dough.bloggedbyrobotstext.
+So let me show you how it looks like in Google.
+Here is the example, jumpboard.google.com is blocked by robots.txt, but it's indexed in Google.
+And now let me quickly explain why this is the issue.
+So first of all, this specific URL has no proper description.
+So users are not convinced to click on this website.
+And the second, if this page is blocked by robots.txt, Google cannot access this specific website.
+So Google has no on-page factors that make this website rank higher in Google.
+Of course, here I assume that you want this page to be indexed.
+Because if you don't want this page to be indexed in Google,
+then blocked by robots.txt.
+is a proper status.
+Let's go to Google Search Console.
+And here, what I recommend doing is to open, is to visit this specific report.
+And then scroll and see a sample of affected pages.
+To ensure that none of these URLs shouldn't be blocked by robots.txt.
+In this case, it seems that all these URLs should be blocked by robots.txt.
+I don't see anything wrong with this.
+Yeah.
+So it's very easy.
+Just open this specific report, indexed though blocked by robots.txt.
+And see if all the URLs should be blocked by robots.txt.
+And that's all.

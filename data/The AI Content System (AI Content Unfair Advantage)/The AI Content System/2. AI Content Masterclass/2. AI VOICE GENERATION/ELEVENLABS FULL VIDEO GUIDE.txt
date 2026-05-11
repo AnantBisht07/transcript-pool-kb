@@ -1,0 +1,154 @@
+# language=en
+# probability=0.9995
+
+Hey guys, so I'm going to walk you through 11Labs and explain exactly what I use 11Labs
+for and what I recommend using 11Labs for and the do's and don'ts of 11Labs because
+I know 11Labs is a very popular AI tool you guys have probably all heard if you've looked
+into AI voice generation and it is probably the most popular tool out there right now
+for AI voice generation, but there is a few things to know about what it can do and what
+it cannot do. So 11Labs is very good at creating realistic voices, right? That's what we think.
+However, 11Labs speech to speech isn't good. 11Labs voice changer, this model right here
+is not good. When you upload a voice on 11Labs voice changer, oftentimes when you change
+the voice, it becomes very, very production level, like almost like it slurs words. It
+sounds like it's like, oh, it's not good. It's not good. It's not good. It's not good.
+It's not good. It's not good. It's not good. It's not good. It's not good. It's not good.
+It's not good. It's not good. It's not good. It's not good. It's not good. It's not
+a really expensive, like a really quality podcast mic. And that's exactly what you're
+trying to avoid when you voice change. Typically, when you voice change, you want to change
+the voice so that the voice changes, but the actual cadence and the background noise
+of things stay the same. So if a voice is in a room originally, and you change the
+voice to something else, you want the actual voice to be the thing changing. You don't
+want the fact that it's in a room to change. You don't want to make it sound like it's
+in a hold on your mic. And 11Labs doesn't do a great job of changing the voice. You
+actually producing that quality voice change it oftentimes just replaces the whole background
+noise replaces the whole room thing and the actual cadence with a completely new thing that that does
+not sound as good and it also slurs words a lot when it changes the voice certain words if the
+character is speaking a little bit fast or if the character is saying different words a lot of the
+time 11 labs voice changer can actually slur the words when you put it through the voice changer
+and it can actually mess up the quality of it so i don't recommend using 11 labs voice changer and
+i'm going to show you a different tool and another module that is actually much better than this so
+that's the bad part about 11 labs and now i'm going to show you the strengths
+okay so the strengths of 11 labs actually their text-to-speech model
+their text-to-speech model is very realistic and it sounds very very good
+but there's a few key things to note before using the actual model
+based on my
+experience and my experience and my experience and my experience and my experience and my experience
+experience and what i've tested and i've tested a lot of different things in 11 labs
+the best way to use text-to-speech is by actually creating your own voice you may see on the right
+ear what says voice and you have your pre-made 11 lab voices that come with when you open 11
+labs or the ones you select from their catalog of voices i don't recommend using these pre-made
+voices a lot of the time they come pre-made with very podcast to studio-like feels and if you're
+doing anything in ai ugc you don't want that sort of sounding voice you know maybe there's some
+errors or you may want it but i've seen you can get much better results by just simply using voice
+design first creating your own voice from scratch using their voice design feature and using gemini
+to help you out create it or uploading a reference voice you found from tick tock or some sort of
+youtube video or something and then cloning that voice with 11 last voice clone to actually use
+those are the two best ways of using it and i'm going to show you both of them now
+before we actually hop into 11 labs texas speech
+all right so the first one i'm going to show you is exactly how to create or clone a voice in 11
+labs so what you want to do is you want to use the voice design feature specifically it allows
+you to create any voice that you want for any type of character so the first step of actually
+creating high quality texas speech voices is by getting the best practices documentation
+and creating a custom gem using this documentation so once you press
+the best practices it will send you to this page here at the top you can just press copy page
+and then you want to go to your gemini gem and then just create a gemini gem
+for this actual 11 labs voice creation process
+so
+the
+video will just start ability is the tele испытia on your device so here let's quickly
+drag on to my blocked voice flyer here with my microphone so i will
+just go ahead and set up my voice again to show you that this is how i'm actually recording and
+you will see the complete language i've edited as well but if you click the megapwości button you'll get
+all the instructions and i'm just going to go ahead and snipe them down and show them up over here
+and use that so not only do i always presume that like i need to design these in david and
+eleven labs voice prompt engineer follow the resources in your knowledge and
+create new high-quality voices and then in the knowledge you just want to go
+here and actually import the file I actually just put the documentation into
+a Google Docs and then download it as a PDF so that's just a simple way you can
+get it so you can put it to the knowledge so once everything is in the
+knowledge to save it and then start your chat all right so for this example I'm
+going to be uploading a pre-existing photo I already have of a AI UGC
+character I want to use and I'm going to be allowing Gemini to give me a voice
+prompt that suits that character and also specify that the voice sounds like
+it should be in the same room that she's standing in
+I'm just gonna write bring me a high quality 11 labs voice prompts sounds
+like it's it's standing in now it's going to
+you
+create me that it's going to look through the gem and actually take the
+resources we gave it and use it as reference when creating the prompts
+all right so now that it's done creating the actual voice prompts we
+just simply want to take it from here and then head back
+over to 11 labs voice design and simply paste it right here
+like generate hey everyone so today I wanted to share something super exciting
+I just finished redecorating my little reading Nook and it turned out even
+better than I imagined I used these fairy lights and some comfy pillows and
+and it's just so cozy now I'll definitely post some pictures later there you go as you can see
+our voice really really matches our character over here and it really put the voice in the
+same room that she was standing in in the original photo and that's what we're going for we don't want
+that production heavy voice or it's sounding like it's off a podcast mic I'll show you the other two
+examples now and then I'll show you how it actually sounds like in text-to-speech hey everyone so
+today I wanted to share something super exciting I just finished redecorating my little reading
+nook and it turned out even better than I imagined I use these fairy lights and some comfy pillows
+and it's just that's the second voice and here's a third voice hey everyone so today I wanted to
+share something super exciting there you go so as you can see they gave us three great options to
+pick from I preferred hey everyone so I'm going to be using that in the demonstration for the
+text-to-speech
+okay here we go now once we are in text-to-speech there's a few things you want to know okay
+11 labs has three different models actually basically two honestly they have 11 labs v3
+alpha and 11 labs multilingual v2 so 11 labs v3 is their new model that actually has realistic
+cadence but there can be some inefficiency sometimes sometimes the audio can get messed up
+or sometimes it can sound a bit off however when it does work it comes out very very nice
+but if you want to automate something you can do it in text-to-speech and you can do it in
+text-to-speech or if you're looking for a good repetition that's guaranteed results I recommend
+just sticking with 11 labs multilingual v2 and this one will always give you the same consistent
+high quality voice it may never sound as good as 11 lab v3 however it is more consistent and high
+quality so I'm going to show you the comparison between the two and allow you to make your
+judgment on which one you want to use just know that 11 labs multilingual v2 is pretty much just
+the more consistent one for quality output but 11 labs v3 is also very expressive and
+high quality when it does come out nice
+so with 11 labs multilingual v2 I'm going to be using the 11 labs multilingual v2 and I'm going to
+be using the 11 labs v3 you can use something like neutral multi-speaker dialogue you can also
+use audio tags in between every word to dictate emotion and delivery so for example you can add
+things like enhance and then she will say certain things more enhanced you can say like laughing and
+then she laughs before she actually says something or she can start whispering and that's the power
+of 11 labs v3 11 labs v2 can't really have that control okay so I'm going to put in this text
+prompt for that voice and then I'm going to generate the speech
+hey guys so I've been getting a ton of questions about my morning routine lately honestly it's been
+super simple I just started taking these apple cider vinegar gummies and I'm actually obsessed
+they taste amazing and I feel like I have so much more energy to start my day perfect and as you can
+see here that voice sounded very very realistic and it actually sounded like it was in the room
+and that's kind of what we're going for one thing to note that
+is 11 labs v3 will give you two different voice outputs and I've always liked to listen to both
+voices because sometimes one generation may sound better than the other so let's play the second one
+hey guys so I've been getting a ton of questions about my morning routine lately
+honestly it's been super simple I just started taking these apple cider vinegar gummies and I'm
+actually obsessed they taste amazing and perfect so yeah it's pretty much the same thing always
+play both just to listen to how they could sound and if you want to actually play with the cadence
+and then enhancements of it you can press v3 enhance and then it'll actually enhance your
+prompt to start off with her happy she just laughs and things like that so you can play around with
+that now I'll show you how this voice actually sounds like with 11 labs multilingual v2 the more
+consistent output but you can't actually control the cadence hey guys so I've been getting a ton of
+questions about my morning routine lately honestly it's been super simple I just started taking these
+apple cider vinegar gummies and I'm actually obsessed they taste amazing and I'm actually obsessed
+they taste amazing and I feel like I have so much more energy to start my day
+there you go so that's 11 labs multilingual v2 in my personal opinion I feel like 11 labs v3 comes
+out on top when it comes to the cadence and the expressiveness of the voice it sounds more
+natural and I feel like that'll perform much better in AIUGC so that's just a quick example
+of 11 labs Texas speech and I'm going to show you 11 labs voice cloning now okay so another great
+thing about 11 labs is their voice clone their voice clone also works great for text-to-speech if
+you want to clone a voice simply head over to create or clone a voice head over to instant
+voice clone I don't really recommend professional voice clone as it does take a long time and a lot
+of minutes of audio and I found that instant voice clone also works very well but if you do
+want the most accurate results and let's say you're trying to create a voice for yourself
+you can then use professional voice clone to get a very very accurate representation of your own
+voice however instant voice clone still works as well in most scenarios
+you just hit instant voice clone you drag and drop at least 10 seconds of audio
+and then it'll be the same text speech process as we did before
+so that's pretty much how to get the most realistic 11 labs Texas speech output voices
+just as a summary do not use 11 labs voice changer and do not use 11 labs pre-made voices
+11 labs pre-made voices sound too professional and they won't be good
+for most use cases here's a quick example of what I mean latest news trends and celebrity gossip
+let's get into it hey everyone welcome back to the channel today we're talking about all the
+latest news trends and celebrity gossip let's get into it as you can see here honestly that
+sounds way too much like AI it doesn't sound as natural as our voice design voices
+so I recommend using the process I showed here and you'll get a much higher quality output

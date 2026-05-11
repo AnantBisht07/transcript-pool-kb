@@ -1,0 +1,59 @@
+# language=en
+# probability=0.9995
+
+Let's dive onto the Entity Audit Toolkit.
+Like, how do we do that?
+We have two different APIs that we can use to understand.
+We have the Google Cloud Natural Language API,
+the Entity Extraction and Salient Scoring that we saw.
+And then we have the Google Knowledge Graph Search API,
+the Entity Verification against the Google Graph with the Confidence Score.
+We saw both just now.
+So the step one is to analyze your current content.
+So we will use Google's NLP APIs.
+You can run it on your top 10 pages, extract the entities, their salient score,
+check if there's knowledge graph ID and identifier.
+And based on the results, there are some steps that we,
+tasks that we can take, some steps to be done.
+The navigation elements showing higher salience.
+We have to check the HTML, check if the page structure
+is up to date.
+There might be some malformed entity names.
+So the names are not consistent on the page.
+And then we definitely have to check that too, because all of these can prevent proper
+entity recognition from Google.
+This diagnostic reveals whether Google is seeing what you intend as important.
+We have to fix these issues before building any structured data on the site.
+Otherwise we will be amplifying for all the wrong signals.
+Step two, run the same analysis on your website.
+You can identify your top competitors.
+I would recommend three to five, three is fine.
+Extract their entity profiles and find your entity gaps.
+These gaps reveal the competitive disadvantages.
+Fewer core entities mean limited authority signals.
+Fewer related concepts mean missed topical connections that LLMs need
+for providing users with more comprehensive answers.
+Your competitors'
+entity strategies reveal what's working and where differentiation opportunities exist.
+It's not about copying.
+It's about understanding what entity patterns drive LLM sedations.
+And then finding the angles that competitors haven't exploited yet.
+Step three, entity consistency and relationship.
+Run a site search for your primary entity.
+Is the entity name consistent across all pages?
+Do you sometimes use your organization name?
+Do you sometimes use your organization and Inc or Carp?
+Or do you use our platform or our product?
+Because inconsistent naming confuses entity recognition.
+Does each mention link to a definitive entity page?
+Because these are very important steps.
+And also, without internal links that establish canonical sources, Google won't be able to build an entity.
+Check two, identify if there are any orphan entities.
+These are entities that are mentioned but never properly defined.
+So you can reference our AI engine throughout your site, but have no dedicated page explaining what that is, how it works, what are the technical specs.
+These orphan entities usually break the chain and LLMs won't be able to cite your content because there's no authoritative source to reference.
+No authoritative source to reference.
+No orphan entities.
+100% consistent naming.
+Every entity mentioned linking to its definitive hub.
+Without this foundation, the entity graph will always be fragmented.

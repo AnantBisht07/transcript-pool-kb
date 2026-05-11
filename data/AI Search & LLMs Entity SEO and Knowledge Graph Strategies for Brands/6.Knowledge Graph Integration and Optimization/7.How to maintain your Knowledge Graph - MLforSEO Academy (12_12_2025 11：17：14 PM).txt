@@ -1,0 +1,37 @@
+# language=en
+# probability=0.9980
+
+How do we maintain the knowledge graph? In the last lesson, we said that knowledge graph is not
+a one-time implementation, but it requires regular maintenance in order to ensure visibility on AI.
+Let's see what are the steps that we can take to maintain the graph. There are some immediate
+steps after anything happens, any big change happens. If leadership changes, if there are
+acquisition or funding from other companies, new products, new offices, a reputational crisis.
+So what you can do is update your entity schema immediately, validate the pages that have
+undergone the change, and then check across the platform profile. This usually requires
+one hour maximum. And it's something that is very important because if anything changes
+in your company that requires an update,
+then this update should be taken not only on the site or on the LinkedIn and Twitter
+profiles, but also on the knowledge graph. Never forget to take action on the graph.
+Weekly checks, for example, every Monday morning, you can set a given day of the week to take care
+of this weekly maintenance. So adding entities for new blog posts and articles that have been
+published in the meantime, updating the person entities with new press mentions if available,
+check for valid same as links, some may expire, so it's good to check them weekly if possible,
+but also monthly and run a review of LLM sedation to track the results of the graph. This also
+requires one hour top and it's like a regular positive check to run every week.
+Monthly maintenance, check and audit the relationships in the graph. So verify that all the links
+that should be bidirectional are working. Check if there are any orphan entities. Synchronize
+the cross-platform distributions. Are all the links that I have outside of my website
+valid and inside mentioned inside my structured data? Always check the Google Search Console
+for the validity of your structured data. There is a section in Google Search Console
+where you can check if there are any errors in the structured data of your site. There
+are also quarterly updates. If you have any errors in the structured data of your site,
+you can check it. There are also quarterly checks, so complete health checks on all entities
+for all pages of your site, enrichment of the properties. If you happen to have a Wikidata
+entry that you didn't have before, then you should add it. And then also quarterly,
+you can run competitor benchmarking. What are your competitors doing in terms of structured data?
+Are they doing better? Have they improved? Did they add any new property or attribute
+that I can add to my own markup? This is very useful to check that your
+knowledge graph structure is always up to date also with industry peers. If the immediate
+weekly and monthly checks are done properly, then of course the quarterly requires more
+time. But this is true also for the monthly if the weekly and immediate action is taken
+regularly.

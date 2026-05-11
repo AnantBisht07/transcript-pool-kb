@@ -1,0 +1,1738 @@
+# language=en
+# probability=0.9971
+
+hi welcome everybody hello wipe coders wipe coders and future wipe coders and all the
+amazing humans joining us for the for this gem session today hope you've had a great day so far
+um just need to quickly approve all the ai note takers popping up here
+welcome everybody
+to the gem my name is syl i'm the founder of inter design systems today i'm joined by marco
+hi marco do you want to introduce yourself yeah i'm marco i'm like yeah normally with syl
+in the background working on attack today i'm also like a bit of a more in front of the camera
+but yeah also deep in design systems game
+long time yeah yes this is the official slide look at this uh wipe coding online jam
+um we will share the mirror link and everything in a second in the chat but before we get started
+i would love to know where you are joining us from so let us know let us know in the chat
+syl where are you today normally you're traveling everywhere is it iceland is it amsterdam
+it's i'm at home in munich because i i'm always too afraid that the internet is not good enough
+to stream this so what we have some cool people joining from egypt peru ecuador bologna lisbon
+frankfurt california that's so amazing actually i was asking because of course i'm interested
+where you're joining us from but i've also wipe coded a little something for this part of the jam
+let me show you so to give you some context this is the mirror board of our previous conference
+and you can still get access to it by the way on our website but we usually have the mirror board
+and the world map with all these cool people joining us looks like this and it's not really
+cool so i thought i will wipe code something for all the amazing people joining this jam and joining
+our conference so let's get started let's get started let's get started let's get started let's get
+started let's get started let's get started let's get started let's get started let's get started let's get started
+so i'm so excited to introduce my little vibe coding project it's a world map for the design
+systems community where you can just leave a pin and then find other people in your area
+and connect with them so the url i will share in a second in the chat it's
+friends.intodesignsystems.com and the top right you can
+just add your pin and explore if there are any design system friends in your yeah in your area
+and feel free to also connect with them so let's see a shout out to diana from the us
+you can leave a little fun fact and also connect with this person so i would really appreciate if
+you just pinned yourself onto the map and we can fill this map with amazing people and
+there are also some easter eggs hidden in this map so feel free to explore
+uh another quick thing i webcoded last week after learning cursor and chat cn
+from all of these gems white cutting gems thank you so much laura for showing us uh
+seen and cursor and
+and for inspiring me.
+So I web coded this design systems jobs directory.
+I have no coding experience.
+I was just curious to play with cursor.
+So yeah, feel free to check it out.
+It's jobs.intodesignsystems.com
+and you will find all the links
+in the mirror board and in the chat.
+And last but not least,
+not sure if you have seen this,
+but in the Luma event,
+there is a link to this attendee handbook
+where you can find all the information
+about this session, about inter design systems,
+and also how to find the recording afterwards.
+This session is recorded.
+I will send a link to everyone via email,
+but sometimes you don't get the email.
+So you can also come back to this attendee handbook
+and find a recording.
+I will post it within the next 48 hours.
+Okay, back to the mirror board.
+And today we have some really, really cool sessions.
+We have three sessions.
+We have Lee joining us, TJ, Laura,
+please give them a big round of applause in the chat.
+I'm so excited to learn from them.
+To be honest, I've been web coding like a maniac
+for the last couple of days,
+and I cannot wait to learn more.
+So feel free to connect with them as well.
+And if you could do me a favor
+and help me sharing the link to the mirror board,
+it's bids, L-I-I-D-S, November,
+that would be super cool.
+Cause yeah, it's really hard for me
+to use the chat right now.
+So we have the agenda, some useful links,
+and as always, we want to know from you,
+what's your web coding experience been so far?
+Michael, can you help us, help me sharing the...
+Already shared.
+Ah, okay, perfect.
+Because I was wondering, nobody joining this board.
+People are coming already.
+Just wanted to give you some time to start
+before the cursors are overloading Miro again.
+Yeah, I will disable them, good hand.
+Michael, for you, what's your experience
+with web coding so far?
+Somewhere here, right?
+Like, it's always a mixed bag, right?
+Sometimes it works, sometimes it doesn't.
+But it actually, I feel it gives you a lot of opportunities
+that you didn't have before.
+And I feel that's kind of the main thing.
+It just like opens new perspectives, new ideas,
+and just like starts the exploration again.
+I feel we are in a hamster wheel for quite some time.
+And I've watched a very interesting video today
+about why piracy platforms actually worked so well
+in the past.
+And that was actually because we didn't tailor it
+to meet the needs of the users with what was there, right?
+And then suddenly we got there and feel we've been
+in this hamster wheel for quite some time.
+And now we might be able to, again, explore
+and get different views and yeah,
+just maybe start a new era again, what can be.
+Yeah, last time I've been this excited
+was when I discovered Figma.
+So I'm really, I don't want to say addicted to web coding,
+but it's very close.
+It's really super cool to explore all the possibilities.
+So I would say I'm somewhere in the middle
+and how's the quality of what you have generated
+while web coding.
+This is also super interesting
+because I cannot stress enough or highlight enough
+the importance of having a design system
+or a UI kit in my opinion,
+otherwise you will not get the design web coded you wanted.
+It will look like,
+a page full of gradients
+because of the underlying tailwind stuff.
+Please correct me Marco, if that's wrong,
+but that it has been my experience.
+If you don't have a design system or UI kit,
+it's really, really difficult.
+Well, it just like starts randomizing.
+That's the thing, right?
+You don't know what you get if you,
+but it's the same if I tell some developer to build something
+and I don't tell him what I want.
+I also get like whatever he chooses, right?
+It can be braille.
+It can be tails, can be react, can be view.
+I mean, like there's a clear opinion in models,
+I feel of what actually is the way to go at the moment,
+which is tailwind, which is react kind of, right?
+But what if you work in a different framework?
+What if you want to work with web components?
+Suddenly it gets very tricky
+because there's not that much knowledge.
+Same comes to design tokens,
+actually like the knowledge is quite scattered
+that we have out there in written articles.
+So like the output is also like,
+maybe not that good at the moment.
+So yeah, it's always like a bit of the mixed bag.
+And yeah, I think like it's really just about
+like the right context is a lot of things.
+And I guess nearly everybody today is gonna speak a bit
+about like how you actually like set the right context,
+the right specs kind of like for your development
+and how to actually like get the right output.
+And I think that's the most important piece
+that we understand what do we need to tell the machine
+that we actually get the right output
+that we expect or that we want.
+And it will still be different in sometimes,
+but it just brings us closer
+to what we really want.
+Yes.
+I myself call it the golden era of design systems.
+I believe our work has never been this important.
+And finally, you know,
+everyone will be dependent on design system professionals
+because otherwise all their vibe coded stuff
+will look like shit.
+But that's just my personal opinion.
+Okay.
+Feel free to explore the board.
+And also there's the link
+to this map I showed you.
+I just want to quickly mention some of our upcoming events.
+We have the design systems online hackathon.
+It's a weekend for vibe coding design system makers.
+So if you wanna spend the full weekend with us,
+you can apply to attend.
+We have a designer's building, another vibe coding jam.
+This time we don't focus on design systems.
+What we focus on building with vibe coding as designers.
+We have a in-person meetup in Dusseldorf
+and the in-person meetup in Frankfurt
+where you can also meet Laura in person.
+So if you wanna hang with Token Studio, SAP and Laura,
+come to Frankfurt, Germany.
+If you can't come,
+there's a chance to get access to the recording.
+Last but not least, this is one of the events
+one of, for a while,
+this is one of the last vibe coding jams.
+We will take a short break to fully focus
+on our upcoming vibe coding online conference.
+It's happening in March
+and we already have a massive lineup
+with Nate from Adobe, Laura, Diana, Davey from Atlassian,
+so many cool people.
+So it's going to be 12 sessions, 12 hours.
+It's going to be a lot of vibe coding design systems
+and learning from teams and professionals.
+And you can still get the vibe coding discount.
+Sorry, I'm so much into vibe coding.
+The early bird ticket discount.
+Yeah, feel free to check that out.
+And now it's almost time for our first session with Lee.
+I will just quickly show you how to,
+how to post a question
+because we would like to encourage you
+to post all of your questions onto the Mii Award.
+It's so much easier for us to find them.
+And also speakers can come back later and answer questions.
+So you just grab a sticky note and ask your question.
+That's so easy and introvert friendly.
+Yeah, so I think it's time to get started with the fantastic,
+fantastic sessions and please keep every,
+please keep the vibes friendly.
+It's a safe space.
+You can ask anything, please just be kind to each other.
+Thank you.
+I will stop sharing and Lee, are you ready?
+I am ready.
+Just wondering, is there anybody from Edinburgh here?
+Edinburgh, wow, that's so cool.
+I really wanted to hear a Scottish accent,
+but I was afraid to ask.
+Am I the only one?
+Is there, is there any reactions at all?
+Am I the only Scot in the room?
+Other ones, there are other ones.
+No, no, there's like, yeah, there's like one
+and there's yeah, one person.
+So you're not the only one.
+Okay, good, good.
+Hi, I'm Lee.
+I am a design system lead for a company called RootMac.
+And my background was I was a front end developer actually
+for 14 years.
+And I was a hybrid between being a designer
+and a front end developer back in the days
+when we were called web developers
+and working with SAS and CSS.
+And then over time, it kind of moved into React
+and other libraries.
+And I kind of put my hands up and said,
+yeah, this is not for me anymore.
+And I kind of moved into the product design world.
+And with my experience,
+I actually moved straight into design systems.
+And it was a lovely fit for me.
+It was not coding anymore,
+but also being very logical with our design systems,
+mapping, architecture, and working with the designers
+and using my usability and UX skills
+to be able to build out components
+that were also user friendly,
+which I feel is really, really important if your team are
+using a design system.
+So I work with 18 other designers,
+and I also manage the workload that we work
+with the engineers as well.
+So I am the person that kind of signs off new components.
+We go through variants, et cetera.
+And yes, it is a busy job.
+I am a Lone Ranger.
+I am a team of one.
+And it's fine.
+I love it.
+I really do.
+And I have been learning a lot about Vibe Coding recently.
+I have been working with MCP as well.
+And what's been great is using ChatGBT
+to basically go back into coding again.
+And I've been doing a lot of stuff with code in Figma
+for bulk edits, et cetera.
+And it's probably something that I would like to share
+going forward.
+But today, I'm actually gonna be looking at Vibe Coding.
+And what I'm gonna be concentrating on
+is creating documentation.
+So if you're a beginner,
+if you're a beginner with your design system
+and you haven't quite thought about documentation,
+then this is a good example of how we could utilize AI.
+And as Marco said,
+you do not get the same thing twice with AI.
+So, you know, what I can show you today
+and what we work through from an AI prompt perspective,
+it may be two different things.
+And that is just what it is.
+You can code something perfectly the first time,
+and you try to do something a second time,
+and it doesn't always work.
+And I think that is okay.
+That is Vibe Coding.
+So what I'm gonna do is I'm gonna share my screen.
+And if you can let me know that you can all see it,
+that would be great.
+Yes, we see the Chrome browser.
+So basically what you're seeing here is I created a very,
+very quick example of a design system documentation.
+And what this done was I was able to use tokens
+from my design system to import them into Figma Make.
+And what I was able to do was I was able to create
+like a dual theme.
+So I had two modes in our design system.
+And as you can see here,
+once we input those into Figma Make,
+it was able to identify and actually, you know,
+actually create a layout for the Figma site
+and all your documentation.
+So all the tokens, once I actually imported them in,
+they started to create this wonderful documentation site.
+And here you can see, we've got our typography.
+We've got our spacing here.
+We've got border widths that have been mapped out
+and our radiuses as well.
+And there's also shadows.
+So we had shadows for one of the systems.
+So it's like we had Woodmac and Lens
+and there are two modes.
+So we had Lens Shadow System.
+And then when you scroll down,
+you can actually see Woodmac Shadow System as well.
+Now, the fun part is going into our components.
+So I asked it to basically create a component area.
+And within that, we have our buttons.
+And what we can actually do with the dual theme
+is have a switch.
+And this is what I'd like to show you today.
+So as we come down, you can actually see the two modes.
+And they start to change.
+And it's a lovely example of showing a customer something
+where you say, yes, we have dual modes
+and we could create another mode for you.
+And it's great for documentation.
+So building this was basically pretty straightforward
+from prompts, but as I say,
+sometimes it works and sometimes it doesn't.
+So in this example,
+you can see that I actually made it responsive as well.
+So that's the lovely thing about this.
+You can tell,
+you can change the way that you're using the AI
+to do whatever you like, and it will create it for you.
+Whether it creates it correctly, accessibly, user-friendly
+is a completely different matter,
+but it's created something and something that,
+you know, you could possibly use.
+So let's get into vibe coding.
+So what I've got here is I've got a vibe code
+and documentation.
+And what I'm gonna do is I'm just gonna go
+through these prompts.
+And I've actually posted about this,
+is you will eventually only have so many credits
+in Figma Make.
+It will get to a point where, you know,
+whether it is in Figma Make or whether it's in ChatGPT,
+you will know that there are lots of credits.
+And as you do a prompt,
+you run out of credits very, very quickly.
+And so what I like to do is,
+I like to condense my credits together.
+And that's basically like, let's, like,
+let's do like a basic outline
+for the documentation site with one prompt.
+So what I'm gonna do is,
+I'm actually just gonna copy this prompt in now,
+and then I'll take you through what I'm doing,
+because it just means that this can do this
+in the background while I actually talk you through
+what it is that I'm doing here.
+So I'm gonna run through,
+and I'm just gonna let that whiz on.
+Okay, so let's zoom in.
+So what I'm gonna do is,
+I'm gonna build a light-themed design system documentation site
+with the following features.
+So a layer navigation.
+We have a fixed left side nav bar,
+which is to full height.
+Two top level sections, foundations and components.
+These menus are not collapsible, only the sub menus.
+Under foundations, include static page titles,
+colors, typography, spacing, borders and shadows.
+Under components, include a placeholder,
+empty page menu title for the button.
+Main content area, centered on the page, max width,
+960, left-aligned content,
+fully responsive across standard breakpoints.
+Add adequate font sizes for titles, paragraphs,
+and headings and subtitles.
+And add muted accent colors, fonts no bigger than 20 pixels.
+Sometimes you have to be quite specific.
+I actually ran this prompt not that long ago,
+and I actually got font sizes for the headers
+at around about 40 pixels.
+So sometimes it's trial and error and you realize,
+oh, I need to be a little bit more specific here.
+And I need to home in on that prompt.
+And then we've got each page includes page title,
+optional breadcrumb navigation, visuals or tokens,
+color swatches, spacing, scales, component previews,
+usage guidance, the tokens associated,
+and global search bar for quick navigation.
+And I've put this at the top of the header.
+And friendly URLs, friendly URLs are really good for that.
+So let's go back and actually see.
+What is that actually doing?
+So it's still working away, which is completely fine.
+I'm just gonna show you something very quickly.
+So I have three modes in our design system.
+So I've talked about, we have a lens mode
+and we have a wood Mac mode.
+But I actually have a really fun mode, which is a test mode.
+And this test mode is brilliant.
+And it's something that I thought about
+because just recently we decided that I had
+to re-architecture our design system.
+And it meant that all of the components had to move
+from one area to another area.
+And for every component that I update,
+I had to update it throughout the design system.
+And as the designers are working on this,
+I need to make sure that they are
+on the latest version of the components,
+because we added variables to our components.
+And obviously the developers really need those tokens
+in order for them to build out components more accurately.
+Which is why we introduced tokens.
+So one of the fun things that we have is,
+we have a wood Mac mode.
+And as you can see here, this is the wood Mac mode.
+And we've got all of these buttons.
+We've got a lot of buttons,
+but then we actually have a test mode.
+And the test mode is so fun, it's bright pink.
+And it means that the designer can actually switch
+on the test mode at the top of the page.
+And if your components are all pink,
+that means that they have adopted the correct, new,
+new components.
+And it just highlights the ones
+that they need to update later.
+So it was very easy to do that.
+Basically you go into your tokens
+and I just created a test mode
+and I just created a palette here.
+And then what I did was with the semantic tokens,
+I just mapped them to the tokens there.
+So it took me 10 minutes.
+It's something that's really easy,
+but it's something that has actually been really helpful
+for the designers and also myself,
+because if I look at a component,
+and I look at a component, and I look at a component,
+and something hasn't changed pink,
+it means that I haven't added the variable properly.
+So let's go back.
+Here we go.
+How good is that?
+So that is the start of our actual page.
+So if we come in here, we've got a basic layout
+for colors, typography, spacing, borders, shadows,
+and we've got a placeholder for button.
+So we still need to do the button.
+So that's great.
+I'm very happy with that.
+We do have a warning.
+The warning is very simple.
+So we run that through.
+And then what I'm going to do is
+I'm just going to change this mode to lens.
+What I need to do is I actually need to get my tokens
+because the tokens is what will help style
+the next part of this vibe coding.
+So what I'm going to do is I'm actually going to use a plugin
+and this is a very simple plugin.
+And it kind of highlights all of the tokens
+that you have in your system.
+And I would like to select
+all of these apart from the test mode.
+I actually don't need the test mode.
+So what you do is you export the four collections.
+It's as simple as that.
+So then when I open up the file
+We open up with text edit, there,
+we actually have all of the tokens.
+So what I'm going to do is I'm going to go
+into my vibe coding.
+And it's the next step.
+So the next step, let's style the site with design.210.ыш.
+style the site with design system semantic tokens for lens theme do not break the layout this is
+something i felt was really important to add because sometimes ai likes to break the layout
+in overall site components and foundations let's build them into a dual theme based on the semantic
+tokens but with a floating theme toggle switch for lens and wood mac at the top of the page
+update the foundation sections based on the semantic json tokens add all colors typography
+spacing borders radius width and all colors and shadows examples with semantic theming
+so let's give it a go let's see what actually happens and hopefully this will work so i'm
+going to copy and paste this and we go back here and we actually drop this in and we come down
+um and then we go back to our file again so let me just open that file
+remember open with your text edit
+and we copy and paste this so that's it copied and paste you can close these down
+and then we go in here and then we paste that so we've told it to basically use the semantic tokens
+to actually help theme the site but also to help um add in the tokens for our typography
+and our spacing and our borders and our shadows so i'm really hoping that this will work
+it's always a hit and miss if it doesn't work it's totally fine
+we just
+carry on um and that is the beauty one of the things i've actually noticed is we have this
+little um icon here and you can point and edit and i think this is great because now you're able to
+point into the different sections to say hey can you make a change here and this is like a
+specific and when you hover over you can actually see that there are divs um and you can select a
+particular div to make a the change that you want to make so this is just going to run through at the moment
+it can take a little bit more time so we'll just bear with it
+has anybody actually created any documentation site
+vibe coding is there anybody else that has actually done this
+yeah and has it worked first time you can reply in the chat if it's worked
+first time or whether you've had to hone in in your actual prompts
+or it's going to help you with anything in the process
+not great
+the
+but i think it's such a cool idea because from my experience from my
+clients all of the designers love to have the documentation inside figma rather than a third
+party tool and developers love storybook and he suddenly tried to implement another tool or
+something like that for 2013
+it was a cool and great idea
+something for documentation uh people didn't really maintain it and it was like a graveyard of
+nothing so um i would i would love to see more people like creating tools like this
+for documenting in figma yeah i think it's really good and i think sometimes when you create a site
+where something has actually worked really well um i tend not to touch it too much um
+i will show an example of something that i've actually built um we actually had a used case
+where we have um a system a piece of software that we actually create our documentation on
+it's not our technical documentation it's more of our documentation for what do these components do
+what's the data that comes into them how to use them how not to use these components
+and so it's uh more of an information what are our patterns for our product as well
+um and this is great because this is more like foundational um and it will get to the point
+where i have been um actually experimenting and having a look on how can we actually get
+like the mcp react code into something like this so say you did create a website and you did want
+to have a more technical aspect a coded version um that's something
+that i'm going to be looking into next year um but for the time being um yeah the the examples that
+i have um is going to be really interesting to see whether we can actually use that or not and
+that's why what in the prompt i like to put the please use the friendly urls because that means
+that it's ready to be used if you decide to publish that on an actual hosting site um so that
+would be very very interesting
+still going on so what I'm going to do is I'm just going to quickly show you something so this is our
+design system documentation so this is where I was saying this is our more technical documentation
+and the software that is actually built on we may not be using this next year we're undecided
+whether we'll continue and of course there's going to be elements of oh no what we're going to do with
+all that content how are we going to migrate all of that what are we going to do so I actually
+created a duplicate site and it's very interesting I did this in probably an hour or two
+and I duplicated the site and then you can actually go in and you can have a look
+and these are the starts of like some of our components etc and the types of things that you
+can do but I also added an admin theme
+with a WYSIWYG editor and these are the really cool things that you can start doing with AI
+and so I went to a WYSIWYG editor and I basically copied and pasted all of the
+instructions on how that actually worked and then I just pasted it into Figma make and said make this work
+and so now I can actually go in and I've got a WYSIWYG editor and you can like add images
+you can make things bold I had to individually make sure that everything in this bar worked
+properly and I had a save changes discard delete page you can create a new page as well
+and so this is the kind of thing that you can do and if it really works and it works well
+then there's no reason why you can't use it for an official site basically so this
+is something that I looked into as I said it took me an hour or two to look into this and
+I duplicated what we had and it was fun I really enjoyed building that one
+so
+now is the time let's see oh still going this is the longest time that it's actually gone
+oh we're there we're there
+smoothing things out
+meanwhile we have a question yeah if it's okay for you
+if you start asked by chris in the chat if you start wipe coding documentation how do you keep
+it global and how do you keep it global and how do you keep it global and how do you keep it global
+when you extend and update the doc is it sustainable is it connected to your components
+and will there be live updates or do you need to generate something or is it just static for now
+so I'll go into that in the next part of this and hopefully I can answer the question yeah
+um so as we can see here um it actually worked there are a few little uh bugs here we can see
+that the toggle at the top is overlapped onto the search documentation but I'm going to go ahead and
+look at that and see if there's anything that we can do about that but actually I'm really happy
+with this and so as you can see these are our colors um and they've come from the json tokens
+and then the great thing is there voila it's worked yes it's not absolutely perfect but as we
+go through you can actually see that we can swap between the two modes here which is great um as a
+showcase so I'm like okay cool that was good how do we get our components in so that's the next part
+so next in here um what I've actually done before so um I did have a good chat with Laura
+the functionality in Figma make has slightly changed um so when I built the original site
+so when I built this one um the prompt in the bottom it actually said um Figma import Figma
+files um but they've come up with a different functionality where you actually have to paste
+in the frame so I was very lucky prior um I actually just I actually just added a full Figma
+button file into there um and then that's when I actually asked it to create all of these other
+buttons and all of these other states um so they're looking into it um but it's fine uh so we
+worked with it um and I sat with Laura and what we realized was we cannot paste components into there
+um so not presently um anymore so we're going to go ahead and do that and then we're going to go ahead and
+do that so that's fine we come up with another solution and the solution is we created instances
+and you can paste frames um into vibe coding so that's fine so what I'm going to do is I'm going
+to paste the regular buttons in here so we go in here and we paste this in
+and then we go back to our prompts and I've got a prompt here
+and under button section add a submenu item
+regular button add all variants names and states of the button in that section
+the page should have a nice clean user-friendly layout for the buttons with nice previews
+so the reason why I'm not going to paste all of them in because it overloads um Figma make and
+it'll take far too long so you'll have to create it in such a way that each of the instances are
+in their own frames for you to be able to paste that so I'm going to take this prompt here
+I'm going to add this in here
+and then we press the magic button and we shall see what happens so hopefully
+it should be completely fine and it should create a regular button underneath the button components
+now it would be really good time actually is it responsive
+yeah it's responsive
+great
+so it's just working through there as you can see there's our typography our font weights so
+everything's kind of listed out and obviously however you want to lay out your page you would
+have to specify that I will actually attach the prompts that I've had and I can give them to you
+and I'll attach them on the mirror board so I'll do that for everybody and then you can use this
+as like a basic template to kind of get you going and started for you to be able to do this for
+yourself. Now going back to the question that came in about the components I think presently at the
+moment to be able to update you would just take a new frame shot if you had made a change
+and just ask it to update the button section with the new component that would be my best guess
+for the time being and that should hopefully
+update for you if you do it that way. So let's see oh amazing
+I told you so
+I said that there would be a LinkedIn post with commiserations
+that this wouldn't work. It's fine though because we can actually go back and so you can roll back
+so let's see
+or maybe not one more time
+no it's not going to do it okay it is what it is at the end of the day
+so before it did it put a button in it was a regular button and it had a nice page layout
+with all of the button variants in there and that's fine because that's the way it works
+these things absolutely happen and as you can see I used exactly the same prompt before as what I did then
+because I recorded my prompts when I was doing that and as you can see we have a nice example of our buttons here
+so again it's down to the prompts right and how AI interprets it and this is a
+good example of AI not being able to read into the prompts maybe it was my prompt maybe I didn't give enough context in this but now I can said so now I just need to make sure that this is working properly.
+in this scenario and that it read it completely different and then just yeah decided to destroy
+the whole layout but it is what it is and that's what it does and I would definitely say that this
+is so much fun doing and yes if it doesn't work the first time then keep going and and then you
+will get to a point and I think where we are right now with vibe coding and what we're doing with
+Figma make it is only going to improve and it's only going to get better um and definitely with
+like Figma's updates I think that's going to be um an amazing transformation in the next month or two
+um and where we will be in a year's time I just genuinely don't know but yeah that is me and my
+wonderful website let's have a look at that one more time let's just see how crazy it went yay
+amazing
+amazing
+thank you so so much Lee how do you feel after presenting at IDS Jam?
+it is good and I'm actually definitely okay that it didn't work in the final
+final prompt it's fine
+perfect thank you so so much for your session I really loved it now we continue with the next one
+um and by the way all of the speakers will come back
+to the mural board and answer more questions that's more introvert friendly and yeah TJ
+so excited to learn from you you have created this amazing plug-in Figma plug-in it you will
+find a link in the mural board and you have been posting a lot of cool AI insights on LinkedIn so
+uh super excited to learn from you thanks Phil thanks for having me uh
+yeah so for this uh so I'm TJ Petrie uh I am the founder CEO of a boutique front-end design and development
+agency called South Left and we specialize in design systems and these days kind of AI infused
+design systems um for today's jam session i was going to kind of go through this idea of the the
+process that we call context-based design systems for the way that we approach design systems and
+then go into some vibe code jamming type stuff that sounds good let me share my
+presentation
+here we go
+so i'll try to breeze through this like i was telling still earlier this could
+be a long i could stretch this out for a while but i'll try to fit this in so that way we can
+have more uh more fun doing some of the vibing stuff the
+uh this presentation will set the set the context for some of the type of work that we do and some
+of the demos and stuff that i'll be showing after this but we weren't trying to coin a term or
+anything with this context-based design systems it's like literally what it is and how it works
+and but i'm calling this presentation a new model for ai driven product life cycle and then
+kind of stemming from lee's uh demo it's like
+we always have to channel our inner bob ross for some of these experiments and some of these
+experimentations because it's uh it's all about making the happy accidents and then you know
+understanding that we have to iterate and none of this stuff is definitive it's like we're we're
+prompting an ai to give us something and relying on the expertise of that ai and its knowledge
+base to be able to interpret our uh expectations so uh the idea is what if context flowed through
+every step and that's kind of what we're trying to do here is we're trying to make sure that we're
+we're trying to make sure that we're trying to make sure that we're trying to make sure that we're
+in context is if anybody's been working with ai it's like uh it's it's ai's favorite food you know
+it's like we may like pizza or ice cream whatever it is ai is a big fan of context and context i
+feel like in general is just getting a a lot like the word context has been getting a lot of uh
+buzz i feel like before context prompting was like a prompt i haven't heard anybody say that
+word as much as i had last year but contacts is the one that i'm hearing this year a lot uh so
+this came about it's hard to go into where we are now without giving a little bit more of the
+backstory if anybody's been working in the world of web design and development we understand uh
+the misalignment that sometimes happens uh it's the reason for the elusive design to development
+gap where we've experienced just decades of misalignment with broken handoffs and siloed
+tooling and clunky iterations and just that general design to development gap and even though
+over those decades uh more tooling has come about and frameworks have improved but our workflows
+have still kind of stayed stagnant it's like the more that you more software and more process that
+you've thrown at it it still didn't help close that gap it's narrowed it a little bit but it's
+still definitely something that's still there and and very noticeable so uh what's missing isn't
+necessarily data uh it's context and this really wasn't something that we had the opportunity to
+to dig into two years ago but now it is um so the idea is that the the that misalignment piece
+leads to this this drift where a designer would come up in a get approval on this particular
+component for this instance i'm using this card component and then once it hits the uh the the
+development uh the development layer of the design systems team then it may be some slight
+alterations that happen if there's a
+button that maybe introduced a different state or a different property in there and then once
+it hits the product engineer all of a sudden there's there's a little bit more drift that
+happens because maybe they introduce some sx props or some uh custom styling on the production side
+of it and so enter context-based design systems so the idea with context-based design systems
+is that since we're using these these ai workflows that instead of just understanding
+what things look like from an aesthetic point of view we're also inheriting context which includes
+things like purpose and intent so it's this idea of of the cascade of context that flows
+throughout the layers of all the roles that are played within your product development life cycle
+so the stronger the context that happens at that canonical source of truth if we're all
+in agreement that sigma will be that that enterprise source of truth area then the stronger
+the context is there then downstream all those different layers cascade or inherits the context
+that's applied at that level but then it also works the opposite way so if there's uh flaws or
+issues that are happening within uh that that that layer then then the flaws are then cascading
+downstream as well and with that it's easier to spot the flaws earlier on because of these
+different uh ai workflows and then it's easier to spot the flaws earlier on because of these different uh ai workflows
+than it is to spot those flaws later on down the line when you've already gone through multiple
+layers i won't go through the whole life cycle in detail but it starts with this the standard
+design iteration for aesthetics it moves into uh design qa and invalidation this is where we
+use a tool uh that we the plugin called sigma lint that helps out with like understanding mcp
+readiness and ai readiness uh and then in this middle layer between design qa and
+validation and design to development protocol is usually when we'll insert some sort of mcp
+uh to help to facilitate that that design to development this is this is the gap that being
+closed or overlapping a bit uh happening right there and then from that point on we move on to
+uh engineering oversight so this is where we actually insert the humans uh who have the the
+uh the the knowledge and experience and skill sets to be able to uh review and
+run any sort of analysis on the code that's been produced to ensure that it's abiding by web
+standards and accessibility and just the the best practices for the organization the team that
+you're working within from there we move on to code validation and testing this one's kind of
+the wild west it's like whatever the code base whatever the team agrees upon a lot of times this
+is playwright or just testing or chromatic plays a part in here there's a couple of other tools
+depending on on what everybody's uh uh what's going on in the system so that's kind of what
+what type of testing is done there. There's some AI infused parts that can also be in there too.
+I know we use for pull requests, there's a lot of AI bots that help review our pull requests
+then actually make commits to that pull request based on stuff it finds. Then we move on to
+publishing and versioning and then move on to this prompt and iterate part. This is where we
+use a tool called Story UI. So once the code has been validated and versioned, we can then
+import it into our codebase or Storybook. Then we can allow non-developers to go ahead and play
+with it and bulletproof test it to see how it interacts with other components within
+the component library. Then it's approved and integrated. This is when it
+ships on to the product engineering side of the world, and then we continue this for the next
+component and so on and so on. Then the idea is that we have this
+user-friendly interface in there. If you open up the interface, it's literally just a global
+unified systems of checks and balances if you've worked on the code side of things it just feels a
+little lopsided with the testing tools so there's lots of code linting there's lots of things that
+happen within that process but it feels too late in the process to try to surface these issues when
+we have the ability to surface a lot of these issues at that at that very front end of the
+spectrum so uh so now we have some design qa that's actually qa'ing things that are beneath
+the statics now they're qa'ing or linting things like token adherence or it's uh it's it's uh qa'ing
+properties and everything from the metadata panel and figma it's checking to see whether or not
+there are descriptions and potential annotations that need to be passed to the ai to make better
+decisions when generating those that code so the idea is catching those flaws earlier only helps
+any any of the downstream roles and then just the just keep in the back of your head that
+throughout this whole process uh we don't make mistakes we just make happy accidents and then
+try to look at this as like none of this is like one-shot prompts sometimes it is like when you
+get to like the primitive components and ones that don't have a lot of component dependencies
+then a lot of times you could one-shot prompt it but we don't ever just commit it as it is
+straight from ai we always pass it through uh context engineers people who are responsible for
+looking at it and ensuring that it is passing the code quality tests
+before it
+moves on to actual unit testing
+uh and then this is the the context engineers part so we're all over in south left we're all
+senior level front-end design engineers and and front-end developers but everyone plays the role
+of a context engineer uh in some way or another if it's a design system project that's using this
+context-based design system workflow uh and they're the people who they're the system stewards
+they're the people who understand and and and know how property should be written
+and and and and and and and and and and and and and and and and and and and and and
+understand how things depending on the library or framework that we're using uh how things should
+be uh strict typed and uh refine some of the aips they're the people who if uh if the ai didn't
+produce it the right way the first time on whether or not they're going to go and ask ai to do more
+or they're going to just insert the human part of it and then manually edit or update those things
+themselves uh just i won't go too deep into some of these things but this is some of the toolkits
+that we use and and and and and and and and and and and and and and and and and and and and and
+and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and
+where we prompt and iterate over the new components
+that have been added to the component library.
+DS Audit is similar to Figma Lint, but for your code base.
+So we think Lighthouse, but for your code base for a design system.
+And then a lot of this stuff is all powered by our design systems assistant MCP,
+which is a vectored database that has all of the best practices
+from a lot of the books that were written and design system resources
+from various non-opinionated or hot tape type subjects.
+So it's got a lot of the good stuff in there.
+And this just goes into a little bit about each one of those pieces.
+And then as far as implementation for context-based design systems
+in your organization, this is something that can happen now.
+And also it's worth mentioning that you don't have to adopt the whole system.
+You can piecemeal anyone that you feel needs attention
+within your organization.
+If it's the Figma MCP or just any sort of MCP insertion at some point,
+then test that piece.
+If you feel like the context within your source of truth in Figma
+isn't where it needs to be, a lot of times when you're using MCP,
+you'll figure that out quickly because the code that gets generated
+won't likely be up to the highest fidelity that you would expect to be
+because there may be things like hard-coded values
+where tokens should have been, or there could be,
+detached components that are coming in.
+And then even though you might have a button component available,
+it might be recreating that button inside of that toast or banner
+or whatever component that you're trying to generate.
+So just spot-checking the areas where you feel are the weakest
+and then filling them in with pieces of this
+is a great way to just kind of dip your tippy-toe
+into the waters of this context-based design system workflow.
+And then overall, it's like I always come back
+to a lot of the stuff wouldn't be necessary
+if there was just stronger alignment and stronger communication.
+But I'm also aware that that's not always easy.
+A lot of times you work with remote teams that are in different time zones.
+It's just difficult to have someone available right there
+when you might need a hand or a support
+when you're doing your work and you're in your flow state.
+So these tools are really just meant to help support
+the people who are responsible for all of these roles,
+whether it's within a design system organization.
+And then consistency, intent, and value is what it's all about.
+So we're not doing this to make developing
+and designing design systems faster.
+We're really just doing it to make them better
+because design systems are just a mean to an end
+to create the product that it's serving.
+And then whatever we can do to ensure that your design system is consistent
+and your design-to-code parity is at the highest,
+highest level that you can produce,
+then we can ensure that that's doing its job
+to best support the product that it's meant to support.
+And then, so happy accidents, Smarter Systems.
+And then this is me.
+And then there's Bob Ross.
+And thank you.
+All right.
+So we got through that.
+Before I move on to any vibe coding stuff,
+does anyone, actually, I should probably wait for the end for questions, right?
+Yes.
+Yes.
+Okay, great.
+Okay.
+So I'll vibe code some stuff.
+And I'll kind of take you through that sequence, that workflow.
+And so this is a design system that I use for some of these demos.
+And this is the Figma version of this Storybook instance.
+So I don't have every component created, but I do have these five in here.
+These are some components that we've dropped in there,
+mainly because we're...
+When we go through the vibe coding process
+or context engineering process of developing these components,
+we like to have reference components.
+And a lot of times we either...
+They usually come from a place that were manually developed.
+So that way we could kind of set the precedence
+of how we want the future components
+that are going to be vibe coded to adhere to.
+Most of the time, they're just taken from other projects
+that were created before vibe coding and AI was a thing.
+And then we kind of update them.
+Over time.
+So the first thing that we do is we usually pull out the old Figma lint.
+Sorry, TJ.
+Are you showing something?
+Oh, I'm not.
+Shoot.
+Yeah.
+You're right.
+Let me...
+All right.
+I'm going to be brave and do my whole desktop here.
+Yes.
+We can see it.
+Thank you.
+Let me enlarge this a bit.
+Let's go a little bit farther.
+Does that...
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Is that big enough for everyone to see?
+Yeah.
+I think that's good.
+Excellent.
+So this is Figma lint.
+This is the part where we do the design linting piece.
+And we have the frame selected for this avatar component.
+And then we run the analysis on that component.
+It's worth mentioning, this is the properties panel here, where we have the description
+for that component.
+And then we have all of these different properties for it.
+The Figment plugin uses Claude on the backend, and then you can choose your
+Claude model depending on token usage and how much you want to spend on the API.
+I want to say this one's using Claude Sonnet 4.5, the latest one.
+So this has got a score of 97%, which is pretty good.
+It looks like it's using 27 out of 28 of the tokens.
+It's recognizing that there's property configuration here and that there's a
+component description.
+It gives you this little properties cheat sheet.
+It also has an area for recommendations.
+It gets these recommendations from the Design Systems Assistant MCP, where it looks at what
+would you typically see in a avatar component and then says, this is the standard way of
+best practices to set up your properties for a typical avatar component.
+It does a token analysis.
+Where?
+It looks like there's one outlier somewhere in there.
+So if we scroll down, there it is, the hard-coded stroke weight somewhere.
+So if I click this little target, it'll zoom in on something and then there it's found.
+Could you zoom in a little bit more?
+Like the UI?
+Yeah, the font is tiny on there.
+Let me see if I can go in just a little bit larger.
+It's a little bit bigger in there.
+I hope you can see that.
+So the piece right here that it found was this one pixel.
+Stroke weight on there.
+So somewhere in there.
+And then sure enough, there it is.
+There's the one pixel that it found.
+And then if we were to update this to reference a token, then this would likely end up getting a hundred.
+And then another cool part about it is like one of the things that Figma Lint does is in addition to helping to provide a developer design sign off to ensure that things are ready, actually ready.
+For developers.
+It's a good, it's a good learning tool for maybe product designers who are trying to make their way into like the design engineering role.
+So we hooked up the design systems assistant chat to it.
+So if you have any questions or you may have gotten a lower score, it has contextual awareness of the component that was just analyzed.
+So you can come in here and say, like, if it got a 50 score or like a 75, you'd say like, what is the highest priority for me?
+The fix with the having such a low score.
+And then you can chat with it back and forth and it'll tell you what to do.
+And then you can continuously run the analysis until you hit that hundred mark.
+So it has a couple of other things.
+MC readiness tool, MCP readiness tool.
+It has this developer handoff piece where you can help serve documentation.
+So the documentation, it'll generate it from the description and all of the component metadata.
+And it'll download it as JSON.
+It'll mark it.
+It'll download it as JSON.
+And then you can use that in your documentation tool, like something we put together or something like zero height.
+So that's all pretty handy plugin.
+And then so this, let me go to the process now.
+So here we go with the vibe coding.
+So the idea is that I like to know where I'm at with this.
+So I'll select this frame and then I'll copy the link to this selection.
+And then I like to start in cloud desktop.
+And then for those of you who haven't used the Figma connector or Figma MCP before in cloud desktop, they're called connectors.
+You can go to manage connectors.
+And then when you go to browse connectors here, I already have it installed, but you can browse through this and then it's an alphabetical order.
+You'll see the Figma MCP in here.
+And if you just click the plus sign, it'll automatically install it.
+And then you'll see it appear, appear.
+You can go in here and configure it and then tell it what to allow.
+So that's it.
+That way it doesn't stop you mid prompt.
+That's the quick, easy way to get that installed.
+So what I like to do is ask it.
+Can you tell me about this component?
+And I'll say using.
+So I'd rather the idea this.
+The first thing I want to check is alignment.
+When with what is it seeing?
+From and it also, it's just easier for me visually to look at what's coming through in cloud desktop because I'm not inundated by UI.
+And so if I had the idea is to eventually bring this into your ID like cursor, windsurf or blog code.
+But for me visually, it just makes more sense for me to be able to see exactly what it's synthesizing here.
+And then once I feel like it's in a good spot, then I feel okay.
+Moving to something like cursor.
+To then follow through with the development process in here.
+It also wastes less tokens.
+So if you're a token conscious, I'd rather validate everything here and then move on to cursor to say, okay, now it feels like it's in a good spot.
+So I can see it got the screenshot.
+It got the right the one that we're reviewing in, in Figma, it pulls the contacts.
+So I know exactly what to expect.
+As far as the.
+The.
+Properties and all of the things associated with the component.
+It has all of the metadata that's coming through with it.
+So this feels deep.
+It's showing the tokens that'll likely come with it.
+And okay.
+So all this looks good, so I'm happy with this.
+So this is when I'll move on to cursor.
+And for anyone who hasn't installed the MCP in cursor, you can go to.
+Settings and cursor settings in tools and MCP, you can add it here.
+But I think the easiest way to add it is if you go to the documentation for I'm using the remote server, if you go to the documentation for it, there's a handy little button or a handy little link right here that you can click that'll just automatically pop it right to cursor.
+And then you'll have to authenticate through OAuth in Figma, and then it'll return you back to cursor.
+And.
+And then you can start your vibe coding session.
+Okay.
+So this is a storybook environment.
+Uh, if anybody's familiar with storybook, it's like a component browser.
+It's many things.
+It's a browsing tool.
+It's an actual development tool.
+There's a number of things you could use it for.
+This is the components directory where you can see that it aligns nicely with what we have here.
+And, uh, and all of this is react and we're using CSS modules.
+Uh, this is, uh, this is very specific.
+Specific ways that we're doing these comments.
+And these are all the tokens that it's pulling.
+And some of these, a lot of these were manually created.
+So the, the prompt that I give it is, uh, I have it over here off screen.
+Uh, and then, so I'll pop this in here.
+Let me make sure I have the right URL for this.
+And then I'll read to you where this is.
+So I'll switch it as agent mode for a sec.
+So what I'm saying here is take this URL, use the Figma MCP to, uh, to, uh, reach out and grab all of the component data that you can.
+The follow these coding methods and standards on based on the other components that you see within the component directory.
+So it's saying, look at all of the components and how these are set up in the, the.
+The methods of coding that are in there and use those as a reference in order for the AI not to continue to guess I'm telling it.
+I'm trying to help it out and say, this is the directory where I want things to go in.
+And then you would name it by the name of the component, uh, use similar file naming convection, uh, conventions and folder organization.
+And, uh, if the component contains subcomponents or nest nested components or component dependencies, check to see if any sibling components are available.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+and then leverage those first before trying to create your own or go rogue and and just make
+like a a random element that should have been a component in uh inside your component uh this is a
+this one is sneaky sometimes so that's one that it's important to check out to
+context engineer when this is all done and then we have a section for token mapping
+we make sure that we review the main tokens directory and and we let it know that we have
+in this particular project a light mode and a dark mode and then what to look out for when
+it's looking inside that directory and then from there we just hit enter and then we let it
+run its course so this is sometimes it could take a while uh for for demos like this i like to use
+smaller uh components like avatar or labels and
+and things that don't take as long the order is important so when we're
+when we're doing like greenfield uh design systems we have a spreadsheet that gives us
+like the order that normally we would we would go we would work in and so we always work with those
+like less dependent uh we usually start with something like icons because a lot of things
+use icons and then we would move into things like badges and chips and uh and avatars uh buttons are
+usually a little bit different but the thing that i really like about the database is that when you
+little bit later on because the buttons aren't that easy a lot of times if you're working with
+the design systems that get a lot of mileage out of their buttons. But eventually we get to those
+and then we ensure that everything that has buttons as a dependency is including not just
+the button but the button variation that it needs for that particular component. So once you'll see
+it it's doing its thing it's looking for it's identifying what it needs to create for all of
+these for the component directory once it starts there generate this directory it looks like it's
+already starting to put together I'll make this a little bit bigger so that way you can see more of it
+and it's got the avatar typescript file eventually once the story files
+are ready you'll see it in here it'll populate this section
+this shouldn't take too much longer so we already have the CSS module so you can take
+a peek at what it's doing there and it's it's great because it copies so it's like even has this
+the top comment area the way that we ask for it like that is exactly identical to the way
+that we have it this badge one that was manually created it has the same comment structure here
+comment structure going through it's utilizing all of our tokens and everything
+the way that we name our CSS it's always namespaced with the name of the design system
+and then another namespace by the type of class that it's being applied to the the type of element
+that is being applied to or the purpose and then so it goes through and we can see that it's using
+all of the appropriate tokens and then it looks like it did something so I saw it pop in here
+let's take a look at okay so
+here's the documentation page within storybook it got what looks like it's going to be right
+so this is just a plain avatar what I like is the one where it gets extra when you use something
+like clawed on it uh the earlier models didn't get too extra with it but the more the more I use
+it and the further along the technology gets it seems to like to do a lot of these types of things
+where it's like let's just put them all in the story and and print them all out and there's different shapes that it pulls
+and there's different shapes that it pulls and there's057 00
+and there's the different types that are pulled,
+initials, icons, one with the image.
+And then here it's pulling the indicator,
+which is a dependency.
+And that's the indicator that we have here.
+And this is very plain, simple little component,
+but it didn't know to pull the indicator
+and create a story with the indicator.
+It looks like there's some overflow hidden state right here.
+So I probably wouldn't dip back into the AI to fix that.
+I would just manually go find where that piece is
+and then erase the overflow hidden from that element.
+And there's a piece with notifications.
+Looks like same issue is happening right there.
+Here's some custom background colors.
+And then here's some combinations.
+This is where it goes a little extra and gets kind of wild.
+And then it has a use case.
+So it even created some cards and stuff.
+So some of this stuff is unnecessary.
+And for a real life scenario, we would probably
+pare down on a lot of these things
+to make sure that it doesn't get too crazy
+and we'd likely just keep maybe these top six or so,
+or maybe put all of these into one story,
+depending on the need for that project.
+So that's the gist of how the vibe coding process works
+when we're creating these components.
+And then the last piece that I wanted to talk to you about
+was chat with you is this tool that we
+use called once it's all in there
+and everything's ready to go, it's
+available for the Story UI MCP.
+And if anybody hasn't used Story UI before,
+Story UI is a great tool that I found a lot of people
+use a lot of different ways.
+It was originally intended for us
+to be able to work with clients because we
+do a lot of client work where we have
+to price things a certain way, depending
+on the types of design systems we're working in
+and what the deliverables are for those design systems.
+And we always got kind of in this gray area
+when it came to creating recipes or some
+of the like custom designs.
+Some of the like less modular parts of a design system.
+So we would get something like, okay,
+so now we have all these components.
+We want to see what the, let's say it's a job board.
+We want to see the job board.
+We want to see a job board recipe or a template.
+And so we'll create that and that'll be X dollars for that.
+And so maybe we'd price them per recipe.
+But then there's like, well, we want to see the job board.
+We want to see it densely populated and sparsely populated.
+We want to see it with no results.
+We want to see it with filtered results.
+So it's like, oh, is that working?
+Is that one template?
+It just feels like that's a lot going on.
+So the idea came about by saying, well,
+we have all of these components that
+are in the component library.
+There's no reason why we can't leverage some AI tool
+to be able to intelligently select the components that
+are needed to compile this type of layout.
+And that was the start of how we got here.
+But it has been a fun ride to see how people are using it.
+Because one of the coolest ways that I'm seeing
+are something like component inventory and matching, the value,
+right?
+The variable modes and token themes.
+So with an inventory, you could say something like,
+show me in one story all of the different variations
+of a switch component.
+So this is a story UI interface within Storybook.
+And this would be an example of maybe a product owner
+is curious to see whether or not there's
+a certain component that can support
+a requirement of a project.
+Maybe there's like, we're missing a loader switch,
+or we're missing a disabled switch.
+So you can ask it in here.
+It'll generate it.
+And then it'll get crazy with like,
+here's all the interactive switches.
+Here's a disabled one.
+And they can look through this inventory and say,
+you know what, no, we don't have a loader switch.
+Maybe that's something that we need to incorporate.
+So this would be more on the primitive end of it.
+And then you can start a new chat.
+And you could do things like, I used to work for Martha Stewart.
+So I'm really used to creating a lot of recipe,
+cards, and things that are recipe related.
+So we could say something like, create a preview recipe
+card for delicious chocolate chip cookies for a lifestyle
+publication website.
+So this is using the word card in here.
+But I'm really relying on the AI to understand exactly what
+it should be including in a card.
+So like, it's using its general knowledge,
+general knowledge of what AI thinks of a card component should have.
+And then it's also using the MCP data that it's discovered from the component
+library in documentation that lives within Storybook.
+So it'll generate this chocolate chip cookie.
+And then here we go.
+I mean, it's obviously not the right image.
+But there's a 30 minute time on it, these golden chewy cookies.
+And it's got some vegetarian easy serves.
+And then it's got the author who did it.
+And then a way for you to view that recipe.
+So these are fun.
+And these are pretty simple things to do.
+I think some of the more fun things to do is using.
+So it is a remote MCP that can be accessed from any MCP client.
+So I can go in here and say, let's see, use the Story UI MCP
+to create a World War II historical timeline.
+So since the Story UI is set up as a custom connector within Cloud Desktop,
+I like to use Cloud Desktop because the Story UI interface is really just a one way street
+in here.
+It's you're allowed to talk to it, but it just tells you whether or not there was a
+success or failure.
+And then to refresh, if you don't see it, I can iterate over it in here, but it won't
+tell me much about what it did.
+With Cloud Desktop.
+I have the ability to.
+Yeah.
+Yeah.
+Yeah.
+So I can not only iterate on it.
+It just gives me full understanding and the reasoning behind it did some of the things
+it did.
+So if I open this, it's going to take what I prompted and then interpret it in its own
+way.
+And then start it's gathering dates.
+Now it's saying like, here, these are some World War II things, and this is the code
+that it's actually discovering within the code base and it's assembling it.
+And then it leaves me with this prompt, this response.
+It tells me what it did, why it did it, and highlighting some of these things.
+Some of the pieces of it.
+It gives me the story ID because this MCP isn't just right.
+It has a two way street.
+I can delete it and edit it from here.
+And then it'll generate something like this.
+So here is an active timeline.
+It looks like a little card timeline that I put together of all of these significant
+dates within World War II.
+So anyway, this is a fun one.
+This is one where it's fun when people will say like, you know, create a MySpace page
+with it or create an old school GeoCities page.
+Someone once said, create a Game Boy.
+And it created a Game Boy.
+And yeah, anyway, all of these things are publicly accessible and anybody can use them
+and have fun with them.
+One thing that I wanted to just discuss real quick with Leah, with Lee, there was a, when
+it comes to getting information from your Figma project and grabbing those token values,
+there is...
+Yeah.
+Figma console MCP is one that we use, that we couple with, with Figma MCP for, because
+they work really well together.
+It's a tool that has full awareness of your Figma project.
+So you can ask it like, give me all of the value for this particular instance.
+I just said, give me all the variable modes from within this Figma file.
+And then it goes and it fetches them all and it'll tell you the response that it gets.
+And then for this one, it has a lot of variable modes.
+It has 19 of them.
+And so it'll kind of list them all like that.
+But I can say like, give me the primary typefaces for all of these variable modes.
+I'm using this in cloud desktop, but then you could plug this into cursor or you could
+plug it into any MCP client, and then you'd be able to utilize those variables that you
+get back for coding purposes or documentation purposes.
+So I guess in this instance, it was more so for beginners.
+Yeah.
+And then it's also for intermediate.
+What I use is I use Figma MCP and I use Visual Studio Code for Cloud to create my components.
+So I can actually get that code from there if I want to do.
+And I've built components using, yeah, Cloud and Visual Studio Code, which has been really
+good.
+It's not so good though, when you run out of Cloud credits and you end up with ChatGP.
+Yeah.
+And then it bombs out your whole coding session because ChatGPT doesn't know
+your P الر.
+Right.
+So I have a question.
+What are some of the things you've learned in early days in your training with that
+experience?
+As I said, it's not something that I would use in my regular training.
+I think it's a probably a better way to get all your variables and your tokens is to
+run through the MCP and, and do it that way.
+But I guess I was just coming from the perspective of you know, if you just wanted to plug in,
+it's a nice combined plugin.
+You can use a token studio.
+I love to.
+Yeah, exactly. It's great. And yeah, I think it's just, it depends on the complexity of where you're starting from in the beginning with your vibe coding. But I think, yeah, this is a great way to go when you become a little bit more in the knowledge of this kind of thing.
+Yeah, this might be more on the advanced side. But anyway, that's my vibe coding session.
+Wow. Thank you so much, TJ. Please give TJ a big round of applause. That was mind-blowing. I need to re-watch this session multiple times. I thought I figured out a little bit of vibe coding this week, but I feel like a complete noob again. So thank you so much for all the inspiration and so many insights. I'm just blown away. Thank you, TJ.
+You're welcome.
+We have so many questions. We're unfortunately not enough time, but we have time for at least one question. And TJ will come back to the Mule board and answer some more later, hopefully.
+Which one should we take? We have two ones, right? But I all like there's a lot of good questions here, but they all need very long answers. But I have one here. When research isn't good enough, do we iterate on the handoff or just
+send extra prompts to cursor? Because I always find it interesting, like, which approach do you take?
+It depends on the person. Like, I don't know. It's kind of like, it's like the equivalent of, like, how comfortable are you fixing the handle on your toilet if it doesn't flush? It's like, I don't know much about plumbing, and I'm more risk averse. So I would likely end up hiring a plumber to do that kind of thing. But if I am someone who feels more comfortable getting my hand off the toilet, then I'm more likely to do that kind of thing.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+So if it's something that I can look at the UI and how it was generated, as long as it's not completely botched, I would likely be the type of person who would go in and manually update it myself rather than let AI do it again with the potential that it might introduce additional errors.
+Because AI is going to want to go over it again.
+I kind of like an AI.
+world the equivalent might be like i produce this image i love every part of this image except for
+this one part of this image i want to change the background color or i don't want this bush in the
+way or whatever it might be if you do that prompt over again it's not going to produce the same
+image you might not get the bush there but you might get something completely wrong someplace
+else and things like uh you know mid journey and and chat gpt has ways of highlighting the areas
+that you want to address but uh even with that comes some risk so i don't know actually i guess
+nano banana is probably the best one when it comes to stuff like that like like very isolated uh
+edits for for coding i i'm like if this is like 90 of the way there i'm just going to manually
+wrap it up myself and that's where i feel like all right my my past 20 years of front-end
+development haven't been wasted and that's how i know ai is not going to take my job
+yeah i feel a similar way right like pointing it in the right direction always helps but then
+still letting
+it solve the issue maybe kind of like but at least giving it the hint like this is wrong
+don't do the other 10 things you're actually thinking about the ai is supporting me i'm not
+relying on it and and it feels like when i can connect the dots and wrap that wrap that
+connection up like it bridges that gap 90 of the way there and i'm able to long jump to the
+other side of it yeah and maybe one more mcp to suggest would be a google chrome dev tools mcp
+because that's really doing a great job kind of like so yeah the figma console mcp
+is the chrome mcp version of figma console that's why it's called figma console because when you're
+doing active plugin development it reads your console and then it does a like a refeed loop
+back into your your project so that way it'll understand the errors that that it came through
+your console read the errors real time and then send it back to the the clog clog code in my
+instance to fix it so you just sit back and watch it test itself over and over again and that's what
+it's called i mean that's what uh chrome dev tools are it also has screenshotting capabilities
+similar to and i think it uses um playwright or puppeteer for that playwright um but yeah a great
+question there i think the best way to learn is to bomb out obviously i'm the queen of bombing out
+today but what i think is like uh throughout my career learning code etc and programming and i'm
+going into uh design design systems i think sometimes the more you break something you learn
+faster um so if you if you want to learn something you learn faster um so if you if you want to learn
+faster um so if you if you do it first time and it's a winner i don't know if you've learned
+anything um so sometimes when you do bomb out you think to yourself right how do i improve that so
+that doesn't happen again and it's the same with anything in life you know i think that is
+probably a good mantra to go by yep that's 100 of the shots you don't take
+fail hard amazing thank you so so much dj really great session i really appreciate you taking the
+time and sharing your knowledge with us and i'll see you in the next one bye
+the community hope to see you back soon please give dj another big round of applause in the chat
+and it's time for our third session and of course this everything will be recorded don't worry i
+will send you the recording and within the next 48 hours or so um but please stay with us because
+the next session is super interesting as well i'm so happy to welcome laura
+from figma back laura how's it going good both sessions were so amazing thanks both of you and
+by the way lee i already got an answer from figma to your question so after the session i will just
+send you an email i had to change my presentation literally an hour before this so yeah i still
+came on i still delivered you did amazing and i love the i love the
+the theme switcher like i really like i i said this earlier i think that the majority of my gray
+hair came from finding out how the theme switcher works in supernova so doing it that easily is just
+so amazing so let me start sharing my screen can you all see my screen yes amazing and let me move
+your faces to the side so i can see my screen as well yeah before you begin let's let's go until
+open and if people need to see my screen i can see my screen i can see my screen i can see my screen
+it's fine but we want to learn as much as we can from you if that's okay for you too laura that's
+totally fine i also like because i think all i prepared would be way too long but i all everything
+i already published the deck in the figma community i put the link into the mirror board
+same as all the stuff i will touch on the figma make files the plugins it's all already in the
+board so if you lose focus at one point
+no problem at all you can look at all this stuff afterwards okay so let's get started
+specs driven development formerly vibe coding and there we go so i want to talk a little bit
+at the beginning like about the future of design system and also leave you a little easter egg here
+then talk about my two personalities when it comes to vibe coding slash doing specs driven
+development which i love to refer to my just uh
+dr jackal and mr hyde then i will yeah dig a little bit into vibe coding and where i think
+vibe coding is exactly right how it is with all the trial and error and not so being on brand and
+perfect and then i brought some examples from github but also from like a design studio in
+amsterdam called antinomi and yeah just show you how they do uh specs driven development with
+um yeah the figma mcp and also how they set their rules in cursor and then obviously afterwards we
+will have some time for q a but yeah if we and i guess the majority here maybe is
+from design systems or at least has a big heart for design systems and i think one of our main um
+yeah the things we do is like automating and making things easier for everyone who builds
+great products in our companies and i think i
+think what we do with automating things so like like doing variables components write in
+documentation maybe even like building ai agents what we do is that we give people more time to
+imagine more things right be more creative and we all know and we dipped on that already a little
+bit today right we all have like feature delivery pressure and all those things and like often it
+comes way too short to um yeah be creative be wild and i think not just design systems but also ai
+actually like the door openers for yeah just having more fun and uh imagining and building
+more great things and if we zoom a little bit in into design systems right at let's say the
+current state right design is basically design systems are the intersection in between design
+systems and development but as i guess many of you at least megan had heard because she knows
+all the features by heart uh we really think that like in the future um design systems will
+be many many more things than just like components documentations because like we in uh yeah design
+system space i think we like really expanding and as so said right it's really like the golden age
+of design systems right they've never been as important as they are now which makes me as a
+design system nerd like super happy but we like really expanding and we're not just catering to
+designers and engineers anymore but we're really expanding design systems to like language
+content and especially onto like how we scale ai patterns in um in our companies like i just like
+last we met with both we piece of design system from sap and like one of them just like told me
+that they are so happy that they're basically by being in the design system sitting in basically
+she said like in a spider web kind of like they're in the middle and they're there now to
+shape how whole sap will tackle um will tackle ai
+right and i think not just as sap but also in any other company like it's our responsibilities
+and design system to really like lead the way for everyone building a company because
+ai is such a complex topic and it's like really hard to grasp like even i who i don't know i have
+the feeling at least like since three years that's like all i'm doing still every time i open
+linkedin i'm like oh my god i didn't know that i really can't do this and i couldn't do that and
+there's just so many things to learn but i think like we
+in design systems really have the responsibility to lead everyone else in our companies to like
+do ai and ai in the right way um but what is like one of the underlying things when it comes to
+working in ai and i really like saw that like i've been in amsterdam i've been in stockholm with
+sill and in many more other countries and also here in germany and i meet companies and like
+everyone is yeah yeah we're using ai now we
+we vibe code in our companies but what i actually see or what we at figma see is that like at the
+moment people take their current workflow and they put the ai badge on top and this like leads
+to a lot of friction because people are like why is this header component not exactly looking the
+same like the header component we have in our design system but there is actually the the
+problem right like because working with ai is not just like putting it on top of our
+price tag and then we alright like this the thing is like i don't have to do this this is
+just like a matter of how we work it's a complete change on how we work uh on how we build products
+i just really like kind of like shaking everything off and like we kind of like rearrange we need
+to like rearrange our like kind of like mindset on like yeah how to integrate this thing in the
+right way and i think we like if i like to rephrase to like in a different way of technology
+we still like in the nokia 3310 era where i don't know if you know but like when i was like 15 i
+and i had like this little phone and i love to play snake and i think this is actually the point
+that we currently act when it comes to working with ai and we're not at iphone it's like still
+a long way to go and again here at the design system people we can really help everyone uh in
+our companies to like do this mindset shift and this was like a little bit of like self-advertisement
+if you want to learn about how to do this like mindset shift and kind of like get rid of your
+legacy and see beyond like tokens and components you can join me at design dna which is a design
+system conference which will be online the link is on the mirror board and i will give a talk about
+how to shift the mindset of the people working with your design systems and hopefully also soon
+working safe and secure with ai but enough about self-advertisement and me talking about design
+systems
+um
+ima we're here to kind of like vibe code today and when it comes to vibe coding i really feel like
+torn into two pieces on one side i'm like this dr jackal who's like everything needs to be like
+system conform and like everything needs to fall follow like certain standards but like i also
+like have this other personality where i'm like oh but i want to be like crazy and i want to just
+build whatever i want and i want to just use one prompt and then i'm done and i want to do crazy
+things which have a lot of value and i want to do crazy things which have a lot of value and i want
+to do crazy things which have a lot of value and i want to do crazy things which have like nothing to do
+with a design system but there still can be great and i think this is something like so important
+to have in mind when it comes to vibe coding like it's not perfect it's not precise and it's
+perfect like this like it shouldn't be different right because as the word is saying vibe coding
+it's about having fun and exploring things but it's not specs driven development it's vibe coding
+which should like lower the floor for everyone and bring everyone at the table and i heard a very
+nice quote um at our banglador office opening where someone said that the future is not about
+like being role aligned it's about being like purpose aligned and i think they are like this
+whole new like ways of working where they are really pushing us in the direction to be like
+more like goal aligned instead of just being like role aligned because i think it's actually good
+that everyone has like something they really love like design or coding um okay enough of my
+philosophy talk let's like look into vibe coding and here my whole vibe coding session is really
+about like cherishing community like events like this as so said right we're just learning so many
+things from each other because everyone is doing it differently but also i really see
+that people become so brave with wipe coding like normally like people like never really share
+designs because they're like oh it's not perfect i don't know if the community will like it twitter
+can be a very dark place when it comes to sharing designs but now that we like wipe code and we all
+know it's not perfect like i have so many people writing me being like hey i built this plugin
+hey i have this idea on how to make figma make a little bit more accurate and i picked some of
+those cases out and also tested some of them so let's just jump in so the first case um is from
+arit and he like wrote me and was like hey like i want to join the session and i have like such
+a great idea like how can we like make like figma make more accurate and i think you all might know
+right we have like a guideline stocks but it's just one file right but how about we create
+multiple files and like we have one file per component so we can really like specify
+you
+even more like in-depth rules in figma make for each of the components we have in your design
+system i did it now with carbon and github primer which i will show you now but you also easily can
+just take your design system documentation and extract an md file and then just upload it into
+figma make but let's jump into it so what i have done is i just created an empty page so we have a
+little bit of a social media and we just called it together and you can see i did the same thing
+like i had already done with the digital form and then you could add a button on the digital form
+but i really like to do this and i will show you the whole process i did so the first thing i
+did was to take the button and really quickly with the digital form i i added the button
+component and then we can see i took the button component and then i said okay i wanted to add
+like a button md and i wanted all the components that i added are integrated into the guidelines and
+at not even the whole set here you can see my prompt and yeah so oh wow i had to go and give
+permission i will add you all later on uh will be fun to add so many people uh but here you can see
+right um that's the guideline doc and here edit the button and you can see edit the styling the
+default and like all the rules that should follow what should happen if something is breaking how
+the disable state should work right and with that i think you can get your figma makes very
+more precise but i think you can also easily take this out of the figma make context and use this in
+cursor or integrate this into vs code and copilot no matter how you want to work right because even
+if you work with vs code and copilot and you have your design system package like integrated and
+working with your components you might not have all
+the guidelines right and like those guidelines are so crucial to like let ai not drift away and
+do its own thing um this is still working yeah again and here you can see guideline and here
+edit the one it's referencing to the primer design system um yeah so that's like super easy
+straightforward and i would love everyone to test it out because i just started with it like
+yesterday because i was like oh this is so cool i want to test it out and i also want to like show
+it to everyone
+one because when I was at Zalando last week they were like oh like we love Figma make but like how
+can we get like our guidelines in and I walked them through this process and they were so excited
+I was like okay if Zalando likes it I should share with everyone else too and like I did like
+another test here with like the carbon design system which is a little bit more fledged out now
+here you can see I add like multiple buttons or multiple components already you can also add like
+the style to it as well and here in the preview you can see it has all the components as a
+documentation if you want as well I tested it out too because like Lee was doing documentation
+I was like oh I want to try it out with my MD files as well but I think what it can be really
+helpful for us if you as a design system team getting back to setting up all those guardrails
+for people who might are not that experienced with AI you might all know you can do templates
+with you can do templates with you can do templates with you can do templates with you
+Figma make right so you could already like pull in all your components all the guidelines all the
+guardrails and then publish this kind of like empty page view to your designers you could also
+already add in a full flow but maybe someone wants to start from scratch and this could be a way to
+do it to make it like a little bit more refined I know we will release the npm packages soon but
+not everyone has like a public package or yeah might can't use it because they may be using a
+different framework in their coding environment so this can still be a great way to still make
+it more precise because I know people really screaming for it me personally I like to have it
+like have my wipe coding stuff with my prototypes super detached from the design system because I
+actually think as soon as stuff
+starts to look too much like your product people take things too fast for granted and go into the
+nitty-gritty details where in prototypes and ideas and vision visions it's not about like
+if the button of the two buttons on your page have like an 8 on 12 pixel spacing
+it's about how the new product or the new idea could feel for the user
+okay perfect uh where is my presentation great uh so we have this
+this is the first one
+this is the first one
+um this was just a super nice plugin um that like someone sent me on um on linkedin and when we think
+about preparing our files for um for ai um it's super important that we make them as clear as
+possible but I know and I'm guilty of that as well I always have way too many frames and groups
+because I like to work quick and dirty uh and I think it's like so great to have like plugins
+like this where you can just like shut down layers that are maybe unnecessary so the ai doesn't need
+to scan through them and um I'm throwing back to when I was at Zalando last week there was someone
+asking like hey if I like need to like rename my layers to make them more digestible for ai
+couldn't it be couldn't there be a plugin that actually gives the context to the layers and I
+could really see that this maybe could be the first step of extending this plugin
+to also add in more um ai precise naming because that's something I always recommend like if you
+just look on those like buttons here or there's yeah buttons here at the bottom like the bookmark
+and the comments I would normally always recommend to like rename them to bookmark button or
+comment button because if you have 20 buttons in a row and you want to animate something
+the ai won't know which button to catch and like with like renaming
+the buttons you can just like rename them to bookmark button or comment button because if you
+see the layers with more context this could help yeah and I just wrote him already and I hope we
+can make this work this would be so amazing but yeah again kudos to uh those two guys sending
+me those things like was so so much fun to like play around with them and like yeah just see where
+you can take stuff um so that I think was enough about vibe coding and having fun with small things
+and I brought two cases as I said
+and I don't really think we have enough time to go through all of them in detail um but yeah I
+want to like show you a little bit like what actually like specs during development is because
+it's like totally different than vibe coding is as vibe coding is very free and specs them
+development as a set is very spec driven and it should at the end deliver production ready code
+right because it is development um so let's dive into that
+um and this is like so long let me open my my proper presentation and like go through that a
+little bit more in zooming instead of going screen by screen or maybe it's nicer to go screen by
+screen okay so this will like lead you through like step by step on how to really get like pixel
+perfect design and pixel perfect kind of like code outcome um this like starts very at the beginning
+on like how
+so you need to start prompting um yeah how to like really get like this pixel perfect design
+um what figma is also doing so it's really like explaining what is happening behind the curtains
+um what will be extracted uh when you like use um cursor there's a zoom in there also some notes
+underneath so you can find out what to zoom in like as means um and then it
+will dive a little bit into how to really like maintain this like pixel perfect conversation and
+as I already said the in the beginning like nice code starts with nice design right so if you
+just like me love the way work scrappy that will never lead you to anything like refined and give
+you like nice code outcome if you're not using auto layout if you're not using your variables
+in the right way if you don't name things the right way probably
+like the AI agent won't like give you the outcome you desire so it's like really important that if
+you want to have pixel perfect outcome your design needs to follow those rules
+um and yeah uh there are like a lot of things that like you need to set up for example like
+how figma and the CSS needs to match so how like the figma dev mode settings are matched
+to your CSS settings which you can all um do in dev mode um as I said
+use auto layout the right way uh if you don't know how to use auto layout the right way there
+are some very amazing videos on our figma channel happy to link them afterwards but I already saw
+some that still had added to the bottom and then the third part is is adjust your cold start guide
+um so there are like a few basic rules that like you kind of can follow to just ensure that what
+you get at the end has a better outcome
+it's the topography scale uh that should be reused by your agent
+then pixel versus Ram a lovely discussion but it's really important that you set this
+up in the right way so there is no mix up happening and I think this is something
+people very often um experience when they for example also work with tools like figma make or
+also with cursor is that they're using something different on the design side as they want to use
+the coding side and if you don't make sure that those things are matching up or there's a script
+that will help you have will help you mixing those things um matching those things up um
+that's this probably won't like create what you want at the end um then again like using flexbox
+and grips like gaps layout right all those like important things uh that you can ensure your
+layout will come out things are responsible just like as lee showed with her documentation website
+right it's important that you integrate all those things she just had it in her prompt like in the
+layout settings if you don't have that probably what you get out won't be responsible um yeah
+then if you have your custom images there are settings and figma that it will also
+take some from your local server or you'd use placeholders there's also something important
+to set up and then how to create your custom rules from guidelines uh there are like a lot
+of great examples and again if you have a custom rules then you can create a custom rules and set
+up and then how to create your custom rules from guidelines uh there are like a lot of great examples and again
+the presentation is already in the Miro board, so you can like just take them from the page.
+So it's important to set up a spacing system that your agents always should follow. Again,
+setting up your typography rules, so like verifying the elements. They're using Tailwind CSS,
+but you don't need to, right? But it's just always important to know that like,
+just like Tailwind CSS utilities are the most easiest to use for AI because just
+is what they're trained on. So the closer you are to also the naming conventions,
+the better your outcome will probably be at the current point. Like, this is not a call out to
+say you should like rename your utility classes to match Tailwind CSS in a better way. It's just,
+that's what's most trained on. But I must admit already, like in the last half year,
+I'm constantly testing AI with like different design systems. And I see that the outcome
+is much better. And I see that the outcome is much better. And I see that the outcome is much
+better. And I see that the outcome is much better. And I see that the outcome is much better.
+And I see that the outcome is getting better and better as more and more people doing those
+tests. If you have a very niche design system that is not following any kind of set standards,
+this probably will be hard to, yeah, just match 101. Then again, CSS and layout,
+asset setups, conversational process, so how to convert Figma to code, how to analyze,
+and so on and so forth. They always set rules for that. I tried it out and it works great. It's
+like a big step forward to the stuff I did before. Yeah, and they were just saying, right,
+like those five rules, let them generate higher quality code. That makes it also their coding
+style, which I think is very important. Because if you like a company or like an agency and you do
+projects, it's important that you have a consistent coding style. Okay, let me dip into that. But, and, I
+Okay, let me dip into that. But, and, I want to say that I think it's really important that you
+Okay, let me dip into that. But, and, I want to say that I think it's really important that you
+already heard that today from TJ. I think if I reminded correctly, there's one thing, oh, no, it
+was, it was in the beginning in our little chat where we talked about that. Yeah, if you work with
+AI, most of the time, you always write, right? The AI never criticizes you. It's always like
+everything you do is perfect. Like, oh, yeah, the idea you had, just amazing. Like, we really
+love that. But actually, they didn't do the things you want. So,
+you can see again, right? There was an error. And again, it's saying, oh, everything is perfect, but
+it's not. And then like this repetition can get very frustrating, like, especially if you had not
+having an engineering background, and you can't see through all the stuff AI is like generating
+and all the mistakes it's making, right? It can be very frustrating. So, Auntie Nomi showed an
+amazing way on how to kind of like get around this. And don't forget to subscribe to our channel.
+And don't forget, just always everything, everything is perfect feedback. So, what they are actually
+introduced is a communication style. So, overwriting how AI is communicating with you
+with your own kind of like set of rules. So, what should happen if you have a good idea? What should
+happen if something is like questionable? Or if you like have a bad idea, they're just like
+defined, they're all like communication style. And I love it. Like, I implemented it into my
+environment, and I really love it. So, I don't know if you know the movie, The Room. But they
+are introduced an agent with the kind of like, tonal of like Tommy Wiseau, who is the director
+of The Room, which is the most worst movie ever made. So, also, this tone of voice is just amazing.
+So, yeah, so they are defined like escalation pattern,
+so when AI keeps failing, and you can really see, right, like, he just wrote, like, go full on to me
+with so like, I did that now. Okay, Mark. So, that's the name of the guy who was working at
+Antinomi. So, they're like, really like defined, like all those rules that gave like forbiddance,
+then like generic acknowledgement, they should take them out. They also defined those like
+acknowledgements that shouldn't happen. So, no perfect, no, you're absolutely right. And taking
+all those things out.
+So, like, really like have a true sparing partner and not just someone who's always tapping on your
+shoulder and being like, yes, you do it great, even if everything is burning. And, yeah, here's
+a little recording, let's hope it will load. There you go. And you can see here, right, like,
+that's the design they set up. There you can see the frame chaos. Wouldn't recommend that.
+But it's working in their case. And, yeah, they're just showing like how like the back and
+forth in between him and the agent, right? So, the design is not exactly how they wanted to have,
+right? It's not looking the same. Spacing's not right. So, they're like going back and forth in
+between the agent till at the end, we will see there's kind of like a pixel perfect design. And
+you can see, right, dude, I see a new design, right? So, it's really taking the language
+pattern that they're prompted into.
+So, the agent, so they can make sure, right, they don't have like all this like stuff that is not
+working. You can see he did a mistake and he will go back, say, hey, this is not looking good. It's
+looking broken. Did you have paid attention? So, I also really love that they are like kind of like
+talking in the same tone as they want their agent to look, right? And then, as you can see,
+they're going back and forth, fixing the error. And, yeah, I really love that, right? It's like,
+I really can't like read AI language anymore. Also, like I worked as a like manager before Figma
+and like a really hardcore use ChatGPT because it's just so nice to let someone else do all
+your reports and you just copy paste in all the information. But you kind of get like
+tired of like, yeah, how it's talking to you. Yeah. So, I think like they're saying it,
+right? Like an AI assistant engineering should like feel natural, right? And not
+like, yeah, something like robotic. We know it's something robotic and there's like no emotions
+to AI. Like I'm a, yeah, I always love to say it's like pure math, but it's great if it can make you
+smile and if it can make you sigh, right? If it's not just like everything is perfect, but you
+actually kind of like can laugh about the jokes that AI is making or the language is using. And
+again, like same as vibe coding, also spectrum development is still about having fun because AI
+has to be, you know, bring the fun of this sort of thing. I think it's important to
+think a little bit about how you were performing. So, let's move on. Okay. I was kind of
+thinking that, yeah, I was trying to think a little, I was kind of thinking about kind of
+how you're performing and quickly, but then after like, you know, I mean, I'm not sure
+what to say. I think it was very helpful, not only for me myself, but also for the
+audience and everyone else that's watching, and I think it's really helpful.
+So, I would really appreciate it. And they tell me that they have a lot of stuff they're
+having fun. Yeah, it's really helpful. Yeah.
+There's a lot of stuff that's coming up. There's a lot of stuff that is going on. And I think,
+um we just launched our office in india and we had the pleasure to have someone there from
+github to speak and them talking about the future of development and i did some very nitty-gritty
+amazing um infographics which i loved so much that i didn't want to like withhold them for you
+and they're talking about again where are we at today and like which wave sorry it was on the
+microphone um where we actually are and how like actually like agent-driven development is um yeah
+is the evolving um and they're really amazingly like drawn on how they see how this will like
+transform right and you see we like in between like wave one and two where at the beginning it
+was all kind of like human first with like a little touch of ai i mean gpt is out for ages
+and very soon
+it will be like human and like more agents and then it's teams and agents and then at one point
+it will be ai first uh i think that will still take quite a while uh but i really love to see
+how they're like map out how the process will work right so it's us together with ai brainstorming
+and then we have ai planning coding going through security and quality and obviously there always
+needs to be like a human approval i think that will never um kind of like fall off because it's
+like so crucial um and just like seeing how this like will expand the bigger our teams are um
+and they're just announced um here can also again like cg plan code verify uh deploy and operate
+how all those things work together where like a human comes into place and where ai will be our
+sparing partner and they are really belief
+that like the mcp server or mcp servers are the future and that is like super important that like
+how important our customs instruction are to like be kind of like ai's compass and what they
+actually announced uh i think it was just two days ago um at um our office opening was that
+launching like an agent hq uh where yeah all those agents will like work together
+um they also did a demo which i sadly can't show now uh but yeah how they see the future of like
+agentic uh workflows in development and i'm so excited to yeah see this all come together
+and um yeah super excited on where also development will go and i'm nearly in time
+i'm so
+so
+so
+I made it through all my slides and it's two minutes before nine
+yeah very german laura great job
+bang on time i'm absolutely german indeed yeah thank you so so much
+amazing insights again laura and you can find all the resources in the mural board
+yeah do you have some time for maybe one more question
+one or two questions yes let me share the mirror board we thank you so much everyone for posting
+questions uh our speakers will for sure come back and answer more of them and uh i selected
+some questions here we have a question from nathan curtis nathan big shout out nathan is
+also on this call i'm like oh my god life oh my god
+yeah a really cool not not an easier person to answer a question
+he might know the answer let's see
+really cool presentation at schema if you haven't watched that oh my god yeah
+just leave this meeting and go to youtube
+yeah
+so shout out to nathan nathan has a question here so are we in a world where a
+figma will always be giving us styling data formed in taewon's model what do you think laura
+tricky question i'm like should we stop this recording
+happy happy to answer like this so i think like as the as just like machines or like lms are like
+mostly like trained on this at least like in figma make for the standard ways of working a
+figma make right it will always be like reddix which is basically just chat cn um wrapped um
+and taewon css but i think like again like i think we're doing the first step with like dmpm
+packages um what i'm currently like exploring is more like because i'm kind of like can't wait i
+guess it's like doing like a script so i'm i'm building an ios app but i do the prototype
+so i'm building an ios app but i do the prototype so i'm building an ios app but i do the prototype
+in figma make right which will which is react base but i'm in just injecting um a design system
+where let's say to 80 percent uh the naming is the same in in my react system as in my swift ui
+system there are some difference just because the programming is different but like all the
+kind of like basics that i can keep are the same and then i go to uh my vs code um uh my vs code
+no my vs code set up and co-pilot and like then take the figma make uh over the mcp and then let
+a script run over it and say hey can you please like translate me everything i have here in react
+and um the way i've set it up in figma make and translate it for me into my or like map my swift
+ui components to it it's still a little bit wonky but i still see a lot of potential there
+and i think we're staying with kind of like being react for now
+just because there was also just some research done where i was like okay that's just how
+like things are going uh in a certain way i would really love to have native ios and android support
+but that's a different um yeah a different uh me a different figma world i guess
+where we have like native support but it would be amazing but i think they're like
+easier ways to get this done uh with like scripts than like
+us trying to press it into uh back in the days being like browser-based tool
+i hope that answered the question yes thank you so much
+let's have a look at the board because laura left so many resources here that's so amazing
+thank you so much and also lee and oh
+tj and lee will also post the resources for sure later and we have so many still so many
+questions if our speakers have some time tonight to spend the night and the mural board
+now to come back and answer some of some more questions that would be really amazing um
+thank you so so much everyone let's have a last look at our mural board uh filled with
+amazing resources
+this was our last jam for a while we are now getting ready for a vibe coding conference
+where you can also uh learn more from laura right in march so
+be free to use the discounted early bird uh ticket offer and uh one more thing i want to
+show you just need to quickly uh share another screen because i forgot the heck
+laura showed me how to switch screens i wanted to show you the world map uh it's now filled with a
+lot of map uh with a lot of pins still while you while you search for the screen uh there is no if
+i'm correct there is another jam next week right there yeah there's another jam uh designers
+building where we will show how to build with vibe coding but it's not related to design systems
+okay sorry
+so yeah you're right it's a little bit confusing some gems are like for design system people some
+gems are for product designers or any kind of designers who build their ideas or want to learn
+how to build their stuff with vibe coding doesn't have to be like anything related to design systems
+so in next week you'll find everything on luma there will be another jam where you can learn
+from pablo how he created an
+app with lovable so yeah this is this is the new map now filled with so many amazing faces and
+people that's incredible look at this that's so cool thank you so much everyone for leaving a pin
+the url is friends.interdesignsystems.com and i just want to quickly show you the the
+back end i've vibe coded for this of course it was too risky to just let people know that i'm
+not going to be able to upload any kind of photos and upload any kind of photos and i just wanted to
+highlight some of the cool like fun facts here somebody tried 1 300 beers and counting and that's
+like incredible you should come to munich and try some of of our bavarian beers and somebody also
+biked from canada to cuba that's like um epic and
+linda can hold breath for three minutes wow that's like how is that even possible and i learned
+something new about laura laura is half coffee half protein bar yeah i love that um that's so
+cool um thank you so much everybody for for your time for attending this jam i can't wait to see you
+at our upcoming events at the conference or at one of our meetups
+hope you learned something um and yeah happy wipe coding everyone bye bye bye everybody bye thanks
+marco

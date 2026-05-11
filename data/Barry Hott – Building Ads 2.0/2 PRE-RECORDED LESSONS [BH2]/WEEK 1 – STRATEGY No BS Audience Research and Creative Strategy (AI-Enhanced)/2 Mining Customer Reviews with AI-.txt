@@ -1,0 +1,238 @@
+# language=en
+# probability=0.9985
+
+First thing I want to dig into is the framework that I'm using to like find customer reviews
+and review stuff from the past. So first, you know, to kind of get us started, I want to
+just dig into existing customer reviews. And one of the ways to do that, just go look at your
+reviews. All right, so to dig in to start to look at all the reviews that we have, that's one of the
+first places I'd go is just go onto your site, open up the product that you're trying to sell
+and go read some reviews. So some sites, you can just, you know, go on there. You can just do it
+on the front end, right? If you don't have access to Shopify or like whatever review tool that your
+site uses, maybe you're not that involved, maybe you're in an agency, maybe you don't have access.
+I would definitely recommend asking for an export or getting your
+site to do that.
+But you can even just like go in here and a lot of sites have the ability to like sort by highest
+rating or lowest rating, most recent or most relevant. And you can filter by stuff. So there's
+enough power here. And then if you look at like a, you know, some other sites might have the option
+like this. Here's Happy V's site where you can actually sort by most helpful. And what's
+awesome about that is you can just go into your site and look at your ad and see what reviews people are going in here.
+People are going to your site, going to read your reviews for that product. And they're actually some of them are
+mashing this little thumbs up button or the thumbs down button. And people are actually doing that. Which side note,
+people that come to your site, people that see your ads and come to your site, they're going to read these reviews.
+Like not everyone and not all of your customers, but a lot of people who are going to buy, are doing this first.
+They're going to go review, review your reviews first.
+So
+friendly reminder that if your site if you want to one thing you can do to improve your site
+is change the default sort maybe don't have it be most recent uh maybe have it be sorted by highest
+rating or sorted by most helpful although most helpful might be uh bad if you have a lot of like
+negative reviews that people find helpful so be careful with that um but just keep that in mind
+if you have it on most recent and your most recent review is a one-star review that says like oh
+this you know made me feel bad it's going to impact your ad performance i'm not saying to
+hide negative reviews that's illegal i'm not saying to do anything illegal but i am saying to
+maybe try and show other reviews first or maybe handpick some reviews before they get to this
+review section anyway so for the sake of ads we want to go through here and find uh what people
+are actually saying is helpful if we can if we can sort by that so that's one of the first places
+to look um what's interesting at least for this brand here is like the things that are listed
+most helpful the most
+are going to be the things that are there for the longest right um but that's not always true this
+is a review from two years ago and then the next most helpful thing is actually something on this
+site for three months ago so this must have been really potent and powerful um and like i would
+definitely go and use a lot of this um it's potentially really potent i mean just we can
+see this like holy grail like wow that's
+a heck of a heck of a thing to say and then we can see as we'll get into a little bit more here
+how to review all this but we can already see like the story here is really compelling um so
+when i first started taking these pills i had bv for had it almost a year i would also legit get a
+yeast infection every month and these are terrible things again we'll talk about this later but like
+wow those are problems that this person had multiple problems that they had keyword had
+i don't currently have had um it was horrible um so there's a lot here again we'll get into a
+little bit later but this is a really potent review let's make sure we come back to this
+um and see why this is so good and how do we find more like it but again um this is just an
+example of how we can go look at them if you don't have access to your like brands uh reviews whatever
+it is to get an export please you know go ask someone for it hey can we get an export of all
+the reviews for this everything on the site or all the reviews for this product or go in and get it
+yourself um so for example i'll show um how you can do that in okendo just as an example um and
+it's right here you literally go in okendo and you can do an export of reviews right here just
+click that button and you literally just get an export of the reviews uh from your site
+and that's it you can download it and then uh you can put that into ai and we can work on it from
+there so um that is like so easy so you can do again do two things one take them all and bring
+them into chat gbt and ask it for help and we'll dig into some of the prompts i would use for that
+in a second um but also you can just go and find stuff yourself find the things that you think
+are uh really that either the things that are sorted by helpful that people have said are
+helpful or the things that you think are helpful but you're probably going to have you know if
+you know if you're the bigger your brand uh the more reviews you can have and you might have
+thousands so this might be a huge mountain that a human a mere human wouldn't be able to do much
+with so that from the human side if you have an export you can search for words and before
+ai existed uh what i would do is literally throw it in google
+sheets and just search for words like i was i would do that as a phrase and see if i was or i had
+you know uh going back to this example from happy v i don't know if there's an i had in that one
+uh it was horrible i mean was could be another word you could search for it's a past tense word
+but that was something i used to do pre-ai now that we have ai you can literally upload a ton of
+these and have it filtered
+and sort and prioritize and summarize so that's what I would want to do is like
+take this and go into chat GPT and or Gemini or whatever tool you want and see
+what we get from that so let's do that really quick so we're gonna do is take
+an export of of our reviews for a product we're just gonna throw in there
+kind of be broad I just want to see like what the AI understands and
+interprets here so I just want to see like what it's figuring out and what it
+understands so identifiers yep right that's irrelevant great product details
+media
+all
+you
+these unimportant pieces here great and then hopefully it focuses on has the
+actual review yeah review titles and detailed bodies great so we're going to
+focus on the content you spot so we're just gonna start it here again a little
+loose a little light you know getting just a little bit warmed up and I want
+to show us an example of just like how to work with chat GPT if you're you know I'm
+sure if you're more advanced at using AI tools you're probably like okay Barry
+like I can do way better than this way faster I'll give it a huge prompt sure
+but for those of you who aren't familiar with using AI here's just like how you
+can just ease into it right just you don't have to give it tons of context
+you don't have to have the perfect prompt you can you can get there
+through just talking to it like you would someone who's like really good at
+spreadsheets and just be like hey help me with this spreadsheet here help me
+with this big set of data okay so here's a few things that we're gonna talk about
+here's here's what it's coming up with obviously I mean we fed it the I've fed
+it just the five star reviews so obviously we're gonna get a lot of like
+love it and happy and great and recommend and then effectiveness and
+impact people are saying it works there's a real difference the feel then
+it gets more interesting we're talking about how common health concerns so BV
+yeast infections and then a lot of people are saying been taking these so
+not a lot here right so here's where we're gonna shift into another gear and
+let's tell it what we're trying to do right so I'm trying to make high
+performance Instagram ads and want to find the juiciest review nuggets to
+feature in ads help me identify some of the most relevant and high impact quotes
+and phrases
+that we can use all right so if you're already reading some of these as they
+come in you say like okay this isn't love it great product it actually works
+it's amazing those aren't really useful uh because it's too broad that literally
+could be anything it could be for anything it's not specific enough so
+short and punchy not great but we that's okay we can give it more specific
+feedback to get us what we want emotionally resonant and relatable I
+used to have recurrent
+guys every month or every two months I've been taking this for six months and
+and nothing it works so well I love it all right that's huge this itself is a
+winner and like we can go and throw this in an ad right now and this would
+work um I used to have problem is such an incredibly high impact thing to be
+able to put in an ad because it's relatable and it talks about the problem
+in the past tense and when you talk about the problem
+in the past tense in an ad people assume that the problem gets solved by whatever
+else you're going to talk about after that they already assume that that
+problem has been solved because you're talking about the problem in the past
+tense so this is immediately functional and we're going to click into AI here to
+find more of those in a little bit but that's a great example and then this one
+you know as someone who has tried everything and I mean everything for
+recurring BV this has been life-changing now for me there's a lot of words here
+as someone who has tried everything doesn't tell you and quickly what this
+is about who this is for why it's relevant to anything and and I meet everything like
+none of this is quickly relatable so this itself might not be a great review to use
+but we'll dig into that more later highlighting effectiveness with only my first bottle I
+already see and notice a difference it's okay uh I've only been taking them for two weeks and
+I already see the results it's pretty high impact sure um and then addressing specific benefits no
+feeling no feeling uncomfortable I love these supplements okay um it's only been about two
+weeks of use but so far I feel it's made a difference in my vaginal health nice
+um credibility through experience here I've been taking these for three weeks now and I'm already
+noticing a difference my BV symptoms are lessening or disappearing altogether sweet
+okay these are good starters right we have one I would definitely say like one big winner here
+um which is cool but you know I I wouldn't recommend going put anything else in that
+from this the reason I say that is because a lot of these aren't relevant or important enough so we
+need to give it that feedback okay cool thank you always be nice to AI in case there's a robot
+uprising and hopefully they'll remember you and not and and you'll be spared um okay cool thank
+you um the and then I'll quote this the review and then I'll put that in there is really useful
+um I could probably go on and give it the additional context that I gave you which is
+that past tense problems um are really helpful for ads and why they're really helpful for ads
+so I probably could give it that extra context giving it that extra contents uh is is never
+really bad there you go I mean right there I used to get BV at least three times a month
+I haven't had it since and then I'm going to remind it while it's typing that um please
+make sure to include the name first and last initial uh first name and last initial with
+uh any quotes just so that you have it for later we can always pull those later but generally you
+want to include the name um for both potential legal reasons and for authenticity sake uh it's
+always helpful like to put
+the name with it and then hopefully you know chachapiti isn't also making these up uh out
+of nowhere because it can sometimes hallucinate so we won't avoid that
+we'll we'll make some prompts that we can share uh to better dig into these so that you don't
+have to like you know start from scratch but again even if you have to start from scratch
+you know you're just talking to it and telling it what you want out of it is going to be helpful
+so it says here are some impactful reviews that highlight resolve past issues um
+so yeah I had seven yeast infections in the span of five months I mean that's
+really painful like that's a really painful problem and maybe that's not relatable because
+it's like so painful so kind of over the top but at least you know if someone has one yeast
+infection they might really relate to if this problem can help someone who had seven yeah this
+product can probably help me with my one so yeah that's that's really potent right there and like
+you know it even digs further into the probably kind of exacerbates the
+problem here leaving everything out of whack and begging for a solution found this product helped
+me get back to normal with no more order no more itching no more funky discharge again like solving
+all of the problems right this is a killer review like either this whole thing itself or like some
+components of this literally can take that and throw that over an image and you have an ad right
+there this should just help you understand what are we up against what do people want to solve
+what are the problems people are having this is the first place we can go to like dig in and
+understand our customer and our potential customers and what makes them tick what matters
+to them is right here right so like we can then take this and both to ourselves go move forward
+and start writing something related to this start writing around this or have chat gpt do it this is
+just the the groundwork the base level
+of everything that we need to move forward in in making great ads it's here and you can dig in and
+ask more questions and you can just say give me more uh that you can find and see if it comes up
+with anything else maybe it won't um and you know maybe i could give it a better note there
+also and so like um you know find more that are more extreme find more that are more relevant
+find more that uh have sharper um more relevant first words to them
+um but yeah just see see what else it can come up with there interesting here i'm a little concerned
+about the names this might be like pulling from uh the email addresses or something or they're
+weirdly i'm worried that they're fake so i'd want to i'd i would definitely go and take these
+and double check back in the sheet to make sure that these are in fact real because we don't want
+to do is use fake testimonials that is certainly illegal and shady but uh you don't want to do that
+um but also
+you know a lot of these are things that you can take and put in the mouths of like your founder
+you can you can reinterpret this like if you are someone yourself that's experienced these problems
+um you can go and say that you might need to put uh you know a text overlay disclaimer on that
+you know if you're an employee of the of the brand
+but um if it's a real genuine thing that you've experienced you can use this as inspo for script
+um so there's a lot of really stuff you know potent stuff here like after months of doctor
+visits for recurring yeast infections like that wow i mean like that's painful that's relatable
+so that's what we're really looking for and then as always with a ai stuff like you can give it
+examples exemplars right examples are really helpful for the ai to understand more of what
+you're looking for so you could say like give me more like this and less like this we'd want less
+like this product has been effective at stopping the disease and you know we're gonna go ahead and
+at stopping whatever like that's not the most potent thing and then we can also say like come up
+based on i mean look at this right here even the hook tired of recurring utis or bv that never
+seems to go away i'm not sure that's fully facebook compliant um to like ask your audience
+if they have a specific um health condition probably a little bit problematic so maybe
+don't do that but it's at least giving you inspo of like a direction you can go right tired of
+problem right you're asking your consumer that straight up like even for ai to just immediately
+give you that direction is good right it says you don't have to do this word for word you should
+apply some of your knowledge some of your expertise to this some of your understanding
+of this but like really good place to start um right there and it's suggesting before and after
+style graphics graphics of course uh and it says incorporate the product packaging in prominently
+i mean look it's biased it it thinks it knows what it knows about ads more broadly we're trying to
+give you more specific expertise in this course so it's not going to get it 100 right and take
+all of it with a grain of salt but still a really good thought starter here say goodbye to chronic
+issues
+start your journey today not bad i've tried anything and this everything is the only thing
+that worked i think that's not specific enough and i would give it that feedback and say to make
+sure to be specific let's let's do that let's see what it does um make sure to be specific
+what it's about immediately see what it does yeah so there's a lot of stuff here
+i mean like this is again just a great place to get started like i would hope that for a lot of you
+this is better than where you are for some of you this is not you know you're gonna be like all
+right i could have done this i'm aware or oh yeah uh my ads are already better than this okay great
+fine move on
+you
+end
+your
+you
+live
+you
+start
+now
+um
+coming
+on
+tomorrow
+step
+five
+two
+three
+three
+four
+three
+six
+seven
+six
+seven

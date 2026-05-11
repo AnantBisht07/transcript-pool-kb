@@ -1,0 +1,269 @@
+# language=en
+# probability=0.9956
+
+Alrighty, so in this video we're going to be going over a kind of new automation, but actually this is, believe it or not, let's get this camera kind of focused in a little bit. There we go.
+What we're going to be doing in this automation is we're actually going to be using Cloud 4, Cloud 4 Sonnet, or we could use Cloud 4 Opus. We'll actually go ahead and use the more powerful model here.
+What we're going to be doing is basically building N8N workflows using nothing but Cloud Opus 4 and also a huge project file that I'm going to show you guys how to build inside of this video.
+So make sure you follow along. One of the only caveats for this, I will say, is that you are going to need the paid version of Cloud for this.
+The free version of Cloud does not have projects, although I will say that if you have something like, let's say, for instance, chat.
+GPT, you can do projects instead of chat GPT as well. I'm not sure on the free version though.
+And basically you can build something similar to this. I just find personally that Cloud is a little bit more efficient at making things like this.
+So without further ado, let's show you guys how to do this.
+So first thing we're going to do is we're going to head over to Cloud, which is going to be this left window that I have open right here.
+And we're going to hit this plus button here, and then we're going to click on the use project button.
+Once you click on that use project button, there's a bunch of different things that we can choose from.
+We're going to go ahead and start a new project.
+Now, once we start that new project, the first thing it's going to ask us is what are we working on?
+We'll just call this our N8N Workflow Builder.
+And then we can also go to description. I'm going to go ahead and leave that blank.
+We don't really need to do that and hit the create project button.
+Now we are inside of our N8N Workflow Builder project, and I just immediately made it go away.
+Let's put that back there.
+As you can see inside of this project here, we are on the most current model here.
+Now, next thing.
+What we're going to want to do here is go ahead and start adding stuff to this folder.
+And actually, I'm going to go ahead and make this screen just a little bit bigger,
+just so we can kind of have a better view into what we're doing inside of this and everything.
+So, first thing we're going to do is we need to add the folder that they're going to be pulling context from,
+which in this case, you'll find that inside of the school community,
+which will be inside this Cloud plus N8N module right here.
+You'll scroll to the very bottom and download this template file,
+which will be the same as the template file that we're going to be using for this project.
+So, we're going to go ahead and start adding stuff to this folder.
+So, for example, N8N templates, you'll download that, add it to your desktop,
+and then you can import that inside of Cloud.
+So, I'll show you how to do that right now.
+We'll download that, hit the download button.
+That'll download to our Chrome browser.
+We'll kind of move all this to the side so we have room here.
+And then we'll drag that onto our desktop, open up the zip file,
+which will give us our 2000 N8N templates.
+Then we go ahead and drag those 2000 N8N templates inside of Cloud.
+Oh, I almost forgot.
+You can only add 20 attachments to a single message.
+So, what we want to do here is we want to go in
+and kind of specify what type of automations we're trying to build.
+And you can kind of go by a case-by-case basis with this.
+So, let's say, for example, we're trying to focus mostly on stuff
+having to do with things like ChatGPT or LLMs,
+which is going to be inside of this OpenAI LLMs folder.
+We can just take 20 of these automations,
+and we can kind of just select 17 here.
+And basically drag those and drop them inside of this project right here.
+Now, once we've uploaded those,
+the next thing you're going to want to do is head back over to the school community, right?
+Head back here where we downloaded that original file.
+And then inside of here, we're going to have this little prompt right here.
+Basically, what we have to do is we're going to select this entire prompt just like this.
+And then, oh, we don't want the resources, though.
+So, we're going to copy this entire prompt, hit Command-C, head back over to Cloud,
+full screen, and once we're inside of Cloud, we'll paste that prompt inside of here,
+which will look something like this, as you can see here.
+And then we'll just hit the Enter button.
+Now, what Cloud's going to do is it's going to read that prompt.
+It's going to read through the attached JSON files that we gave,
+which are basically just N8N templates.
+That way, it has a clear understanding of kind of the format
+that these N8N templates are typically structured in,
+how they work, and kind of what we can do with them.
+Now, as you can see, it'll analyze the business requirements, create a comprehensive template,
+if any, in the engine system, so on and so forth.
+It's just going to kind of go down the line items here and kind of make sure that it understands everything.
+And as you can see, it's starting to actually craft our very first JSON here,
+which in this case, we can literally import this directly into N8N to actually start doing stuff with it.
+Now, once this is all good to go, all this kind of works and everything,
+we can kind of go ahead and explore our projects folder here, head into the N8N workflow builder here.
+And now, I'm going to show you guys what you need to do next.
+Now, that was one of the things that we had to do.
+This is an example of a chat that we did inside of this workflow builder.
+But one of the things that we need to do,
+oh, it looks like that one actually didn't connect there.
+So, I'm going to show you guys how to fix that really quick here.
+This is still kind of a work in progress.
+The thing is, it's going to get better over time.
+We've seen that as far as building N8N workflows,
+or cloud code at least, has some of the best features that are able to do that in the first place.
+So, what we'll do is we're going to head over to the side here,
+and we want to start adding to our project.
+So, we're going to hit the plus button here,
+and then we'll hit the plus button here,
+and then we'll upload from device,
+which will be once again that 2000 N8N templates.
+And again, you can only upload a certain amount at any given time.
+So, we're going to do that OpenAI LLMs folder again.
+And this time, because we're not in an individual chat here,
+we'll just try to select as many as we can.
+Let's try to go for 82.
+Let's see if that works.
+I'm not 100% sure.
+Okay, cool.
+So, it actually works.
+So, we're going to click on that and we're going to go to our project.
+And again, we're going to hit the plus button here,
+and then we'll upload from device,
+which will be once again that 2000 N8N templates.
+And again, you can only upload from device,
+which will be once again that 2000 N8N templates.
+Okay, cool.
+So, we're going to do that OpenAI LLMs folder again,
+and this time, because we're not in an individual chat here,
+we'll just try to select as many as we can.
+Let's try to go for 82.
+Let's see if that works.
+I'm not 100% sure.
+Okay, cool.
+So, it actually did go ahead and do the 82.
+Also, as you can see, it gives you a percentage of the project that you're using.
+That way, you have a clear understanding of, okay,
+this is how much room I have left to upload stuff.
+If I need to, you know, need to make space or anything like that,
+you can go ahead and do that.
+you can see it's uploading and kind of giving us everything that we need inside of there.
+Now, well, this uploads, what we're going to do is we're going to take that same prompt that we
+just copied inside of the school group right here. We're going to copy that again, head back into
+here and let's actually get rid of all this. I know I'm kind of like a little bit all over the
+place right now, guys. So excuse me, if this might be a little confusing, don't be afraid,
+by the way, to ask questions. If you have them down in the comment section or inside of the
+school community, that way I can answer them and help you guys out with any questions you might
+have. But let's go ahead and delete that chat too. Now, what we're going to do is, like I said,
+copy and paste this prompt right here, head over to the cloud project folder, hit this set project
+instructions part right here, and then paste that prompt inside of here. Bam, boom, there we go.
+Hit the save instructions button and boom, that's pretty much all you have to do, guys.
+We have a fully functioning N8N workflow builder now, and it has the kind of, if you lack for a
+better term, brain inside of it that you can start using to actually...
+start building out this project in the first place. As you can see, we're only at 23% of the
+project capacity used, so that means we can add more N8N workflows, which is actually really
+helpful. So let's say for another example here, just to kind of add some other stuff, let's say
+we want to add some social media workflows into here too. We can add those, and then we can add
+even more probably, that won't even probably fill it up all the way. We can add some of these RAG AI
+research agents into there too. We can open that up too and add those in, and so on and so forth.
+Now, once this is all fully ready to go, I'm going to show you guys a very precise example of how
+to make this workflow actually create the N8N workflow, or rather, how to make this project
+create the N8N workflow in the first place. So those should be finished up uploading in just a
+second here. What we'll go ahead and do is we're going to type out just some very basic stuff.
+We'll say something like, I want to build a YouTube
+transition.
+I want to create a transcript scraper that finds popular videos on a given channel, whoops,
+spelled channel, right? Channel, and then scrapes their transcripts and outputs them into a Google
+sheet that I can copy from.
+Make a couple changes that are okay. Everything looks good. Make sure we're on the latest version of
+Cloud. That way it actually has the maximum amount of thinking power, and then just hit the upload
+button.
+Now, it'll take a few seconds to kind of think here before it kind of really finalizes everything.
+As you can see, it's looking through our project, thinking about all of those JSON files that we
+just uploaded, thinking about our project instructions. And that's kind of the nice part about
+Cloud projects is that it's not like an individual chat, so you don't have to kind of research it.
+You don't have to reset the context every single time you're doing something.
+You can basically just have a master brain that it kind of keeps going back to, and it keeps pulling
+information from, where it then basically uploads that info directly into these kind of, you know,
+these specific queries or these specific questions that we ask Cloud.
+That way you don't have to reset the context every time.
+You don't have to upload new things every time you're trying to do it.
+It just kind of works, as Todd Howard would say.
+All this loads, I'll take a sip of my espresso.
+Cheers.
+And as you can see right here, it's kind of creating exactly what we want here.
+It's kind of getting going, right?
+It's kind of breaking down the stages and everything.
+And boom, it's going to start drafting what is known as the artifact, which if you guys are unfamiliar with
+Cloud or how it works, basically what it likes to do is it creates things called artifacts, which are
+basically kind of like code snippets, kind of like code bases.
+These are things that you can use as a developer, as a coder, or as any kind of project manager to use in other
+projects, right?
+And that's kind of their, I guess, in-house version of vibe coding, right?
+Especially with Cloud code and kind of the advancements that are going on with that.
+But again, such a powerful tool.
+So crazy that in the day and age that we live in right now, just to go on a side tangent, that we can basically
+vibe code out almost anything you can think of with relatively no coding experience, right?
+I don't have that.
+I don't have a background in coding.
+I don't know really how to write a single line of code, to be perfectly honest with you.
+I just have a lot of experience with understanding how to manipulate these systems to make them write code for me,
+which is incredibly, incredibly useful, especially in business sense and even my personal life.
+I have automations that help me with my personal life.
+But as you can see right here, it's starting to kind of write all this out for us.
+And then once this is done, I'm going to show you kind of the really big unlock here, which is going to be really,
+really cool.
+Once it kind of finishes up here.
+Making edits.
+Okay.
+Channel analyzer agent.
+So here's the analyzer agent that it is producing.
+So this one's going to be real good here.
+Should get all the JSON here.
+It's writing out all the parameters, setting up the nodes, and then even kind of giving some examples of some other things, too, that we can use.
+Let's see.
+Almost done here.
+Hopefully you guys are having a great day today.
+Just trying to kill some time here while it finishes up writing up this JSON here.
+And hopefully this video is useful.
+Make sure you guys check out the school community if you're not already inside of it.
+Highly recommend.
+This is where you can literally download this exact workflow automation and all of the automations that I used inside of the project file to actually produce this in the first place, which is just incredible that there's even 2,000 NADN automations out there, let alone that they're open source for us to use inside of projects just like this one, which can be very, very helpful.
+Okay.
+Making final edits here.
+Okay.
+Transcript executor.
+All right.
+So we do need to hit the continue button just because this response is a little long.
+And that might happen with you, too.
+So don't panic.
+Again, that just kind of keeps it on the right track and keeps it going.
+Also, sometimes, too, depending on how big your request is or how complicated it might be, you might need a higher version of Claude just depending on the overall context and how much you're using inside of NADN.
+I would recommend for if you want to be able to use more requests inside of Claude to do that.
+If you want to be able to use more requests inside of Claude to definitely drop that overall usage down to something like instead of Opus, you could drop it down to Sonnet or one of the lower models that's a little cheaper or a little bit more cost effective rather to use just because that's going to make you not use up all your credits as fast.
+Looks like it's almost done here.
+Let's see.
+It's just kind of writing all this code out and making sure that we have all that.
+So in the meantime here, let's head back over to the other tab here.
+Okay.
+As you can see, we have a blank NADN instance right here with nothing inside of it yet.
+Once this is done, basically all we're going to do is we're going to copy this JSON file here and then paste that into the blank NADN instance.
+And then that's basically all we have to do.
+Now, let's actually just show you this because it might have gotten a little confused on this overall journey here.
+Let's go to this channel analyzer agent here.
+Copy this.
+Right.
+Copy the JSON.
+We'll head back over to NADN and simply hit Command V.
+And boom.
+Just like that.
+We have a fully functioning AI agent that completely works.
+Look at this.
+It has the entire sequence all set up, ready to go.
+I can make edits to this.
+I can change any of this.
+I can pretty much do whatever I want.
+Some of this is not fully optimized yet, but that can be fixed with just some very, very simple editing of these nodes.
+And then basically you are good to go.
+You don't have to go through the manual steps of setting up each part of the agent one by one by one.
+And just kind of, you know,
+making things a little bit more convenient and a little bit more efficient, which can be very, very helpful.
+Now, one of the things I want to do here is show you guys the next part, which I can go to this transcript extractor here and copy this node.
+Head back over to NADN.
+Paste that one in.
+And let's see if that goes.
+I don't think I actually copied it there.
+Let's go here.
+If this works, this one, this one might have.
+Sometimes this does get a little bit stuck up in the process.
+So you might need to kind of go back through and do some editing.
+There we go.
+And boom, I copied this Google Sheets manager agent, which basically manages our Google Sheets with the ideas and transcripts that we're copying from these specific agents that we have.
+And there you go.
+That is our AI automation here.
+Then you just have to go through, set up the eyes, make sure all this is kind of flowing in the right direction.
+You make some small edits.
+It's not going to be like ready to go right out of the box.
+But this is a huge leap forward.
+And the best part is, is that the more specific you are.
+With your prompts, right?
+If you give it kind of like the nodes that it has to create and you give it guard rails and you're very specific with the prompts you're using.
+The better your actual output in the first place is going to be from these types of automations that you can build with clot.
+Hopefully this was helpful.
+If you guys have questions about how to use this or how this is, you know, any issues you might run into in the process.
+Let me know inside of the school committee or down in the comment section.
+Hopefully you guys enjoyed and I can't wait to see you guys in any of the future videos.
+Thank you.
+Bye.
+.

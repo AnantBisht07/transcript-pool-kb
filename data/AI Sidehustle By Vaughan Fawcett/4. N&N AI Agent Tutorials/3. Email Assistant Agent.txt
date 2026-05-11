@@ -1,0 +1,110 @@
+# language=en
+# probability=0.9990
+
+what if i told you you could build your first ai agent today with zero coding experience and this
+thing is going to reply on behalf of you log all information automatically and basically be your
+email assistant in this video i'm going to show you how to build this thing step by step so there's
+not going to be a single thing missed out it's going to be a full tutorial and we'll be using
+openai and nan to build this thing and if you've never built an agent before i promise you this
+video is going to make it crystal clear and simple for you because there's a lot of videos
+out there that even you know they put no code in the title and then when you actually begin to
+watch the videos like oh well you kind of need to understand coding concept a little bit but i
+promise you with this i'm going to show you the simplest way to do it so you can do it even if
+you've never done it before so let's just get into it so first off i'm just going to show you a quick
+little demo of this thing and then i'm going to delete it we're going to build it from scratch
+but as you can see here on this chart i'm just going to say i want you to send an email to born
+or said
+gmail.com with the subject miss school
+and it will say i am not coming to school today so we just put this in the chat here i'm going
+to send this and you're going to see it working so i'm just going to close this chart off
+um what we can see here is the agent using its tools and it's saying this thing has successfully
+sent so we're going to check on this i'm going to go to my gmail um we can see this message here
+coming to school today with this subject miss school so this thing is so cool i'm sure you
+have to build this thing from scratch so i'm literally just gonna delete all of this so bye-bye
+and then if you don't have an nn account you just want to sign up for that you can even do it on a
+free trial i do have the premium account here but it's not needed so the first step and this is the
+trigger so if you imagine the trigger is like the go that is you know the green light the traffic
+lights this allows the whole thing to work so for this one we're going to use a simple one i'm just
+going to use one chatman and then i'm going to go to my gmail account and i'm going to use this one
+message received so this is like if you've ever used chat gpt and you're speaking to it this is
+basically the same thing but inside nan and then the next part is adding the actual agent so this
+is the clever part of it this is the part that makes this thing work on its own use its own ai
+brain to essentially make decisions on behalf of you we're just going to press this advanced ai here
+we're going to go down to ai agent i'm just going to leave this as a tools agent we're going to
+leave the the source of the prompt as connected to chat chicken node meaning that the input for
+this ai agent is going to be from the chat that we've just helped them and then we're just going
+to click out of this and then what we need to do with this agent is we need to give it a brain
+essentially so where it says chat model we need to give it an llm to actually use as its brain to
+think and to make decisions with so we're going to press the plus here and you can use any of
+these but the one i'm actually going to use is open ai because i think it's the best and if
+you haven't connected your account details already but so this is your first time then all you're
+going to do is you're going to go into here you're going to go to new credential and then we need to
+get this api key so i'm going to show you how to do that now so if you go to platform.openai.com
+and then i'm already logged in but you will need to log in or create an account so this is slightly
+different to chat gpt this is like their platform for building on top of the chat gpt model and then
+the way i like to find it because it can be a bit complicated to sort of you know look through all
+these i just type in billing or api keys as you can see here we're typing api key first
+and you're going to get an api key here so you might not have one already so all you would do
+is press create new api key it's going to give you that code make sure you write it down somewhere
+because you might not see it again and then you're just going to paste that code into here
+and press save and then you're going to be connected but also what i will mention is you
+might run into some issues if you don't go to your billing here and you need to give it some
+balance something to play with because
+you might run into some issues if you don't go to your billing here and you need to give it some
+balance something to play with because you might run into some issues if you don't go to your
+billing here and you need to give it some balance something to play with because you might run
+in order to run this you need to use api calls which basically just use credit
+an api call is basically allowing chat gpt to speak to something outside of chat gpt and they
+charge a very very small fee for this so i probably run you know hundreds workflows here
+and you know it's only using 9p because i put 10 pound on this just to test so upload a little bit
+of money there or you might come into some issues get the api key paste into here and then we're all
+connected so i'm just gonna close this because i'm already connected to it we're gonna leave this
+as chat gpt 4 mini and then we are going to give it a memory so we're just going to give it a simple
+memory with a contact window 5 meaning it can remember the last five things that we said to
+it so we can just use this window buffer memory here and you can play around with this as i said
+five is going to be okay for now and then we're just going to click out of this and then we're
+going to give it a tool to use because this is a tools agent essentially so we can give it tools
+but first of all i'm just going to give it a prompt so we're just going to go to this add option here
+i'm going to go to system message and i'm going to say you are a helpful email assistant you can
+send emails on behalf of me using the data i input in chat and it doesn't have to be as complicated
+as that you know it's going to get the message essentially or you can use chat gpt to write this
+as well if you're not too sure and then we're going to give it access to our gmail so we're
+just going to type in gmail here gmail tool and we're just going to type in gmail here gmail tool
+again if your account isn't connected here you're going to add new credential and then you're
+basically just going to sign in to your google account that you want to use and it's pretty
+simple from there but i'm just going to close off it's already connected and then this is the
+bit that used to be really difficult so when i was learning how to actually build these things
+at first it was a lot more difficult it's got so much more easier now and it's because these
+which i'm going to show you in a second but your gmail account's connected we're going to leave
+it as send and then the two we're going to use this little ai button here but
+we're going to change this to expression and then we're going to press this little ai button
+here and this is so clever because what this is going to do is essentially going to allow the
+ai brain that you know the ai agent to decide what these you know inputs here in terms of like
+decide who it's going to send it to based on what we said or decide what the subject is based on
+what we said in the chat and this is so clever because really you would have to you know do a
+little bit of json or coding to normally do this but we've now added this which is so much better
+so we're just going to change that to expression
+going to do the same here and we're going to change this to text because it's coming through
+as text and again with the message you're going to change the expression and press these little stars
+here and then this thing is almost ready to go so you can see how simple this thing actually is
+we're just going to test this out now so we're going to ask it to send an email
+so we're going to press this chat here which is going to be allow us to test and speak to it
+we're going to say i want you to send an email to james gary
+at gmail.com and that's not a real email so we'll see if this actually goes through
+um i want you to say to him i won't make dinner tonight subject translation so let's see how this
+thing goes i'm gonna close this window off and this the fact that they've all little green
+basically means that you know this has run successfully so we're gonna test this now and
+see if this is actually sent and here we go you know this is
+done amazing and actually you know this thing here we're going to turn this off so i'm going to show
+you how to do that next this is the last bit of it so all we're going to do is go to this gmail
+node here we're going to go down to add property add option sorry append any n attribution we're
+going to turn that off and then this little message here so that where it says it's sent by
+any n is going to disappear and that is how easy it is you know you have now built your first email
+ai agent that can send emails for you and what we can do is well we can
+even give it tools more tools here um and i'm not going to go into it too deep in this video
+but i've showed you in my last video how to do this a pine cone vector so it's basically just
+a database and what we could do is give this database a contact list of emails so it's
+sendable is in the chat saying i want you to send it to this person's email address i could say i
+want you to send this to james gary and it's going to use this database and it's going to
+find that person's email and do that for you so i hope you've enjoyed this video you know it's
+it's all saving yourself time as well so i hope you guys enjoyed and i'll see you in the next one

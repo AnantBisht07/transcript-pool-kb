@@ -1,0 +1,335 @@
+# language=en
+# probability=0.9995
+
+Welcome to the end-to-end basics section.
+What I'm going to walk through here is an overview of all of the basic information that I think is important for understanding how the software works, how workflows work.
+And I think this is important because if you import the workflows but you don't know how they work, if there's an error, you might not know how to fix it.
+And you can also end up creating your own workflows once you actually know how they're built.
+So, assuming that you already are logged into NNN, there'll be a link on the school as well.
+Once you're on NNN here, and you're on overview or personal or wherever, you can just come up here to create workflow.
+So once you've clicked there, you will be in your new workflow.
+Now, I've just got a few notes here, and I have...
+...a workflow that I imported.
+It might look a little bit overwhelming right now, but we'll walk through how it all works so you can understand it.
+So, before we get started, I'm going to show you where I found this workflow.
+So if we go back to the classroom here, and we go to short form systems, we can go to HeyGenClone Personal Brand v1.0.
+At the bottom, again, this is the setup guide for the workflow.
+You can just click this and download this right here.
+Okay? Click download.
+And that will download the .json file to your computer.
+So you can use that to import it into NNN and get started.
+Right?
+Now,
+if we come back to NNN here,
+yours is going to be empty.
+So, once you've downloaded that file,
+and again, I'll also go back to the home page.
+I'll also put it on the NNN basics, so it'll be linked there as well.
+Once you've downloaded the file, you can come up here, click here, click import from file,
+find wherever you downloaded it, click it, and then click open.
+Then it's going to pop into your workflow like that.
+I already have mine in there, so I'm not going to have two.
+But it will look like this.
+So we're going to use this workflow as an example to go through how NNN works, all right?
+So if we open this node, for example, we open this up.
+On the left, you can see input.
+You can see this middle part, which is basically modifying the data.
+And then on the right, you have the output.
+So it starts left to right, just like when you're reading, right?
+Left to right.
+And all that's happening is it's a data or information transfer.
+It's being modified as it goes along.
+And at certain points during that transfer, it's also reaching out to services for more information.
+So you can kind of think of it like at its most simplest form,
+you could have a bunch of nodes.
+And each node...
+Each node could be a calculator, for example, for a single number.
+So the first node could be, it could have a piece of information that's number one.
+And then the second node could say, multiply this by two.
+So then when it would come out of the second node, it would be two instead of one.
+On a simple level, that's how the data is being transferred.
+It's just being modified.
+Even if it's text, if it's a video, whatever it is.
+There's information, and it's being transformed all the way to the end.
+So to start that, there's usually a trigger.
+So if we open this one up, this is called a schedule trigger, right?
+So in the modification area here, we have days, once a day at midnight.
+So when this workflow is activated, which we'll get into later, every day at midnight, it will just start the workflow.
+So once the workflow is started, it's going to naturally...
+Go through and execute nodes in the direction of the arrows until it gets to the end or until it runs into an error.
+Now, when you're building a workflow up here on the right, on the nodes panel, you can click plus.
+And this is where you'll find all of the nodes.
+You probably won't use very many of them, right?
+You can go in here and have a look at all of these.
+There's all kinds of imported services that can be used, right?
+So to go over a few more pieces of information before we execute this, so I can show you an example.
+Up here, as you can see, active, it's inactive.
+So if I were to activate this workflow, what would happen is...
+Is then it would be considered active, and it would run in the background based on the trigger.
+So this could be a telegram message, right?
+You can have any kind of trigger, but ours is a scheduled trigger.
+So it's just a clock.
+Whenever the clock hits a certain time, it says, all right, go ahead and do whatever's set up after it.
+So that's what this does up here.
+Now, I'm going to execute the workflow.
+We might run into an error, might not.
+I'm not entirely sure.
+And...
+We'll just kind of see what happens.
+So let's do that right now.
+So executing workflow, it's a scheduled trigger, but because we clicked it, it's going to do it manually.
+And this kind of demonstration where it's like loading and things like that, this only happens when you're in the workflow.
+So if you have it active and it's running in the background, instead, what it will do is it will show up in the executions tab up here, which we'll get into in a second.
+So this is what you can go to.
+You kind of look back.
+To see if it worked or if there was an error.
+And you can kind of see the history of what the nodes did.
+So I'm going to let this run through and then we'll walk through what's happening through each node in the process.
+So it's just processing right now.
+Why don't I just walk through what's happened?
+So to start, we have create script.
+So what this workflow does from beginning to end is first, it writes a script.
+Then it uses HeyGen, which is an AI clone software, to use that script to create a video of an AI clone using the script.
+So basically, it'll say whatever is generated.
+Then it uploads that video to Instagram automatically.
+That's it, like in summary, in a nutshell.
+So you can activate this.
+So it runs.
+Periodically.
+But I just activated it manually.
+So if we open the schedule trigger, as you can see here.
+It's giving us an output from whenever we activated it.
+So this is information right here.
+And the data that's being transferred is using JSON.
+So JSON is a very simple way of basically managing data and information.
+So if we open script examples here, what this is, this is called an edit fields set note.
+So what this does is because it's an information transfer, what it lets you do is it lets you inject information whenever you want.
+So what this is doing is you see the little pen?
+When you see the pen, you can think I'm writing in what I want for information, basically.
+When you want to manually put in.
+Whatever you want.
+So the schedule trigger activated.
+And that started the workflow.
+So first it comes to the edit fields set node for information because we put it there.
+So we have scripts and hooks, right?
+You can add a bunch of different yields because on the left, I mean, on the right over here.
+This is kind of like a container, right?
+So this is a container.
+That can be easily used down the workflow.
+And I'll show you what I mean by that later.
+But basically what we've done here is this says scripts and hooks.
+And then this is the content of that container.
+And it's just classified as a string.
+Okay.
+So we've made this super simple, these scripts and hooks.
+So it's basically just shorter.
+So we can use this.
+We can reference this later down the workflow.
+So we don't have to type in this giant.
+Block of text.
+All right.
+So as you can see on the right, we have the output of what we put in, which is this container, which contains all of that.
+And you can change the view as well to like table, right?
+To view it all.
+Again, it's the same thing.
+Container of this.
+Looks like we've had an error as well.
+So we'll figure that out after.
+Next, what happens is we go into the AI agent node.
+So what?
+The AI agent node does is you can ascend.
+It's kind of like chat GPT, but with tools.
+So you have a few options at the bottom.
+You have the chat model, which we'll get into later.
+This one is anthropic, which is kind of like that GPT is competitor.
+Claude is the name of their site, which is hooked up again.
+We'll get into that later.
+If we open this.
+On the left here, we can see that container from earlier.
+Now we can use this in this node, however we want.
+So they make it really easy.
+We can just drag this in.
+And as you can see, it's now switched it from fixed, which is just text to expression.
+So expression means that it can dynamically change.
+So the node from before this could be something different and it would still input it into here.
+So that's what this is referencing.
+So we're going to delete that.
+Okay.
+Go back to fixed and walk through what's happening here.
+So source for prompt.
+So just like when you type on chat GPT, this right here is the prompt in this box.
+The system message is the personality of the chat GPT, basically.
+So you could say you are a super duper friendly chat GPT in here.
+And then.
+So the outputs would just be super friendly, but what I've put in here is a custom instruction,
+which is just a bunch of text telling it what to do.
+That gives a specific output, the output that I want.
+So it says most people think AI will replace them.
+Here's what's actually happening.
+Right.
+And it goes on and on.
+And this is from the prompt.
+Write me a script about AI.
+So this is basically like chat GPT.
+Okay.
+And it's hooked up to this chat model.
+So if we open this up in the system message, it's set as an expression, so it can be dynamically
+changed.
+You click here to open it up.
+You can see all of these little green bits are coming from earlier.
+So this container that we used, we've dragged that in and it's referencing that information.
+And then you can see the result over here.
+So this is back.
+Okay.
+So basically what's being interpreted as opposed to seeing this, the AI sees all of this information
+that was referenced from earlier.
+So this can be used in a whole bunch of different ways, bringing in a context from past nodes.
+That's why you can have two nodes.
+One of them generates an image and then one of them uses the image to make a video because
+it's just referencing back to the information from earlier.
+So this is that on a more simple level.
+Okay.
+So now that that's done, you see how this has turned yellow.
+That happens when after it's been executed, because I changed, what did I change?
+Oh yeah.
+I dragged this into here and then deleted it.
+So now it thinks that the information is different basically, so that's the create script section.
+Now in the create video area here, we have this, which is an HTTP request.
+Okay.
+So I'm going to talk about this later in more detail, but what this basically does
+is, as you can see, this looks very complicated, right?
+What this basically does is there's HeyGen, right?
+Just like chat GPT, just like a YouTube or whatever.
+You can think of it like if there was a robot that went to that site and did something for
+you, and then brought you the information back here.
+That's basically what it's doing.
+So this is called create video and it's hooked up to HeyGen, which is a website where you
+type in what you want your AI clone to say, and then it says it.
+So basically you can, yeah, you can think of it like a robot.
+A robot has basically taken the text from our script writer, gone to HeyGen, control
+V, pasted it in, and now it's processing on their server.
+So.
+What this node does is it sends that request to them to do that.
+It doesn't do both at once, right?
+It doesn't send the request, wait for it to come back and then request that it's sent
+to us.
+All it does is send it, say, make this, and that's it.
+Nothing else.
+So that's why we need this second one here to say, is the video done?
+If it is.
+Yeah.
+Then we can download it.
+So what we have here are wait nodes, but these will wait and then check.
+So basically this one waits 30 seconds.
+Then this is still HeyGen, but what this does is it waits 30 seconds and then it sends a
+message to the server.
+It says, Hey, is this done yet?
+And then HeyGen says either no, or it says, yes, it's finished.
+If we open this up, we can have a look.
+Okay.
+So here's the input and then here's the output, but what's happened is it's waited 30 seconds.
+It's activated the node, and then we got the output that has has been completed.
+However, so since the status is completed, you have the video URL right here that we
+can watch, but what this is, this little like confusing loop here is this is an if,
+so this.
+Instead of it just being one line that comes out, it's a, it's a true or false.
+If we open this up here, what we're defining here is we're defining what, when it will
+come out of the true side of the node, there's true and false.
+So when it comes out of the true side, which means it'll go on is when the status of the
+video is completed from the node earlier, you see how it says, get video.
+Okay.
+From this one, when it's completed, right?
+It's a condition that we're setting when this right here, the status, which was just
+dragged into there is equal to completed.
+It will go out the true end when it's anything other than that, it goes out the false side.
+And then what happens is it waits 10 seconds.
+Okay.
+It loops back around and it checks again.
+That's all that's happening right there.
+So it's checking it again.
+And that's why it's run through 10 times, right?
+Like you can click here and come back.
+Status was processing.
+That's not what the node is checking for.
+It's checking if it's completed.
+So that's why it loops around multiple times.
+And then when it's completed, it comes through.
+There's this bloated ID.
+These are bloated.
+So this is again, another software.
+You can tell by this little globe here, these nodes were changed.
+You can now come up here and just search bloated, which it's just more integrated and easy.
+But it works with an HTTP request as well as an HTTP request.
+Anyways, we'll get into that later.
+But now that it's done this bloated ID, essentially what bloated is, is when you log into their
+software.
+They, you can log into like 20 accounts on the main plan.
+And so the bloated ID, if you remember from earlier, we're just inputting information
+that we want to give to the workflow as it transfers through the, what this is doing
+is we're giving information on what ID we need to use.
+So on bloated, if you log into three Instagram accounts that you want to be posted to automatically,
+that's what bloated does.
+Each of them has an ID.
+But this is basically telling.
+This node, which will do the posting.
+It's telling that node, which account to use.
+So now that the video is done, it comes through, we open this up.
+We have where you would put your API key.
+And then we have where you would put your account ID, which you get from, from bloated.
+If you want to actually figure out how to get this workflow up and running, you can
+come, you can go watch the setup guide for that or my YouTube video on it.
+But that's essentially what would happen is you'd put your API key in here.
+And again, we'll get into like what that is later.
+And then it would come through to the bloated node and that would upload it to bloated servers.
+And then this next one right here says, okay, this video that we uploaded, now I need you
+to post that video to Instagram.
+So then bloated on their server, uploads it to Instagram for you.
+So that's what we're going to do.
+Okay.
+So that's basically what's happening here because N8N doesn't post to Instagram automatically.
+We need someone else to do that.
+And we can't necessarily go straight to Instagram because it's a whole different process and
+it's more complex and just annoying.
+So that is what's happening there.
+And then as you can see, we got an error because if we go into here, we should have our API
+key here or our Instagram account ID.
+But as you can see, I've just mentioned that.
+I'm going to manually put it in your key here so that the people who download the
+workflow can just replace that really easily.
+And because it doesn't have that information, we got an error.
+So we got an error here and that's why it's not working.
+A few more things is on each node, you can see there's a play, deactivate, delete, and
+then there's like three dots.
+You don't have to worry about that.
+This one I've deactivated, so I've just hit this button.
+So if you want to just, if you don't want a node to run through, you can just deactivate
+it for whatever testing purpose you want.
+Also you can hit execute step if you want to execute each node individually.
+So if I hit execute workflow, it's going to just run through, but you can also just manually
+hit play.
+It'll, it'll just play this one and stop it play.
+It'll just play this one and then stop.
+Okay.
+Also, another thing is the script writer.
+Let's say we're testing it.
+We're trying to figure it out.
+If we really like this script right here, we can right click and hit pin and now it's
+purple.
+So now no matter how many times we execute this workflow, that output is going to stay
+the exact same the whole time.
+One final thing is if we come up here to executions, as you can see, we can see all the past executions
+of this workflow.
+So this one, there was an error.
+So if the workflow was activated, we could come back here to the executions and we'd
+be able to see, oh, this is what happened with blow Tato.
+There was an authorization failed.
+This is what it looked like.
+This was the input.
+This was the output and blah, blah, blah.
+Right.
+So that is the basics of how NNN works and yeah, that's the basics of how it works.
+Um, kind of.
+Okay.
+Behind the scenes and the stuff that you don't really see and just how the different nodes
+connect and different ways to think about how, yeah, how it all works.
+So let's move on to the next few sections.

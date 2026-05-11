@@ -1,0 +1,55 @@
+# language=en
+# probability=0.9756
+
+In this agent video, I'll show you how to create an agent like this, which can go into
+a Google Calendar, find available slots, and then book those in inside of the conversation
+without needing a booking link.
+And what this does is that it can increase the booking percentage because you make it
+easier for the client, which means that you can send over more leads to your clients.
+Let me show you how it works.
+So we start off by just having a standard chatbot that can just go through a conversation
+flow.
+For example, this is a solar chatbot.
+So it says, are you mostly looking into solar for the environment or saving on the bill?
+Saving on bill.
+Nice.
+Saving money is always good.
+Would mornings and afternoons usually work best for a quick phone call?
+Morning.
+The agent then knows that it should use its calendar tool, which is another agent.
+So it calls this agent and then it calls the find available slots.
+Which is connected to a make flow.
+I'll show you how to set this up in this video.
+It then returns back to the calendar tool and back to the main agent.
+And you can see it then finds these available slots, which if you look at our calendar,
+is exactly what we have.
+Friday to 10, Saturday to 7, 12, Sunday.
+You can see it's pretty casual as well.
+Which one works best for you?
+And could I get a name and phone number to book it?
+So if they then try to say...
+Friday at 9.
+But without giving the name and phone number, the agent actually knows that it should ask
+for this because it needs it to be able to book an appointment.
+Could you please share your name and phone number so I can log it in?
+So if they give their name and phone number.
+It now uses the calendar tool again, which then uses the book appointment tool.
+Which is then connected to make and then books their appointment.
+So if I go in and you can see Friday at 9am, it has booked Albert in with this phone number.
+To explain quickly how it works.
+We basically have this calendar agent right here, which is a worker agent that can do
+two things.
+It can check availability and it can book the appointment.
+Then it has access to two tools.
+It has access to the find available slots and to book an appointment.
+And that's basically two different make flows and you'll get templates of this so you can
+just plug it in.
+You can connect to your own Google calendar and your own OpenAI account.
+But this is the flow that finds the availability and this is the flow that books an appointment.
+When you have the agent that responds like you want to from build my agent, I'll also
+show you how to connect it to Instagram and Messenger using high level.
+It's going to be a good one.
+It's what you requested.
+It's how the school group.
+Let's get started.
+Shall we?

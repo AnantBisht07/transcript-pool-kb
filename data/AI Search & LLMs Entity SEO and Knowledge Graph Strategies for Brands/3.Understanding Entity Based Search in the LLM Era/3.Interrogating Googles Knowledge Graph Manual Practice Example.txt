@@ -1,0 +1,88 @@
+# language=en
+# probability=0.9990
+
+Let's see now how we can interrogate Google's graph to have a look at the web through its eyes,
+like how can we understand if our company, ourselves are entities in graph and how to get
+there. This is an example of how you can interrogate Google's graph. In this way,
+you can exactly see how your brand is recognized. And let's have a walk through what this reveals.
+So this is the raw API response from Google's knowledge graph search API. So when you query
+an entity, in this case, Jane Austen, Google returns the structured JSON-LD data that shows
+precisely what it knows. So we have the basic entity, the name Jane Austen with the description
+as a novelist. This is the primary identification that Google uses for semantic understanding.
+Then every entity gets a persistent ID, which is Google's unique
+knowledge graph search API. And this is the basic entity that gets a persistent ID.
+Then every entity gets a persistent ID, which is Google's unique knowledge graph identifier,
+which indicates if we are or not a well-established entity in Google's system.
+The semantic type defines a hierarchical classification. So Jane Austen is classified
+as both person and thing, enabling proper entity relationship modeling and inheritance. So this
+allows Google to know that it shares characteristics with all people while also being a distinct
+individual. Then we have a detailed description that contains the article body,
+license information, the source of the URL. So it's rich contextual information.
+And there's the mid-rig that's critical for us, the confidence score. The confidence
+scoring question here is 11,000 indicates that Google has high certainty about this entity match.
+Anything above 1,000, typically represents well-established and unambiguous entity.
+For comparison, if a confidence score is under 100 that's typical for a new brand,
+It means that it's not entirely recognized as an entity in the graph.
+So this API lets you verify whether Google is recognizing you or not.
+And it helps as a diagnostic tool for entity health to see exactly how Google is looking at us.
+Let's see how we can extract the entities using natural language entity analysis.
+So here we take a text, a chunk of text, and then we have it broken down by the API into different entities.
+So what you can do is take the first paragraph of your site or of your about page,
+plug it into the analysis, and then understand what entities Google is recognizing out of the text.
+In this case, we have Jane Austen, English novelist.
+Pride and Prejudice, of course, is the...
+her most famous novel, identified the word world and 19th century.
+The most important piece of data here is the salience.
+So salience represent the importance of each entity within the analyze text context,
+because here we are analyzing a chunk of text.
+So scores can range from zero to one.
+And this metric is critical because you can understand what Google's natural language API
+identifies your page primary focus.
+So, of course, as we can see here, Jane Austen has a high salience.
+So above 0.5, which means it's identified as a primary content topic.
+So Jane Austen is definitely the primary entity here.
+So she has both a proper noun mention, is classified as person, which is correct, and has a knowledge graph ID.
+Then we have the novel and the English words with a medium salience, because these are supporting topics.
+So they are secondary to Jane Austen.
+Then we have...
+Pride and Prejudice, again, secondary range.
+This is a specific word mentioned for context.
+What's low salience?
+The word world and 19, because these have no semantic weight for understanding the page's purpose.
+And we can question if this should be entities retrieved, because they don't bring any added contextual value.
+But this is why this type of analysis matters for SEO, because if your brand name has low salience on your
+own page, then it's not a good thing.
+But if your brand name has low salience on your own page, then it's not a good thing.
+But if your brand name has low salience on your own page, then it's not a good thing.
+Then Google is not recognizing it as the primary topic.
+If navigation elements or random words show a higher salience than your core entities, then your content is lacking focus on what's most important.
+What you can do is run this analysis for texts on your top pages and check that the primary entities have a salience of 0.5, and they have a knowledge graph ID in Google's graph, and they are correctly typed.
+What you can do is run this analysis for texts on your top pages and check that the primary entities have a knowledge graph ID in Google's graph, and they are correctly typed.
+Let's now examine the NLP features that enable entity understanding.
+So let's take this one step forward.
+So when large language models process text during training, they extract different categories of entity-related features.
+So the position mapping.
+So the exact character position within a text that enables entity text alignment.
+Mention classification.
+So proper mention.
+like Jane Austen, or common mention like the novelist. Multi-mention entity tracking. So
+Jane Austen can appear as Austen, as she, as the author. So models also learn to maintain
+pan-entity consistency. Then we have salience-based filtering, which assigns the importance scores to
+the entity based on the relevance to the overall content. Then we have the metadata linking,
+the Google's knowledge graph IDs, and the type hierarchy that the ABI has to correctly understand
+based on how your content is provided, if that specific entity is a person, a work of art,
+a location, organization, an event, etc. So these are training inputs that shape how LLMs understand
+and process entities in chunks of texts. I have analyzed the pages from the Jane Austen society
+and
+this is a real-time analysis of the website's entity landscape. And also I have been provided
+with, of course, the salience. So you can see here what are the issues with this specific page.
+So there are catenated text problems, there are some duplicated entities,
+some HTML artifacts are cited inside as entities, and there's noise in the analysis. So
+this is a real-time analysis of the website's entity landscape. And also I have been provided
+with a process called generative disasters, an analytics process, thatede counters, Thus these individuals
+harder to use. This is a minced to refocus, go back to your page, clean the HTML,
+refocus the content on what's most important and
+what must be talked about in that specific page.
+Making internet web applications another strategic improvement in your business.
+Maintaining a consistent and closed-off online marketplace can lead to
+an even greater urgency for payment

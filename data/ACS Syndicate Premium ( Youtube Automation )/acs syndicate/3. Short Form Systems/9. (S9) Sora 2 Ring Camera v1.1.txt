@@ -1,0 +1,100 @@
+# language=en
+# probability=0.9961
+
+Hey guys, this is the quick setup guide for the Sora 2 bodycam workflow.
+So, make sure you download the workflow right here at the bottom.
+But before we import it or do anything inside of NNN,
+what we have to do is update it.
+Because there's the Blotato nodes that are community nodes,
+and we're using CloudSonic 4.5, which doesn't actually work unless you update NNN.
+So, come on the left over here to Admin Panel, click that.
+Then, click Manage at the top.
+Then, come here, make sure you choose Latest Stable.
+Enable Verified Community Nodes right here.
+And then click on Save Changes.
+Once you've done that, you can go to Dashboard.
+It'll go offline for a minute and load.
+Once it's online, you can click Open Instance.
+And you are back in, okay?
+So, again, once you've done that,
+you've downloaded it from here in the school.
+Come up here, import from file to these three dots, import from file.
+Click on it and open.
+Now, it's actually pretty simple.
+There's only three things to authenticate.
+Pardon me.
+So, versus the chat model, Cloud, if you haven't already,
+click this link to go to the Cloud console.
+Once you are here, API keys on the left once you're signed in.
+Go to Billing, add some credit to your account to be used.
+Come down to API Keys on the left, click Create Key.
+Once you've gotten your key, copy it.
+Come to NNN, open up the Anthropic Chat Credential right here.
+Double-click that.
+Then, you can come here, create a new credential, paste your key in there,
+hit Save, and you are done.
+Odds on it, 4.5.
+Next is Create Video with Key AI.
+So, you can click here to go to Key AI.
+Once you are on Key AI, you're going to want to log in.
+On the left over here, you have Billing.
+This is where you add your credit.
+You can add some credits here.
+Store 2 is super cheap, $0.10 per video.
+VO3 is $0.30 per video right now, so it's pretty dang good.
+Once you've added some credit, you can come to API Key on the left.
+Click Create Key.
+Copy your key.
+Bring that back into NNN.
+Then, you're going to want to open up this HTTP request, Create SORA2.
+Go to Header Auth right here.
+Click here.
+Click Create New Credential.
+Type Authorization, exactly like that, with a capital A and everything.
+For the value, click Expression over here.
+Type Bearer, space, and then paste your key in.
+Okay.
+You can name this Key AI.
+Again, paste your key after Bearer right there.
+Once you've done that, click Save, and you are good to go for that node.
+You can see I have it written in the notes down here, the exact thing you need to write in there.
+Once you've done that, you can open up the other node right here, Get SORA2.
+Click on Header Auth, and just click on whatever you named it.
+Okay?
+Again, when you're naming it, it's up here in the top left.
+Okay?
+So that is Key AI authenticated.
+Then, BloTato, you can click this link to go to BloTato.
+Once you are signed in on BloTato, you can come to the left settings over here.
+Log in with whatever account you want the video to be posted to.
+Then, come to the API up here.
+Get your key from right here.
+Click Copy Key.
+Then you can bring that back into N8N.
+Open up the node.
+Click BloTato Account.
+Click Create New Credential.
+Put your key right in there, and hit Save.
+Okay?
+Come back over, authenticate this one as well, and then choose your account from the list that you've connected right here.
+And that will be all good to go.
+Now if you swap this to like a different, like Instagram or whatever, you're going to have to like copy this.
+This is basically grabbing the description, or the caption, from the agent.
+Okay?
+So copy this and paste this in, just in case this like gets all jumbled around when you swap the platform.
+Text is the caption.
+Okay?
+One note, actually, is if this isn't showing up, you can come up over here.
+Search install, search, not install, sorry.
+BloTato.
+Click BloTato.
+And then make sure that you install it.
+Okay?
+It has to be installed for these to actually show up.
+And I believe that is everything.
+You can choose how often right here in the schedule trigger.
+Set to every 12 hours by default.
+And then you can set this to active up here.
+And once it's active, it will run automatically in the background for you.
+So that is the quick setup guide.
+Thank you.

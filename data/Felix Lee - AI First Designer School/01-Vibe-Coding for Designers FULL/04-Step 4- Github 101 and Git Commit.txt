@@ -1,0 +1,120 @@
+# language=en
+# probability=0.9971
+
+Hi, everyone. So welcome back to step four, which is setting up your first GitHub and using Git
+commits. But before we go to GitHub, I want to talk about the last step that we left off previously
+called test and validate. Now, one of the most important things is that you can do is to manually
+test it on local host first before you deploy anything, right? So that's the standard practice.
+Now, the next thing that you want to do is to run a regression test, right? Regression test is
+always like the best practice, which means unit testing. It's a basic quality assurance kind of
+testing where you can optionally do it, but highly recommend it before you commit to GitHub. So the
+word commit basically means safe. We will talk about that in just a bit. So this is how you run
+your regression test. This is a prompt that I've written. So regression test. And then I am going
+to put it into my cursor. I'm going to say run a test.
+So now it is running a test for me. So the tests are all ready. It has ran about 22 tests. It's all
+passed. And it automatically also installed some other tests that I did not ask for. So it's
+perfect end-to-end cover. So now that we are done with the tests, and as you know, you always
+validate your tests, we are going to move on to GitHub, right? So let's take a look at GitHub.
+So what is GitHub, right? And what is a GitHub? And what is a GitHub? And what is a GitHub?
+GitHub repository. So think of GitHub as a place where you save your, you know, as an online
+folder, almost like a Google Drive, where you save and update your code, where you can collaborate
+with your colleagues, your network, anyone, open source or to yourself, right? So this is what
+GitHub looks like. And these are called repositories. So we're now going to create one
+new repository. All right. And we are going to choose the owner, which is myself.
+Not ADP List. So this is personal project. We're going to name it Felix Lee
+tests, right? So this is a sample
+sample website for Felix. Choose it as private. And I am going to create the repository.
+Okay. So once you have your repository, it's going to look something like that. And you are
+going to have this link.
+Um, called the Git. And basically this is sort of like your Google Drive link, right? So
+you're going to copy this and go back to your cursor and you are going to say commit.
+I created a GitHub repo. I want you to commit and push it to here.
+Okay. So if you have not connected your GitHub to cursor or plot code yet,
+it's basically going to automatically open up a CLI and tell you to sign in
+and it's going to bring you back, right? So it's automatically just an authentication flow.
+So once I'm done, I am going to click this enter and it's going to start sort of creating
+that for me. So then you are going to commit your code as well. So basically committing just means,
+save to GitHub repo which is hands, aka save it to your Google Drive.
+It's telling me that the initial commit is going to be
+about the features that I have created. So I'm going to let it proceed.
+Perfect. So now it is, he has been pushed to the GitHub repo. We are going to see what it has
+pushed. Ideally it should be pushing everything. Perfect. So everything that we have just sort of
+committed and created, including the test runs, right?
+Every single thing, including our plan, it's now all committed.
+So before I move on to deploying live, you know, on Vercel and
+everything else, you would see this thing called readme, okay?
+So there are two very important markdown files that I need you
+to know. Okay, now we have finished this.
+So the two very important markdown files are called clod.md and
+read.md, right? So now let's start with clod.md. Very simple,
+straightforward. Clod.md is like a note on a wall that tells
+basically clod how the entire project works, right?
+So whenever clod code sees this note, it remembers how to help you
+every time. So for example, you specify, I always want to run regression tests, or
+these are some of the regression tests I've written and ran,
+you know, it will always remember that, right? So when you use it, you don't
+want to use it for every single project.
+Or test, right? But you want to use it for context, ideally
+projects that are bigger and needs context and projects that you keep
+coming back to. So this is a clod.md
+file, and I'll teach you how you can do it. So there's a command called
+slash init, and it's going to say, you know,
+basically create a clod.md. That's what we're going to run in just a bit.
+And next one, it's something like clod.md, but it's not for
+clod or any robots to read.
+It is for humans, which is what you see on GitHub here called readme.
+So just imagine that you are visiting your friends or your colleagues
+repository, and there is no readme.
+You have no clue what this project is about, and you wouldn't know
+what is happening here. So what you want to do is that you always
+want to, as a best practice, create a readme about the project,
+right? So readme is sort of like a welcome poster, if you will,
+like this restaurant.
+It tells people why it's cool, what is it, how to use it,
+right? It helps people and also yourself to quickly understand what this project
+is. So I would highly recommend this for any and
+every project that you share onto GitHub, whether it be open source, within your
+teams, for yourself, always have a readme. So the prompt
+goes something like this. Generate a read.me
+readme.md for this project based on the code base and packages file.
+So it should look something like
+this at the end of the day. And we are now going to generate both
+the clod.md as well as our
+readme.md. So we're going to start with init.
+Perfect. So now
+it's going to create a clod.md on my behalf. As you can see, it doesn't have
+anything here yet. So now it has created this thing called
+clod.md, and it has commands, architectures that explains everything
+for any robots reading this. And it looks something like that.
+So it's usually very simple, straightforward, just to give context to the project.
+Now, we want to now create a readme.md.
+So I'm going to copy this and put it in.
+Okay. So it is now going to
+generate a readme.md, and we're going to commit this
+to GitHub right after that. I want to commit and push to the repo.
+So I'm going to say commit and push
+both my clod.md
+and readme.md
+into the repo. Now, so
+the difference between committing clod.md and readme.md is that
+you always want to commit readme.md, but for clod.md
+it depends on context, right? So if this is a personal
+project, obviously commit to it. But if this is, let's say
+a team or a large organization one, and you don't want people to kind of
+see your workflow, you can always choose not to commit your
+clod.md, because these are sort of systems and workflows that are
+happening on your own local server, right? So
+yes, as you can see, it is going to commit this.
+Committed. So I'm going to click this open.
+As you can see, the readme file now
+it's already all in. The
+support, the text tag that it used, everything is inside readme
+as well as the clod.md. So once you always
+when you commit something, it always shows you
+your latest commit, when is it committed now,
+and it kind of creates its own description
+for you. So that is GitHub for you. It's very
+straightforward. Now we are going
+to the next chapter, the final chapter, which is how do you deploy this
+onto Vercel and let other people access it, right? Make a link
+for it, make it beautiful, and show it to the world.

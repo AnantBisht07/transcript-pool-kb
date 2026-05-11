@@ -1,0 +1,109 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I want to show you how you can make up to 25 second long Sora 2 videos in one shot.
+Now, as we know, Sora 2 generally has limits up to 12 to 15 seconds, but there is a model on this website called KeyAI.
+KeyAI, I'll explain that in a second, that allows you to generate single outputs while specifying your scenes like I have on the left side of my page here, and I'll get into this.
+And you can see I have a 25 second video, one shot. So let me just play some of this video.
+So what I started doing the last few years is starting some of my healthy habits a few weeks early.
+Making like 12 different drinks, my coffee, my water, the kid's milk. It just got too much. So, grits.
+Grits has made my life significantly easier because it has all the things I want packed into one.
+It comes in this little snack pack with these gummies that taste delicious. It's like a little treat.
+Another big thing is they have three times the amount of fiber. Fiber is huge for me this year.
+All right, so that's pretty good. The fact that we can get up to 25 seconds in a single shot is not something that you see Sora 2 being able to do very often.
+So I want to talk about how we can do this on a platform called AI.
+So Key AI, and let me just pull up the homepage here. So it's this K-I-E dot AI.
+This is very similar to FAL AI, which we've talked about quite a bit inside of the training session in this community.
+It's effectively the same thing as FAL AI. I just prefer FAL AI.
+Now, the reason we're using Key AI for this specific training is because they offer this model.
+It's called Sora 2 Pro.
+Sora 2 Pro Storyboard, where you can get up to 25 seconds.
+FAL AI, at the time of this recording, does not offer this specific model.
+So we're going to use Key AI.
+So if you want to sign up for an account, it works the same way, meaning you're going to pay based on credits.
+So you put down payment, you make a deposit, and then you top up your credits if you want to play around with it.
+So it's Key AI.
+Now, to find that specific model, what we can do is...
+Go on AI Video API, and you can see it's at the top right, at least for me.
+It's called Sora 2 Pro Storyboard.
+So when you click into that, you'll find the model.
+And again, it's the storyboard model.
+So this is how you access it.
+All right, now let's talk about actually creating our video, and I'll show you how I created this video myself.
+So I used the same Gemini Gem that we've talked about in this course.
+Where you're...
+You're able to upload kind of a competitor video or another video, and it does the analysis for you.
+So you can see I've updated that same Garoon's video a minute and 13 seconds, and it gives us the original prompt, right?
+So the only thing different that I did was I added this follow-up prompt, and I'll explain in a second.
+So I'm saying please take this prompt and break it out into different scenes while specifying the number of seconds per scene.
+The total time for the entire video should be 25 seconds, and I'll explain that in a second.
+So that's the only other prompt that I added.
+Now let me go back into the Sora 2 Storyboard and explain how this works and why I did that.
+So if we actually go to the bottom first, where it says N frames, which is the total length of the video.
+So we have 10 seconds and 15 seconds like every other Sora 2.
+Provider, but this is where we can select the 25 second output, right?
+Again, it's this N frame selection down here.
+And the way that it works with Key AI is that you can add all of these different scenes.
+All of the scenes need to add up to the 25 seconds when you select 25 seconds, right?
+So if I go up to scene one, you can see I have my prompt in the box and I'm specifying the number of seconds per.
+Scene.
+So if I have a 25 second video, then all of the scenes that I create, they all have to add up to 25 seconds for it to work.
+So you can see in this specific example, and I'll go back to the prompt from Gemini, it gave me six different scenes.
+Okay.
+So that's how it works.
+And you can also upload a reference image, right?
+So you can see here, I uploaded that reference image of the grooms gummy.
+And then for the aspect ratio, I.
+Portrait, but let's go back to the Gemini prompt and the actual scene.
+So you can see Gemini came back with this prompt and number one, it gave me these global character and setting definitions.
+And it's saying apply these to every prompt for continuity.
+So what I did, let's start with a new one here, right?
+So let me just X out here and I'll kind of start from scratch and show you what I did.
+So it's saying apply.
+This to every prompt.
+This is basically the description of our character and the description of the setting to keep it consistent.
+So it's telling me there's six scenes of four seconds each.
+So what I'm going to do for scene one is paste in that continuity prompt, and I'm going to make this four seconds, and then I'm going to click into scene two, and I'm going to give it that same prompt in every single scene.
+And I'm just going to set the seconds here.
+Scene three.
+Paste it in, and you can see every time when I update the time, key AI is going to tell us to allocate the remaining duration before generating.
+And I got to make sure that I actually select 25 seconds.
+So it's telling me, Hey, there's 13 seconds.
+You still have to do.
+So I'm going to do again, all six of these scenes, I'm going to paste in the description of the character and the description of the setting.
+And all of these are because of the math.
+We actually have to make the.
+Last one, five.
+So in this last scene, I'm going to make this five seconds just because we need it to total up to 25.
+Now, now that I have kind of the base prompt, which again is the description of the character and setting, I can go back to Gemini and get all of the scenes, right?
+So you can see it's giving me scene one and then everything below this, I'm going to copy.
+So this is the prompt for scene one.
+So in scene one, I'm going to go below the description of the character and paste it in, right?
+Same thing with scene two.
+Let me just copy and paste this over to scene two.
+And it really is as straightforward as that.
+Here is scene three.
+All right.
+So I've pasted everything in and I should call out the pricing here, which is on the top.
+So you can see it costs 275 credits, which is only a dollar and 35 for a 25 second video.
+So you can always see the pricing at the top.
+Yeah.
+Here now I've got all of my scenes built.
+Okay.
+So I pasted all of those prompts from Gemini with the description of the character in all six scenes.
+And I've made all six scenes for seconds, except for the very last one, which I put at five, just so we could total up to 25 seconds.
+I've selected the end frames seconds.
+Now what I need to do is upload the image.
+So I'm going to grab that image of the grooms gummies.
+All right.
+So I've got the uploaded image.
+Of the product.
+I'm going to select portrait and now everything should be good to go.
+So I'm not going to run this again.
+Number one, because I don't want to waste the credits, but number two, more importantly, which is an important call out here is this does take several minutes to generate.
+When I was running this last time, it took a while.
+When I go into my logs, I can see this one that I ran from the storyboard took 17 minutes to generate.
+So number one, that's because we're using Sora 2.0.
+Pro and number two, it's because we're generating a 25 second video.
+So if it's taking a very long time, 17 minutes in my instance, that's why, but in terms of doing the actual setup, that's how you do it.
+Again, we get a nice 25 second output with all of these different cuts in one shot without having to clip any edits together.

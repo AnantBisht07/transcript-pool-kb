@@ -1,0 +1,95 @@
+# language=en
+# probability=0.9995
+
+Hey, so in this video, I'm going to show you how you can sign up for a fal.ai account and then hook that up as a credential in NNN.
+Now, we'll have separate videos on fal.ai, so I'm not going to get into the details of what this tool is in much detail,
+but it's basically a way to connect to a bunch of different AI models through one unified API key.
+So, we will be using it in several workflows.
+The good news is it's pay-by-credit, so it's not like a monthly subscription that you're never using.
+You only pay for it when you use it.
+So, this is the homepage when you're signed out.
+So, obviously, you want to just click to get started, sign up, put down a credit card.
+You might have to put some credits in your account, but just sign up and sign in,
+and then I'll show you what it looks like once you have your account.
+All right, so once you have an account,
+and signed in, you will have a dashboard that looks like this.
+So, up here on the top right in your account,
+we can go to manage in this kind of drop-down here,
+and we can look at our billing and our API keys and also our usage.
+So, if we go to billing over here, you can set up your payment method
+if you didn't already do it when you were signing up.
+And then the next thing I want to show you are the credits.
+So, as I mentioned, it's a credit-based system.
+So, you'll need to add credits to your account to get started.
+And I do recommend enabling automated top-ups.
+So, if you go below a certain amount, like when my account goes below $10,
+I automatically purchase $20.
+The reason for this is that so our automations don't fail, right?
+Because if you don't set this up, and you're running your automations,
+and you run out of credits, and you don't top up,
+then your automations will fail,
+because you don't have any credits left.
+So, that's where you can enable the auto top-off.
+Now, let's get down to business, the API key and N8N.
+So, let's go back to manage at the top, click on API keys.
+You can see I have mine here, but you can come and create a new key right here.
+So, keep API selected.
+You can just put a description what you're using it for over here.
+And now this is one of those API keys.
+Where it's only going to show it to you once.
+Some providers allow you to see it and get it back.
+Some providers literally only give it to you once.
+So, when you create this key, and I'll create mine and then delete it.
+But you're going to click create key.
+So, there is your API key, okay?
+So, again, we're going to use this to paste into N8N.
+So, what you can do is just kind of leave this screen open,
+or copy it to a Google Doc, or do something with it.
+But once you close this page,
+FAL AI is not going to give it back to you, right?
+So, keep this open for now while we go into N8N.
+And again, you can kind of copy this key like this.
+All right, now inside of N8N,
+we're going to create a FAL AI credential with that API key,
+so that we can now access FAL AI inside of N8N.
+So, in a brand new workflow, a blank workflow,
+if you need a trigger, and honestly, I'm not sure if you do or not,
+but let's do a manual trigger.
+And now after that manual trigger, what you want to do is,
+in HTTP request node,
+so search for HTTP, select that node.
+And what we want to do here is under authentication,
+we want to use this drop down,
+and we want to go to generic credential type.
+And then under generic auth type,
+we have another drop down here.
+You want to select header auth.
+And now we get this little pencil, right?
+And this is going to include all of your connections.
+And you can see I have a bunch of connections in here.
+And I already have FAL AI, but I'm going to pretend I don't.
+And what you can do next is click that drop down again.
+And then at the bottom, we have this create new credential.
+So, I want you to click on that and then definitely give it a name.
+So, call it FAL AI.
+I'm going to call mine 2.0 because this is my second one.
+And then we just need to fill out two fields here.
+So, we've got the name field and the value field.
+So, for name, all you have to type in here is auth or,
+authorization, authorization.
+So, it looks like that.
+And the value, and you can switch this to expression
+if you want to actually see it come in.
+The value, this is where you need to paste in your API key from FAL AI.
+So, I'm going to delete mine, don't worry.
+So, I'm going to paste that in like that, right?
+So, I've got, I've named my credential FAL AI.
+I put the name authorization and then I put the value in there.
+Now, when I click on save, I should see a success message,
+which I have over here.
+Over there.
+And now, when we're using HTTP request nodes that require FAL AI,
+you can go to generic credential type.
+You can go to header auth.
+And now you will have a FAL AI API key that you can choose.
+And now you can use the FAL AI API inside of NADAP.

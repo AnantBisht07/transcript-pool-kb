@@ -1,0 +1,183 @@
+# language=en
+# probability=0.9990
+
+Hey, in this video, I want to show you how we can use NanoBanana to effectively create consistent characters or create a character and have that character be consistent across different settings, different outfits, maybe holding products without losing the identity of the character.
+So I'm going to do this in Higgs field. Again, you can do this in Gemini. You can do it in FAL AI. I just like using Higgs field.
+So in this hypothetical, let's say we want to create a recurring female model to use maybe in our ads or on our website.
+So I'm going to do kind of a four-step process here where first we're going to generate the base character in NanoBanana.
+Then I'll show you how we can put that character in different settings and different scenes.
+Then we can also change her outfit and her overall look.
+And then.
+We can actually put a product in her hand, right?
+So our model, our consistent character is now demoing and showing off our product.
+So the first step we're going to generate our character from scratch.
+Okay.
+So I'm going to go into image in the menu here.
+I'm going to select NanoBanana pro now, to be clear, we could upload a reference image of a real person, but for this video, I'm just going to create a character from scratch.
+Now for the prompt, I am going to.
+Use a template that I'm going to leave available below this video.
+So this is a NanoBanana AI UGC image prompt template, and you can see there are placeholders here.
+I just find this structure works really well creating kind of UGC style images.
+You can choose to use this or not totally up to you, but I'll leave this below this video.
+So I'm going to use this structure here.
+And I already have.
+It on my clipboard, and this is a longer prompt that I'm not going to read right now, but it's based off of this template.
+But what I want to do is use this prompt to create our initial image.
+So since this is kind of a UGC style prompts, I'm going to change the aspect ratio here, nine to 16, I'm going to keep 4k selected and let's do four images to output.
+So let's generate that.
+And I'm going to go to the image field and see if we can get our original image of our character.
+All right.
+So you can see the images are starting to come in and they look very, very realistic.
+So in our prompts, we had her with her kind of lips pursed.
+Obviously, if you do not want that, you don't have to include that in your prompt.
+But the point is we now have a really good image and I would use this first or second image because the third and.
+Fourth images in the prompt, it says something about kind of an iPhone style image.
+It included the phone details here, which is not great, but we do have two good outputs here, especially this first one, right?
+So let's roll with this one as our base image.
+This is our base character.
+All right.
+So now that we have her as our base image, let's try to put her in, I don't know, a new setting.
+Okay.
+So what I can do from here is click on this edit button.
+And what Hicks field is going to do.
+Is it's going to take, it's going to pull in that first image, this image as my reference image.
+So let me clear out this prompt.
+Now I'm going to put a new prompt in here.
+Okay.
+So I'm saying a selfie based strictly on the facial identity of the woman in the reference image.
+Then I'm going to get to the subject consistency, right?
+It must be the exact same woman maintain her exact facial topology, no shape, eye color, and the specific natural skin texture.
+Now.
+We're putting her in a new setting, right?
+So she is no longer indoors.
+She is now seated on an outdoor patio of a bustling city coffee shop.
+The background shows blurred brick buildings, pedestrians, and cafe tables.
+And we're also going to give her a new hair and a new vibe, right?
+So her hair is no longer loose.
+It's tied up at a casual, slightly messy top, not bun.
+And then we're also going to change the lighting.
+So it's going to be bright, natural, outdoor overcast.
+Daylight.
+And for the expression, let's get rid of the purse lips.
+And let's say a slight natural smile as she holds the phone up.
+I'm actually going to remove the phone reference there.
+I don't want the iPhone output, like the actual UI, which I included here as well.
+Again, I am mentioning iPhone in the prompt because I want it to appear natural and UGC style.
+So let's see how Higgs field or rather nano banana handles this prompt.
+But again, we're taking this.
+Character and we're putting her in a new setting.
+All right.
+So those images are starting to come in and you can see how good nano banana did.
+Right?
+So to be clear, this is our character and this is the image we use as the reference image.
+Now, when we go up, we can see the character consistency across those images, right?
+So there she is.
+She's on the cafe street outside.
+I think we put her hair and a little bun.
+She's not pursing her lips anymore.
+She's kind of got a soft smile.
+So I really like this second output and the third output is really good as well.
+But you can see the power of being able to take a character that we've literally generated from scratch.
+And now we've got her in a completely different scene.
+All right.
+Now that we have her outside, what I want to do next is see if we can put her in a different outfit.
+So I do like the third one.
+The best.
+So what I can do again in Higgs field is just click into this third image and then down here in the bottom right, click on edit.
+That's going to open up a new prompt bar at the bottom.
+Now, it still has that first image as a reference image, which I don't really want.
+So I'm going to X that out.
+I only want the image of her at the coffee shop outside.
+So let me clear out the old prompt and paste in the new one.
+All right.
+So here is our new prompt.
+We're sticking with the selfie style.
+And obviously you don't have to do.
+Selfie style if you don't want.
+Now, we're going to keep the subject and setting consistency, right?
+So we have the same woman and she's in the same setting, which is an outdoor coffee shop patio.
+Now, here's where we're doing the change, right?
+We're going to do a wardrobe change here.
+So she's wearing a different outfit, a vintage oversized medium wash denim jacket with authentic wear and tear around the collar.
+Worn over a simple white cotton crew neck tee.
+T-shirt.
+Okay.
+So we want to see if we can just change her outfit while keeping everything the same.
+And I have the prompt here again about not including the iPhone UI design elements.
+So let's fire off that prompt into Higgs field and see what we get back.
+All right.
+So we can see those images are starting to come in and now we've got our character.
+So this is the reference image that we used.
+Okay.
+So she's in that outdoor cafe.
+Now we've.
+Successful.
+Given her an outfit change.
+She's got that denim jacket with the white T-shirt.
+So both of these images look really good.
+And the third and fourth images are still generating, but you can see the progress here.
+So we generated this character out of thin air with a prompt.
+Then we put her in a different setting, right?
+So here she's in her bathrobe indoors.
+Now she's at a cafe.
+Her hair is kind of tied back.
+And now she is at that same cafe.
+Okay.
+And she's wearing a denim jacket.
+So you can see what's possible with nano banana, creating these characters.
+Putting them in different settings, putting them in different outfits.
+Now for the last prompt, let's just put a product in her hand.
+All right.
+So let's see if we can have our character now holding a prime energy drink.
+So let's go back to Higgs field and pick the one that we like the best.
+I mean, these all look very, very similar.
+Let's take this second one.
+So again, same.
+Workflow here in the bottom, right?
+I'm going to click on edit.
+That's going to bring that image into Higgs field.
+It's also going to keep the previous image, which I don't want.
+So let me X out of there.
+Let me delete the previous prompts.
+So we have a clean slate.
+Now, what I want to do is add the prime energy drink to Higgs field, right?
+So I'm going to come in here.
+I'm going to right click, copy the image, come back to Higgs field and paste that image in there.
+So now.
+Nano banana can see the image of our character outside, and it's going to be able to see the prime energy drink.
+Now we just need to prompt it for her to hold up the drink.
+All right.
+So here you can see the prompt that I've put in here.
+So I'm saying again, an iPhone style selfie based on the woman in reference image.
+Number one, then we're just clarifying that the subject and setting need to be exactly the same because we're not changing her setting.
+We're not changing her.
+Outfit, but here is where we're prompting it to integrate the product, right?
+So now we're saying she is now holding the prime energy drink can from reference image two in her right hand.
+The can is held naturally near her chest angled slightly.
+So the label is clearly visible to the camera lens.
+And then for the product detail, you may or may not need this, but we're saying the prime logo, the dripsicle text must be perfectly accurate, sharp, and legible.
+And.
+We're giving her an expression here.
+And I also want to include the part of the prompt where we don't have the iPhone UI showing up again, just in case.
+So let me add that do not include any iPhone UI design elements in the output.
+Okay.
+So there is my full prompt.
+I'm going to click on generate.
+And now what we should have is our character who we created.
+She is now outside at this coffee shop.
+And hopefully she'll be holding.
+The can of the prime energy drink.
+All right.
+So we can see those images coming in now, and we have slightly different results here.
+This first one, you know, the, the prime drink almost looks too realistic compared to the image of our character.
+I think I like this third one, the best, I think the proportion of the drink is the best.
+And I think in terms of it blending in with the image of our character, I think it looks really good.
+As well.
+So there she is again, she's, she's at the cafe outside.
+She's now holding our product and nano banana did a really good job with the text here showing prime energy drinks, 16 fluid ounces.
+So very good adherence to the actual product.
+So if you think about that workflow, you know, these are the kinds of things that are possible in nano banana, generate a character completely out of thin air, put her in a completely new.
+Setting with a slightly different look, then we can change her outfit.
+Then we can put a product in her hand.
+So you can see how you can use nano banana to iterate on different characters or different scenes in different settings, just by prompting and optionally including reference images.
+Like I did with this product.

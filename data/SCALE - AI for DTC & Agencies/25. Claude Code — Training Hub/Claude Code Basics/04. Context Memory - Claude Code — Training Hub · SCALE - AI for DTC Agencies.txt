@@ -1,0 +1,64 @@
+# language=en
+# probability=0.9995
+
+Hey, so in this video, I just want to cover this concept of context windows, and I'm not going to
+get into this article because I don't want to get too technical here. But here's the way to think
+about it. When you're chatting with Claude Code, and let's say you've been working for a really
+long time and going back and forth with a whole bunch of features, you have to consider that
+eventually Claude is going to get overwhelmed with too much information, right? And we call this a
+context window. It's basically how much information can Claude handle in process in one
+conversation. And the reason this is important is because, again, if you're just vibe coding in a
+single conversation for hours and hours and hours, it's possible that Claude is going to just get
+full with too much information. And as a result, you're going to start getting bad output, okay?
+And that's because there's just too much context for Claude to understand.
+So in this video, I want to cover a couple of things and a couple of tips to help you kind of navigate this.
+Now, at a very high level, conceptually, the best way to think about this, if you have a kind of a big project with
+multiple features, right, that's not something simple like a calculator app, if you're actually building a real
+project, one way to just think about this at a high level is every time you start a new feature of your app, of your
+project, right?
+When you when you start a new feature of your app, of your project, right? When you when you start a new feature of your app, of your
+You've kind of finished off one big part of it, and you're ready to move on to kind of the next part, I would recommend
+starting a brand new conversation in Claude code. All right, and the way that you can do that, right, so let's pretend this was a
+really big feature, we just shipped in the calculator app, and we're really happy. And now it's time to move on to part two, what I
+would actually do is go back into the sidebar, click on the calculator app, and then you're going to be able to see the
+on new session, and I'm still in the calculator app, and I would just start a brand new chat describing the next feature that I
+want. Okay, so that's, again, conceptually, the easiest way to get around the context issue is because now, Claude still has the
+context from the Claude MD file about what you're trying to accomplish in the project. But now it's not filled up with thousands and
+thousands and thousands of lines of conversation.
+It's starting fresh, and it's the smartest it ever will be when it has fresh context. So just conceptually, that's one way to think about it.
+All right, but if you want to get more precise, instead of kind of just guessing on when you should start a new conversation, there are a couple of
+things that you can do. So I'm in a project that I did for a YouTube video. So there's not a ton of context in here, to be honest, but there's a
+little bit. So the way that you can check is when you're in the chat, if you hit the back, what do you call that the backs, not the back
+space, but the backslash, right, where you enter a command, you can see there's this context. Let me do it again. So I'm going to hit this
+backslash, and this stuff is going to come up, right? If you click on context, and then send that as a chat, what should happen is Claude should
+tell us how much context that we're using. So what this is going to show us, and you can expand this if you want to look at all of the details, and you
+probably don't need to look at all of these.
+details. The important number is right here. Okay, so what this is basically telling me is, hey, I've used 30% effectively, we can call it of its
+memory, but really, it's context window, right? So we still have 70% there. And a simple heuristic to think about is, hey, if you're under 50%,
+which I am, you're totally fine, keep working. If you're in the kind of 50 to 70% range of tokens that you've eaten up, you're getting
+there, you're getting close to where you kind of have to make a decision. Now, if you hit, you know, between 70 to 80%, then you really want to
+compact your conversation, which I'm going to cover next. If you are over 80%, Claude should auto compact it for you. But again, you can just check
+occasionally, if you're curious, if you're in that 70 to 80%, we're going to compact it, the compact is going to be a little bit more
+complicated. So what you're going to do is it's going to keep the conversation going, but it's going to compact the memory. Now, when would
+you compact versus start a new conversation? If you're in the middle of a big feature, and you're still working, and you want Claude to
+keep the context of what you're working on right now, then you would compact, right? Because compacting will keep a summary of the
+conversation. So Claude still knows exactly what you're working on. When you would start a new conversation is when you're
+done with that task, or you're done with that feature, and you're moving on to a different task. So let me show you compact. So let's
+pretend, hey, we hit 75%. But we're still working on this feature. What you can do is again, do that slash command, that back command that
+backslash. And you can see right here, compact, clear the conversation history, but keep a summary in context. So I'm going to click on that.
+And then I'm going to send that off. And what it's going to do is compact the conversation.
+But still understand the feature or the task that I was working on, right? So again, I don't want you to constantly be thinking about
+this. But if you notice, number one, that Claude is getting slow, meaning the app is getting slow to respond, it's probably something worth
+looking at. And then number two, if it's kind of making mistakes and doing stupid things, and you'll start to notice this, then you want to
+also look and check the context usage. So let's get started.
+Let's give Claude a second to compact here, you can see Claude has finished compacting the conversation, the session is being continued from a previous
+conversation that ran out of context. The summary below covers the earlier portion of the conversation. And this is just below a giant summary that it
+wrote of itself, so it can remember what it's working on. And now hopefully, if we do context, and send that off, you can see it removed only 10%. But
+it's still maybe
+I
+I think it automatically might go down to 20%. Right. So you can see it compacted the conversation. And then one last thing I wanted to cover in this video, because it was just announced the other day, it's not really something you have to do. But it's something to be aware of is that Claude now can kind of manage its own memory across the project, which is great. So if I were to go back into a project, so this is the kind of landing page I did right. Now, typically,
+across sessions, Claude doesn't necessarily remember everything, at least up until a couple of days ago. But now if I say, Hey, remember that my brand colors are red, white and blue, right? So I'm going to send that and again, I'm in an existing chat. Okay, now in within chat, Claude has the context, right? And so if I were to ask it in this chat, typically, it would remember but if I were to start a brand new chat, and
+ask it, it would not know that up until a few days ago until when Claude released that feature. But now we have this memory file, this memory MD, again, you don't really have to worry about it. But just know that Claude can now persist its memory across sessions. So I'm in this Claude code demo folder. So what's let's test this. Okay, let's go to a new session. Let's pick that folder log code demo. Right. So there's no context in this chat whatsoever. Hey, Claude,
+what are my brand colors? Let's send that off. Let's I don't think I've actually tested this, because it was just announced yesterday. But let's see, right. So we created that memory file, we saw that we are in the same project. Alright, so here we go. So we have conflicting information. Alright, that's, that's good. So in the MD file, which we created, remember, I gave it this color. But look at this, my memory from a previous conversation says, you confirmed red, white and blue overriding the Claude colors. And it even caught me
+in the fact that it doesn't match. So yes, the memory works, which is, again, a very good feature. Now, when you are working in different conversations, Claude will remember. But if you have something that you definitely want it to remember for the whole project, it's worth prompting that, like I did over here, and asking it specifically to save it to the memory so that it will be remembered across different conversations.
+So here we go.

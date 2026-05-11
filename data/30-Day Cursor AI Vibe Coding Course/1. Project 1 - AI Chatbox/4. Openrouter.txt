@@ -1,0 +1,122 @@
+# language=zh
+# probability=0.9819
+
+好了,我们要做这个第一个软件,做一个AI Checkbox
+除了有Cursor,除了有Chrome,我们还要申请多一样东西
+就是这个openrouter.ai
+这个openrouter.ai是什么东西呢?
+就是说,其实如果现在我们要去找一些
+例如我现在想做一个Checkbox
+我们要有一个脑,有一个智力在这里
+我们用一些我们叫做model的东西
+这些全部叫做不同的AI model
+AI model有很多间公司出的
+有ChatGVT,有Entropic,有Germany,有Google
+有Gwork,有一些open source的option,例如Facebook,DeepSeek
+就是很多很多的不同的模型
+那你可能要用不同的模型
+其实最直接的方法是
+如果他们公司有provide API
+就叫他们的API,例如ChatGVT
+就去openAI的API那里去做
+另外有一个方法就是什么呢?
+就是有一间公司叫openrouter
+就是什么呢?
+其实就是把所有的model的API
+都放在同一个地方
+那些documentation是一样的
+我们放在同一个地方就可以怎样呢?
+就可以随时转了
+例如我现在想用Google
+我现在想用DeepSeek
+我现在想用openAI
+就不需要
+因为每一间公司可能的写法有些不同
+虽然现在大部分都是跟openAI的写法
+但是这个就可以综合在同一个位置去用这么多的model
+我们就要用这个
+最重要的是什么?
+最重要的是它有不用钱的option
+我们可以试做
+有什么不用钱的?
+其实open source的model它都是不用钱的
+例如
+Facebook的Lama
+虽然它现在是
+它很久都没有update
+自从Lama3之后
+所以更厉害的open source的model就是DeepSeek
+DeepSeek有两个model
+V3和R1
+你可能听到很多这些学名
+有什么API
+有什么model
+有什么
+很多slang
+我都不刻意用了
+但是你不需要担心
+我现在暂时的目标就是想
+你控制到AI写到一个这样的checkbox给你玩
+我做到这样的东西
+然后我先跟你说
+里面的概念是什么
+例如什么API
+然后这些东西是怎么运作
+我们会慢慢补到底
+但是我不想一开始就讲太多理论了
+我想先做一些实质的东西
+所以
+现在想你做的就是去openrouter.ai
+又是申请个account
+暂时它可以不用放信用卡进去
+都可以申请个account
+我不知道迟些会不会变
+但是现在这一刻可以是这样
+而且有些model是free的
+例如DeepSeek这些model
+其实它的performance是非常高的
+但是不用钱用
+非常好
+我们现在做练习
+就可以用这些model去build我们
+去做我们的AIapplication
+申请了它先
+它申请完之后
+它有条key
+这条key是什么呢
+我们一会儿会讲的
+好像是密码
+类似是你的密码的一样东西
+我们申请完
+申请完之后按API keys
+如果这个API keys没有
+就按create key
+然后随便打个名
+然后按create
+create了之后
+你就应该有一堆的密码
+这堆密码
+你就可以找一个位置储存了它
+可以找一个document
+或者是一个notebook储存了它
+这个就是你的密码了
+我们之后
+这里为什么用到这个智力呢
+就是因为我们连续了这个open router
+这个我们叫API的东西
+API其实是什么呢
+其实就是电脑和电脑中间
+沟通的protocol
+我们一会儿会有个chapter
+讲得详细一点
+但是就是
+怎么知道你真的有资格去做这件事
+就是因为你有这个密码
+有这个密码
+我们就可以做到这个原因
+行不行
+我想你申请了account
+然后去这里
+API keys
+按create key这里
+先申请密码

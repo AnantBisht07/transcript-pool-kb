@@ -1,0 +1,32 @@
+# language=en
+# probability=0.9990
+
+Today, I want to introduce you to a web scraper and researcher agent template that I have been using.
+You should be able to give any website or entity that you want to do research and define a list of data points that you care about for this entity.
+Then the agent will be able to extract information from the internet about this entity.
+For example, I can pass on a restaurant website where it can script through multiple different pages to get a full menu into a JSON file for me, no matter how big it is.
+So you can use this to script all sorts of information, or you can turn that into a web application that can do B2B company research.
+For example, I can upload a list of, say, startups and then tell you the data that I care about, like company type, are they AI startups, what kind of main product type customers, and pricing models, and get agents to start researching across all those startups.
+So this is the first agent that I'm going to showcase to you.
+On the other side, we're also going to explore a new type of agent where it will be able to simulate browser interactions.
+It will be able to simulate the browser interactions and utilize new packages like AgentQL to build more sophisticated web scripting tasks.
+For example, you can build a script that can through all the different websites across different countries and get a price from different countries, even for some specific website where the layout is totally different, and adding those information to a Google Sheet automatically.
+And even open Slack and send this information to your colleagues.
+The reason I think WebScript is so important is because it allows you to do a lot of different things.
+It allows you to do a lot of different things.
+It allows you to do a lot of different things.
+The reason why web scripting is so interesting is because web scripting has been a task or they require very dedicated resource.
+Some aggregated website like travel website spend more than 30 or even 40% of engineer resource just maintaining different type of squippers.
+And there are also constant demands from different people who need to specific websites, freelance website, like Upwork.
+Those type of tasks traditionally require very custom build for every single website.
+But now this has been totally changed.
+I think if you can just utilize large range.
+So.
+Those types of tasks.
+Okay.
+So let's talk a little bit about how do we cost.
+It's because if I start with this tech piece and I just load this model and apply for this bunch of Apple tasks, they might even create some kind of番zy string for you.
+Let's get started.
+All right, first, let's talk about how can we built a kind of function, calling based research agent that.
+So.
+First we can.

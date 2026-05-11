@@ -1,0 +1,152 @@
+# language=en
+# probability=0.9985
+
+All right, inside of this video, we're going to be showing you how to set up AI agents and more
+specifically how you can use them in really, really useful ways in almost any kind of AI
+automation workflow that you can think of. I pretty much almost every single workflow I think
+I have ever built at this point has used an AI agent in some kind of capacity and they're really,
+really useful and extremely helpful if you set them up correctly and if you know how to use them.
+We're going to go step by step in this video. I'm going to show you how these AI agents work,
+how to set them up, and then we'll kind of cover some practical use cases.
+Now, the first thing you might be looking at is this going on up here as it's kind of
+cycling through this little node, which is a Gmail inbox node. And essentially what this AI agent is
+doing, this is something I built before I started recording, where basically it is a
+email.
+Assistant or an analysis assistant that goes through my inbox and then essentially looks at
+all the different emails that I have and gives me a report on the unread emails, what I need to know,
+what I should pay attention to, and basically what I need to respond to and what I don't need
+to respond to. This is going to take some time because it's going through my entire email inbox.
+I probably should have set up some filters to limit it to like, you know, 500 emails or 100
+emails.
+So this could take a little bit of time, but in the meantime, all this automation runs. So I can
+show you guys how this works and it should be done by the end of this video. I'm going to show
+you the basic step-by-step setup for an AI agent, which is this node right here. Now, if you don't
+know how to get this node, the first thing you're going to do is hit this little plus button over
+here, open the nodes panel, go to the AI section, and then click on AI agent. Once you click on
+that, that will add this node right here.
+So this AI agent, now the agent nodes don't work completely just out of the box. You got to do a
+little bit of setup work to get these to actually start functioning properly. There's a couple of
+things that we can do. So first things first, you might see this little node over here. This is a
+trigger node. And this is a specifically a chat message received trigger node, which can't open
+right now because we're actually going through this whole process, but this is how we're going
+to interface basically with this AI agent to make it do things. It's as simple as basically taking
+this connection point and putting it inside of the agent like that, dragging it over and making that
+connection. And now we officially have the ability to actually start this AI agent in the first
+place. Next up here is going to be this chat model. And this is going to be the next step in getting
+this AI agent to actually do stuff and actually work in the first place.
+Every single way.
+Agent needs to have some kind of AI model that it's pulling from to actually do these tasks in the first
+place, which is what we do with this chat model option right here. So what I'm going to do is I'm
+going to hit this plus button, which will pull up a bunch of different language models that we can
+choose from. As you can see, we have open router, anthropic, Google, deep seek, llama, just anything
+you can think of, even like rock. But what we're going to go with is open ice chat.
+Model just because I think their API infrastructure is probably the easiest to hook up and the easiest to set up, which I'll obviously go over in just a second here. But essentially, you need to hook up a chat model to this to make this AI agent actually have a function and actually do whatever it is you want it to do. Once you hook this up, you'll click into this chat model, hook it up to your open AI account. We'll make a separate video on doing credentials and everything because that is going to be like a huge, huge video.
+I don't want you guys to get too bogged down on it. This is pretty easy to do, though. If you want to set this up, you hit this pencil button and then basically just go pull your API key from OpenAI.com and then basically paste that copy or paste that API key into this little text field here and then that will set up your open eye connection. Once you do that, then you just pick the specific model that you want to use. This specific example, I'm using 4.1 mini, but you can use any of these available models that they have here, even the new one or the old one.
+newest one at the time of this video, which is GPT-5. You can change it to anything you want.
+Depending on what model you end up choosing, it's going to be more or less expensive in terms of
+tokens. One of the nice parts about this though, is that ChatGPT isn't necessarily going to charge
+you every time you make requests here. They only really start charging once you have like a massive
+amount of requests coming through inside of your API key. So you don't really have to worry about
+that too much. Now, once that's all set up and taken care of, the next big step here is going
+to be going inside of the AI agent itself and starting to make some changes to how this is set
+up. Right now, this AI agent can't really do much. And one of the reasons is because it doesn't have
+directions. As you can see, source for prompt, which is the user message, this is kind of
+basically what you're telling it to do. At the current point here, it's just whatever the
+input is.
+That we do in this little chat icon box, basically, it just takes whatever we type and it puts that as
+our prompt. So let's say that we don't want it to do that. Let's say we don't have this chat
+message here. And this is actually, you know, step three in a much longer AI automation that we're
+building. What we would want to instead do here is switch over to what's called define below, which
+is basically how we can have full control over what the does going to be for this AI agent.
+And we can specify, okay, I want you to do this, I want you to do that, and so on and so forth.
+Now, you can be really simple here. I prefer to not be simple with these things. I like to build these
+really, really useful and intricate, what I like to call super prompts, basically. So that way,
+agents function a lot more efficiently and a lot better. So just as an example here, let's continue with
+the whole email analysis agent idea. Instead of just saying, you know, you are my agent, I'm going to
+use my email assistant like this, we can make this much, much better. Let's actually spell assistant
+right, though. We can make this much better. So let's head over to ChatGPT real quick here. And then
+inside of ChatGPT, I'm going to paste this and I'm going to say, write a super prompt for this idea
+output in a code snippet, oops, markdown format. Markdown format is just something that AI is
+typically going to be able to read a lot quicker and a lot more efficiently. And then as you can see,
+here's the super prompt that it's creating. And this is just so much more efficient and so much better
+than just writing something as simple as, you are my email assistant. This just takes it to a whole
+another level, right? We have primary goals, writing styles, things it should do, things it should
+never do, when I send you emails, and then it just gives so much more detail on these kinds of things that we can basically
+and then, or rather go to this little copy code button here. We can have all that information, take that inside of
+NADEN and then paste that into our user prompt here and go to expression to make this a little bigger so you guys can see.
+This is basically how our AI agent will function. This is like the brain basically of the AI agent. And then
+basically that's all you have to do. You also can require specific output down here. So that way you get an output from this.
+It doesn't really matter too much if you do that.
+You can turn that on or off, though, from my experience building some of these.
+And then that is basically it in terms of making this AI agent actually work.
+One of the other things you can do, though, if you actually toggle this off just to show you a little bit easier,
+I see a couple of other things that you can hook up to your agent. One of those is memory, which is this guy right here.
+And the next one is tool. Now, for memory, the reason you would want to add memory to your agent is really, really simple.
+And the reason you want to add memory.
+Is that it basically gives your agent the ability to be a whole lot smarter.
+It basically makes it so that way it remembers previous conversations or previous things or executions that you do of that workflow.
+And it remembers the context of what you did inside of the workflow.
+So, you know, it can be the third time or the fourth time or the fifth time that I run a workflow.
+And if I have memory set up like this simple memory one right here.
+If I have this memory set up.
+It will continuously remember over and over again the things that we had done before.
+And it will intelligently be able to pull from that context and give you better outputs in the future,
+which is huge because if you don't have memory set up every time you run this agent,
+it will basically be like starting from scratch and it won't have any of the previous executions that you've done,
+which can't really can be kind of troublesome if you want an agent that really listens to you and pulls from what you're doing contextually.
+So this can be just kind of a helpful little thing to add to some of your agents.
+You don't always need to add memory.
+This isn't a absolute requirement.
+It's just nice to have, depending on the types of workflows or the function of the workflow that you're trying to build.
+And then next up here is the tool.
+Let's say for this agent, we specifically wanted to pull from some kind of knowledge base or some kind of info source.
+And as you can see, there's a couple of different things here, like an air table source or even potentially other like chats.
+Right.
+GPT hook up points and things of that nature.
+One of the really popular ones I've seen people do is this, which is basically an MCP server.
+Again, we'll make a separate video on MCP servers because they are extremely useful, but also very complicated.
+And I don't want to overwhelm you with too much in this video.
+But this is how you can hook up individual tools to this agent where it can pull more info from that.
+And then in the output that you get from the agent, it basically has this whole complete toolkit that it can use to get to that.
+It can use to give you really good info.
+You know, it uses chat GPT to write the responses and do these and perform these actions for you.
+It has simple memory so it can recall on things.
+And then let's say we have an HTTP request for an example where it's pulling from, let's say, a video library that you have where you have a bunch of video transcripts that it can pull info from and make intelligent decisions based on some kind of knowledge base that you have.
+And that's kind of what the tool section is for.
+And you add a bunch of tools.
+You don't have to only add just one tool.
+You can add multiple tools to this as well.
+And obviously, you can output this to whatever it is you want it to type out.
+And so let's say you have a Slack channel that it'll, you know, send messages out to and you'll be able to get messages from.
+Or let's say you have, you know, a Gmail node where it'll send that Gmail, you know, message or email to you on whatever it is the output is supposed to be for this and so on and so forth.
+Now, just to wrap this video up here.
+One of the things I kind of wish I did, well, we scrolled way too far there.
+As you can see, the AI agent is officially preparing our email analysis of my entire inbox, which is actually kind of insane.
+I'm pretty sure it just went over probably like at least like 1,000 to 2,000 emails.
+This is a newer email address that it's hooked up to.
+But or actually, it's us right here.
+We went over 4,197 items, guys, which is insane.
+But it's basically preparing a little review.
+It's going to give me a report essentially for me on these different emails.
+And it's going to give me essentially an email into my inbox and give me a report of what's in my inbox, what I should be looking at, what I shouldn't be looking at.
+And, you know, really important items maybe that I just totally missed out on that got buried by other random irrelevant emails.
+And that's essentially the way that this one works.
+Also, this is a daily trigger, which means if you guys watched our trigger video, basically this will go every single day, which can be super helpful.
+It'll reanalyze your inbox and give you a daily report on what's inside your inbox, what you need to focus on, and things of that nature.
+Actually, we can actually take a look here.
+This is the I just want to show you guys the prompt that this is a really simplified prompt.
+I could make this better, but I actually used and it ends built in AI workflow builder to build this.
+And it actually turned out pretty dang good.
+Now, once this is finished, it's basically going to take that report.
+That it's writing.
+For me.
+And it's just going to send me this Gmail or it's going to send me an email rather basically with this Gmail tool with that final report that I can use.
+This is a practical example of how you would use an agent.
+And this is just a really simple automation workflow that you can basically copy for yourself if you want to use this or just kind of give you an example of what works and what doesn't.
+That's pretty much it for agents.
+If you guys have questions about these, don't be afraid to DM me or post them in the community.
+And hopefully you guys found this video useful.
+Thank you so much.
+Until next time.
+Bye Bye.
+Release and

@@ -1,0 +1,412 @@
+# language=en
+# probability=0.9985
+
+I just built this AI system to create long-form YouTube videos hourly using AI and no-code
+automation tools. Because if you haven't seen them before, there are actually these videos
+and channels that are getting millions of views and millions of subscribers, which are basically
+clips of a voice speaking motivational content, and people do find value in them because of the
+motivation that it provides through words. And you can see this channel in particular only has
+something like 33 videos, but already with 1.35 million subscribers. So when you can create these
+videos on an automated manner, you can just see how powerful this workflow can be. And what you
+can do is to set up this system once, and what it's going to do is to generate your video ideas
+as well as prompts to go along with that, generate the visuals as well as the voiceover and the
+background music, and upload them on YouTube every day or every hour if you wish. And this
+is just one example on the niche of stoicism.
+As the storm gathers strength, the lion remains a pillar of serenity. Such is the way of the stoic,
+strong, patient, immovable, like the great lion. His unflappable demeanor reflects an age-old
+wisdom. All storms eventually pass. In life's chaos, remember the lion's lesson. Find stillness
+amid storms. Always.
+And there you have it. The visuals, the audio, the transitions between scenes and publishing of
+this long-form YouTube video has all been handled by that AI automation system that we just showed.
+And what's great is you can actually adapt this workflow to different niches depending
+on your interest. So for example, you can generate sleep stories, create horror-themed videos,
+watch her from behind the mirror, smiling with a mouth,
+craft children's storybook-style films,
+and even videos that provide interesting trivia, or films you can listen to for zen meditation.
+So if you watch till the end of this video, I will give you the templates you need to create
+whatever video you want. And if you're intimidated by technical jargon, don't be. Because this tool,
+that we are using, is all no-code. So it's easy to learn, even if you're a complete beginner. All
+you just need to know is how to drag and drop things and you're set. And learning about AI
+automation is also one of the best uses of your time, given the demand for it, which you can
+clearly see if you just type it over at Google Trends. So if you invest the next few minutes or
+so learning about AI today, and watch till the end, because this might just be one of the most
+important skills that you will ever learn. By the way, if you're new here, my name's Jay,
+and it is my one mission to make AI easy to learn for anyone who wants to. And as a matter of fact,
+to make this as easy as possible, I've collated all the prompts and tools that we will be using
+in this page in our community, with a specific highlight for this blueprint file,
+which you can just download and import to the tool that we are using. And it will create that
+workflow for you from scratch, without you having to set it up manually. All right, let's begin.
+So the framework of what we will be setting up is quite simple, really, because there's basically
+two agents that you'll need to produce. And if this is yourself, you essentially just set the
+direction once, you provide that direction to your ideas agency, in this case, that would just be
+ChatGPT. And then those ideas get passed along to this creator agent, which is basically an AI
+automation workflow that produces and publish your video daily or even hourly if you want to.
+So to set up your ideas agent is very simple, you just need to head to ChatGPT. And then if
+you go to the community, you can use a prompt like this one, which if I just copy
+that and paste into ChatGPT, you can see it's now starting to give me ideas on the videos that
+I can create. And just to go through this prompt very quickly, it's quite simple, you essentially
+just change these ones within the brackets on what topic you want. For this video, we'll basically
+do the topic of stoicism, I asked ChatGPT to give me five ideas there, you can increase that
+if you want, and a few keywords just to help it ideate better. And then I gave it some defined
+columns here, which you can read in your own time. But essentially, that is what ChatGPT
+has followed. So now that it has produced this table, what you can just do is copy that whole
+thing by clicking here, and then create a Google Sheets template similar to this one in the link,
+which if you open already has those columns readily available for us. So for you to get a
+copy of this, you can just click on file and then click make a copy. And that will allow you to
+create an editable file in your own Google Drive. So now what you just need to do is to paste what
+ChatGPT gave you. And you can just delete this row because that is already the head.
+headers in this case. And now we have these five video ideas that are now ready to be produced.
+And you can also see they're all unique based on the topic that we gave it. And so this one
+is a story of a lion as an analogy for stoicism. One is a bear, one is a fox, and so on and so
+forth. We also have a caption for the video here and a few other columns, which I will explain
+as we make the automation itself. And there you go, that is essentially part one already done,
+you need to pass that along to your creator agent so that it can produce and publish
+those videos for you automatically. And the tool that we will be using for this automation is N8n,
+which again, if you just click this link in our community, that will take you to N8n,
+where you can get a free trial. And in case you don't know, N8n is essentially an automation
+software similar to Zapier or make.com if in case you've heard of those, but you can see if
+you just search them on Google Trends, N8n has become the most popular tool recently,
+because of how flexible it is with using AI tools that are getting more traction lately.
+I highly encourage you to learn it. And it's not that difficult if you have someone to guide you.
+So once you sign up to N8n, you'll see this dashboard. And what you want to do is create
+workflow here at the top right. And now we will be creating that automation from scratch.
+And of course, it's important to just begin with the end in mind in this case,
+because what we are setting up would be this automation workflow,
+which is not that complex, really, if you just break it down into more simple parts,
+because here at the left, you essentially have the input section where you provide those ideas
+that you got from ChatGPT and create some prompts for it that will generate the images.
+This green area will be all about creating or generating the video itself, including the
+voiceovers, the images and the music behind it. And the output section is all about storing that
+output into Google Sheets, and then publishing that to YouTube on the frequency that you want.
+And so now here in N8n, first thing to do is to just rename this workflow so that you know
+how to go back to it. And for your very first step, you need to set up a
+trigger, which is essentially going to be the trigger for the automation. So for this one,
+let's just use the schedule trigger. And if you click on that, it will show the frequency of when
+this automation will run. So we'll leave that for now, it basically says it will run once a day.
+And the next thing you want to set up after that, if you just click on that plus icon
+is this Google Sheets node, specifically the get rows in sheet action, which if you click on that,
+you will see N8n's common design of working, which if you're new to N8n, it's probably good to take
+and just show how it all works. Because each node, if you open them up, it's all the same.
+Here at the left window, you will have the input, which are all the attributes that are coming from
+previous nodes that is getting passed along to this node that you are configuring. So this green
+section is all about the configuration. And the look of this area varies depending on the node
+that you are setting up. And then depending on that config and using all those input values,
+it then provides you the output, which it then passes along to the succeeding nodes.
+So it's very simple. And if we go back to
+N8n, you can see that design of working is just the same. So here in Google Sheets,
+you first need to set up your credential, which if you haven't yet, just click on Create new
+credential and N8n allows you to sign in with Google. So it's pretty simple. So just go ahead
+and do that. And then what you want to do is to leave this as operation get row. And then for the
+document, just go ahead and find that one that you were working on, which for my case would be this
+Google Sheet. And then I want to choose sheet one, because that's the one where I pasted my ideas in
+for the filter, just add it in. And then you can see that the design of working is just the same.
+Then for the column, you want to get this production status column and type the value as
+for production. If we go back to our sheet, it would be this column in particular. And what
+that node will do is get this first row that says for production, because by the end of this
+automation, we will be marking this as done so that we can skip this video once it's created.
+So the last thing that you want to just set up here in this Google Sheets node is under option,
+click on return only first matching row and click and toggle that on. And now if you're
+going to hit test step, it should look through your Google Sheet and return to you the first
+matching row that says production status is for production, which in our case is this idea about
+the stoic lion, which is essentially just this row that I am highlighting. So that's good,
+you were able to get that properly. The last part in this input section is for us to set up
+this prompts and generate the image and voice text prompts for us. So to do that, just find
+the node called basic LLM chain, rename this as prompts so that you know how it
+works. And renaming, by the way, is important, not only so that you know what it does, but
+actually references and nodes by their name as well. So it's important to name them properly.
+Anyway, let's set this up and just change it as defined below. And this text is going to be your
+prompt for this language model, essentially. So if you just go to the community and copy this part
+in the prompts generator text, change this to expression and then paste that there. And if you
+expand that by clicking this, you'll see that the video title and then the video description
+is already a set of instructions for our model where we are using the system. So you can just
+go right to the video description, and then if you click the edit button, it is getting the caption
+coming from your Google Sheet as well. So that's well and good. You also want to require it in a
+specific output format. And we'll go through that in a bit. And then under chat messages,
+you want to add a system prompt here. And this system prompt is going to instruct this model
+to expression and then paste it here and if i expand that you'll see that this is a set of
+instructions for our model where we are providing it its role what is its task in this case is just
+to return 10 scenes essentially which you will see in a bit and then two attributes one is the
+voice text which is going to be the voice over per scene and an image prompt which is going to
+be fed to an image model to generate the images that go along with that voiceover text and then
+there is just a couple of guiding principles there but what's important to check is it is
+green area which you can see in the right is translating to stoicism lessons about stoicism etc
+and that is actually coming from our google sheets as well and then you also have this main character
+description which is coming from this character style prompt so if in case that doesn't work for
+you you can simply just drag and drop it into that part and that should work as intended so now
+this is all set up actually but if you just click away first before hitting test step you will see
+that there are
+two sub nodes here one is the model which is if you click on that these are different ai models
+that are familiar maybe to you and let's just use openai because that's the most common one
+and if you don't have a openai account connected here yet just click on create new credential and
+you can see it's going to ask for an api key and to get that you can do so here in this link and
+just create a new secret key here at the top right and paste that here and now that you have that
+available i suggest you just use 40 for this case and then just click away and now you also need an
+output parser
+and what that would do is just make sure that whatever output your language model will provide
+adheres to what you would need and for this one we will need the structured output parser
+and in this field you can just delete that and if you go back to our community
+and under structured output parser just copy this whole thing and leave that here
+if i open that up it is essentially a json format which is an example of what we want this language
+model to provide us so for every scene here it will have a voice text which is going to be the voice
+over and the image prompt which is going to be the prompt for our image model to create so just
+click away and now you have this language model node all set up so if you double click on that
+and click on test step you'll now see the output where each scene has a voice text and an image
+prompt and there's going to be 10 in total starting from 0 to 9. so if you look at schema
+here at the top right these are now attributes that we can pass along to the succeeding nodes
+which is great and there the input section is now done so if you want to add those
+visual backgrounds you can just add a sticky note change the color and then type something like
+input video topic and prompts and then just place that at the back to clean that up so the next
+thing we need which is the meat of this automation as well is creating the video itself so we'll do
+that next and just to approach this step by step the very first thing we will need is to get the
+music and intro video that plays at the beginning of every film and then we will generate the full
+video itself so that we get the output that we will eventually upload and then we will generate
+the video itself so that we can upload to youtube and then the last part which is just important
+to avoid frustration is this section around handling errors all right so for us to get the
+music and the intro video the easiest way is to just copy this google sheet and paste it by hitting
+ctrl c and ctrl v if i put it there and just connect it like that you can now just open this
+node up and it is automatically connected to the sheet that you are using and then just change this
+sheet from sheet one onto sheet two so if you go to sheet one and then you go to sheet two you can
+so if you go back to our template if you look at sheet two essentially you have this one row
+that you will get and it has the intro video which will precede each and every film you can watch
+this example clip which we can put into our videos and this randomized audio column which
+again if you click you'll be able to listen to a background music that we will be using so if
+you're doing this to learn you can just go ahead and use these sample videos and audio or if you
+have your own you can also just put in the url of those files into these samples and then you'll be
+able to listen to your own audio and video so for audio it's rather simple you just head to
+suno.com which we have here in the community as well and when you're here you can actually go
+ahead and create music for free and they are quite generous with their free credits so you
+can just go ahead and type in a prompt here which a good technique that you can do is if you just
+head back to your chat gpt conversation from a while ago ask it to give you a music prompt for
+suno for above and it will give you a prompt that will give you a music prompt that will give you a
+music prompt which you can just copy and paste into suno and make sure to click instrumental if
+that is your intent and click create so once those are created you can download them via this ellipsis
+and download mp3 audio so now that you have the mp3 file you would somehow need to upload that
+into a url which you can put here and you can see that we are already using json to video for that
+so if you just head to this link that will take you to json to video which you can sign up for
+free by hitting this get your free api key and once you're done you'll be able to go ahead and
+you're inside we will go through all of these in turn but for now we just need to upload our song
+and you don't have to use json to video for uploading your song but for beginners since
+you are already going to use this tool anyway it's just better to do it here as well so if you
+head to movie templates click on add new template click on the pencil icon right beside that new
+template you created and just go ahead and name this as something like uploader template because
+all this will really do is let us upload those songs so under scene here just add a new element
+and find the audio click on add and if i click on audio under asset click on the pencil icon
+and then type in uploads and here you can upload those files which you just downloaded and you can
+see for me i already have these files available so if i just select one of them and click on save
+it will provide me the source url for that already so if i again just click on this pencil
+icon i now have the url which i can paste either here in column c if i'm only using one song for all
+videos that i will upload or if you want to randomize between songs for each video you can
+just generate them in suno let's say 10 songs which you can generate for free and then just place them
+in these yellow cells so for example i just pasted four different songs here all uploaded in json to
+video and what this excel formula from the template is already doing is just randomize
+that so that whenever i refresh this template it randomizes the audio that it is going to
+get which you can make use of if you want and then finally for this template i'm going to
+enter video how do you get this again json to video has made this quite easy so if you just go
+back this time add a new element for a video click on add and then click video and again
+under source url you can see that there is a tab here for pexels and pexels is a stock footage
+website which provides a lot of videos for free so you can have a browse through here of the videos
+that you want to use for your intro or alternatively you can just upload them here as
+well so once you select that click on save it will once again give you the source url
+which you can just copy and paste into that intro video section and there you now have this row all
+filled up so now if you go back to our n8n workflow you can remember that we are working on this
+separate google sheets node and we are looking at sheet 2 this time and now for the filter you
+want the column called to use and find the ones that says final and just to recap it is this
+column in particular where we are getting this row and so now if we hit test step all that will
+really do is get that specific row that we are working on and then we can go back to the
+menu and we dont care if its leading us to function log in and fully log in and since we
+did that we are basically just going to take a loop from here and call do loop ahl and we
+will block this add-on and we need to put this photo as n9n and we didn't want that we
+need just one people I also add in that on the right inside file so we just need to select
+from there and it will bemst didn't work so all right we got a little bit harder because
+of this transform I want you all to learn how to do this some more I wanted to tell you
+that we can run this to and once that this jump and window errors very usually happen
+it is a bit easier in this case because if we don't do a lot of work in our setup proc
+up instead of doing the sequence collaborated to the last step i will just use this number
+just set that method to post under url just find this section in the community page and copy this
+url and paste that there and that's basically json to videos designated url for api connections
+for authentication just click on generic credential type and then for the authorization
+type click on heather and then for you to set it up just click on create new credential you'll see
+it'll ask for a name and value so for the name just type in x api key paying attention to the
+capitalizations and for the value here you can go ahead and copy the api key from json to video
+which should have been sent to your email but if you can find it it's just under the api keys
+here on the json to video dashboard so just paste that as a value and just rename this to json to
+video so that you know what it's for and click on save and make sure that credential is selected
+and then finally
+toggle send body as on and you want the specify body to be using json and now you'll see it is
+waiting for a json input here which if you go back to our community page there's a section
+here which you can just copy change this to expression and then paste that in now if i open
+that this looks quite complex but just to explain it very quickly this is the format that json to
+video accepts for their automation api and what it is saying is to use this template with this id
+which is a
+template that i already created for you and which i can show later if you want to edit it and then
+it will pass along these variables for that specific video you're creating where it's saying
+that we'll be using 11 labs for your voice over using this specific voice and if you're not
+familiar 11 labs is basically the leading voice generator ai tool right now where if you go to
+their app you can go to the voices section here and you can search for several voices here which
+you can sample and for you to use them just click on view and you can see that you can see that you
+can sample and for you to use them just click on this id because this id is specifically pointing
+to this voice in particular and so the voice that we are using is this one from nathaniel which i
+found to be just a good fit for our topic of stoicism so if you're doing another topic it's
+worthwhile just exploring which voice is good but if you go back to n8n the great thing about json
+to video actually is that you don't even need to create an 11 labs account because they are already
+managing a service under the hood and you can just use that service without connecting to the n8n
+your account so that's pretty cool and then for the image model we just set it as flux pro so that
+we get the best images and then the other variables here at the bottom you will recognize because if
+we see the result here on the right this is essentially the background music that we got
+this is the intro video for this specific video you also have the title of the video which will
+appear as the intro text and you will have these clips which are going to be the specific set of
+scenes where a voice over will speak this text and our image model via json to video
+generate this image and if i scroll that down you can see there's 10 scenes doing the same thing so
+if you just rename that to create video and click on test step if you receive this success attribute
+as true then that means that your request has been posted successfully and a good way for you
+to check how it's doing is if you go back to json to video and click on render logs you can see i
+just sent this request now and it is running at the moment and you can also see its status there
+request failed for you it may be possible that you ran out of credits in which case you can remedy
+that by getting a subscription here and if you stick to the end of the video i can provide a
+discount code as well so that you get 50 off for the first month and while we're on the topic of
+costs json to video actually offers models that are free to use without consuming any credits
+so it's an option for you to use those models first while you are testing and to make it easy
+you can just head to this section of the communities page and instead of using 11
+use the azure model which is free as well as this voice id which you can just copy and paste here
+same with the voice id place that here and for the image model you can use flux snail which is also a
+free model and place it here and so with that setup you can test without consuming credits and
+just replace them back to the stronger models once you are satisfied so now while waiting for
+this video to finish what we can just do is complete this workflow so if i extend this
+you would want to add a weight node here and the reason for the weight node
+is specifically because we are waiting for the video to be completed now by json to video so
+we'll set a few minutes here later but for now just put it as one second so that you can click on test
+step and proceed with the automation and click away and you probably should hit on save regularly
+and then for the next node what you want is to copy this http request and paste it and just put
+it here and connect that to your weight node because if you double click that this node is
+going to get your video so rename that as is and you want the method now to be get the url remains
+to be the same your credentials also remain the same but this time you don't want to really send
+a body because we're just getting things but for the query parameter you want to type in project and
+you just want to pull in the project from this create video node into the value here and you can
+see that is the id of your specific project which if we click on test step you'll see that the status
+is the same as the default and that's because now you have this url which if you just copy and
+paste in your browser you'll be able to watch that video in full so that's looking pretty good and all
+of that the voiceover the images themselves have all been generated by the models that json to
+video has now integrated the animations of the subtitles the fading out of the images the zooming
+in of the images all of that has been handled by json to video and the template that we created
+for you which again in the end i will show how you can edit yourself if you wish because obviously
+it's meant for this stoicism topic but that's good and you now have the video which is all you
+need really but this handle errors area is quite optional but it's easy to set up so it's advisable
+to do so anyway because what you just need to do is to extend it and find a node called switch and
+what the switch node does is basically just a set of rules so for example in this get video there's
+an attribute called status which tells us if this video has already done or not so just drag it there
+we set the value to done and then click on rename output and just name that as done and so this
+routing rule will happen if our video has already been completed if for example the status is not
+yet done and instead it says running which is the status that will appear here if the video is
+still rendering then you want a route for that as well so just go ahead and add that and rename that
+to running and then finally what if the status shows up as error which again sometimes the status
+shows up as error so you want to show that if json to video has some sort of error internally in
+generating your video and so you want that third routing rule as well so now if you click away here
+you will see that there are now three branches here and the basic logic is if it is still
+running and json to video still rendering it you just want to wait a bit more right so just click
+on wait as a node to extend that to and wait something like 20 more seconds and then click
+away and then after 20 seconds what you want to do is to retry that get video so just go
+ahead and extend that and link it back to get video so it's going to be a simple loop so that
+if this get video is still not yet done after 20 seconds it will go back to the switch it will
+identify the status as still running and it will wait a few more seconds up until it gets finished
+and if it runs into an error so if you just extend that what you just want to do is mark
+that in your google sheet which you can either copy your old google sheets node here in the very
+beginning just put it here and then we want to extend that to get video so if you want to extend
+it and link it there because if i open this i can rename it as something like error log and you can
+see this is already linked to the sheet of my choice but this time change the operation to
+update row and then for the mapping just leave it as id which again if we go back to our sheet
+template it's going to be this column and then just go ahead and copy this small piece of text
+in our community page change that to expression and place it there and if you do that you'll see
+it is getting the id from the top right corner and then if you do that you'll see it is getting
+the id from the bottom right corner and then if you do that you'll see it is getting the id from the
+top right corner and then if you do that you'll see it is getting the id from the top right corner
+your google sheets node in which case the number is one which is right because that is our first
+idea and then just set this production status to update it into error so that this column will be
+updated from for production to error so that you can understand that that particular idea
+did not generate properly so click away and there you go you now have an error handling
+portion of your automation which is always good and so the last thing that you just want
+to set up here is to change this first weight node into something long enough to be able to
+into something longer i think 150 seconds is usually good enough and there you go you have
+just set up the creation section of your agent and so the last part is to just set up this output
+section which will publish your video to youtube as well and to do that you just need to add in a
+few more nodes here starting with extending this done branch with another google sheet
+node so to make that easy just go ahead and copy this sheet node and paste that here and
+if you just connect that and double click you can just change this to add video
+url and rename that here and everything here should be good but obviously we won't change this
+to error instead we will mark it as done and then for the final output you can just change this to
+expression and then either type in this text exactly or what you can also do is go back to
+your switch node click on test step so that the automation continues and you can pass along these
+outputs onto the next node so if you just click away you can see this line has now been turned
+and if you click that again you'll see the values being passed from your switch node and this movie
+url is now green or you can also just find the url in that switch node and just drag it here
+and now if we click test step there which you can see has been updated properly and if we go back to
+our google sheet that has been reflected as well so now the remaining step is to just upload this
+on youtube so to do that just extend this to do an http request and all you will really do for this
+one is to grab that video file so from the latest google sheet node grab that final output put that
+here and you can see it is grabbing the url and now we can just rename this to something like get
+video file and if we click on test step you'll see that it returned to you some binary data
+which if you view it would basically just show you a preview of your video so now that file
+has been loaded to n8n which is good because the next step now is for you to upload that file into
+youtube so search the youtube node and and select upload the video for the action and if in case you
+don't have youtube connected to your n8n yet you just need to again create new credential here
+and you'll see that it is waiting for a client id and client secret so to make that easy i link
+here the part of a previous video which takes you through the exact steps to connect youtube
+to n8n so it only takes a minute or two and all you need to do is to follow the steps and by the
+end of that you'll have your client id and client secret which you can just
+click on save here so once you have that credential now all that remains is to map
+some of these values so for the title just go ahead and scroll to the very bottom for your
+very first google sheets node and find the title there which is going to be your idea and if this
+error shows all you need to do is to replace this item with first with open and close parenthesis
+since this automation only deals with one idea anyway so change this region appropriately change
+this category as well
+and then for input binary field that is left as data and then for the optionals find the description
+because that is going to be your caption so just drag that there and once again just change that
+to from item to first and then the other thing that i want to add is the privacy status to be
+set as unlisted just so that there's a human in the loop and you can review your channel
+first before publishing so now if it's been executed successfully you will see that you
+now have your video here as unlisted and you can see it's uploaded today
+along with the title and captions so that worked and now the last thing that you need to set up is
+to just mark that row as done in your google sheet just so that in the next run you'll now be picking
+up the succeeding row so to do that just copy this google sheet place that here extend then
+link that and change the name into mark as done and now everything here should be set up
+so the only thing that you want to change so is just go ahead and remove these so that we
+don't change them is to mark the publishing status as done and now if we click on test
+step if we go back to our google sheet you now have the publishing status as done as well and
+there you go that is the automation in full and so if you toggle this as active it will run every
+day or even every hour if you schedule it as such to post long form youtube videos for you on the
+topic of your choice so now to take this further if you want to customize that template to go beyond
+what we did of just stoicism into your specific niche like these examples that i gave earlier
+then what you can do
+is go to this second page in our community and there is a piece of script there which you can
+just go ahead and copy the whole thing and if we go back to json to video go to movie templates
+click on add new template and just edit that again if you click this drop down at the top and
+click on edit templates json you can just remove that and paste what you copied here and click on
+update json and so now you have this template which you can edit to your liking and the way to
+do that is through this json template
+template as well so for example for the intro text which is the text that appears at the very
+beginning you can change the font size you can change where it's placed in the screen for the
+clips themselves if you don't want them to be desaturated like in the stoicism example you
+can just change the saturation if you want to change the font of the subtitles you can also
+do that here and even the colors and so on and so forth and if you want to customize that template
+you're liking the best places to go to would be Jason to videos documentation which is available
+here and this is essentially all the things you need to know about editing that template and one
+of the most useful tools that they launch is this chat bot as well so if you just go to that it is
+basically like a chat GPT style bot so you can see if I just paste like my Jason to that it can
+actually understand that and also give you a few tips depending on the complexity of what you are
+doing so that's just a useful way to do that
+and when you are happy with that template you can click render movie here at the bottom for you to
+preview what it would create and then click on show template ID which you can just copy and if
+you go back to our automation under the create video module you just need to replace this template
+with that template that you have and there you go you just created the long form video YouTube
+creator agent and whenever you set the direction for the month let's say your ideas agent will
+create new ideas while your creator agent will be hard at work
+with producing and pushing those videos out daily when selecting a topic I suggest that you select
+one that you like yourself because since it's automated and it's something that you get daily
+then it's always good to have content that you like yourself so that you'll be an audience of
+one and that's also a sure way to test because if you like the content and are getting value
+yourself from the videos that your agents are producing then other people will as well so if
+you like this lesson go ahead and post in the positive focus discussion category so that other
+people will be inspired from your work also and if you're part of the community we also have an
+exclusive discount code which you can just click here to get and that will provide you 50 off on
+your first month which is always good and as a bonus if you head to this page in our community
+I've also provided there 15 Niche ideas for a YouTube creator agent which hopefully would
+inspire you to create your own that's it for this one see you guys next time

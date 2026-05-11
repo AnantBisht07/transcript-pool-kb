@@ -1,0 +1,75 @@
+# language=en
+# probability=0.9995
+
+Okay, so somebody recently asked me to go a little bit deeper about how to use
+knowledge docs when you are writing custom GPTs. And I want to preface this by saying that
+when I explain this to you, this will also work. And this is also the way that you want to structure
+your instructions if you're also doing it for a pickaxe. So here's the thing. Using knowledge
+docs is so great because you can tell the instructions how to use the knowledge doc,
+but you have to be very clear about it. Okay, so sometimes people will just upload a knowledge
+doc and think that the GPT knows what to do with it. And that is not the case. You have to be very
+specific in your instructions, which knowledge doc to access by name, and also what they need
+to do with it. So let me give you an example here of how we've used some knowledge docs
+in this particular custom GPT that I built. So here's how you want to tell the custom GPT
+what the knowledge docs are and what they do and the intended use of them. So you can see
+under details and information, I've said here, you will use the attached brand story outline
+knowledge doc.
+And then you give it the specific name so that it knows which one to reference in its little
+knowledge base to write a one-page story. And then here's what we say. Before you begin,
+take a deep breath and review the information the user has uploaded. Read it two times and
+also the information given to you in the attached knowledge doc. Okay, so you want to reference it
+in the details by name and what it is. It's a brand story outline. And then when you write
+the instructions, you want to tell it to make sure to use the attached knowledge doc,
+along with this outline that I gave it. So that's the way that you combine using a knowledge doc.
+It is so powerful because let me give you some examples here. It's so powerful because it extends
+what you can do in the instructions because it allows the GPT to use a knowledge doc for the
+benefit of what the outputs are. A couple things I want to note about knowledge docs, and that is
+use like a header one, a header two, a header three in a knowledge doc when you're creating
+them. Because as the GPT reads the knowledge doc, I'm going to close this for just a second.
+It's going to have a better time parsing and understanding the information if you use like
+headers. So let me show you what that means really quick. Okay, so let me just show you, for instance,
+how I like to customize and format knowledge docs that are going into custom GPTs. So you can see
+here that when I click on this, it's a heading one. And that means it stands out over here in this
+little cute little outline as a heading. But the document itself and the GPT also reads it as a
+heading. So then you can see here that this disruptive hooks is a heading two. So every time
+I get to a new section, it's a heading two. So every time I get to a new section, it's a heading two.
+So every time I get to a new section, it's a heading two. So every time I get to a new section,
+I have made it a specific heading. So oftentimes I'll use heading two, heading three, heading one,
+when I'm working on an outline or some sort of content that I want to organize really well
+for a GPT. So then that way, when I'm over at the GPT and I upload it here, and I give it these
+instructions to go ahead and use the outline in the knowledge doc called XYZ, it knows what to do.
+So again, here's the takeaways here. Note and tell the GPT what knowledge docs you're giving it and
+the use case for the knowledge doc. And make sure that in the steps, when you want the GPT to
+specifically use one of the knowledge docs, to also note it again and note it by name. Because
+down the road, your GPTs might get way more complicated and way more elaborate, and you may
+have five or six documents in here. And so you want to make sure that the GPT isn't confused.
+If the GPT is confused, it's not going to give you good outputs. Now, let me see if I can find
+one more example for you. Okay, here's one more example.
+We did very much the same thing because I basically follow the same format every time.
+Under the details and information, you will use the attached knowledge doc called
+content and social media post ideas as ideas and inspiration to write detailed monthly content
+calendars for the realtor. I gave it also a bunch of the information inside of the GPT because I
+knew that I had the space for it. But if you have a lot of content, sometimes it's better to put it
+in a knowledge doc and upload it into the GPT so that you don't get close to the GPT.
+The amount of characters that you can use, the more you put into the information,
+sometimes the less it is, it's accurate. So in that case, if you feel like, oh, you want to dump
+everything into the instructions, sometimes it's better to actually pull some out and create a
+knowledge doc. So again, quickly refer to it by name, the specific name, so it knows what it's
+doing and why it's doing it. And then down in the steps, I refer to it again, before you begin,
+take a deep breath, review the knowledge doc by name. And then
+let's see if I do it anywhere else. I don't think I do because it doesn't really need it,
+but I've noted it twice. And that way, I feel like if you note it twice,
+the GPT is less likely to forget what you want it to do. The other thing I want you to note here
+really quick, and this is a little ninja tip, is that I have been recently adding this in.
+Then reread it so that you completely understand. So like reread the information you get,
+reread the knowledge doc before you just willy nilly send stuff out. So I've been putting this
+note, reread it in many of my custom GPTs, obviously depending on what it's doing. But
+I wanted to show you this other example. Let me close this really quick and just note that
+again, here is the knowledge doc. Now, anytime you're going to download a knowledge doc,
+I recommend that you just hit file, download, and download it as a PDF. It can read Microsoft
+documents. It can read text documents. It can read anything basically, but PDF is kind of the
+standard. And if you don't have Microsoft Word on your computer and stuff like that,
+the download might not be perfect. So typically I just download it as a PDF.
+And it works a okay. But let me know if you have any questions about this. I'm really looking
+forward to seeing how you use knowledge docs in your custom GPTs and in your pickaxes to extend
+and expand what your GPTs can do for you. Okay. Let me know if you have.

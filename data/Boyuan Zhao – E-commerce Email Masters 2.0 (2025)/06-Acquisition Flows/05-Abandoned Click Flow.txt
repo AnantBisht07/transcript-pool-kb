@@ -1,0 +1,52 @@
+# language=en
+# probability=0.9980
+
+Hey guys, so in this video I'm going to be talking about a flow that I have not shared publicly,
+right? So very exciting stuff. This used to be called the abandoned site flow in the old course
+which I actually transparently learned from Chase Dimmond but whenever I implemented it for my
+clients it never really worked out very well from a like revenue standpoint, right? Until I made this
+one change because of a brand that I signed, right? So I was auditing this one brand one time and
+I saw that they were retargeting clicks and I was like yo this is a really good idea and
+metrically it worked out very well, right? And we did this when we onboarded them but basically
+I thought it was very smart. So one caveat you've got to make sure is you need to be turning smart
+sending on for this flow and the reason why abandoned click makes a lot more sense than
+abandoned site is because it's easier to track clicks, right?
+So the idea is to convert website activity into dollars. And, you know, basically, there needs to be a lot of filters for this flow, right? It needs to be very restrictive. Placed order zero times since starting this flow, added to cart, started checkout, viewed product, all of the standard stuff, right? But you also need to make sure to add another filter, which has not been in flow for the last 30 days.
+Okay. Well, actually, technically, you don't need that filter specifically, but it's kind of just like good to have as a fallback. But anyways, how we're going to do this is we can't actually create this using one of the base templates because it's not a thing, right?
+And if you hit metric, you can't actually retarget open email. So you're going to have to do it as a segment, right? So what you're going to want to do is you're going to want to hit create a segment and you're going to hit.
+Segment. I'm going to show you the definition. So abandon click flow segment, right? We're going to call it that. Someone click an email at least once over all time.
+And you're going to create this as a filter, right? So whenever someone new clicks an email, they're going to be added into this segment.
+Now you're.
+You might be wondering, you might be wondering, like, how, how do you actually take people out of this segment? Right? So basically, because someone might join your list and, you know, click on a welcome series, click on an abandoned checkout and things along those lines, right?
+How do you get them out of the segment? Well,
+you would basically increase.
+Increase this number, right? So right now it's at least once you might want to send them through this after, like, the third click, for example, right? Of emails, because, you know, the more they click, the higher the intent and, you know, the first time they click, it could be a welcome series, could be abandoned checkout, that kind of stuff, right?
+So you really want to increase this number to maybe, like, is greater than, I don't know, like three clicks or something, right? Obviously, we're doing this as a on a very small list.
+But you get the picture, right?
+So now you're going to click segment and I don't know.
+Yeah, so abandoned click flow segment whenever someone joins a segment, which is the segment that we outlined, right?
+You want to add some flow filters, all of the float filters that we mentioned here, plus the has not been in flow in the last certain number of days.
+You're going to hit done and then you're going to add all of your emails, right?
+In terms of time delay, it's really important that you don't set it.
+Set this for like, I don't know, two or three hours or whatever.
+I would say the best way to do it would be to have it be a full day delay.
+And then you add email one, making sure to keep smart sending on.
+It's really, really important because if they start to check out, for example, something they in theory should be filled out of the flow.
+But in case, you know, it doesn't quite catch your order, but you don't want to be sending them more emails back to back.
+Right.
+So that's like one.
+One of the things.
+Another thing is if you're having like a booster campaign or whatever, you don't want to be sending in to with too short of a notice.
+Now, generally speaking, one to two days is enough if you have smart sending on.
+Right.
+But your smart sending period is 24 hours.
+Then you might want to, you know, I don't know, put the delay as like two days plus or one day and like a few hours, for example.
+So, you know, this could be like, I don't know, 32 hours.
+Right.
+This could also be a viable solution.
+So that's it in terms of the delays.
+I like to keep this no more than two emails long because otherwise, you know, the the the intent behind the clicks is not always extremely, extremely high.
+But if someone has clicked three, three emails or more clicked on an email three times or more, then they're going to be entering this segment, which, you know, is going to enter them into the click retargeting flow, which is very cool as a flow.
+Anyways, that's it for this tutorial content wise.
+It's all here.
+I'll see you guys in the next one.

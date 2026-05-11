@@ -1,0 +1,88 @@
+# language=en
+# probability=0.9995
+
+okay so I want to give you the lay of the land for how to embed pickaxes into
+webpages or into your course platform or course software so let's do a couple of
+things here number one is I want to show you what I'm talking about so you can
+see here that I have a page for my 75 plus ways blueprint and the custom GPT
+profit quiz now I'm just gonna make myself a little smaller okay so right
+here you can fill in the form and take the quiz hit submit and then right
+underneath here it's going to give you the responses or the answers this is a
+pickaxe embedded into my page and the way to do that is very simple and I want
+to walk you through it so over in your pickaxe platform or dashboard you're
+going to click on the pickaxe that you want so for instance we're gonna use
+this example right here now when it's done and you are happy with it you are
+going to hit deploy up here and you can choose whether you want to add it to a
+studio which is a studio inside of pickaxe or you want the embed code
+you're gonna go ahead and click on the embed code and you're gonna see that it's
+going to go ahead and click on embed and you're gonna kind of see what it looks
+like now I want to quickly show you what you've got going on over here because
+you can give it some branding and customization so I do the inline frame
+and you can see here that I have it turned on white label so the pickaxe
+branding is off and if I go if I scroll down let's say first of all you can see
+that the form field style is box if you wanted it to be more streamlined you
+could do minimalist and it just puts a line you can see here that the button I
+have filled and then under advanced settings
+you can see about line thickness and I have it set at o5 and a very low corner
+radius which is the if it's like a right angle or if it's curved a little bit
+okay so that's the first tab then you get to content and you can decide whether
+you want to show the picture if you've up if you've uploaded a picture you can
+show it I don't show it if you have a title you want the title to show you can
+turn the title on you can show the description which is right here and you
+can put in placeholder text I just put in a placeholder text and it's going to
+put in placeholder text I just say I just keep enter response okay then you
+can move to type and this is where you get to customize the type so you can
+see here that I have my type set at Anton but I could change it to a
+Bereavel fat face and it's going to change what it looks like you can change
+the body text the label text the button text okay and different sizes and then
+you can also set colors now I have mine set to a custom theme the form color
+background is white the form field is white and then I have it set to a custom theme the form color background is white the form field is
+background is white let's see if I updated this a little bit what would
+happen so you can change the color of the fields if you want to so if you
+wanted them to be just like a really light pink you could do that if you
+wanted to probably not super my jam you can change the border the form border
+colors you can change the button color and the text color okay once you are
+done you can also see what it's gonna look like right here on mobile okay
+once you are completed then you are going to copy the code okay once you
+copy the code and it's it's you know it's a fairly long lengthy piece of
+code you are going to head over to your landing page where you're going to embed
+it or directly into like a course if you have kajabi teachable some of the
+other is not school for right now because they don't allow iframe embeds
+but kajabi teachable those do have this ability to embed so here's what I've
+done this is a leadpages page I've simply I'm gonna move this out of the
+way I've simply used the widget you want to
+find the widget that says like HTML or code it will say it usually has these
+two brackets and you pull it in and then you paste in the form code for the embed
+that you copied right from here a couple of things that I want to show you about
+that number one is if the frame if the iframe is too short on the page once you
+look at it you can change the height you will go in and you will find where it
+says height it may be set at a thousand pixels you may want to expand it to
+thirteen hundred pixels to make it longer if it's too long you may want to
+shorten it to eight hundred or five hundred pixels the width is usually at a
+hundred percent so it'll take up a hundred percent of the column or the
+area that you've put it in and then the other thing that I like to do is I wrap
+a center tag around the iframe otherwise the iframe might be sitting left
+justified so in order to do a center tag you do an open bracket and then you
+do the word center and then you do the close bracket and then at the very bottom you're going to do the
+same thing except this time it's going to have that little slash mark that tells
+it it's closing that particular tag so then everything between the closing
+center tag and this opening center tag is going to be centered in the area that
+you do it and then you're gonna make sure that you hit save or you're gonna
+update or whatever you do and then I'm gonna show you what this looks like
+it's just updating I did not paste it in because this isn't the code for this
+page but I just want to show you quickly what it's gonna look like and
+maybe you have a preview
+close this over here and close this maybe you have a preview that you can
+look at wherever you're going to embed it but then you can see what it's gonna
+look like once it's embedded now a couple of things to note sometimes it
+takes a moment or two for it to load into the page because again it's
+pulling code from another site it's traveling through the internet and then
+it's ending up showing up on your page so sometimes it takes a second or two
+don't get discouraged if it takes a moment or two to load depending on how
+long and how elaborate your page access is you will it may take an extra moment or two to load
+the other thing to note is that if you decide that you look at it on a page and you don't really love the font and you go back over here and change the font for a content or type you will need to pull the code and update it again it does not update automatically so you will need to copy it again go back into the page and update the code again and then save it and look at it again but other than that it is very easy to embed any of your pickaxes whether they are a form or whether they're a chat box type pickaxe
+that is the way you're gonna do it and if you have any questions please feel
+free to let me know I hope you're having a great day
+you
+you
+you

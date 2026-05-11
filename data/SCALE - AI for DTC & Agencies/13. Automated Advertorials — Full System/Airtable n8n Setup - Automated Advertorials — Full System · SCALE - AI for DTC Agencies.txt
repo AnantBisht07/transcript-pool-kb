@@ -1,0 +1,190 @@
+# language=en
+# probability=0.9995
+
+All right, so quick walkthrough video on how you can get the automated advertorials workflow
+set up inside your account. So what you want to do in the walkthrough video,
+obviously there will be a video when you're watching this, I haven't uploaded it yet,
+but you'll see under the video for the walkthrough video, the resources, all right?
+So the NNN template, it says the file is below, and then the Airtable, it says copy to
+your Airtable account. So let's do Airtable first, right? So what you're going to do is
+click on this link, it's going to open up a new tab. And what this is going to do is give you
+view access to my version, okay? Now I cleared out the records here, but importantly, the formula
+records are here. So what you want to do is in this little caret,
+drop down, and then you're going to go to your Airtable account, and then you're going to
+go to the three dots, and then you want to duplicate the base. So click on that. And what
+you want to do here is name this. So name it whatever you want. I'm just going to call mine
+scale. Now, importantly, you do want to duplicate those records because those are the formulas in
+that second tab. There are no comments. I'll just turn those off, but that doesn't really matter.
+And then you want to pick your paid workspace, right? Your Airtable workspace. Mine is already
+correctly set to mic. So I'm not going to touch that, but if you need to change it for whatever
+reason, you can click that change button. Now, when you click on duplicate, it's going to spin
+up a version in your account. All right. So you can see it's been successfully duplicated. Then
+you're going to click on open base, and now it's going to open your version inside of your account.
+All right. So we're going to come back to Airtable, but I want to get the N8n automation up first.
+So go back into school, into the walkthrough video, and then you'll see the N8n file is here.
+So when you click on that, it's going to generate a pop-up. You're going to click on download. So
+that's going to download the file to your desktop. Then you want to go inside of your N8n
+account. You want to go to a new workflow and you want to import that file, right? So click those
+three dots, click import from file, and then you want to upload the file that you just downloaded
+Now, when you upload yours, you should see some kind of red Xs on some of these nodes.
+You don't see it on mine because everything is already synced to my account. So for example,
+you should see some kind of red X on your Airtable nodes. That's signaling, hey,
+you need to connect it to Airtable. So we can do that now. Now let's quickly talk about what
+we need to actually update, and then we'll update it. So we definitely need to update every Airtable
+node to get these synced to your Airtable account where you just duplicated that base.
+That's number one. Number two is that for these LLM nodes here, these chains, you can see I'm
+using Anthropic. So you want to change this. If you have an Anthropic API account, change it to
+your Anthropic. If you have a Gemini account instead, or a ChatGPT, you can add a new model,
+and I'll show you how to do that in a second. So let's go ahead and do that. So let's go ahead
+and do that. So you had to do that, but you need to change this node, there you go, to your
+account. And then finally, FireCrawl is probably going to look different depending on, you know,
+when you're accessing this. It's probably actually going to look grayed out, and we'll
+tackle that last. It's because you need to actually kind of manually install or manually
+allow N8n to install the node because it's a community node. So your FireCrawl node is going to
+look a little bit different. All right, so let's do Airtable first. Now, obviously, you need to
+have your Airtable connected to your N8n. And if you do not have that yet, there is a video in the
+very first course, Setup Guides, okay, where it tells you how to create your Airtable credentials.
+So you definitely need Airtable. You need a paid Airtable account. You need your credentials set up
+into N8n. You got to do that first. If you haven't done that yet, make sure you watch that
+video. All right, so going back, all you need to do is open up these nodes, and you want to, number
+one, select the credential to connect with. So you want to go to this dropdown and select your
+Airtable credential right here. Number two is that from this list, it's probably going to list
+the name of my base, which is advertorial generator. What you want to do is go in here
+I named mine advertorial generator scale, so I just searched for scale in my search box. And now
+when I select that, it's going to choose the correct Airtable base. Now, you can see that
+cleared out the table, which is annoying. Sometimes it does that with Airtable. Sometimes it doesn't.
+So you might have to go back here and choose the correct table, which in this case is the jobs
+table. So select that, and now you should be good to go. Now, you want to do that with all of the
+other nodes that you have. So you want to do that with all of the other nodes that you have. So you
+want to do that with all of the other Airtable nodes, right? You want to click in there and you
+need to change two things. Number one is the credential. So make sure you're choosing your
+credential. And then number two is make sure you're mapping it to the Airtable that's in your
+account, right? So click this dropdown, search for whatever you named it, make sure you're
+selecting your Airtable, and then make sure you have the correct table selected as well. Again,
+sometimes when you select a new base, it will clear
+out the table. So maybe make a mental note that for this one, the table you want is jobs. All right.
+So do that for Airtable for one, two, three, four, all five Airtable nodes. Now, the second thing
+that we need to change, I mentioned is this anthropic chat model, right? So if you click
+into this, if you have a cloud API key and a cloud account, then you can connect to your credential
+here. If you don't, you can click on new credential and paste in your API key from
+cloud here. If you don't have that set up, you can just follow this doc right here. So that's if you
+want to use cloud and I do recommend using cloud. It is the best writer. So that's how you're going
+to connect your cloud account is by adding your credential, pasting in your API key, and then
+making sure that your account is chosen here. Now, if you don't have a cloud API key,
+you don't want to sign up because maybe you have Gemini or maybe you have chat GPT. What you can do
+is come in here, hover over the anthropic node, X that out, but you need to choose a new model here.
+So what you can do is click this plus button. Now let's say you have a Gemini API account. It's
+already hooked up to N8N. You want to use Gemini. Just go into search nodes, search for Gemini chat
+model, make sure it's connected to your credential like it is right here. And now no more cloud.
+You've got Gemini hooked up to your API key. So now you can go into your cloud API key and
+up to your N8N like that. So that's how you can change the model. Make sure you save by the way,
+and you need to do that on the one at the top. Also the one at the bottom, you need to update
+that chat model to whatever chat model you're using for your account. All right, now for fire
+crawl, let's do a couple of things. So number one, it's going to look again, as I said, probably
+grayed out because you don't have it installed yet. So what you should be able to do is double
+click into it and you're going to be able to see the chat model that you're using. So if you
+need to install the node, now let me show you what that looks like. So if I just pick a random
+node that I do not have installed just for demo purposes. So if I do scraping B for example,
+right? So if I click on that, so this is what it looks like when you do not have a node installed.
+So it's going to look something like this. Hopefully when you double click into that
+fire crawl node and when you click on install node, it's just going to take a second. All right. So
+now it's installed. And now I have access to the node. So I'm going to go ahead and install the
+node. And I can use all of the functions here. So for fire crawl, it should follow some kind of
+similar process where you're prompted to install the node. So that's step one. Now let me take a
+step back. Fire crawl is a very, very, very good web scraper that we're probably going to use in
+different automations. It is pretty cheap to be honest with you. And it's definitely worth signing
+up for because you're going to get a lot of work done. And you're going to get a lot of work done.
+You're going to get a good amount of credit. So if we go to the monthly plan, it's only 19 bucks a
+month. So I definitely recommend subscribing to the cheaper plan here. And then once you are signed
+up to the plan, you need to get your API key. And you can do that again, once you're signed up,
+once you're signed in, go into the dashboard up here, and then you'll see API key down here.
+You can create various API keys. You see, I have a couple.
+And so what you want to do is just copy your API key, come back to NNN. Once you've installed this
+fire crawl node, okay, you want to double click it. So right now it's, you know, not connected to
+your credential. You probably don't have a credential yet. You want to click that dropdown,
+create new credential, give it a name, give your credential a name. So I'm just going to call this
+fire crawl test because I already have one. And you just want to paste in that API key that you
+grabbed from the fire crawl.
+Website, click on save. And now you can see your connection is tested successfully. And now when I
+come to this dropdown, now I have two API keys or two API accounts because I just added that second
+one. So that's how you add your credential and choose your credential. So in terms of NNN setup,
+that should be everything. Now we do have another step to do inside of Airtable. All right, last
+step.
+We want to access the Airtable page, which is the one that we just maximize the
+the Airtable page. So there's the first three things that you want to do. So first thing I want to do is
+connect the AirTable page to the NNN so that it's active. And then I want to go down into the
+and the click into the second one that says generate final page and then in the automations
+click on that on button again now go back to generate components here and what what i want
+you to do is go into this run a script this purple box right here and then on the right side next to
+script where it says edit code don't worry we're not going to do any coding but you can see there
+is this url right here this this is a n8n webhook url right now it's going to have my url which you
+don't want because it's not going to work right so what you want to do is and by the way i'm doing
+it between these like little single quotes so leave the single quotes there and get a good look
+at my screen right here i'm going to delete that okay i'm going to leave the cursor in between
+those two and what you want to do is go back into
+n8n
+click on that screen and go back to thedasct �
+n8n again this is the first of the automations which is generating the components double click
+into this first webhook go to your production url okay i clicked on production url hover over it to
+copy it so now it's on my clipboard and you want to paste that in between those two quotes so i'm
+going to go in and paste that in i'm going to zoom back out for you here now when you make that
+change air table may give you a pop-up to confirm your changes it didn't for me because i actually
+pasted in the exact same url but if it doesn't just click on finish editing all right and you
+can there's there's the change i was talking about so it says you have unpublished changes
+click on that update button and now you can kind of sanity check this by just you know eyeballing
+it here right so when you zoom in on that url make sure that it has your n8n url and not mine
+now we need to do the
+same thing to the second automation and the second component so click on generate final
+page same idea find that run a script step over here in the script area click on edit code and
+so you want to do the same thing you want to delete my url in between those two quotes like
+that go back to n8n click out of here let me zoom out now you want to go down to the second
+automation so it's this one right here this generate pre-sale page
+you want to go down to the second automation so it's this one right here this generate
+So double click on that, go to production URL, double click on that web hook.
+All right.
+So now it's on your clipboard, go back into Airtable.
+And again, between those two quotes, paste in your URL.
+So it looks like that.
+Click on finish editing, click on update, make sure they're both turned on and they
+are.
+So now Airtable is fully connected to your NADM.
+All right.
+So the way to test this is you want to make sure to turn on your automation.
+I don't know if NADM is going to allow me to turn mine on because I mean, oh, it is.
+Okay.
+All right.
+So you turn it on by clicking that active button and you can see that it's active, obviously,
+because now it's green.
+Okay.
+That means that it's ready to go.
+Now inside of Airtable, go back.
+Now, the way that you access that interface.
+That I was showing you, and let me just show you at the top, right?
+So at the top, I'm in automations right now.
+The raw data is just in this data tab.
+And remember the formulas that we discussed in the earlier video are over here.
+So this is where, if you were trying to be brave and you want to edit these prompts,
+just remember to keep the curly brackets.
+If you're going to reference those fields, they have to be in these curly brackets.
+But if you're trying to edit these prompts to customize them for you, you would do it
+in this logic.
+Prompt fields.
+But anyway, this is the raw data to actually access the interface.
+You go to interfaces and then you click on publish.
+All right.
+So this is how you interface with the automation, right?
+So this is where you enter the product name.
+You enter the URL of your product.
+You enter the avatar, the product description, and here's where you can choose from those
+three formulas.
+Then you create your job, right?
+And then you go to edit components.
+Okay.
+And this is where, when it's done generating, it's going to show you all of those different
+fields I showed you in the first video where you can edit those fields.
+Once you're happy with those fields, you go to generate final page.
+You pick the job from the left-hand column, and then you click on generate.
+And then once that's done, it's going to give you the final output.
+So that's how you set this up.
+That's how you run it.
+If you run into any issues, just let me know inside the community.

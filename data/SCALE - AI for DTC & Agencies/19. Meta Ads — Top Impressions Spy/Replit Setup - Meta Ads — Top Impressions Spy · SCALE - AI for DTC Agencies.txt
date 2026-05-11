@@ -1,0 +1,272 @@
+# language=en
+# probability=0.9990
+
+hey what's up guys so i'm going to show you in this video how to get the metaad spy this
+top impression tool up and running inside of your own replit account so in the walkthrough video
+which i have not uploaded yet but this is where you'll be seeing this you'll see down in the
+resources we have the replit file so this is a zip file so the first thing you want to do is click on
+this file and you want to download this to your desktop so when you click download this file will
+be on somewhere on your computer so you need to download that first after that you're going to
+want to go into your replit account and again if you're just trying to run this and play around
+with it you should be good on the free plan if you are going to try to make significant changes
+to it i definitely recommend the 25 plan
+so what you want to do is go to import code or design and then you want to click on this zip
+file and then you want to choose the zip file so you're going to go grab that folder or zip
+file that you just downloaded to your computer all right so you can see that i imported mine
+you can give this a name here so meta add spy and you can keep it private and then just click on
+import from zip now while this is importing as you saw in the video you need two api keys
+to get this running you need your appify api key and your gemini api key all right so it has
+imported i'm going to click on view app now sometimes with replit you can try clicking this
+green button sometimes it will run it other times it won't if it doesn't that's fine just go into
+the chat here and say can you please initialize this project so we'll have replit do this for us
+so just send off that prompt and it should get the app displaying in your replit account now in the
+meantime i mentioned you need an appify api key and you need a gemini api key so in the classroom
+in the setup guides you'll see videos on how to do that if you have not done it yet all right so we
+can see replit is still setting this up so let's just pause for a second all right so we can see
+the project is up and running so the next thing we need to do is add our api keys for appify and
+gemini and the way that i can do this is just click into the chat and hit either command or
+control k depending on if you're on a mac or windows so on a mac i believe it's command k and
+it's gonna show this screen right here you just wanna search for secrets like this and then open
+that up and it's gonna open the secret tabs up here if you're having trouble you can literally
+just chat with replit like it's an ai agent but in the secret tabs we need to add two new secrets
+so i'm gonna click on this new secret button and you can see that for the key here that
+that Replit is giving us the name.
+So this is what we need to copy,
+this Appify underscore token.
+I'm gonna paste that into the key field.
+And now the value is your actual API key.
+So you need to go and get your Appify API key
+and paste it in here.
+All right, so I did that off screen
+and then I just hit save.
+So my Appify token is in there now.
+Now the second thing you need to add
+is this Gemini API key.
+So again, I can copy this directly from Replit,
+just like that, go back and add new secret.
+And so the key here is Gemini underscore API
+underscore key, all caps.
+And then same idea here for the value
+you need to paste in your Gemini
+or Google AI Studio API key.
+So I'll do that off screen.
+All right, so I pasted mine in
+and then I clicked on add secret.
+So now you can see I have my Appify key in here
+and my Gemini API key.
+And now what you can do
+is you can come back into preview here.
+Now this app comes,
+preloaded with 55 different brands.
+Now I was just doing this,
+you know, to be helpful on one hand
+because I wanted this not to be empty.
+And I also wanted to demonstrate the tool.
+Now, obviously you don't need
+to keep all of these brands in here.
+You can easily delete a brand
+by clicking the trash icon.
+And there you go.
+So I've deleted brand there
+and you can do this with any of the brands,
+obviously that you don't want.
+Just hover over the trash icon
+and you can delete, right?
+We've deleted a brand.
+Now I already demoed in the original video
+how you add a brand.
+So I won't do it again,
+but you just click on add a brand.
+You add the brand name
+and actually I'll show it again
+because there is an important part here.
+All right, so the important part
+is how you paste in the URL
+from the meta ads library of the brand
+that you're trying to scrape
+and save in your account, right?
+So at least for me,
+my status default,
+it's two active ads.
+And so if I X that out,
+depending on your initial setup,
+so in filters here,
+I definitely want only active ads.
+So I'm going to apply that filter.
+And now importantly,
+the whole purpose of this tool,
+of course,
+is to be able to sort by impressions, right?
+So you don't want to be on most recent.
+You want your view to be sorting
+by top impressions, right?
+And when you make the changes there,
+it changes the URL structure.
+So make sure you have active ads selected
+and make sure you have active ads selected.
+Make sure you're sorting by top impressions.
+Now you can grab the URL
+and go back to the tool
+where you're adding your brand and grooms.
+And I already have grooms in here,
+so I'm not going to save this,
+but you paste in your URL right there.
+And just to show you in the URL,
+you can see we are sorting by total impressions.
+And then what you want to do next
+is just select a vertical.
+And for this, it would be health and wellness.
+And then you're just going to click save brand
+and it should auto scrape the ads.
+And just to be clear here,
+this is confusing.
+It's configured to roughly bring in 10 ads.
+If you want to change that amount again,
+you can chat with the replet and make changes.
+All right.
+So that's how you add a brand now in terms
+of scraping, when you add a brand from scratch,
+it should automatically start the scrape.
+If for whatever reason you want to come in here
+and initialize a new scrape manually,
+there is this refresh button.
+And so clicking this will trigger a new scrape.
+And again, it's going to go and use app.
+And you can see that it's going to go in and
+then just type and scrape the ads library for the brand
+sorted by top impressions at the time that it was scraped.
+So that is the brand page.
+Now, obviously we have the ad vault.
+All right.
+So in the ad vault, I were not displaying.
+So to be clear, this comes preloaded with ads.
+If you have an ad blocker, it's possible that it will be blocking these ads.
+So my ad vault was blank, even though I know this was preloaded with ads.
+So, but I ended up doing, was disabling.
+My ad blocker.
+This ghostery ad blocker.
+And then I refreshed and now I can see the ad.
+So that's an important point there that I didn't run into when I was building this.
+But if you're not seeing any results, check your ad blocker.
+Now, again, you probably don't want all of these ads in here.
+So the easiest way to really get rid of this is again,
+delete the brands that you don't want and it should delete their ads.
+So if I come in here and delete true classic and then go back to the ad vault
+and refresh, yeah, we're not going to see any true classic ads in.
+Here, the dropdown, we should no longer see it as well.
+So that's how you can kind of clean this up.
+So as I demoed, we have some kind of preset filters here.
+So you can choose multiple brands with this dropdown.
+If you only want to look at certain brands, you can filter by the
+different categories that we have in here.
+You can use the date picker here.
+If you only want to look at ads that were launched within a certain timeframe.
+And we have the ability to filter on either video or images.
+Or both.
+And then we have a date filter here.
+So you can sort by ads that are newest first oldest first or top ranked.
+Now, to be clear, when you have multiple brands, it might not make a ton of
+sense to sort this by top ranked because meta doesn't give us a raw impression
+metrics, right?
+It doesn't tell us that this ad got 7 million impressions.
+This one got 3 million.
+And so we can't compare cross brand that way.
+What meta gives us is just a list in order.
+Of, Hey, these are the ads by the most impressions.
+So if you have multiple, multiple brands selected, it might not make a ton of
+sense to sort by top ranked because it's just going to show you the top ads for
+each brand, right?
+So these are the number one ads for each brand, and then the
+number two ads for each brand.
+If you select just one brand, then it makes a lot of sense to do by top
+ranked because now we have a full picture of all of the top ads by
+impressions for this specific brand.
+So for the AI analyze feature, what you can do is click into an ad.
+And you can see, we have that this analyze button.
+So what that's going to do is send the ad, whether it's an image or whether it's a video
+off to Gemini, using your Gemini API accounts to be clear, to analyze the ad for the
+asset type, the visual format, the messaging angle, the hook tactic, and whether there
+is an explicit offer or not.
+So that's how you generate the AI analysis.
+And then after you have done that, you have the option of going.
+Into these AI tags and filtering based on the tags.
+Now, again, these tags will not appear in the filter until after you have
+analyzed the video, but once you have analyzed the ad, rather, you can
+come in here and then sort by AI analysis, right?
+So I'm sorting here by ads that have been tagged as UGC.
+And so that's another good filtering option up here.
+And then real quick on the bookmark feature.
+So you can click into any ad and you can see, we have this bookmark icon.
+So you can save your ads by bookmarking it and then going into your bookmarks.
+And now you have all of the ads that you've saved up here.
+Now, there are a couple of bulk features that you should be aware of.
+So number one, we've got this scrape all button here.
+So if you click that, you're going to get kind of a warning here.
+And it's going to say, this will start scraping ads for all 52 brands.
+Now, again, it's scraping effectively 20 ads at a time.
+And we're filtering those down a little bit.
+So 52 brands at 20 ads each, do the math there.
+That's a thousand.
+So that's going to take a long time to scrape for Appify.
+The cost for the scraper is $5 per 1000 ads.
+I believe that's why we have this confirmation,
+but there is the ability to scrape all of the ads at once.
+If you want to get a refresh for that specific point in time,
+there also is the analyze new button,
+which will effectively use AI to mass analyze all of the ads.
+That have not been analyzed yet.
+And again, this comes with kind of a confirmation slash warning that says,
+Hey, this is going to analyze 525 ads at once.
+And it's going to use your Gemini credits, but you can click on that.
+Analyze all button.
+Now, importantly in these settings, if you go up here,
+there are settings to enable a weekly scrape.
+So you might want to turn this off actually.
+So you can disable that by clicking the check box and then clicking on save
+settings.
+And then when you.
+You go back to your settings, you can see there is no scheduled scrape,
+but what this feature is supposed to do, and you may to be clear,
+this is, you know, kind of a test feature.
+If you're running into an issue with it, just chat with the replet.
+The idea here is to set up automatic weekly scraping.
+So you don't have to come in here, you know,
+and remember to come in here and manually scrape each brand.
+You can set up auto scraping with a date and a time.
+And so on this day at this time,
+it's going to refresh and re scrape.
+All of those brands, top ads.
+So you have the most recent data.
+And then if you really want to go crazy,
+you can enable auto analyze new ads with AI.
+So it's effectively scraping all of them and automatically analyzing them
+with AI.
+So that is in the settings.
+And if you want to turn that off,
+definitely come into your settings and click that off and then click on save
+settings.
+So it will not auto scrape.
+And actually let me show you the Appify scraper.
+That we're using.
+So it's this specific scraper and the pricing.
+So if you're on the starter plan,
+which I am on,
+it costs $5 to scrape 1000 ads,
+just to give you an idea of costs.
+All right.
+So that should be enough to get you set up.
+Important things to remember these settings here.
+If you want to disable the automatic scraping,
+come in here,
+disable it,
+click on safe settings.
+And again,
+if there are no ads displaying for you,
+like I had that issue,
+disable your ad,
+block or any other issues.
+And again,
+this is the big benefit of putting these in a tool like replet,
+especially if you're on a paid plan and you want to make changes or debug,
+just chat with the AI agent in replet,
+and it will help you make those changes.

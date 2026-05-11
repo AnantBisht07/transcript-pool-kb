@@ -1,0 +1,39 @@
+# language=en
+# probability=0.9995
+
+All right. So at this point, we have our AI UGC tool fully coded, let's say. And now we need to
+talk about hosting and deployment. So remember, in this module, we're not going to use Replit.
+We're going to use something called Vercel. But before we get to Vercel, we need a middleman
+step here. Don't worry. This tool is completely free. And it's called GitHub. I'm not going to
+go into hours and hours of what this is. But think about it this way. It's effectively a Google Drive
+for your code, right? The code that we created and the code that is now sitting on our desktop,
+right? Claude, if you remember, is writing these files on our desktop. But we need to get it in
+the cloud, right? So GitHub is effectively Google Drive for code. And so what we're going to do is
+basically upload.
+Our code to GitHub so that we can easily connect it to Vercel. Again, it's totally free. And
+Claude code will do all of the hard work for you. So the first thing that you need to do is sign up
+for a free GitHub account. And once you've done that, meet me in the next screen. All right. So
+this is what GitHub looks like when you're signed in. And again, we're going to connect this
+to Claude code.
+So Claude code can effectively upload our app to GitHub. All right. So now I am back in
+Claude code. Okay. I'm in our project folder, right? This is the UGC tool folder. So what we
+want to do is just ask Claude. So what I'm going to say is, is GitHub already installed? Just send
+that over. Now, I believe on my machine, it is installed already. So hopefully Claude code will
+check. Come back.
+And say, yes, GitHub is installed, right? So it's saying, yeah, it's installed. I don't know why it's asking for
+permission here. GitHub is installed. GitHub CLI is also installed. All right. Now, most likely you do not
+have GitHub installed yet. And that's totally fine. So what you're going to do, and I'm just going to
+paste this here so you can see it, is just write install GitHub CLI for me. Send that off. And Claude
+will take a few minutes and it will install this.
+On your computer. Okay. I already have it, so I'm not going to do it again. But send off that prompt and it will install this.
+All right. After it's installed on your computer, what we need to do is connect Claude code to your GitHub account.
+So what you want to prompt next. And again, I'll just paste this below. Just say, log me into GitHub. And what it should do is open a browser where you're going to be able to then sign into your GitHub account.
+Right.
+So you have those pop-ups where you have to kind of accept the permissions. And then it's going to redirect you back to Claude. Okay. So after that, you will now be signed in to GitHub through Claude code. And if you're running into any issues, just explain in plain English what you're trying to do. You're trying to install GitHub and have Claude connected to your GitHub account and signed into your GitHub account.
+All right. So you have GitHub installed and now it's connected to your Claude.
+So what we want to do is type in a prompt that says, I want to push this project to GitHub. I have a GitHub account. Can you initialize a Git repository, commit all the files and walk me through connecting it to GitHub?
+So let's send this off. I have auto accept edits turned on and hopefully Claude will be able to get our project files, which again are currently on our computer up loaded to our GitHub account.
+All right. So Claude's doing its thing. It's asking for permissions. We're going to allow those permissions, of course. All right. So Claude has come back and it's saying, here's what you need to do to connect to GitHub. So up at the top, it's giving us like things to do. It wants us to create these things on GitHub. But then at the very bottom, it's actually saying, hey, actually, I can create the repo using the GitHub CLI. Just let me know your preference. So we want Claude to do this. So I'm just going to copy and paste this, create the repo.
+Using the GitHub CLI. So Claude can actually create this for us. We don't have to log in. Right. So I'm just saying create the repo using the GitHub CLI. I'm just prompting it right back to itself. So let's accept the permissions here. It's asking if it should create it as public or private. And when you're building like these internal apps, you always want to set it to private. If it's public, that means that anyone on GitHub that finds it has access to all of the code and all of the files. So make sure to make it public.
+And you can see here where it said you're authenticated. That is the login step when you connect it. All right. Here we go. Done. Your project is live at GitHub. Claude course UGC tool. So if I'm going to right click, I'm just going to copy this link. I'm going to go back to GitHub and just paste that in. All right. There we go. This is now. Let me actually pull up the desktop version. All right. So on our desktop. Right. So this is what Claude code was doing.
+When we were prompting with it back and forth and it was building our app. Right. It was building the project file on our computer. Now we have this on GitHub. Okay. So that's all GitHub is. Again, it's Google Drive for code. That's all we need to know at this point. So after this video, you should have your project uploaded to your GitHub account and set to private. And then in the next video, we'll talk about Vercel and deploying this project on Vercel.

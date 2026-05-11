@@ -1,0 +1,105 @@
+# language=en
+# probability=0.9995
+
+want to tell you first about this tool called RadGenius. And that is, if you are wanting to
+build custom GPTs, so I like to think about building custom GPTs in two, kind of in two
+buckets, right? So you're either building for your own internal use, right? You're going to build them
+for yourself to use and your team to use, but you're not going to share them. Or you are going
+to share them either in your courses, with your one-to-one clients, in group programs, or you're
+thinking about building for other people. And so depending on where you land, this tool would be
+really cool. RadGenius is a tool for embedding GPTs. So similarly to how we used to use Pickaxe,
+I'm starting to think about using RadGenius a little bit more for a number of different reasons
+and different specific use cases. So I'm going to walk you through RadGenius. You're going to
+see that if you've built a custom GPT, it is almost...
+identical to the same process of building inside ChatGPT, a custom GPT, versus RadGenius.
+And first of all, this is still kind of in beta. Now, we're making changes frequently. I know the
+owners of this, so they're making changes quite a bit. And what I love about it is the simplicity
+of it. Now, as of time of this recording, you can only power it by OpenAI's API. It does not
+connect to Claude or any of the other large language models, any other LLMs. A couple of
+things you can do with it. And I want to just note that you can only power it by OpenAI's API.
+The pricing. I feel like this pricing is very, very affordable. You can build one for free
+to get a vibe and get a feel for it. So I highly recommend you do that. You can build five for
+$7 a month, or you can build up to 25 for $17 a month. They also have an agency account that's
+like $47 a month. Here's the caveat, though. You need to have your own API key connected into it.
+And so what's happening is you are going to pay this fee,
+but you will also be paying the backend API fee. Now, the API fees are very, very, very, very,
+very cheap. You could fund your account with $25 a month, and that would be
+probably more than sufficient, depending on how many people are using it, how many runs they're
+doing, and the like. So you would want to look at the OpenAI charges. But typically, I find that
+if you have been thinking about using Pickaxe, for instance, where they have credits included,
+this is more affordable, costly monthly, but you have to pay for your credits.
+Okay.
+So that's that. The backend is really super simple to use. So I'm going to go into what it looks like
+once you log in. So you're going to log in. I'm currently already logged in. And you get to the
+overview page. You can see I haven't used it a lot. I have currently built two GPTs. So I can go
+into my little link over here that says Assistance, and I can see the two GPTs that I've built. Now,
+I can click into it, and I can edit as needed.
+I can find the pop-up script. So if you wanted to do a nice little chat bot, that's the pop-up. Or
+you can embed it into a page, into a course, into whatever you want, which I love. This is why we
+want to use a tool like this, potentially, because we want to be able to control having people have
+to log into our course to make our courses super sticky so that they have access to our tools.
+The other thing you can do is you can toggle this on, and you can share a specific link
+with somebody. So if you give them this link, it just opens up the page. So you can see that it's
+here. I'll just show you what it looks like really quick. It just looks like a page where they can use
+it. I don't love this way. I mean, it's fine. It suits the purpose. But really, a tool like this
+is going to be so that you can embed it and control who's using it and kind of get people
+to understand that they need to log into some sort of walled garden of yours in order to get access
+to it. You can see here that you have a preview of it. As I scroll down, you can see here that
+you're going to embed it. So I have embedded on one of my subdomains, aitools.wendybrakestone.com.
+And so it's going to need that in order to embed it. One of the things to note here really quick
+is that you don't put the HTTPS and you don't put the www. You just drop in the URL. This is
+where your instructions go. So very much like you'd see instructions over in ChatGPT. I'm just
+going to open one up really quick here. And you go through the instructions. This right here is
+the same as this.
+Right here. So if you can build it over in ChatGPT land, you can easily build it over in
+Radgenius land. Okay. Keep scrolling down. If I make any changes, I'm going to hit save. If I
+have a knowledge doc, I'm going to upload it here. You can see I have one. If I want a unique
+introduction, so you can see here that it says drop your hooks genius. And then this is the
+introduction text. If I wanted a conversation starter. So for instance, if I had a password
+and I wanted it to say, click here to start and then have it like prompt for a password,
+you could add.
+Conversation starters. You can also type an update the placeholder tech, which is what happens right
+here. And with a paid account, you can turn on or off the Radgenius logo. So what this looks like
+in practice is this. So I embedded this into the page. So this is the Radgenius hooks genius,
+my, my GPT right here. So I can drop in my hooks genius information, and then it's going to go to
+town for me right here. And then the person, the user, your, your client,
+your user, your student is going to need to remember to copy whatever it outputs because when they leave this page,
+it's going to be gone. Now, one nice thing that you can do with Radgenius, I'm headed back over is I go back to my,
+to all assistants. You can see here that I can see stats. And so I can click on the stats. I can see how many
+people have used it. And I can actually look at the threads. Now, some people think that this could be a little bit
+conversational. So you may want to disclose like, Hey, I can see what you're putting in. The other thing you may want to do is
+have the person put in their name and their email address. So you can capture that information as well. Right now, you can see for this one,
+I can see the output, but I have no idea who put this in. We're back over here. I'm at all assistants. I'm going to create new tool,
+and I'm going to call it the musical password creator. I'm going to head over to my chat GPT, and I'm going to go into my musical password
+creator. And I'm going to copy the description.
+And I'm going to drop it right in here.
+And then in here, it's not clearly labeled, but this is where you put your long instructions. So I'm going to go and I'm going to copy and paste, and I'm going to just paste it in here.
+And then I'm going to hit next.
+Now I can embed it into a page as a pop up with a little like chat conversation. So if you wanted to build like a support agent, you could build that easily in here, you would definitely want to load up all of your knowledge docs. And now you can see in here, it's a little clearer.
+And now you can see in here, it's a little clearer that it's a little clearer.
+I put in assistant instructions, and then I'm going to say, let's create some fun passwords, save.
+If you need the person to upload a file, for instance, so if you've created a workbook and extensive workbook, and you want them to download the workbook, and then upload it, you can do that here.
+conversation starter, this is that click here to start.
+Now I'm going to save change.
+Now you can see it right over here, it's making the changes in real time.
+And then I'm not going to change this, I can turn this off, hit save change, and now it's
+ready to go.
+So just to test it, what I could do is I could scroll back up here and I could share with
+link.
+Keep in mind that if I wanted to embed this into a page, I would need to add URL.
+So I would need to say aitools.windybrakestone.com and hit save.
+So I can add it, I can embed it.
+We're going to copy this, head over here, and we're going to test it.
+This is a great way to test.
+So I'm going to click here to start.
+And again, this is connected to my API key that I created specific for this.
+And when you're in OpenAI, you can create different API keys for different things and
+that way you can also track usage.
+So what's my favorite music genre?
+New wave, 80s, because I'm an 80s new wave girl at heart.
+I'm going to say, I wonder if it knows this one, Josie Cotton.
+And now it's creating a new wave.
+It's creating me just a list of passwords that I can use right at the top of it.
+It's got a copy link and then I can just copy that into wherever I want.
+And that is all there is to it.
+So it's very similar to building in ChatGPT.

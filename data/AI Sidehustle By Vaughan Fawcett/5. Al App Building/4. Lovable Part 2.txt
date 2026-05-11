@@ -1,0 +1,166 @@
+# language=en
+# probability=0.9937
+
+So welcome to part two of the Loveable build. So in the last video I showed you how to come up with your prompt.
+So I'm going to give you the custom GPT where I put all the documents for Loveable's suggestions and how to write prompts into a custom GPT.
+So you just put your crappy prompt in, it's going to fix it for you.
+So I'm not even going to do a module where it shows you how to write prompts because that's so outdated now.
+We can literally just get AI to do that for us and it's going to do it a lot better.
+But in the last session we put a prompt into Loveable.
+So we're looking at a Loveable dashboard right now and this was the prompt we went with.
+So I used the voice mode to put this in. It then came up with the MVP for it.
+It then asked me for my OpenAI key. So the OpenAI key is how it's going to speak to the chat GPT.
+So I'm going to show you how to get that. So for that we're going to go to platform.openai.
+I think that's the address. So it's platform.openai.com.
+And then we are going to go into here. We're going to go to APIs in the corner.
+So we're going to search.
+And if you didn't know, we're going to go to the API.
+So we're going to go to the API.
+So if you don't have an account for this, this is separate to your chat GPT account.
+So you're going to need to go and create a new account for this.
+But you can just use your same login details as you do for chat GPT.
+And then when you're inside, you want to go to API keys.
+So project API keys here.
+And then if you don't have an API key created already, we're going to go to admin API keys.
+You're going to create a new API key.
+But first off, before we do that, actually, you're going to go to billing overview because you will need to have credit in your account.
+So I think I put, so I've got 85 cents left in my account.
+So I have gone through quite a bit now.
+I'd recommend just putting £10 on this thing.
+And that's going to be enough.
+And then once you're in here, we can go to this section.
+So you're going to put £10 on $10.
+So you've got, that will last you for about a year if you're just testing apps out.
+We're then going to go to API keys.
+And you're going to create a new API key.
+And whatever app you call this, we're going to call this a fitness tutor API key.
+Even though I've already put this in, because I don't want to expose my API key.
+You're going to name it.
+You're going to leave it as that project.
+So you're going to put default project.
+Create secret API.
+And then it's going to give you this key here.
+And you're just going to copy that.
+You're going to go back to Loverpool, where it's asked for the API key.
+So I'm going to get rid of these tabs, actually.
+I've got way too many open.
+So we'll get rid of that.
+And you're going to paste it in here.
+Press submit.
+So I press that.
+And then it's going to ask me to create a database.
+So I just press allow.
+Now, you don't need to know any of this.
+Loverpool is going to suggest what to do for you.
+So you just need to literally press allow.
+If it asks you for something, give it it, like your API key, which I've just shown you how to get.
+And then it's already built me an app.
+So as I told you at the beginning,
+this session, this is the quickest way to build up because I already have a live fitness app,
+which I'm going to demo you in a second.
+So it went through a few.
+I did a little bit of like back and forth.
+And then it kept saying error.
+So I just said, literally kept saying error failed to connect to voice coach when I press begin session.
+So when I press this button, it wasn't working.
+So literally, if you're getting an error, just type it in this bar here and it will fix it for you.
+So then it went through a few things.
+It wasn't working still.
+It was using something called Superbase,
+which is previously what Loverpool used to use for like their data.
+So you might like their Google Sheets.
+But now with the new Loverpool version, which is so good for you guys as well,
+because it's so much easier now, they have their own cloud database.
+So I said instead of using Superbase,
+which is a little bit difficult to configure, use Loverpool Cloud instead.
+So it rebuilt the app, switched to their platform where it uses everything inside Loverpool.
+So we don't need to go and get any third party integrations at all.
+We don't need to go to Superbase or any of these other websites.
+We literally just keep inside this chat and let Loverpool do everything for us.
+Let's test this thing out.
+So it's built the app.
+You can see I'm in preview mode here.
+We can edit the code.
+We're not going to use this because we don't need to.
+And then what you want to do as well is you want to connect your GitHub account.
+So sign up to GitHub, press this button,
+and then it's going to create a repository automatically for you.
+So everything you make in Loverpool is going to be saved to GitHub as well.
+So you can literally access that from anywhere in the world then inside your GitHub account.
+And we are hosting it with Loverpool.
+So they're going to give us a domain, as you can see here.
+When I press publish, we've got a custom domain from them.
+So it's called earcoach.com.
+That definitely needs changing, but I'm just going to update it.
+And then it's going to publish it to a live link.
+So we can literally just copy this link and we can test the app straight away.
+And it's as simple as that.
+You will have built your first app.
+So if you follow this tutorial correctly, you put your prompt in,
+you've done a little bit of a problem solving, stuff's not working, just tell it.
+And then it's going to build this thing entirely for you.
+So I think we just put PTs out of business with this app.
+So let's have a little look. Let's open it up
+and test it out.
+Hello.
+Hey there. Ready for a great workout?
+Let's get moving and make the most of it.
+What are you focusing on today?
+I think I want to do a bicep session.
+Awesome choice. Let's work those biceps.
+We'll start with some dumbbell curls.
+How about we do three sets of 12 reps?
+Grab a weight that challenges you, but allows you to maintain good form.
+OK, well, you are.
+I usually go for, like, say, 16 kilograms.
+So should I stick with this or go a bit higher?
+If 16 kilograms feels
+comfortable for you, let's try increasing the weight a bit.
+How about we go for 18 kilograms?
+Just make sure you can complete all the reps with good form.
+Give it a try.
+If it's too heavy, we can always adjust back down.
+Let's do this.
+OK, I'm ready.
+Great. Let's start with your first set of 12 reps.
+Keep your back straight, elbows close to your sides and focus on squeezing your biceps at the top.
+Ready? Let's go.
+Great.
+One, two, three.
+Keep it controlled.
+I think you get the idea anyway.
+So we've just built an AI personal trainer.
+So super cool.
+Go and have a play around with Luvable.
+You know, I could.
+There's loads of people on school and on YouTube that overcomplicate things.
+You don't need to know how to write the prompts anymore.
+I'm going to give you the custom GPT below this video.
+You literally just need to go into Luvable.
+You're going to use the voice mode, but you can either type it if you prefer to do that.
+And then this is going to do everything for you.
+And your problem solving is so basic.
+You'll test the app, press the buttons becomes an error.
+Tell it exactly what the error is.
+It's saying this this button isn't working.
+It's going to fix it all for you.
+And then when you complete it, you're just going to press publish and your app is live and ready to use.
+So it's as simple as that.
+Now, in the next session, I'm going to show you how to use Claude and Manus as well, which are different platforms.
+They require a little bit more set up.
+Luvable is your full stack.
+So this is going to give you everything in one place.
+It's going to be the simplest for beginners.
+But now I'm going to show you how to build
+even cooler apps, because the one thing about Luvable, unless we sit here prompting it for a while,
+it's going to give us a fairly basic UI, meaning user interface, the way it looks.
+It always comes across this sort of like, you know, generic, bluey gradient sort of look.
+So the other apps are going to use give us a much more professional look.
+But by far, I want to show you this one first.
+You can get a quick win in this community.
+Build your first app, as I promised, within 48 hours.
+I know I've changed top and changed scene.
+That was because it was building in the background.
+But it took about 10 minutes to actually build it.
+And it's as simple as that.
+So see you guys in the next episode.

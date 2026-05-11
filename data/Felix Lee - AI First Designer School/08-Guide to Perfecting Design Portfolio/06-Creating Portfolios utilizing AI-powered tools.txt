@@ -1,0 +1,874 @@
+# language=en
+# probability=0.9893
+
+Hello, everyone. Good morning. Good afternoon. Good evening, everyone. Welcome back to the
+Design with AI series. And hello, is everyone awake? Hey, hi, Swati. I can see a lot of emojis,
+but not a lot of people in the chat. That's a little weird. Yeah, I can see them now. Hey,
+hi, Jess. Hi, Lella. Hello, hello.
+Someone is saying they're not yet awake. Okay.
+Little early morning in the US. So yeah, I can definitely understand. Maybe
+quickly grab a cup of water before we start.
+Okay, yeah. So before we formally start in today's session, I just wanted to
+say a big thanks to all of you who reached out to me and the other team members to our support
+team, etc. Showing out constructive feedback from last session, how we can do it better or
+what went wrong. There are technical difficulties everywhere. I do agree with that. And that is not
+an excuse from my side. But yeah, thanks a lot for reaching out for sharing constructive feedback.
+Some of them were a little harsh. But yeah, I would say, still, we take up the positive side
+from them. And to give you a very, very, very, very, very, very, very, very, very, very, very, very,
+very honest take of what happened day before yesterday. So and yeah, before we start in,
+I might look in a little odd today, because I've kind of slept only four hours in the last two
+days. First of all, working out with the technical team on what happened wrong from
+Amit's side and from the vendor side, etc. So we basically realized that Amit uses Chromium and
+Agora, one of the major video platforms out there that all the big IT and tech companies use. And
+and theловid outage, within their servers were under heavy load. And coincidentally, our session
+was during that time and we share the same server. And that is what we had that is what happened. But
+this was not because of us only. We were hardly 500 people. We have hosted 7000 plus live people in
+several sessions. So yeah, not because of our shear strengths, but because of different reasons. And
+because of this very same reason, you're going to see a different format,
+that we are going to go into today.
+And thanks a lot, Nick, Holly, and Paula
+for redoing the entire structure,
+the entire session plan for today.
+And you would see that they have literally created
+the entire walkthrough of the session
+even before the session happens
+so that we can avoid any unforeseen glitches for today.
+So yeah, thanks a lot again, everyone.
+And a big thanks to Nick, Holly, and Paula again.
+So yeah, so let's get started with today's session.
+So I would like to pass on to them
+to first of all, take us through
+what we went through in the last class.
+And then we formally start with today's class
+when we are going to see different AI tools,
+how we can use them to create powerful websites,
+powerful portfolios.
+And then we'll be ending up
+with a case study assignment for all of you.
+All right.
+Hi, everybody.
+Welcome back.
+Here we go.
+And we're really excited to dive
+into some specific tools today.
+Last time we were together,
+we were using some general AI platforms
+to help inform us on how to leverage our human imagination
+as we approach a way to collaborate
+with artificial intelligence
+to take us to the next level in our designs,
+to really bring things that potentially would be impossible
+into being possible.
+And so we first started,
+we started by examining a consultation
+that we imagined with the help of ChatGPT4
+with Debbie Millman, the designer,
+and her client, Nicholas Copernicus,
+and his idea for a nightclub
+based on the Greek mythological place of Elysium.
+And then we used Dolly 2 to commemorate that with an image.
+And we looked at some specific design elements
+that could be incorporated into that nightclub design.
+And, but we really were taking a step back
+to think about what Don Norman was telling us
+about how artificial intelligence really is a collaborator
+and it's the human creativity that matters.
+And so we thought about how do we get to that state of mind?
+How do we have state of mind by design
+as we approach our time using these tools and platforms
+with the support of artificial intelligence?
+So we took some time to think about taking a creative pause.
+We looked at the creative process
+and how essential incubation time is for that process
+and how often it's ignored, overlooked,
+or even we sometimes feel guilty about taking some time
+to let things just percolate inside.
+So we intentionally set ourselves up
+for a creative state of mind.
+We had a thought cloud based on the Elysium nightcloud design,
+design, nightclub design. We talked about how to pause for purposeful daydreaming. We took a little
+ride in a spaceship in our imagination to help us transition from our maybe creativity, anxiety,
+or blocks that we might have inward into our diffused thought. And then we came out of that
+with some fresh ideas. We prototyped those quickly using those basic platforms. And now today we're
+ready to dive into some more specific tools to help support you in creating portfolios that
+delight, inspire, and capture the imagination of others. All right. So with that, I'm going to turn
+it on over to Nick or to Utkarsh. We have, as he said, already gone through this with a video so
+that we can make sure we are efficient and we are honoring your time.
+Yes. And just a heads up before we start in, there would be little buffers in between. The total
+buffer time is roughly 4 minutes, 31 seconds. So even before you say in the chat, I'm letting you
+know that exactly 4 minutes, 31 seconds of buffer time is going to be here. Okay. Nick, any words
+before we start in or should we start with the video? No, just hope you guys have fun. Enjoy it.
+A lot of good stuff in there.
+Okay. Thank you. So let's get started with today's session.
+Okay. Hey, everybody. So let's get started with some of these tools we're going to deep dive into
+today. As we've already discussed, we're going to be looking at creating a portfolio for you.
+So we wanted to do that live. And we're going to take an opportunity with the portfolio creation
+to also look at web design. And we're going to go ahead and fill that portfolio with some other
+designs. And we're going to go ahead and fill that portfolio with some other designs. And we're
+going to go ahead and fill that portfolio with some other designs. And we're going to go ahead and fill that
+portfolio with some other designs. And we're going to go ahead and fill that portfolio with some other designs.
+And we're going to go ahead and fill that portfolio with some other designs. And we're going to go ahead and fill that
+portfolio with some other designs. And we're going to go ahead and fill that portfolio with some other designs. And we're
+have from our Elysium nightclub. So we have a range of physical products as well as digital
+software and we're going to also look at some content creation possibilities as well.
+So let's go ahead and get started with our web design and take a look at how we can start making
+a portfolio for ourselves. I know there are a lot of portfolio sites out there already where you can
+aggregate other people's portfolios. I think it's a smart idea to have yourself somewhere out there
+as well but there's never going to be a replacement for having your own website where you can host
+your work exactly the way you want it and show off your design skills in that manner. For those of
+you who have some HTML CSS skills you may be thinking well you know I really would prefer to
+design my own and I'd ask you to maybe take a pause and think again about the opportunities we
+have to use AI here because they've really come a long way.
+And some of these website builders that first start out it is very generic specifically for small
+businesses. They've really evolved into a wide variety of tools and possibilities. And with AI
+we've seen a lot of smaller sites pop up that cater specifically to the development of a website
+through text prompt. And those are kind of fall into two categories. One is it functions but it
+limits you because all it really does is limit you. And that's what we're going to talk about today.
+One is it functions but it limits you. And that's what we're going to talk about today.
+And that's what we're going to talk about today.
+So the first one is it functions but it limits you because all it really does is work as a website and then you have to go out and get a domain and all sorts of other marketing things that come along with that or it's just vaporware.
+There's a lot of that going on right now. AI is super hot so everybody's tagging it on the end of everything. So there's a lot of confusion and I've sorted through all that for you and I'm happy to tell you guys that even though it's been around a while the site we're going to look at today Wix is actually still the best player in the game.
+There's a couple reasons why. First of all, it's going to be free. I know a couple times last session we were asking, you know, is this free? Is that free? So this one's going to be free for you. Obviously, you're going to want to upgrade at some point. But just to get started, it's free and very powerful. The next thing is it's got great AI building features. I know that there are a lot of other new sites out there that are promising AI with a snap. And I can promise you this does just as well, if not better. And we're going to see that in a second.
+The last thing is it's mobile optimized. And I think most of us know that a lot of the traffic that gets picked up is coming down through mobile. So if you're looking to impress somebody, oftentimes that first impression comes through on a mobile device. So we want to be quick, we want to be responsive, and we want to have design that's aligned and not slightly misaligned because it was originally designed for web.
+So Wix is going to do all of that for you. Plus, right now we're going to design a brand new website for your design portfolio.
+So let's go ahead and get started.
+So here's their free website builder. What kind of website are you creating? Well, there we are. Portfolio, right off the top. Excellent. Okay. We're going to just leave portfolio. Just leave it alone. No extras here.
+What would you like to call your website? So normally when you're designing a portfolio, kind of name it after yourself. Or if you have a brand name of your own, if you're working independently, you might put that there. We're going to put the name of our designer, Desi and Air.
+That's our designer for the day. So this will be the name for our website.
+And we're waiting. There we go. Okay. What do you want to add to your website? So we want to make sure we put a portfolio in there.
+For now, we're going to skip the Instagram feed. Actually, I'm so sorry. I skipped a big portion of this.
+I really wanted to go back before we even begin.
+Building this and talk about how we can use GPT to assist us in coming up with all of the things we want to put on our portfolio. So let's just jump back over there real quick. We can leave this here and we'll check this out.
+So I asked GPT before we got started. I said, I'm building a design portfolio. What are some important things to include? And it went ahead and listed all these out in just a few seconds. So we can quickly take a look here. Most of this I know you're going to know already, but it's very helpful to have this written out.
+right in front of you in case we forget anything.
+So cover, intro page, obviously.
+Personal statement, obviously.
+Contact information, obviously.
+High quality images, yes.
+Case studies, okay, that's interesting.
+Diverse projects, of course.
+Project descriptions, okay, we'll get into that.
+Take a look at those.
+Testimonials, ah, good reminder.
+Yeah, if you have those,
+make sure we're gonna get those in there.
+Resume, CV, mm, maybe.
+Skills and tools, maybe.
+Call to action, this one right here, very powerful.
+And this is what most people are missing on their portfolio.
+They're putting up pictures
+and then they're saying nothing after that.
+Whenever we put something out there,
+we have to make sure that we have a clear,
+consistent call to action.
+It's obvious what we want our visitors to do,
+whether that's to contact you for future work,
+to head to another site
+to see different types of work that you do,
+whatever it may be that you really want people to do,
+this call to action is the entire reason
+that your site exists.
+So we wanna make sure we have that upfront and available.
+Regular updates, well, yeah, okay,
+we wanna do that.
+Mobile optimization, talked about that.
+Wix does that for us, which is great.
+Navigation, yes, of course.
+Personal branding, okay, yeah, obviously we'll do that.
+Blog, eh, awards and recognitions, sure, if you've got them,
+let's put them up there.
+Personal projects, I don't know if I would recommend
+that one unless you really got something to show off.
+Links to published works, definitely.
+And an easy to use contact form.
+Yeah, we're definitely gonna wanna work on that as well.
+Easy to use, that goes back
+to our call to action.
+So you can see, GPT did a good job of summarizing
+what most of us already know, it's out there.
+But it puts a nice little list for us here
+and we can refer back to it as we're building our site.
+So let's go ahead and create that new site.
+We're in the middle of that.
+So we've got our portfolio we're gonna do.
+Chat with visitors, we could do that, that's very popular.
+We're gonna skip it for now
+because it's just a little bit more complicated.
+Forms, info, subscriber, payments,
+we could do that one as well.
+Let's just leave the portfolio on for now
+and we'll see if we can add some stuff later.
+I want you guys to see the design power here.
+Okay, start designing your site.
+Begin with a template, boo, we don't want that.
+How about get a custom built site?
+Yes, that's what I'm talking about.
+Okay, so now we get to see the AI magic at work here.
+All right, enter your email address, we'll skip that.
+If you guys got a logo, it goes right here
+and social links right there, okay.
+We can fill this in later as well.
+So we're just gonna skip that for now
+since we don't actually have any of this.
+And now we can begin choosing from some different looks.
+So how do we feel today?
+I wish that we could take a poll,
+but unfortunately we're just gonna have to take a guess
+that you guys are feeling spark.
+I don't know, yeah, we'll go with spark.
+Okay, and then it's just gonna give us some options.
+Okay, so here we have a few different options and layouts.
+It's already prepared for us
+and it's gonna include text as well.
+Yeah, we definitely want an about page.
+Remember our GPT told us to put a bio in there,
+so that will go in there.
+We want a contact page.
+Perfect, okay.
+All right, so here we are.
+So we've got our site
+all set up, ready to go.
+It's loading and boom.
+Okay, so we've got a hero image here with our name
+and then it has our ID.
+It just says My Work showcase,
+which will probably change to a button
+or some kind of hero image.
+It's trying to help you understand all the different tools
+over here,
+tools over here there's a ton we don't really need to worry about that right
+now just want to give you an overview of what it does for you so this is made a
+main page for us here and there's the about
+out page and I have no idea why that's so small maybe if we preview it that
+there we go much bigger and it automatically fills in some standard
+copy for you okay it talks vaguely but it's definitely something that you can
+work off of if you're struggling to come up with ideas
+what to fill in here of course you can always take this and then put that back
+in to chat GPT and say
+explain to the other person what they want to know and then you can actually
+on this for me please or add some personal details and say weave these two
+together and you can take what they've created here and leapfrog on to GBT and
+then back over here again where we can quickly change the text if we want to
+and just add or copy right in here whenever we're ready okay so now we've
+got ourselves a home page a contact page
+and we can fill all this information out I'm sorry this is for them to fill
+out right here we'll change this up for you later
+for our designer we would put that in there now what we're not seeing here is
+we're not seeing the portfolio
+you
+can see here we've got a portfolio which unfortunately for one reason or
+another Wix decides that it wants to put somewhere else so I'm going to show you
+guys where that's at okay portfolio so what we can do here is on the side this
+is all about our our website here all these lots of different tools for
+marketing and things like that you can check that out later I highly recommend
+checking that out later on so it's totally free to use so if you're not
+using something like this already I definitely recommend getting into it but
+let's say that we have a new project because we're gonna create some stuff so
+let's add a project and our objective today is to do a couple things for
+Elysium so we're gonna take a look at Elysium's give me a second here typing
+in speaking is hard for me we're gonna take a look at Elysium's interior and we're going to choose some products to design that are in the
+from inside the nightclub itself. This is a quick description where we'd fill that in. It's going
+to automatically add it to your portfolio in a beautiful setting. So you don't have to worry
+about the design of that as well. And then it's going to want to know what the type of project
+was, when you did it, where you did it, all sorts of things like that. And we can fill that in later.
+And the last thing you want to do is to upload the media. And we haven't generated that yet,
+so we can't do that yet. But we'll come back to that. All right, cool. Project is in. So it's
+empty now, as you can see. But what we can do is we can say show selected. And we can add it to our
+site. Just a second, it should be there. Here we go.
+Okay. Configuring. Shouldn't be too hard since we have no items in there. And now you can see in
+the navigation bar, we have home, about, contact, and portfolio. And if you want to navigate over
+there, home, about, contact, and portfolio. So my portfolio, welcome to my portfolio. We can
+obviously change this text if we want. But it's just standard filler for now that isn't lorem ipsum.
+So we're already a step ahead of the curve here. These are the projects that were in there
+previously. And they're just sort of filler space. And just so you can see what it looked like when
+you work on other projects. So the one on the left is the one we'll be building today. And the ones
+to the right and below, you can imagine, are some previous projects that you've got in your
+portfolio that you'll upload at some point in the time, in the future. Okay. So let's talk about
+where we're going to get our content for this. I did mention that we were going to look at
+designing some products for the Elysium nightclub. So let's jump over to basically my favorite tool
+right now, which is called Night Cafe. Night Cafe is fantastic because it's an aggregator of all of
+the different generative AI models out there. So you've got stable diffusion, you've got DALI,
+you have mid journey, you have pretty much everything. The new one they've got here,
+they're kind of showing off a little bit. But they're pretty much the same as the old one. And
+they're kind of showing off a little bit. But they're kind of showing off a little bit. And
+they're kind of showing off a little bit. And they're kind of showing off a little bit. And
+you've got Adobe方, the CIA stronghold, you've got Agile 3D cure it, they're going to show you
+to every single project and event. So I just wanted to make sure that those identified
+with the D Ariel, those of you that are following us are fine, we want to make sure you're
+getting the big bucks online and go out there and check us out on Facebook and Twitter.
+Our website is應hch determining that the derpas that we've others have been 1962,
+they have the Flabby R. Tree that we've already took out from them.使 Joshua Klein in our
+single day they give you five free ones so you can you know generate at least an
+image a day if you want to and then you can pay for more credits if you want to
+you know do more of these but I found so far that you can usually get away with
+just the free stuff so I've got 19 credits because I don't use it every
+single day and on top of that the new SDXL is here and they're offering you
+know a couple of free creations with that so we're gonna try that out so the
+first thing that you'll see over here is of the whole setup the models these
+are all the models that they have listed stable diffusion DALI and then they have
+their own that they have kind of deprecated over here and so SDXL is
+their brand new one so we'll be testing that one out today but each one is a
+slightly different it may give better results or worse results depending on
+the effect that you're going for so I definitely recommend you try them
+all out
+but on top of these different models which you can try night cafe is great
+because they have different styles as well and what this will do is it
+actually appends the keywords that you're looking for desperately you're
+googling around and saying what keywords do I use you know which artist
+name things like that so it will take this image for you and say okay you
+click this button and we will append all of the keywords that have already been
+found to
+successfully create images that look like this. So if you want a hyper real image like the one
+you see here, Night Cafe has already tagged all of the keywords that they found to reliably
+reproduce hyper real type images. And so we're going to try that out. I've actually done a
+couple already. So I'm going to show you in the text prompt what I put in and then I'll show you
+what came out of it and then we'll do some live right now and see what happens. So the first one
+I did was for the lounge portion of the nightclub. If you remember, there were three different
+realms in our nightclub that Copernicus had imagined. And so I put in something for the
+lounge and all I said was a space themed lounge. And I chose the vibrant and SDXL settings.
+And then I hit the create button.
+And it produced for me this image right here that you see. We'll take a look at this for just a second.
+So this was its vision. I liked it. I thought it was pretty close to what I had in my head. And it's
+not obviously if you stare at it very closely, you can see like what is this weird swooping thing.
+It doesn't quite make sense. The longer you stare at it, you can start to see the pieces that are
+falling apart. So it's not going to create a final version for you in most cases. But what it does do
+is quickly align everyone on your team around a singular vision. And it brings to light some things
+within the design process that maybe you've missed out on. Like, you know, who will be designing the
+lighting? Who will be designing all of the furniture? Who will be designing the menus? Things
+like that. And so you can quickly get a very concrete sense of what the space is going to look
+like and to begin to work through the design thinking process on a variety of different things.
+So I've already got a couple of ideas for us on what we might design. The first thing, though, that
+we're going to do is we're going to go ahead and download this image.
+It's over here now, and we're going to dump it into our
+computer.
+We're going to dump it into our portfolio. So let's go back here. Jump out of our website. Oh,
+actually, I didn't need to do that at all, did I? Okay, we're going to come back to our products.
+And I want to upload media. Okay, this is my latest download. And we'll put that in there.
+Okay. Now, title, I can change all that other stuff.
+Later, if you want me to. But you can see how easy it is to quickly upload the image that I just created in
+seconds. Okay. And so now if we go back to our editor, I've got too many of these open. We should
+see any second now the updated version where that picture will be in our portfolio on our website. This isn't
+live yet.
+So don't worry.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+worry if you've made a mistake you put something in there you didn't want to
+it's unpublished as of yet so we'll publish that at the end so you'll be
+able to see that alright so let's jump over to our portfolio and whoops did not
+update uh-oh what happened there oops I didn't save it that's what happened
+there okay all saved let's refresh
+waiting waiting waiting
+okay portfolio and there we are okay so so it begins we can see that we're
+beginning to build this portfolio here and
+we're going to go ahead and go ahead and go ahead and go ahead and go ahead and
+go ahead and go ahead and go ahead and when you go to the preview version where
+when you go to the preview version where
+when you go to the preview version where you can click on things as if it's the
+you can click on things as if it's the
+you can click on things as if it's the live-action version you'll see Elysium
+live-action version you'll see Elysium
+live-action version you'll see Elysium products hover over lightly and then it
+products hover over lightly and then it
+products hover over lightly and then it will automatically take you to a full
+will automatically take you to a full
+will automatically take you to a full page dedicated to all the images that we
+page dedicated to all the images that we
+page dedicated to all the images that we will eventually put into this project
+will eventually put into this project
+will eventually put into this project and if we had put a description it would
+appear here as well. So we're already quickly building our portfolio. So let's jump back to
+Night Cafe and see what else we can make. Okay, so this will be a first shot at this. No idea what
+will happen, but we will find out together. The first thing I thought we might want to take a
+look at is some of the furniture in here. So I thought maybe we could say something like
+elegant and futuristic furniture for a space-themed nightclub. Okay, so we've got our model set,
+we've got our style set, and here's our text prompt. We don't know exactly how this will work,
+but we will find out in a second. All right, and we're creating.
+It doesn't really take very long for it to do this either. It should be out in just a couple
+seconds, and we'll see what happens.
+Interesting, they chose stools. Hmm, okay. So it gave us a couple of stools. Eh, I'm honestly
+not too impressed with this one. Let's try, just give us, we got a little time here. Let's
+try, uh, space themed lounge and let's be more specific about, uh, the furniture. Let's
+say we want couches and we'll try again. Still very interesting picture. Sparks a lot of
+ideas for me. Um, we'll just see if we can get a little bit closer. It's also possible
+that our style, we might choose a different style.
+Okay.
+Style, perhaps we should have gone with the hyper realistic on this one. So we'll
+see what comes out. Wow. Okay. Now that's curious. Not as elegant as I thought it would
+be. Uh, but still interesting. Did they put a logo at the bottom there? Very interesting.
+Okay. But I love the wall in the background and if we had some more time, we could tinker
+with this, get the style exactly right. But unfortunately we've got to keep it moving.
+So we're going to take it for now and we're going to add it right on in to our, uh, our
+portfolio. So here's our next file. There's our furniture. Doesn't really match our lounge
+style from the original picture, but like I said, we could get a closer match if we
+had a little more time.
+This is mostly fine.
+It's mostly just to show you how easy it is to build the portfolio. All right. So next
+let's look at what it might be like to, uh, design some uniforms. So obviously people
+working in the clubs, they've got to be dressed a certain way. So I thought maybe we'd take
+a look at the clothing style. So let's replace couches with uniforms for a space themed lounge
+and we'll see what we get.
+Uh, let's say we'll try something different this time.
+Um, because we've already seen what that other one looks like. I'm interested in the, uh,
+well, let's see. I don't really like those. Steampunk heavenly. No. Let's try a, uh,
+artistic portrait and see what we get.
+Okay. Here we go.
+Okay.
+Okay.
+Okay.
+And pretty soon it happened.
+Any second now. There it is.
+Okay. They put them in full spacesuits. Interesting. But the clarity is amazing. Um, the detail.
+Yeah.
+It's pretty great, I think.
+It's definitely a sketch worth taking.
+I think we can keep this one.
+The orange is interesting.
+I never seem to get the elegant there, at least not for me.
+But I still like it.
+Very futuristic.
+So I'm going to move forward with this one.
+And we're going to edit and add.
+Okay.
+Upload it.
+Boom.
+Done.
+Okay.
+Save and close.
+Great.
+All right, let's do one more, try out a different style.
+And we will see what we get for our last product design.
+I thought also it might be interesting to see some cocktails for our lounge.
+See what kind of glasses, interesting, cool containers we might come up with.
+See if we can come up with anything space-themed.
+So I thought let's see what we get if we ask for a cocktail.
+So let's type it out.
+Let's type out here a space, let's keep it real simple, themed cocktail glass.
+Let me spell that.
+There we go.
+Okay.
+And I'm interested in something hyperreal.
+This is a very close-up picture of an object.
+So I want to see what the hyperreal looks like.
+And let's go ahead and create.
+Very interesting.
+I love it.
+It gives me a lot of ideas about what kind of liqueurs and alcohols we could use for this glass.
+The hyperrealism is fantastic.
+And I think it makes a great addition to our portfolio.
+So let's go ahead and dump that in there.
+And we will add once again the latest.
+All right.
+Coming along nicely there.
+Okay.
+So that is our products.
+Save and close.
+And now what I thought we might do is,
+take a look at some of the digital software and UI design type opportunities we have for using the newest AI tools.
+This one is going to use a slightly different tool, which we'll get into in a second.
+But first, let's create a new project for what we're building here.
+We'll call it U Elysium UI slash UX.
+Okay.
+And we'll skip all that for now, and we'll just leave it.
+Okay.
+So there we see it's blank.
+And if we check the website, it'll appear there as well.
+And we're just going to go ahead and dump some pictures in there before we take a look at it on the actual site.
+So let's jump over to our design tool for UX and UI.
+This is called Figma.
+Figma is also free.
+Wonderful.
+I'm doing my best to use all of the free tools for you guys.
+you guys. And it's a design tool many of you have probably used already. And what we want to do is
+show you how to use AI to the best of its ability to create for you. So if you see on the left side
+of the screen here, I've actually already done a part of this. I put in the prompt from this plugin
+here. So if you go to plugins, you'll have to go to find more plugins when you join. And you're
+going to type in wireframe designer, wireframe designer, you can see I put a bunch of other ones
+in because I couldn't find the exact one I wanted at first. So be careful to put in wireframe
+designer. And once you have that one, pull it up. And I simply typed in an app for a space themed
+nightclub. That's all I put in this and it gave me what you see on the left here. So I thought what
+we might try to do now is to
+create the remaining pages for our app. So I'm just going to go ahead and continue on by asking it to
+create the events and the chat section for our app and see if we can get this whole wireframe up. And
+we'll put each one of these images into our portfolio. So let me type it out here. A chat page
+or a space
+themed
+app. See what we get. Now you notice here, it says nine designs left. So this part is not free,
+unfortunately. There's a subscription for that. But let's see what we got here. Still drafting.
+And you can see wow, it's going to do the whole
+Jesus. Okay, it did the whole thing here. So I wish I could zoom for you guys. Give me a second to see if I can zoom in.
+Okay, so it went ahead and not only did it build a chat feature, global chat, friends, spaceships, I'm really not sure what that could be. But I'm excited. Maybe that's something brand new we can make up for the first time. News.
+Okay, so we have news and sightings. You know, I'm guessing that's probably going to be something for the club itself.
+We can put in there. And then we have our
+reviews. A little section for reviews in here. Alien sightings, meteor showers, space missions, perhaps those are branded type events that we can put in later. Or perhaps we don't like it. Obviously, we can delete anything we want in here. If you notice, all of this is editable. All of this is removable. Whatever we don't like, whatever we don't want, we can just get rid of. So that means we can do YouTube. And that's basically it for today. Thanks for watching. I'll see you guys in the next section. Bye bye.
+rid of. All of it is rearrangeable. So this isn't a static image in any way, shape, or form. Every
+single one of these icons here is completely interactable and movable, everything you see
+there. So once you've got this, you can go ahead and just play with it all you want. And then,
+you know, maybe kind of like a little Instagram feed, they went ahead and put everybody's images
+as well as the beauty of the universe never ceases to amaze me, heart eye emoji. Unbelievable level
+of detail. And just look at the organization of all of this. I mean, this is, you know, again,
+each one of these is an editable feature. So you can do anything you want with this.
+But at the very least, it gives you a really great basis to start from. And again, bring
+everyone together in alignment around what it is we actually want to see on the chat side of this.
+So let's do this one more time. And then we're going to copy these images over.
+And put them in our portfolio, because we just designed them. So one more time,
+let's do our wireframe designer. And we'll say we want an events page
+for a space themed, did I say lounge or nightclub last time? I'm going to say
+nightclub this time.
+Okay, let's see what we get. Oh, you put it on top of it.
+It's okay, I can just move it. Let's wait for it to finish. Okay, so let's see what we got here.
+Okay, so we have club name, right? We can edit that. Actually, let's go ahead and do it now.
+I'll just change that to our club name. Beautiful. And upcoming events with an image and the
+date exactly like we'd want. And then of course, some reviews beneath it. Everything you'd want to
+know about it, whether it's a live DJ special event. And then here we have the posts that we
+saw from the chat section in a smaller version, followed by, of course, and what's most important
+by tickets and RSVP. Okay, so let's take this page here and shift it over so it's not on top
+of the other one. And we'll slide that down. Okay, so here we have at least one page. And then we'll
+have at least three wireframes for an app for our club. So we've got some uniforms, we've got some
+furniture, we've got some cocktails. Now we've got a whole app here that we've wireframed up. So
+let's get this on our portfolio as well. Give me just one second to export these. Okay, I don't
+think we need to go too much further. Just get just
+that. Oops. Why'd you do that? Okay, skip it for now. All right. So what we'll do here is we'll take our
+first frame. I'm just going to copy these real quick rather than exporting them. Because that's a bit
+easier for me. I have exported them. It's very easy to export them. It's just want to keep the flow
+going for you guys.
+So I'm just gonna do it nice and quick like this. Okay, just so we get the idea of how it will work.
+Okay, last one. Here we go. And RCP by tickets. Okay. Great. All right. So now we can hop back
+over to our
+RCP by tickets.
+Let's go to our UX UI project and upload our images. One, two, and three. Boom, done. Okay, those look like
+pretty terrible resolution. No, maybe they're cleaning up a little bit. Okay. There we go. Good. All
+right. So then we can save and close. And we've got that in there. So let's jump back over to our actual
+website.
+And we will see that it's in there. So you guys can see we've got both. And just come back to our portfolio.
+And boom, there we are. Okay, so here we have the club itself with the products inside it, and then the UX
+and the UI. Okay, so that front picture there probably we can improve that we definitely want to do that. But this
+is pretty good looking so far for our products portfolio.
+Okay.
+think we're doing great work here considering we just did this in you know five minutes time
+so let's head back to the portfolio let's get a look at that ux ui oof yeah that's what happened
+there uh oh looks like it's glitching out okay i'm not sure what's happening there but it doesn't
+want to open it i'm sure it will uh later sometimes it just runs into little bugs but
+we'll check it out later let's move on to our final design category we're going to look at
+some content for marketing and then for this one we're going to use two tools we're going
+to come back to night cafe for a little bit of content and then we're actually going to use
+canva canvas got a brand new feature unfortunately this one is not free
+it is uh it is part of their premium
+service or whatever so it's like a monthly subscription i don't remember the
+the cost off the top of my head but um you know it's not going to be so much hopefully
+your company has it or you might be willing to spring for it because i think
+this particular tool is pretty great so let me
+show you what we're up to here um i
+started
+out with an idea that we might want to advertise the club you know we've got the club we've got all
+the uh drinks and the uniforms and all the furniture um we've got the app ready to go
+so maybe it's time to get the word out that we've got events happening so i thought let's
+start with an instagram ad and i came over here and i chose the uh vibrant one and then
+here i typed in i just typed in an ad for a space themed
+nightclub and it didn't really give me an ad but what it did create i thought was pretty interesting
+so this was the image it generated which i thought was very striking very beautiful and i thought
+yeah i could probably get a couple eyeballs on this on instagram so then i jump over to
+canva where i use their brand new tool i can't remember what they call it exactly but if you
+just google canva you'll see that it's a brand new tool
+canva ai design it will come right up to the top for you there and then you just wants you
+to drop the file in so i went ahead and i dropped this file in already so you guys could see
+immediately what it does oh there it is try magic design yeah so magic design will automatically put
+that image in a bunch of different designs for you so you don't have to even worry about
+laying this out not only will it do this for you in a bunch of different designs but we can choose
+from styles different different styles and they have whole whole brands
+including all of the different colors and all of the different fonts that you
+can you can use so let's change this up and go with something modern and see
+what we get here okay I don't like that one too much this is interesting that's
+kind of cool each one of these is not in the exact
+format that's one of the things I don't know if we can do is filter it for size
+you know so I know we want to post on Instagram so I don't think we can do
+that yet but we can try something like Elysium karaoke karaoke night and then
+we'll say we'll add that to the results and there we have it popping up in a
+couple of places
+okay so here we have a decently square one and we can customize this template
+and boom we're off and running so we have some text already it's already
+lined up this one's pretty basic actually don't know that I think this
+one really helps us with our case too much but we've got a couple more to go
+so we can just download this one for now and maybe not our best work but
+still pretty eye-catching let's just say
+about that one okay so that's the next one that we just finished so it'll be
+almost right around August what's tomorrow 12th okay so that's the date of
+our karaoke night and that'll go up on Instagram okay so we will download that
+and PNG and let's down it okay all right so then we jump back over to
+our project here time for a new project and this will be the final project so let's
+marketing content and once again we can skip these for now and we'll upload
+okay
+so there's our first piece of marketing content
+okay it's going to upload in the background perfect
+okay hopefully that shows up when it's ready let's jump back over to
+canva and we will move on to our next one here so i also
+thought we might want to make an invitation so let's come up with
+something that we can put in to so
+instead of an ad how about we say an invitation
+and we'll assume this is like an actual physical invitation
+that we're gonna give somebody we're gonna stick with the same one here
+and
+And then let's choose something different, something way out, totally different, since
+we're just testing this out anyway.
+Probably wouldn't do an invitation in this style, but, you know, let's see what kind
+of accuracy we can get out of this.
+So let's go with anime, we'll do an anime invitation for a space-themed nightclub.
+And see what we get.
+Okay, while we're waiting on this one, let's check back here with our project, make sure
+this actually uploaded up, that's what I was afraid of.
+Okay, there we go.
+Perfect.
+Okay.
+All right.
+you
+you
+save and close okay now we're up here we've got our first bit of marketing content
+let's jump back over here that's an interesting space themed anime type invitation obviously this
+will need some text
+and some context but you know an eye-catching image nonetheless and let's see if we can use
+our canva magic design to work with that okay so here we go got our next file
+and we'll see what we get
+oh forgot to change our headline
+okay let's see what do we like here
+very interesting look at this one it actually put
+a question on here about the name of the first man to set foot on the moon
+hmm cool i don't know that that necessarily fits our goal of making an invitation but i found it
+interesting to see what we get here so let's see what we get here so let's see what we get here
+interesting that it added this entire question space themed all by itself so you know
+need for effort on this this thing so we'll stick with that
+and we'll say something like you're invited maybe we'll slide it down here
+oh
+i don't like that let's do this uh get out of here sorry about that guys
+i'm kind of making it up here there we go okay and
+okay
+okay
+okay so what we've got here you know probably wouldn't really do this in real
+life but it certainly an interesting combination we've got a little quiz on
+top of an invitation for a anime background of a nightclub so definitely
+sparking some ideas here for sure Oh publish straight to Instagram no
+thanks not now we'll worry about that later so let's download this and we'll
+get it up on our portfolio okay so this is gonna go to the portfolio and while
+we wait for that let's do our final one here we're gonna do a poster that we'll
+actually physically put somewhere so let's see what we can get in terms of a
+poster last one say a poster
+poster for a space theme nightclub and remember I'm just doing the most basic
+of prompts okay it is appending the style and saying things like vibrant and
+if we actually click advanced mode here it will show us what happens when I
+select artistic portraits so I'm sure you guys want to take a look at this
+here a poster for a space themed nightclub is what I put in and then when
+I click artistic portrait it says head and shoulders portrait 8k resolution
+concept art portrait by Greg
+ski and so on and so forth so you can actually edit all of this in here if you
+want you can click multiples of these eventually it says too many words you
+can't have that many but you can you know pick and choose from a couple of
+these different ones if you even really wanted to so you know I'm just starting
+with an extremely basic prompt a poster for space theme nightclub there's a lot
+more detail we could put in towards like angled designs shapes all sorts of
+things like that but I'm keeping it just real simple for our demo right now
+okay so we're going to stick with a poster for a space themed nightclub and
+let's go ahead and choose this color painting one here see what this gets us
+and we will they did also offer you the opportunity to choose a start image I
+have used that a fair amount I haven't found it too useful either it's not
+different enough to be valuable or it's too different to
+look exactly like you want so if you choose an image like let's say I want to
+you know spaceman with headphones on for my DJ it doesn't it hasn't yet quite
+gotten there yet but if you just ask for a spaceman with headphones a lot of
+times you'll get exactly that so starting with the image I haven't found
+too helpful yet but you can also change the runtime this will increase the
+likelihood that your accuracy will increase as well and you can change the
+aspect ratio so since we're doing a poster let's go with three four and the
+overall prompt weight sliding this over here to the far right will ensure that
+everything you put in there comes out exactly as you've asked for it even if
+it sacrifices some of the visual integrity of the image and going far to
+the left means it will loosely take those words and then create something
+kind of like it so I usually leave it around 50 to 80 depending on how
+you want to use it so I usually leave it around 50 to 80 depending on how
+how accurate or how clear I need it to be but a lot of times I leave it and let
+it you know come up with something on its own like the spacesuits or that
+couch that we made all right so let's go ahead and see what we get
+okay this is going to be our last one and while we wait for this one I'm going
+to jump back over here
+and we're going to add in our latest bit of marketing content upload so this
+was our invitation
+hopefully that loves there we go
+save and close ok and then let's jump back over to 9 cafe
+whoa okay so I I'll
+I love inf br 然後讓我們比較多影片看到它的非常美的
+it. It's not very elegant, but I didn't ask for that this time around. So obviously we've got a
+different interpretation of space themed. But I think it's pretty cool, very interesting design.
+It's caught my eye. Obviously these words mean nothing, but we might be able to block that out
+on Canva if we really wanted to. We could take a deeper dive into that and, you know, just cover
+over with a block of color that matches the back here. We don't have time for that, unfortunately.
+We're almost out of time today, but we do have just enough time left to drop this in one more
+time, get this up on our portfolio, and then take a look at everything we've done. Okay.
+Let's see where we're at here. And this is for a physical poster.
+I'm still using karaoke nights, so I'm just going to skip that. Oh, wow. So here they have a
+physical poster. That's very interesting. Okay.
+Album cover. That's pretty cool. Oh, it looks like they really haven't done too much with this
+one. I'm a little disappointed in the style choices that they've made here.
+Wishing maybe we could change that up. Let's clear that out and see the results,
+see what else they might give us. Maybe the image itself just really isn't a great fit for
+anything else. Oops. So we have invitations, phone wallpaper, and then we've got this poster
+here. So since we were going to do a poster anyways, let's stick with this one. People can see what it would look like.
+People can see what it looks like.
+People can see what it would look like.
+People can see what it would look like.
+People can see what it would look like.
+like if you made a poster we don't need that we'll put that there obviously that
+doesn't look great for now but this is just quick and dirty so we can get
+something up okay here we go head back over to our projects this will be our last
+upload and we're all set okay so now we can head over to our website let's
+refresh
+give it a second here almost done
+okay let's preview our site here so here we have finally and completely the name
+of our designer a little bit of front page action obviously we're going to
+update these to some of our portfolio picks but it's pretty easy to do and then
+we have our about which we can use chat GBT
+to update here if we really want to contact which is great and finally and
+most importantly the portfolio now these buttons can be changed around if you
+want that so here we have our lesion products our
+Elysium UI UX and some of our marketing content let's see if this pops up there
+we are you see me you're invited and it's not showing the other one oh okay small glitch there but there is some
+not showing the other one oh okay small glitch there
+But it does go. I promise it normally works pretty well. It's not usually one of those sites that causes a lot of glitches. So I'm just missing that today. But otherwise, you can see it's ready to go live. And so then we push it live. And there it is. So we are here. We're live. We built a portfolio. We filled it with content. That took me about 50 minutes. And I just built three different projects for this nightclub.
+So you can see now how quickly and easily we can at the very least get some prototypes up going, if not some really great content for Instagram and some really cool visuals to help bring the team together.
+For functional day-to-day design, I think Figma is going to win just because you can really take this and move all of this around.
+And again, Night Cafe, if you're looking for quick images with a lot of different creativity.
+You know, we came up with some great stuff here in just a short amount of time.
+Canva, I'm still, you know, thinking you guys are probably using this for a fair amount of other stuff.
+So we're trying out for now their template, their magic design tool here, which is, you know, it's okay.
+It's not my favorite, but I think it gives us a place to move forward from.
+And it's brand new, so hopefully it improves over time.
+Okay, and I think those are about all of the tools that we've got time for.
+I know we could have gone way deeper into that, and we could have used ChatGPT a lot more to ask questions, how to improve all of this stuff.
+But I hope you guys got a lot out of this.
+Thank you so much.
+Thanks a lot, Fast Nick.
+And thanks a lot, President Nick, for making that the demo.
+And yeah, here we are towards the end of the session.
+Anyone, if you have any doubts, please feel free to set them up in the Q&A box.
+We would only be able to take a few of them before we announce the case, because we're already running a little late for today's session.
+Okay, seems like everyone got everything today.
+Yeah, no questions to ask.
+Thanks a lot again, Nick, Paula, and Holly for today's session, and for being quite active in the chat, helping everyone with the queries in between.
+So let's get started with the case announcement then.
+So I'm just sharing my screen, and you'll be able to see the case assignment.
+Don't worry, we will also be sharing this in the chat and in the motion hub later, so that you don't miss out anything.
+So basically, the assignment, the case for the series is very...
+Very, very simple.
+You just are needed to create a website using a minimum of three AI tools.
+What if you want to create more?
+Yes, you can.
+But a minimum of three AI tools is what is needed to create a website.
+This website can be any website as per your own choice of theme.
+It can be an e-commerce website, your own portfolio, mobile app, software, nonprofit, social media, or literally anything.
+Right?
+And the website needs to contain at least three relevant tools.
+For example, the hero section, that is the initial landing page, what products or services are being offered, features about you, about the team, about the organization, or can be, there can be any other sections as well, but there should be minimum three sections that you come up with.
+Okay.
+And there will be bonus points for using up as many AI tools as possible, or designing more than three sections.
+There are a little bit guidelines also that have been attached up here.
+The most important that I would like to share is.
+Do remember to add up your full name and the hashtag towards the end of the website.
+This will help us ensure that this is your own original creation.
+And for this series only, right.
+And you're free, feel free to discuss with other participants to discuss the design ideas or discuss with your colleagues or anyone else.
+Right.
+And yeah.
+And in case, if you get stuck up somewhere, you can reach out to me on email or on Slack.
+As well.
+I'm sharing the link to the case study here in the chat, as well as you'll also be able to find up in the notion doc.
+So in case if you don't see that here on chat, you can find it up in the notion as well.
+Okay.
+Yeah.
+If there are any quick questions about the case study, feel free to ask them around.
+I will give you a minute to soak this in before we call it a day for today.
+I will, I will share this form.
+Yeah.
+So I've already shared the case study.
+The submission process is easy.
+There's simple Google form where you just type in your name and email ID, the same email ID with which you registered so that we can track that we have already registered or not.
+And the deadline submission is Monday, August 14th, 1159 PM Pacific time.
+And the top submissions get featured on the demo day on Thursday, August of 17th.
+The deadline submission is Monday, August 14th, 1159 PM Pacific time.
+The deadline submission is Monday, August 14th, 1159 PM Pacific time.
+The deadline submission is Monday, August 14th, 1159 PM Pacific time.
+And the result.
+So what happens after this is all the submissions get checked out and the top 10 submissions will be reached out via email.
+Usually the top five get to present their case study live on the demo day.
+So you will be getting an email a day prior if you're shortlisted as top 10 or top five.
+And you'll be allotted a certain time interval in which you can present your case in front of everyone.
+We would have all three.
+We would have all three of the speakers, Paula, Nick and Polly would be there to, like, let's say, see up your case studies, life, critique them as well as share recommendations, what could have been done better, what more AI tools could have been used or what you could have done better.
+And yeah, the case study is to be done individually, not in groups.
+You can definitely discuss it out with others in terms of design or in terms of what you want to do.
+But ultimately, the submissions are to be done individually.
+Thank you.
+Yeah, and someone is asking it up on a personal chat.
+You are nowhere required to opt for a paid AI tool.
+You can do this case study entirely using free AI tools.
+No need to even like, let's say, go for a website builder.
+If you want to create it yourself, even in a Figma file, that's perfectly fine.
+You want to use any other software like.
+Frame Overflow, you can do that.
+You can use any of the software that we've covered that are in the notion hub or that are not in the hub as well.
+OK, so we can use any software you can use any tools and know where you're required to go for a subscription or a premium plan, you can entirely do this using free tools, free features out there.
+OK.
+OK.
+OK.
+Someone is asking about Webflow.
+So we actually did a course on Webflow
+when we taught how to use Webflow.
+This I'm sharing the link to the recordings for the classes
+for that in case if someone is interested to learn Webflow,
+they should give you good enough knowledge
+to actually create a website using Webflow using the free plan.
+There you go.
+Yeah, you can create up a second portfolio
+or a second website using free version of Bix as well.
+Okay, yeah, that's it.
+I am not seeing any more questions.
+Can you use existing, can you use the existing site
+and have it come for the submission?
+Yes, you can.
+But I would say, see, it would,
+it should be very honest take from your site
+that at the end you're learning something out of the case, right?
+If you're able to learn different AI tools
+because the end goal here is not to either spoon feed you
+or let's say take a stick around and make you learn things,
+but you should try learning things hands-on.
+That's the main goal of the case study here
+so that you get your hands dirty,
+you get to learn the AI tools
+and that is what it is all about.
+That's the very reason why we're mandated
+at least three times a week.
+Three different AI tools, three different sections
+so that you get to go inside and learn yourself.
+Okay, so I see someone is still asking for the resource hub.
+So this was emailed to all of you in the onboarding email.
+I'm sharing it again here in the chat.
+This is the Notion resource hub.
+This is also mentioned in the case study here.
+On the second point, exclusive resources, session decks and recordings here.
+All the recordings, decks and different AI tools,
+summaries, et cetera, are already there in the Notion.
+You can anytime go there, have a look at it if you want to.
+Okay, yeah, that's all for today.
+Thanks again, everyone, for joining in today.
+I hope you had a great time today.
+Thanks again, Polly, Paula, Polly and Nick.
+Any last words from you before we end up today?
+Thank you so much, everyone.
+We appreciate you coming back today for allowing us to try it again with this AIRmeet.
+And we have enjoyed the chat with you today.
+Thank you.
+And we look forward to seeing you next Thursday.
+Yeah, thank you.
+Have a great weekend, everyone.
+See you.
+Bye.
+Bye-bye.

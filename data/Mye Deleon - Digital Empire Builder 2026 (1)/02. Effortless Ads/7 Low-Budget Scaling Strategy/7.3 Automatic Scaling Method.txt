@@ -1,0 +1,81 @@
+# language=en
+# probability=1.0000
+
+Okay, so the last method to scale your ads is the automatic way.
+If you don't want to go inside your ads manager like daily or weekly to change the budget and you notice that your ads are performing, you can do this strategy.
+But I've got to say that before you start doing this, don't do it if your ad is fairly new, like it has just been running for a week, a month.
+If you want to do this, your data, your ad has to have enough data so that the AI could adjust better for you and could perform better.
+Okay, so if you want, let's just put a tick box on the campaign that we want to run this rule and go to more on this section and then click create new rule and create a custom rule.
+So for this rule, when you are doing.
+Doing an automatic scaling, you don't want to go for the 20% like the slow and steady strategy that we did earlier.
+You want to use an even lower percentage to set your budget daily because the adjustment to this one is not going to happen every three days.
+This is going to happen daily.
+Okay, so what we're going to set up is we're going to set up a rule where we increase our ad budget daily depending on how the ad performs.
+So in this case, we will use the 3%.
+Rule, okay, so you could say 3% you can say 3% increase budget rule, so you know exactly what this rule is about, you can apply it to one campaign, the one that you select, or you can choose all active campaigns.
+So in this case, I only have one active campaign, but if you want to use all active campaigns and run this, you can do so, but if you just want to run this on one particular campaign, you can just click one campaign and for the action, this is where you got to be careful.
+For the action, turn off campaign is not something we want to do, we want to increase the daily budget, and we want to increase it by 3%.
+But remember, if you want to increase the daily budget, and you don't want to do the percentage, you can also run it with exact amount.
+So let's say you want to increase the budget by $2 every day, but the percentage is a lot safer because we can really control that it's just increasing with a 3% budget daily.
+So it's safer.
+It's not.
+It's not going to shock the system, it's not going to shock the algorithm, and it will allow you to increase your budget slowly and steadily without affecting the performance of your ad, without getting it back to the beginning, like in the learning phase, okay?
+Now, you might want to set a budget, daily budget cap.
+So for example, I want to go to over $500 or over $1,000 for this budget, the only maximum daily budget that I can.
+So for example, I want to go to over $1,000, the only maximum daily budget that I can.
+So for example, I want to go to over $1,000, the only maximum daily budget that I can.
+Go for as high as $1,000 budget.
+So I would use $1,000 daily budget because I want to reach $1,000 daily budget, okay?
+So you can set the daily budget cap if you want.
+Now, for the frequency, once every 12 hours, you can do that.
+But if you do this, that means the budget is going to increase every 12 hours, and this is way too frequent.
+So again, we're just doing this daily, so once a day.
+So increase the budget.
+Once daily.
+But this rule has to meet certain condition for it to apply, okay?
+Which means that the ad needs to perform first before we can increase the budget.
+Because if you're increasing the budget just for the sake of increasing the budget, but it's not performing for you, why would you even do that?
+Okay?
+So the ad needs to perform.
+So the first rule of performance that we could implement is the cost per result.
+Okay?
+Our ad should not spend more than what we are selling.
+So for example, if I have a $37 product, my cost per result should be smaller than that, so I can make profit.
+So let's say my cost per result should be smaller than $30 per day.
+So I could add that.
+If my cost per result is $30 per day, you can increase the budget to 3% daily, okay?
+Which means that every result that's better than that.
+And if my cost per result is $30 per day or smaller, the ad keeps getting incremental increase in budget.
+Now, I will keep this lifetime impression.
+The default is 8,000 lifetime impressions.
+I'll just keep it because that's the default that Facebook will set.
+It's totally fine.
+But for the time range, 37 months maximum, that's way too, like, broad.
+Let's select.
+You can either select the last two days or the last three days.
+Okay?
+These two are the safest.
+The reason why I don't select the last seven days is because remember that the cost per result of your campaign will average these days, okay?
+So if you're running the last seven days and the cost per result is averaging to 25, it will get the performance on all those days.
+And what happens with that is there are days where it doesn't even perform.
+The ad doesn't even perform, but you're still increasing the budget because you're covering for the days, even when it's not performing.
+So you want to shorten these time ranges as much as possible, as closely as possible to your incremental budget, okay?
+So if it's once daily, you could pick the last two days or last three days.
+Normally, the last three days gives us enough data.
+So the last three days would be a lot better, and it would make better sense to check for the average of those three days if they are performing and the cost per result is below $30, okay?
+And then for this, because the action frequency is once daily, we're also going to schedule it to increase the budget daily.
+This is default, so when you select daily, this is going to be defaulted to 1 a.m. and at that time, okay?
+Whatever time zone you are.
+So if you're in the U.S., it will say 12 a.m. to 1 a.m., wherever you are.
+And then you can choose to tick this by default.
+It's ticked anyway.
+So you will receive a notification.
+You will receive a notification on Facebook when this rule has been met.
+So you will know exactly if your ad has been performing and if it has increased 3% on the budget.
+And it will be displayed on your notification on your page, so you will see the subscriber right here, okay?
+So when you're ready for that and you can do that and you can set up and you're ready to, like, I want to increase my budget automatically,
+so I don't have to look at it.
+And let the system analyze the performance for me and I want to increase and I want to reach the 1,000 daily budget cup.
+That's totally fine.
+You can click create here and it will be applied on that particular campaign, okay?
+So that is the last method to scaling your Facebook ad budget safely without shocking the algorithm and without affecting your ad performance.

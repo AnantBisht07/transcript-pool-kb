@@ -1,0 +1,132 @@
+# language=en
+# probability=0.9985
+
+Hi everyone today we'll learn about LLM deployments once you have a fine-tuned model you need to
+deploy it for your users to serve for your application so on a very high level there are
+two things to consider the inference pipeline and the deployment hardware so on the inference
+pipeline we'll learn about precision we'll learn about inference engines on the deployment side
+we'll learn about dedicated inference cpus and the platforms you can use to deploy your models
+so let us first understand the inference pipelines in this case you can consider two things one is
+the precision you want to deploy your model on and second one is the inference engine you want
+to consider to deploy the basic inference engine that you have is the one you use to train your
+model so PyTorch is a package that you can use it's developed by Facebook now it's part of Linux
+Foundation that you can use to train your models as well as deploy your models and usually in case
+of LLMs people nowadays mostly use HuggingFace
+to deploy the models and by default HuggingFace transformers pipeline run on top of PyTorch
+second one is LLMA CPP so LLMA CPP was initially designed to run models on C++
+basically C++ is of course faster than PyTorch or Python because PyTorch run under
+Python runtime and it will automatically consume much less memory so you'll get speed up and less
+memory consumption when you deploy your model in C++ runtime or using LLMA CPP
+and third one is LLMA so LLMA is just a wrapper which gives you an API that you can use to
+do the inferencing so are completely open source and on the LLMA you can check out how how to use
+so LLMA is something similar to docker that you can use to basically pull the models
+and then deploy them using LLMA inference and behind the scenes LLMA uses inference based on
+the precision that you have for your model we learn about precision as well to deploy the model
+and then we can also use LLMA CPP to deploy the model so LLMA has all kinds of models that you can
+think of and you can search any model let's say LLMA by by meta LLMA 3.1 LLMA 3.2 or Mistral so
+that's what i mean by inference engine you can select your inference engine based on your
+feasibility the use case and scalability how do you decide which inference engine to use
+so basic in case of PyTorch it does require a little bit of deep ML knowledge because you
+can say PyTorch is used to deploy all kinds of models but LLMA CPP and OLLMA are specifically used just to deploy the model
+but LLMA CPP and OLLMA are specifically used just to deploy the model but LLMA CPP and OLLMA are specifically used just to deploy the model
+deploy LLMs if you summarize this PyTorch is ideal if you are looking for maximum flexibility
+or performance at scale you can do anything you want but if you go to LLMA CPP or LLMA you get
+some sort of restrictions and if you want to create an API base then LLMA is the best one so far
+you can create APIs using PyTorch as well but the only difference is LLMA can run ggf models
+but PyTorch runs on PyTorch so more memory usage is going to be there if you use PyTorch
+now you need to define an evaluation logic and
+testing dataset then you choose the inference engine and precision based on some experiments
+that we'll discuss to select which inference engine to use and which precision to use
+and then you run these evaluations you run some experiments to finally decide
+which precision and the inference engine is best for you now before we learn how to do
+that let's learn a little bit about precision so precision is basically when you consider
+any LLM or any kind of model that is using neural nets each neural net consists of weights
+and those weights are usually floating point numbers each floating point number will have
+precision so that precision can be float 32 precision it can be float 16 it can be in rate
+so basically on a very high level the precision defines how many bits are there in the
+in the representation of the floating point number so if it's float 32 that means that
+number is represented using 32-bit precision or 32 bits in case of float 16
+it is represented using 16-bit in case of int 8 it's just represented using 8 bits and in case of
+BFloat 16 you can see is a more optimized version of float 16.
+You can read more about it online.
+Just Google what is BFloat 16.
+Lower the precision, lesser the memory usage and lesser the time.
+We'll do a quick experiment to see how you can experiment.
+To choose a precision, we already discussed this, but what you do is first
+create a testing dataset or evaluation dataset, and also define some metrics.
+Now to choose metrics, you can either choose custom metrics based on your use
+case, for example, in case of OpenAI, it gives you only these two, validation
+loss and validation token accuracy.
+Validation loss is basically cross entropy that uses behind the scenes
+to optimize the model rates.
+It also calculates the loss of the validation dataset and in case of
+token accuracy, it is just matching whether the token generated by a model
+are same as that of a normal ones or the targeted dataset valuation tokens that
+you have, so in case of OpenAI, they uses this ones, but if you
+want to go more in depth and understand what metrics you can define, you can
+check out this hugging phase leaderboards.
+So let's say if you're generating a model that is very generic and you need to
+consider the model to be performant in case of generic use cases, like a chatbot.
+Then you can check out OpenALM leaderboard and compare these metrics.
+For example, if we want to check how toxic the model is, then you can send the actual
+output and compare how, how the performance of the model is in case of toxicity.
+So in this.
+case, I think there are like three to four metrics that you can use to
+define the performance of your model list and then select the final one.
+So yep, there are four one.
+One is answer relevant.
+Second one is faithfulness.
+Third one is contextual.
+And a fourth one is precision for recall and contextual precision.
+If you want to check more about ragas, ragas, you can say is now a standard
+to check how the performance of the model is and it's come to the open source.
+And you can literally use these metrics to check the performance of your model.
+We have.
+four available precisions.
+One is float 32, b float 16, int 8, int 4, int 2.
+A lot of precisions are available and you can go down as much as possible, but you need
+to note that if you go down, then you lose a number of bits and if you lose a number
+of bits, there's a possibility of losing the, uh, accuracy.
+So the whole trade off is between the accuracy and speed plus memory usage.
+So here we have a sample notebook that created to show you how you can test out the memory
+usage and speed of your model.
+So.
+How you usually do it.
+You pull out your specific model.
+In this example, we are using Python strong phase to generate the response.
+And during generation, we'll test how much memory is being used and how much time it is
+using for the whole, uh, model generation.
+So in this case, we'll be using meta Lama, uh, Lama 3.2, uh, 1 billion instruct model.
+And, uh, we'll also generate the text generation pipeline.
+And in this case, we are setting, initially setting the, uh, flu, the D type as flow 32.
+Now the model is currently running is loaded under flow 32, and we can see the memory usage.
+I'll just pull it out over here.
+Now you can see the memory usage is almost zero.
+Uh, we'll now run this it's running under flow 32.
+And, uh, the thing is each LLM has a context length by context length.
+I mean, uh, it is, you can max out the model with, let's say you need to define the max input size.
+You can send the model to, and in case of a max input size, it is.
+Okay.
+Defined by number of tokens.
+You can send the model and, uh, context length is basically defining how many input tokens are supported
+by a model in a single inference.
+And usually if you want to calculate the number of words, because tokens are slightly different
+from words, you can just calculate it by multiplying it by three, three by four.
+So in case of, uh, Lama 3.2, we can check in Lama one B context length.
+It is 1 28,000 tokens.
+So what we'll do is we'll, in this case, we'll just estimate how many, how much max
+memory it is going to use.
+If we consider this model and deploy it.
+So in this case, we'll select context, context length as 1 28,000.
+You don't have to do it because in every use case, this is not going to be the case.
+Uh, in your use case, you can specify, okay, from, from the application point of view, max context length is going to be this much.
+And you can basically get an estimate of number of words you'll, you'll be getting.
+So what I'll do is I'll just replicate this specific, uh, let's say word, uh, by number of words and let's see, and I'll run.
+It three times, three times, what will happen is I'll just send the input text.
+I'll, uh, do some post-processing and, uh, max tokens I'll generate is just 10.
+So in this case, uh, we have already matched out 1 28,000 tokens and we'll see the memory usage.
+So as you've seen, it is running three different, uh, uh, iterations and we have already used 27, almost 27 gigabytes of memory in case of 40 gigabytes, uh, compared to 40 gigabytes of memory that we have for the GPU.
+Uh, we are using.
+Yeah.
+300 GPUs for this experiment and, uh, max, it's going to use a 27 gigabytes of GPU.
+Let's completely run the experiments and see how much time it is going to use.

@@ -1,0 +1,284 @@
+# language=en
+# probability=0.9985
+
+how many credits they have, what kind of emojis they created,
+and for each emoji, how many likes have been added.
+For the backend, we're going to use Superbase.
+So Superbase offers a complete backend for both mobile and web applications.
+It was created back in 2019 as an open-source Firebase alternative.
+Before Superbase, the two major ones people use are Firebase and AWS Amplify.
+Both work, but the problem is that each one of them
+will lock you in a specific vendor from either Google Cloud or AWS.
+That's why Superbase was built and got popularity very quickly.
+And they offer four-stack backend that cover both database authentication,
+file storage, and even vector embeddings.
+And their database is built based on Postgres,
+which is one of the most advanced open-source relational database.
+They offer front-end SDK to connect to all those backend servers quite easily
+for different web and mobile application frameworks.
+If you haven't built any backend or database before,
+this might sound challenging, but it's actually pretty straightforward.
+To get started with, you normally try to figure out
+what kind of data table you actually need to create.
+So almost think about you have some Excel file sheet
+to store all the necessary data for your application to run.
+So in our EmojiMaker, I basically need two tables.
+Most of the time, you will need a users or profile table
+to store all the information about each users.
+And for each user, you will need to think through
+what kind of columns of data that you will need.
+For like user ID, which pricing tier they are on,
+how many credits do they left, and Stripe customer ID or Stripe
+subscription ID, if you want to implement the payment.
+Regarding all the emojis that we have, I will need to store the ID,
+the image URL, the prompt that has been used to generate emoji,
+the number of likes, as well as the user ID of the creator.
+And for the image URL, we will use SuperBase storage
+to store all the image files.
+To start setting up the backend, we'll create a column of SuperBase first.
+And after that, you will create a new project,
+give it a name EmojiMaker and put in password and click create.
+And after you create it, you can click on connect button
+and go to the next step.
+Go to app framework, we'll copy this credential into the .env.local file.
+So step we're going to take for this EmojiMaker is that we will
+firstly create relevant SuperBase tables and buckets, and then
+implement the backend feature one by one.
+One is for connect and create the profile tables from Clark.
+And the second is we want to upload image to the storage bucket so that we
+have an image URL that can be accessed.
+Then we will set an update emojis table.
+Whenever user generate new emojis or whenever they
+update likes button.
+So firstly, let me set up the user table.
+There are two ways you can do that.
+One is you can go to table editor and click on a new table and they provide
+nice UI for you to give a name like profiles and then define all the columns
+that you need, like the user ID, tier, which can be tier and for each column,
+you can define the data type, like for tier, I will choose text and you
+can also define the default value.
+So at default, it will be free and in the specific settings,
+you're set is normal, which means whether this field is optional.
+And for me, this field is not optional.
+So I will uncheck that as well as credits.
+So if each user, you only want to be able to set, let's say three credits,
+then you can set up a credits like this.
+And again, it shouldn't be normal.
+So you can create table using UI like this, but what I would recommend is you
+can go to SQL editor to set up the table there.
+So here I can paste in the SQL code where it will create table called profiles with user
+ID, which is primary key, the credits at default would be three, the tier at default
+will be free and can be both free and pro, the Stripe customer ID and Stripe
+subscription ID in case later you want to set up a payment and the date for
+created and updated, and I can click on, and then it will return this message
+success, no rows returned.
+If you go to table editor now, you can see a table has been created with user
+ID, credits, tier, subscription, Stripe IDs, and date.
+If you want to add a new column, you can just add a new column here as well.
+And next we want to also create an emoji table.
+So add a new one, emojis, the ID, which is the primary key and the ID will be
+automatically generated, the image URL, the prompts, the likes count, the creator
+user ID, as well as the creator date.
+And I'll just click on.
+Okay.
+So it's succeed as well.
+And you can see the emoji table has been created.
+The last thing we want to do is I also want to set up a storage.
+So storage is where we will upload all the image URLs.
+I will go to storage and click on new bucket and give it a table.
+And given name emojis.
+And in my application, I actually want the image to be public, accessible for everyone.
+That's pretty much a setup.
+And next thing is that we want to prompt the cursor to set up backend features.
+So inside the requirements folder, I create a new backend instruction where I give a
+project overview, the tech stack we're going to use as well as section called tables and
+buckets that we already created so that the cursor knows what does the schema look like.
+And this is where you can just basically copy paste a SQL query that you used in
+super base here directly.
+And then her requirements.
+So in this section where I will list out all the backend functionality that I can think of, and
+there are a few functions wise, create a user to a user table.
+So after user signing by Clark, we should get a user ID from Clark.
+Check if the user already exists in the profiles table.
+If it doesn't exist, then create a user in the profile table.
+If the user already exists, then proceed and pass on the user ID to the functions like
+generate emojis.
+Then we also want to upload emojis generated to the storage bucket and then add a row to the
+emojis table.
+We want to display all the images in the image grade as well, and also implement the like
+interactions in the end that you can add some documentation as well, but super base is pretty
+popular.
+So I didn't need to add too much things.
+I was just adding this one as an example, and then click save.
+And now I will go back to the layout.tsx and then do command I, so I'll give you this
+instruction of building emoji maker, web application front end based on dot MD.
+Uh, now help me view the backend feature based on the backend instructions.
+Let's firstly set up the create user.
+To user table, think through steps to implement this lesson step by step, and then click enter.
+Now you can see that I create a new API route to handle the user profile creation and verification, and it
+also create a component called user profile initializer, which will check Clark and see if the user
+already signed in.
+If so, then continue to verify the user and also add this component to the layout.tsx.
+Um, but here's one arrow that looks like it forgot to add the.
+Use client.
+Um, so whenever this type of issue happened, you can either just ask in the chat, but this one is pretty straightforward.
+You can just go to the user profile initializer and add use client.
+And this is another arrow that that the model not found and to resolve those arrow.
+Again, you can just copy the arrow into chat and let AI tell you how to resolve this one, but this one should be pretty straightforward.
+We just need to install the super base.
+So I will click on new terminal and install the package.
+So this time.
+I can see the app is running successfully and the user is log in.
+So let's check, but there's no user actually creating the profile table and we want to understand why.
+So to do that, our go back to terminal and you will see this arrow and look like it is something around the clock.
+And again, I would just copy this file in and then pacing the arrow.
+I got this arrow, help me think, sir.
+What is the root cause and how can.
+I resolve it.
+It looks like we are importing it wrong.
+So our copy and pacing this.
+Okay.
+And now it looks fine.
+And if I refresh the page, you can see that this user has been created successfully.
+And if I log out and log in again with a different email address, and this time you can see a new user has been signed in.
+If I go to the table and user will be created.
+So the user authentication part is working and I will do a commit connect Clark to super base user.
+Table and next feature I wanted to implement is upload emoji to emojis, super base storage bucket.
+Sorry, tell it great.
+Next let's implement the second requirements based on the backend instructions.
+Let's think step-by-step and I will add a root file to this and enter.
+So it did a few things.
+It first create a new route for general emoji with functionality to download image, upload to sub base, get the public URL.
+Okay.
+And then add a new road to the super base emojis table and also update the emoji generated TSX component with this latest code.
+So I'll click accept.
+And the only part I found is that it removes the prefix I added before.
+So I will add it back the talk emoji of the prompt and click save.
+And now if I add a new one and generate, okay, it looks like there's some arrows.
+So our again, go to terminal and copy paste the service side arrow.
+Into.
+Chat, but I can see the arrow is the same as the last time.
+I actually need to use the super base service row key, which is what do you have here?
+Then this key will be able to bypass all the row level security and our adding this service row key here.
+And if I refresh the page and try to generate a new emoji, okay.
+Nothing show up here, but if I go to super pace, you can see that this is a one emoji file has been created with this file URL.
+And if I go to a storage emojis.
+You can see the exact emoji file has been uploaded here.
+Great.
+So this part has been working.
+I will make another commit, upload emoji files to super base.
+And now we just have two features left.
+Display all the image in the emoji grade and the likes interaction are pretty much do the same thing.
+Help me implement the cert requirements for display or images in emoji grade.
+Let's think step by step.
+So firstly it creates a route to fetch all the images.
+Okay.
+So I'm going to fetch all the emoji data from super base and then update emoji grade components and also update emoji generator as well as the main page.
+So let's accept it.
+Okay.
+Now I get this arrow, which I can copy paste into the chat.
+I got this arrow after loading the page, help me find the root cause and how to resolve it.
+So this is arrow that normally next JS for safety purpose will only load image from trusted URL.
+So what do we need to do is basically go to the next.config.mjs and modify this part.
+Let me try again.
+Okay.
+It looks like the image that we created in the table didn't really display here.
+So I will need to go back to the composer and ask it in super base emojis table.
+I can see there are one emoji entity.
+However,
+nothing is shown on the UI and I think step by step,
+what is a root cause and how can we resolve it?
+So this time we just add a bit more console log for debugging.
+So I'll just accept alpha now and refresh this time.
+It actually show up.
+So that's great.
+I will try to generate again.
+So the new image has been created and display here.
+If I go to super base,
+a new image also display here.
+That's great.
+But one thing I found is that it's somehow,
+remove the like and download the feature which is annoying and it also didn't display how many likes it has.
+And also it has kind of weird counter at top.
+So I'm going to go to composer and tell it looks like it's working.
+However,
+some features and UI are tweaked.
+Help me fix things below one when hovering the image card,
+it should show two icon buttons,
+one for download image,
+one for like,
+and the bottom of the image it should show prompt,
+which is left align number of likes returned from the emoji table right align.
+And third is that remove the total count.
+And I will also add the back end and the front end instruction file here.
+So it has some additional context and accept all.
+Okay, perfect.
+So the app has been updated with prompt and number of likes and when I hover it,
+the two button will be showing up.
+Okay.
+So I will commit this as well.
+Add a feature for displaying all emojis from super base.
+Last but not least,
+I wanted to implement the like interactions.
+So great.
+Now help me implement the last back end function like the interaction based on the back end instruction here.
+So it creates new routes for the like interaction and update the emoji grade component to use this endpoint.
+So let me accept and refresh the page.
+If I
+click enter,
+I can see a number here increased.
+If I go to sub base,
+you can see that the likes count increase here as well.
+The only thing is that in here that user can like the same image multiple times,
+which is not what we want.
+So I will give the feedback.
+One user can only like one emoji once after the emoji is liked.
+The like button should be toggled to active.
+Clicking on active like button.
+I will go decrease the number of likes.
+So it figured out that we actually need to create a new table called emoji likes,
+which makes total sense.
+Then I will go to sub base and create a new query and run.
+So a new table should be created here.
+And then it also asked me to create a new sub base function.
+So I'll copy this and run this.
+Okay.
+And then I will click accept all and go back to our web application.
+So now if I click like, I can see the state has been
+added and if I go to the table emoji likes, it is also updated here.
+So if I like two of those emojis, it'll add both records here.
+However, it is not displaying the number of likes properly.
+So I will need to give it more feedback.
+I can see the emoji likes are updated correctly in super base.
+However, the emoji grade is not displaying the number of likes properly.
+The number disappeared after I clicked like help me fix this.
+Let's sync step by step.
+So it looks like the issue is in handle like if I go to handle likes and copy
+paste this latest code in replace the old one, save this and refresh page.
+Okay.
+I can see that number is displaying public here.
+And if I uncheck that, it didn't have any.
+If I check it again now, this time I will come back with more specific behavior.
+So normally the more specific you can be, the better.
+So the issue is when I load a page, the number of likes displayed properly.
+However,
+after I click like button, the number of likes disappeared.
+Help me fix this.
+Let's sync step by step.
+So now I speed up a bit more information.
+But as you can see, this is why I normally prefer to do debugging in the chat UI
+instead of composer, because if I do in composer, then the composer chat history
+will be fielding with all those debugging information versus in the chat.
+I can just clean up pretty easily if I copy paste change in, then you can see that it
+has been displayed properly.
+Each user can only like the ones in number will be displayed on the bottom right corner.
+Okay, this is perfect.
+And the last part you need to add is some sort of timeout setting.
+So inverse environment at default, the timeout is quite short, and this will
+cause some kind of weird behavior that it failed to actually create image.
+So you want to add this to some of the
+end point that will take a long time to fetch like general emoji.
+The whole app is running now.
+I can add that.
+Implement it like feature.
+The last step we want to do is put this app live.

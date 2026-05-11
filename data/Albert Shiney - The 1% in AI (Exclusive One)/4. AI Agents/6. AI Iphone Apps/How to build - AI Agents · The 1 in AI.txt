@@ -1,0 +1,342 @@
+# language=en
+# probability=0.9932
+
+a million dollar app in one hour and I know this because I've made build my agent which is a web
+app that's also coded with cloud code which is making me a hundred and six thousand dollars
+in monthly recurring revenue and this is the exact workflow and method that I use to build
+million dollar apps. Choose AI Pal's personality, Sony, Calm, Direct. I like Sony and I just let
+it get started. Tell me about your day. I am listening. It's going very well.
+That's wonderful. So here, what has been the highlight of your day so far?
+I just successfully built an iOS app with coding.
+That's amazing. Building an iOS app is a fantastic achievement. I can then click up here. I can
+export the chat, go into our settings. I can change all of these
+settings. I can change all of these settings. I can change all of these settings. I can change
+all of these settings. I can change all of these settings. I can change all of these settings. I can
+change all of these settings. I can change all of these settings. I can change all of these things
+and it's a real iOS app. Isn't that fucking cool? To create an iOS app using Xcode,
+you need to have a MacBook. So if you don't have a MacBook, that's unfortunately not possible with
+this method. So here's how to actually start building your custom apps and build whatever
+it is that you can imagine. First step is that you head inside of ChatGPT or any AI chat platform.
+And the reason you want to start here is because you want AI to create a
+detailed plan for what you want to achieve. So if I write, I want to create an MVP. MVP stands
+for Minimal Viable Product and that's what you start with. That's to test the idea, to test if
+it's even a good idea, and if it's something you should continue to work on. So we want the
+base version of the actual product. I want to create an MVP for an iOS app that I will be building.
+In Xcode. I want it to be an AI pal app where I can write with my AI pal. I can
+talk about my day and how it's going. I want a clean interface.
+And the logic that enables me.
+Clean it, you are UX interface. Keep it simple. First, then we write, I want you to create the
+implementation plan. What?
+Services should we be using? How should it look? Create a detailed plan that I can give to Cloud
+Code. That enables it to one shot my app. And then we just hit enter. And now it will create us
+a detailed plan for how we actually build this AI pal app. You can see it even creates the file and
+gives us the entire detailed plan for how we should actually do this. Something that you need
+to watch out for, though, is that it might make it too detailed or add too much stuff. For now,
+for example, I just want to be able to type with my AI. I don't care about the voice feature.
+So I'm going to tell it to, I want the most basic MVP. So remove the voice functionality from the
+the. And from the plan and also remove the file folder structure sends. I will get. Xcode to
+create this. Provide the entire plan. Back to me with these updates. It's very important that you
+don't just take the plan that it gives to you, it should also offer you it. So I'm just going to
+say here the full name, I'll just say the full name. I don't want it, I don't want it to need a
+you need to read it through make sure it sounds good what you can even do is that you can take
+this plan you can paste it into chat gpt in another session and ask it how can we make this
+better not by adding more features but making more clear and concise with just the things that
+you need in order to test it a mistake that most people do when they code an app with ai or when
+they code an app in general is that they spend way too much time building without even knowing
+if it's a good idea so what you want to do is that you just want to get something out there
+you want to get the mvp built and then after you get your first couple of users that's when you
+iterate and make the product better there we go now we have an updated plan which is simpler and
+we want it to be as simple as possible when we start out so what i'm going to do now is that
+i'm going to download this one and i'm going to download it as
+a markdown document an md file because this is what we have as a plan you can see it says ai pal
+right here and here we have the plan structured very nice so what i'll do now is that i'll open
+this and i'll actually rename it and i'll call it ai pal implementation guide we wanted to give
+a name that makes it easy for our ai
+when it starts building it to reference back to it so ai pal implementation guide is a fine
+name to give it what you want to do now is that you want to install xcode and you can find it
+inside of app store to create an ios app using xcode you need to have a macbook so if you don't
+have a macbook that's unfortunately not possible with this method there are workarounds but to
+build it using xcode you basically just download xcode from the app store and then you open it
+and it looks like this and then you create a new project
+like this you choose app and you click next and you give it a name let's call it ai pal and then
+you add an account you just write in your apple id and then you choose yourself from the team
+and then you want to write in your company name if you have set up a company i'm just
+going to write shiny that's my ai agency name and i click next then you choose where you want to
+build it so i'm just going to choose the desktop right here click create
+you can see now it creates the folder for the ai pal and it also and it also creates
+the code structure and it's very important that we get xcode to create the code structure
+because cloud code is not really that good at creating it from the start
+and i give it access to run on my computer
+awesome the next step is installing cloud code
+the way you get started with cloud code is that you search cloud code in your
+in your browser you click in on this one you can see your code's new collaborator
+and then it's very simple you just take this code right here and you open your terminal and then
+you insert it because this will install cloud code on your machine now i've already done it
+so i don't need to but you need to hit enter right here after you have hit enter now you
+can write cloud in your terminal and hit enter and it will show this right here
+you click allow allow allow allow full access and then you hit one now cloud code has access to your
+computer now i'm already logged in but for you it will say that you need to log in with your cloud
+account and for that you need one of these plans you can start out with pro you get more usage if
+you really want to do a lot of coding i'd recommend getting you the either the 100 or the 200 a month max plan
+i have the 200 a month and it has been the most worth investment that i've ever made for
+my business and with the max plan you get 20x more usage than the pro plan after you've logged in you
+will see this right here i can write slash this opens up all the commands and then i can write
+clear just to clear the chat and i'll make this terminal a little larger now i want to go inside
+of our actual folder so i can just tell claude to cd this means to go into a directory and then i've
+opened my finder and i opened the app that we just made inside of desktop the ei pal one i choose this
+top one because this is where we want to be and i just drag in this folder right here into cloud
+and i'll tell it to go inside of this folder if i hit enter you can see claude is now running
+this command i'll change the working directory to the
+ei pal project folder just like this and it's going to say success now claude is inside
+of this folder and it can read all the files from it and now you are ready to start coding
+so what i'll do now is that i will take the implementation plan that we just created
+inside of downloads i'll drag that into cloud just like this see how it has access to the guide
+and i'll tell it to please read this implementation plan
+update any code yet first get an understanding of my code base and what i want to create
+now cloud code with will read the implementation plan and it will understand it or understand what
+we actually want to do the reason that i don't want it to code yet is because we don't want to
+rush any changes i want claude to get a full understanding of the project before it starts
+coding at all now it makes to do's for itself like explore the existing code base explore the
+current situation that we're in the current code files and we'll just let it cook for a couple of
+minutes this is really not a process that you want to rush you want to give claude all the
+context that it needs that is really the coding game today it used to that you wanted it used to
+be that you wanted to give claude the best prompts possible but the game is still running and you're
+going to need to update the code and you're going to need to update the code but the game has changed
+now the goal is to feed as good context to the model as possible so it has the information it
+needs in order to make good decisions for actually how to update the code rate work
+based on my implementation plan here
+please start creating the
+do it like this i want you to add here's a quick tip if you write do it like this
+i want you to add brackets as check boxes to the implementation file
+when you have completed a step write an x inside of the brackets like this
+and you're done with the final step now the first step is to create a state
+so we know that this step is complete think step by step and make the app work first try
+this is a really good idea because sometimes the model can get stuck
+or it thinks that it has already done something or it hasn't already done something and then it tries to update it again
+so outlining that it can use these settings is one of the most important things to determine the loss in the model.
+You can see that in the model where it is right now pauline i will be the third to change it to the left.
+can use checkboxes with the square brackets and then the X inside of it, is a genius way
+of letting the AI know where it actually is.
+And now you can see it has created an entire to-do of what it needs to be able to do.
+Now the AI model will literally just code our entire app for us.
+It's going to come up with this, do you want to edit the file like this?
+And you can even type 1 for yes, you can type 2 for yes for this session only, or you can
+also type 3 if you want to do something different.
+I trust Claude now, so I'm just going to write 2, because now it will make all the changes
+by itself without asking us for permission.
+The important thing here is that you need to control what the model actually does.
+And it's a whole skill.
+It's not as easy as it seems online that you just go in and write, build me an app
+and it's going to do it successfully.
+And when you start off, it's just going to be by coding and you might have some bugs,
+but when you iterate how you work.
+And when you start doing it in a controlled way, where you control what the model actually
+does, and you can tell it to do it differently, that's when you start to become really good
+and be able to create really cool apps very, very quickly.
+So don't just expect to go in and make an awesome app right off the bat.
+It is a skill that you need to learn, but when you learn it, it's going to be so worth
+it.
+And it's going to probably kind of pop up with all of these things that it needs to
+access to.
+So just make sure to write in your password a bunch of times to make sure it has the right
+access, make sure it has the access it needs in order to update the code.
+And now you'll actually be able to see that inside of Xcode, it's actually making updates
+to the code in order to create the AI Paddle app.
+What I can actually do is I can write always allow right here.
+So I don't have to write in my password a hundred million times.
+And you can see now it starts checking off the initial steps.
+Starting out, it can be a bit hard to set this all up correctly and run it.
+So while it's cooking.
+I'm going to show you a really cool tip.
+If you go inside of your browser and you search Google AI studio like this, go to Google AI
+studio, you're logged in with your account and you go to stream like this, you click
+the stream button right here and you click share screen.
+You allow it to share the screen just like this entire screen, click share.
+Now you can actually talk to the AI and it can see your screen in real time.
+It can see your screen in real time.
+It can see your screen in real time.
+It can see your screen in real time.
+So you can see right now we are talking to the AI and it can actually see our screen.
+So what are we seeing right now Gemini?
+I can see your screen, which is currently showing an Xcode window.
+It looks like you're working on some Swift code, specifically in a content view dot Swift
+file.
+And there's a preview showing a hello world text with a globe icon.
+The cool thing about this is if you run into issues, the AI can actually see your screen.
+And help you solve it.
+So instead of having to paste in screenshots and then show it to ChatGPT, you can just
+talk to the AI in real time and get it to understand stuff.
+Isn't that right Gemini?
+Yes.
+That's a significant advantage.
+Real time visibility makes it easier to understand the context of your issue more effectively,
+providing more immediate and accurate assistance.
+It streamlines the troubleshooting process.
+By eliminating the need for management.
+It also allows for manual screenshots and explanations.
+Exactly.
+So I'm going to stop the stream now just because I don't need it.
+But when you go through the process, if you run into any issues or you have any questions,
+make sure you use to use the streaming model right here, because this can really help you
+out.
+Now I can see it's building all the files and this can take a while, it can take like
+between 10 or 20 minutes.
+But it'll go through all the steps, it will use our implementation plan, and then it will
+create the code and create the app for us.
+So while it's cooking, I'll go out, I'll make some more coffee.
+With the coffee going, it's honestly amazing the time that we live in that you can literally
+just build production level apps in a couple of hours and potentially make millions of
+dollars online with them.
+You can see almost halfway through right now.
+As of now, it has set up the Swift data models.
+And here's the thing.
+I don't even know what Swift data is.
+I have never actually coded a mobile app before.
+I just know that the model knows what it's doing.
+If I guide it and give it the right implementation plan, you know you're doing something right
+when the AI is building an app for you and you're bored because you have nothing, nothing
+that you can do.
+I guess I'll do some push-ups or something.
+Okay.
+Okay.
+Okay.
+Okay.
+I'm going to take a look at that.
+All right.
+Okay.
+Okay.
+Okay.
+All right.
+Okay.
+Okay.
+Okay.
+All right.
+Oh, it's witty.
+And you can see it's starting to add folders.
+They're starting to add models repos.
+I'll go out.
+I'll take my bring my coffee with me.
+Enjoy life on the balcony.
+And then I'll be back when this is done.
+There we go. Now it is finished. What I can do now is that I can head into Xcode, click
+this button right here, and then it starts building and it gives us some errors. So just
+click the arrow right up here. I can right click on the error, I can copy it and I can
+paste it inside of cloud and I can see what is wrong. And you can see it now starts to
+update our code to fix the errors. Now I can see it says that it's fixed the error. So
+I just do this a couple of times. I go back and I build it again and see if it runs into
+any more of the issues. You can see it does. So just like before, I copy the bug and I
+paste it into cloud and get it to fix it.
+To actually try and run the app, what I do is that I go up and I click get right here,
+which will open up this download. So you need to download the simulator and it will say
+get right here, right next to this. You can also see we have a bunch of bugs right here.
+So I just one by one copy all of those in and get it to fix it again. Something that
+is very worth to do as well is to save your project as you build it inside of GitHub and
+GitHub basically allows
+you to save a state of your file which means that if you want to go back if you build something you
+don't like it you want to go back in history for the code you can do that using github
+so what you do is that you go inside of github you create an account if you don't already have one
+and then you go to your repositories in the right hand corner you click new right here
+and i just choose my own account and i write ai lab for example
+for the visibility i just choose private because i don't want other people to see
+in the code inside of my app and then i just click create repository
+just like this and what i can do now is that i can give this
+github url right here to cloud code and i can ask it please create please
+please push my code to github
+we save it in the opt and i just paste in the grow and i click enter and what this will do is
+it will basically save a version of our code so we can go back to it in the future if we want so
+and you can see it says if we just go through these commands
+and we edit to install it and push this to the dot just go through all of these commands
+and now it works
+so we can see that we have all the files that we want to commit this is basically pushing the
+files or saving all the files that we have just updated and then saving it in the cloud
+so just write yes
+and now it pushes it to the cloud just like that it says success and if i go to the repository now
+and i click refresh
+we have all our code inside of our github repo right here which is exactly what we want to
+so what i can now do is as we go i can tell it to save a version of the code every time i make
+a change that i'm happy with i can tell it to update it so it pushes it to the cloud because
+this means in the future if we run into some bug we can go back in history and we can restore our
+file and this is very important when you start building so we're just waiting for this simulator
+to download right now
+and in the meantime i can still go back and i can fix fix all of these bugs there's a warning
+right here i can copy that in paste it into cloud code and get it to get it to fix it
+see it fixed the extension and now it even does it by itself it commits this
+and pushes it so it fixes it and now you can see now that error is gone
+it says this has all of these errors though so we have more work to do and now with our
+takes these changes that we just made and it pushes it to the GitHub, which is really cool.
+So what I can do now is that I can go inside of GitHub and now the updates will actually be
+pushed. You can see, we just made a new commit inside of commit right here. Here you can see
+the changes that you made and we fixed the URL extension right here, which is the update that
+we just made. And there we go. Now it's completed. So now I can just lock this down. Now I can select
+a simulator. So I want to see how it looks on let's say an iPhone 16. So I click that and then
+I click this run button right here and let's see if it actually builds this time. You can see it
+says build failed again. So we go back and copy the error right here, copy it back into cloud and
+we get it to fix it. So now it's fixed. I go back, I run the build again. Let's see if it builds this
+time or if there's another bug.
+Build filed. The headline is inaccessible. So I copy this bug in again. We still need to push
+this to our GitHub. Get ready for the next bug, cloud. There will be multiple of them. It fixed
+the bug again and it pushes to GitHub, which is nice. So I'm going to take the build once again
+for the iPhone 16. Let's see if it works now. Build failed again. It still didn't fix it.
+And you just keep doing this over and over and over again until cloud has fixed all the bugs.
+It said it fixed it. It's just committing and pushing to GitHub again.
+So let's make sure we choose the iPhone 16. We click run again. Let's see if it builds this time.
+It did. Let's go. And now you can see it opens up the emulator, which is an iPhone 16.
+So this will just load and then we'll be able to test the app. Now open and close our app.
+There you go. Now it opened the app. It says, hey, I'm your AI pal. Want to journal together?
+Click next. This, what should I call you? Albert. Click next. Choose AI pal's personality.
+Sunny com direct. I like Sunny. Next. Final setup. It wants an OpenAI API key. I could,
+of course,
+set this in the future just to use an OpenAI API key by default,
+but to test it, I'll now go ahead and get an OpenAI API key.
+Just by going to OpenAI, creating an API key, calling it app test. Insert it right here.
+And I just click get started. Tell me about your day. I am listening. It's going very well.
+I just Mmmm...
+This is a great start to the day. Because I want to wait until next week.
+That's wonderful. So here. What has been the highlight of your day so far?
+I just successfully built an iOS app with coding.
+That's amazing. Building an app is a fantastic achievement.
+What inspired you to create this app?
+Accessible AI apps are today.
+That's such a valuable message.
+Pretty cool, huh?
+And look how professional it looks.
+I can then click up here.
+I can export the chat.
+Go into our settings.
+I can change all of these things.
+And it's a real iOS app.
+Isn't that fucking cool?
+If I wanted to, let's say, add multiple different personalities,
+or I wanted to update things,
+I then go back into my cloud
+and I tell it what I want to update.
+And then after every change,
+I try to just click this build here again.
+It's going to run the new.
+It's going to run the app again.
+And it will update the app.
+So you can, with real words,
+literally just code an entire app.
+Isn't that fucking cool?
+When you have built your app
+and you are ready to launch it on the App Store,
+you first need an Apple Developer account.
+And you get that by searching Apple Developer.
+And you just click the first link that pops up
+at Developer.
+About apple.com.
+And here you basically just sign up for an account.
+This costs $99.
+When you have signed up for an account,
+you then search for Apple Store Connect.
+You go through the flow on Apple Store Connect right here.
+You log in and then you submit your app for review.
+So just go through this flow.
+It usually takes a couple of days and it's actually not that easy
+to get your app accepted, but you just iterate.
+You go back and forth with them until they publish your app.
+And that is the entire flow.
+That's how you build and launch a iOS app.
+If you have any questions, then make sure to leave them below.
+As always, guys, have a wonderful day.
+Let me know in the comments what you guys end up creating.

@@ -1,0 +1,53 @@
+# language=en
+# probability=0.9990
+
+all right welcome to somewhat of an advanced or technical lesson you can call it and this
+lesson only comes up or will be useful when a client asks you or requests that you don't
+use tracking phone numbers right like from call rail or high level or something like that
+they say hey i don't want my uh my the people who click on my ads to use a different phone number
+i don't really care about tracking phone numbers but i still want you to be able to track conversions
+right that has happened in the past it doesn't happen too often honestly but this video is going
+to show you how to handle that situation this is the drop down you're going to want to use before
+we get there though i want to show you the steps basically to create this conversion action and
+it's going to be a phone call action so make sure when you create it google ads conversion action
+you're going to want to click conversions from phone call followed by selecting this option
+that says someone makes a call by clicking a number on my website and then click use this event
+next click setup here under calls from website visits and then click save and continue
+select see event snippet then this is where
+now you should have your google site tag installed right your global site tag
+used just like your form submission you need to have it on every page of your website
+the interesting thing about this one though this event snippet for
+basically tracking link clicks from your landing page now is you're gonna want to copy this event
+snippet and paste it right after the global site tag so if your your global site tag is in the
+header
+section of every page on your site globally then you're going to want to install it right after
+this event snippet right after click enter and then paste then you're going to want to add on
+what's known as an on click attribute to the phone number and that's where this support article
+comes in because we use the google tag we can go and skip to step number three which is how to
+add an on-click attribute directly to the code for the button or
+link you want to track high level for example or a page builder like bricks on
+WordPress you should have an element called code or HTML code that you can
+drag and drop where you want that phone number to show up okay and once you know
+what that element is then you're gonna want to go to the landing page and copy
+this right here this code will be what you want to use for this particular
+scenario so I've already copied this code over here in my notepad so let me go
+and make this zoom in all right so this is the same code you're seeing on the
+support article I just wanted to basically give some pointers here this
+is HTML code and really the only this is what you're gonna copy and paste into
+the HTML code element of your page builder okay
+and
+this is what people are gonna see right here this part of the code not anything
+else don't try to edit this number here or in these single quotes or in these
+double quotes no no no don't do that this this code just so you know is a
+hyperlink code but the actual text part is right here what I'm highlighting so
+really we can do is say call now or call today or
+you
+can just leave it as is just a phone number itself and people will be able to
+click this number or wherever you put this code element on the page and it'll
+be able to track back to Google Ads dashboard as a conversion that's pretty
+much it that's as easy as it gets right there
+you can you can add the code to a button okay with this code right here button and
+Now if you wanted to improve the button design, you're going to probably need some CSS if
+you use this button HTML code.
+That's beyond the scope of this video, but I wanted to show you how to do this and pretty
+much now you know how to handle this situation if it ever comes up.

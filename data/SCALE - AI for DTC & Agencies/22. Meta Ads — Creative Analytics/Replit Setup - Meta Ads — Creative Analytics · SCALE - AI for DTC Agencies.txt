@@ -1,0 +1,89 @@
+# language=en
+# probability=0.9990
+
+Hey, so this video is going to walk you through how to get the app up and running inside of your
+Repl.it account and connected to your Meta account. So what you want to do inside of school,
+right, so in the Repl.it setup, and I actually also have this in the walkthrough as well,
+is you need to get the zip file to import into your Repl.it. Okay, so at the very bottom,
+you'll see this Repl.it zip file. Click on that. It's going to prompt you to download this. So
+download that to your computer somewhere. All right, so once you have that file, you want to
+go into your Repl.it account, and you want to click on import code or design at the top here,
+and then next you want to select zip file, and then you want to select choose zip file or drag
+here. So this is where you want to go grab the zip file that you just downloaded. All right,
+so you can see I've uploaded mine here.
+Now you can give this a name if you want. So maybe Meta adds creative analytics. You want to
+keep it on private. Okay, then you want to click on import from zip. If you do see that fail message,
+sometimes it does happen. It's just a Repl.it. So refresh and then just go back and do it again.
+So let's try it again. Sometimes I don't know what that is with Repl.it, but a refresh will
+usually solve that little error if you see it. All right, so you can see that it has imported
+successfully. Now you click on
+view app. All right, and what you want to do, do not click that green run button. Go back to
+school, and you'll see there's a prompt here that you want to paste into the Repl.it agent. Okay,
+so I'm going to come in here. I'm going to select this whole prompt right here, copy it to my
+clipboard. I can close this out. I'm going to go back to my agent here, and I'm going to paste that
+full prompt in. Okay, just like that. Send it off to the Repl.it agent, and what this is going to do
+is it will initialize and import this app to get it up and running. So there might be a little chat
+going on in the agent, but it should be able to do this. It just might take a minute or two, so let me
+just pause. All right, so you can see it is initializing. That took probably less than 30
+seconds. So let's just let Repl.it finish up, but we can see the app is previewing. We've got kind
+of our setup steps on the front. All right, everything is up and running. All right, so this
+is great. Now what we want to do is finish.
+The setup, and you can see it's going to guide you through over here. So if I click on this add
+your meta access token, it's going to take us to the settings page over here. So step number one
+is pasting in your meta API access token, and if you have not done that yet, you absolutely need
+to do that. It's in this step over here. This fully guides you through on how to get that set
+up. So by the end of this video, you will have your access token, which you will need to
+paste in over here. So let me grab mine and paste mine in. All right, you can see I've pasted my
+token, and now I'm going to click on save and connect, and you can see it is connected, and it
+got my one ad account that I linked to that API key. You can see we have a green check mark over
+here. And FYI, that video on how to set it up is also linked below. All right, step number two,
+you do need your Google Gemini API key. So you want to go down to the Gemini box and let me grab
+my key.
+All right, so I've pasted in my key. What you want to do is click on save, and this is somewhat
+of a two-button process. So it's saved there, and then just click on test, and it's just going to
+test that your key is working. So we've got connected, API connection successful. So again,
+I hit save, and then I clicked on test. Now we've got that set up. And so the last step in terms of
+getting set up is to actually add your ad account to this tool. So go into the accounts tab at the
+top, okay?
+And now you can see right now I have no ad accounts, but I can click the blue add account button, and now you can
+see the ad account that I linked when I was setting up my Meta access token is right here. So this is
+my actual ad account. So I'm just going to click on that, and now you're going to get a message that
+it's syncing. And so what this is doing is it's using the Meta API, it's going to your ad accounts,
+and it's actually syncing the last 90 days of your data. So this will take potentially
+longer than a minute so if it's spinning here for a little while that's okay it does take a little
+bit to hit the api sync all the data bring all of the data in so let's just wait for this one
+to finish up but it will take potentially longer than a minute just heads up all right so you can
+see that finished up it took about a minute you can see our account has been added and again it
+auto syncs the last 90 days so i have my ad account in here it shows when it was last synced
+it shows how many creatives i have in here i can delete the account that i want i can kind of toggle
+off the account if i want by clicking the inactive button and what that means is that if you go to
+sync certain accounts this will not get synced but i'm going to turn that back on so it's now
+active and now when i go into my creatives you can see these are the actual ads from my account
+and you just want to kind of test a little bit so that the filtering works so you can see the
+filtering works over here
+and then the analytics right so the analytics ran on those two ads this is working correctly we can
+see the data is coming in right i can see the ai analysis is working this is this is a screen
+recording ad that i put out gemini has analyzed the ads so the analysis is working you can test
+a report if you want by just selecting maybe one account clicking on generate this should generate
+the 총 entre compte coração do will you select a single account right here you know
+if you have multiple accounts you can select the multiple accounts up here and while that report is
+generating what this data window does is this is how far back you want to sync the data from your
+meta account right that report finished which we'll take a look at a second but that's what this
+data window is right if you want to pull in the last 90 days
+account, that's what this does, right? So it says data window updated, click sync selected or all
+to refresh. And so if I were to click that, it would go back 90 days and look at the last 90
+days of metadata in my account. If I wanted to look at only the last seven days, then I would
+select that, right? So if I go back into my, let's go to my creatives where it says I have $184 spend,
+which is kind of all time, right? But if I go to last seven days and then I click on sync selected,
+you can see that spend change, right? Because now it's only looking at the last seven days
+in this specific account. Okay. So that's what the calendar view is doing up there. Let's just go
+back to that report. Okay. So we can confirm the report is pulling in the metrics and it's kind of
+doing the AI analysis right here. So it all appears to be working. So that's how you get it
+set up.
+If you want to make changes again, this is a vibe coding tool. You can definitely make changes or
+you can try to make changes if you want just a heads up here in our initial prompt, we ask it
+not to edit any files. That's just because we want to get it set up correctly. So if you send
+a first request to the replet agent, it might say, Hey, in the initial prompt, you said not to make
+any changes. You can just say, don't worry about it. I do want to make changes going forward. And
+you can do that with the replet agent again, to make improvements, to make changes or anything else
+you want to do with the app.

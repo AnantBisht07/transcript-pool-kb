@@ -1,0 +1,50 @@
+# language=en
+# probability=0.9995
+
+what's going on so if you're trying to do large b2b sales outbound campaigns you know the pain
+of downloading a list trying to customize the messaging figuring out who's really a good fit
+for the campaign because you you do these filters in apollo or zoom info or seamless and you get
+these lists of people that maybe they're the marketing agency that's selling to that industry
+maybe it's a software that sells to that industry so you're trying to get property managers and you
+end up getting all these software and tech companies that sell the property managers or
+have solutions for property managers so it's not a perfect science so what we do here is i built a
+platform inside of air table that helps me to clean leads for customers so we're running marketing
+campaigns and what we do here is we'll pull all the regular data out of the apollos of the world
+right we'll get their emails we'll get their emails we'll get their emails we'll get their
+email address their name company name their title their website right and we use that data to to
+enrich it anywhere so as you can see i got 70 hidden fields and there's a lot of fields showing
+but just to give you an idea of what it does it takes this it goes out to the internet and it'll
+actually build a description of the company so we can use that in a prompt to be able to enrich the
+data later you know a lot of ai companies they're cheesy it uses a little bit what we
+use is high volume language models that allows you to get larger pieces of data at lower cost
+so that way we keep our costs low and we can enrich the data and say things that are actually
+relevant to the customer based on the information so for this system you know i have it to where
+we're we're filtering it once they respond but i have this feeding right into the system that sends
+the actual emails and the linkedin messages right but it'll it'll assess it it'll automatically update
+the industry and it'll go out and it'll build this data right so like i have it go and scrub
+their linkedin profile and it builds this about this facility operations manager yada yada yada
+right and then it'll also go out and verify the email so i have it connecting to a system called
+million verifier and it will check the email to make sure we don't email uh bad emails that will
+balance and affect our deliverability especially in cold email when you're sending a lot of
+emails you don't want numbers you don't want balances so it'll go out and check if it comes
+back risky i have to do a second check on something called find email and find email is a little bit
+more expensive so i don't want to do my core enrichment on there i want to do my secondary
+enrichment on there so if it comes up risky you're bad or not found i go there if both of them come
+back as not good or not found i go out and search and find the email address with another party
+and it'll automatically update the email field
+so that way we're finding an email or if it doesn't find anything and they're all bad
+we don't include that in the outreach then i have it rate the fit for the campaign so i have an ai
+prompt that i've built that basically will check and go and figure out whether they're the campaign
+are they still working there according to their linkedin profile we don't want to email someone
+if they've changed jobs in the past few months then we use ai to build a challenges for the
+title right like what's bothering them
+and what as it relates to your product or service then we're going to build the emails and we're not
+going to build the whole email right when you're doing a cold email campaign you want to have
+controls so like the positioning the offer the call to action but then you can have a personalized
+statement and that personalized statement is what we're generating you know i noticed on linkedin
+you dedicated over 20 years of school and then it references something tied to the solution that
+my customer provides you know managing waste effects
+and then the follow-up is you know the
+if you want to learn more
+want some help or or ideas or want to do a one-on-one coaching uh happy to do quick 15
+minute sessions to assess how we may give it and we can help each other thank you so much

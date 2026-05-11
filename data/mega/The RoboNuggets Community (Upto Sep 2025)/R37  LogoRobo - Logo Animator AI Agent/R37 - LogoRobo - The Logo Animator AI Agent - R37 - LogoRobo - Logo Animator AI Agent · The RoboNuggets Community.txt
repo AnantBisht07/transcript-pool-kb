@@ -1,0 +1,383 @@
+# language=en
+# probability=0.9980
+
+This overlooked VO3 opportunity makes upwards of $240,000 for just one freelancer.
+And here's how you can automate it using N8N and VO3.
+Because if you've done any creative work for clients,
+you know that one of the most in-demand services,
+especially in corporate, would be logo animations.
+In fact, this one freelancer on Fiverr has already made anywhere between $243,000 to $486,000
+if we just extrapolate from their reviews and their level of pricing.
+And they're not alone.
+There are actually dozens of other creatives here with similar levels of success.
+But here's the thing.
+The kind of high-quality logo animations that used to take hours in Adobe After Effects,
+you can now automate that entire process using this N8N workflow that uses VO3 under the hood.
+You just drop the logo you want to animate in your Google Drive,
+and in seconds, this automation will generate logo animations like these.
+And the best part is, you don't even need to know how to code in order to set this up.
+We're in the age of AI where anyone can do this,
+regardless if you have a technical background,
+so if you have the time, invest it to learn this very valuable skill,
+because it will give you an extremely good competitive edge,
+especially if you want to start earning with AI.
+Hey guys, if you're new here, my name is Jay.
+We run Robolabs, where we help brands and mostly content businesses use AI in smart and meaningful ways.
+And I also founded the RoboNuggets community.
+It's a great group of AI builders and creators.
+We have hundreds of members now who are all located across the globe.
+And here, our whole goal is to make creating with AI simple and easy to apply.
+Regardless whether you have a technical background or not.
+In fact, to make this as easy as possible,
+I've uploaded this template, as well as all the resources you need to set this up in the link below.
+And along with that template, I'll also include this quick setup video,
+where I basically uploaded this template and configured it in a new and fresh instance,
+so that if you're a beginner, you can set this up in the shortest time possible as well.
+So as I mentioned in the beginning,
+logo animations have always been an in-demand creative service,
+especially for corporate brands.
+In fact, if you go to Fiverr and just search for logo animations here,
+you'll see dozens of creators offering this at $10, $30, even $50 price points.
+So if you take one example, this freelancer, Akil, already has 9,000 plus reviews,
+which if we just take a screenshot of his listing and put it to ChatGPT,
+you can actually triangulate how much he is earning just based on the reviews that he has,
+the minimum price that he is offering this, which is $10.
+And then of course, not every buyer leaves a review, right?
+So the higher cap of the review rate is at 40%.
+So if he asked ChatGPT to do that math, then at the minimum,
+this person has been able to do that.
+He has been making upwards of $240,000 from this one listing.
+And that might actually be the lower end because obviously he has the standard
+and premium packages as well.
+So it makes sense to assume that he may actually earn higher than that.
+But obviously he won't earn that in day one because that listing we just showed
+is one of the top ones.
+So even if we go to, let's say, page 10, where more new sellers are listed,
+and just ignoring the ads here, you can see this one, for example,
+doesn't have a level badge.
+So there's a higher chance this is a new seller.
+And if you look at their listing, they're doing the same thing,
+but chose in a specific niche for VTubers, which is quite interesting.
+And if we do the same exercise, we can just triangulate the number of reviews that he has
+and match that with the pricing.
+As an estimate, this listing has made $7,000 to $14,000, which is not bad.
+And you can do the same for any of the other listings here, by the way.
+But the point being that if you want to start freelancing or offer this to your clients,
+then it's a smart skill to pick up today.
+And the great thing about today's era is that traditionally to do these things,
+you actually need to master tools like After Effects or Cinema 4D,
+which also come.
+With their own hefty price tags and is also actually a steep learning curve.
+But with tools and models available to us now, like VO3 and N8n,
+the barrier to entry for this kind of creative agency work has actually come down significantly.
+And if you have this AI agent set up on your side, then you're pretty much good to go.
+But all right, let's jump into the workflow.
+So we're inside N8n now, which in case if you're not familiar,
+it's an automation tool similar to Zapier or Make.com,
+but it's becoming much more popular these days because of its AI agents integration.
+So if you head to their website through the link below,
+then you'll be able to get.
+Started there with a free trial and you'll be able to create workflows like this.
+So the way this is used is you basically have a folder in your Google Drive
+where you would store the logo that you want to create an animation for.
+And then you would also have this simple Google Sheet template
+where you can see I just put in the link of my input logo here,
+where we have the status set as for production.
+So that after this workflow runs, we'll mark this as done.
+And this is where we'll be storing the output animation.
+So if we just execute this workflow, what it will do is grab that input logo,
+take some direction.
+For us, which I'll show in a bit, analyze the image so that it can feed that images
+details into this AI agent, which will create the VO3 prompts for us.
+And once that more detailed prompt is created, it will then pass it on to VO3
+where we will get the final video and store it back in Google Sheets,
+which if we go back to our logging template there, you'll now find our video here,
+which if we open that, we can preview the logo animation that it just did.
+And that is looking pretty good.
+So how exactly does this workflow function in the first place?
+Well, to explain that, well,
+I'll be doing is to go through each of these nodes one by one so that you can set it up
+for yourself as well.
+And starting from the top, we have this edit fields node,
+which we titled as our creative direction.
+And if we open that, there's just a couple of fields here
+that we can change depending on the video that we are trying to make.
+So the most important piece is this field at the top
+where we're setting the direction that we want the agent to take.
+So right now, if I just expand this, you can see that it's a very simple instruction.
+We want the agent to make a dynamic logo animation that's on brand.
+So just a visual style.
+And include several elements to be animated in the background.
+So it's very generic because we want the prompt engineering to be offloaded
+to our agent, actually.
+So you'll see how we accomplish that later on.
+And then here, the idea is if you have a specific client request,
+you can just make this as detailed as you want so that you can request
+your agent to engineer the right prompt to make that video that your client needs.
+So I'll show that more in a bit.
+But for now, let's run with this more generic direction.
+And then you also have a couple of fields here where you have the aspect ratio.
+Here we're saying it's horizontal,
+so it's going to
+generate a 16 by 9 video.
+But if we say something like vertical or portrait,
+it will result to a 9 by 16 video.
+And then same with the model here.
+The options are either VO3 fast or VO3 quality.
+The main difference is VO3 fast is much cheaper.
+With this integration, it's only 40 cents per video.
+Whereas if you use VO3 quality, that would be five times more expensive.
+So it's $2.
+Still pretty cheap, all things considered.
+And the pricing may still well come down as time progresses.
+But right now, I'd say VO3 would be the best model
+to use for this kind of work.
+And then we have the dialog where, again, you can just input here any free text
+if you want the dialog to be something specific.
+So, for example, since we are doing the Udi brand,
+let's say something like cloud like comfort always,
+then this dialog will be passed on to our AI agent
+so that we can direct VO3 to create that dialog along with the video animation.
+In fact, let's test this out.
+So for the aspect ratio, I will set it as vertical.
+And for the model, let's set it as VO3.
+So if I execute it, I can see that it's vertical.
+So if I execute it, I can see that it's vertical.
+So if I execute it, I can see that it's vertical.
+So if I execute it, I can see that it's vertical.
+So if I execute this step, what that will just do
+is provide the creative direction here and these other values
+that will pass along to the AI agent in just a bit.
+Now, if you go to this next section, which is inputting our logo image,
+all this really does is it's connected to your Google Sheets account
+and to that Google Sheet document that we were viewing earlier.
+And what it is getting is the next row where the status is for production.
+So in order to run this, let's just copy this in,
+set this as for production.
+And what it will do now, if I execute this step,
+is it will just grab this row.
+So you can see that link is now in our N8n instance for this run.
+And then this next node is one to analyze the image.
+And the reason why we need this is because as of right now,
+N8n's AI agents don't have the capability yet to be fed an image
+and analyze it outright.
+So we need this preceding step just so that we can feed information to it
+regarding this image that we are passing along to the agent.
+So we just have our OpenAI credential connected here.
+And then we just have some specific instructions here
+around returning the analysis.
+And then we just want to make sure that it returns these values
+because these are the ones that are useful for the AI agent.
+So at this point, we're just arranging the elements
+so that our AI agent has the tools it needs in order to do its job well.
+And then the URL here, you can see it's a bit of a different syntax
+just because of Google Drive's quirk.
+Because this link, actually, if you paste it to your browser,
+it's not a direct download link.
+It's a Google Drive link still.
+So N8n can't work with this.
+But if you have this expression,
+and if we expand that,
+what that will do is return to you this download ID,
+which now, if you copy that, paste it to any browser,
+that just downloaded that image for us,
+which means that N8n can download it as well.
+So we've already executed this step.
+What it basically did is give us this analysis content,
+which is what we need.
+So now we can feed this corpus of text into our AI agent.
+And if you go to the table view,
+you'll see that in more detail,
+it includes the color scheme,
+what the brand name is, and all of that good stuff.
+So now everything is ready for our AI agent.
+And this is where bulk of the setup time is actually for this workflow.
+Because if I open that, if you're new to AI agents,
+there's basically two elements that are most important here.
+One is this user prompt section,
+which is sort of like the message that you send to ChatGPT.
+And then you have a system prompt,
+the sort of underlying instructions for the AI model on how to act,
+how to behave, and essentially its purpose in life.
+So if we open this user prompt, you'll see,
+we are passing along our creative direction from the earlier node,
+which is here.
+We are passing on the description of the logo,
+which we got from the image analysis model.
+So this is the output of that node.
+And then we have a couple of extra directions here,
+which is the user's preferred aspect ratio.
+We said it's vertical.
+That's the direction we'll give the agent.
+And then we want the VO3 model.
+And then we want the preferred dialog script to be cloud-like comfort, always.
+And we just have a blurb here around using the think tool to double check your output,
+which is just good practice to have.
+And then the core of what we're doing here,
+the core of why this agent works so well is the system message.
+So if I open that, this is quite a detailed system message,
+which you can just read through in your own time.
+But it follows the agent framework, which we talked about in a previous video.
+But just to go through some of the key principles here,
+we have an underlying ask of what we really need from this agent.
+And then we have some guidance around what
+the aspect ratio should be, what the video model attributes should be, and so on.
+And then we just provided it with a good
+example here of what a prompt should look like.
+And this looks messy because it actually
+adopts the new principle of using a JSON prompt or a JavaScript object notation
+prompt when creating the prompts for VO3, which is just a more structured way
+that the model understands in terms of what the overall style is,
+what happens for the first two seconds, for example, what the camera should be,
+and a couple of more things which we'll see once we execute this workflow.
+So if we do that now, what it's now doing is take all of those
+inputs that we neatly prepared for it and using these instructions,
+it is now crafting the output that we want and most importantly, the full video prompt.
+So if you go to schema, you see now it gave us this nine by 16
+attribute for the aspect ratio because we said we want it vertical and in the video
+model to be VO3. Now the full video prompt, this is quite messy.
+So I advise if you want to preview this,
+you go to this next step under the create VO3 HTTP request node.
+And this is actually going to be the one
+that will request VO3 to create that animation for us.
+So since this takes a while,
+I'll actually just execute this step now while we explore this.
+But what I wanted to mention was whenever you request from a third party
+tool, which in this case is the VO model, you always have a body to that message,
+which is just defining what you're requesting for in the first place.
+So it's going to be this one, which if you open that this structure,
+which is got from the external tools documentation.
+But what I wanted to mention is if you look at the result here,
+this is actually the best way that you can preview your prompt that your agent
+expertly crafted for you. And you can see that we have the brand name here.
+You have several attributes here to guide what the generation would be.
+And then more importantly, the scenes of what's going to happen in the
+first two seconds was the camera. What's the sound?
+What are the elements that are going to happen in the background?
+We have the intensity level here.
+So we want it to start at 40.
+And then once we get to scene two, which is from two seconds to six seconds,
+we have a direction of what a visual would be, a couple of scene elements,
+a higher intensity level, and then the dialog that we just ask our agent to include.
+And then finally, you have the final scene here where you just have the logo float
+peacefully in the center.
+So that's sort of like settling in to the final scene and then without
+the dialog and a lower intensity also.
+If you go to the bottom, this is where we're passing along the model
+we want to use as well as the aspect ratio.
+And more importantly, this Google Drive URL once again, because what we're
+really doing here is doing an image to video request to VO3 so that we make
+sure that VO3 has the visibility of what our logo looks like in reality.
+So other piece that's important is if you have the contents of your message
+or this request, you obviously would need an address to send that request to,
+which in this case is going to be the VO model.
+But specifically through this service
+called Key.ai.
+So if you go to Key.ai, it's basically an AI model aggregator.
+So you can see they have a lot of models here.
+But at least from the time of this recording,
+I believe they have the cheapest implementation of VO3.
+So they're like 95% cheaper versus other model aggregators like FileAI or Replicate.
+But if you go to our dashboard here and go to the logs and look for VO3,
+this is where you'll find that generation running
+and where we just need to wait until this becomes a success.
+Which is why if we go back to our workflow, we have a wait node here.
+If you open that, we are literally waiting for 250 seconds for that generation to run.
+So if we execute this step, what's basically happening is we are literally just counting down from 250 seconds.
+So once that's done, and if we check back in our Key.ai logs,
+that generation has now been successful.
+What we can do is open up this get VO3 node,
+where its purpose is to just get the video from Key.ai servers right here in this URL.
+And then the only setup we have here is we're providing the task ID,
+which is mapped to this unique ID that Key.ai
+assigned to us when we made that request.
+So when we execute this step, it will just look for this specific task.
+And now once we have this, you can see if we go to schema
+that we have an mp4 file here in our result URL.
+So if we copy that, we can actually preview it already.
+So let's just play that.
+Cloud like comfort always.
+So that's looking pretty good and pretty on brand.
+And this is the Udi's website, just so you can compare.
+And so now the final step is just for us to store
+the output.
+So we just have a simple Google Sheet node here where we are going to update the row.
+So all we really have here is we are directing
+N8n to update this ID specifically because we have ID number two.
+And so we're just mapping the value from our previous Google Sheet node, which is here.
+So just to show, we just drag this ID into here and it was able to get that too.
+And our instructions is to mark the status column as done
+and to have the output logo column stored that URL that we just viewed.
+So if we execute this step, this should update for us in real time.
+And you can see it just did that.
+And you have the output logo here, which you can click and play as well.
+And the way that I see this workflow being used is it can actually sort of function as a mini application.
+So whenever you have a logo you need to animate, you just go in here and set your creative direction
+where you can fill in the fields here for a few seconds.
+And whenever you need to fill in long free text like this, usually I just default straight to ChatGPT
+because what's good about ChatGPT is that you can actually feed it images as your style reference.
+So if you just put in a screenshot,
+there and then also add in the logo that you want to animate, you can just dictate instructions to it.
+Like, hey, ChatGPT, can you create a prompt for me for a logo animation for the Udi,
+this brand and make it in this style that I have attached one paragraph only.
+And then that's much faster.
+It didn't really transcribe my text there that well, but I'm pretty sure that ChatGPT can understand what I'm saying.
+And there you go. You have like a create a cozy, playful logo animation for the Udi.
+And then it just incorporated that wool felt background style that we have here.
+So now that's what you paste here.
+And that just easily lets
+you tweak the workflow to whatever that you need.
+And then if you want to make sure that your AI agent is outputting a correct prompt,
+what I usually do is just click the play button up until this AI agent node so that we can have the workflow stop here
+and we can double check its prompt before we pass it along to VO3.
+So that's just a good way to save on credits.
+And now that that's done, we can just go to this VO3 node and look for the output once again and just double check that,
+yes, it was able to understand that this is the style we want with the wool felted pastel colors.
+And then if you go down,
+we can also check if it executed the right model as well as the aspect ratio.
+So if you're all good with that,
+you can just finish this workflow by clicking on the play on the very last step.
+And with the video having finished, we can preview it here.
+That's looking pretty good.
+It even has a koala in there since this is an Australian brand.
+And I think the key benefit of orchestrating everything in N8n
+is that if you don't do it this way,
+you actually need to go to different tools like VO3 Flow or CREA AI
+and just jump in there.
+You don't need to jump between a lot of tabs.
+But if you have something like this in just one tool,
+then not only will you be able to orchestrate everything in just one platform,
+but it also actually gives you access to the models at usually much cheaper prices
+versus if you go to websites like CREA or Google Flow,
+where they require you to have a monthly subscription.
+And also because of the capabilities that VO3 is unlocking slowly but surely,
+I feel like there is a growing wave of creative agency owners who will soon use AI for a lot of leverage.
+So for example,
+if you want to
+compete on the space of Fiverr,
+what you can potentially do,
+because you can create those videos so quickly and so cheaply,
+you can outcompete on this market by offering more versions,
+by offering less turnaround time at the same price.
+So if you have this skill to use AI,
+then it's a pretty big competitive advantage versus the other sellers here.
+And as always, I'll upload this template in the link below,
+so it's much easier for you to set up.
+So if you found this helpful,
+and if you want to learn more and upskill on AI,
+then have a look at the Robo Nuggets community.
+It's full of builders doing real AI projects,
+and we actually post a lot of paid opportunities here
+by myself or by other members as well.
+And then we also have dozens of courses here
+around artificial intelligence and automation
+that are for you if you are serious in this space.
+And we also occasionally hold masterclasses
+from industry experts like this one by Sabrina
+that's coming in middle of August.
+So check that out if that's for you.
+But that is it for this one.
+Hope you learned something new.
+See you guys in the next one.
+Thank you.
+Subtitles by the Amara.org community

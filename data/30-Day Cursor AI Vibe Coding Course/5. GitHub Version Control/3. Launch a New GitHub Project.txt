@@ -1,0 +1,174 @@
+# language=zh
+# probability=0.9751
+
+我们刚才做了一个新的项目
+我们做了一个测试的项目
+我们做一个示范
+例如我自己有一堆文件
+这堆文件是什么
+这堆文件其实就是我准备
+我们刚刚做完了
+我们可以准备放到我们的记录中
+这堆文件我想放到Git里
+我们叫push
+我们会怎样
+我们第一次做有几个步骤
+如果第一次是新的
+我们看到我开了一个新的记录
+然后它都有几个提示怎么做
+例如我第一次做了这堆文件
+我想将这堆文件放到这个记录里
+怎么做呢
+我去到command line里
+先进入我现在这个folder
+接着我们第一个
+如果这个folder是从来没有用过Git
+其实我都打漏了
+第一个command是git initial
+我就走这一条
+然后我们在我们的folder里走git initial
+它就initial了一个MP的Git repository
+其实我们
+如果在什么器材里显示一些隐藏的记录
+command shift一点
+command shift一点衰花
+你会看到有一些新的记录显示了
+就是.git
+就是这个Github的东西
+还有.git-annot
+那.git-annot是什么呢
+.git-annot其实就是说
+有些什么的folder
+它应该自动设置给你的
+它应该自动有的
+就有些什么的folder
+还有file是不应该放在registry里
+第一个就是这个node-models的folder
+我们之前也说过
+node-models的folder是不需要放的
+接着还有可能.env或者是类似的东西
+因为.env通常是存在密码
+environmental variable存在密码
+是不需要push上去的
+这些应该它自动设置给你
+所以其实我们现在这个folder
+没有node-model这个folder
+但如果有的话
+我们是想放进去的
+那我们initial了这个folder之后
+我们就可以 convene
+就是用哪一个repository
+那我就是test这个
+所以我这条链其实是要转的
+你自己转吧
+因为你的用户名称不是这个
+你已经有这个用户名称
+我们再加到这里
+现在我们选择这个页面
+接下来下一句是
+git branch-m main branch
+我们就用main branch
+因为其实在git那里
+就可以做很多个branch
+你可以每个branch有不同的名称
+但如果你自己一条做的话
+应该暂时只有一个branch
+就是main
+他说branch-rename-fail
+就不用理他了
+如果这条不用
+其实就应该是
+这个也不用
+其实我可以直接去做这一部分
+就是我将现在这一堆的changes
+呃
+推上我们的repressory里
+刚才那堆东西就是做一次而已
+就是这些什么username
+这些initial
+这些就是做一次
+下面这堆东西
+就经常都是要做的
+我们通常每一次做
+都是走这三条command
+第一条就是git add 点斜
+就是我们刚才做完
+就是在我们的folder里
+所有东西都add进去
+我们的repressory里
+准备add
+然后我们就set这个commit
+commit的message
+是什么
+就是说你今次的version是什么
+例如我改了很多东西
+我改了什么什么
+你就可以在中间这个引号里打
+如果你不想那么detail
+所以你求其打
+什么都可以
+一二三都可以
+然后最后这个就是
+将我刚才commit的那堆东西
+push上去我们的repressory里
+对
+我们试一试
+我们试一试
+那经常都是做这三条
+你可能我写一试
+我想扔一扔上个github
+我就走git add 点斜
+然后就
+然后这里
+我写错了
+然后就git commit-m
+就是first commit
+我们就是第一次commit的
+它就commit了全部东西
+最后就git push origin main
+我将这堆东西push上去
+那它这个mint does not mint any
+我就走到去git branch-n-mint
+我刚才调转了一点次序
+即是这一个
+就
+那我写好一点
+应该是
+将这两个command写在这里
+对
+然后最后才push origin main
+即是将我们这堆东西
+ad了进去
+然后我们set个branch去main
+这个迟些不用做
+最尾就push original main
+我刚才有这个error
+我就走回git branch-m main
+最尾就git push original main
+这样就应该ok了
+他叫你打username就ok了
+username我们刚才就
+做了一个token
+把这个token放进去做username
+password是空的
+然后他扭一大轮
+然后在我们的github
+你就应该就看到
+我们refresh我们的directory
+就ok的
+我们把这些东西都放上去
+放上去我们重温一下
+我们第一次新的project的次序
+我们git initial
+然后add这个original
+add回我们的link
+这个后面你要转回
+你自己的username和repository
+repository的name
+然后git add
+就把我们folder的add
+放进去
+然后按mix
+之后就选择branch-main
+最后push original main
+就是这样了

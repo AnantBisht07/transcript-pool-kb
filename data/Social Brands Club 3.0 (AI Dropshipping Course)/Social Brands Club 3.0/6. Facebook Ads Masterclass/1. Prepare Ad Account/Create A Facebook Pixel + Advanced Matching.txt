@@ -1,0 +1,81 @@
+# language=en
+# probability=0.9976
+
+all righty so to connect to Facebook pixel you need to go under apps here on
+Shopify type in Facebook and Instagram and then you'll get an app here that is
+created automatically within Shopify they make it super easy for you to
+connect a pixel so once you install the app there it's going to literally prompt
+you to do everything else it's gonna ask you to log into your Facebook account
+which you should have the login obviously to your own account and then
+from there it should prompt you with some stuff like this so you would just
+go and follow the step-by-step instructions so for sure that it can do
+enhance for the store when you log in it's going to give you a store that you
+have already you just select your account that's on file so this is the ad
+account that I have here and then connect everything else it's going to
+automatically create a pixel for you once you do this and 50% of your
+work is done and then you're good to go.
+now where the other 50% is it comes in on Facebook now everybody has their
+Facebook accounts up differently some people are using a personal Facebook ad
+account and other people created a business manager and have business and
+manager accounts so all you really need to do is hit this drop down here and
+then hit this gear icon to open up your business portfolio once you do that you
+can scroll here on the left hand side and you can see data assets and pixels
+so Shopify
+will create a new pixel for you it's normally going to be something along the
+lines of your business name pixel so it's automatically gonna create one for
+you just find it here under data and pixels and then go to events manager
+here it's gonna pull up the actual pixel in its full events manager and
+this is where you can rename it and double check that it's actually on your
+store so right here if you want to rename it that's fine I know students
+like to rename their stuff their pixels based off of the niche so if you are
+doing clothing or if you're doing pets they'll name it
+off of that totally up to you I just named whatever the account name is
+sometimes so I'll rename it here and what you want to do is just open up your
+store in a separate tab and you want to download something called the meta
+pixel helper which is this tool here just go in and type in meta pixel
+helper on Google and install the free Chrome extension from there once you
+pull up your store here you can see that this will fire off if done
+properly and sometimes when you're creating a new
+pixel and adding to your store might take a couple of minutes but you might
+need to refresh a couple times and you can see here that there are events going
+on so page view if I were to hit add to cart you can see that add to cart is
+there initiate checkout is there so all those actions are there you should see
+them here as well and then something else as well whenever you're creating a new
+pixel I always recommend to go into settings under that pixel event scroll
+down and then keep scrolling down and make sure automatic website matching
+is turned on you will need to do this for every new pixel you create in life
+this will always automatically be turned off so make sure this is turned off this
+just basically says hey Facebook collect as much data as you need to properly
+match up my customers so you can find more of my customers based off of these
+inputs and that's it so now if I were to go to campaigns and create a new
+campaign right I'm gonna pick a pixel like freshly new pixel because you're
+gonna get prompted with another message you should probably know
+so let's say you know you were to fill this all out like you're supposed to we
+turn this off rename it set the budget and then you go to the ad set level this
+is where you can select your pixel and you can select a pixel here I'm gonna
+just pick one of these ones I haven't used in a while and you're always always
+always gonna be prompted on a new pixel you're always gonna get this message
+that says hey you know you always want to optimize for purchases on new pixel and
+you will always get this message and you it says hey you haven't gotten any
+sales in the last seven days are you sure you want to optimize for purchases the answer will always be yes
+you do not want to optimize for add to carts or anything else it will always be purchases
+because Facebook will optimize for whatever you tell it to so if you optimize for add to
+carts you'll get a ton of that to carts but no one will actually buy if you optimize for
+purchases even on a new pixel Facebook will do its best to find those first set of sales and
+then continue to optimize as this is what we're prompting it to do so if you do not create a new
+pixel and you did not see it here under data assets that could mean you didn't give it permission on
+business manager so let's go back here go to the settings icon under gear here and if we go here
+under let's see here data assets pixels we can see here that there's a section here called
+partners connected assets you want to just make sure that you assign the correct partnership right
+so this actually you can ignore this this is if you're adding an outside account but
+for people here assign people make sure your name is selected here your personal name is here because
+sometimes you might be running ads on a personal ad account but the pixel was created on a business
+manager can be a little bit confusing at times but all you need to know is that if you don't
+see your pixel right after creating it all you need to do is just go back and give it permission
+so you would just select your name give it full access hit assign and if you have multiple ad
+accounts or whatever I would go to connected assets and just make sure that whatever other
+business assets you know business ad accounts or whatever you may have those are all assigned as
+well so multiple ad accounts can have access to the same pixel so in the event that you lose one
+of your ad accounts you don't completely lose your pixel as well so once you do that and you double
+check that your pixel is actually on your website using the pixel helper you are good to go that's how
+you create a pixel

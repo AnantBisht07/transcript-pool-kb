@@ -1,0 +1,94 @@
+# language=en
+# probability=0.9961
+
+guys so we're going to talk about how to optimize pop-ups today and uh i want to make you guys aware
+that there are actually multiple types of pop-ups right so first of all this is the email collection
+pop-up which is basically you know collecting some sort of contact information of the user
+there's also data collection pop-ups so this is essentially only shows to people who are already
+in your email marketing systems and the entire point of this is to collect additional information
+about your list right so that you can segment it further and target them individually now the
+types of data that you might want to collect is things like genders you know this is a really
+useful piece of data that you that allows you to make product recommendations so for example if
+you're a fashion brand you're only going to want to recommend like women's clothing to women and
+men's clothing to men generally speaking right other stuff would be like birthdays so this is
+great because then you can set up things like birthday flows and such
+and such right um and then there's also the traffic redirect pop-up so this is a new type
+of pop-up that we've been using for one of our brands for a while now and it works decently
+well so it's basically a pop-up where the cta is simply a button that redirects the traffic to a
+certain product page or collection pages or quizzes right so motivating people to take the quiz which
+inevitably will capture their emails and also give a tailored product recommendation
+um based on what they need right so in
+terms of optimization opportunities there's only really three optimization opportunities possible
+right number one being at least for the email collection right which is offer copy and design
+and then for the data collection there's no real offer like it's decently generic right
+so you can only optimize for copy and design and then when it comes to the traffic redirects
+again you can integrate some sort of offer here but because you're not really capturing
+emails and you're just redirecting web traffic to a more um useful page and
+you want to move them further along in the sales process the offer is pretty much just like hey
+check out this product right if you if you want you could insert some sort of free shipping
+type of offer into it which is like oh get this uh product and you get free shipping which i mean
+if you have a free shipping threshold anyways right it just makes means that the product that
+you're redirecting to meets that free shipping threshold so that's one of the what that's like
+one aspect right
+so the last thing i want to talk about is how to get the best offer possible optimization
+opportunities obviously in order of importance offer is number one um simply because to give you
+a really easy example right the type of pop-ups which is sign up to newsletter or any variation of
+sign up to the newsletter to get latest updates discounts things along those lines they will never
+be a simple 10 off right which is why always offer is king so there's actually seven different types
+so there's the discount uh like a fixed amount discount percent or a percentage discount you
+can also offer cash back uh there's apps in the us as this one that i'm partnered with now called
+fondue they let you give cash back instead of discounts and there's certain benefits in terms
+of doing that i might make a dedicated video for them at some point uh in this program but
+they have a phenomenal app we've implemented it for a couple clients already there's also free
+shipping there's also free product with when you buy x or free product and you can also get free shipping
+when you order there's also the try before you buy so this is like a heavily neglected offer which
+is pretty common in the um glasses space right so if you look into i think there's i can't
+remember what exactly it is but it's i think it's like glasses direct where they can send you
+four pairs of uh glasses with normal lenses for you to try on and see which ones you like and then
+you the idea being you ship three back and then you buy two or something along those lines right
+um so
+there's like a try before you buy offer that you can get people to sign up with that sometimes
+works depending on your niche there's also the buy x get y so buy one get one free buy one get two
+free buy two get one free buy three get one free that kind of stuff right there's also entering a
+giveaway so that's all of the possible variations when it comes to offer creation for uh the pop-ups
+and in terms of copy um again so best practice
+honestly i found like the best converting pop-ups we've ever had is just the shorter
+better uh two to four word long headlines think of like banner copy just to get
+the um get get the idea across as fast as possible right so there's one variation which is like
+uh for example get 10 and that's like the entire copy that works incredibly well or get 10 off
+something along those lines just as to keep it as simple as possible
+right sign up for free shipping or get it shipped to your door in for free something along those
+in terms of design this is something that you know it's kind of like the design doesn't always
+matter too too much as long as it fits the brand aesthetic and also more importantly it pops out
+right so for example if you're um the brand has let's say three colors right uh they
+often have one accent color right in which case you would use the accent color as the background
+of the pop-up or something along those lines where it stands out actively right so
+that's a really important factor does it stand out and does it fit the brand aesthetics so
+that's it in terms of where you can actually optimize now if we hop into klaviyo in a second
+i'm going to show you exactly how to run a split test so let's jump into it right so i'm going to
+be creating a form live and showing you guys exactly how to run a split test live
+this is a simple welcome series that we've built for one of the brands that we have right and they don't
+have any pop-ups forms at the moment so what we're going to do is we are going to create one live
+for them and let's go for the simple um we we're going to do a giveaway offer right and we're going
+to be split testing that so this is a really simple sign up form that you can have right and
+we're going to toggle this live i'm going to show you guys exactly how to actually run a split test
+so this form is now live uh what you can do is you can hit create ab split test right here
+and let's say we wanted to test behaviors right so you know you would just
+forgot to set how to spell behaviors for a second
+but anyway so right now this is set to show after six seconds on all devices right so
+behavior test scroll versus pause right and then in this variation you could just name this as like
+pause and then this one uh pause six seconds right and then this one could be scroll 30
+something along those lines and once you create the test you can then go in and change the
+targeting and behaviors again you can also split test copy and things along those lines i would
+just make sure you're naming them and the main thing to look out for is to check what percentage
+of sub rates does it go up does it go down and from there determine like which test is the winner
+you can allow klavier to automatically select which test is the winner through their ai algorithms
+but i would highly recommend a lot of the time doing it manually just because you know sometimes
+klavier just takes a bit too long right and generally speaking i like to have at least one
+uh one to ten thousand views per form before making a decision because sometimes
+the the variation change is so small that it's very hard to tell right so
+what you'll want to do is you're going to want to get as many views as possible the reason why
+it gives such a big range is because um you know stores have different traffic amounts like some of
+the brands that we're working with have a hundred thousand monthly visitors right whereas some only
+have like 20k so obviously you're going to need to distinguish which one's uh more efficient and
+effective for you to go after and yeah that's how you basically split test and optimize your pop-up forms

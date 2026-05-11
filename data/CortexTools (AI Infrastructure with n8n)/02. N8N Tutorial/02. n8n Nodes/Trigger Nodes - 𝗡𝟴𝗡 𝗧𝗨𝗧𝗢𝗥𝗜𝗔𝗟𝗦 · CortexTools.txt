@@ -1,0 +1,190 @@
+# language=en
+# probability=0.9995
+
+Alrighty so in this video we are going to be talking about trigger nodes which are basically
+how you're going to begin every single innate and automation that you will ever build and the reason
+that is that because this is how you actually trigger the automation to start working hence
+the name trigger node we're going to go through a few of the most popular trigger nodes i'm going
+to kind of show you guys how to set them up and kind of how they work and we'll show you a practical
+example for each of these with a simple gmail message node that i've hooked up right here
+and we'll kind of go step by step show you what the use cases for these are and show you what
+types of automations you can expect to use these for and which ones you don't necessarily need to
+use these for so without further ado let's get right into it the first thing we're going to do
+is zoom in here on this very first node which says when clicking execute workflow which is this
+little kind of cursor icon right here
+this is one of the most simple execution workflow or trigger nodes that you can put into your
+workflow and it basically just involves you clicking a button essentially to start the
+workflow and to achieve whatever it is that workflow does so in this example all i basically
+have to do to start this workflow is hit this button right here that says execute workflow
+once i click on that button as you can see it will run the automation and it will successfully go
+and send me a
+gmail message which i can actually go into my gmail inbox hit the refresh button here and as
+you can see this is just basically all it did it said hi and then this email was sent automatically
+with nadn that is the most simple trigger node that you can hook up to your automation if you
+only want your automation to run every single time you hit that button this is going to be
+your best bet for doing that it's super simple it works like pretty much 100 of the time and
+it's pretty much the easiest way if you just want a start stop type of button uh implement it into
+your workflow and you want the most amount of control in when your workflow starts and stops
+so that's the very first trigger node here which is going to be just when clicking execute workflow
+next up here we have a schedule trigger now these are really useful if you have something that
+happens on a frequent basis like a daily basis a weekly basis a monthly basis things like that
+and essentially the way that this one one variable is just going to run but that's another thing as you can see in the other interactions as i'm running it we're going to pick up a
+works is if we click into this node we can see that we have a couple of options on the left side
+here to choose the scheduling that we want for this execution to occur as you can see it's
+currently set up for days here we can set it up for all the way out to months there's also the
+custom option which is using a cron job which is a little bit more complicated but most of you guys
+are going to be using the seconds minutes hours days weeks or months and then you can actually
+have even more ways to kind of fine-tune this by doing things like days between triggers so let's
+say this specific schedule trigger you want this to run one time a day or something like that so
+basically how you would do that is you would have this you'd have days between triggers you'd hit
+this one and then you could also obviously specify the specific time that you want this
+trigger to actually start so in this specific instance we have it's starting at midnight
+and then
+trigger at, and then that's the actual minute counter right there, which can be anything,
+right? Just to show you a live demonstration of how this works. I'll basically set it to like
+minutes or seconds here. We'll do seconds. And then we'll do 30 seconds between each trigger.
+So every time I execute this, it will execute every 30 seconds. I don't want to spam my inbox
+though. So let's actually go every minute and then we'll hit this execute step button. As you can see,
+it outputted that first message. We'll go back to my Gmail inbox, hit the refresh button here,
+and it should come through in about a minute is when this will fully run and then trigger this
+next part of the node. We'll come back to that once that does trigger, because I probably could
+have set this to like 30 seconds, honestly. But regardless of that, that is basically how you set
+that one up. It's basically just a schedule. Most people will do this like once a day, which
+looks something like this. You'll go to like days and then
+set it to like 30 seconds. So that's how you set that one up.
+So that's how you set that one up. So that's how you set that one up. So that's how you set that one up.
+One day trigger at midnight or whatever time you want it to trigger at. And then basically that's
+how you can get it on a kind of daily basis there. Next one moving on here. This is going to
+be the on form submission trigger. This one is really, really popular if you want to build stuff
+that's client facing or basically stuff that you want to have a place where people can essentially
+interface with this without them having to see the automation. Because it actually gives you the
+handy little URL up here that you can use for people to access this form submission and submit data
+to it, which can be really helpful. Now, just to show you just a really quick example of this, we give
+this form a title. So let's say for this example, it is a lead magnet or something. We're asking for
+people's email address. So we'll just say email contact, something like that. And then you can add a little
+description right here. And then you can add a little description right here. And then you can add a little
+like a please enter your email address, right? And then that will be kind of what they see
+inside of the form. And then to make this form actually work in the first place, we have to click
+on this button that says add form element. Once we click on the add form element, this is where
+we can start adding our fields. So for this one, we'll just type out email address, whoops,
+address. And then we can have the element type. And this is important because you can actually
+have a couple of different elements that you can add to it. So for this one, we'll just type out
+email address, whoops, address. And then to add a little description, let's say address, we'll just type out
+email address, whoops, address. And then to add a little description, let's say address, we'll just type out
+an example of options here. Of course, if we're doing an email address, we want them to enter in their
+text so they can actually type out what it's going to be. And then basically we can have a placeholder
+too, if we want to kind of guide them on how they should fill that out. And then we can make this a required
+field too. So that way they can't move forward or submit an empty form without having their email
+address printed inside of here. Once that's all set up, you basically just hit this execute step
+button. Which whoops, it looks like there was a little problem here.
+uh, we might, I think I forgot to set this up in a certain way. Let's go back here real quick here
+and make sure that all of this is taken care of. Yep. That's all good. Good. Okay. We might need
+to delete this actually. Cause it's when usually sometimes when it's connected to something that
+isn't set up yet, it might have a problem executing. We'll execute that step. There's
+still a problem with this. So we're going to do some live bug fixing right now with this.
+Usually this just automatically starts working. It might be an authentication thing. Yeah. You
+don't usually need to offer these. Um, that's something that you don't really have to pay
+attention to much from what I've seen. Uh, we'll copy that. Here we go. Okay. So this is just kind
+of a test version of that. I think you might have to have, um, something a little bit more
+substantial hooked up to this. So actually it can take info in. Um, you have to actually have
+a couple of nodes after this to like actually get hooked up properly. And because it's just
+connected right to this Gmail thing. Um, it's basically,
+not really a, uh, exact example. I can pull up an actual automation here in just a second though,
+and show you guys kind of how that works. But just to show you guys what that form is going to look
+like, I copied and paste this URL right here, which is the test URL. And then I pasted it into
+here. So this is basically what this looks like. There's my email contact. You can enter your
+email address. Users will enter their email address. It says the fields required. You'll
+hit that submit button and then you'll get that data through to there. I think if we go to this
+production URL, we'll see if that, so it's not loading that. And that's probably because we
+don't have it hooked up to these other forms here. Um, but let's actually, I really do want to show
+that to you guys in this video. I don't want to leave you guys hanging. So we'll hit the save
+button here on workflow 10, and then I'll go to, let's go to this face swap AI generator that we
+are working on. This one has a form submission here. I'm going to go ahead and hit the not
+execute workflow. We're going to execute this step here. This is an example of what should
+happen when you guys have it all properly hooked up to the nodes.
+We'll hit stop listening, uh, inside of the on form submission. As you can see, I have a couple
+of different form elements. I have things like the field name. Uh, I have the actual for this
+one. This one isn't a text-based one. This one is a file upload, uh, form. So I hit that execute
+step button. And as you can see, you can upload files here from your computer and start messing
+around with that and basically kind of do with that. It's basically a AI face swap video generator.
+Um, but that's, that's basically what should pop up when you hit the execute button is this little
+form should pop up. And then essentially you can enter in whatever info you want to enter into it.
+And then it will listen to you and then flow that info through the rest of the automation.
+Let's hit that home button though, head back to our workflows or rather our triggers. Um, and
+then basically that's pretty much it for the on form submission. If you want to add more boxes,
+you always hit this little ad form element button here, type in, you know, or add whatever else you
+want to do. Let's say you want to drop down. Um, I'm just naming that drop down enough to
+you can name it whatever you want.
+And then you just change this element type to drop down, add a couple of options, a B, you know,
+see whatever, um, and so on and so forth. We can hit that execute step on here because it's not
+hooked up. We got to pull up the, uh, the old test URL here. And as you can see, there's our
+little dropdown option that we just built really, really easily. Um, I really liked this feature.
+This works really well with a lot of different automations that I've used, and it's definitely
+very, very useful. Uh, no, what we'll do. And actually speaking of which,
+check in on that schedule trigger that we activated earlier.
+Let's hit that refresh button here. And it looks like it hasn't quite sent yet. And I have a feeling.
+The reason that is, is that Gmail limits the number of messages that can come from these, uh,
+depending on how often you're sending them. So, uh, there also, we changed this trigger in the middle
+of running it. So that could be another reason why we haven't seen that sign yet, but that's basically
+how the schedule trigger works. Now, next thing here, uh, is going to be this one, which is when
+it's executed by another workflow. Um, this is something that I don't really see too often being
+used. Um, there are places for this to be used, right? So let's say you have, uh, some automation
+that collects email data from people, and then you have another separate automation that's built in
+a completely different, uh, workflow that takes email information and creates a like lead scoring
+list or something like that. Essentially, this is basically, let's say that first automation
+fires, then it hooks up to this automation that we're seeing, where it will then make that lead
+list or whatever you want to call it basically. Um, and you basically just hook it up to whichever
+workflow you're planning on, uh, you know, connecting it to, and you can do that a couple
+of different ways. You can use fields, you can use Jason, um, and you can do kind of things like that
+to basically hook these things up. These aren't that inherently useful. Most of the time, most of
+the workflows you're building, you're going to just build everything into one workflow. So it's
+just easier to kind of.
+Use, uh, next up here are web hooks. These can be really useful. If you are doing something,
+let's say in a third party app or an outside application, uh, this is going to be really,
+really core useful for, uh, AI infrastructures. Uh, especially when you're using things like
+lovable or, you know, vibe coding software. Uh, this is how you're going to kind of hook
+the, those vibe coded software projects up to an, an, an automation to make them like
+actually function and work, um, with like a user interface and things of that nature. We'll have a
+whole entire part of this program where we go over web hooks and how to set them up with AI
+infrastructure. Uh, but this is really, really useful. And the setup here, pretty simple. It's
+very similar to an HTTP request. Uh, you set that get post or whichever, uh, method you want to use.
+You have the path that that's going to, um, and then basically, uh, really basic authentication,
+uh, if you choose to do so, and then you can kind of,
+just use chat GBT to basically bug fix or do any, uh, you know, kind of last minute tweaks you want
+to do when you're connecting to whatever project it is you're connecting here. And then last but
+not least, this one's pretty cool. I really like this one. Uh, this one lets you kind of have
+almost a G P T style interface that you can basically send info through, uh, to make things
+happen. So as you can see this little open chat box, uh, you know, appears and I can click the
+open and then it opens this well,
+box as you can see in the bottom left corner where basically I can start typing things and
+telling it what I want to do. So what I can do, and this is kind of almost like chat GPT,
+where I can just say like, send a high email or something like that, and then hit the enter
+button. It'll take a second to think, and then it will go ahead and do that. And it will send
+that email directly to my inbox. I'll hit the refresh button and boom, that just came through.
+Hi. Um, very, very simple here. Um, but also really cool because
+you can kind of specify, especially if let's say I hit this plus button right here and a little bit
+more complicated stuff. This like an AI agent, for example, if it were to hook up an AI agent in the
+middle of this, um, this basically makes this automation a little bit more complicated and a
+little bit more sophisticated in that, oh, it has the ability to use artificial intelligence, uh,
+to make educated decisions on what to do. So I could say, let's see, we don't have a system
+for this, but we can kind of feed that through the chat message. So now what I can do is say
+something like, send me a nice message with a poem. Whoops. Spell poem, right? Uh, to my email,
+right? I'll hit that enter button here. It'll process with the agent. It'll use the open AI
+chat model that I hooked up to. And we'll think about how to write that. And then boom, it sends
+me a quick little email here, uh, with a very nicely worded. Well, it says, hi, it should say
+poem. And I know, I know I did that. So they gave us the output here. The reason it's still
+doing that is because the current directive is this subject and the same message. So what I could
+do, and this is a fun little, we're getting a little advanced here. Don't worry. We'll break
+this down more in future videos. This is just me kind of nerding out a little bit. What I can do
+is I can go over to the schema here and basically drag and drop this info, uh, which is that Jason
+output, which is the actual thing execute this step. And then it sends me a nice little poem email.
+As you can see, I'm happy to help you craft a nice poem. And it tells you in the blah, blah,
+blah, blah, blah. Uh, but that was basically how you could do something a little bit more advanced
+with the chat message, uh, where you kind of just kind of have your own version of a text box that
+you can kind of chat with your workflow and make decisions on it. That's pretty much it for the,
+like really popular. Most, you know, most of these automations that I've seen, these are
+the types of workflow triggers that they typically use. You can really, really get
+leads and find like crazy, complicated triggers and everything. But these specific triggers are
+going to be your best bet for, I would say 95% of the type of workflows that you're going to
+find yourself building. If you guys have any questions, don't be afraid to DM me personally,
+or obviously post them in the community.

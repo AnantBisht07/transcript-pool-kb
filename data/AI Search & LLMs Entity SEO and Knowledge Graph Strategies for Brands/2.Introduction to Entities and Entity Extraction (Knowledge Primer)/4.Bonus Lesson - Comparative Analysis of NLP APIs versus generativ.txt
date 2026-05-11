@@ -1,0 +1,355 @@
+# language=en
+# probability=0.9995
+
+Hello everyone and welcome to this lesson where we are going to compare the performance of NLP APIs
+and generative AI when it comes to entity extraction and entity analysis in general.
+You might often hear to use something like ChatGPT or any other generative AI LLM in order to do your
+entity analysis, but hopefully with this lesson we will demonstrate that there are better ways to
+do entity analysis. And it's also important because entity analysis is central to numerous
+different SEO and digital marketing projects. Getting it right is really important. Without
+further ado, let's get into this lesson. So what we're going to do is we're going to focus on doing
+a comparative analysis on how different machine learning models handle entity extraction. And
+specifically, we're going to analyze pre-trained task-specific natural language processing APIs
+from 10 to 20 years ago. And we're going to do a comparative analysis on how different
+machine learning models handle entity extraction. And specifically, we're going to analyze pre-trained
+like Google Cloud, AWS, and IBM versus generative AI options. And for the generative AI options,
+we do have a few newcomers to the space like Alibaba's Quen or DeepSeek's R1, but we will also
+compare with Google's Gemini and OpenAI's ChatGPT as the ones that are the most popular. We have
+already established how important entity and overall semantic analysis is for a variety of projects
+within SEO and digital marketing. This is central to your understanding at scale of the content that
+you have on your website, to the queries that people are finding you through, to the customer
+reviews that people are leaving on third-party platforms for your service or business, and so on.
+Knowing how to do proper semantic analysis and how to do proper entity extraction and getting
+the most out of completing this exercise can significantly boost your understanding the text,
+that surrounds your business and brand online. Not to mention that having this understanding
+also allows you to better tailor your content strategy, better align your messaging to how
+people are referring to your product or brand, or even enhance some technical components of
+your website like internal links, for instance. It's also important to note before we even begin
+that yes, you can technically do entity extraction with ChatGPT or Gemini or any other chatbot out
+there. You can do entity extraction with ChatGPT or Gemini or any other chatbot out there. You can
+do that, but as we will demonstrate, the results will vary and the data that you get that supports
+the entity analysis will also vary. It is accessible and easy to use something like ChatGPT,
+but hopefully this lesson will enable you to be more confident in your skills in order to use
+something a little bit more technical, but in the long term, it will be more scalable and better
+suited for the needs of your business or organization. This lesson is going to
+demonstrate why using ChatGPT is not the best approach, even if it's the most accessible and
+easy approach. Before we dive into the comparison, let's first quickly go over the main contenders of
+this little experiment that we'll be running as part of this lesson. The first one is Google
+Cloud's Natural Language API. This API, as most of the natural language APIs that are created
+by tech giants like Google Cloud, IBM, Microsoft Azure, or Amazon,
+typically have different models for text analysis, one of which being entity extraction. Others are
+related to sentiment analysis, entity sentiment, content moderation, keyword extraction, and so on.
+Basically, different types of subtasks that fall under the umbrella of natural language processing
+tasks. The Google Cloud Natural Language API has models on entity identification,
+which inspects the text for known entities and returns information,
+for those entities. It also has a model on entity sentiment analysis combined within that,
+which is attempting to determine the sentiment for a specific entity. Let's say, for instance,
+a customer review that you are analyzing mentions price as an entity that is identified by the API,
+and you will get sentiment score related to that particular entity, which will tell you whether the
+price is mentioned in a positive light for this particular customer review, or if it's mentioned
+in a negative light, or otherwise.
+The customer is complaining about how high the price is. And you can also do sentiment analysis
+as well on the document level. What this means is maybe you're analyzing your article that references
+your brand, and you want to see overall if it's a positive article, or if it's a negative article.
+Same goes for customer reviews, for instance, or comments that people have left on your tutorial.
+What is great about this API is that it also has models on content moderation,
+text classification, and syntax analysis. If you learn how to work with all the different
+models of this API, you will have quite a diverse skill set when it comes to analyzing text
+programmatically. Just to mention that on ML for SEO publication, we do have tutorials and
+no-code templates on how to do each of these tasks for this particular API. I want to also
+quickly walk you through the process of doing entity extraction with the no-code template to
+show you how easy it is. You essentially paste your URLs and the content that you have scraped.
+You run the script, and you're ready to go. So, let's get started.
+You run the script via the menu to extract the entities from the content. For each of the texts
+that are being analyzed, you will get an indication of when the entity analysis has
+started, as indicated on the screen here. And what's great about this is you can get the entity
+data in seconds. But not only that, you are also getting data on not only the entity,
+but the entity type, whether it's a person, organization, and so on. You're also getting
+the importance of the entity in the context of the document. You're getting the importance of the
+sentiment score. Otherwise, this is positive, negative, neutral. You're getting the sentiment
+magnitude, or otherwise, the strength of the emotion that is expressed in the text related
+to that entity. And you're also getting the number of mentions and the different type of
+wording that each mention uses for the particular entity. And you're getting also metadata. And the
+metadata could be either a Wikipedia URL, or it could be an identifier for Google's knowledge
+graph. All of these different nuggets of information are being used to identify the
+extremely important for furthering your data analysis when it comes to your semantic
+understanding of the text that you are trying to process. The next API is Amazon Comprehend,
+very similar to Google's API. This is an API that is created with the aim of combining
+different natural language processing models within one API. In order to use any of the AWS
+APIs, you have to create an Amazon account. Most of the APIs that AWS
+offers, especially the ones for text processing and machine learning, are actually part of what
+AWS refers to as their free tier, meaning you get around $100 or $200 in credits, which allows you
+to test this service without any risk at all. In order to sign up, you have to create an account,
+sign up for the free tier, and then navigate to Amazon Comprehend from the services search bar,
+where you will be taken to a demo of the service. And that's the quickest way for you to use
+Amazon Comprehend with no code approach, but it will allow you to analyze individual text as
+opposed to working with a spreadsheet or a database of sorts. Amazon Comprehend has models
+on entity identification, entity sentiment analysis, and overall document sentiment analysis,
+very similar to Google Cloud. It also has a few unique models, one of them being the
+key phrases identification or otherwise keyword extraction. Another one is on language detection,
+extraction of personal identification information. And of course, similarly to Google Cloud,
+it also has a module on syntax analysis. There will be tutorials on using each of these modules
+individually as a Google Sheets template and as a Google call-up coming to ML for SEO in the future.
+But as mentioned, for one-off text analysis, you can work directly in the console and you can then
+download your results in a CSV as they are available for you to download and use. As they
+appear under the demo box. It's very important to note the difference between these two APIs,
+because as we noted, Amazon Comprehend has a module on key phrases, so keyword extraction,
+while Google Cloud doesn't have this module. But what you will see is actually the key phrases
+overlap with some of the data that Google Cloud gives you as their entity data. So if you,
+for instance, do an analysis of the same two texts within these two different
+APIs, you will see things like concepts like big data, machine learning, or AI being categorized
+as entities from the entity type other when it comes to Google Cloud. But when it comes to Amazon
+Comprehend, they are actually only identified as keywords or key phrases. They're not actually
+identified as entities. This is just the difference within the training of the model
+and the database of entities that are stored within the two APIs. That's why it's important to
+note the difference between these two APIs. So if you're looking for a specific module on the
+same text before you choose what kind of API you want to use and what kind of specific module
+within this API you want to use for your analysis, keyword extraction from Amazon Comprehend
+can be extremely useful whenever you're doing block content analysis, competitor analysis,
+analysis of YouTube transcripts, and so on. Just wanted to point your attention to this module as
+well. The next NLP API that we are going to put into the test is going to be IBM's Watson NLU.
+This is a very popular API. It's a very popular API for a lot of different modules on entity
+identification and entity sentiment. But it also has a very interesting module that allows you to
+map entity relationships in the text as well, which I think is very useful. It also has a
+module on overall sentiment analysis. But beyond that, it has also things like emotion extraction,
+which falls under the category of sentiment analysis. And it is a little bit similar to
+Google Cloud's content moderation feature, but it actually
+is a little bit different. It's a little bit different in that it has a lot of different
+features, but it also has a lot of different things that you can use within the text.
+It also has a lot of different features, but it also has a lot of different entities or phrases
+expressed within the text. And the emotions can be joy, anger, sadness, and so on. Very useful
+feature whenever you are doing things like customer review analysis, which we will do in a further
+lesson as part of this module. So stay tuned for that. It also has the similar module to Amazon
+Comprehend for keyword extraction. And it also has things like concepts extraction as well.
+Something that you will see in Amazon Comprehend,
+classification, metadata extraction, and semantic rules, which is similar to syntax analysis,
+but a little bit advanced when it comes to understanding the roles of the sentence and
+the text. Tutorials on all of the modules on IBM Watson and NLU are going to be published
+very shortly on the ML for SEO blog. So definitely check it out to get started with experimenting
+with some of these modules. For now, in this lesson, we're only going to feature the entity
+related modules of this API. In order to get started with
+the Watson NLU, you have to create an IBM Cloud account and log in. You have to enable
+the Watson NLU API as part of your project, which will allow you to create an API key
+and get your service URL. In order to authenticate to the NLU service, you can just
+do an API and service URL based authentication, regardless whether you're working in Python or
+Apps Script. You can get your API key from the access menu under management,
+in your profile. You can create one, copy it, and store it. And you can get your service URL ID
+by clicking on your resources list, specifically for this API, and it will give you your specific
+URL to use. And that's dependent on the location that you have entered whenever you created your
+account. For this lesson, and for the purposes of demonstrating the capabilities of Watson NLU
+entity analysis, I've created a demo notebook for IBM NLU for you to test, and I'm going to show you
+how to do that in just a few minutes. I'm going to show you how to do that in just a few minutes.
+The way this notebook has been built to work is with a text input. However, you can also tweak
+the code in order for it to take a CSV file and analyze your entire content library and return
+the data with the entities instead. But for now, the notebook only takes in text and returns the
+output in a CSV format. It also has the code for building the entity relationships as well,
+and you can download that as a CSV, and you can also visualize it directly in the notebook.
+And next, from the generative AI camp, we are going to analyze OpenAI's GPT models.
+For that, I have used ChatGPT, which of course completed the task and gave me entities. I have
+also used Google Gemini as part of the experiment, which did not produce any entities,
+regardless of whether I used the ProDeepResearch model or the experimental model 2.0.
+Gemini did not produce any entities at all. I also included in the
+analysis the code for building the entity relationships, which is called the OpenAI
+GPT model. And I'm going to use the code for building the entity relationships, which is called
+the OpenAI GPT model. And I'm going to use the code for building the entity relationships, which is called
+the OpenAI GPT model. And I'm going to use the code for building the entity relationships, which is called
+the OpenAI GPT model. And I'm going to use the code for building the entity relationships, which is called
+the OpenAI GPT model. And I'm going to use the code for building the entity relationships, which is called
+DeepR1, which is one of the newest additions to the GenAI chatbot family. DeepSeq did a great job at
+extracting entities, as we will see in the comparison in a couple of seconds. And we also included
+Alibaba's Qen in the comparison as well, which also produced results with its Qen 2.5 plus model.
+Let's talk about, does it actually matter how you do the entity extraction?
+The answer is yes. You should use a model that is trained for the task of natural language
+processing and not trained for generative tasks or question answering, right? This is why. Whenever
+we are using something like a custom trained NLP API, we get a ton of entities identified from the
+text. I've used the same text for all of the APIs so that there is some consistency. And I've also
+used the same prompt for the generative AI in order for us to assess the capabilities of the
+different models.
+When we use some of the entities, we get a ton of entities identified from the text. And we get a
+ton of interpreters, for example, when we're using something like Google clouds APIs. As you can see,
+we are getting a ton of entities identified from the text, we are getting different categories
+for these entities as well. We can see predominantly there is Other as a category,
+which like we mentioned, some of the other APIs are actually extracting as Keywords and not Entities.
+But this is just the way that Google categorizes entities in their database. Overall, there's 70
+10-10 million entities that can be categorized in their database. This is an incredible part
+identified and 59 of them are unique entities. Very good performance from Google Cloud.
+Moving on to AWS Comprehend, there is 22 entities from which there are 16 unique entities. So this
+score is a little bit lower to what we saw with Google Cloud. However, like I mentioned, it's just
+a difference in what Amazon considers entities and what it considers keywords. If we were to do
+an analysis of the same text using the key phrases identification model for the same API,
+then suddenly we get like 50 additional phrases, which of course will change the AWS Comprehend
+score into how robustly it identifies entities and key phrases. Things like big tech, machine
+learning, marketing would be categorized as other entities by Google Cloud, but they're actually
+categorized as keywords or key phrases by AWS.
+So just something to consider here on why the score is so low. And the same here goes for IBM's
+Watson. Watson identified 17 entities and 16 of them were unique entities. We get all of these
+lovely scores as well for sentiment analysis, entity relevance, number of times the entity
+has been mentioned, and also metadata as well related to that particular entity.
+When it comes to the generative AI performance, starting with Gemini, I tried all models on the
+same page. I got a pretty good score on all the models. I got a pretty good score on all the models.
+text with the same prompt, none of them returned any results. Gemini did not attempt to do entity
+analysis at all of the text, so we got no results for that. ChatGPT identified 14 different entities,
+most of which are either person, organization, or location, as you can see from the screen.
+DeepSeek was the best in terms of performance, and it identified 38 unique entities categorized in
+different entity types, and QuinChat returned 25 different entities, again, using different
+categories. Here is the summary. The clear winner is Google Cloud's NLP API, and from the generative
+AI camp, the clear winner is DeepSeek's R1. So if you are insistent on doing entity analysis,
+for whatever the reason, with generative AI, you can choose DeepSeek as the service you do it
+with.
+But let me tell you why I don't recommend that you use a generative AI service besides the clear
+results from this experiment. I would still recommend a task-specific ML API for entity
+extraction and any task related to semantic text understanding, not only because of the
+scalability benefit and advantage that you get by using these APIs. And by scalability, I mean
+how many texts you can analyze with a single line of code, and how quickly can you
+process the data from your entire web, your entire keyword universe, your entire internal
+linking audit, and so on. This is what I mean by scalability. You get that whenever you use
+NLP API. You don't get that whenever you are using generative AI or a chatbot. You can do
+one-off analysis with that. Besides the scalability, you also get additional data points that you will
+not get with generative AI. And those are the things, like we mentioned, entity type, entity
+mentions, metadata related to the entity type, and then you can do one-off analysis with that.
+The entity relationships and the mapping that you could get, meaning to understand how different
+entities relate to one another. Beyond that, you also get the ability to have repeatability
+of your analysis. What I mean by this is you can get the same results every time if you use
+something like a NLP API. Generative AI models are great for things like content transformation,
+transforming text from one form to another, shortening, lengthening,
+question and answer systems, chatbot capabilities, and so on. And we will discuss these use cases
+in the last module of this course in detail. As you can see, generative AI do not do that well
+when it comes to text processing and processing things like entities and analyzing them in a way
+that is scalable and useful when it comes to the data that you're getting.
+Just to summarize the reasons on why you shouldn't use generative
+AI and you should go instead with an NLP API that is trained for this task,
+the data that you get with an NLP API is a lot more robust than what you get with generative AI.
+And you get that out the box. You don't need to do any specific prompting because the model
+is pre-trained and has been trained on massive amounts of data with the specific task
+of entity extraction and entity analysis. The results that you get from generative AI will vary
+every time you run the query, which will make it very difficult for you as the consultant
+trying to base your decisions or tactics that you're recommending to your client on this
+analysis. If someone were to reproduce your analysis, they might get different results and
+you might get questioned as a result of that. It essentially erodes the trust between yourself
+or your client. Not only that, but the way that these models are trained and the goals with which
+they have been trained with are completely different.
+Generative AI doesn't have the task of giving you reliable entity extraction data and classify
+entities and give you additional information about those entities from the database of
+Google Cloud, Amazon, IBM, or whatever. There is no database of entities stored somewhere within
+OpenAI's GPT where it pulls information from and matches against the text, right? But there is
+a database of those entities. So it's a lot of work to create this kind of model and information
+extraction whenever you are working with custom task specific API. The limitations of generative AI
+for entity extraction, speaking in broad terms are not only their limited scalability, not only the
+fact that they are much slower and much more expensive to run comparatively to some of the NLP APIs,
+text, especially if you're working with an API and not within the chats. So they can also be
+prone to hallucinations. The data analysis and the data that you get back from this service is not
+going to be structured in a way that allows for further data analysis on your end. And sometimes
+you might get false category attribution as well. Overall, it's not really recommended to use
+generative AI to do entity extraction. Hopefully this lesson has made it clear and has provided
+you with some ammunitions in your arguments, if you do have any, on why that is the case.
+Before we wrap up the lesson, I also wanted to pinpoint the fact that the different NLP APIs
+that we discussed from the three giants, Google Cloud, Amazon, and IBM, have different models.
+Like we mentioned, some of them might do keyword extraction and keyword analysis from the text,
+while others might do emotion detection
+with Google Cloud.
+You might get things like content moderation. So there's different features. And while there
+is some overlap between them, there are some things that, as you can see, only one of the
+three APIs do. However, if you were to spend some time with this sheet and actually understand
+all of the different models from these APIs, you will see that all of them combined, if you learn
+how to work with them, and of course, this course and the ML for SEO resources allow you to do
+exactly that.
+You will actually be able to automate a very large part of your text processing and text
+analysis tasks in different projects across your organization, whether that is a blog
+content audit, an internal linking audit, query analysis, competitor analysis, analyzing
+titles, moderating user comments, analyzing customer reviews, a ton of things that you
+can do by just learning how to work with three different APIs from three different services.
+This module is about semantic analysis.
+I also wanted to include a little word on sentiment analysis as well. I wanted to share with
+you an experiment that compares the performance of Google Cloud's natural language API versus
+Amazon Comprehend versus Watson NLU on sentiment analysis. And the people that conducted the
+experiment actually used manually labeled data set in order to validate the results. The results
+actually show that AWS and Google do well on positive and negative samples with good precision
+and good recall, while IBM is more precise on identifying neutrality within the text that is
+being analyzed. Another interesting insight is that AWS and Google matched the most pairwise
+when it comes to how they classify results, while IBM differed quite a lot from these
+classifications. But what is the most interesting is that all of these models only matched the
+human label a little less than half of the time within 43%.
+Okay.
+of the time they matched against what a human considered to be the correct label this really
+goes to show a few different things first of all you cannot completely rely on an automated
+system like this regardless whether it's for entity extraction for sentiment analysis
+to categorize or completely replace you within a task that you're doing they are very useful
+whenever you're working at scale analyzing hundreds or thousands or even hundreds of
+thousands of reviews or different data entries but some sort of a manual review will still be
+needed in order for you to make this analysis useful whenever you do have to present this
+information externally or whenever you are basing your marketing strategy based on this insight
+and another useful thing to pull out from this experiment is that it's very important to this
+to test the different apis before you run your analysis with the selected
+api's
+because depending on the data set that you have some of the apis might be more useful
+when it comes to the results that they provide than others you might be wondering what about
+generative ai for sentiment analysis out the box the performance is not great at all
+working with generative ai apis meaning analyzing text from a csv file or a database directly
+through the api and not through something like chat gpt is unsustainable
+impractical and chaotic the generative ai will not give you good results for sentiment analysis
+numerous experiments have been run and with my own practice i can fully validate that you're not
+getting good results and you're not getting any useful data whenever you are trying to do
+sentiment analysis with generative ai in theory you can improve the performance by extensive
+prompting and also potentially retraining or training your custom model but even if you do
+that the results are not going to be as good as what you're trying to do so you're going to have to
+be very careful about what you're trying to do and if the results are questionable if i have to be honest
+because of the quality of the apis that you can get out the box it is impractical to try to do
+sentiment analysis with generative ai very much not recommended but if you do decide to go down
+this route i have linked here a tutorial on how you might go about this using different approaches
+to improving the performance on a gpt model like 3.5 turbo using things like gpt model and gpt model
+using things like zero shot inference one shot inference and few shot inference the resource
+also also highlights that you can tweak whenever you're working with the api the temperature
+setting which will result in the output that you get from the api being more deterministic
+or on the contrary making the temperature higher will make the results more creative so of course
+for sentiment analysis you would like to go for something that is low in temperature i would
+consider this approach as a way to improve the performance of the api and i would consider this approach as a way to improve the performance of the gpt model
+resource and this task to be outside of the scope of an introductory course to machine learning
+but i would also say that with the resources that you have and the apis that are custom trained
+and readily available you will be able to complete the task and to a higher quality as well as
+opposed to trying to fit a gpt model to a task that it's clearly not fit to do out the box
+but if you are interested in learning a little bit more on the gpt model you can go to the
+gpt.us and we'll give you a link in the description if you're interested in learning more about that
+and how you can tweak the performance in order to make it work definitely check out this resource
+another recommended resource to check out when it comes to generative ai and doing sentiment
+analysis with generative ai is vertex ai which is part of the google cloud ecosystem i've also
+linked a tutorial on how to do that in the resources below in the final section i want
+to discuss whether you should use a free versus paid solution for this because there are free
+alternatives on doing entity extraction which don't require you to create an account with google cloud
+Amazon or IBM. Some of the examples here are libraries like spaCy, NLTK, Stanford NLP,
+and Hugging Face Transformers, which would include pre-trained transformers like BERT
+or DistillBERT, which do support, to some extent, entity recognition tasks. spaCy and NLTK
+are typically mostly used for processing text, things like tokenization or vectorization of text,
+but they do have entity extraction models as well. Within the linked resources, you will find
+the list of all the different ways that you can do entity extraction, including free versus paid
+APIs. You will also find a comparison table between using a cloud-based solution versus using
+an open source or local solution with the main advantages of each one. In my opinion, the ones
+that are cloud-based, because they have been developed by the tech giants and because they
+have been trained on the technology, they are the ones that are the most effective.
+Massive amounts of data do perform a lot better and can support further data analysis initiatives
+related to entities, so it makes the whole process of incorporating entities into your workflows a lot
+easier. Using such a solution as well might be easier, especially for those of you that already
+host your data in a data warehouse like BigQuery, for instance, because the integration between
+Google Cloud's natural language API and the data that you are hosting in BigQuery is very easy.
+I'll leave you to review the benefits and limitations of each of those. Ultimately,
+cloud solutions excel at instant plug-and-play usage with a broad suite of advanced NLP features
+that are included as part of one API. They make scalability a lot easier, and they are great not
+only for beginners and non-technical people, but also for integration as part of more complex
+architectures. Open source or local solutions like SQL, SQL, SQL, SQL, and SQL are great for
+spacey or NLTK are great whenever you need to have control of your data due to privacy reasons
+or regulated projects. If the cost of the data analysis project is a concern for you, I would
+highly recommend you still make some tests using cloud-based API, because sometimes what you might
+find is the cost is extremely minimal for massive amounts of data that you're getting as a result.
+So definitely do run some tests and cost calculations. Open source APIs are
+also great when you do want to customize or fine-tune the model, because it's a lot easier
+to customize and fine-tune for specialized domains like legal, medical, and so on.
+Ultimately, the decision that you make is going to depend on things like budget, scalability,
+data privacy needs, what are the features that you want to use, and how quickly you can get to
+those features using the specific API that you have chosen, and also your team's capabilities
+as well. How easy would it be to onboard your entire team?
+For that particular process, as opposed to you doing it always all the time, right?
+And that is the end of this lesson. It was a little bit longer, but hopefully it has been
+interesting for you to see an experiment like this and the results of this experiment.
+And I'm very much hoping that this lesson has made it a little bit easier for you to decide
+what API to use specifically whenever you're doing entity analysis, because it is such an
+important and such a useful task for you. So thank you so much for watching. I'll see you in the next video.
+Thank you so much for watching. I'll see you in the next one.

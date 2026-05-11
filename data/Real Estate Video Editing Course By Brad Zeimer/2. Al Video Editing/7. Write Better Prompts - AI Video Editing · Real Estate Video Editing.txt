@@ -1,0 +1,93 @@
+# language=en
+# probability=1.0000
+
+So every AI expert is going to talk to you about their prompts.
+They're going to try to get you to download their prompts or use their prompts and all
+this kind of stuff.
+But what goes into actually making the prompt?
+That's what I want to teach you guys today, because there's a little bit more to it than
+just being better at writing words.
+You might have a clear idea of what you want from the AI, but the problem is getting it
+to do exactly what you were thinking without adding any, let's call them bonus features.
+It's a bit like a genie, right?
+You have to be very careful with your wish because your wish just might have some unintended
+consequences.
+Unlike what most AI platforms are kind of selling to you, it's a little bit trickier
+than meets the eye.
+Just because a platform advertises that they have plug and play effects doesn't mean that
+their results are going to be very consistent.
+For instance, using an explosion effect in Higgs field might explode the house that you're
+specifically focusing on, or it might explode the entire island or the car next to it, or
+you know, tons of different things.
+This type of behavior usually happens because you've either left your prompt completely
+blank or a little bit too vague.
+The more clearly that you write out exactly what you want to happen, the more likely the
+AI is to output exactly what it is you're looking for.
+And AI will even do this to a fault.
+Researchers have recently reported that you can use something called adversarial poetry
+to get AI to do exactly what it is you're asking for, even if it goes outside the bounds
+of what the AI is not supposed to tell you or not supposed to do.
+Rule number one for getting AI to cooperate is to communicate more.
+The second rule of thumb, though, is to communicate less, which sounds kind of opposite of what
+I literally just said, but we have to get into the weeds to understand this one a little
+bit more.
+Every prompt that you write goes through a process called tokenization.
+This is the process of converting what you want to do to the AI.
+What you wrote into something that the AI can actually understand.
+For example, the word unhappiness, right?
+It gets broken up into three different sections.
+You've got un, happy, and ness.
+What the AI does is combine these three things to understand the root word happy and the
+modifiers that you're doing to it.
+Now, what's neat about this process is it works in any language.
+They don't have to retool the entire tokenization process just to figure out a new language.
+And for more uncommon words, the tokenization might even go letter by letter trying to understand
+what it is that the word is.
+What the word is saying and create a bunch of different interpretations of that word.
+And the tokenization process even goes outside of words.
+It takes groups of words in order to understand or really try to guess what that word is meant
+to be.
+Have you ever noticed that when you misspell something, the AI typically still understands
+what it is you're saying?
+It's because it's looking at the words around and understanding that that word might have
+been a typo.
+It might've, you might've meant to say something else.
+You might've meant to mean something else.
+These groups of words, you can think of as concepts.
+The tokenization process.
+Is really cool for being able to help the AI understand what it is you're meaning.
+And if you like etymology, like I do, it's kind of cool to think about your words and
+its relationship to other words in a different way that isn't just rooted in history, but
+rooted in what's easy for a machine to understand.
+But the downside of this is that tokenization has a few weak spots and can lead to a lot
+of the seemingly randomness that we get from AI and even can result in AI forgetting part
+of what you said.
+So consider this prompt, do A, but don't do B, C, D, E, F, and G.
+The tokenization process would most likely understand do A.
+It's simple and straightforward.
+The second part, however, introduces distance between the modifier don't and the subjects
+of that command.
+There's a direct correlation between the likelihood of AI forgetting a command and that commands
+distance to its modifier.
+In this instance, the tokenization process may split up the sentence to, but don't do B, C, D,
+E, and if the token stops there, you're left with just F and G.
+And without any context, and may infer a positive command instead of a negative one.
+So with that in mind, how do we fix that prompt so that we don't end up with that result?
+So what if we wrote it like this instead?
+Do A, don't do B, don't do C, don't do D, don't do E, don't do F, don't do G.
+What this does is it puts the direct correlation of the command, the don't, that modifier,
+right next.
+To the actual thing that you want it to not do, or the thing that you want it to do, right?
+So if we can decrease that distance, and yes, it's repetitive, right?
+Yes, this is horrible writing.
+You wouldn't talk like this.
+You wouldn't write like this ever.
+But in a prompt that goes through the tokenization process, this is going to do better at being
+able to communicate clearly with AI.
+So understanding the way that AI interprets what you're writing is going to lead to a
+lot better results, a lot more consistent results, and probably going to save you a
+lot of money because you don't have to rewrite prompts after weird generations or things like
+that.
+So pay attention to this.
+Pay attention to this tokenization process because it's going to help you write prompts
+that are way better.

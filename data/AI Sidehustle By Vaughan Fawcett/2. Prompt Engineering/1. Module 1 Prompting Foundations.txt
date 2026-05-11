@@ -1,0 +1,468 @@
+# language=en
+# probability=0.9673
+
+So hello and welcome to module one of prompt engineering. Now prompt engineering is what
+unlocks the answers for you. So a lot of people think that AI is stupid. No, essentially you're
+stupid and I mean that in the most good world way possible because we are taught in school how to
+retain information, how to do tests, do spellings and stuff like that. But now none of that is
+relevant. It's all about asking the right questions to get the right answers because
+with something like chat GPT and there's much more models out there but with let's go with chat
+GPT if you don't know how to ask the right questions you're going to get these generic
+answers that everyone else is getting. But if you know how to ask the right questions you're going
+to get unlimited intelligence from this thing. So module one is going to be an introduction. I
+think there's five maybe I think there's eight modules actually in total for this. So I'm going
+to go through all of them with you in depth and by the end of it you're going to be an expert in
+prompt engineering and there's also a few cheat codes and a few secret little hacks I'm going to
+show you. So let's get started. So let's get started. So let's get started. So let's get started.
+So let's jump in. AI doesn't understand English. It understands structure. Now to some degree
+that's true. It does understand English don't worry or whatever language you're speaking in.
+But you know what we want to give it as well is context and structure and I'm going to show
+you how to structure these prompts in this presentation. So a prompt is any text or
+multimodal input and by multimodal I mean we can now speak to chat GPT using vision. It can now
+see what we're looking at and in fact you know just yesterday I was having a conversation with
+my mum with a boiler. I literally used the chat GPT vision feature so we can see what I'm looking
+at and it showed me exactly how to bleed the radiator because it was a water pressure issue
+with the boiler which is absolutely insane and that on its own you know could be a business
+model which we'll get into later. But multimodal can be voice, it can be vision, it can be typing,
+that's another form of text input and right now I don't think we have smell input from you know an
+AI model but maybe in the future. But multimodal voice is one of the easiest ways to communicate
+and create prompts because we can use something like whisper flow which basically is this tool
+here where we can press one button on our laptop and it's going to use AI to dictate our voice
+input which is a much more natural way to speak to the AI because typing is not a natural way.
+You know apes did not develop to use their thumbs to type. Voice and language is a much better way
+to do it. How this works is obviously you put your prompt, your prompt being the text, your voice,
+however you want to do it into chat GPT.
+The model then analyzes this prompt and comes up with a response. Now next token prediction this
+is how an AI model works and people think that AI is some magical genie that you know knows
+everything but essentially what AI is doing is predicting the output based on the words that
+you said. So it's a very good prediction model that's essentially what it's doing. So now I'm
+more sophisticated next token predictors. Next token meaning next output, next message essentially
+and they continue from your input based on probability patterns.
+Billions of text input so these AI models have scanned the entire internet and everything
+exists in the internet. They basically looked at and they can determine what words are going to
+come next based on the probability of what they've read already which helps us as well because if we
+keep the same chat open in something like chat GPT, a little tip for you is I'll always keep
+the same chat open for the same conversation you're having. So I'll have a chat for example
+that might be for trading. I'll have one that's you know it's specifically for YouTube and this
+allows this chat to learn and get context and it's better able to predict the outcome of the chat.
+The outcomes that you want from that chat because it has context behind it. Now shaping the
+probability because as I said it's a predictor that's how the model works. AI model works
+through predicting what's going to come next. So the best way we can do that is by creating a
+prompt that essentially collapses these unreliable outputs because we just go I want to make a
+business plan. There's so many different variations and probabilities that can come with that you know
+what business plan, what type of business, what's the cash flow, what revenue trying to do, what
+that gives us so many you know uncollapsible routes of where that could go with it that it's a very
+bad prompt. But if we give it a specific output looking to start a service business we want to
+do this amount of revenue, this is the model, this is our product. We collapse all them potential
+outcomes into one outcome essentially or a very limited path of outcomes which allow us to get
+even much more reliable, much more predictable response out of AI which is what we want.
+Now an important part of prompt engineering is understanding what is actually going on with your
+prompt because most people just put an input in and they just think this genie is going to come out
+with this magical answer but we need to understand what's actually happening on the back end of this.
+So tokenization, this is like your little quick school introduction to these terms but
+tokenization your text is broken into tokens, sub words converted into numbers that models can
+process. So at the end of the day you know we all know that computers no matter what you put into
+them they run off ones and zeros. You know AI is not any different than that response, it's still an algorithm.
+You know it's not a person at the end of it just yet, maybe conscious definitely but it's still a computer at the end of it or an algorithm if you want to call it.
+So what it's doing with your words it's breaking these down into numbers and then it's able to actually better understand these and without getting too in-depth because we will go into this in later modules but an AI model basically does something called embedding and vectorizing.
+So it will take chunks of text, break them down into tokens and then it will find relationships between words.
+It might take the sentence of for example,
+the dog bit me and it might find another thing about aggressive dogs in a different part of text and then it can find a relationship between these in huge chunks of text by vectorizing this data essentially by putting it in little vectors in three-dimensional states.
+So if you imagine you've got a data relationship of x-axis, y-axis relates to data to increase in temperature, increase in ice cream sales whereas an AI model can do vectorizing where it can find distinct unique relationships between huge sets of data.
+If you imagine on a 3D space, so you've got this space over here, this space over here, it can find relationships between them which is absolutely insane.
+Now prediction as I said to you know, it's predicting the next word.
+That's how AI works.
+It's not coming up with you know, something extremely new.
+It's essentially just predicting the outcome based on the words that you give it or the data that you give it.
+Now temperature.
+This is how random or how now.
+This is how random.
+Or how creative you want it to be.
+So the lower the temperature, you know, the more consistent, the more logical, the more straightforward the answer is going to be.
+But if you want something more creative, then you want the temperature and the temperature is just what we call it in terms of varying the creativity versus the logical answer.
+So we would increase the temperature if we were looking for a more creative output.
+For example, we've got the temperature example here.
+A temperature of 0.2 would come up with the capital France is Paris.
+Paris is located in the northern central part of France.
+Whereas a temperature of 0.8.
+We go, ah, Paris, enchanting city of light, romance dance through cobblestone streets.
+You can see the difference in high creativity versus low focused output.
+Now your context window essentially is your machine learning memory.
+So memory has got better.
+ChatGPT's memory has got a lot better.
+But this is what allows us to actually create these coherent and improved answers every time.
+So like I told you at the beginning of this presentation, keep the same chat open because this allows
+the context window to increase to a certain point.
+Because when the context window is too big, it slows the model down too much, causes issues.
+So you may have to start a new chart.
+But when we're working within a certain character words, it's like 10,000 words.
+The better, the more context we've got, the better answers you're going to get out of these things.
+That's why it's important to keep the same chat open.
+And you can take a screenshot of this because this is very important.
+So first one, give it a role.
+So, you know, for example, this is something I actually use.
+You are a UK ad strategist or meta ad strategist.
+The goal.
+I want you to write me.
+I'd copy the context.
+And you know what it's for.
+It's for a luxury watch brand.
+And then we can have the constraints as well.
+I don't always use constraints, but constraints are good.
+If you're, for example, writing something for Facebook, I'd copy.
+You don't want it too long.
+You want it to be able to, you want it to be skimble.
+You wanted to say what it needs to say within a certain set of words.
+And then we've got examples.
+This just gives it even more examples.
+I like to give it, for example, a competitor's website and I'll say copy the style of this.
+That's a good example to give him.
+And it can read links from the internet as well,
+which is so important.
+And then the output format.
+So we might say I want this as meta ad copy,
+or I want this as the format for a LinkedIn post,
+or I want this in JSON format for working with AI agents,
+but we'll get to that in a later presentation.
+So don't worry about that too much.
+So the complete prompt of the role,
+goal, context, constraints,
+examples and output would be act as a Facebook ads copywriter.
+The goal is to write three hook constraints under eight characters,
+context for a luxury watch brand,
+30 year old males and the output
+should be in three column tables.
+So I hope that gives you an understanding of a really good,
+solid prompt that you can start with the common prompt mistakes.
+Now, this is something I said at the beginning.
+I was putting huge, massive prompts.
+When Shark GPT first come out,
+I was writing essays to give to it.
+But, you know, as I said to you before,
+AI works by essentially grabbing and chunking the data and finding quick relationships between them.
+So asking too much, it's going to lose a lot of the data.
+So you want to keep your prompts concise.
+You want to try and ask it in one question.
+Without it being too long.
+Also, this is something I did at the beginning as well.
+I asked vague verbs of things like make good or make this better.
+You need to be very specific.
+You want to say, you know, I want this to be, for example,
+I want you to find the top 20% of this information that represents 80% of the data in this data set.
+That's very specific.
+Instead of saying, I want you to find, you know, the best information out of this because, you know,
+that's very subjective.
+You know, what is the best information?
+What does that, what does the AI model think is the best information versus you?
+So you want to be very specific with your wording.
+Now audience, now at the end of the day,
+if we're making something and we're making a product or we're writing a copy,
+it is for someone, you know, unless it's for us, it's for someone else.
+We want to state exactly who that is for.
+And with no format, it's just going to give it with all these M dashes,
+you know, this terrible bulleted list.
+If you're trying to write ad copy, you don't really want bullets.
+So make sure you specify your format, how you want it to look.
+Not testing iterations.
+Now, this is the biggest mistake that I see people do.
+And this is when they just, you know, put one prompt in.
+They get an answer, you know, they don't even challenge it.
+They don't feed the model more context to improve the answer even further.
+They just take the first output that comes out.
+And that's for example, like, you know,
+give me a friend one piece of information about your relationship
+and he just goes, yeah, break up with them.
+You know, you're not going to do that in real life.
+So why would you do that with the AI model?
+So as you can see here, I know it's a bit dramatic,
+but bad prompt, write an ad.
+And some people do actually do this.
+Too vague, no context, no constraints versus a good prompt.
+Add to the Facebook ads copywriter,
+write three hooks under 80 characters for a luxury watch brand,
+targeting 30 year olds, output in three columns table.
+So I hope you're beginning to see the difference between these good and bad prompts.
+Now, you're not always going to use the same prompt.
+It does depend on the situation or the question that you're asking.
+So below, I've listed a few prompts that you might use in a different scenario.
+So first off, we have the zero shot.
+Now, this is just a one line prompt.
+Now, I know I've told you in the last one not to use just a one line prompt,
+but in some scenarios, you just want it to do something.
+Very specific.
+For example, summarize this article in three lines or three bullet points.
+So you would use this when you just got a quick task with a,
+you know, simple request that you wanted to do.
+Now, a few short prompts.
+This is when you would include two or three examples to guide the style of format.
+For example, write a product description like these,
+or you can provide three website links below.
+You know, I want you to create a website or design a website using these styles
+from these three competitors combined into one design aspect and then role prompting.
+So this is similar.
+So what we did before and in the last slide.
+So you are a financial analyst.
+You are a trading expert.
+You are a meta ads expert and this allows the AI to adapt into that role
+and act as if it is that person that you are speaking to.
+Now, chain of thought.
+Now, this is something that has been sort of recently included as a preset into something like chat GPT,
+but chain of thought is very important because chain of thought allows the AI to think in a human way,
+which is, you know, how we think essentially.
+So with that,
+you can ask for reasoning.
+You know, why have you thought this way?
+And I'll often challenge,
+you know, for example,
+a conversation chat GPT or give me an answer.
+I think this is the best and I'll say,
+yeah, but why give me a chain of reasoning.
+Give me a chain of analysis to why you think this is the best hook variation out of these 10 variations.
+And this allows model to actually,
+you know, criticize itself and think back on,
+you know, possible things that it might have missed and a lot of the time it will miss things.
+So chain of thought gives you a much improved answer when you actually make it go back and criticize itself.
+Now, self-critique.
+Now this comes under the chain of thought sometimes,
+but slightly different,
+you know, critique.
+If I'll say directly critique this,
+this is going to allow it to be very self-analytical about itself.
+Whereas with chain of thought,
+you're basically asking it to go back through each step and,
+you know, justify why it's picked them answers rather than critique itself directly.
+But little tip, you can combine all these together and create an amazing prompt,
+but just make sure it's not too long.
+Otherwise, it's going to lose the context.
+It's not going to know which prompt to actually lean towards the most.
+So the iterative loop.
+Now, this is what you've got to think about with AI is because,
+you know, prompting is not a piece of magic.
+You know, it does require you to input and output into this thing in order to get the best output.
+Like anything in life,
+you know, you wouldn't just start a business with one idea and,
+you know, not get feedback from customers or,
+you know, not figure out ways to improve the product because that's how we learn.
+That's how it gets better.
+And ultimately, AI is trying to replicate the human brain and we learn through gathering
+feedback, improving it, gathering context and getting better answers out of this thing.
+And if you want to get very scientific and very specific about it to figure out exactly,
+you know, what you need to improve.
+Now, this is not something I necessarily do all the time,
+but you can just change one variable at a time.
+So say, for example, you know, change this specific part of the text.
+Don't change the entire thing because if you change the entire thing,
+you might get a totally different answer because it is randomized to some degree.
+The answers that it gives you from AI, you know, they do have a lot of variation between answers.
+So if you like something of that copy,
+for example, you write a copy for a Facebook ad,
+you just want it to change the hook, then just specify,
+just give me four different hook variations,
+keep everything the same and therefore you can work backwards that way.
+And you can say, change the hook. Then once you pick the hook,
+you'll be like, right, now change the second paragraph and you can work your way down
+and change one variable at a time. What I also like to do as well,
+I do collect my prompts in a Google Doc.
+So I'll put all the best prompts that I've used in a Google Doc.
+And then what I'll do is I'll create custom GPT
+out of these where you can have a custom chat GPT chart that is specifically designed for one reason.
+For example, I've got one that's a YouTube engineer.
+So it's specifically designed for writing descriptions and meta tags for my YouTube videos
+and it is learned from all my past scripts and everything like that.
+So that's the importance of saving your good prompts
+because you can then turn that into a specific model that is trained for a specific reason.
+Also rating outputs for chat GPT does give you the option to,
+you know, rate the output from your chart,
+which is important to some degree, but you know,
+it's not the highest importance on my list because we don't have actually have direct access
+to what it's doing with that feedback in the background.
+But when I do do this, it does definitely give you better answers
+because it knows which route to sort of go down.
+If you're giving it five stars, it knows that was a good answer.
+I'm going to give you more future answers that are like that one I've just given you.
+Now just remember as well, you know, your first output is really perfect.
+It's going to take iteration, going to take you going back and forth with it,
+give it more context, give it examples,
+from your competitors websites,
+and this thing will get scarily good when you actually do this thing properly.
+So next let's talk about parameters. Now don't let this go over your head.
+Parameters are just essentially variables.
+So like we talked about before, temperature controls randomness,
+you know, the higher this is, the more creative,
+the more varied the answer is going to be versus the lower it's going to be,
+the more logical, the more straightforward,
+the more factual answer it's going to give you.
+So the sweet spot for this for a balanced answer would be 0.7.
+Now this is not something you need to, you know,
+necessarily,
+you know, remember off the top of your head,
+because if you are using something that gives you, you know,
+temperature control, say something like 11 Labs,
+which is the voice software and AI voice software,
+it's going to give you a slider where it's going to say more creative or more logical,
+and you can sort of just find the sweet spot yourself,
+or whatever type of, you know, material you're actually making.
+So you don't need to memorize these off the top of your head,
+but it's good to know. And then top P, so this is nuclear sampling,
+so it's a little bit more technical.
+You know, the lower this is, the more safer prediction it's going to be versus the higher,
+then this is going to give you way more out there,
+way more wacky predictions that may not be,
+you know, directly correlated,
+but do have potential for finding relationships
+and scenarios that you may not pick up straight away.
+So tokens, now this is again,
+you know, a little bit to do with the memory of the chat.
+The higher the tokens, you know, the more that's going to use,
+you know, intensive memory of your chat.
+It's going to take more into account,
+but this can also mess things up sometimes,
+because a lot of time we'll be talking about different topic
+and it's still grabbing context from something you've said a long time ago.
+So it's important to know when to use your context length.
+So if you just want something specific on what you're doing right now,
+you want a shorter context length,
+but if you want something that incorporates all your past answers,
+all the past information you give it,
+then you're going to use something with a bigger context window,
+but just know the bigger the context window,
+the slower it's going to be essentially.
+So a system prompt, now this is something we would use,
+especially with AI agents,
+but a system prompt essentially sets the identity or the tone for the conversation.
+So for example, you are a specific role and it will stick to that
+role no matter what you say to it.
+The system has a job and the user, you've got the system prompt,
+which is the role of the system, the AI model, the LLM,
+and then you've got the prompt from the users, the user prompt.
+That is what you're prompting the system prompt to do.
+And depending on what the system prompt is, what its role is,
+it's going to answer in accordance with its system prompt.
+And the reason for this is going to give you a more defined output.
+So again, here's another example of a temperature prompt.
+So we've got define a sunset with different temperatures
+and then for temperature of 0.2,
+we focus on the sunset features, warm colors, including orange, red,
+and pink, the sun descends towards horizon as daylight fades.
+Then we have a temperature of 1.5, which is a lot more creative.
+So it's going to get a symphony of amber and crimson,
+it explodes across the canvas of sky as Sol's fiery chariot dips below Earth's curved edge,
+painting clouds with liquid gold.
+Now that is very creative.
+That could be a piece of the literature.
+So next, I've given you some exact prompt frameworks to stale.
+So first, to stale? To steal?
+First, we have the ACE framework, which is action, context, expectation.
+Now, this is a really good one for doing content generation.
+So for example, write your blog post, give it the context.
+This is for tech enthusiasts. Expectation,
+it needs to be within a certain character limits for Instagram,
+say. You want it in an engaging tone and include examples.
+Then we have the idea framework.
+So this is best for research and analysis.
+So this would be intent, data, example,
+ask, and this would look like a prompt.
+This analyze market trends, give it the data.
+So whether it's CSV, Excel spreadsheet, whatever it is.
+And then example, similar to the quarter four report.
+The ask is, I want you to find me the top opportunities out of this thing.
+Then the scheme prompt.
+So this is role, goal, steps, format.
+So you are a senior developer.
+Your goal is to create API endpoints.
+Step one, define the routes, add validation, test format.
+And this will be in a Python fast API code. Quick little exercise for you to do.
+Take an everyday question you would like to ask AI,
+like help me plan my week, write a product description,
+rewrite it using one of these frameworks and notice how much more specific and useful the prompt becomes.
+So now I have a little challenge for you.
+So I want you to first create an AI agent prompt.
+Now, most of you are probably going to do a prompt like this,
+which has helped me be more productive.
+But, you know, after what I've just taught you,
+I want you to write a much better one.
+I'll show you the one I've wrote. But first off, you know, to recap,
+you'll define your role, what type of assistant,
+what's the goal you want to help you with, what constraints,
+if any, so if it needs to be in a certain time limit,
+if it's for a specific platform, make sure to format it that way.
+How to structure the responses, whether you want it in bullet points,
+whether you want it as a long piece of text.
+And then you're going to test this thing in either ChatGBT or Claude.
+Now, this is the one I've shown you that most people probably go for at the beginning.
+And then this is a refined, strong version.
+So the role, you're a productivity coach specialising in time management for busy professionals.
+Your goal is to help me plan my daily tasks and prioritise effectively.
+And you constrain responses under 200 words.
+Use motivational and professional tone.
+Add numbered action items with time estimates.
+And what I want you to do is think of a personal work assistant you want.
+Something that's actually going to help you in your work life and go through each of the steps above.
+So these, and then you're going to write your own prompt using these.
+Once you've written it, you can even use ChatGBT to then improve it further.
+But just to get the hang of things, go to ChatGBT, go to Claude, use these.
+One to five steps and actually go and build your own.
+So pause the video here.
+Now, as I mentioned earlier in this module, the thing about prompt engineering is not to overcomplicate with all fancy terms and everything like that.
+The way you've got to look at it from a school perspective, and that is clear thinking.
+Yeah, it's clear prompting and gets better answers out of it.
+So if you can't articulate what you want clearly in your mind, AI won't produce it either.
+Now, think first, prompt second.
+And as I said here, my number one tip for this, use voice dictation for your prompts.
+Because when you're typing, it's much harder to articulate your point.
+But when you're using a voice dictation, you can just speak clearly and flow your ideas.
+This is going to allow you to structure them a lot better.
+Treat every word as its code. Treat prompts as programming.
+Because you are not programming it with code, you're programming it with natural languages.
+You're programming it to give you the response that you want.
+You are building an app with your words, with your voice that define how it actually acts, how it works, what the features are of this app.
+That's the best way to look at it.
+Each word is an instruction.
+It shapes the output, removes ambiguities, removes confusion, and adds precision.
+Now, another one, you can define your success up front.
+So if you're clear on what you want out of this thing, before prompting, know exactly what a good result looks like.
+Be explicit about quality, format, and constraints.
+So you can get a little bit nasty with your activity, which I do sometimes.
+I'll be like, no, this is completely wrong.
+You know, give me a better answer if you know what you're actually looking for out of this thing.
+And if you're doing something specific like content generation or ad copywriting,
+always make sure that you specify
+a format, otherwise it's going to give you this horrible em dash, which just looks like it was written by AI.
+And remember, you're the manager.
+You know, this is your employee.
+Use ChatGPT as an employee, not this random chat on the internet.
+It is your employee.
+You can go off and do tasks for you.
+Bad prompt equals bad AI.
+Good prompt equals great AI.
+And that is the difference.
+Oh, key takeaways. LLMs predict.
+They don't think, they're not thinking for themselves to say.
+They're predicting what the next word will be based on what you give them and what context and what prompt you give them.
+Structure beats length.
+So a prompt that has defined roles, has defined output, context, is going to do way better than this huge paragraph of random words
+that's just going to lose the meaning behind and not know what to actually do with it.
+Again, your first attempt is rarely ever going to be perfect.
+You're going to need to keep giving it context and feeding this feedback loop until you get something that is amazing.
+And don't just use randomness and just type random words and use proven frameworks
+like I've given you in this module and watch your results get absolutely 10x.
+So I've got another little task for you to do by the end of this module.
+So pick an everyday task.
+If you're writing an email, creating an ad, planning a workout routine, go with a workout routine.
+That's a good one to do. Write a base prompt.
+So give it your first version, what you could write on your own, how you would normally ask AI.
+And then what I want you to do is refine it.
+So you're going to give it a role, you're going to give it context, you're going to give it constraints and a format.
+Then I want you to share this post in the community.
+So write a post on it and show me a prompt from the previous one that you give me a prompt that you would have usually wrote.
+And then give me the second prompt that you've written using the feedback from this course.
+So thanks for watching this module, guys.
+And in the next one, we're going to be going over advanced prompt patterns and reasoning.
+And just a quick congratulations.
+So far, what you've achieved, you've now been able to understand model behavior.
+So what it's doing in the background, you now understand the key principles of prompt engineering,
+such as A, so idea and schema, and you can now create structured prompts.
+So you're going to get you 10 times better outputs out of this thing.
+And you now know how to do it.
+How to refine these things using context feedback loops.
+So I'll see you guys in the next module.

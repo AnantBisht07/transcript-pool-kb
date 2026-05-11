@@ -1,0 +1,51 @@
+# language=en
+# probability=0.9985
+
+now it's time to discuss one of the most important tools in google search console the url inspection
+tool so what is the url inspection tool basically this tool is a must-have for every seo it allows
+you diagnose seo problems with any urls within your website so here in google search console
+we can click on the url inspection then we can check any url i will check pay uber monthly use
+cheaply and here we can see that the url is not on google and then this is the reason it's
+crawled currently not indexed i have a specific video on how to fix crawled currently not indexed
+but yeah it's a clear indication why it's not indexed
+then we can see where it was found in which sitemaps what are the referring pages
+the last crawl there are also some technical checks such as if crawl is allowed
+if the page was successful if the page is indexable and going to our presentation
+we already discussed how to check if the page is indexed it's very easy using
+the url inspection tool then we can request faster indexing and crawling so in google
+search console you can click on request indexing by the way this feature mostly work with pages
+that has changed content so let's say google was not convinced in the past about this specific page
+but you change the content and you can use request indexing so this way google will see a hint to visit
+this page again also it works quite well with urls that are unknown to google i have a separate
+video on request indexing feature so you can refer to this video and going back to our presentation
+another feature is checking if google correctly renders your page your javascript seo in google
+search console we can click on request indexing and crawling and we can see that the page is indexed
+test live url it can take some time okay i've been waiting for ages
+so here you can view tested page and see html screenshot yeah it seems
+something went wrong and more information about page resources loaded problems with loading
+i covered this topic in a separate video about javascript seo so just refer to this video and
+we can see some other features of of this page so here there is information about enhancements and
+page experience now let's check another url so let's say url inspection and the home page
+so we can see that this page is indexed url is in google
+yeah there is last scroll
+and then we can see information about enhancement
+so it seems that amp is valid okay we can see that page is served over
+https for some websites you can see much more information in this section when you go to indexing
+pages then you select let's say page with redirects then you can quickly check any of these
+pages in the ura inspection tool by clicking on this
+this magnifying glass yeah so it retrieved data from google index you can see the same information
+to quickly sum up what we we've already discussed in this lesson here we can see the exact reason
+why the page is not indexed then we can see which page google has chosen as a canonical
+version and there is one information i forgot to mention google search console can tell you
+the last crawl the last time when google was visiting this page it's extremely useful for
+internal diagnosis and sometimes you will see you will notice some discrepancies
+between the url inspection tool and the other tools and this is one of the most famous examples
+from jefferson and the other ones after this one all of them uh they can be found in google. hemos.com
+Rosenfield so she noticed that for crawled currently not indexed in the
+index coverage section she was checking each of these URLs using the magnifying
+glass icon in the URL inspection tool and then she noticed that these URLs are
+actually indexed so it seems that the index coverage section was showing some
+incorrect information and all the time when you think which is more accurate
+the URL inspection tool or the index coverage tool the URL inspection tool is
+more accurate so you should trust URL inspection tool more than the other
+Google Search Console tools

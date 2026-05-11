@@ -1,0 +1,97 @@
+# language=en
+# probability=0.9990
+
+all right we gotta set up your pixel okay we gotta set up your purchase pixel so this is a very
+techie lesson and you're gonna want to walk with me step by step now if you are in binge mode if
+you're on your first round through this course and you're going through binge mode like i mentioned
+in the beginning of the course highly recommend then just sit and watch um so you can kind of see
+what we'll be building and you'll also gain the confidence that i'm going to walk you through
+every step you're not going to get lost in the tech piece it'll help ease the potential thought
+of overwhelm um with the tech side of ads the beautiful thing about this step is that once it's
+done it's done for your product for good for the length of your ad account it is done okay so i'm
+actually going to set it up with you because we have opened up a second ad account um in an effort
+to scale another one of our products and so i actually have to go and do this work as well so
+i'm just going to do it with you so you can see step by step so the first thing we have to do is
+we have to set up a
+a
+pixel on our sales page so what you're going to need to do is you're going to need to um grab
+your pixel id number okay so i've included this pixel for you this pixel code because
+meta does not make it easy whatsoever uh to find this pixel code it wants you to use their new
+setup tool and the clients that i've had use that setup tool have had such a hard time getting it to
+work so we're doing it the old-fashioned manual way that i know works so i went and gave got this
+uh pixel for you so you're going to copy this
+okay you can find this guide right below this video you're going to copy this into the sections
+that i tell you to okay so first we have to open our ads manager so you're open your new business
+manager you're going to go over to events manager okay click on events manager
+okay so it loads super slow now a couple things i want to mention to you before we get into the
+copy paste party is you're going to see this here set up conversions api
+you're going to want to follow their instructions there's like a bug flying around my face
+um summertime you're going to want to follow this the steps here for conversions api ideally you
+want to uh set up conversions api okay it helps to send data back to meta so it understands
+more about your customers the ones that are buying okay so highly recommend that
+now what we're going to do is we are going to grab
+our pixel here okay so this is the pixel we need
+we need this pixel here and we're going to go ahead and we're going to go ahead and we're going to
+copy the pixel id so you're going to copy the pixel id number then you're going to take it over
+to this and you're going to add it right here all right now i personally need to do this somewhere
+else okay i need to do this over here so it doesn't mess up your guide but i'm going to
+show you so i'm going to go grab this again pixel id back here and add it in right here
+and we're going to add it here as well so you're just going to remove this stuff
+okay make sure there is no space in between this and sign and the numbers okay there should be no
+spaces because it breaks the code all right now you've got your pixel for your sales page and
+your checkout page all right so what we're going to do is we're going to take this pixel you're
+going to copy it you're going to go into anywhere where your sales page software is
+all right so my sales page software is show it so i'm going to be going into show it into the
+custom head html so wherever you like you can google it you can chat to bt it like what is
+where can i find my custom head html box for this software that i use for kajabi for squarespace
+whatever wherever your sales page is that's where you're going to put it and you're going to go to
+your specific your actual sales page here if it'll let you and you're going to add the code in all
+right so i'm going down i already have a different pixel on this one so i actually got to take this
+out get this out of here do do do and i'm going to replace it with the new one okay there we go
+all right paste it in and you're good to go you're going to hit save then you're going to publish
+all right now we're going to go over we're going to yeah okay great it's published now let me pull
+up the next one okay now we are going to go into we have to do the same exact thing for our checkout
+page okay we're going to take that pixel and we're going to go into our checkout page and we're
+going to paste that same code we're going to paste it on our checkout page okay so we got to go into
+checkout we got to go over to tracking again if you don't use thrive cart sam cart makes it pretty
+easy um you know makes it it's not not too difficult at all all right so the first thing
+you're going to have to do is you're going to have to come in here to your um integrate the
+facebook pixel and you're going to need to take this pixel off this is your yours is going to be
+empty but i'm literally talking to myself like don't do that on this training kate
+what you're going to do is you're going to come back to your code okay you're going to grab this
+string of numbers right here copy your string take it over here and paste your string okay
+bang bang boom then what we're going to do is we're going to come down
+and we're going to add it in here okay so you need to add your pixel your entire pixel right
+in here so if you have any other code you can just hit some spaces
+so this is paste tracking code to add to all of this product's pages all right so what we're
+going to do is we're going to go back over to our code and we're going to copy the entire thing
+okay copy
+paste all right now what we're going to do is we have to put in a tracking code when someone
+purchases the main product okay and you need to check this box only run this code the first time
+the customer gets to the success page okay so
+we're going to hit some enter enter enter then what we're going to do is we have to go over here to
+this um back to our pixel code and we have to grab the other one okay so this one this is in setup
+number three purchasing tracking okay so you see this is a brand new code so it's not the same code
+you just paste it in it's a it's a new code the only difference in this string of code is that it
+says fbq track purchase okay so this is going to tell meta hey this person purchased this okay he's
+going to send that data back to us and we're going to paste it in here okay so this is going to tell
+us that we have to get back to meta so that meta can understand where your buyers are and keep
+finding more so you have to do the same thing you did before add the pixel id number add this pixel
+id number so i got to do the same thing that i just did i'm going to copy this over to my doc
+right and then i'm going to add my pixel id number right here i'm going to take this little
+16 digit number copy and we're going to paste it right here
+okay see this isn't so hard right we're doing good we're doing good
+okay now we're going to copy the whole thing
+control c come back over to thrive cart and we are going to hit paste and we are good to go
+save and get url okay that is all you're going to do for your pixel tracking a couple things you
+want to keep in mind here is that when you go to save and get url you're going to save and get url
+it might tell you uh your pixel has no data especially if you have a new ad account it's
+going to say your pixel has no data that's okay uh you're going to get data so here's the rule
+of thumb for meta if you see any kind of warning signs that say yellow ignore if you see warning
+signs that say red stop that means that your campaign won't be able to run or won't run
+successfully if there's a red error message some big red error now you're like your pixel's going
+to change so
+it eventually won't be yellow anymore okay when people start buying it's not going to be yellow
+anymore but right now it may be in the yellow when you go to set up your campaign just want to
+let you know this now because it's new okay it's new and it doesn't have any traffic until
+you start getting some purchases okay so i'll see you in the next lesson

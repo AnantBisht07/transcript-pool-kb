@@ -1,0 +1,38 @@
+# language=en
+# probability=0.9971
+
+now let's discuss page with redirect what is the redirect so redirect shows google and the users
+that the page is moved and it's available at different url like you go to offline shop and
+it's moved you see the information okay it's moved and this is the new location and same
+for online resources so where to check for pages with redirects as always you need to click on
+indexing pages and then select page with redirect then as always you will see a sample of affected
+pages up to 1000 of the urls so how to deal with pages with redirect so first of all you need to
+review a list of affected pages and then you need to check for pages with redirects
+to ensure that there are no accidental redirects and redirect is a strong signal for google that
+the page shouldn't be included in the index oftentimes you may be surprised that the page
+is redirected because googlebot can be redirected while the users can see that everything is fine
+with the website and here is just one of many examples from my ebook so wp
+engine one of the most popular hostings for wordpress do a special redirects for googlebot so
+googlebot is redirected to the first page of pagination of course you can switch it off
+but if you are not aware of that then it may lead to some seo disasters and then there are
+many potential reasons for stinky redirects so googlebot may have different redirects than the
+user so first of all country-based redirects googlebot grows mainly from
+the united states a lot of international websites redirect based on the user location in such a case
+googlebot may not index all the language versions because googlebot grows mainly from the united
+states oftentimes websites do a redirect exceptions for googlebot cookie based redirects
+but they're just for mobile version clocking sometimes googlebot gets totally different
+version everything is fine for googlebot but if you are not familiar with the internet and you want to
+check if a page is redirected for users but googlebot is redirected and hacked a website
+so how to check if a page is redirected for googlebot you need to be extremely careful
+because the url inspection tool may mislead you with redirects so the wrong way is to go to url
+inspection tool click more info and then see the status code and the problem is that the status
+code in the url inspection tool may not be redirected to the website so the problem is that the status code in the url inspection tool
+shows the status code of the last hop so it will always show 200 okay it doesn't show that the page
+is redirected there are two ways you can do it correctly the first is to look at the html version
+and the second is to click on the screenshot and see if everything is fine if google is getting
+at the right version as a bonus i would like to tell you how to check
+if the problem with 301s is severe so basically obvious check is to check
+the number of affected pages if it's half of the website half of the number of
+of pages then you're definitely having problem with redirects however you need to
+check how many requests go to redirected pages so as you can see here it's 25
+one out of four requests of googlebot comes to redirected pages

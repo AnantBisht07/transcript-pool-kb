@@ -1,0 +1,28 @@
+# language=en
+# probability=1.0000
+
+Sometimes we have long silences between sentences in our recordings.
+For example, here, I have almost a one-second silence between sentences.
+This kind of silence is all over the audio and in many places.
+It will be tedious to remove or truncate the silence manually.
+Audacity has an effect that works like a charm.
+I will duplicate the track and fit the track width on the screen to see how much it affects the length.
+I will truncate the top track, and the bottom track will be as it is.
+Select the track by double-clicking and go to Effect, Truncate Silence.
+First, you have to set what would be counted as silence by Audacity.
+Any sound below this threshold level will be counted as silence.
+I will set it to minus 40 dB.
+Duration is also important in detecting silence.
+So, I will set it to minus 40 dB.
+So, the sound has to be continuously below that threshold level for at least the duration set here.
+I will set it as 0.7 seconds.
+So, if Audacity finds anything under minus 40 dB for at least 0.7 seconds, that will be counted as silence.
+The last value you have to set is truncate to seconds.
+When silence is detected, that will be trimmed to this amount.
+I will set it to 0.5 seconds.
+So, the silence will become 0.5 seconds long.
+You can see the top track is truncated.
+The top track is now shortened as the silence has been truncated.
+If you compare the first occurrence of silence in the track, the truncated part is now smaller.
+I hope this effect will save you some time.
+Thanks for watching and see you next.

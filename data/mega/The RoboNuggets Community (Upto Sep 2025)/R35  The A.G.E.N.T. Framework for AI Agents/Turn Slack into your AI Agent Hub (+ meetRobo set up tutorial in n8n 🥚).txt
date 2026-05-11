@@ -1,0 +1,584 @@
+# language=en
+# probability=0.9990
+
+By the end of this video, you'll know three things.
+Why Slack is a great hub for AI agents,
+how to set that up from scratch,
+and how to create your first AI agent in Slack,
+one that's both simple and incredibly practical.
+Because here's what this agent can do.
+Say you're about to go into a meeting with someone
+and you don't have time to research them
+or come up with thoughtful questions.
+What you can just do is open up Slack on mobile
+or on desktop and talk to your agent.
+And in seconds, what it will do is research the internet
+for that specific person,
+and it will give you a quick summary about them,
+up-to-date information,
+thanks to our agent's integration with Perplexity,
+and even suggested talking points and conversation starters
+to get you going with your meeting,
+as well as all the links
+so that you can review that in your own time.
+And how to set it up is all low-code,
+so I think anyone can do this.
+And I think it's worth learning if you're a beginner
+and you want to capitalize on the trends
+that AI agents are bringing,
+or if you just want to add to your AI agent tech stack
+to help you more with your business or daily life, even.
+By the way, if you're new here, my name is Jay.
+I lead RoboLabs, which is our agency arm,
+helping.
+Brands and mostly content businesses
+use AI in meaningful ways.
+And I also lead the RoboNuggets community.
+We have hundreds of members now,
+who are all located across the globe,
+and where our mission is simple,
+is to make AI easy to learn and earn from.
+In fact, to make this easy,
+I'll be uploading this template into the link below,
+so check that out if you want a shortcut.
+Okay, let's dive into building this AI agent.
+And this agent is actually quite simple
+because there's only a few nodes to set it up.
+So if you already have your credentials set up for Slack,
+as well as the components of this AI agent,
+then this will be a breeze for you to do.
+Because honestly, the hardest part of this
+is probably setting up Slack for the first time.
+But I think it's worth it
+because if you haven't used Slack before,
+it's basically a collaboration software
+that gives you a lot of freedom when it comes to automation.
+So in my opinion, it's one of the best hubs
+that you can set up to work with your AI agents.
+I like it because for one, you can access it on mobile.
+So for example, for this meeting robo AI agent
+that we're setting up,
+if you are, for example, meeting someone
+that you need quick info on,
+you can just text this AI agent very quickly
+and it will provide you with a lot of information
+on that person that you're about to meet.
+And the second reason is you can also organize
+your AI agents to live in specific channels,
+which is much easier to organize
+versus that of Telegram, for example.
+And finally, I just like the fact
+that you can format a lot of the text output
+that the agent can provide you
+because there's a lot to be said
+about the final output of the agent
+being easy on the eyes and easy to read,
+which is what you can see here.
+So up until a new startup comes in
+and develops a collaboration software
+specific to AI agents,
+then I think setting up Slack is worth the effort.
+And it's also not that hard
+if you have someone to guide you anyway.
+But going back to setting up this agent,
+what we'll basically do is set up Slack
+as the first step
+and then set up the agent as the second step.
+And this tool we're using to orchestrate everything
+is called N8n,
+which if you're new to it,
+you can get a free trial through this link here.
+And that will take you straight to N8n's homepage,
+which by the way,
+if in case it's your first time hearing about N8n,
+that's all right.
+Basically, it's a no-code automation tool
+similar to Zapier or Make.com.
+But very clearly, it's much more popular now
+because of the fact that it is so much easier
+and much more flexible
+when it comes to setting up these AI agents and automations.
+But once you have signed up to N8n,
+what you want to do first
+is to click on Create Workflow here at the top right
+and then rename this to whatever that you want.
+So let's do it as the Meet Robot tutorial.
+And then for your very first step,
+usually you add this in as your trigger,
+which is basically the node
+that will trigger this automation.
+And for this agent,
+what we need is this Slack trigger,
+where the specific one is this,
+a new message posted to channel.
+So if you click that,
+you can see Slack's setup node here,
+which we will go through in a bit.
+But essentially, our end in mind here is
+if I send any message to this channel,
+for example, this one where I tried it earlier,
+saying I'm meeting Sam Alvin soon, give me notes.
+What I want is this automation
+to be automatically triggered
+so that our AI agent wakes up
+and gives us notes about Sam's bio,
+current role, recent activity, and things like that.
+So going back to N8n, how do you set this up?
+Well, all you really need here
+is to set up your credential.
+So you can see I have my Slack account
+already connected here,
+but what we're going to do is to set up a new one.
+So just click on Create New Credential.
+And here you will see that it is requesting
+for an access token.
+And to get this, you just need to follow
+a series of steps that you only need to have to do once,
+and then you'll be set up.
+So just follow along.
+So the specific Slack URL that you want to access
+is this api.slack.com slash apps.
+And once you are here, you want to create a new app.
+And let's create it from scratch so you can see.
+So give it any name that you want.
+So for me, I'll be naming it as N8n tutorial.
+And then here, select the workspace
+that you want to configure.
+So you should have a workspace here
+because if you go to this link
+and you don't have an account,
+it'll ask you to set up a workspace anyway.
+So if you're seeing this screen,
+that means you already have your workspace set up.
+So let's create an app there.
+And now that you've created your app,
+make sure that you are in that apps configuration page.
+You just want to go to OAuth and permissions.
+And you need to do basically two things here.
+The first thing to do is to scroll down and go to scopes.
+And here we'll just be adding scopes of this app,
+which basically provides the scope
+of what it can do within Slack.
+So Slack doesn't have like a bug option to add these,
+but the ones that I've added is this app mentions read.
+I also added this channel's history
+and a couple of other scopes,
+which I will just finish adding
+and then you can screenshot this.
+And then you can pause the video here to add yours as well.
+All right, so feel free to pause this part
+if you want to make sure that all of your OAuth scopes
+have been added properly,
+but this just lets your AI agent do a lot of things in Slack
+is the summary of it.
+So now if we scroll up,
+now we can install this to our RoboNuggets workspace,
+click on allow, and it says success, which is good.
+So now if we go back to Slack,
+you can add your specific app
+and just make sure that they're added
+to this specific channel in your Slack workspace.
+So now the final things that you want to set it up
+is this OAuth token that was given to you, copy that in.
+And if you go back to N8n under that create new credential,
+that is the access token that you would want to paste.
+So if you click on save, it will do a test
+and it will tell you if it has been tested successfully.
+So now that actually allows you to select
+a specific channel that you want to watch.
+So for our case,
+we were using this channel called Meet Robo.
+So we'll do that.
+But there is one last,
+a step that we need to do,
+because if you go back to our Slack apps configuration,
+once again, we need to go to event subscriptions
+and we need to enable this
+so that we can have our application start listening
+for events for third-party tools like N8n.
+So when you turn that on,
+you can see that it is asking for a request URL.
+And to get that from N8n,
+you just go back here, unfurl this webhook URL area.
+And since we are testing this at the moment,
+we'll just copy this test URL first.
+Later on, we'll be using the production URL.
+I'll show that as well
+by the end of this lesson.
+And then if you go back to Slack,
+just go ahead and paste that there.
+And immediately, Slack will test that out
+and provide you with an error.
+But that is okay,
+because if you go back to your Slack trigger,
+click on execute step now,
+you'll see that it is now listening for a test event.
+And for us to send this,
+we just go back to our event subscriptions page
+and click on retry.
+And now you can see that it is verified.
+So now once that is verified,
+you just want to scroll down under subscribe to bot events
+and add in two events here.
+One is app mention as well as
+message.channels,
+which basically lets your app monitor new messages
+to the channel or if it's being mentioned over at Slack.
+So go ahead and click save changes to save that.
+So now with that set up,
+you can click execute step over at the Slack trigger once again,
+and now it's going to listen for a test event.
+And this time we can test it for real by going to Meet Robo
+and sending a mock-up message there.
+And you can see that it pulled in the event from Slack
+as well as the chat message that we just provided it,
+which is this one.
+And there you go.
+You now have your application and your Slack trigger set up.
+And there you go. You now have your application and your Slack trigger set up.
+Which is all you need to set this up once.
+Now, if you click away,
+the next step now that we want to do is to configure our AI agent here.
+So if you just click on this plus icon,
+search for our AI agent node,
+once you click that,
+there's a lot of information here,
+but just to quickly explain and step back,
+there's essentially three windows for every node that you are configuring in N8n.
+But it's very simple, really.
+So at the left region,
+you have an input area where you have all the data and information that's coming
+from previous nodes that are being passed along to the node that you are configuring.
+So this green section are all the parameters that are
+particular to the node that you are configuring.
+So this green section are all the parameters that are particular to the node that you are setting up.
+And then using that configuration,
+it then transforms any parts of this input section and spits out an output
+that it then passes along to succeeding nodes.
+So very simple.
+So if we go back to N8n,
+you'll see that same design of working happening as well here under our AI agent,
+which you can name, by the way,
+into something like MeetRobo AI agent so that you know what it does.
+And for every AI agent,
+you have basically two things that you need to concern yourself about.
+One is what is your user prompt for this AI agent,
+which is set up here.
+So you just want to set
+this and change that default to define below and then drag in this text,
+which contains the chat message you posted on that channel into this prompt area.
+So here you can see a preview of what we typed earlier.
+Now a user prompt,
+which is what goes here is basically what you would prompt like ChatGPT,
+for example.
+So whenever you open ChatGPT.com and type in any text there and you chat to it,
+that's basically your user prompt.
+But obviously if you provide this AI agent with a request,
+such as like,
+I want to get some information from this person that I'm about to meet.
+If it's a base model like ChatGPT,
+it probably won't consistently give you something like this where you have the elements of it defined properly.
+Because for you to do that,
+you first need to provide this AI agent with its system prompt,
+which is basically its purpose in life.
+So if you click on add option here,
+click on system message,
+you'll see that N8n has this,
+you are a helpful assistant as a default.
+So we want to delete that because we want a more robust system prompt added here.
+Now to make this easy,
+I provided a system prompt here in our course page.
+You can just copy that whole piece and paste this here.
+So now if we change this expression,
+just so that we can click on this expand button and zoom that out a little bit,
+you'll see that we have a more detailed system prompt here,
+which follows the agent framework for system prompts,
+which if you're curious what I'm talking about,
+then you can just look for this video on my channel.
+This is just a good structure and framework to remind yourself of what a good AI agent system prompt consists of,
+so that the next time you develop one,
+you can make sure that it has all these key elements present.
+And this long system prompt,
+by the way,
+I did not write this myself.
+I just had ChatGPT write this for me,
+which I also went over.
+In that previous video,
+if you're interested,
+but basically to craft a really good system prompt,
+you first need to be very clear on your ask,
+which here we're saying that we're going to meet a person and we need a concise briefing of information about them.
+And then we provided further guidance such as public verifiable sources.
+We provided character limits.
+What's the role that this AI agent will be taking and so on.
+We also provided some good and bad examples just to give it more guidance there.
+And then importantly,
+we have this notation section.
+So whenever we ask it to provide it as a JSON format or JavaScript object,
+notation,
+and the reason why we do this is because it turns out,
+not surprisingly that these LLM models that we are using are really good at interpreting and outputting these types of notation formats.
+So whenever you see these brackets embraces,
+that's basically what JSON is.
+And you'll see later on how structuring it this way will provide us more flexibility in terms of working through these information and data in local tools like N8n.
+But again,
+I did not write this myself.
+I just had ChatGPT generate that for me with a bit of guidance.
+And then finally,
+the T in the agent framework is tools.
+So it's always important to declare what tools your AI agent has access to.
+So if you think of your agent as your intern,
+let's say,
+then you also need to provide your intern with a laptop with some pre-installed software or tools in it.
+And so this is just a way for us to provide that intern or agent the tools that they need to perform their task.
+So you can read through that in your own time,
+or you can also edit it as you wish.
+But if you execute this step,
+you'll see that it will fail.
+And the reason why is because it doesn't have a chat model connected yet.
+So if you click away,
+you'll see that that chat model,
+has an asterisk there because it is actually a requirement.
+And the reason why is because the chat model would be the AI agent's brain in this case.
+So if I click on plus,
+you'll see a couple of familiar names here.
+The ones that I just recommend because that's the most familiar for people is the open AI chat model.
+And the only thing that you need to do to set this up is to connect your credential here.
+If you've done any N8M workflow before in our channel,
+you already have this set up.
+But if not yet,
+you can just click on create new credential here.
+You'll see that it is going to request for an API key,
+which you'll be able to get.
+Through this URL,
+which you can just copy.
+And here you'll be able to create your secret key that will give you that text,
+which you can copy here.
+Now do note that API key is acting like a password.
+So don't give that away or else that friend you just gave it to can access your account and the credits that you have added some money to in that account.
+For the model,
+this is your discretion at the time of this recording 4.1 is well recommended.
+So we'll use that as well for illustration purposes.
+And then just click away.
+Now, if we look at our final edit my model here,
+you'll see that not only do we have this open AI,
+chat model,
+we also have the tools here that it has access to as well as this structured output parser.
+So let's set up that structured output parser first.
+And to illustrate what that is even for,
+you can actually execute this step and that will come true.
+But you can see that the output that it will generate is probably going to be a jumbled mess.
+So if we go to the output,
+there you go,
+the jumbled mess.
+It is not really structured in any means because we did not ask it to provide the output in a structured format.
+So to do that,
+just toggle this on.
+We will require it.
+We'll force this agent to adhere to a specific output format.
+So if you click away,
+that just enabled this sub node here,
+which you can click plus.
+The one that is most useful here is this structured output parser,
+where here you can see we are forcing the agent to generate a JSON for us.
+And this is just a placeholder.
+You can remove that.
+And to make it easy,
+once again,
+you can just copy this piece in our course page and paste that there.
+And if I expand that,
+it's just a format similar to what you've already seen in that Slack message where we provide the name of the person,
+the bio,
+current role,
+et cetera.
+Et cetera.
+So you can obviously edit this.
+And also as a note,
+this is actually the same as what we had on the system prompt under the notation area.
+So it just reinforces to this agent that this is what we need.
+So now if we execute this step,
+you'll see that the format of the output is now much more clean,
+but we don't have information here yet because in our message,
+we didn't really specify a person and also we didn't give it access to the Internet yet.
+So the way by which we give it access to the Internet is through this tool called
+perplexity.
+So if you click on this plus under tool type in perplexity,
+click that in this node is basically going to give your AI agent access to the Internet.
+And if you go to perplexity.com,
+they actually have a really nice front end as well.
+If you haven't heard of them,
+they're probably one of the best and easiest ways to make your AI agent connect to the Internet.
+And you can see there have a couple of models here.
+There are some reasoning models here which take a much longer time and take more credits to use.
+So the one that I just recommend because this is a simple workflow is going to be a sonar model.
+And what's great about N8n is the fact that you can actually let the AI agent define its message to this tool.
+So going back to that analogy of your intern being your agent,
+having access to this tool or software in their MacBook,
+for example,
+if you click on this sparkle icon,
+that is basically going to let your AI agent automatically define its message or essentially the way by which it will use this tool,
+which is why we're using agents in the first place,
+right?
+Because we want to give it the freedom to use its tools as well.
+We also want the sparkle icon in the simplify output.
+So that it can determine if it wants to do that or not.
+And then under options here,
+there are a couple of pieces here,
+but the ones that are most important is the search recency filter as well as the search domain filter.
+So just to explain,
+this recency is just going to direct this tool into searching for the past month,
+for example,
+or the past week,
+past day,
+past hour.
+And then the search domain will limit it to,
+let's say,
+searching only on reddit.com or things like that.
+So that's available for you if you want to.
+But actually,
+for this case,
+we don't even need those because we are researching a specific person.
+Now,
+if we execute this step,
+we just put in like a placeholder text that our AI agent will be setting out here.
+So if we do any tests there,
+it will probably fail for you if you don't have your credentials set up yet.
+So to do that,
+similar with what we did with OpenAI,
+just create a new credential is going to ask for an API key as well,
+which you can get in this URL under perplexities website.
+And if you click here,
+you can create your API key very easily and paste that there.
+So now if you execute it again,
+then you should be able to get some response here,
+which means that your agent can also access it properly.
+So now if we click away,
+that's well and good that you now have perplexity enabled there.
+And the final tool that you want to add as best practice is this think tool.
+So this is unique to N8n as far as I can tell.
+But this tool essentially just lets your agent do a bit of thinking before it provides you the final output.
+So whenever you hear people talk about reasoning models,
+the reason why those reasoning models are really good is because whenever it generates an output once,
+it actually feeds itself that output first.
+Before responding back to you,
+just to double check that everything that you wanted it to do has been properly followed.
+So that's roughly what this thing told us.
+So if you add that,
+there's not even any extra setup here,
+which is great.
+So you just click away and now you have that tool enabled as well.
+And there you go.
+Now your agent has been properly set up.
+So to test this,
+what I recommend is to run this trigger and you can see it is waiting for a trigger event now.
+So if we go back to Slack,
+give it a name like,
+for example,
+Sam Ovance,
+who is the CEO of school,
+what it did,
+is load that message into N8n,
+which if I open this,
+you can see that is available now here as a text message.
+And if we execute this step of the AI agent is going to take that input from us,
+research the internet using perplexity,
+and then make sure that that output is aligned to whatever we define here.
+So if we open this,
+you can now see that this output is very structured.
+So you have your bio here,
+you have your current role,
+you have your recent activity and everything else that we wanted around the research piece that we task our AI agent to do.
+So that is good.
+Because that's basically everything you need in order to send it back to Slack.
+So this final piece is just going to be another Slack node.
+And this time your credential should already be set up thanks to all that hard work you did earlier.
+So now all you need to do here is to send the message back to a specific channel.
+Of course,
+this is up to you,
+but you just send it to the same channel that you had earlier.
+And then under message text,
+change that to expression.
+And to make that easy,
+you can just copy this whole piece in our community page as well and paste that there.
+So now if we open that up,
+what this essentially is a pre-formatted expression where you're taking advantage of Slack's bolded text.
+So those asterisks is that will basically bold this specific text.
+Then we have some green sections here,
+which basically means that they are referencing this input area from our AI agent.
+So to give an example,
+if this is your dynamic expression,
+it's referencing the name that our AI agent generated.
+In this case,
+it is Sam Ovance.
+So in reality,
+it appears as such.
+Same with the bio.
+We're providing it the bio and importantly,
+the UI.
+The URL where we got that information from.
+And if you go through this,
+it's going to be the same thing as well across all of them.
+And if we click execute step here,
+that should provide you with a successful output,
+which if we go back to our Slack,
+it has now provided us with more information about this person,
+including some talking points as well as conversation starters,
+which is very cool and actually quite useful in some specific cases.
+And there you go.
+Now it is done.
+The only thing you need to do now to productionize this workflow is to set this as active.
+And then remember in our Slack trigger,
+we were using this test URL.
+This time,
+we just need to go back to our Slack app and use this production URL.
+And if you just inspect this,
+the only thing really that changed here is that under test URL,
+there's a hyphen test after webhook.
+Well,
+for the production URL,
+that is not appearing.
+But anyway,
+you can just copy this,
+go back to that app that we are setting up and then under request URL,
+under event subscriptions,
+change that into this production URL.
+It should verify automatically.
+And then you can just click save changes.
+And the third and final thing that you want is if you go to Slack trigger,
+just go ahead and change this to bot app mention instead of new message posted to channel.
+So now if you click away in Slack,
+make sure to mention that app and type in a name of a person here.
+It may look like it's not running,
+but if you go to executions,
+you'll see that it's actually running in the background.
+And there you go.
+It just provided me with more information around Nate,
+which is quite useful if you need some details around his current role,
+recent activity,
+and a few talking points and conversation starters as well.
+Is this important to call on this app?
+When we mention it only,
+because if you don't do that,
+then the succeeding message that will be posted here will be treated as another trigger,
+which will result to basically an endless loop of it triggering itself,
+which is something that we don't want,
+but there that is now live and productionized and is actually a very simple workflow that you can implement and add to your growing stack of AI agents.
+But again,
+if you do want a shortcut,
+we just uploaded this template as well as all the resources in our community.
+So check that out.
+If you haven't yet,
+several of our members regularly post paid opportunities,
+and partnership collabs here.
+If that's something that you're interested in,
+they'll get your first income with AI.
+And there's dozens more courses here around artificial intelligence where you can learn the leading edge of what's possible with AI today,
+all packaged simply so that anyone can understand it.
+So if you're interested to join a community of AI practitioners to succeed with,
+then check out the community to see if that's for you.
+And if you learn something from this video,
+I encourage you to like and subscribe because that helps us a lot so that we can keep on providing more content here on YouTube.
+But that's it.
+Hope this was valuable somehow.
+I'll see you guys next time.
+Thank you.

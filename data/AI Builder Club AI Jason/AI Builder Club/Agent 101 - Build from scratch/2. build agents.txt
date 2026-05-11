@@ -1,0 +1,43 @@
+# language=en
+# probability=0.9990
+
+If it can output exact JSON schema, what if we just give it additional information about
+what kind of function and actions it can take? And for each action, this is a JSON schema it
+needs to follow. Then it will be able to predict what's the best next actions and general input
+parameters that developers can take to run the actual function. And this is exactly how it works.
+So we can build a basic function like getWeather. And this function is super basic. It's just called
+API of a open service. It is basically a free weather API. And this function, we're taking the
+latitude and longitude and output the actual temperature. So what we will do is that we can
+define a tool. And inside this tool, we will give very specific name of the function, as well as
+description of when to use this function and the actual params. This is why this description is
+very important context. And we'll put together a message, which the user asks, what's the weather
+like in Paris today? Then we'll call the large language model. And this time we'll pass on
+message as well.
+And if we run this, you will see that the return looks something like this. The row is a system.
+It will return something called tool calls. Inside tool calls, it will give you the idea of tool
+call as well as actual function schema. So here it output that it should call getWeather function.
+And this is input latitude and longitude. Here is a clean upper version that make it easier for
+you to read. It basically looks something like this. It basically contains all the key information
+that we need to actually run the function.
+What we'll do is that we'll basically extract this information, which contains which function to call
+and what's inputs. And then we'll run the actual function based on that. And this get a result that
+this is temperature. And then we're going to append the results we get from tool into the
+conversation history. So if we print out and you can see the conversation history looks something
+like this, the user asks a question, what's the weather in Paris? And then agent generates this
+conversation history to predict that it should call the getWeather function with this inputs. Then the
+next one is that to return the response, and then together with tool call ID to make sure we're not
+appending something random. And with that, we will call the large language model again with the latest
+conversation history. This is final response from agent. This is a basic of how tool call works.
+As you can see the way agent works, large language model will predict the next function to call and
+we'll run the function in our coding environment and send the response back to agent and repeat
+this process multiple times until in the end large language model thinks the task has been completed.
+So to actually build a fully autonomous agents, all we need to do is just build a kind of full loop.
+So it will start with the initial message of the user or do the large general call get response
+back. And if the response didn't contain any tool call, that means the agent thinks task has been
+completed. But if it actually returned tool call, then we'll extract the name and inputs. And here
+we're going to print it out and actually to call the function and get a response back. Then we're
+going to append the response back to the conversation history and repeat this whole
+process again until it decides to stop.
+And this code here is basically a framework like lanching supports for tool calling agent.
+As you can see, it's actually not that complicated. You can totally just write
+something like this yourself. And I want to show you a quick example of how can we build.

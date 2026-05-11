@@ -1,0 +1,58 @@
+# language=en
+# probability=1.0000
+
+So the next drop-down menu under the video tab is encoding settings. I'm going to skip over this one
+because I don't think you'll be changing these settings. And the next drop-down is bit rate
+settings. So the video bit rate is the number of bits that are able to be processed during a given
+amount of time. The important thing to understand here is that the higher the bit rate, the larger
+the file size is going to be. Let's look at bit rate encoding. Okay, if you've seen any videos at
+I Love Creatives, perhaps the 1-800-HAPUNO series, or maybe the Squarespace design course, you'll
+notice that our videos, they got a lot of graphics, like a ton. So for this reason, we usually change
+the bit rate encoding to VBR to pass. Hey, let's explain what that means. First of all, encoding
+is the
+the
+process of taking the edits you make in your project and producing an output file, which
+basically prepares the video file to be played digitally. It makes the video compatible with
+wherever the video is going to be played, such as mobile devices or various video software or
+online streaming. There are three options here. You've got CBR, VBR 1Pass, and VBR 2Pass. So CBR
+stands for constant bit rate, and VBR stands for variable bit rate. Unless you have a very specific
+circumstance where you need to use CBR, such as a live streaming event, it is always wise to use
+VBR. This will amount in a better quality video, but with about the same bit rate. How could this
+happen? Well, let me tell you. All right, so constant bit rate encoding,
+uses a set bit rate to encode the entire video. But this results in lower quality because there
+isn't enough data allocated to more complex areas with heavy graphics, since every part of the video
+is getting the same bit rate. It's like, y'all the same, same, same, same, same bit rate all over
+the place. However, variable bit rate encoding produces higher
+quality results because it's able to allocate higher bit rate to those more complex sections
+of your video. This is because the bit rate is able to fluctuate depending on how much data
+is required. A simple title isn't going to need too much data, but a scene with lots of movement
+and changes, it's going to require a lot of data. VBR recognizes this and is able to adjust
+based on what is needed. The downside is that VBR takes a bit longer to
+render, but I think it's definitely worth it. Now, you may still be wondering, okay,
+well, what's the difference between one pass and two pass VBR? Huh? Well, the first pass basically
+analyzes how much bit rate is needed while it's encoding. Premiere is basically reading the video
+for the first time and it's like, oh, wow, this is cool. And encoding it at the same time,
+making judgments only based on what's already happened in the video. Two pass, as the name
+indicates, uses one pass to analyze the footage. Mm-hmm. Uh-huh. Mm-hmm. And another to do the
+actual encoding. This way, Premiere knows what's going to happen throughout the whole video and
+is then able to properly allocate the bit rate for better encoding. That's why it takes a little
+longer. And you know what? We always choose VBR two pass. If you're really super pressed for time,
+you might consider the other options.
+And below it, you can select your target bit rate and maximum bit rate. The target is basically the
+number Premiere should aim for when encoding the file, whereas the maximum bit rate sets a limit
+on how high the bit rate can go while encoding. And these can be tweaked depending on how large
+you want the file to be. Higher bit rate equals larger file size. So if you're trying to do a
+really quick export for a client or someone else to review, you can actually tweak the bit rate
+numbers to be lower so the export is like, shoop, it's real quick. Because in that situation,
+you probably aren't worrying too much about the quality of the video. So you could change these
+to like a three or a four and also set it to CBR. And then make sure you warn whoever you're
+sending it to that you're not exporting at full quality until the final version, right? So they
+don't have to worry too much about that.
+What the? This is so shit looking. Oh my God. Wow. The quality of this video is so crap
+and this video editor must suck. You know, you don't want them to say that.
+So if you don't know which numbers to put in there, you can check out the resources
+and see some examples. And then below this, we have our advanced settings and VR settings,
+which I wouldn't worry about. So let's keep moving. I wouldn't really recommend changing
+any of the audio multiplexer or caption settings unless your video requires it, which is pretty
+uncommon. Since we won't be diving too much into audio mixing, I would just say stick
+with the settings of your original file and you should be good to go.

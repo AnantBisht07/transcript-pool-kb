@@ -1,0 +1,1099 @@
+# language=en
+# probability=0.9668
+
+you
+we're just going to wait for everyone to join guys
+looking forward to this session today
+all right
+all right well i'll just give it about a minute we got a couple people joining
+we're just going to give it about a minute we got a couple people joining
+all right cool that gives us enough time uh we had a couple couple last minute stragglers coming in
+all right perfect so i i doing this new webinar and this is a this is a ongoing issue that we
+have right with when it comes to making creatives so if you guys seen my previous
+sessions i went over mass producing image ads it wasn't just mass producing image ads it was
+essentially a framework that we built on that call that helps us build anything we want now
+the example that i used was more catered to the audience which was mass generating
+image ads so uh the next one landing pages so now we have landing pages and we have
+um images
+this one is essentially something that we're doing videos okay now the issue that we have
+with videos there's an ongoing issue that we have with videos where we can't get a proper
+generation we can but it just doesn't look good and it's only for like a couple of seconds so as
+of right now a lot of ads that i've been seeing that my team's been seeing that i've been seeing
+on facebook ads library or whatnot are just like the hooks or would just be like a section or
+portion of the ad now i essentially built out a system that creates the entire thing right and
+that's what i'm going to be showcasing for you guys today i'm going to show you exactly what i
+built and i'm going to show you exactly how to use it and how to leverage it now this does use
+google veil 3 and google veil 3 is in my opinion by far one of the most popular ad services in the
+best text to video generators and i'm going to first of all go over a quick very quick uh eight
+slides of how it works because i want to give you guys some context before i dive right in
+and then i'm going to show you how to use it and then i'm going to also show you how you can
+effectively optimize and make changes to it for your use case right whatever you guys are using
+it for you can go ahead and make the
+proper adjustments for product in hand product out of hand which i'll explain to you what all
+that means so i'm going to go ahead and share my screen with you guys bear with me one moment here
+okay
+now keep in mind that we do have q a um so if you guys have any questions there is a q a section
+uh please write them in the comments below and i'll see you in the next video
+don't leave it don't leave it as anonymous just leave your name in there so i know who i'm talking
+to so i can refer back over to you if you have any questions throughout the way go ahead and
+write them and i'll be more than happy to uh more than happy to answer them okay
+all righty
+all right perfect so now i'm going to go ahead and share my screen with you guys and i'll see you in the next video
+now
+we're here we're effectively solving a character consistency issue that we've had
+in google veil now google veil is very powerful and the prompting that we use for it is needs to
+be very specific so this application that i made was built using these three things
+it was built using google veil 3 obviously it's also leveraging the
+open ai okay now we are i believe uh we are using the gpt5 now in the api keys so we're getting
+we're getting some really really good responses back and the platform that we built it on is
+cursor okay cursor if you guys haven't seen my first one i urge everyone that is a very very
+important foundational webinar that i did and if you can understand on how to utilize cursor
+you can build anything you want to do with it so i'm going to go ahead and share my screen with you
+anything you want okay so what was the what was the issues that we were having the issues that we
+were having that first of all you have a five to eight second limitation right when you're using
+these platforms you have a five to second five five to eight second limitation and it's very
+hard to maintain character consistency throughout your ad right and the problem you know it's been
+going wrong for a couple of months and it's still relevant today and i'm going to show you two
+different uh i'm going to show you two different options and i'm going to show you two different
+things today okay and the two different things that i'm going to show you today
+are uh okay the two different things i'm going to show with show you guys today is
+what what we did when the problem existed with text to video and then the solution came
+a google veil released image to video okay which we can carry along that conversation now
+okay now as far as four different models there's a couple of different models out there in my
+opinion google veil 3 if you can look at the stats beats all of the beats beats everything
+right runways great limited character consistency um adobe firefly is actually pretty decent but it
+does require extensive extensive training and knowledge and um i'm not sure i'm not sure if
+you
+are aware but us media buyers us we people like editors are usually in different countries right
+they're they're in a different country or they may not have access to the best computers to do
+all the generations we need solutions for these for our team so they can do stuff on the fly try
+not to make it a big burden on them so they can use tools like this so they can so they can make
+as many ads as they possibly can
+right now which i introduce you to the the system that i made now this system is pretty neat it's
+like really cool okay so we basically put in our input our input would be our script right we're
+going to put in our script the system is going to segment the script uh the segment uh the system
+is going to segment the script and it is going to segment the script and it is going to segment the
+script and it is going to segment the script and it is going to segment them into eight seconds but
+there's a lot of rules that we have put in when it does those eight second snippets right because
+the beginning scene and the end scene the beginning gesture and the end gesture the beginning this the
+beginning that all of those things all matter okay so this system essentially crafts out prompts
+for you so all you need to do at this point is to segment the script and then you're going to segment
+the script and then you're going to segment the script and then you're going to segment the script and then you're going to
+copy and paste them in now just a couple of months ago they came out with prompt uh json
+prompting for veil now this is leveraging the json prompting for veil 3 we are essentially
+taking our script our character of who we want and we are chunking them up into proper segments
+so veil 3 can make those generations of that particular person again and again and again and
+again and again and again and again okay now there's obviously it does the script uh segmentation
+there's a character profile creation now there's two ways we can do the character profile
+creation we can do the manual way where we want to select hey we want it to be um a male caucasian
+age 35 years old wearing glasses so on and so forth or we can do an ai inspired okay the ai
+inspired is pretty cool i like to do it in a way that's like a little bit more like a little bit more
+like the ai inspired because it just it just breeds creativity right we don't have to necessarily say
+i want this particular person in my ad or this particular style now if your audience is a
+particular type of person where you need um a female age 21 with freckles for example then yes
+i would use the manual because we know that that type of character works on your target audience
+like for example aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca
+aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca aca aica aca aca aca aca aca aca aca
+a very specific type of person that works for their ugc ads right
+and we know who those are based off our old winners
+we have our video generation and then we have our uh final output now the final output is
+veil 3 is going to do the final output i'm going to go over those two different situations which
+is a standard plus and the continuation mode okay there's two different modes on the application
+and i'm going to explain to you exactly how they work as we go along the standard plus
+generation features are pretty much you put in your script you have your character customization
+you have um now guys keep in mind that these slides were made with um with ai so you know
+there's some repeat stuff on there i just wanted to give you guys some context my my goal with
+these webinars is not to make you sit through slides i just want to give you some context okay
+so we have different voice options we have different character settings we have different
+script control we also have how many words per segment we want to say now i have spent hours and
+hours and hours developing this tool so i know exactly now you can mess with the words per
+segment if you want but the default settings that i have on there already work like a charm right
+you don't want to touch it because the the less words you say the the more weird the character
+starts acting
+and we want to make sure that the character is we're feeding it just the right amount of
+words where it says it so we can carry on to the next one okay now
+now as far as for the environment we have indoor and outdoor settings we have living room bedroom
+back porch where do you want the character to be standing and also there's other um there's other
+parts of it where
+where it's the camera mode right how do you want the camera to be you want static you want it you
+want them to be holding the phone like this like a selfie or or you want like a cinematic right or
+you want like movement and you want to do an entire like essentially building out a very
+professional style progressive or that type of ad right you can do that with all of you want to do
+like a low budget ad you want to do a high budget ad however you want to do it you can do it with
+it you can do it with a luxury camera however you want it you can build it with this platform that I
+made okay um I kind of uh told you guys so we have static we have handheld we have POV we have selfie
+so it all just depends on what you want and also time of day and lighting right very important
+morning light evening ambience studio lighting I'm not sure if we have studio lighting but we
+have different types of lighting like even nighttime you could even do a nighttime
+you have also narrative styles how you want them to say your script right very
+important. Do you want to be like a problem solution? You want to be like a direct review
+approach or an AI inspired. So the AI inspired, I built it where once you put in your script
+is going to first analyze what vertical it is. Once it, once it analyzes what vertical it is,
+then it will pick out the morning or day. It will pick out what type of visual style you need. If
+it's static handheld or whatever, and it's going to create different generations based on that.
+So in between, that's where we start putting in our B-roll. So B-roll is very important. Now
+B-roll, we're not essentially using in this particular platform. This platform is essentially
+the actor, the actor that's making the ad. The B-rolls are all different. It could be someone
+looking through pieces of paper. It could be someone glancing on a phone. It could be a lot
+of different things. And we're not messing with B-rolls because B-rolls are out there. We can find
+B-rolls.
+Look, the way I, me personally, the way that we find B-rolls are we find videos that are on TikTok
+or a YouTube that have views, but don't have views. And we go ahead and find little snips
+and pieces out of there and we inject them into our videos, right? Now we're not using people's
+faces. They're just very abstract scenes. Someone's flipping through paper, so on and so
+forth. Okay. Now the continuation mode, the continuation mode is the other mode. Now I just
+go back to this standard plus. So the standard plus are individual, individual prompts that we
+are giving to Veo. And it's not a, it's not an extend mode. In Veo 3, there's something called
+an extend. We're not using the extend mode. We're essentially drafting out a very, very specific
+character description. That is, I believe, minimum of 250 words for the character. And
+in each prompt. So now once you're giving that to Veo, once you're giving that to Veo,
+Veo is going to now have a very detailed description of your character and is going
+to produce the same guy over and over and over again. We are also, I go very deep and how I
+built this system on how to do the prompting, where it even does about 150 words of description
+on the prompt. So that's a very, very detailed description of your character. And it's going to
+the voice, right? How many words per minute do you want the guy, the guy or girl to talk, right?
+That's also very important. Clothing is also very important throughout every scene. These are all
+individual isolated prompts that we're going to be giving over, but it's going to be shooting out
+the same guy over and over again. And that's the, this is, this is a fix that I had before they came
+out with the image to video.
+The image to video came out just maybe a month or month and a half ago where we're able to carry
+on the same scene. But before then we're saying, Hey, I want, you know, my prompts are large,
+but they weren't large enough. So now with the continuation mode, this is fun.
+So this is the UGC style, right? So this is a person holding a camera in their hand
+and the character is essentially is consistent throughout this entire scenes. What we like to
+do is we like to feed veil three with the first segment. Once it creates that first segment,
+we're going to go ahead and save a frame, save the frame of the character. Once we select that frame,
+we then provide it the segment two for that frame. Okay. So now you have the first frame,
+it creates it. You provide a, a, a frame from the first segment. You provide,
+a segment two, and then you provide that same frame, provide a segment three, that same frame.
+We're not, we're not framing the video for segment two, segment three. We're not making
+different. We're providing the same image over and over again. And throughout the way we get
+the same character in the same position, saying the same thing, okay. Or a different part of the
+script, but essentially we're able to then stitch that video together and now have a 45,
+or 40 or 40 second video of the same person talking into the camera. Right now,
+having different character customizations, I can kind of show you the type of people that we can
+make, but mind you guys, I'm providing you guys a foundation. The base foundation is very strong
+on how it's making the creation. This is essentially why we're all here. This product
+software and this product, this product software, this product software, this product software,
+this process flow, the process flow is very important, but the, the hours that I put into
+developing this, that's what we're paying here. That's what we're paying for, right? Obviously we
+all pay to be here. We're paying for that. I, there's so many different contingencies and rules
+and so many, so much time that I spent where the character was talking and he like walks off and
+walks off, off the scene. And it's very hard to do a continuation when the guy just walks off.
+So having that,
+all of those contingency and rules put in, into the system helps us build great, great ads. Okay.
+Now, obviously we're making, we're not, our job is not replacing the human, human creativity.
+We're just in being inspired by AI, right? We're in AI, the AI inspired mode specifically
+inspires us so we can go out, so we can go out and we can make these ads, right?
+All right. Good.
+We can increase the amount of quantity and quality of the video output.
+Give me a moment here.
+And production costs obviously reduce a lot right now.
+How like, if I, if I want to do a ha raise your hand, if you guys were to raise your hand, how many
+people are using UGC Actors?
+èg?
+on on fiverr and all these different platforms i'm sure there's a lot of you in here that are
+using that right i see what eight nine ten hands go up yes there's that's that's what we're doing
+right now we're using regular people to make these ads now let's say let's say we can not
+eliminate them obviously we still want to keep them in the loop but now we're now we're training
+our editors to be using this technology so they can go ahead and so they can go ahead and
+leverage this and create more ads okay now by show of hands who's ready to dive in and see how it
+works like i want to see some hands i hands hands all right more than 25 hands i love it okay so
+what i'm going to go ahead and do is i'm going to go ahead and stop my share real quick
+and i'm going to go ahead and ariel let's go yes all right perfect
+and i'm just going to lower these hands for the ones okay perfect um
+okay so i have a question here can you teach us how to write scripts if i
+if we don't have a previous winner now when it comes to script innovation
+what i like to do is if we you don't have a winner i'd like to get inspired
+from you and i'd like to get inspired from you and i'd like to get inspired from you
+from winning videos right so if you find a winner on facebook as library or ad spy or any of these
+platforms what i like to do is i like to see what's how their wording is how their intro is
+who are they portraying is it um who's their character is it a white female or is it a hispanic
+male what character are they using and kind of replicate their process with this technology okay
+so i get it sometimes i don't have one either and then i like to go ahead and use
+i like to go ahead and use a winning video my goal is not to rip the video
+we're not here to rip that that process of ripping can only take you so far we we need
+to make sure that we produce great ads and we can only do that by producing creating more and more
+and more
+all righty so i'm gonna go
+ahead and share my screen again
+bear with me one moment here where did that screen go
+okay perfect
+all righty folks
+perfect
+all righty folks
+perfect
+perfect so so this is essentially i'm gonna go ahead and just copy this um this is this is
+essentially uh this is essentially the system okay so now the system um i wouldn't worry about
+the standard generation i would only focus on continuation standard plus so for standard plus
+i'd like to go or for even continuation let's start off with the continuation mode okay
+so i'm sure we all run ads and we all have our ways right to capture the audience so in continuation mode we have our age range so let's say we want to let's say we're doing 25 to 34 female voice friendly i like to be energetic and upbeat we can also set the energy level right energy levels important depending on what you're doing so this one is let's say it's uh this one we're gonna do like a solar ad so this one we don't need the
+let's say it's uh this one we're gonna do like a solar ad so this one we don't need the
+energy to be necessarily high um if it was like aca it could have been like maybe 75 uh 70 now for our advanced character this is where we can go ahead and set up who we want in our ad right so we're gonna go ahead and pick caucasian neutral american voice we can go ahead and change what set you want them to be so if you are running ads in a different country there's a lot of people on this call that are based in europe spain and all all
+this call that are based in europe spain and all all
+parts of town so you can also even change the entire language to spanish if you'd like
+um so in here i like to do this this is for like i would say if solar so i've crushed solar
+um and and to get the solar customer is usually a male homeowner clothing detail i like to do a
+low-cut shirt uh in here i like to do no product and um we're going to go ahead and just put in a
+script right this is a very simple script i'm going to go ahead and even cut this off okay
+a single location we want them to be um let's say in a bedroom okay and a character style
+we could do enthusiastic influencer and the camera we could either do phone in hand static
+handheld uh time of day we want to do let's say we want to do afternoon
+um
+and we're going to go ahead and generate the segments right so this is our script it's a
+very small script this is just for the idea for this is essentially um as an example that i can
+show you guys right so we're going to go ahead and generate the segments so now this does take
+i don't know maybe 30 seconds maybe a minute at the most to go ahead and generate this is a very
+small script so it should be maybe two segments it's going to do and it's going to now generate
+20 seconds I guess and you can see that it's done it's going to do it in just a few seconds
+it's going to do sort of a three-arse version of the only thing that it does is it does
+the first part of the video where we're going to give a bow what does that look like
+it's going to essentially just give us the first prompt which we're going to just copy paste into
+veil okay and i'm going to go ahead and just wait on it while it does that um does anybody have
+any questions so far feel free to use the q and a and to ask any questions that you may have does it work for two to four minute youtube scripts yes it does can it do landscape and vertical videos yes it does landscape and for vertical videos and if this
+link is to the channel if you don't have that link it's the link that you can download
+to the channel right here ok so i'm gonna go ahead and just copy paste and so you can like that link and then i'm
+and vertical videos? Yes, it does landscape. And for vertical, the way that we like to do vertical
+is for the static handheld. So the static handheld is where the person is in the middle of the screen
+and there's a lot of side parts where we can cut out. We export that video into CapCut and then we
+do it into a real format where it's just the character talking. So that way we're able to now
+zoom in on the character and cut out all the side scenes. And now we just made ourself a real.
+If we get a character we like, can we reuse them in different settings for different ads?
+Yes, you can. Now I can go ahead and show you exactly how you can do that. Okay. So now in here,
+it pretty much said this is basically our generation settings.
+So we are going to take this, copy this, open up flow, and we are going to paste this into
+flow. Now, what did it make? What did it make? Let me, let me show you what I made. Okay. So it's
+basically segment info. It's going to have a segment number one, total segments, one duration,
+eight seconds, the starting position, the ending position, starting expression, the end expression,
+start gesture, end gesture, location, status, stationary in room. Now in here, we have a very,
+very, very, very detailed description.
+Description of the character of their physical clothing, current state, and their voice matching
+as well. Um, let me see if the generation is made. Okay. Okay. Um, it's very, look how long
+this prompt is guys. This is not an ordinary prompt. This is a prompt that it's, it's crafted.
+Um, give me a moment here.
+It's crafted to make every scene point, uh, first to two seconds, first to two seconds,
+the opening gesture with right hand while saying, when you're running on batteries,
+two to four seconds, where is this is essentially a director. So I, um, we made
+this prompt to be a very, uh, this application, you just put in your script and it will direct,
+the entire thing for you. Um, okay. Can we use a non-human character like a gorilla for something
+for an example? Yes. And I will show you exactly how to do that at the end when we together are
+going to make changes to the application. And I will show you how you can make changes to the
+application. So you can go ahead and do that. Um, okay. Ariel, I never knew the flow that can take
+JSON.
+And spit out video like that. Well, now you don't. Okay. So now this is our stationary character.
+Look, it did not follow our low cut shirt script, but that's okay because we can go ahead and go
+back and to see if it's in here. And we, if it's in here, then we can go ahead and restruct it to
+do the same thing. Okay. When your house runs on batteries, you cannot waste power. And when you
+run a business, you can't waste time or money. Okay. So now we're going to, I like to do
+bail three and I like to do two prompts output and bail three quality. Okay. In that way, we get
+two generations on the continuation mode. And with those two generations on the continuation mode,
+we can pick which one we like, right? When your house runs on batteries, you cannot waste power.
+And when you run a business, I like this one better. I like the first one better. So now
+we're going to do add to scene.
+Okay. And switch to scene builder. Okay. So now, okay. Now keep in mind guys,
+we are in the continuation mode. Okay. In the continuation mode.
+Give me a moment here. Oh, the script was not long enough. Give me a moment. Let me,
+let me use a longer script guys. The script was not long enough. So it just did everything
+into it.
+So one continuation mode, uh, no product, um, well, uh, continuation mode, let's do 18 to 24
+female, not specified and a low cut shirt, no product. So the product is basically product in
+hand. So if we're running like an ACA ad,
+uh, in here, I would have done, um, an insurance card. So now they would be holding an insurance
+card in their hand right now. I have other, uh, generations of this application in different
+versions where we're able to upload an image of a product and you can, and it can go, it will go
+ahead and write a very detailed prompt on that product and include that into the JSON as well.
+So in here, this is our full script, single living room.
+static handheld let's do let's do backyard standard detail time of day we could do
+afternoon static okay so while that builds i can go ahead and i can go ahead and show you
+um essential this oh i want to go ahead and show you the the continuation first so i'm going to
+wait for this to generate and we're going to go ahead and do that um
+can we do multiple characters yes you can so and here we like and this for this particular example
+i i went ahead and i went ahead and used one person like a ugc style right where it's just
+one person talking and in between we can go ahead and put in our b-roll okay so just bear with me
+one moment here
+while this loads
+now since the script is obviously longer it's going to go ahead and
+um take a little bit longer to prompt open ai on the back end to now use the
+uh use the json format that we have in our code it's a very long prompt and it's going to go ahead
+and do that so i'm just going to give it a second here while it makes those just bear with me one
+moment
+and another question is what about a person walking around and not just standing still
+yes so for that um since we're doing this we're going to go ahead and do that so i'm just going to
+i'm just going to go ahead and do that so i'm just going to go ahead and do that so i'm just going to
+static handheld um for the other uh standard plus the ai inspired is essentially like a
+director mode it will do all of that right you can i will show you how you can edit this in a
+very isolated way without breaking the current code that's there and you can go ahead and make
+your own and start making changes to it and that that alone will take me like maybe 20 30 minutes
+to show you guys and i and i do have enough time to show you exactly what's going on so i'm just going to
+go ahead and do that and then i'm just going to go ahead and do that and that alone will take me like 20 30 minutes
+and then i'm just going to go ahead and do that and that alone will take me like 20 30 minutes
+how that works
+oh
+a meanwhile while this generates what i can do is uh is there give me a second
+like
+okay so someone has a question with um legible words so
+yes i'm going to go ahead and do that and then i'm just going to go ahead and do that and that alone will take me like 20 30 minutes
+yes and no it's not the best for legible words
+it is it is not the best for legible words it does take um it does have some issues with that
+so when you want some text in uh in your video very difficult i try to avoid any writing um and
+we have some rules in place never to do that so veil 3 is not this is not there yet but it's
+so veil 3 is not this is not there yet but it's
+so veil 3 is not this is not there yet but it's um it's going to be but it's not there yet
+um it's going to be but it's not there yet
+um it's going to be but it's not there yet okay so now we have four segments
+okay so now we have four segments
+okay so now we have four segments and we're going to go ahead and copy
+and we're going to go ahead and copy
+and we're going to go ahead and copy one segment over now this is a
+one segment over now this is a
+one segment over now this is a continuation mode
+continuation mode
+continuation mode so we're just going to go ahead and go
+so we're just going to go ahead and go
+so we're just going to go ahead and go under flow
+under flow
+under flow we're going to create new generation
+we're going to create new generation
+and we're going to just go ahead and hit paste right so we have a total of four segments
+and we have to wait for the first one to be done now this to to generate one video should take you
+matter of a couple of minutes of having your script put in generating all that and then from
+there we use veil 3 to just keep on continuing it on okay so i'm just going to go ahead and
+wait for this to be done and then we're going to go ahead and start with our second scene
+and then and i can show you other prompts that i made but i want to show you live like
+it is what it is um
+is it easy to fix mistakes if they say something weird or wrong yes
+if they say a mistake you just rerun the prompt again so one thing that veil 3
+has an issue with is when you prompt it with all cap letters the dashes and
+so it did not do the low-cut shirt which there is something that we have to
+look into the code to see why isn't it doing that but it's a very small fix and i can show
+you how to fix those as well so when your house runs on batteries you cannot waste power
+and when you run a business
+you can't waste time or money when your house runs,
+when your house runs on batteries, you can not waste power.
+And when you run a business, you can't waste time or money.
+Which one do you guys like one or two first one or second one,
+just go ahead and write it into the Q and a one or two, one or two,
+one or two. Um,
+okay. I see a lot of, okay. Ariel,
+hold your horses. Uh, yeah, we can definitely do that. I'm going to show you,
+I'm going to show an example. I wrote the word mildly,
+which caused it to not do it, but, um, Ariel,
+Ariel just, yeah. Okay. So we'll, we'll, we'll go ahead and do two and, uh,
+we're going to go ahead and add to scene, uh, switch to scene builder.
+We're going to go here
+right here. We're going to say frame to asset.
+Once we have that, we still like that.
+We go to part two
+and now we have our first frame.
+We have segment two and we hit generate.
+So now in here, we're able to kind of,
+for the,
+for the continuation mode, we can,
+we can actually jump the gun and do segment three at the same time.
+Right.
+And now I don't recommend doing more than two.
+So I would just leave it at the two, wait till these two are done.
+Just always have two loading at the same time. Don't don't go for three.
+It's going to come across an error and then it splits it up into different parts.
+And then it's,
+it's just a mess.
+We want to keep it all on the same flow builder.
+So now,
+um, we're here and we're just waiting.
+So this particular scene,
+uh, I'm going to just these do these three gen D these three segments,
+and then I'm going to do another shot and I can show you how the,
+um, how the selfie one looks.
+So the selfie one is something that we can go ahead and add now in between these,
+this, that's where the B roll comes.
+Okay. First of all,
+can you guys hear,
+hear the audio?
+Yes. Yes.
+For the audio.
+If I can get a yes for audio.
+Okay, perfect.
+Now this is our first scene.
+When your house runs on batteries,
+you can not waste power.
+And when you run a business,
+you can't waste time or money.
+Okay. We would cut the scene right there before she cuts off.
+I live in Western Quebec,
+completely off the grid.
+And for nine months of the year,
+my solar panels,
+charge our batteries just fine.
+We would cut the scene right here,
+but in the dead of winter for about three months,
+we rely heavily on a generator to keep the batteries topped up.
+Now, if you guys by show of hands,
+how many of you guys think that an ad like this would work?
+Right.
+Our, our goal with this is to throw in B roll right now.
+Also audio, the audio, the audio consistency of batteries.
+You can not waste power.
+And when you run a business,
+one generation to the next or money,
+I live in Western Quebec,
+the same boy, the grid.
+And we're able to now carry on the same actor throughout the winter.
+For about three months,
+we rely heavily.
+Now that's pretty fire in my opinion.
+Okay, cool.
+So now we're going to go ahead and refresh this.
+And we we've done the continuation mode and I'm going to go ahead and
+show you the standard plus.
+So the standard plus,
+there's two ways we can use standard plus is the manual mode and
+the AI inspired mode.
+The AI inspired mode is pretty,
+pretty neat here.
+We're going to go ahead and place in the same script.
+Okay.
+Now a word's.
+Per segment.
+We, we leave that at 20.
+We do no product in hand and we do settings mode AI inspired.
+And I believe we have visual camera style AI inspired.
+We want to do mail 54 to their warm and friendly energy.
+Let's do like 70 ethnicity.
+I don't know.
+So let's say we want to do Caucasian.
+We want to do glasses,
+whatever the,
+whatever,
+whatever the heck you guys want right now,
+this is the older method.
+Okay.
+So this is the method that I just showed you is the new
+method,
+which is a continuation mode where you save the same frame over
+and over again,
+you get the same person and their hands are usually going to
+be in the same spot as the previous one.
+That's how.
+I coded it out on the backend.
+Okay.
+Now clothing details you know, you want to do a t-shirt jeans,
+whatever, whatever you want to do.
+So the settings, mobile list to AI inspired and the camera
+visuals, let's also do AI inspired.
+Okay.
+So we put our script in here and we hit generate segments.
+Okay.
+Now this one is pretty much just generations that we're going to do isolated.
+So.
+The character description is very detailed in every prompt.
+So the prompts, the segment prompts are big, big, big, big, big.
+In continuation mode, we have a big first prompt.
+And then the second prompt, we emphasize more on the voice because
+that's what we want to carry on.
+That's something that it's not in the image, in the frame asset.
+The voice is not there.
+That's why the voice stays consistent throughout the way.
+Okay.
+Okay.
+Okay.
+Okay.
+Anybody have any questions so far?
+I'm seeing all these questions come in and I'm trying to answer them as much as I can.
+Um, if you have any questions, feel free to shoot them out.
+I'll be more than happy to answer them.
+Now I'm also going to be providing this code.
+Um, yes.
+Uh, the code I am providing, um, okay.
+So question is, can we, is it possible to get bail threes output to look less polished?
+Like it was recorded on the phone.
+Yes.
+That comes with prompt engineering.
+And that just comes with you having, um, you, you having a lot of B roll mixed in to blend it.
+If you just do a straight bail three video, then it will look polished.
+Like a, um, like a production style video.
+But once you start adding in B roll in, it really throws the user off.
+And that's essentially what we want to do.
+Also, this works really, really, really well with verticals where the target audience is above 30, 35 to 40.
+Now, if you're, if you're dealing with like the younger generation, the younger generation, um, the younger generation is essentially.
+Going to be able to pick up on it.
+The older generation, we're using this currently with people at age 38 to 55.
+Uh, and we're, we're, I have an entire Spanish, um, suite to this where it's a Spanish generations and it we're crushing with these ads and where there's never a shortage of ads.
+Right.
+Uh, yeah, we got to get the boomers.
+Right.
+And we can get the boomers as we go along.
+And as these settings start coming into play.
+Place where we can start making changes.
+Okay.
+So now, so now this generated, um, also four segments, 32 seconds long.
+Now these are all different.
+These are not a continuation, right?
+So these are not a continuation.
+So we're going to go back into flow and we're going to go back into flow and we're going to go ahead and create a new flow.
+So these are all separate generations.
+So we're going to go ahead and hit paste, go here.
+Segment two, copy, paste, copy and paste.
+So now veil is going to look at these three generations as completely isolated events.
+Okay.
+And we're able to do the character consistency across all isolated events.
+And since we did AI inspired, it's going to now change the location of the person of where they are in the house.
+Also, it's also going to be providing realistic backgrounds to that character.
+So when I first started this, we're talking about, I use generators to power my home.
+There was a generator inside the guy's living room.
+And I'm just like, bro, that does not make sense.
+So, uh, we went ahead and cursor made some changes, add some rules in, so it can go ahead and make those changes.
+So now, for example, this is all B roll type of ads, because you have different generations, the guys in different parts of the house, so on and so forth.
+When your house runs on batteries, you cannot waste power.
+And when you run a business, you can't.
+Waste time or money.
+Okay.
+So that's one generation when your house runs on batteries, you cannot waste power.
+And when you run a business, you can't waste time or money.
+Okay.
+So this is the first guy.
+This is the second guy.
+Once you add in some B roll, I live in Western Quebec, completely like the same guy.
+And for nine months of the year, my solar panels, chargers look like the same guy.
+If you put this, if you put your house runs on batteries, you cannot waste power.
+Okay.
+So now we changed the scene.
+Now he's talking about that.
+And now this is a, but in the dead of winter for about three months, we rely heavily on a generator to keep the batteries topped up.
+Now, now it looks like he got a haircut.
+Now let's say we don't like that generation.
+We look at this one and this one in the dead of winter for about three months.
+We rely heavily on a generator to keep the batteries topped up.
+So out of these generations.
+If it was me, I would have picked one, one, two different generations, pretty much the same freaking guy.
+Guy looks pretty spot on and a normal person will not be able to figure out and will not go back through your ad to see if that guy looks exactly the same.
+Like this guy doesn't really look like him that much, but these guys do.
+So I like to run two different generations and now we're going to be able to pick and choose.
+This guy, this guy, and this guy, we put in B roll and we stitch the ad together.
+Now I'm going to go ahead and show you a, another example.
+Um, I can show you an example that I made, um, in here.
+So, uh, Jesus, I have, okay.
+Give me a moment.
+We use this a lot and it crashes all the time, but I can show you.
+So for example, um, this one, we chose a, see like this one generated subtitles.
+We didn't want some titles.
+So we did different ones.
+Um, this is the selfie style that we did.
+Give me a moment.
+This was a selfie style that we did, which was the camera in hand.
+Um,
+this one, we kind of, I kind of went overboard on the whole cleavage part, but, um, there's endless possibilities that you can do now.
+Let's say you wanted, um, someone has a question in here.
+Is there, is there any way to change the scenery?
+So it looks like houses in a specific part of town or the world, like Germany.
+Yes.
+And we're going to go ahead and dive in on exactly how we're going to do that within cursor.
+So I can use that as an example.
+Does it cost?
+Does it cost to use veil?
+Yes, it does cost to use veil, but we are using veil very effectively.
+Now, before I was using veil very ineffectively by testing applications like this.
+So we can get the right generations.
+But if you use a system like this, that I'm going to provide you, you are going to use less credits because you are going to find faster winners as opposed to you prompting over and over and over and over again and getting the same shitty results.
+So it does cost to use veil, but with the system like this, it's not going to cost you that much because we're generating some pretty good ads.
+So in veil, I'm probably spending somewhere around $200 a week, but we are pumping out a lot of creatives, a lot of creatives, and we're pretty much doing it on the first go.
+We're pretty much doing it on the first go.
+We're doing like four segments on the first go.
+And we are we're just stitching them up.
+OK, now.
+I'm going to go ahead and bear with me one moment here.
+OK.
+OK, I'm going to go ahead and do a custom script for you guys, and we're going to go ahead and use either standard plus and.
+Don't wait to get insurance for.
+For.
+coś.
+And we should.
+So.
+So you see me.
+I'm back to serendipity.
+And.
+The first few breaths.
+Wait a minute.
+Please.
+Read the caption.
+I've got two more steps left.
+Okay.
+Until the second letter.
+On the second days.
+okay simple script i just thought of it on the top of my head
+okay and uh we are going to be doing uh well let's do the continuation mode
+and um let's do let's do female uh energetic upbeat uh let's bump this up to 95 ethnicity
+um we could do hispanic um clothing details you can leave that blank we could do like an insurance
+card um do you use any attitudes to write scripts where you usually write them so scripts are very
+important scripts are pretty much a very important part of me personally our scripts that we write
+psychologists like i i go a little bit deep with the scripting because a marketing in itself is
+psychology it's getting the person to react to your ad now the visuals is ai is making them but
+the script is very important and i don't necessarily trust ai to write a script right so
+our scripts are written by psychologists i know i got a little od with it but that's how you win
+right so
+uh enter
+continuation enter your thing there so now we have
+so it's not so the question is can you give us a prompt on how to write scripts like a
+psychologist i could maybe craft a prompt and i can send it to you but our scripture actually
+written by a psychologist that goes to a university like within like 10 miles of my
+home
+so it's an actual student um that actually writes the script so i can do it it's just it may not
+provide it may may not do it the right way so uh but you can definitely test it right you can
+definitely test it so authentic every day uh single location uh since we are doing continuing
+uh continuing mode um we'll do the bedroom and we did insurance card in hand and uh
+la la la la
+i believe we are going to do the pov if it's pov then we shouldn't do a card in hand we'll do
+generate
+oh it's not going to continue until you write no product or product
+now so far how many of you guys are going to stay up all night and make a bunch of ads
+by a show of hands
+trust me when i when i when i started this man i i just went bumba clot and i was just making a lot
+of ads and it's just testing we just have to mass produce for us to to find the right one
+you
+now after we are done with this particular ad i'm going to i'm going to show you how the system is
+made i will show you how to alter it and make changes and we will go ahead and add some features
+in on this call and we'll go ahead and test them so you guys can go ahead and see how it works
+you
+and by a show of hands is there anyone that's going to be going to contact that io
+uh in denver in the next two weeks
+yeah so i'm going to be speaking in denver and my talk in denver is going to be
+on obviously paper call and it's going to be leveraging ai and paper call it's going to be
+a great talk if you guys are in the west coast area uh it's called contact.io it's going to be a
+great uh great conference i'm also on a panel with one of the biggest um uh paper call uh
+generators out there uh from quote velocity manager corelli he's taking down the 100 million
+100 million m uh in revenue in one year in paper call amazing guy very excited to be on a panel
+with him discussing ai so if you guys are in that part of town google it look it up and uh i'll be
+more than happy to see you guys there okay so now we have our now we have our first uh prompt
+we're going to go in here
+i believe this is continuation mode so we're going to go ahead and
+hello there can i convert this to an ai agent okay yes you can of course now um
+you could convert this to an ai agent and make or n8n um because all of this is essentially just
+prompting right you could pay pretty much
+trade like a whole lot of money but you could also convert this to an ai agent and make or
+form for example to auto fill stuff in for you to because with every generation we are feeding
+open ai a prompt and you can essentially do that prompt within um uh within uh n8n as well so yeah
+can for a product can i put a baby for a mom for example i have not tested that but that is a great
+question i would test it and if it doesn't work i will show you how you can do that okay i will
+show you how you can now add in people um are you going to be sending recordings for the sessions
+okay i will show you how you can now add in people um are you going to be sending recordings for the
+so this is a webinar and the webinars are essentially live they're live sessions i do
+not have recordings recordings are pretty much um are going to be available for users who are not
+able to join but uh but just send me a message and i'll see what i can do for you okay i'm not
+so don't wait to get insurance for this year open enrollment deadline so look she let go of
+the camera so this is not the generation that we want to use don't wait to get insurance for
+this year open enrollment deadline ends in two weeks so we're going to go ahead and go with this
+one because she did not drop the camera that lady dropped the camera she that's not the generation
+that we want so now we just go to segment two right here and uh we're going to go ahead and
+find a good moment deadline ends in two weeks i like
+i like this one so we'll go ahead and say frame to asset guys please disregard my avatars
+now it's generating part two and i believe this is only two segments
+i wanted to the the the reason why i'm showing this to you is i wanted to show you
+um i wanted to show you
+the the self-tapping
+mode of her talking into the camera right of holding the camera because that's also very
+important as well right there's different settings different things that we can do with this and
+fully customizable you could generate anything that you want uh you want to add in animals as
+avatars gorillas you can go as deep as putting um putting a a image upload of a avatar and having
+open ai write a very detailed prompt on that person and then using that as your character
+so if you have a gorilla that you've been consistently been using and you want to use
+that same gorilla you can go ahead and do that now there's also another thing that i want to go
+over which is voice let's say you have a winning voice
+you have a voice that wins um so
+let me see don't wait to get insurance for this year open enrollment deadline ends in two weeks
+so we would snip that part click the link below and see what you qualify for
+agents are standing by to get you and your family covered so i went as deep into the prompts
+to to when it says click the link below
+the ai would click down so it's trust me guys i put in hours into generating
+proper clips so when when we say hey veil is expensive it's not really that expensive
+if your prompts are on point and i've already spent the time and i've already spent the money
+to to make perfect looking prompts so you guys can just plug and play and use it okay
+so what i'm going to
+go ahead and do is i'm going to go ahead and stop the share real quick and i'm going to go ahead and
+share my my cursor screen okay now by a show of hands i need participation here i really really
+would like a um how many how many of you guys how many of you guys um have used cursor before
+okay not as okay so there's a lot of people who
+a lot of people who have not seen my first cursor
+tutorial that i did i urge if you have not watched that cursor training and tutorial
+there's people in here who have that are light years ahead of where you would where you would
+be if you would have watched it okay cursor is it's a
+amazing tool and i will try to slow it down as much as i can uh yeah mike cursor is amazing
+amazing i built this on cursor all my tools i build on cursor and i even did an entire training
+on it okay um i can provide that link over to you for the cursor if you want to take a look at it
+i swear to god it is by far the best thing okay um i'm gonna go ahead and um
+yeah you i i think you did get all the trainings justin i would watch all i would watch the cursor
+one tonight and then i would um and i would um i would then play around with it and you'll you'll
+get an idea where i'm where i'm at okay so i'm gonna share my cursor screen
+all right i love this screen this screen is like heaven to me okay so all right we're here and um
+perfect so spare with me one moment yeah
+okay
+perfect um this is cursor guys uh for those of you who have never seen this this is my life
+i spend my entire day on cursor building applications and uh this application was
+built on cursor and there is um let me see there's a couple of services in here that this
+uses on how we do it i would like for you to i'm going to provide you
+the folder for this code all you need to do is go into cursor hit open folder and open that
+folder i will obviously remove my open api key and you will put in your own open api key in here
+and you will run the application by just saying please restart the server or please
+turn the server on and i will show you the prompts that you can do for that as well
+um now when i first when i first created this
+i wanted an application to do everything and uh there was a couple of different third-party systems
+that came out and it said we have the google api and use our platform to use it so i integrated
+a couple of different things in here and i wanted the prompt and i wanted the generations to happen
+within my application that was the goal but they were far too expensive to use a third
+party and it took 10 minutes to make one generation so i said you know what screw that we're gonna
+we're gonna just use directly veil and lo and behold i just got an email today i just got an
+email today from google veil 3 that says google veil 3 uh api i'm not sure if you guys can read
+this google 3 vo api is available on
+using the gemini api key okay so now as of today you can make your own i this is going to work
+really well for the standard plus generations the standard plus generations you will be able to now
+make the make the prompts and in the application prompt it and have all the videos all in the
+application instead of going to veil the continuous mode i would still use their flow builder because
+what oppen then is what you're going to use it for is create all of your
+so if you guys wanted to
+make your own
+make your own
+custom
+2
+movie
+movie
+movie
+uh pretty much optimizations and edits to this application these are the type of prompts that
+you would have to do to write it hey i want to make a duplicate duplicate of the continuous mode
+completely isolated from the uh i want to be called called new uh new cont mode
+okay
+i want to make a duplicate uh of the continuous mode called new cont mode completely isolated
+from the original
+um and i want it on as a new tab
+okay so now cursor is pretty much going to chat i chat with cursor it's going to now make changes
+to the application so it's going to go ahead and make the changes now let's see what settings that
+we have in here so i can show you how crazy i am
+i went with this client build node modules i'm just finding the right service for you guys
+instructions so we are using the veo3 json guideline so essentially we take our script
+our system and we go ahead and we provide this so ariel this is the question that you had
+so you would essentially pre-prompt this in n8n
+with your scripting with your character with your
+attributes okay so if you want to build an ai agent to do that um
+you might want to use your n8n agent to do that so now it's creating now it's basically so for
+those of you don't know what n8n is uh with her sure is it's going to go ahead and write all the
+code for you it's going to build it out into your script and you're going to be able to just
+i want i want a list of like four types of gorillas as the avatar it's going to go ahead
+and do an orangutan it's going to go ahead and do this type of gorilla it's going to do whatever
+the heck you want right so it's basically creating the new continuation mode and it's
+going to then rebuild the server for me we're going to go ahead and test it and in there now
+we're going to have a new continuation mode i like to always build uh duplicate the current
+settings and then optimize that and if we break something we only break something on the new
+like the new tab that we made and if you break everything just take the file the code that i
+give you and just restart from scratch okay so now it's going to go ahead and build it does
+take a little bit of time obviously it's writing a crap ton of code to do all of that
+okay cool it built it what cursor plan to get the twenty dollar a month plan
+okay
+So now I'm going to go ahead and now the application is built again and we should see a new continuation mode.
+OK, so I'm going to go ahead and share my screen share and I'm going to go in here and now we see a new look, guys, we're just developed a whole new tab.
+That's it now as a whole new tab.
+OK, so now we're going to go back to cursor.
+And in here, we're going to go ahead and say, no, no, sure.
+We're going to go back in here and we're going to say in the new new count mode instead of people.
+We want to use animals and animal, oh, my God, animals as the avatars.
+So please rearrange the new mode to accept this feature.
+Also, keep in mind.
+The voices will also need adjustments.
+I want a tiger, a monkey and.
+I don't know, tiger, monkey and God knows what, let's say a fish.
+As presets.
+Properly detailed.
+So now.
+I'm going to do this one example.
+We're going to run it, test it.
+We're going to see how it works.
+OK.
+I've been using the GPT five max.
+I like it.
+It's going to go ahead and.
+Oh.
+It's going to go ahead and first think about it.
+Once it thinks about it, it's going to go ahead and build it.
+Meanwhile, I'm going to go ahead and send.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh.
+Oh, I went ahead and responded to a question with the link.
+So you guys should be able to see.
+The.
+um, the link for the cursor. Uh, that one is already discounted, uh, pretty heavily. I,
+I ran that one. I believe it was 1250 or I'm not sure how much the price was. I believe it's at
+750. It's definitely worth it. If you guys don't know how to use cursor, I essentially walk you
+through my way. Like you can obviously try to learn it yourself, but I pretty much give you
+the proven way on how to build like successful applications. Like I built some amazing
+applications with cursor. Um, so, so now it's going to go ahead and add in your, um, parameters
+for the animals and we're going to go ahead and test it. And we're going to go ahead and see how
+it works. Simple. This is all just trial and error. You put in a change and you just test it.
+Cursor does take a while
+because it is probably writing like a couple of hundred lines of code. And I, I'm not a developer
+guys, and you don't need to be a developer to use cursor. You don't need to be so guys use cursor
+and just play with it. And you will build some pretty decent applications. I teach you essentially
+on how to use it and how to make sure like what port you should be on. And there's a couple of
+things in there. Like you will get lost. If you try to do it on your own, follow my method,
+and you will not, you will not go astray.
+So it's writing actively writing new code, changing code, and it's going to restart the server for you
+and everything should be back up.
+Until then, anybody have any questions? I can go ahead and open the mic. If you have any questions
+and hop on. I'll go ahead and anybody just raise your hand if you have a question.
+All right, perfect. So look, it just rebuilt the server. We're gonna now go back and
+give me a moment here.
+Okay, so it said that it did it. But I don't see it. I don't see it on the website. Hey, I do not see it on the
+front end.
+Do we need to rebuild the server?
+First?
+Or was it not added on the front end?
+I do see here that we had a question.
+Can you raise your hand again so I can allow you to speak?
+Okay.
+Okay.
+Oh, I'm sorry.
+I had the wrong mode open.
+Okay, perfect.
+So now I'm going to share my...
+Okay.
+So now we have our new content mode, right?
+Use animal avatar.
+And it pretty much just made a very basic one.
+So now we're going to go back and saying, hey, what about the location?
+What about all these other things?
+Like we need to make an ad.
+So we can just have it do like an AI-inspired ad.
+So we can go back and we can do that.
+The idea of me showing you guys on cursor
+was to...
+Essentially show you how we can actively make changes
+and edits to the application, right?
+So we have a deep, resonant, playful, calm, and soothing.
+And a form makes human-like gestures.
+I didn't ask it to do that, but it went ahead and did that.
+Monkey, deep reasoning, product.
+Let's do auto insurance or let's...
+Let's see if I can...
+No product.
+Let's do insurance card.
+Right?
+Generate segments.
+Let's see if it works on the first try.
+All I did was do that and let's see if it works.
+Let's see if we could generate some segments.
+So we're doing a new continuation.
+So this is going to be a continuation one.
+So we're going to save the frame and move it over.
+So we'll just test it and we'll see how it goes.
+Jose, you have a question?
+How will we get the file code?
+So I will be providing the file code in your email.
+And all you need to do is just hit download.
+And I can show you a way to download it pretty fairly easy.
+So you could do it all within Cursor.
+So when you open up your Cursor, open up a new folder,
+have that folder empty.
+On the right-hand side, you paste that link in there saying,
+hey, download this and download this file for me.
+Okay.
+Let's see what it generates.
+I don't know what's...
+I really don't know what's it going to generate.
+I really, really don't know.
+I'm very curious to see.
+We're doing it live on the call.
+I don't know what this is going to do.
+Okay.
+I don't know what this is going to do.
+I think it's mixed.
+mixing between um okay i i'm just as curious as you guys are so we're just gonna go ahead and try
+it okay um so this is continuation mode um if you guys want to go a little bit more deeper
+um what i would recommend is let's say you want to upload an image of a monkey of a type of monkey
+you want and you can say hey i want an image upload of an avatar you could do that even on
+the regular side and you can even do that on the monkey on the animal side however you like
+you can customize this application with cursor to whatever you guys want it to build
+and you guys are seeing my screen with with
+uh with uh with the generations correct
+um do you need the more expensive cursor subscription if you're doing a lot of ads no
+no no no no um does the minimum subscription is going to work just fine
+so the um the the cursor uh training is already discounted uh by a lot
+so it's already it's already a discounted price and that one i believe we did it for
+that one was like a thousand and there was no coupon codes available for that one so
+everyone paid a thousand for that call so i believe on the site it's for like 750
+okay so don't wait to get insurance for this year open enrollment deadline ends in two weeks
+so he looks absolutely retarded so now what we can do is now we have a
+now we have a baseline right now we have a baseline i let's see this guy's guy looks pretty swole
+don't wait to get insurance for this year open enrollment deadline ends in two weeks
+okay so and now we can go back into cursor right and i will show you
+uh cursor now we're actively building i love it um hey so it
+made the generation with the monkey but the monkey
+monkey's mouth is not moving with the words properly
+and it looks very dull we need it to look super
+hyper
+realistic
+please so uh one term that i like to use please think hard so when you do think hard
+it triggers the thinking model and it then it will actually create a really really um
+it will actually think a little bit further and deeper and give you a better response um
+please think hard and ensure that the ads look realistic
+oh
+so this happens i just hit try again
+so guys um i could sit here and we can um
+add any features we can do whatever but i wanted you to essentially get an idea
+of how the application works how to duplicate the application um for yourself so you can go
+ahead and build it now if you guys have any questions in terms of the application i'm going to
+uh of getting the application to run on your computer uh first of all cursor the cursor
+training is very important the first one that i did it will show you exactly what you need to do
+to get it going and and as far as for uh questions i what i would like to do now is while this goes
+well i'll run it on the back whatever uh i would like to open the floor for some questions so if
+you have any questions i will allow you to speak and we can go ahead and um we can go ahead and um
+we can go ahead and um we can go ahead and um we can go ahead and um we can go ahead and um we can
+go through with some questions i know you a couple of you guys have some questions uh don't
+be shy just just go ahead and ask it so go if anyone has a question go ahead and raise your
+hand keep it raised till i allow you to speak god no questions ariel you don't have a question
+i know ariel has questions ariel has like 50 questions all the time
+uh ariel asked me to wait in the in the chat um is there any limitations to get vo3 accounts
+i had difficulty past creating an ad account uh no uh and in my in my experience i never had an
+issue with vo3 accounts i never had an issue with vo3 accounts i never had an issue with vo3 accounts
+um yeah i've never had that so um it's like this okay so look it said it fixed it and it rebuilt
+the application um what's the most annoying part of generating these videos anything that
+makes certain ai ads getting flagged on different platforms so me personally i am running on seasoned
+ad accounts and i usually don't have any ad accounts i usually don't have any ad accounts
+with any of these ads um being flagged they all upload uh the easiest place for you to run these
+ads is more um it's it's uh it's more into the um uh tiktok so tiktok is like you could run
+anything on tiktok so you could run a lot on tiktok with meta i don't have any
+issues with meta none of my ads go through um none of my ads go through any like any issues
+so yeah i i don't have any issues with that and how do we go about image to video and then
+continue with the ad with the first image that was uploaded so anna i believe i showed that uh
+as an example where let's say you have an image and so that's something that you would possibly
+could make custom right so you could make custom and then you could make custom and then you could
+make custom right you could say hey uh so that's a continuation that you're trying to do so you
+could duplicate um okay i'm gonna get to you benson and you can duplicate um the the continuous
+mode and you could say hey uh i'm gonna provide a starting image and i want from segment two and
+on i'm gonna provide my script and i want i'm sorry i want from segment one and on but i'm
+going to provide my script and i'm going to provide my script and i'm going to provide my
+script and i'm going to provide my script i'm going to provide my initial thing so then it'll
+make segment two three four five and six however many segments i'm gonna all match with that okay
+does that make any sense anna okay perfect and then how how are you getting rid of the metadata
+on these ads so all of these ads we are downloading and putting into cap cut because
+they need to be snipped there's certain the end that the end of the end of the end of the end of
+the end the end parts where they just stay quiet like we cut those parts out and we stitch them
+and add b-roll all within cap cut so when we export out of cap cut the metadata already gets
+removed so before i had a talk i believe i spoke um it was in austin of last year i spoke at gabe's
+uh game ansel's mastermind and in gabe's mastermind i talked on removing metadata from
+ai image ads and
+ai image videos and by injecting iphone metadata into those so i since then meta has patched that
+up already so we don't inject in metadata anymore we just remove it and it works perfectly fine
+um uh what is the context uh what is the context token for the software you built
+that's a good question ariel i believe it's lower than because we're using gbt so it's all within
+gbt's context window and um benson i answered your question and i have a i have a tech related
+question but i guess i'll take the cursor course first yes watch the cursor course i posted uh the
+cursor uh training uh in that watch that honestly that in itself is fire like you can create
+hundreds of ads and you can literally launch those ads within like i don't know like a day or two
+and
+okay and
+by a show of hands how many of you guys think that this is some powerful shit
+yeah pretty much the entire group this is very powerful guys do not sleep on it
+do not sleep on it do not sleep on it do not sleep on it do not sleep on it do not sleep on it do not sleep
+on it i would spend the entire time creating these ads and training your editors to use systems
+like this that's the most important part um have you used have you tried other apis to generate
+json prompts beside open i was thinking to modify it add open router in there of course
+you can add whatever you want but i like open ai because open ai doesn't put
+string contingencies on what you're let's say so i have another generation of this
+application that i showed you i wanted to give you guys a foundation but i created one
+i created one that was like i put i put an aggressive meter bar okay and the aggressive
+meter bar worked on on how aggressive you want the ai inspired you to be so i'm going to show you
+how to make your script so you put in your script and then ai is going to make your script more
+aggressive in terms of money back right obviously money back or subsidy or incentive government
+incentive or anything like that all those like terminologies those are all um like aggressive
+style so i put an aggressive meter on how aggressive you want it other models will not
+make those scripts because they're not going to make those scripts because they're not going to
+make those scripts because of like oh we're not we can't do that but open ai seems to work really well
+when it comes to that so
+ariel i believe you had a question oh shoot okay hey what's up what's up ariel how'd you like it
+it was pretty fire no because i started like looking up because i think what what was really
+was really cool was that you prompted the whole
+software and it spits out this whole json prompt so now i'm digging deep into the vo3 doc
+documentation and like understanding more about how the how the json prompt works and so this way
+when i get on cursor and modify and modify the software i i'm able to understand more about
+um how i can make some changes to it like i was thinking about like like making like enhancing
+it i would say yeah what what what
+enhancements um do you have in mind i'm curious to know um it's um i think for the first one
+is like um it's a script because i know you i know you put the script in there but i think you
+can make it you can let's say you can have an option to make it like you can have like standard
+and don't change the script use it use whatever you put in maybe um maybe change a little script
+to make it more um towards the accent so you can have something that's like sounding more like a
+new yorker accent or like someone that came from the bronx so if if the original script was like i
+just got myself a 500 aca benefit card then this the the adjustment would be if i change if i add
+like a little drop down in there and be like yo my homies i got myself the 500 benefit card
+yo swag so like changing it up and then or making it yeah yeah so you can do that on like settings
+for example like a new yorker a new yorker standing near the subway the background scene would be a
+subway and then they can be talking in that new york accent so all those things you can definitely
+do thank you ariel but it's pretty fire i've been i've like yep play around with it and i'm
+more than happy to i got myself a vl i haven't got i haven't got ultra playing yet i got like
+i i do have the ultra if i get get ultra and then all right credits man
+yeah uh christian got a question buddy hey yeah what's up man um question have you
+automated this process on n8n yet and if so can you show us that flow so uh it's not automated
+on n8n yet i'll tell you why because uh the gemini api key uh was not a veil
+3 was not on there so they just sent out an email literally today at like 1 p.m that they just
+released it so that's going to be my next move so my next move is going to uh they dropped it today
+at 2 15 p.m i got an email from google's ai studio that the api key for veil 3 is available
+on gemini api now so now i can either all do it within my application or i could um automate it
+within n8n and if you want to do that you can do it on n8n you can do it on n8n you can do it on
+if if if you want to if you want to all right i'm gonna drop some sauce here so if you want to
+create the n8n i would do it within the application put in your gemini api key in the
+application have it generated within here in cursor i would connect the n8n mcp server
+connected to your account and then you want to tell n8n or you want to tell cursor
+hey i want this entire process flow in my n8n account perfect and then it will go and write
+the json blueprint for n8n and then automatically write it and once you refresh your n8n you will
+see that workflow in there amazing thank you so much you're welcome uh any other questions guys
+we are going to be wrapping up pretty soon
+um i believe there's a question here can we answer
+yes so jesse has a question in terms of b-roll you can actually turn this into um you can
+you can actually turn this into an entire b-roll maker instead of having it
+make your initial clips you can re uh prompt uh in cursor on how you can
+i would duplicate out a scene i could duplicate out like the standard generation plus
+and saying hey instead of using like a ugc a person we want to now use it for b-roll
+that's going to complement the script so that's very possible jesse
+and cool
+i don't see any other questions in there um i would like to first of all thank everyone for
+showing up today i'd like to thank everyone who obviously believes in me believes in my mission
+believes in everything that i have going on i the type of person not to hold anything back
+i like to i'm as when i was a kid growing up i wanted to be a teacher like a school teacher
+and there was an activity my accounting teacher back in 10th grade
+told me to look up um to look up salaries and look up salaries for the jobs that you wanted
+and when i looked up teacher and i saw the salary and i was just like can't do it right but at heart
+i always love to teach and i'm very grateful that i have the platform in stage to teach
+you marketers media buyers network operators ceos my process flows on how we're diving deep into ai
+and i'm always going to be a coach and i'm going to be a mentor for everyone so i'm going to be a coach for everyone
+and i'm going to be a coach for everyone and i'm going to be a mentor for everyone and i'm going to be a mentor for everyone
+our, in our processes, because everything that I teach and I show you, I use it internally myself
+and I test it. Once we find it to work, I, I create a whole course around it and a whole
+webinar around it. So I'm very grateful for you guys to believe in me. And if there's any other
+questions, if there's anything guys do reach out, um, I'll be more than happy to answer any of your
+questions and I wish you the best. And I know you guys are going to crush it. Everyone in this room
+is super talented, super smart. And there's some certain guys in here that are going to take this
+to a whole nother level. Guys, keep me in the loop. I I'll be more than happy to take a look
+at the systems to see how we can make it better. I, my brain works a little bit differently. Like
+other people's, I look at things a lot differently. I can help you scale whatever the hell you need
+to scale guys. Just reach out to me. I'm very open. I'm almost at every conference, ASW, ASC,
+contact.io.
+Lead gen world affiliate takeover. I'm going to be speaking in Bangkok at the end of the year at
+AW guys. I'm everywhere. So guys, if you ever see me at a show, don't hesitate to come up to me,
+talk to me. I'll be more than happy to do that. Okay. Also, someone had a question for the link
+for the bot. I will be posting this bot on GitHub and I will be sending everyone an email, um, uh,
+with the link in the next hour or two. Uh, I just got to go ahead and remove my API keys
+and I'll go.
+I didn't get that sent out. And thank you so much guys. As far as for this call, it is done. Thank
+you. And I believe it was a success. I believe I was able to get all you guys shifted over to this
+new method. And I really hope you guys can crush and I wish you guys all the best. Thank you guys.
+Thank you. Thank you.

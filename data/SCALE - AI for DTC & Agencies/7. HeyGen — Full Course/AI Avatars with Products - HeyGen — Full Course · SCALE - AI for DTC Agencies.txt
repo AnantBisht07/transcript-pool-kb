@@ -1,0 +1,93 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I want to show you how we can use HeyGen to create an AI avatar ad
+holding your product, right? So kind of talking to the camera, reading a script,
+holding your product. So there's a brand that I've been following. They've been selling this
+Rosabella Moringa. They have thousands of ads. There are maybe several hundred ads in Facebook,
+some AI, some not AI, but they do a really good job of this. And so what I want to do is try to
+recreate one of their videos here. So this might actually not be AI, but let's say we want to
+create one of these videos. We just have a character who's holding our product and she's
+reading a script to the camera. My hair is already growing back. The shedding in my brush has stopped.
+The 90 plus nutrients here replenish what cortisol steals. Plus, I thought I'd need a
+supplement stack, but these tiny little capsules have it all. All right. So we've got her talking
+to the camera, the product, and then they're putting some B-roll in there.
+This is a 30 second ad. So let's try to recreate this as much as we can. So similar to some of the
+other videos we have done or will do in the HeyGen course, what we want to do first is generate our
+avatar. So this is a very grainy video and it's probably better if I actually download this video
+first. So what I'm gonna do is take a screenshot of this because I'm going to try to recreate this
+video, but let me download the actual MP4 file first. All right. So here I have the
+full frame that I grabbed. I actually downloaded that MP4 file, pulled it up and took a screenshot
+just so I could get a clearer image of our character. So what I'm going to do next is I'm
+going to copy this image to my clipboard and I'm going to use this Nano Banana Pro gem that I've
+created. So the way this works is you simply upload an image of the character that you're
+trying to recreate with AI. And then this gem is going to give you a prompt, a JSON prompt that
+you can use with Nano Banana to kind of recreate your avatar. So I'm going to copy this image and
+recreate the image. So let me paste that in here. And I'm just going to say something like,
+please give me the JSON prompt to recreate this woman, but do not include the text overlay on
+the image. So that's all you have to say. This gem has a custom prompt on the back end. That's
+going to do all of the heavy lifting. I just wanted to add the note because I don't want that
+text to appear in my image. So you just have to fire that off. And what's going to happen is
+again, this gem is going to analyze the image. We've got a system prompt on the back end,
+and it's going to give you this nice JSON style structured prompt that we can use to recreate
+her from scratch. All right. So you can see the result here. It's generating this nice prompt,
+very detailed. And so I'm just going to grab this prompt and I'm going to use Nano Banana,
+not in Gemini because I don't want the watermark. I mean, you could if you wanted to, but I really
+don't want a watermark. So I'm going to use Higgs field for this. Here's one that I generated
+for you. So I'm in Nano Banana pro inside of Higgs field. I am going to do nine by 16. I'm going to
+do 4k resolution, and I'm going to generate four images at once, just so we have some to choose
+from. So I'm just going to paste in that prompt that the Gemini gem gave me. And this is the step
+where we're creating the character that we're going to feed into Hey Gem. All right. So you
+can see those images starting to come in here. Really good output here from Nano Banana. If we
+compare it to the Gemini gem, we're going to see that it's going to be a little bit more
+original shot here. Pretty good recreation. So I could generate more if I wanted to, but I'm just
+going to pick one best that will look good with her holding up the product. So I kind of like
+this second one the best. So let's use this as the base for our avatar in Hey Gem. So the second
+thing we need, and let me actually just download her to my desktop. So now I've got an image of
+her on my desktop. The second thing we need is your product, right? An image of your products.
+And then the second thing we need obviously is an image of,
+of the product. So I couldn't find any clear image of just the product of the Rosabella brand.
+This one had kind of the powder in the foreground. So I popped it into Nano Banana, asked it to
+remove it. So this is quite big. We'll see how Hey Gem handles that. You know, the product is,
+is very big in this image, but let's see how it does. So I'm going to download this image to my
+desktop as well. So now we have the image of our model or our avatar, and we also have the image
+of the product. So what we can do is we can just go ahead and download the image of the product.
+So what you can do is go back into Hey, Jen, I am in the apps over here and the app I'm going to use
+for this one is product placement, right? So click on product placement or search for it. And what
+you need to do is first upload a image of the product, right? So I'm going to grab the one
+that I just downloaded. So there is our product image and now I need to upload an image of our
+avatar. All right. So here's the avatar. Here is the products. I'm going to click on
+generate combined images and i imagine hey jen is just using nano banana on in the background to
+create an image of our avatar holding the product let's see what it comes up with all right so you
+can see the results here are actually pretty good the last one is not good i think the first one
+is probably the best here in terms of realism and you know proportion of the size of the bottle
+so i'm going to use this first one and i'm going to click on add a script so for the script i have
+the actual script from the facebook ad i am just going to paste it in here you can see the hey jen
+videos go up to three minutes which is awesome 2520 characters this one is only 600 characters
+now you can also add a custom motion prompt for two times the cost i'm not going to do that but
+what we do need to do is select a voice now in another
+hey jen video i show you how to clone the voice inside of 11 labs and then use that as the voice
+as the source voice for this one i'm not going to do that but i'm just going to go to select
+a voice now these are some of the voices that i have created and i've uploaded
+through 11 labs we can also go to the hey jen library here so you can search through the hey
+jen library they've got some filters over here i'm just going to find kind of a middle-aged
+female voice
+voice like this one hey there here's how i sound hope you like it the right voice brings avatar
+videos to life all right for the purposes of this demo this is good enough so i'm going to select
+this one so now i've got my character she's holding the product we've got our script and
+we've got our voice now for the model i am going to keep the hey gen model selected because again
+the benefit is you can output three minutes of video in one shot if you were to select vo3
+you would have to create multiple scenes because each scene for vo3 maxes out at eight seconds so
+we're going to use the avatar 4 model and we're going to generate this video it's probably going
+to take about five minutes all right so that one took about four minutes to finish up you can see
+it's a 33 second video now let's open this up and play it do not buy rosabella moringa they said it
+would help with hair loss and thinning okay but they did not warn me how quickly it would work
+i've been taking these cabinets for about a year and a half and i've been using it for about a
+four weeks and my hair is already growing back a shedding in my brush has stopped the 90 plus
+nutrients all right pretty good video there the quality is really good in terms of the adherence
+to the image of the woman as well as the product she's holding it up nice the voice is definitely
+a little ai sounding that's what you get when you use kind of the default hey gen voices but
+overall this is a pretty good ai avatar type video holding the product and again the huge
+benefit of doing this natively inside of hey
+gen is you can get those videos up to three minutes long so that's how you create an ai
+avatar video holding your product inside of hey gen

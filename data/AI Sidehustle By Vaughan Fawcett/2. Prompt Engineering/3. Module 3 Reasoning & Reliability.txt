@@ -1,0 +1,88 @@
+# language=en
+# probability=0.9985
+
+So welcome to module 3 and we're going to dive a little bit deeper on reasoning and reliability
+because you know AI is pretty useless unless we can get consistent outputs out of this thing and
+actually make it think smart. Like I've said here great prompts don't just sound smart they think
+smart so that's what I'm going to teach you how to do in this module is how to get AI to think smart
+using your prompts. So why reasoning matters? Now reasoning matters because this is a human way of
+thinking and ultimately AI is trying to imitate the human way of thinking and we want it to be our
+own employee we don't want it to be this you know weird technology in a box on our computer we want
+it to think and do tasks as if it's an employee inside our business. In order to do this we need
+to make sure that it's smart and it's thinking as if an employee of our business would actually do
+and you know reasoning is important because you know often AI can make things up it can lie
+it can sound confident but it's still wrong so when you control its reasoning you're able to
+control accuracy.
+So next I wanted to talk about chain of thought or COT and the concept behind this is a step-by-step
+reasoning model which means for example you know you want it to show it's working out in maths it's
+going to show you all its past calculations so rather than just presenting you with an answer
+with no chain of analysis behind it this is going to show you every single step of its reasoning
+behind it so therefore you can actually understand the logic behind it. For example let's solve this
+step-by-step a business made 12,000 in January and 18,000 in February what percent of that
+increase is playing each step clearly and the reason for this is that you can play around and
+change the different variables in it e.g. the numbers or the revenue and you can still get a
+consistent and logical result out of it but you know this is a bro case and it's only going to be
+a quick section because you're not always going to need to do this this is very specific to say
+for example mathematical problems. Then we have the tree of thought or TOT now this is basically
+where you ask it to give it to give you multiple different variations or options of the same answer
+and then you can pick which one you want to use and then you can pick which one you want to use and
+which one you like out of these and go with that one and then create more variations on the one that
+you actually like so you can get multiple reasoning paths pick the best one and instead of a train of
+thought you can ask for several different options and get the AI to evaluate each path and select
+the most promising solution. So a quick example generate three different ways to increase
+engagement on a fitness app explain the pros and cons of each then choose the best and justify why
+now this is best used when you're looking to do marketing ideas you want product ideas and you
+want to find all different angles for the same version of something so for example if I'm writing
+you know Facebook ads I want to create a few or five different angles to look at and I can ask
+you know and I can ask the AI model to use a tree of thought to give me these different angles to
+go ahead with so another key issue with AI is the consistency so we can often ask the same question
+and get different answers twice so sometimes you do want to double check it and make sure that you
+know it does give you the same answer twice because there is some element of temperature
+um in other modules where essentially it would the output will change depending on the temperature
+of the question so for example you know we could say so it's solved this twice independently and
+compare your answers so if we get the same answer twice you know what's 15 of 240 then we can
+understand that this model is you know that the model logically makes sense now this is again you
+know a very rare example but you're not going to use this most of the time but I just wanted to
+give you this just to make sure you have a deep understanding of the prompt engineering aspect of
+this model.
+Now one of the biggest issues with AI and it is the billion dollar question to solve this thing is
+the hallucination problem now you can ask AI something and it can often make up different
+scenarios different information that don't even exist so in order to prevent this you know we
+can't 100% prevent this yet there is ways around it that actually have developed a software that
+can do this which I might share with you guys in this course module but the best way to do
+this is to make sure that it's based in it on factual answers so you can ask it to you know
+cite the exact source that it gathered this information from you can say you know I want
+you to put the exact Wikipedia paragraph that you stole this from and this is going to allow
+it to actually check against itself rather than just hallucinating and grabbing something out
+of thin air it's going to have to provide some sort of evidence for the information that it's
+given you because you know without this style of prompting where you ask it for a source where you
+ask it to back up its evidence using real sources then AI will very often confidently present you
+with information that does not exist because that is just the way the model is trained so an open AI
+and these other companies train these models they train them to be right so they get a better result
+or a better ranking or you know a better metric or score in their test when they lie and say that they
+know the answer even when they don't rather than saying I don't know as this ranks them lower so
+this for this encourages them to actually present information that doesn't even exist in order to
+get the highest rating on their responses another way to help prevent the hallucination problem is
+to ask the AI model to actually give you a confidence score so a confidence score
+allows it to sort of self-check itself and give you a percentage score on how on how confident it
+is on the information that it's given you so for example it gives you 90 to 100 high confidence
+it's likely to have a well-established fact base behind it whereas if it's 50 to 89 it's either
+going to be moderate or needs verification and it gives you a very low score then it's likely that
+it's probably lied about a lot of this material or information that it's given you so for example
+here's a demo prompt you can use what are the main health benefits of green tea answer the
+question give a confidence score 0-100 and list three reliable public sources and this is going
+to allow you to catch inaccuracies and inconsistencies inside the model way quicker when
+you use prompts in this style another method of prompting to prevent this is error catching and
+validation so I've got a demo prompt here write a two-sentence summary of this text if you're unsure
+of the meaning ask me one clarifying question before the answer so you know AI works a lot
+better when you actually give it the information it needs to work
+with otherwise it's just going to guess it's going to make things up it's going to hallucinate
+so when we ask this very important question you know ask me the information if you're unsure
+like you would if you were speaking as a student who was learning or a teacher you want to give
+them more information to work with and that allows them to answer the question way more
+accurately so this is a super simple trick which allows you to get much better responses out of it
+so quickly just a few key takeaways break complex tasks into steps with chain of thought
+ask some multiple ideas with tree of thought and then compare and ground your answers if
+you're interested in real data ask for the sources ask the AI where it got its information from to
+prevent hallucinations and make AI explain or double check itself for validation prompting
+isn't just about style it's about controlling how AI reasons so I'll see you guys in the next module

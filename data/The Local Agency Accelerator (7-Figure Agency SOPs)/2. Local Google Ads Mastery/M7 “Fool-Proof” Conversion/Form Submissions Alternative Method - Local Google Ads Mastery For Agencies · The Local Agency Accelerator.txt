@@ -1,0 +1,50 @@
+# language=en
+# probability=0.9995
+
+all right you guys in this video i'm going to show you another conversion tracking method
+for form submissions using event snippet code so whatever software you're using to host your
+landing pages there's always going to be a main landing page right that they always get to and
+then if they submit a form or appointment or anything like that they're going to go ahead
+and go to a thank you page on that thank you page we're going to put a piece of code which is called
+the event snippet code and it's going to fire conversion inside the google ads so in high level
+this is what we're using you can use this in unbounce elementor and wordpress you know insta
+page etc so let's go ahead and get started we're going to go to our clients google ads account and
+i'm going to show you how to do this all right so we're on our clients google ads account all i did
+is clicked on goals and it takes me to this screen i'm going to click create conversion action
+you're going to go ahead and click website now here you're going to put your client's
+url so let's do www.clientname.com and then hit scan it's probably going to give me an error
+you won't see this since you're using your client's actual domain name so i'm going to click
+this and hit apply and from here what you're going to do is you're going to scroll all the
+way to the bottom and hit add a conversion action manually so you can click here you're going to do
+select a category and hit submit lead form
+you're going to make sure it's a primary action if it says submit lead form is not an account
+default goal we're going to go ahead and change this in another video so i'll don't worry about
+this we'll cover this in another video you're going to give this conversion name uh you're
+going to give this conversion a name so i'm just going to do submit lead form and then we're going
+to go down and hit do not use the value and do one and then data driven i'm going to do last click and
+then i'm going to hit save and then i'm going to hit save and then i'm going to hit save and then
+i'm going to hit save and continue now from here what we have to do is find it so we're going to
+hit done we're going to find it right here click into it tag setup and then install the tag
+yourself we scroll down you're going to see two things you're going to see the google tag this
+code is going to go on all pages of your funnel that includes the main landing page and the thank
+you page
+and then this code right here the event snippet is going to go only on the thank you page or
+wherever it is that notifies yourself that it's a conversion right so again this is going to go on
+the head tracking code of your funnel and then this is on the thank you page so since we have
+high level up as an example you would copy this code you would go to your high level funnel
+where you have specific الخ sounds and other things for example what is Maui
+Pr latin for a tonneau let's say MACDex Lou Pozan is where orden x and maths and everything else
+has similar settings so here on the settings for this funnel i would paste
+that code right here in the head tracking code and then click save if you have to do it manually
+for each page you would go ahead and do that depending on your landing page software and then
+we're not done we have to go back to google ads and then copy this code and then what we're
+so here we are in high level i clicked on the thank you page step i'm going to go ahead and
+click edit so here in the high level editor what you're going to do is go to tracking code
+and you would paste that event snippet code right here click save and then and then publish at the
+top right now every time someone visits this page google is going to read that code it's going to
+fire and and then that conversion will fire inside of google ads and you basically just did a form
+submission conversion action now depending on your landing page software again there might be
+different ways to do this different ways places to put this code now if you ever have any questions
+about this just let us know we can always help you out with conversion tracking so if you have
+any questions let us know but again you want to paste that code the event snippet only on
+the thank you page so it fires every time someone visits this page from an ad

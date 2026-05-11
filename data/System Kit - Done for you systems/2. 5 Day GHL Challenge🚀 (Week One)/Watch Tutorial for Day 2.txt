@@ -1,0 +1,160 @@
+# language=en
+# probability=0.9985
+
+Hey, it's Charlie here. So just making this super quick tutorial on how to add a dedicated domain to your GHL sub-account.
+A lot of people have had confusion with this and it's actually really easy.
+All you have to do is go on to settings and there's a few nuances that you have to go through,
+but you go into your sub-account settings, on the left you click on email services
+and then what you want to click on is add a dedicated domain.
+You do not add a service here unless you want to add your Gmail or like Outlook.
+I always recommend going for a dedicated domain because you'll get improved deliverability,
+meaning your emails will arrive in the inbox, not the spam folder of who you want to message.
+So click on dedicated domain. If you already have one, which you probably don't, you wouldn't see that,
+but you would just click on add domain. And in this case, I want to add a new domain.
+Make sure you do have like...
+a bit of a warm-up process with that domain, like don't just buy a domain on GoDaddy and then connect it to GHL
+because what's going to happen is Google or the domain provider will see that as spam,
+where if you can, ideally get a domain, have an email attached to it,
+whether that's like through Outlook, whether that's through Google,
+and then you just want to send emails to like people, like normal people and things, get replies back.
+And then after a few weeks, you can add it here or you could use instantly to actually,
+format the domain for like a full 14-day process.
+But either way, make sure the domain has had some activity on it and stuff like that.
+So in this case, let's just add my domain right here.
+We want to go for this one, systemkit.io, click on add and verify.
+And then all you have to do is you can see it's got the correct domain.
+Then once you have got this message, just click on continue.
+Now it should say setting up your domain.
+And what you're going to have to do is just copy and paste the DNS records into GoDaddy.
+So, or whatever you bought your domain.
+If you bought your domain on Namecheap, you would follow the exact same process,
+but on Namecheap, not GoDaddy.
+I just bought this on GoDaddy, as you can see right here.
+So yeah, you are going to have to do that.
+But what GoHealth was going to do is actually make the process quite easy.
+And you can basically just authorize your domain by going here and just clicking on connect.
+Now, this is just linking.
+The two together, so you can see the systemkit.io is now your lead connected domain.
+That is just GoHealth levels domain, basically, which is perfect.
+However, the process is not over.
+There's just a few records you would need to actually copy and paste.
+And this basically just allows lead connector, which is GoHealth levels, like email service,
+where it's going to be sending the emails from, just needs to have the correct DNS records.
+So it is pretty easy.
+If you go into your,
+your products in GoDaddy or Namecheap or wherever you bought your domain,
+you can typically just go here and make sure you click on the right one.
+And then if you click on domain, you should just be able to go to DNS.
+And then you can see your DNS records right here.
+So we basically just need to copy and paste what it gives us right here onto GoDaddy.
+Now, a very important disclaimer is it usually takes about 24 hours to actually configure the DNS records.
+Meaning if you do get this,
+and you actually,
+verify the emails,
+which you can see right here and you click verify domain,
+it may take 24 hours.
+That's just like,
+yeah, how it works.
+Sometimes it can take a few minutes,
+but please just give it time,
+like a day maybe.
+But long story short,
+so this works perfectly.
+We need to add this TXT and this is this one.
+So what we're going to do is copy.
+We actually don't want to copy all of it.
+We want to go step by step.
+So you would do this for all the ones that don't have the DNS records.
+So you would do this for all the ones that don't have the DNS records.
+So you would do this for all the ones that don't have the DNS records.
+So you would do this for all the ones that don't have the DNS records.
+So you would do this for all the ones that don't have the DNS records.
+So you would do this for all the ones that don't have the DNS records.
+So if it doesn't say verified or not verified,
+you would do this.
+So for example,
+TXT,
+we're going to go here.
+We're going to click on add new record.
+We're going to select TXT.
+The I guess at is this.
+So copy and paste this.
+And then the value we have right here.
+We have to copy and paste the value.
+Paste the value.
+Write in TTL.
+I don't think matters too much.
+It's basically I think just like the time or something.
+I'm not an expert with that,
+but click save and it should.
+Okay, so this means that it conflicts with another record already.
+So what we want to do,
+and this is good actually,
+because now we can troubleshoot this,
+is we need to look for one like this.
+So let's try and find this real quick.
+There's only two pages, I think.
+So it should be here.
+So here you can see we actually already have that.
+So what you can do,
+is you can probably just delete this one.
+You should be able to delete it.
+And if you can't delete it,
+let's go off here.
+Let's cancel that.
+Yeah, you can delete the one here.
+So maybe just delete it, re-add it.
+Let's do this very quickly,
+because I don't want to waste too much time.
+Add new record.
+TXT.
+Make sure it's got the value right there.
+Let me just add this.
+Okay, so now it should, if we save this, it should, up here.
+Okay, so now it should, if we save this, it should, up here.
+Okay, so now it should, if we save this, it should, up here.
+And that's perfect.
+So now we should be able to verify domain.
+Maybe it takes a bit longer.
+But yeah, just the SSL is pending.
+So yeah, maybe try and re-verify it.
+And you can see, good to go, all verified.
+So obviously make sure all of these are verified.
+And then you can just like verify the domain.
+And you can see, now the SSL is issued, which is perfect.
+And you have a domain connected to your,
+one, you can obviously make this the default domain
+just by clicking on that.
+Perfecto.
+Now, in terms of actually sending emails, how you do that,
+you can either go into contacts
+and just have like your name before the domain,
+because you've connected the domain to a lead connector.
+So what that means is you can just like,
+I don't want to leak my contact information,
+but maybe if I go into automations,
+I could potentially show this.
+If I just go into like an email,
+let's say you build out an email sequence
+inside automations, let's just use a really simple,
+like let's just use like this appointment book.
+So whenever people book an appointment,
+they're going to get an email,
+but obviously this could be an email sequence
+for like nurturing.
+It could be a cold email sequence.
+It could be, there's obviously various different reasons
+you would want to send emails from GHL,
+but let's just go here.
+All you have to do is just add your thing right here.
+So we added the systemkit.io,
+and I know that my email is this.
+So boom, that is perfect.
+And that is basically how you would get it to send the email.
+Or you could just go into contacts
+and upload a bunch of leads
+and then send the email from the contact section.
+There are tutorials in the classroom
+or at least one tutorial on how to send emails in GHL,
+but hopefully you found this video valuable.
+Take it easy guys, and I'll catch you in the next one.

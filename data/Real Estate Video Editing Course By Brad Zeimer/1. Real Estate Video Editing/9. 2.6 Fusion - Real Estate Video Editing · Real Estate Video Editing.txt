@@ -1,0 +1,187 @@
+# language=en
+# probability=0.9995
+
+Now that we've kind of learned the basic of what nodes are, let's actually get into the Fusion page.
+And I'm actually going to start out in the Edit page because there's a couple different ways that you could get yourself in a little bit of a situation where you don't realize what you're working on or what it is that you're trying to do.
+So what I want to show you is a situation like this, right?
+Now imagine that we've got this clip sitting above this one.
+Now I'm playing this here.
+If I click on this track and then I go to the Fusion page, I'm not going to actually go to that track.
+The track that I'm actually going to be working on is the one that's above it because whatever is on top is what Fusion is going to open.
+This doesn't matter what it is.
+If it's an adjustment clip, it's going to open up that.
+If there's a text animation or something like that, it's going to open up that.
+Whatever you have above, it's going to look at that first and it's going to show that.
+Now if you don't want to do that and you actually want to open up.
+The clip that's underneath, what you actually need to do is either disable with D.
+If you hit D on the keyboard, it'll disable that.
+Or you can hide it here in the actual video channel.
+You can do that as well.
+That's what I like to do for adjustment clips when I've got them all above.
+All of those adjustment clips are above.
+I can put them all on the same video channel and just turn them off until I need them later.
+Just something to be aware of that when you're editing, when you're working on this stuff and you want to go into Fusion.
+It's going to save you a lot of headaches.
+You're like, I don't know why it's not working.
+It's because you're editing the wrong clip.
+With that said, let's open up Fusion.
+Fusion probably has the most simple interface with the most complex use case, if that makes sense.
+When you're looking at it here, there's really not a whole lot going on.
+Down here, you've got all of your nodes and everything like that.
+You've got your node graph here.
+Then everything else is pretty much just, do you want some effects?
+Yeah, you can find them up here.
+Show your clips.
+If you want it to look more like the color page, you can have your clips down here.
+Then your node graph, of course.
+Then over here, we've got the spline tool, keyframes.
+I really don't like keyframes, so I don't recommend using it.
+Then inspector, which is automatically up and something that you'll be using a lot of.
+Right here, if I turn on spline, this view is what I use for literally everything.
+I don't really need a whole lot more than this.
+Going through here, I want to explain.
+I want to explain a couple of what's going to happen.
+We've talked about our nodes and how they work, but what I haven't talked about necessarily is how you get nodes in here.
+There's a couple different things.
+You've got these wires that you can connect up.
+If you click on one of these, media in and media out, obviously those are the two things that we care about most.
+This is your actual video, your clip.
+Then this is what's actually going to be output based on what you're doing to it.
+If I click on this first thing and I'm going to hit shift space, no matter what I choose here,
+it's going to add it in the chain after media in one.
+If I click that, you see, look, it did that.
+Now, watch what happens.
+If I click here, now if I click on media in one, now it's going to be putting it between media in one and the key or one.
+What you click on will change where that node is going to actually show up.
+Until I actually go and wire this up and actually use this in the node graph, it's not going to do anything.
+It has nothing to work off of.
+That's one thing.
+That you need to pay attention to that if it shows up and it's not actually connected,
+you move it around, it's not actually connected, then you need to reconnect it.
+And there's a couple of ways that you can do that.
+Right?
+So if I'm going to go ahead and I'm going to pull up time structure, which is something that we use a lot here.
+Um, I'm going to leave it unattached right now.
+Now, as I move it around, look, if I put it right here on the wire, look, it, it looks like it's connected, but it's really not.
+You see how I move it around.
+It's not actually connected to anything.
+So if I.
+I'm moving it around and I hold shift.
+Now look, you see where that yellow and the, you see where that stuff shows up.
+Boom.
+I can, if I let go while that's highlighted, it'll actually connect it up just like that.
+But what you can also do is that just take this wire, do that, do that, but that's so many clicks.
+We don't want to do that, right?
+We want to save time.
+So you want to make sure you click media in one, hit shift space, and then search for your actual effects that you're trying to use.
+And it'll just show up just like that.
+Um, for the most part, a lot of what we do has.
+Very simple chains.
+However, when you're getting into the like sky replacement type stuff, um, those chains are going to be a lot more complex and you're going to have to have a lot more, um, stuff going on with it.
+And you have to really pay attention to how you're doing stuff.
+So anytime you've got the node graph, what you need to know is that you have to get that asset into the node before you can actually use it anywhere.
+So if you want to generate a color, if you want to use some sort of shape, or if you want to, whatever it is, there's tons of outlines and tons of tutorials on how to use individual.
+Tools and how to do that, that goes beyond this.
+I just want to explain a little bit of how to think about this node graph, right?
+You bring it in and then you use something to combine it into this, you know, graph, all that stuff.
+Now, the next thing that you want to look at is when we're, uh, using effects, the inspector is going to have very different, uh, tools.
+It's going to have very different views that, um, that you don't necessarily that don't like look the same from one object to the other.
+So if we go ahead.
+Time structure.
+If we look at our inspector, pretty straightforward, right?
+There's not a whole lot going on with it, but now if I click on tracker, there's a lot of stuff, there's this view and there's this view and there's this view and there's, you know, everything does something else.
+And inspector is our controller.
+It's how we're going to control whatever effect that we've put in our chain.
+And that's the best way to think of it.
+Um, and just know that it's going to change every single time.
+So, uh, just keep, keep an eye on what you're clicking and it'll change up what the controls are for that.
+The next thing that I want to, I'm going to go ahead and put some of these in here again so that we can see something else, which is this spline view.
+Our spline view is probably one of the most difficult concepts to like get your head around because it's using the same graph to mean different things at different times.
+And it's, it can be confusing, right?
+But number one across the top of our spline is our frames.
+So as we're looking at this, these are.
+Our frames.
+So, and these match up with the frames of our timeline.
+So if I go over to my timeline here and I add a marker here and I add a marker here.
+Now, if I set my play head to this marker and I go over to a fusion, I'm going to select this, go over to fusion.
+Look, I've got those markers right here.
+Do you see that?
+So those markers are showing me the exact same points on the timeline.
+So you can see if I go one frame back, it'll shift it.
+It won't show anything because I'm not in that view anymore.
+I've got time stretcher on, so it's actually just going to look like it's frozen in time.
+So don't worry about that.
+But when I'm looking at these frames, when I'm looking at these different stuff, this is showing the frames at the top.
+These are the frames of our actual timeline, right?
+And then everything over on the left is some sort of effect value.
+Now you might have some effects that are.
+Say like your zoom, right?
+I've got transform on here.
+Say if I right here, I'm going to set the zoom.
+Let's go to transform and I'm going to set size right here like this.
+I'm going to set it to one.
+Then here I'm going to set size to two, just like that.
+Now what happens is when I look at this, I fix my view.
+This little thing right here will adjust your view to show everything that's in that and with the effect that you've selected.
+So you can see I've slowly.
+Over time on this frame, I have my size set to value one.
+And then when I go over to this frame, I have set my size to value two.
+So in this instance, it's going from one X to two X of my zoom.
+That's pretty straightforward, right?
+Now, when we start doing things like our speed ramps or something like that, maybe that's going to look a little bit different.
+Cause if we go to time stretcher and say, I set a key frame here, I'm going to disable this other key frame here.
+In our time stretcher, this is actually referencing frames.
+And so if I'm referencing frames and I go here and I set it to zero, I'm starting at the first frame basically.
+And then over here, I go and set it to our 200th frame.
+Look, that graph gets all wonky now, right?
+We can see how this frame and this frame and this control and this control.
+It's different, right?
+In this instance, when we're talking about time stretcher, this value is referring to a source time or a source.
+And so this is where spline can get confusing and it can, and it can really trip up people.
+But just as long as you remember on the left side is your effect value.
+And the top is your timeline frame.
+If you remember those two things and you use markers efficiently so that you can actually remember where you want to put stuff, it's spline is going to be your best friend because you can do some really cool stuff.
+Like if I hit command a right now, I'm going to select all the points, hit shift S.
+It's going.
+To smoothly change all of that stuff.
+I'm going to actually delete the time stretcher right now.
+Um, and I'm going to show how I smoothly zoom in.
+So obviously that is crazy to go from one X to two X, but you'll notice that as, as we do that here, let's back it up here instead of it going linear.
+So let's, um, let's undo some stuff here.
+Let's see.
+I don't have that.
+Okay, perfect.
+I'm going to delete.
+Time stretcher.
+I've just got my transform.
+I've just got linear, right?
+So now if I do this, it just zoom straight in and it stops zooming in.
+And what if that's not what we wanted?
+What if we wanted to make it more start off slow and then go fast and then slow down.
+We want to ease in both the beginning and the end command a shift S and it just creates this very smooth point.
+I can move these around so I can make it adjust the way that the, the spline actually works.
+This is the, the big.
+Part of splines and why it's so helpful.
+So you see how it quickly, when I play it back right there, you see how it goes slow and then boom punches right in really smoothly, but very quickly.
+That's how you do stuff like this.
+And this is when you're doing these, the, the social media type of videos, right?
+This is the tool that's going to be the most useful for zooming in real quick and zooming out real quick and having that really nice ease in and ease out.
+And you can use this on an adjustment clip.
+Okay.
+You can copy and paste that adjustment clip as many times as you want.
+You can show it in a whole bunch of different ways and reuse that same effect.
+You can create that stuff yourself without being tied down to whatever plugin that you have, that you downloaded from somebody.
+You can actually create that stuff yourself.
+So that's what you can use this stuff for.
+That's what the spline view is.
+If you can master that graph, if you can really understand that graph, you're going to go really far in this.
+Uh, that's the hardest part, like trying to wrap your head around what.
+It is and what all the lines mean and what the angles mean.
+And, you know, if you can get your head around that, it's a whole man, you're going to love the fusion page.
+You're going to wish that you never had ever learned about key frames because spline is where it's at, right?
+So, um, that's a quick overview of fusion.
+There are so many tools that you can use, and there's a lot of people out there that are wet, that are way more equipped to be able to teach you about that than what we do at LPG.
+So.
+If you want to learn about it, go for it, show me the school stuff that you can do, because fusion is so powerful and you're going to wish that you didn't waste a bunch of time in premiere with Adobe and after effects and all that, but what's coming up next is probably the thing that DaVinci is known for best.
+And that's color.
+So see in that lesson.

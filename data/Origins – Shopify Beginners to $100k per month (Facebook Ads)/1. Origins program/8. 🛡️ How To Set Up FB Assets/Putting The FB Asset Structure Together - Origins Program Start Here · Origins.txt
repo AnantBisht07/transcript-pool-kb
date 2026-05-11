@@ -1,0 +1,164 @@
+# language=en
+# probability=0.9429
+
+Okay, here's how to put all your Facebook ad assets together.
+So you've learned how to create the business manager, your pixel, your profiles, your pages already, and your ad accounts.
+How do you actually invite each other to each?
+So, three business managers over here today.
+Let's see the first one we're going to go through.
+It's the one that's going to be the pixel only with three plus real profiles.
+So first of all, why do they mean real profile?
+So in this case, I only have two. How do you add them in?
+Simple. You have clicked the invite people button.
+Let's say you put in an email address here.
+Yada, yada, gmail.com.
+Next, give them admin access. It's all your real profiles.
+If it's your real profiles, it's fine.
+Give them everything. Access to everything inside here as well.
+Let's take everything here.
+Give them full access to everything.
+Click next, and then there's going to be invitation, invite, and that's it.
+So let's say I invite yada, yada, at gmail.com.
+So I will then have three profiles. Why do I need three profiles?
+So if you only have one profile, and it gets banned,
+you lose access to everything connected to this Facebook profile.
+Which means if you run ads in your ad account,
+and your Facebook profile gets banned,
+you can't access your business manager,
+which means you can't access your ad account,
+which means anything that was running is basically just stopped.
+The loss, then you can't recover it anymore.
+Which is why we always have backups.
+If one gets banned, you still have other profiles
+to have access to the business manager.
+This way you're safe.
+So always have three.
+So in this case, what are we going to do?
+We learned how to set up the Facebook pixel already through Shopify.
+So pixel only.
+How do we then share it to the business manager too, in this case?
+Good question.
+So let's go to business manager too.
+Over here, simple trick to get the business ID.
+Is this URL has a business ID behind it.
+The last part of this, the last part of this ID is blurred,
+just for my privacy.
+But you guys just need to copy the whole string of numbers over here.
+This is the business manager ID.
+Then right click, click on copy.
+So this is the business manager that's going to hold everything.
+Let's go back to business manager one.
+Let's click on data sources, data sets and pixels.
+It says streetwise accessories over here.
+I want to assign this to the new,
+holding BM.
+Click on partners.
+Got an assigned partner.
+Input your business manager ID.
+Paste it in.
+Full manage events data set.
+Click assign.
+And that's it.
+Now if you go back to business manager two.
+Let's look at data sets and pixels.
+See if it's here yet.
+It says request pending.
+Click it.
+Just accept the stuff.
+And then just refresh the page.
+Then it should show up.
+There we go.
+Now you have it connected to your business manager already.
+Then business manager three, where you host your ad accounts.
+Where you create ad accounts.
+Let's say I already created my ad account here.
+Cross my projectors.
+Simple.
+On this page, click on partners again.
+Assign partner.
+Input the same business manager ID from business manager two.
+Full manage ad account access.
+Click assign.
+You're done.
+Then go to ad accounts in business manager two.
+So actually this, this is the ad account that was shared.
+So I give access to it now.
+So what they need to do from here.
+Few things.
+Go back to data sources in business manager two.
+Click on connected assets.
+Connect assets and then connect it to the ad account attached.
+Now you've, you've just assigned the ad account.
+I mean, the pixel to the ad account.
+Click assign.
+Click assign.
+Click add account.
+Great.
+Then next thing you need to do.
+Go back to people.
+The people you have in business manager two.
+You have to click on the dot over here.
+Assign assets.
+Then assign all the assets that you just added.
+My ad account.
+Full control.
+My pixel.
+Which is actually a data set over here.
+Pixel's got renamed to data sets.
+Image events data set.
+Assign assets.
+Take some time.
+Whoa, great.
+Now you can run ads on it.
+We're not going to be attaching the Facebook page to the business manager.
+Because you want it connected to the ad account only.
+So let me show you how it works now.
+Now I'm on business manager two.
+I had this ad account here.
+See I only create a new ad.
+Sales campaign.
+This is a test for you guys.
+And it really takes a lot of time.
+If I go to the ad level.
+Let me change the objective here.
+Sales objective.
+There's going to be modules afterwards
+that teach you actually how to set up the campaign.
+So don't worry about this.
+As in how to set it up for sales.
+I just want to show you how it all looks like now.
+So on the ad set level,
+ad set's over here.
+It's going to be your data set,
+which you can just select your pixel.
+Coverage events are always going to be purchased.
+I don't need to worry too much about this
+because if you set it up through Shopify,
+everything is pretty much straightforward.
+I want to show you that
+you can actually access everything only.
+So if you remember in the previous step,
+the Facebook page was connected to my Facebook profile.
+So if I look at it right now,
+if I type the BM backup for origins,
+you don't even need the page to be connected
+to the business manager
+and you can still use it.
+For Instagram account,
+you may opt to create one as well.
+Most people don't really.
+You can just choose to create
+a Facebook account.
+You can choose to create a Facebook page first.
+Then the Instagram page will run under the same
+name as the Facebook page.
+That's pretty much it.
+So you've already learned over here
+how to set up the three BMs,
+how to share the access to each other.
+You're pretty much good to start running ads
+on business manager too.
+Access open ads manager.
+Same thing I mentioned here.
+Post-production.
+BioPhonic.com.

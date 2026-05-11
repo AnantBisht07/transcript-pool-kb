@@ -1,0 +1,82 @@
+# language=en
+# probability=0.9985
+
+Let's start with the entity blueprint analysis because you can't optimize what you don't know
+exists. This inventory phase is very critical because it prevents you from building on
+incomplete foundations. We have to start by inventorying entities across six primary
+categories. Some of them we already mentioned, organization and leadership, products and
+services, locations, events, concepts. These are the main entity types and your inventory
+methodology should include crawling your website, focusing on the about pages, team pages,
+product catalogs, conducting a social media audit of LinkedIn X company profiles, scanning press
+coverage for news mentions, industry publication, anything you can find, reviewing internal
+documents, marketing materials, presentation, tone of voice guidelines, performing competitor
+analysis to see how others describe your entity.
+Checking knowledge bases, external knowledge bases like the Wikipedia, Wikidata, Wikipedia
+and industry databases where you can build free profiles. Here is a practical checklist.
+Crow, social audit, press coverage, internal docs. Check public knowledge bases. This comprehensive
+collection ensures that you won't miss any of the critical entities and then do the same
+analysis for your competitors. Because this reveals four critical insights. First identify
+what schema markup competitors are using. For more details, visit our website, Google.com.
+Thank you.
+and how comprehensively they have implemented it.
+Second, map the breadth and depth of their entity network.
+Understand how entities are connected together.
+And four, measure how often LLMs actually cite competitors versus your brand.
+This analysis goes to show the gap that you need to close
+and the opportunities that you can exploit out of this strategy.
+The tools that we use are mainly three.
+The Google's rich test result, it's a validator, it's a rich result validator.
+Then we have the schema.org validator, which examines the page source directly.
+You can check the most important pages on these two sides,
+the homepage, about page, team pages, 3-5 product or service pages,
+3-5 blog or article pages.
+So for each page, you have to identify all the type values detected.
+So of course, the organization, person, product, article, FAQ page.
+Count the distinct schema types across the site.
+Map which page types contain the schema, which do not.
+Jot down any warnings or errors flagged by the tools.
+Identify the missing required or recommended properties.
+Then always check the ID and look for nested schema,
+like product leading to offering, leading to aggregate grading.
+But we will focus more on that in a bit.
+But this is how we check our work.
+Then we can document everything in a spreadsheet divided per entity type.
+So for organization entities,
+we have to check if there's a comprehensive organization schema.
+Count the properties.
+Is there like name of the organization, founder, the funding date, address?
+How many employees are there?
+For leadership entities, how many people have this type of person schema?
+Is it the CEO, the full team?
+Do they have nested properties that lead to the organization entity?
+For product entities, we can verify if product or service schema exists.
+On the offer pages, how many details are there?
+Is there the brand, category, offers, aggregate ratings?
+All of those are very important.
+For content entities, like the article, of course, article schema,
+news article schema, connections to the author, how-to schema, FAQ page schema.
+So these are the usual entity types that are connected to content and article.
+For location entities, look for place schema for offices.
+And then, of course, the postal address.
+Events.
+Also here, there are some specific markups.
+So you have to verify any event or webinar conference page present on the site.
+Concept entities.
+Is there anything specific that's related to any of the page?
+Then it should be included as a concept entity, as a thing or defined term.
+I have collated a schema entity audit template that you can download from the slides
+so you can keep your analysis organized.
+And then you can show all your content by writing it down.
+There's a whole bunch so yeah, that's is it.
+I have a couple of links on there.
+I'm going to show you my final page.
+There's a few slides I've already written.
+If you want to check them out, I've put them in the description.
+So if you're interested, you can come back on this slide.
+I'll be right back.
+I'm going to go ahead and hit save button here.
+And then I'm going to share that with you in the next group.
+So I'm going to click on this link to see where you can find the links.
+So, thanks so much.
+And I'll see you guys in the next group.
+Bye...

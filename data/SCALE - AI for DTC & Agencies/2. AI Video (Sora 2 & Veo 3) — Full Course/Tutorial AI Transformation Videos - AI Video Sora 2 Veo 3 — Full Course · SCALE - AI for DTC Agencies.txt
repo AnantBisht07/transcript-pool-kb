@@ -1,0 +1,479 @@
+# language=en
+# probability=0.9995
+
+All right, guys, in this training, I want to do a AI UGC video training and kind of show you how to
+create these videos from scratch. So we're going to use a real example in this tutorial. So this
+is a video that I actually saw on X first, but it's actually a TikTok video got 14 million views
+on TikTok. So it's only 20 seconds. Let me play the video just so you can see what we're working
+with. And then we're going to try to kind of reverse engineer this from scratch, but let's
+play it first. So you have an idea of what we're working with here.
+The day the music died and they were singing bye-bye Miss American Pie
+drove my Chevy to the levee, but the levee was dry.
+All right. So you can see it's a
+classic transformation, right? The divorce effect. I'm sure they're selling some kind of,
+I don't know, ebook or some kind of fitness program or advice on getting fit, right? So I
+counted, I don't know, seven frames there and it's all AI. It's pretty much, I'm going to use
+all cling, right? Cling animation. There's really no voice, which makes it easy. There's a little
+laugh at the beginning, which is going to be kind of hard to do.
+But what if we wanted to create this video from scratch? Like how would you do this, right? Because
+it is a really good video. I mean, 14 million views is insane. So here's how we're going to do
+this. We're going to go frame by frame, mute that. This is going to be a full video. I don't
+know how long this is going to take me, but I'm going to be taking screenshots, going to nano
+banana, going to Hicksfield, going back and forth. It may be a longer video.
+I'm just going to show the process. So here's how I would start, right? So we have the first
+frame here, which is this guy in a car. And so what we're going to do is get, first of all,
+I need the caption away and the play button, all that stuff. But we want to use this as a clean
+starting image, right? So I'm just going to take,
+you know, this is kind of a hacky way to do it, but I'm just going to take a screenshot of this.
+Now, they probably found an image like this of a normal looking guy and then turned it into
+nano banana. So I'm just going to copy this and go into Hicksfield. And I started to play around
+with this earlier, but let's do it from scratch, right? I'm going to go to image. Let's use nano
+banana two, which is the new one. And you can see, again, I was doing this earlier and I already
+have it in here. So I'm just going to use the same thing, right? So I
+attached that starting image, but I want to remove the caption in the text. That's it, right? So
+I'm going to start with that. And it's going to give us, as you can see on the right hand side
+here, the starting frame. Now, as that's generating, let's go back to the video itself
+and see what we're dealing with, right? How long is this scene? What's going on in the scene,
+right? Let me hit play.
+All right. So it's three seconds, even a little less than three seconds. So all it's doing there
+is he's kind of straight. And then for one second, he smirks and then he starts smiling,
+right? So very brief action, just a little smile and a laugh there. And he does have a little
+audible chuckle, which I think is going to be the hardest part to replicate. I'm not entirely sure
+how they did that, but that's what we're trying to do here, right? So let's see.
+If a nano banana finished up, it did not. Those, those images will generate, but now we, again,
+I did this earlier with, with two generations. So we can pick whichever one. I mean, they're
+both effectively the same. So I'm going to click into this. This is a still image now in Higgs
+field. And again, you don't have to use Higgs field. You can use whatever platform you want.
+I have a paid, I pay for my own Higgs field, unlike most AI people. So I want to use my
+credits, but use whatever platform you want.
+But from here, what I can do is click on animate. And what that's going to do is take me into a new
+modal over here, which says cling 2.6, which is fine. I know cling three is out. You could do
+that, but cling 2.6, just to animate a video is actually totally fine. So you can see when I was
+doing this earlier, I wrote the man takes a beat. I don't know if that's precise enough language,
+but he kind of, you know, for the first second, he's kind of just,
+starting and then he laughs. So that was my prompt. The clip in the actual video is three
+seconds. We're going to keep this at five because it's the shortest that we can do.
+We could experiment audio on audio off. So we'll do one audio on and maybe one audio off to see
+again, that laugh is really the only audible, right? It's the only dialogue in that video.
+I don't know.
+I don't know if they added that after, or if it was part of the original AI generation, either way,
+this is generally how I would do it, right? So the man takes a beat and then starts laughing
+quietly. I'll show you the first two that I did. Now, the first one, I think all I prompted was
+the man starts laughing and it's a little too much. So I think it's actually, I don't know this
+one. This is hilarious. I can't stop laughing. All right. So way over the top, not,
+not good enough. So this one was a little bit better. So you can see how it's a more,
+a slightly more subtle laugh. We would probably remove the audio in cap cut,
+but again, if it's only for the first three seconds, what we can do
+is just use that. And I probably will end up using this unless these other two end up being
+a lot better. Again, their first clip was only three seconds. We would have to find a way to add
+the actual laughing sound.
+That's pretty good. So we'll let the other two generate, but right now let's download this clip
+from Hicksfield and potentially this is going to be our very first clip. This one came in.
+All right. So that was without the audio.
+Pretty good. I mean, we could use either one, but we'll kind of determine when we're
+piecing these all together in cap cut, but let's keep going. Right. So now we have our first
+animation.
+I made a clip those first three seconds. He's kind of chuckling in the car. So let's go to the
+next scene, which is this, right? So again, this, they probably grabbed some kind of reference
+image off of Pinterest or Instagram and turned it into an AI image. So we're going to just grab
+this same process, copy it, go into Hicksfield, go to image, go to nano banana two. You could
+use nano banana pro. Either one works. I'm going to remove that, you know, same idea here. Again,
+this is when you're replicating, like literally an existing video. I'm just showing you how to
+recreate it. You wouldn't have to really remove the captions in a normal process, but just to
+show you the full step by step, we're just going to remove the caption and the text. All right. So
+we've got the reference image there of him lifting the weight. So that's good. We'll again, same
+process. We're going to go.
+To animate. It's going to take this over to cling 2.6. Now we need to actually watch this video to
+see. I mean, I think he just literally pumps the weight, right? For one second. All right. So
+let's prompt this. The man slowly lifts the weights over his head. So like that, again,
+we can kind of rewatch that, but it was just,
+it was just a quick one and a half seconds.
+One set. Yeah. All right. So that's the next scene. Let's let cling finish up here. And
+actually here's another one. I think that had the sound on now that was sound off.
+That's a really bad with the sound on. We won't, we won't be using that one. We'll use probably the one with the sound off.
+but let's let the weight bench one finish up.
+All right, so let's check out what we got here.
+This should be pretty simple.
+All right, his face looks a little weird.
+I'm not going to lie, and it zooms in on him.
+Let's see.
+I mean, I guess it's not.
+I don't know.
+There's something about his face, let's say.
+All right, maybe I'm being a little too critical.
+It did zoom, which I didn't want it to do necessarily.
+All right, good enough.
+You could keep generating.
+I don't want this video to be an hour long.
+You could reprompt and generate multiple variations.
+Maybe ask it not to zoom.
+You know, for this round, it's good enough.
+Let's go to the next clip, which is just him, I think,
+kind of walking down the street.
+So, again, screenshot the image.
+Back to Nano Banana.
+Nano Banana 2, same idea.
+Replace this image, prompt it to remove the caption or the text.
+It's going to be the same flow, at least for this particular video.
+And, you know, kind of the beauty is in the simplicity of that video, right?
+It's literally just cling motion.
+It's taking static images and animating them with motion
+and clipping them all together.
+All right, so the images are coming in.
+Now, what is he actually doing?
+I think he's just.
+Actually, I don't know what to do there, so he's kind of, you know, talking,
+but there's no audio and he's let's say it again.
+And he kind of rubs his right temple there.
+All right, let's try to figure this out.
+All right, let's go to animate and say the man is walking and talking.
+As he rubs his, I don't know,
+temple, let's try that.
+I think the right left might get confusing on cling, but again,
+we can do multiple variations.
+Let's just do left here just in case.
+And, you know, it's only five credits when there's no audio.
+But this one, you know, again, there's a couple of actions going on.
+He's walking down the street.
+He is talking or his mouth is moving rather.
+And again, he's doing that kind of temple rub.
+Let's see if cling can nail this.
+All right, let's see how we did here.
+All right, that's actually really good.
+Really good.
+I'm just curious on the left, right.
+I'll see.
+It didn't.
+I put one left, one right, and cling did not actually know the difference.
+But both of those came out, I would say, you know, near perfect.
+All right, let's keep going.
+We've got 13 seconds left.
+So this is the next scene.
+He's kind of just standing out here in the grass.
+Same process.
+I'll try to speed this up a little bit.
+All right, so we've got our images and there's really no reason that I need
+to be generating.
+Two images, by the way, since it's very easy for Nanoban to do this.
+All right, let's see how this is animated.
+And they were singing.
+He doesn't really do anything in that clip.
+He kind of just.
+What is he doing here?
+And they were saying nothing.
+I mean, right.
+He's kind of just.
+So we can actually animate this without a prompt.
+So we could try.
+So let me just do.
+Let me click on animate.
+And, you know, it's and it's since it's only one second.
+We don't need a prompt.
+Hopefully, Kling will just kind of show them.
+They're just showing a little bit of motion.
+So let's generate.
+And again, we only need really one one second.
+And actually, I was wrong.
+You need a prompt for Kling.
+So I can say the man stands there.
+I honestly don't know how he's literally just standing there.
+So apologies.
+You do need some kind of prompt.
+It's not going to just put motion on it as it's all right.
+That one has come in.
+Let's take a look.
+Let's just go back at the camera is zooming out.
+Obviously, we didn't ask for that.
+We could regenerate and just ask the camera to kind of stay on him.
+But it's literally just one second.
+So, I mean, that's good enough.
+Again, if you wanted to be like super precise about this, you could definitely go back and reprompt.
+But that seems only one second.
+All right.
+Same idea.
+So now he's taken a selfie of himself.
+In the gym here.
+Let's go back.
+Same idea.
+Nano banana to paste in the image.
+Keep the prompt, which again is just remove the caption or text.
+And again, I don't need more than one image here.
+So let's generate that.
+All right.
+So we've got him.
+Perfect pick there from nano banana.
+So what is he doing here?
+But again, nothing, nothing really.
+I mean, it's the beauty is the simplicity of this video.
+As I was saying.
+Singing, he's kind of all right, he's tilting his head back and forth.
+So let's animate this again.
+He tilts his head side to side.
+The camera stays still.
+I don't want any zooming or any panning.
+I have noticed that from cling and I'm just wondering now I'll leave it on cling 2.6.
+We could try.
+I mean, should we just try another one?
+You want to try it now, because with cling motion, you need a lot.
+This is actually, it's almost too complicated.
+Let's go back to cling 2.6.
+All right.
+Back with cling 2.6.
+Let's fire this off and see what we get.
+All right.
+Let's see what cling got us here.
+I was going to say, this should be pretty easy.
+It's a little slower, but pretty good.
+All right.
+We could definitely use that.
+Let's keep going really halfway through this clip.
+So all right now.
+All right.
+So halfway point of the video.
+Yeah.
+Yeah.
+So halfway point of the video is when the transformation takes place, right?
+So this is an image I'm sure they captured off of, I don't know, TikTok or Instagram or Pinterest and just created a new character.
+So let's just keep going here back to nano banana two.
+We're going to remove this caption here and just paste our image in.
+All right.
+There's our transformed character.
+What is he doing here?
+Is he just kind of.
+So that's relatively should be easy.
+We might get hopefully doesn't flex the wrong arm.
+So again, I'm just clicking open the image.
+I'm clicking on animate.
+It's going to take it to cling and he flexes his arm.
+You know, was it up and down?
+Let's say, let's say he kind of, this isn't really flex.
+He more like moves.
+His arm and an upper, he flexes his arm in an up word motion.
+I could see cling doing the wrong arm, but let's see what happens.
+All right.
+Let's see how our, our flex went here.
+All right.
+Pretty good.
+Actually we can use, they do the zoom again.
+We can use that right from one to two seconds.
+And then he's like really flexing.
+All right.
+We've got a usable bit there.
+And I wonder if that's kind of how they edited this video.
+Cause all of these clips are very short.
+Like max two seconds.
+So let's do same one here.
+I'm assuming you guys are getting the hang of this, this process, but I did
+want to do it end to end just to show you every single step.
+But again, this, at least this particular video is it's pretty
+straightforward in the creation.
+It is somewhat time consuming.
+Can you automate this?
+You know, arguably you could definitely automate parts of it.
+The entire flow.
+I'm not really sure you're going to get some bad output if you're trying to fully
+automate all of this, especially like, you know, having the, um, kind of script
+is really the important part, right?
+Like actually creating the images is easy enough, but having the scripts, right.
+Zero to 20 seconds, right.
+The, the arc of the story is kind of what I was trying to get at that does take some,
+some brain processing, right.
+To actually generate a story.
+Interesting enough to get 14 million views on Tik TOK, right.
+That's, I don't want to say it's the harder part, but that requires skill.
+Uh, you know, sending prompts to an AI model is the easy part.
+All right.
+We're back with our guy.
+Let's see.
+I think he's just, what does he do in here?
+He's kind of just putting his.
+His.
+Hand through his hair.
+So he gently runs his fingers through his hair.
+The camera stays still.
+I don't want any weird zooms or any, any weird pans with the camera.
+All right, let's check out what we got here.
+All right.
+That's very good.
+Perfect.
+Almost matches that video.
+Exactly.
+All right, let's keep going.
+This is the next scene, Ray there.
+So we kind of, this one's got a little different movement, right?
+He's kind of got the, he's kind of holding the camera here and I'm going to
+have to go all the way down to get his arm actually.
+So let me copy this and with this one, since I now have the play
+button in the image, actually, let me come in here, move the.
+Caption and text and the play button from the image.
+All right, cool.
+We've got our image here.
+There's no play button, which is great.
+So what is he doing in here?
+He's kind of just walking.
+So, yeah, I mean, that's actually pretty good camera movement.
+I don't know what to let's say we'll do.
+Let's just say the man is walking.
+Slowly toward the camera and let's just see if it can keep the camera
+kind of in his hand as he's walking towards it.
+All right, let's open this one up.
+All right, perfect.
+I mean, that looks really good.
+Definitely usable.
+I will say nearly every single one that we've generated so far has been usable.
+My least favorite one is this weightlifting one and something about it just looks
+very fake, but so far, I mean, it's doing a really good job.
+So again, let's just keep going.
+Very serious look on his face in this one will generate the image again and nano
+banana.
+All right, here he is in the car.
+Now, what is my Chevy to the levee?
+All right, so he's kind of not doing anything.
+Do we have to prompt cling?
+Yeah, I think we need to prompt the car to.
+Actually move here, so the man looks at the camera as the car moves forward.
+Let's just leave it at that.
+Let's generate that one.
+So we got the motion with the car.
+That's where I was kind of pausing for a second, but again, clings pretty good.
+It should be able to do that.
+All right, let's see if it can handle the car motion.
+He is opening his mouth a little bit.
+Which I don't think he's doing here.
+I don't know why he's so let's do another one here.
+The man looks at the camera with his mouth closed as the car moves for.
+Let's try that one.
+All right, let's see if he kept his mouth shut during this one.
+No, it did not.
+I don't know why he keeps singing there.
+I mean for this video, it's fine.
+A little strange that cling cannot do that, but let's keep going.
+We're almost done here.
+And these are all like one and a half about one and a half to two seconds.
+All right, here's another one same process.
+Let's grab the full image this time back to nano banana.
+All right, let's see what he's doing.
+Probably rubbing his face, but the levy was not really that's going to be.
+Let's say there's probably the most motion in this one because he kind of.
+Turns and kind of rubs his, you know, was just there.
+Yeah, that's going to be all right.
+I don't know if we're going to get that exactly.
+That's a pretty good motion there.
+You see, so let's try anime so we can say the man moves his hand from his face to.
+I don't know rub his chest.
+While he.
+Turns his body.
+Let's try that.
+I don't know if that's going to work.
+All right, this one.
+I feel like it's going to be the toughest one.
+All right, not obviously not exactly their video, but not bad, especially if we speed that up.
+So speaking of speeding that up, I'm going to leave that one as is obviously if you guys want to, you know, tweak the prompt a little bit.
+But is this finally the last scene?
+All right, cool.
+So now he's in the gym.
+And right there.
+He's lifting the weights again.
+It's all of these clips are like a second long.
+So let's last one in nano banana paste the image in again for this prompt.
+I just added to also remove the play buttons for the image that seems to work when I'm screenshotting the actual video player from, you know, either Tik Tok or Instagram or in this case Twitter.
+All right, so we've got them over here.
+Click on animate and I mean I'm assuming he's just was trying.
+Yeah.
+All right, lifting the weight up and down.
+Let's just look one more look.
+Let's see.
+He was dry.
+Yeah.
+All right.
+That should be straightforward enough.
+So the man lifts the weights up and down the camera.
+The camera stays still.
+All right.
+Let's see how we did.
+Perfect.
+All right.
+Great.
+All right.
+Listen, we got all of our clips.
+So now I'm just going to download these one by one.
+This is where he was kind of talking in the video.
+That's fine.
+So I'm going to download these.
+We'll go into cap cut.
+And we'll just put them there.
+Step by step.
+And splice together our video.
+All right.
+So you can see I am inside of cap cut.
+I am not a video editing expert by any stretch.
+So use whatever tool you're comfortable with.
+This is how high edit my videos.
+So you can see I've got them all.
+I clicked on import and I just brought them all in.
+So what I'm going to do is just I'm not going to make you watch me do this, but I'm going to drag all of them one by one onto the canvas in order until we get to the end.
+And then we'll cut it up to make a 20 second clip.
+All right.
+So I've got them all on my timeline.
+You can see I have all the clips dragged on.
+They're just one right after the other.
+Now we have 55 seconds of footage.
+They got their video down to 20 seconds.
+Right.
+So we know the first clip was three seconds.
+I'm not going to spend an hour editing this video with you.
+But just to show you kind of how you could edit these.
+show you kind of how you can chop this up one two three so i'm gonna go to the three second mark
+until it looks weird so right there and then again i'm not a video editing expert but in cap cut i
+know my way around a little bit i'm gonna click on delete right so here's our hook we don't have
+that laugh that's some kind of sound effect we'd have to find but that's pretty good right there
+and again the source this is what i think actually looks i kind of wish i regenerated that
+but let's see how long yeah it's like barely two seconds so let's go back and again you don't have
+to do it like this specific this precise i just think there's something about this that looks a
+little silly but all right right there on two seconds again i'm just going to cut it to the
+right go back to our video
+this goes from five seconds to seven so that's about two seconds right there so the pacing on
+these videos is obviously very important for tiktok you know no one wants to sit and watch
+a video where each clip is like 10 seconds so these are very fast paced clips 20 seconds for
+this one let me cut that go back to this one so one thing i noticed about this clip
+is there's a zoomed in a little a little bit better i mean we could stretch this up
+just a little bit i just want to see how long and they were singing so that one's only literally
+only one second so again cap cut i just want to make sure there's nothing weird oh yeah this is
+where it's zoomed weird yeah that was the zoom one i'd probably redo that one too but let's just
+go it's only one second which is it's fine that he's zooming out a little bit and then we're
+going to zoom in a little bit all right on eight seconds there so let's just preview up to here
+so again they've got the music that's the longest clip by far
+all right pretty good pretty good so far it's actually not taking as long
+as i thought to edit this and again they've got the you know the caption on the screen there so
+this is going to be what is this singing eight nine five like
+a second and a half on this one so again i think you get the idea here you know if you want to fast
+forward a little bit by all means so this is going to go from eight to maybe nine and a half
+like this let's say how does this look right here one two all right pretty good there
+and again we don't have to do exactly
+well that was a full two seconds
+this is the one where it kind of looked weird after so let's end that on maybe up right there
+yeah that looks pretty good there so it's going to go there to boom boom pretty good
+all right so you i mean i think you get the the flow here the editing flow
+these are because we're just trying to copy this video basically just to show you
+how to do it well that's about a second
+and a half there is well
+thirteen and a half right there so let's see how that looks that transition goes yeah
+pretty good let's just keep i'm just going to guess that let's just do a second and a
+half kind of for each one so that's going to go one and a half just to kind of speed
+up our video here
+one and a half that one is the where he's talking definitely looks a little weird but
+that's all right one and a half
+let's clip this and then one and a half so ours is a little ours is twenty two seconds
+we could definitely trim something here let's say one two you get the idea right so we now
+we've got a twenty two seconds here so that's a little weird but it's all right and then
+second clip they added music they got him laughing in that first track and they only i think the only
+text they had so for the first 10 seconds very simple the divorce effect you can add that
+caption in tiktok obviously natively you can add it in cap cut as well but in terms of sourcing
+the images turning the images into videos it's just cling and then splicing it together as kind
+of the raw output here where you add music on top you add the caption that's generally the process
+i mean this looks very very very close to the original it took me maybe 30 minutes beginning
+to end we'll talk about you know in this community trying to automate bits and pieces of this but if
+you're looking to do it the manual way or hire someone to do it
+you can do it in the manual way you can do it in the manual way you can do it in the
+manual way you can do it in the manual way you can do it in the manual way you can do it in the
+manual way the manual way this is how you do

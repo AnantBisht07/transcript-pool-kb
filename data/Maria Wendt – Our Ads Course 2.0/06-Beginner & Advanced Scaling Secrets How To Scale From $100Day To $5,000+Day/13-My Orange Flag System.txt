@@ -1,0 +1,186 @@
+# language=en
+# probability=1.0000
+
+All right, so I want to show you something.
+It's the thing that me and my sister Sophia came up with
+to help us work in the ad accounts together.
+We didn't start implementing this
+till we were about $5,000 a day.
+So if that's you, you can watch this.
+I think it'd be helpful.
+If not, you can also watch it
+and just see what's in store for you
+as you scale to $5,000 a day.
+But basically we needed to come up with a system
+where she could check and monitor
+all the campaigns that we have going on
+and I could just quickly, very quickly skim
+the ones that needed attention, all right?
+And so I'm not checking all 80 campaigns a day.
+She is, and then I will skim the ones
+that she tells me to look at, all right?
+So these are kind of the rules of our Orange Flag system, okay?
+So I will assign it to her based on naming conventions.
+Her nickname's Bia.
+So I nickname Bia and these are all the ones
+that she's supposed to check, all right?
+The ones that, okay, so when I launch a new campaign,
+it's automatically assigned to me
+until it reaches break-even point
+and then I assign it to her.
+I assign it to Bia, okay, all new campaigns.
+So some are assigned to me, but she checks all the ones
+that have at least reached break-even point, all right?
+So we'll just look at this one.
+Basically, these are the rules of the Orange Flag.
+Look, sort by amount spent, okay?
+And then, so she's starting with the one
+that spends the most to first.
+So it's this one, then she goes in
+and, okay, start by looking at a 30-day window,
+last 30 days.
+So last 30 days.
+This campaign is at a 1.41, so then she moves on.
+If the return on ad spend is a 1.25 or higher
+within the 30-day period, move on to the next campaign.
+Now, we decided 1.25 is good enough for us, okay?
+At this level of scale, 1.25 or higher
+within the 30-day window.
+Now, again, at this level of scale,
+you wanna be looking at a 30-day window if possible,
+all right?
+So you really average it out.
+That is what we have realized is, like,
+you need to expand that more and more as you scale
+because, again, the high days and the low days
+are so drastic at this level.
+We wanna keep our ads on as long as possible,
+and so expanding it to a 30-day window
+has really helped us, okay?
+So if it's above a 1.25 or higher within the 30-day window,
+move on to the next campaign, all right?
+So this one is a 1.41, so we will move on
+to the next campaign because this is great.
+This is one that, at scale, is doing very well for us,
+and so we obviously wanna keep it on, okay?
+So let's see if it's under 1.25,
+then select the last 14 days, all right?
+So let's just say this was, like, a 1.1, okay?
+She would do this next step.
+If the return on ad spend is under the criteria
+that I set for her, which is 1.25,
+select the last 14 days and see if the return,
+okay?
+If the return on ad spend is trending higher or lower,
+okay, so we're saying for purpose of this example
+that this is a 1.1, let's look at the last 14 days
+because what I want her to do is see
+is this campaign improving over time,
+like improving recently or getting worse recently?
+So then we shorten the window from the last 30 days
+to the last 14 days, and this is a good,
+this is a good example for you guys
+to just, on how to optimize campaigns in general.
+You can kind of just see.
+You don't have to do this.
+I guess this is good for everyone to watch
+because you don't have to do this at scale.
+You can do this for every campaign.
+Look to see if it's trending higher or lower.
+So this one now, it's trending to a,
+let's just say it's at a 1.89, so it's trending up, all right?
+So if it's trending higher in the last 14 days, move on,
+meaning it's probably performance is probably getting better,
+and so over time, this return on ad spend will go up, all right?
+Now, if it's trending lower, orange flag it,
+meaning Rose needs to look at it.
+All right, so if this had been, in our example, it was a 1.1,
+and then let's say it had gone down to a 0.9,
+so it was below break-even, then Rose flags it, all right?
+So then this is where she would put it.
+She would say, okay, campaign ID 49,
+so she'd say ID 49, the name.
+She can just copy it.
+She just copies it here.
+Rose looks at it.
+Date she flagged.
+She flagged it, all right?
+So she flagged it.
+Let's just say it's September 10th, okay?
+So she flagged it there,
+and then she would put the current return on ad spend,
+which was, we said, let's say it was a 0.9, okay?
+Oops.
+Okay, 0.9.
+Now she's gonna update this every day.
+This is one that she's going to heavily monitor every day, all right?
+Check your orange flags every day using the last 30 days.
+Now you go back to the 30 days
+because you want to get the full picture again.
+So then we go back to the 30 days,
+and monitor the return on ad spend
+to see if it gets higher or lower, okay?
+So we're seeing if it's getting better or worse, all right?
+If at any point it reaches the 1.25 return on ad spend
+in the last 30 days,
+remove it from the orange flag list, all right?
+So if it gets better,
+she's gonna monitor this basically for another 30 days, all right?
+So, and I also check this too
+to make sure things aren't getting out of hand.
+But if it becomes above our starting point,
+our starting criteria of 1.25 in 30 days,
+she can take it off the list, all right?
+Now, if at any point, and she gets to make this call,
+I don't even have to do it,
+but if at any point a campaign is below a 0.75 return on ad spend,
+in the 30-day window, we turn it off, all right?
+So we say, all right, this one needs to get turned off.
+It's not good, we need to just, she will turn it off.
+I don't even need to check it
+because that's one that I would turn off, all right?
+Now.
+If, let's say I'm checking this and I see it's a 0.9, all right?
+I'm gonna start looking at some things
+to see if it's getting better or worse over time
+and if it should go off, all right?
+Now, the other rule of this that I don't see is
+if this is on, let's say this is at like,
+it never gets to a 0.75, but it never gets to 1.25.
+It stays somewhere in the middle.
+So like, let's say it just stays at like
+hovering around the 0.9 or the one,
+barely breaking even.
+Then for 30 days, it gets turned off, all right?
+So if it never reaches the 1.25 after she flags it,
+so that would be October 10th, this would get turned off,
+all right, and then she would archive it.
+So then we know, okay, this one got turned off, okay?
+So that's kind of our system.
+It seems a little complicated,
+but if you just follow these rules,
+this will be linked down below for you guys.
+If you just follow these rules, that's how we do it.
+Basically, we like to keep it on as long as possible,
+unless it gets to be a 0.75 or lower,
+we turn it off,
+because we don't want to be losing that much money.
+But if it's 0.9, and then it gets up to one,
+and then it gets up to 1.1,
+we'll give it another solid 30 days
+to see if it can hit that 1.25 benchmark
+that we have for ourselves,
+because sometimes it does,
+and a lot of times it does improve.
+So we want to give it as much time as humanly possible,
+because we hate turning ads off around here.
+That's our motto is we hate turning ads off.
+Obviously, we will if we have to.
+But this has just really helped us
+keep track of the AD campaigns,
+because it does get really messy.
+People don't like how messy it gets, but it really does.
+If you want to scale, it's not pretty.
+It's not like you have one pretty little campaign
+spending $5,000 a day.
+All right, so this is kind of our system for this.

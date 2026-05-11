@@ -1,0 +1,67 @@
+# language=en
+# probability=0.9990
+
+Hey, in this video, I'm going to walk you through how to get the lead gen template up and running inside of your Replit account.
+So I'm on the walkthrough page here and you can see at the bottom under resources, we have this zip file.
+So if you click on this, you're going to be prompted to download this zip file.
+So click on the download button and that'll create the zip file somewhere on your computer.
+So once that is done, you want to go into Replit and you want to click on import code or design.
+And then you want to go to zip file and then you want to go choose zip file or drag here.
+So go grab the zip file that you just downloaded.
+So you can see I've imported mine here.
+You can give yours a name if you want.
+Google Maps lead agent.
+Keep it set to private if you don't want anyone else to have access and then click on import from zip.
+This will take a minute to get it uploaded into your Replit.
+So it says app created successfully.
+Then click on view app.
+It's going to open that up in a new page.
+It's going to try to initialize the app.
+You can try clicking the green button.
+That doesn't always work.
+So in the chat on the left, just say, please initialize this app and then send that off to the Replit agent.
+And it's going to take a few minutes here to get this up and running.
+All right.
+So you can see the app has been initialized.
+Now, the only API key we need to add is the Appify key.
+So you can just, again, chat with Replit.
+Okay, great.
+Can you please help me add my API key for Appify?
+And then send that off.
+And just to reiterate, any issues that you run into with the app, potentially any changes you want to make, just chat with the Replit agent.
+This is using Claude 4.5.
+So it should be able to help you out, troubleshoot any issues.
+So you can see, please provide your API token for Appify.
+So I'm going to grab mine off screen and paste it in.
+All right.
+I've pasted mine in.
+I'm going to click on continue.
+And then Replit is going to get to work.
+All right.
+So it says my API key has been added and the app has been restarted.
+You're all set to start finding business leads from Google Maps.
+So you can come up here just to be sure and refresh this button.
+Now, the way to test it, obviously, is put in a keyword like plumber, enter a city and a state.
+And if you're just testing it, you really can just test it with one result and then click on find my leads.
+It's going to say.
+That it's searching Google Maps and that just came back.
+So that actually did take a little bit longer than I thought it would take.
+But we have our result back.
+We can click into it, test the functionality.
+We can save the lead there, unsave it.
+It will go into our lead database.
+It will go into our history.
+So now we have it running up and running.
+And let me just show you the Appify scraper we're using for the cost.
+So here is the Appify scraper that we're using for this.
+I'll try to leave a link below this video.
+Just.
+So you have it for reference.
+You can see the pricing up here, depending on what your plan is.
+It's basically four bucks for every thousand places that you scrape.
+But that's how you get this set up inside your account.
+Again, if you want to make improvements, if you want to make changes, if you're running into any issues,
+you don't need to come into the group and post questions.
+You should be able to just chat directly with the agent inside of Replit.
+It will help you troubleshoot.
+It'll help you make changes.

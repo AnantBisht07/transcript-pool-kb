@@ -1,0 +1,123 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I'm going to show you how to get the MetaAds bulk uploader tool
+up and running in your Replit.
+Now, before I begin, you're going to use this tool.
+You're going to need your MetaAds access token.
+I'll talk about that in a little bit, but I just want to flag this at the very beginning
+because obviously we're using your Meta account and the Meta API.
+But anyway, for the Replit setup, what you'll notice is at the bottom of the Replit setup
+page, there is this zip file.
+You want to click on that and you want to download that zip file to your computer.
+All right.
+Once that is done, go into your Replit account.
+I'm going to click on import code or design.
+I'm going to click on zip file and I'm going to go grab that zip file from my computer.
+All right.
+So you can see it's uploaded right here.
+Give your Replit a name and then click on import from zip.
+So it's going to start the import process.
+All right.
+That was quick.
+I'm going to click on view app.
+All right.
+Next, I'm going to go back into school and you can see I have this initial prompt for
+Replit.
+So just copy and paste this entire thing on your clipboard.
+Go back to the Replit agent and paste that in like this.
+Okay.
+And click on send.
+So this should allow the Replit agent to get this app up and running inside your account.
+So give it a few minutes to work.
+All right.
+So that took about a minute or two.
+You can see Replit is loading that app.
+Now in my account and you can see it's now fully configured.
+Now there is setup required, obviously, to connect this to your meta ads API.
+Now, let me say again, going back into the school community.
+So I am in the classroom here.
+I am in setup guides and you can see there's a video here on how to create your meta ads
+access token.
+So number one, if you have not done this yet, you need to do this and take your time.
+This is definitely a.
+10 or 15 minute process.
+Meta does not make it easy, but by the end of this guide, you will have number one, an
+app in your developer account.
+And most importantly, you'll have an access token.
+Now, before we paste that access token in, and if you've already done this step for a
+different build in here, you already have an app in your meta account.
+We need to do one more step again.
+After.
+This process has been completed.
+And what we need to do is we need to go find our app and just publish it.
+So give me a second.
+All right.
+So where I am right now is developers.facebook.com backslash apps, right?
+So these are all the apps that I've created.
+And again, if you followed this guide, you should have an app in your account over here.
+Now, let me just show you the one that I've already published, and then I'll publish a
+different one from scratch.
+So let me click into this ads API.
+Now, when I click in here, what you'll notice on the left-hand side is it says that it's
+published.
+Okay.
+And that's the extra step we need for your app in order for it to work over here.
+We need to publish this app.
+Now, the good news is this is not a very difficult process.
+So let me do it again with a completely different app that is not yet published.
+So let me do it with this scale 2.0.
+So again, this is an app in my account that has not been published yet.
+So let me click into it.
+Now.
+What you want to do at the bottom is under app settings.
+What you want to do is click on basic.
+Now, what we need to do annoyingly is add a privacy policy URL to our app.
+Again, it's, it's not that big of a deal.
+It's actually quite easy.
+And let me just show you an example of the one that I used.
+You can use this as a Google doc and in the replet setup page, I provide a copy of this
+in here.
+So if you open this up.
+You can just copy and paste this into your own Google doc, obviously change information
+about your contact and maybe some of the details here, but overall, this will work just fine.
+So what I've done is again, this is my privacy policy under share.
+What I did is I changed this to any one with link and this general access settings that
+I copied the link and I went back to this privacy policy URL and I pasted it in right
+there.
+And then at the bottom, I clicked on save changes.
+Right?
+So now my app has a privacy policy URL.
+So we need this in order to publish the app.
+So again, I know that went a little fast, but back in the replet setup guide, if you
+click on this, what you can do is just copy and paste this into a new Google doc, right?
+Paste it in.
+You can change the details here and definitely the email address.
+Go to share for general access, go to anyone with link, click on copy link, and that's
+the URL.
+You can paste in as your privacy policy URL.
+All right.
+So I've got my privacy policy URL and I've saved my changes.
+Now what you need to do is actually publish this app.
+That's the entire goal of this step.
+So you can see, I have this published tab over here, click on that.
+And then on the bottom right, you'll see published.
+So click on that and there you go.
+Your app was successfully published, click on done.
+And now you can see over here that my app is showing as published.
+So now if you followed this guide, you should have an app in your meta account.
+You should have an access token that hopefully you save somewhere.
+If you followed this video and now we have published that app.
+So now what we need to do is just take our access token and go back into replica.
+So I am back and I can close this just by going like that.
+I'm back in the bulk uploader.
+I am in my settings over here.
+And this is where you need to paste in your token.
+So I'm going to paste mine in and when you paste it in, make sure you paste in the whole token.
+I left some off by mistake.
+So let me repaste the whole token in like that.
+Click on save.
+All right, there you go.
+So now what you should see is your ad account.
+So there's my ad account which is connected to this Facebook page.
+Now we're going to click on settings saved and now this is connected to our meta API.

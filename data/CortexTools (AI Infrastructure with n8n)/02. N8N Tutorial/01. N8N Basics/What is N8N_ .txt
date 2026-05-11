@@ -1,0 +1,283 @@
+# language=en
+# probability=0.9985
+
+All right, hey guys, in this video, I wanted to break down a question that I've seen a
+ton of you guys been asking recently, and that basically is how do I even use N8n in
+the first place?
+Now, if you're a beginner, this is going to be a very, very helpful video for you.
+If you're somebody who already has the basics down for this, and you feel pretty confident
+about this, then I wouldn't really worry too much about watching this video.
+But if you're a complete beginner to AI automation, to building N8n workflows, I'd highly recommend
+watching this video because I'm going to go step by step and just kind of show you how
+this whole process works and basically how to actually start getting into N8n, how to
+use the software, how the interface looks, and just kind of going a brief overview basically
+of it.
+So without further ado, let's show you guys how to get started with it.
+So the first thing you're going to want to do is if you don't have an N8n account yet,
+you're going to want to create one.
+There's two main ways to go about doing that.
+The first way is by using N8n itself and using their proprietary service, which I'm going
+to have a link for in this module.
+Just click that link and you'll be taken to a page that looks something like this one.
+And then you'll basically just hit the get started for free button.
+You do get a 14 day free trial when you use that link.
+Also, it is an affiliate link and it does go to support more videos like this for the
+channel, for the actual school community and everything.
+So if you're interested in supporting us and obviously continuing this group,
+I'd highly recommend using that link in the module.
+But basically you'll click that link and you'll be brought to a page that looks like this.
+You'll go through their whole signup process here, which will take you obviously this
+page, full name, company, email, confirm email address, password, account name, and
+then you start your 14 day free trial.
+And that's pretty much all you have to do.
+There is a second way of doing this, and that's going to be through hosting or another self
+hosted option.
+If you've been looking into N8n, you've probably heard of self hosting.
+You can do a couple of different options.
+These, in my opinion, are very good for saving money, but you do need to be a little bit tech
+savvy in order to actually get started with them.
+You're going to have to update your own server.
+You have to set all the parameters for your own server and even though it is done through some of these
+other platforms, it is still a little bit difficult to run.
+We'll probably make a video in the future that showcases kind of how that works and how to do that.
+But if just for this video, I would highly recommend if you're just getting started, just go through
+N8n's own service.
+a lot of this, which lets you do pretty much everything you can think of. So you don't have
+to worry too much about not being able to do certain things or, you know, having restrictions
+on certain features. Um, this will work for everything. So I wouldn't worry too much about
+that. But once you make an account, you'll be taken to this page right here, which is basically
+going to be the innate and start page workflow page. The homepage is a bunch of different things.
+You can call this place. We'll just call it the homepage for now. This is what you'll see. You
+won't see all these workflows. These are my workflows that I have loaded right here. But if
+you want to go even deeper here, um, we're going to kind of go step-by-step and show you everything
+inside of this page and show you how it works. Now let's first start with the left side here,
+uh, which is the overview page, the homepage that is currently the place that we're at right now
+above that, you're going to see this little plus icon here. If you click on that, that'll give you
+a couple of options that you can choose from. You have the workflow option, the credentials option,
+or the project.
+And these are basically just how you're going to get started with creating your automations or
+creating your NAN workflows. This is one example of how you can do that. There's also this orange
+button over here that says create workflow, which you can also click to start your own workflow,
+as well as a dropdown. If you need to create any credentials. Now going down here, we have
+the projects tab. This is where you're going to see different objects that you can work in. Um,
+projects are basically how NAN separate each instance. So workflows are these things right
+here that you can see.
+And the actual project that it's in is the over encompassing. Think of it like a folder, basically
+that they keep everything inside of. So that's just kind of just how they organize it, um, and
+keep everything straight. And you could add new projects here, add team members to your project
+and basically go about doing that. Um, as you can see my project here, you can name it, add project
+members and do all that fun stuff. Now, going back to the personal page though, as you can see,
+a couple more options down here, we have the admin panel. This is basically where you're just going
+to be controlling a lot of the specific settings for your NAN workspace, changing your preferences,
+right? Managing your workspace and just doing kind of basic things like that. More than likely,
+you're not going to have to worry too much about this, um, for any specific reason up next here
+is templates. This is actually just going to be pretty much, uh, the actual template store that
+NAN has as a proprietary template store, which can be very helpful. Um, the templates in it
+aren't very good, but they are community generated. Um, and it's kind of an interesting place to go.
+You can maybe even get ideas for a potential automations that you want to build yourself. Or
+if you find something that thinks, you know, you think needs improvement, you can always go through
+the template store and see what they have there. Now, next thing here are going to be variables.
+Again, this is not really something that most of you are going to need to worry about. I wouldn't
+really worry about touching that. Um, it's basically, as you can see here, if I click
+into it, you can add variables, but it's only available on the pro plan. And it's basically
+just how you can store and access data across different workflows.
+I've gotten into that level of sophistication with automations, nor has people that I've known
+in this industry for now, like six, seven plus years. Most people are not using variables. Um,
+it's just not that necessary, but this is something that you can access and check all
+of your variables, um, on those higher plans. Now in the insights page, this is just going to
+give you basically some insights into what your productions and what your automations are doing.
+Um, once again, this is an upgraded feature. So you won't be able to access this on a basic plan.
+Just you guys are aware of that. There's the help page
+where you can get help. And then there's updates, which is basically where the updates come in. Any
+new features that are added, any new updates that happen, um, will be presented in the updates tab.
+As you can see, we're on the current version here. And again, in the far future, this will probably
+be much, much more updated, but we're on 1.9, 4.1 also, and it gets updated on pretty much
+a weekly basis. So this will be on a rolling thing. And that's kind of what I was talking
+about with self-hosting earlier too, is that this is done completely for you. But if you're
+self-hosting, you have to do these updates on your own.
+By yourself every single time, which can get a little bit, uh, annoying to say the least,
+but that's pretty much the overall thing. If you want to change the look of your NN or mess with
+your profile, it's going to be in the bottom left corner down here. Um, but most of you are
+probably worried about this page, which is going to be your workflows page. Now I'm going to show
+you guys how to actually get started with creating your very first workflow, as well as how to import
+the AI automation templates that we have inside the school community. So first thing you want to do
+is create workflow button, which will take you into the workflow page. This is what you should
+see. It should be a completely blank workflow. There's nothing else on here and you can start
+obviously adding your first steps, creating your automations and doing all of that.
+But before we go about doing that, I just want to show you guys really quick. If you want to
+import your AI automations that you have inside of our school community, you go up to the top
+three dots here, click on these three dots, and then either import from URL or import from file.
+We recommend importing from file since you're going to be uploading a JSON file. It's just going
+to be the easiest way to go about doing that. And it's going to get things inside of your,
+at an instance, uh, in the fastest possible way. Now there's also a color, a couple of
+other options that I want to go over here. You can re aim your workflow by clicking this. You
+can also double click the aim up here. If you want to rename, there's also the download button.
+If you want to download a workflow you've created, and then obviously give it as a template to
+somebody else or use it as a template. Um, you just hit that download button there, and then
+hit option, which obviously duplicates the workflow. Um, but let's kind of break down each
+of these things inside of this screen, just to show you how all of this works, save button,
+very obvious what that does. It saves the workflow. Make sure you don't lose any of your
+progress. The share button is going to share a shareable link to other people for this workflow.
+So that way they can access it and you can give editing permissions and, you know, let people look
+at it or let people edit it, um, outside of your own organization, which is kind of helpful. And
+then there's this little
+toggle switch here, which is the inactive or active toggle switch. This only is going to be
+active once you have a actual automation or at least a trigger would in place, um, to have the
+automation be ready to be active. So that's kind of what that does right there. Um, and, and
+basically we have the editor option and the executions option, uh, executions is just referring
+to how many times the workflow has actually gone through with an execution. It shows us all the
+data, all the features, if there were any
+issues and just kind of gives us a kind of insight into how that works, which can be pretty helpful.
+Now, next up here, we have the actual left side, which hasn't really changed much. As you can see
+here, this is all the same. You can even minimize that if you want some more breathing room. And
+then pretty much the last part on these sidebars are the actual names up here. You can go in here
+and name your, you know, a workflow, whatever you would like to name it, and then even add a tags to
+it. If you want to organize even more. And then basically we have this part, which is probably
+what most of you are concerned about, which is.
+The first step. So we'll click on this ad first step button, which will pop out this little menu
+right over here. And this is basically going to be the, what triggers this workflow button. They
+give you kind of a very helpful guide here. Let me actually name this workflow real quick. So we
+stopped getting that air. Um, but basically this kind of gives you a very helpful guide on what you
+can do next inside of your NAN instance. And it kind of shows you the actual progression of,
+you know, what you want to do when it comes to building AI automations.
+So we're going to go ahead and click on this trigger manually option, which is kind of intuitive,
+which is pretty helpful, but they have the obviously a couple of options that we can choose from.
+They have the trigger manually option, the on of app event option, the on a schedule option on web
+hook call on form generation, or any of these other options. Most of you are probably going to be
+using either the on chat message or the trigger manually option. I'm going to show you an example
+of what happens when I click on this trigger manually option. I click it and boom, just like
+that. We have our very first, what are called.
+My NAN instance. And what it node basically does is it basically acts as an individual step
+inside of the automation that then moves on to the next part of the automation, you know,
+and so on and so forth. Right. Um, it basically just kind of gives us these individual steps
+that we can make edits to, and obviously start messing around with, as you can see here,
+there's a little option right here next to this, that says test workflow. I click on test workflow.
+As you can see, we'll get a green check mark here and it says in the bottom, right? Workflow
+executed successfully, which is pretty good news considering the fact that again, there's nothing
+else in here, but obviously the trigger step, which has triggered successfully, which is good.
+That's what we want it to do. Now, what things you can do to actually edit these nodes is by
+double clicking on them, which will pop up this page right here. Now this might look somewhat
+complicated, but I promise you it's very, very easy. I'm going to show you step-by-step how to
+kind of understand this because most of your time in NAN is going to be spent inside of editing these
+nodes. As you can see, we have two specific tabs here. We have a settings tab and a parameters tab.
+Also, there's this little disclaimer here that says that this note is where the workflow
+execution starts, just to give you some context as to what the note is actually doing kind of
+helpful. Now, inside of this, we can start messing around with things. We can add individual notes
+to this node to tell people what the node actually does, which in this case, it triggers it. And then
+there's also the ability to display the note outside of this, which just kind of helps the
+overall context and understanding what this does. Now, one of the things that I really,
+really want to be clear about, because I see a ton of people make this mistake, is that when
+you're trying to test your workflow, there's two ways you can go about testing. And I'd highly
+recommend do not press this test workflow button until your workflow is fully complete. If you do
+that, it could cause some issues and errors, and it's just probably better to test your whole
+workflow once it's actually fully built out. But in the meantime, what you want to do is click on
+this test step button right here, which may test the individual step that you are in.
+That way, it doesn't test the entire workflow and activate every single node over and over and over
+again. You just want to test individual steps one step at a time before going on to the next one. It
+just makes things a little bit easier and less of a headache at the end of it. But now that we have
+our first trigger step here, what we could do is add our next step, which can be just about
+anything, right? AI agents, applications, different coding flows, data transformation. As you can see,
+any of this here, it's pretty easy to do. But one of the things we'll do, just to show you as
+an example, is we'll start adding an AI agent. And this is their AI tab. And that's another thing
+that's kind of nice about the sidebar here is that it basically kind of guides you through each of
+these nodes and adding them into it, which honestly, in my opinion, is a huge, huge plus,
+especially if you're brand new to the software and you've never used it before. Also, there's this
+new AI templates option, which is really cool. I might make a video on that in the future where
+you can actually now officially use artificial intelligence to build your own AI automations
+and kind of do that, which is just incredibly helpful.
+But let's add our AI agent node by clicking on it. And as you can see, it'll pop up this screen
+right here. But I'm going to go back to the main NAN instance just to kind of show you. As you can
+see here, it actually ended up adding a trigger completely for me, which is going to be the chat
+message receive trigger. I haven't really showed you guys how to use this yet. So let me kind of
+give you an example of how this works. Basically, inside of the chat, you're going to see this
+little thing at the bottom here that says open chat. You can click on the open chat button,
+and then you basically get a chat box, which
+basically works like any other chat box you've ever used. It's kind of a good example for this.
+It's like chat GBT, right? This is basically how you're kind of telling the AI agent what it should
+do and what you want it to do. And that's kind of one example. One of the better examples that
+I can give you, though, is going into the AI agent itself. And now this might look complicated.
+You're going to see some JSON here. You're going to see some other things in the input here. As
+far as the input goes, one of the biggest things about NAN is using data from a previous
+nodes and keeping a continuity of that. And that's kind of what this is right here.
+So as you can see here, and actually, I just realized I deleted that. So let's add a quick
+little trigger here. We'll do a trigger on chat message and then connect that to the AI agent,
+which by the way, if you want to connect stuff, you just basically hold on this little circle
+here, and then you can drag and connect it to any part of the instance, which is pretty helpful.
+But now that we have this chat message here, I can go into my AI agent, execute the previous node.
+I'll just say something like, hello.
+Hit the enter button. And once I hit the enter button, that chat message will then load through
+and it'll say, hello, right? What I can do is go into the AI agent. I can look at my input and it
+says when chat message receive variables and context, and then inside of the variables and
+context, it actually tells me what kind of went on inside of that note, right? It said when it
+happened, what the execution time was, if there was any other metadata that might be important
+to that. Um, and what we can do with this, because this could be really important. Usually
+AI agents are immediately on the other side of this. Let's say we might have something in the
+middle here. And just for an example, sake, let's say we have an HTTP, an HTTP request. Sorry about
+that. I know this is getting a little complicated very quickly. Don't worry. We have full video
+tutorials on how to build every automation. So if you're think this is getting too complicated,
+I'm just kind of starting to expand our overall understanding. So just try to stay with me.
+Don't be afraid to rewatch this video multiple times too. It can help a lot to get a fresh set
+of eyes on something. If you take a little break and
+come back to it, but as you can see here, this is our HTTP request. Um, and usually these are used
+to access all different kinds of APIs out there for different services, right? 11 labs. Hey,
+Jen, uh, content creation sources, cling, you know, these different, uh, AI sources. You can
+basically use this to get data. And then what we can do is inside of the AI agent from that input,
+we'll, you know, execute the previous node. Let's um, I don't really have an exact example that I
+can use right here, but
+let's just say for example, that inside of this input, we wanted to get a AI video code, right?
+Or something like that. Cause you're not outputting necessarily exact data here. You're going to take
+that input and put it into the prompt user message and the Jason here. Um, and then instead of doing
+this to what you want to, when you're using AI agents, you'd want to switch out of this connected
+chat trigger mode and do the defined below. So that way you can kind of give an exact prompt
+that you want the AI agent to function with.
+That way it will continuously do that every single time. And it will have a consistent
+prompt that it sticks with. So let's just say for this example, uh, please use, um,
+normal language and write me a poem or something like that. Right. It doesn't have to be too,
+too complicated. Um, and then basically what it will do is if we go outside of that,
+that is the prompt that we've given it. There might be some other things we have to do here.
+Let me double check here. I don't believe so. Let's test this step really quick though.
+Let's actually get rid of this HTTP request just cause for the sake of this video. Um, it looks
+like we might need to require a specific output here, which we can test this step on. Nope. That's
+not it. So, um, basically again, in the full built out automations, you would see what would
+be happening here where we can add options, which is like properties and basically see how the AI
+automation actually starts working with that prompt now. Oh, wait, that was the issue guys.
+Come on rookie mistake here. We didn't have a chat model yet.
+The agent obviously needs an AI brain, right? It needs something to function with. One of the
+best ways you can go about doing that is adding a chat model, which basically you can choose from
+all these different chat models they have here. There's also the ability to use open router,
+which is kind of helpful if you have a specific AI model that you want to access, but it's not
+as easy to access. You can use open router. I recommend just going with your open AI account,
+uh, you know, create your credentials here. Oh, access it on open.com. I believe you can go on
+there, get your API keys instead of the credential.
+It's very, very easy to do. They kind of walk you through it. And there's also really good
+documentation that open AI provides that you can go through. But basically once you have a model
+set up to this, as you can see, now I have my AI agent connected to my open AI chat model.
+Uh, there's also these two other things here called memory and tools. And inside of here,
+I wouldn't really worry too much about this yet. We'll go over how to be a little bit more
+sophisticated with those in the future, as far as why we would want to add memory or which tools
+we want to add to this. But for the sake of this, we're just having it right. A very simple,
+simple poem. So we'll just have a simple data transformation node here just to kind of output
+the data. And then basically we'll just have something like, and we can do any of these here,
+convert data, extract data, edit image, all this fun stuff. Actually, what might be better here is
+honestly adding just a simple Gmail node. Um, just to kind of send me an email, just show you a quick
+example here. Uh, basically we'll add a Gmail node and it will send us a message. I'll add my
+Gmail certification.
+My email account, all that stuff. I don't want to do it on video. Cause there's some private
+info in there that obviously I don't want to expose. Um, but basically the AI agent will
+write this poem. And then at the end of this, it will send it to my Gmail. This is the most
+simple, like example of how an AI agent works. So obviously if that's not insanely impressive,
+um, I get it. It isn't, but I'm trying to show just very basic function of how this works and
+kind of how you would create a AI agent or just a flow like this.
+Um,
+to do things right. So on chat message receive, we'll say something like, uh, please start prompt.
+And then once you send that message, it'll send it to the AI agent, which will then use this
+prompt to write the poem, which will then flow from the chat GBT. And it will call the chat GBT
+API to complete a prompt, which will then send us an email with a poem. And it's pretty much,
+that's the basics, right? That is the basics of how to build agents inside of an, and how to
+actually get started with that. And then the overview of the features and pretty much everything
+you could need to know about the just absolute bare bones when it comes to how to use an eight net.
+Hopefully this video was helpful. If you guys have questions, make sure to leave them in the
+community or in the comments, depending on where I'm posting this video. And hopefully you guys
+have a much better idea of how to use this, especially if you're a complete beginner in,
+and even if you're not, and even if you're not a beginner, hopefully this made things a little
+bit easier.

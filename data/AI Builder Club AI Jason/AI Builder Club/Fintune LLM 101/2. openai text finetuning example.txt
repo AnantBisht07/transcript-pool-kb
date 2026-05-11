@@ -1,0 +1,157 @@
+# language=en
+# probability=0.9971
+
+So now we'll see an example of how fine-tuning works with OpenAI.
+We'll see what kind of data set is required for fine-tuning.
+And then we'll fine-tune a model, send a request to OpenAI.
+And then we'll do inference with the fine-tuned model.
+So in this case, if you want to read more about how fine-tuning works,
+you can go to OpenAI and understand it more in depth.
+But now we'll see a live example of how it works.
+So we'll install OpenAI pip package.
+We'll import decline.
+And we'll import some other packages to get the packages.
+So let's see.
+I'll explain this code a little bit later.
+Also, I've uploaded a data set called pirate-convo.
+So basically what I'm trying to do now is we'll use GPT-4 mini as a base model,
+instruct model, and then we'll fine-tune it to perform like a pirate, like a better pirate.
+So let's load the data set and see how many data we have.
+We have 494 data points.
+And each data point looks like this, where we'll have messages
+and then three different keys inside it.
+One is...
+a system prompt, which is just your AIS system that talks like a pirate.
+And then we'll have a question.
+And then it will respond something like a pirate in this case.
+And yeah, let's see.
+Also, we need to check the data format.
+So this is, this code basically is taken directly from the cookbook.
+So the thing is when we send the request to back OpenAI, the data
+needs to be in a proper format.
+We need to send the file.
+And this code basically validates where the file is correct.
+So the validation just ensures that you have a message key over
+here.
+You have a system prompt, you have user prompt, also you have an assistant prompt.
+So certain validation is required, which is exactly taken from OpenAI cookbook.
+And then you should run this before you send it to OpenAI.
+Otherwise your job will fail and it is not a good thing.
+So let's check it.
+In our case, no errors found.
+If there is an error, it will give you the error.
+Now let's take the OpenAI API key, put it over here, initiate the client,
+and then we'll upload this pirate.conf.json file for fine tuning purpose.
+To OpenAI.
+So this is the API you use client files create, and it will upload the data set.
+And it will give you a file object.
+This file object contains the file ID, the memory, the size of the file, when
+it was created, the timestamp, the file name, and a few other details.
+So it is already processed.
+Now, what we'll do is to launch the job, basically we'll need to go to client.
+We'll just do client fine tuning jobs for create.
+Here.
+We'll set the file ID, which is basically this, and we'll just
+take it from file object dot ID.
+We'll also specify the base model, the instruct model that we need to use, and
+we can also set the hyper parameters.
+So in this case, either you can let OpenAI decide what kind of hyper
+parameters you want, or you can set it by yourself.
+So in this case, we just have three available options.
+Epochs, learning rate multiplier, and batch size.
+So Epochs basically explains how many iterations you want OpenAI to
+perform across all your data sets.
+So let's say if you have 400 data points.
+And if you set any Epochs equals to two, then what we'll do, it will process
+400 data points once, basically fine tune it using all of those four data points,
+and then do it again, two times.
+If you set it to three, it will do it three times.
+Batch size is something related to our machine, how these models are trained.
+So basically at a time during forward and backward pass, what, how many
+data points it should consider.
+So by default, it is set to auto and internally OpenAI can set it based
+on how many data points we have.
+Learning rate multiplier basically explains how frequently or how much
+changes you want inside your model to have the, when you actually do fine
+tuning or any model training, there are gradients that updates your model weights.
+Learning rate multiplier defines how much value of that gradient you should
+consider when you're doing a backward pass to update the model weights.
+So these are very technical.
+You can go over them, but overall, if you just want to, for fine tune it,
+you can just say specify the file.
+You can specify the model and then go with it.
+So this case will submit a job to OpenAI and we'll get these details.
+So this details contain the ID of the fine tuning job.
+When was it created?
+And later on right now, there is no error, but you can retrieve the ID using the
+job.id to see if there are any errors or not.
+So right now there are no errors and internally it has set to learning rate
+multiplier as one pointed and batch size as one.
+Also to get the OpenAPI key, you can go to platform OpenAI and here
+you can select create a new API key.
+So in this case we have specified, okay, this is the base model.
+Fine tuning job is running some organization ID is there and we have a training file.
+We can also specify a validation file if you want and check how good the
+performance is OpenAI will give you the matrix.
+So let's run this again and see it is still work in progress and to see if your
+model is fine tuned or not, when you retrieve the job, you'll see whether you
+have a fine tuned model name or not.
+In this case, it's none, but that means the model is still in process.
+And to see if it is still in process or what is the current situation, you can go
+to the platform and here you'll see, this is the recent job that we have triggered.
+So.
+Okay.
+In this case, it is validating the file.
+Basically what I've seen is validating file doesn't take a lot of time, but in
+this case, OpenAI has queued your job and it will start training your job once it's
+your chance basically, because a lot of requests are coming to OpenAI servers
+and your job is still pending.
+So they might be doing some sort of priorities prioritization, or they might
+have some sort of priority queue that decides when your job should run.
+So it's not, it should not take a lot of our time, but it will start off for a few
+minutes and then training depends upon how many data points you've hired for you.
+So in this case, I've.
+Already trained one of them last night and we'll see how it performs.
+So if you go, once your model is trained, you will see something like this and you'll
+also get the output model.
+This is the fine tune model, which you'll use to trigger the backend for OpenAI for
+inference.
+So let's go over here and see if it's still running.
+Yeah, it is still running.
+So now what we'll see is how the performance is for the model.
+If we use the base GPT-4 mini, which we use to fine tune and the fine tune version.
+So this model ID.
+Is directly taken from the fine tuning job that you've performed.
+This is the exactly same thing.
+Let's paste it again to verify.
+And here we'll send a response to OpenAI where we'll have a system prompt, just
+saying talk like a pirate and we'll ask her explain machine learning to me.
+So let's see how it works and let's see the response of the basic one.
+So in this case, you'll see, yeah, it is talking like a pirate, but it is giving a
+lot of details.
+Like probably a pirate might not give these kinds of details.
+This is like a base model that we fine tune.
+And this is the fine tune model.
+So in this case, you'll see, I mean, it's very explanatory.
+It doesn't, it, it sounds still like any assistant, but in this case, it explains
+this in a very simple way and that's it.
+That's how a pirate talks.
+So the fine tuning basically changes the model behavior based on what kind of data
+set you provide and to make sure your model changes the behavior based on your fine
+tuning data set is by ensuring that your mode, that your data is really good.
+It should be good enough for model to basically change the way.
+And the response, basically the responses, if you see over here, these responses are
+the ones found with the model is trained.
+So make sure these responses are correct and should be based on how you want the model
+to perform.
+If you want very short responses, if you want it to talk like literally like a pirate, then
+in this case, you need to make sure you're finding data set is really good.
+I prepared the data set synthetically using open air itself.
+And then I find you in this model form in a similar fashion, you know, in the way I
+want the pirate to talk like, so this is how open air fine tuning works.
+And you can try your own data set, create an instructor data set in this format, maybe
+increase more data set, more data points and see how the model performance is.
+So you can run multiple jobs and see which model performs the best.
+And in this case, you don't have to take care about hosting the model because once
+the, since the model is trained by open air, open air takes care of model hosting as well.
+So that's how it works.

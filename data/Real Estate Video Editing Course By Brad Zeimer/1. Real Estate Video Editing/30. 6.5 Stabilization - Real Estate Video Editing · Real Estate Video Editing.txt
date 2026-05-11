@@ -1,0 +1,153 @@
+# language=en
+# probability=0.9995
+
+Now what you'll notice a lot of times when you're doing speed ramping or you're doing certain shots
+you're going to notice that the stabilization is off. Like yes even though we have these really
+cool gimbals that are easier to use than ever some of the shots still just aren't stable.
+Sometimes the videographer is in a rush and so they're you know trying to move really quickly
+and they're not really taking the time that they should with the shot or maybe they have to
+walk over a whole bunch of stuff like they have to go upstairs or go over this ledge or you know
+whatever. There's lots of things that can that can make the footage unstable and so there's a
+couple ways that you can try and fix that. So here I have a speed ramp already in place right here.
+Mostly good however there is a little bit of hitching going on. So if I go through here
+specifically right here it hitches a couple times and then it slides over. So I don't love that
+especially when we're moving fast like this. Some of those just kind of take me out of it a little
+bit. It just doesn't feel very good. So I'm going to go ahead and do that.
+Very smooth. So the first thing that you probably will try is you're probably going to go to the
+stabilization here and you're going to hit the stabilize button and you're like yeah okay cool
+but you're like uh what's happening all of that hitching is still there. Now for these speed
+ramps I really don't think the stabilization works very well. Honestly the stabilization
+in DaVinci I've really only gotten it to work like maybe once or twice. I don't really love
+messing around with it. So what I'm going to do here is I'm going to go ahead and hit the
+stabilize button. So I'm going to go ahead and hit the stabilize button. So what I'm going to do here
+is I'm actually going to go in and show you the next option of what you might try. So we're going
+to go into fusion. You can see we've got our time stretcher and then you probably will think
+all right well now I need to track it. So I'm going to go here. I'm going to add in the tracker.
+The tracker this is the the um this is the one that we use here. Let me pull that up again.
+I go tracker this one TRA. So I grab that and then it just gives us one point and so I'm going
+to choose a high contrast point that I can track off. So I'm going to go here and I'm going to
+off of that. Now one of the things that you need to pay attention to with this is don't grab so like
+if I grabbed this um sink right here and say the sink stayed in shot the whole time. Now what's
+happening that tracker is large enough that there's the stuff behind that sink that is also
+being tracked and guess what that sink is moving completely. If we go frame by frame it's not going
+to let me right now but if we go frame by frame notice the stuff behind it isn't really moving
+but the sink is.
+So that's parallax right. That's the stuff that we like in our films. That's the stuff that we
+like to see. It means you've got a foreground and a background but the problem is is that's
+going to have a really hard time trying to track that because it's going to have conflicting data
+because it's going to have conflicting data. Two things going in opposite directions within
+the same area. No good for this. So you want to grab something that is flat. You can grab a
+windowsill like this but you have to keep in mind the clouds are still in the same area.
+They're still much further away than the window frame. The tree right here like everything
+everything that has a foreground and a background is going to cause it to you know mess up. So what
+I'm going to do is I'm going to grab this high contrast point right here with the stairs and
+then I'm going to go ahead and track. Preferably you would use something that stays in frame the
+whole time and you'll notice that we've got this we've got this and then it loses.
+It do you see where it loses it right there and you can even see here in the actual tracking down
+here you can see where it starts. It's really steady really steady really steady and then just
+kind of disappears. So that might not work for us but what you can do I want to show you something
+cool is you can grab these delete that. This last one was also wrong and then what you can do is you
+can right click here. You can right click here and you can do something called a gradient
+extrapolation. What does that mean?
+If I hit the gradient extrapolation what it's going to do instead of that flat pink line now
+look it goes off in the same direction. So it kind of guesses at where that track is going to be for
+the rest of the time even though it can't track that point anymore. So that's really nice when you
+have points go off frame. I have a feeling that I know why this tracker lost the point that it was
+trying to track but we'll go into that here in a little sec in a second. So let's go see and see
+how we did. So I would use this back and forth arrow to go ahead and scan all of the frame.
+It was going to look at all of them and try to track that point. Now I'm going to go to operation
+change it to match move and then merge. I'm going to go bg only and that will actually start the
+stabilization of this. So let's back out of this and let's go look at the stabilization from here
+because your computer is going to chug for a second and we're going to have to play this a
+couple times. So we've got a little bit of weirdness going on but overall it's a pretty good track.
+Pretty good track. Now you'll notice that it's looking down. It's because if you look we're doing
+everything around that point. So we're trying to keep that point in the same spot. So as you're
+going you'll notice it keeps that point in the same spot and then eventually it gives up and
+that's where extrapolation starts going and starts giving up. So the problem with this is number one
+we're using a non-ideal point because we don't have anything directly in front of us. But the
+second issue that we're having is that the camera's pointing down and the third issue that we're having
+is that we lost the point. The point doesn't stay in frame and so we lost the track even before the
+point exited the frame. So there's a couple of things that's working against us. So let's try and
+fix some of them. Going into the tracker you can do a couple different things. We can turn off
+position and you can just keep rotation and scaling on.
+You can try see what that does. Let's see how was that how will that look.
+And then now it feels like we've lost all of all of what we're trying to accomplish here. So let's go
+back. We're going to go position keep all that stuff back on and then we're going to go to instead
+of tracker average let's do start and end. Let's change that. So now we're getting that like look
+up and then look down which is not definitely not what we want. What about end? Do that.
+So it's looking a little bit better.
+A little bit different. This is the what you're seeing a lot is the downside of grabbing
+something that is not in towards the center of the frame. So let's change that. Let's change what
+we're going to do. But in the meantime I'm also going to address that issue where we lost the
+track. The point wasn't able to keep getting tracked and that's because we are tracking after
+our time stretcher. We're tracking on something that only has a few frames right. So from here
+to here that's a big step. So we're going to go back to the tracker and we're going to go to
+that from here to here. Like as we progressively go we're taking bigger and bigger and bigger
+steps. And so the tracker is not expecting that point to all of a sudden jump really far. And so
+that's where it's starting to fail. That's where our track is starting to fail. So let's do a
+couple things. First of all let's go ahead and right click the fusion clip. And we're going to
+go and click on open in timeline. And so now what's happened is that we've opened up that
+fusion clip and we're looking at the original source footage that was
+that fusion clip was made. So remember we convert the clip to a fusion clip and then we start
+doing all of our extra stuff in the time. Then we start doing all of our stuff in the time
+stretcher. Look here we have all of the original clips. All the original frames to work with. So
+now if I click on this and I go into fusion. I'm looking at the original footage and I've
+got a much better chance that I'm going to get a really good track. So let's go ahead and let's
+grab something like this point right here and see if we can get it. So let's go ahead and let's
+get that tracked. Hopefully we're going to be a little bit closer to center with that and it doesn't
+jump off frame when we're going forward. So that's all right. Sometimes if there's not really
+a good point for you to track and the camera starts doing crazy stuff you'll just have to
+cut the speed ramp before you actually get to that point in the footage when it gets all crazy.
+Again we're just we're working with what we have and trying to keep our momentum going. Trying to
+keep our speed up when we're editing. So
+we're just we're just looking at some of that stuff. So here as we get closer I think this
+will start to shoot off to this side here because I think we go all the way up to the window.
+All right so you can see a pretty straight line in our track. It looks pretty good
+and you can see how it's adjusting as we're as we're moving.
+Looking at this it looks pretty solid. Now if I switch this right here we should be able to see
+yep it's it's a pretty smooth curve. If you can look at the actual track down here in your spline
+and it's pretty smooth or mimics at least the motion that you're seeing then you you probably
+have a pretty good track. So let's go ahead and change this now to match move bg only.
+So we've got this we're tracking up into this corner so it's definitely going to go
+start going crazy here. What this might actually be good for is you can incorporate this into some
+sort of drone clip next and so it'll have this really cool like almost like you're looking like
+you're going up to the sky.
+So you have this option here so we're tracking this point so that's good. So let's go and do
+here let's do start and end to see if we have a better nope definitely not end.
+That was so much worse. All right so we'll do start so so just so you know what we're doing
+here with the tracker with the pivot type and reference and all this stuff we're choosing do
+we want to keep this point.
+Where it is at the start do we want to do where it's at the start or do we want to keep it where
+it is at the end. So if we if we play through here watch that point is always going to stay here the
+whole time because that's where the point is at the end of the frame. So you'll notice it stays
+right there right at the end and then we filled there we go or start and end. So it does a little
+bit of a mixture of both it like it it smooths out that movement from a to b which for some for
+some shots we're going to be able to do that. So let's go ahead and do that. So we're going to
+work really good. I'm going to just stick with start and then we're probably just going to have
+to cut before it starts getting too crazy right about there because this is a speed ramp again.
+So let's do that and I'm going to do the edges as duplicate so it's going to look kind of strange
+and now we're going to go and look at our original speed ramp now.
+And we actually are pretty good here. So now we've got a couple stuff going on as we go frame by frame
+you can see some of the the weirdness going on. But for the most part if you look your eyes not
+going to see it because we're moving so fast. Especially if you were somebody who uses motion
+blur. Oh man you're not going to see any of this. Now ultimately if you wanted to fix it a little
+bit further you could take this zoom and zoom in. So we're going to go ahead and do that. So we're
+going to go ahead and do that. So we're going to go ahead and do that. So we're going to go ahead
+and do that. So we're going to go ahead and do that. So we're going to go ahead and zoom in so that
+you're hiding some some of that. But overall we don't have any more hitching if we go frame by
+frame. We don't have any of that hitching anymore. Everything's really locked on. It looks really
+smooth. So that's one way that you can use to to make all to kind of salvage some of your speed
+ramps right. This this one wasn't that bad. Just a couple things to remember. There's if you want
+to track something.
+The closer something is to the middle of the frame the stronger of a track you can have the
+the more convincing of a track. Now the further that you get away especially as you like fly in
+with the with the shot that part of the frame is probably going to get up and like you know it's
+probably going to go further and further away from the center. So you want to grab something
+that's kind of towards the end of the frame. That's all pretty much how you can do this and
+that's why again I talked about earlier how
+we turn these into fusion clips for a reason. This is that reason so we can reference all of those
+individual frames of the original clip and make our lives a lot easier when we're trying to do the
+track. I didn't have to do any sort of gradient extrapolation. I didn't have to do any of that
+because the track was perfect because we had all of the original frames to look at right. And so
+that's something that's going to make that perform way better. Yeah and that's that stabilization.
+That's how we do it.

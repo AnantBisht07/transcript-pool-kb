@@ -1,0 +1,151 @@
+# language=en
+# probability=0.9995
+
+Hey guys, and welcome to the very first video on this growing library, hopefully, of videos about the Claude ecosystem, including Claude code.
+So we're going to start in this very first video at the very beginning.
+So if you're already a Claude code expert or if you're familiar with how to use it, this is probably not for you.
+This is literally step one.
+We're going to go over downloading Claude, using Claude code in a first project.
+So this is basically if you've never used it before.
+Now, let me just say, there are several different ways to use Claude code, which makes it confusing.
+So I'm going to optimize this for simplicity and for ease of use.
+And for that reason, we're going to be using Claude code in the Claude desktop app.
+There's no terminal to worry about.
+You just chat with it.
+It is the easiest way to use it as a beginner.
+OK, so for the very first thing that you need is the actual Claude app.
+And actually, the first thing that you need is a paid plan to Claude.
+You can get started on the $20 per month plan, and it's 1000% worth it.
+I'm on the max plan.
+I'm actually on the $200 per month plan because it's so good.
+All right, so you do need a paid plan.
+Now, what we need to do is download the Claude desktop app.
+OK, so this gives you.
+Claude chat.
+It gives you Claude co-work, and it gives you Claude code.
+So I am at claude.com backslash download.
+And you can see there's options for Mac, and there's options for Windows.
+So I already have mine installed, but you need to download the actual application from the internet and then get it running on your computer.
+Now, once you have the app or the software downloaded to your computer, you need to sign in through your Claude account, obviously.
+So at this point.
+The software is installed, and you are signed into your account.
+Now, this is what it looks like.
+I have the Mac version.
+Now, you can see at the top left, this is just regular chat, right?
+This is regular Claude.
+And now something recently that they did is they made Claude code available right here in the app.
+OK, so we can just chat with Claude code in the app, which is super, super helpful.
+Now, the first thing you need to understand about Claude code, OK, is every time that you create.
+A project, and that's really the best way to think about using Claude code, right?
+It's using it to accomplish a specific task or to finish a specific project.
+Every project needs access to a folder on your computer.
+So, again, every project maps to a folder on your computer.
+So right now I'm on my Mac.
+I have my desktop pulled up over here.
+So what I can do is right click, click on new folder.
+Give my folder.
+A name, OK, and so now I have this Claude code demo, which is obviously empty.
+There's nothing in here and that's OK, right?
+So when I go back to Claude code, I can see this folder here, right?
+So what I want to do when I'm starting a brand new project is map this to that folder, that blank folder, which I created.
+So I'm just going to click this folder button.
+I'm going to click on choose a different folder and I'm going to go find that folder that I just created.
+I'm going to just double click into it, right?
+It's blank.
+That's fine.
+And click on.
+Open.
+OK, so now Claude is acting and creating files and creating documents in this folder, which lives on my desktop.
+So I can chat with Claude and just say, hey, can you just check if there's anything in this project folder now over here we have the model, right?
+So the Claude model that we're using for this project, you can switch back and forth.
+I like to use, you know, the best model that they have at the time, which right now is Opus.
+4.6.
+The other thing over here is there's different modes where you can give Claude direction on whether it should ask permission for you every single time it needs to take an action, whether you would prefer to auto accept changes.
+And separately, we're not going to cover this in this video is plan mode when you're planning out an idea for a project.
+Now, generally, when we're vibe coding, I like to have auto accept edits.
+On and let Claude take control because Claude is a better coder than I am.
+So I generally keep this on.
+But let's just chat with Claude and see how this works.
+So you can see immediately it's going to ask, do you trust this workspace?
+Right. Do you trust Claude code to make changes in this folder?
+Right. And this folder is empty, obviously.
+So we're going to trust Claude.
+And I generally trust Claude any time it asked me that question.
+Now, the one thing I will say about the.
+Desktop app is it's a little bit slower than if you were using Claude code in something like cursor or Google anti-gravity, but you can see it's coming back to us and saying, hey, the project folder is empty.
+There are no files or sub directories in here, which is good.
+Right. So now we know that Claude has access to our folder and it can read that there's nothing in there.
+All right. So the very first thing really we want to do any time we start a new project is create this file.
+OK.
+So what we're going to do is we're going to call it a Claude dot MD file.
+And right now I'm just in regular Claude chat to have it explain it to us in plain English.
+Right. So what this file is, is a set of instructions that Claude code reads automatically every time it starts up the project.
+Right. It's effectively the system prompt or is that are saying a cheat sheet that you leave for Claude that says, hey, here's what our project is about.
+Here's how we do things around here.
+So it's basically giving Claude a set of instructions that it memorizes about our project every time that we send it a new chat.
+Right. So it remembers what we're working on.
+So the very first thing that we want to do is have Claude code create this file for us in the project that describes what our project is about.
+So in this very quick demo, I'm going to pretend that I'm not in the project.
+I'm in the project.
+I'm in the project.
+I'm in the project.
+I'm in the project.
+I'm in the project.
+that we're building a landing page for a new sale for a new brand or something right and so what
+i'm going to do with that context is i'm going to say hey can you please create a claude.md file
+based on the below and then what i'm going to do is paste in a you know a document it's not a
+document but it's it's context about what the project is about right so summer sale landing
+page project and i'm saying i'm building a landing page for my brand summer sale i'm giving it
+context about my brand because it's important to this project and then i'm giving it more context
+about what i want this landing page to be right so it's a landing page for the fourth of july
+summer sale the page needs a headline a description and an email
+form
+it should look great on mobile i want everything in a single html file and then i'm also saying
+here hey i'm not a developer so please keep things simple and explain anything technical
+in plain language right so this is describing effectively what we're trying to build right
+what are you trying to build in claude code right which is the project and then what should it know
+about what you're building right so in this case if we're building a landing page about a brand
+let's give it some information about the brand especially since it's designing something right
+so i'm going to give it brand colors maybe even a brand voice so it has that context every time
+that i'm asking to do something or build something so let's send off this prompt and let's
+if claude is just able to create a simple file that it will then reference all throughout the
+project right so you can see it's saying and i'm just going to open this up because it will tell
+you what it's working on i'm just going to open this up and i'm going to link it up and i'm just going to
+right so it's saying hey i'm writing a file to this part of the project it took two seconds i've
+created the file in your project folder etc now what we can do is actually go into your project
+on your computer and so you can see i'm in this claude code demo project now and you can see now
+we have a file right before it was empty and now we have this claude.md file right which again is
+just the instructions for claude in this project so it took my prompt and it created the file
+itself that it now is going to reference but again anytime you want you can come into your project
+and see the types of files that claude is creating all right now that we have our claude.md file we
+can give claude a very basic task right so why don't we say build me a simple landing page for
+our summer sale 20 off all products
+including
+include an email sign up form and let's fire that off now again claude has the context of the
+project it has the context of our brand it has our brand colors and what it's going to do is take
+that context and then spin up hopefully a simple landing page about this sale now again as claude
+works it's going to show you what it's doing we have auto accept edits on
+which is going to show you what it's doing we have auto accept edits on which is going to show
+you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is going to show you what it's doing we have auto accept edits on which is
+we notice right here is I actually can't see anything, right? It built me this page, but I
+can't see it. So what Claude just added in code in the desktop app is this preview mode, okay? So
+what I'm going to do is click on that preview button, and it's going to attempt to spin up
+basically a local server on your computer so we can preview the page. Now, this is a little buggy
+in my experience, and it probably is going to load up a different project that I was creating
+at a different time, just a heads up here. But let's just allow permission. And eventually,
+what we wanted to do was obviously is preview the page that it just created. So again, this is when
+it starts to ask for permission because it wants to install all of these different things. And now
+it's saying, hey, which dev server would you like me to start? This I don't even fully understand,
+but I'm going to select the recommended step. I'm going to allow access to that,
+all right, and there we go. So it did generate the preview kind of in one shot. So now this is
+obviously a very basic example. But what it did is it has the summer sale 20% off. It's got our
+little opt-in here, right? This is obviously could be designed better. But I just want to show you
+how to go from a prompt with a CloudMD file to an actual working thing that you can now
+view.
+inside of the app itself, right? So it's spun up this server for us and now we can preview this
+app. And not only that, again, if we go back into the project itself, what you'll notice is now we
+have this HTML file. So let me open this up, right? And so now here is kind of a local version of the
+webpage that is being served for my computer, but this is the HTML file. And this is what Claude
+just created. So again, this is video number one. This is getting Claude code installed, getting
+you signed up inside of your account, building your first project, building your first Claude
+MD file, giving it your first prompts, and now we can actually preview a working page.

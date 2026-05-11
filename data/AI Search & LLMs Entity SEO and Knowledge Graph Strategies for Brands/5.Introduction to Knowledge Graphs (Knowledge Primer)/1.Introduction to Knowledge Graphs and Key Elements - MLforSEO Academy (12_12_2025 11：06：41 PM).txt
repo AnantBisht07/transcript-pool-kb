@@ -1,0 +1,63 @@
+# language=en
+# probability=1.0000
+
+Today, we're going to learn what knowledge graphs are, what this concept means in the world of machine learning.
+We're going to also learn about Google's knowledge graph.
+We're going to talk about a lot of patterns that show us different information about how the knowledge graph is built, how it is updated.
+And we're also, of course, going to talk about what this means for search.
+Very exciting. I can't wait to get into it. Hopefully, you're excited about it, too.
+With that, let's start with what knowledge graphs are.
+Knowledge graphs are structured databases that store information in a graph format to connect facts, entities, and relationships in a meaningful way.
+There are several key principles of each knowledge graph.
+Entities are part of it. The entity attributes is another part.
+The relationships between these entities, organizing principles, and we're also going to add a couple of more concepts as we advance.
+Keep in mind those.
+A knowledge graph is essentially an organized representation of real-world entities and their relationships.
+And it's typically stored in a graph.
+It's a graph database which natively stores these relationships between the entities and the entries that we have in this database.
+Entities in the knowledge graph can represent different things like objects, events, situations, concepts.
+The relationships between these entities capture the context and meaning of how they are connected.
+So in terms of usability and applications, the usefulness of knowledge graph lies into the way that it organizes the data.
+The principles of organization, the data itself, and how valuable this data is.
+How it can be used and the relationships that the knowledge graph stores.
+Of course, this makes knowledge graphs very useful for real-time applications, for search and discovery, and for grounding generative AI applications for question and answer capabilities.
+Because knowledge graphs store data in a very consistent way, this can reduce hallucinations in generative AI and improve its performance overall.
+When we talk about Google's knowledge graph, we see it everywhere in terms of how Google works nowadays.
+Whenever you do a Google search, Google automatically will identify some entities if there are any present in your query.
+And of course, it will use its knowledge graph to see whether there are any connections between the entity that you are searching for or that you're referencing and maybe some other entities that are closely related.
+And in some queries, you will also see that Google services a knowledge panel, which is just a combination of all the different things that it knows about a certain entity or a concept and so on.
+So this is generated with data.
+Data is stored within Google's knowledge graph.
+How do knowledge graphs actually work?
+Let's hone in on some of the key elements of knowledge graphs.
+The first one is nodes.
+Nodes are components of a knowledge graph that denote and store details about entities.
+And of course, entities can be people, objects, institutions, events, and so on.
+And each node has one label or several labels to identify the node type or maybe even the attributes of the node.
+The second element is, of course, the relationship.
+The relationship is a link between.
+They show how the different entities are related to one another.
+And like nodes, each relationship is going to have a label that will identify what kind of relationship it is.
+And it may also have one or more different properties.
+They can also be called edges of the knowledge graph.
+Another element is the rules or otherwise the organizing principles of the knowledge graph.
+Organizing principles are a framework or a schema that organizes the nodes and the relationship.
+According to fundamental.
+Concepts essential to the use cases at hand, unlike other data designs, knowledge graphs can actually very easily integrate multiple organizing principles.
+And that's why they can store a lot of information and it makes them a very good choice for organizing a massive database of entities, relationships and facts and so on.
+So on the screen now, you can actually see a simple knowledge graph of an e-commerce example that shows nodes as circles and relationship between them as arrows.
+The illustration uses color.
+Shading to show which nodes and relationships are the instance data and which are the organizing principles.
+Another concept that is very commonly mentioned when we talk about knowledge graphs is ontologies as well.
+The ontology is a formal specification of the concepts and the relationships between them for a given subject area.
+Semantic networks are a common way to represent ontologies.
+Put simply, the ontologies are a type of organizing principle that can be used in a knowledge graph.
+While the ontology.
+Is a formal framework that defines concepts, categories and relationships within a specific domain and that domain can be search.
+It can be financial institutions and so on.
+The knowledge graph is actually the network interconnected entities, nodes and relationships that represent the real world data, but they can be based on an ontology.
+And purpose of the ontology is to provide a blueprint for organizing and interpreting the data and to enable automated reasoning.
+While the knowledge graph itself integrates and connects diverse data sources.
+To facilitate semantic search, advanced queries and insights discovery.
+In terms of functionality, the ontology defines the schema and the rules for a certain domain.
+Supporting inference and reasoning over abstract concepts, while the knowledge graph implements the schema to map it to real world data, enabling visualization, querying and analytics.

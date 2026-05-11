@@ -1,0 +1,548 @@
+# language=en
+# probability=0.9985
+
+I just built this AI system that creates monetizable TikToks in any niche on autopilot
+using the free FFmpeg tool and NoCode. Because if you haven't seen them, over at TikTok there
+are AI video accounts like this one that are getting tens of millions of views and are earning
+through the TikTok creator program, with videos that you can actually automate the creation of
+using NoCode and AI. So this account for example in the niche of saving sea animals,
+they're already at 300k plus followers but only has something like 20 or so videos. So you can
+just imagine once this process is automated how powerful it can be. So what you can do is set up
+this workflow once and let it create the videos for you on autopilot that are all over a minute
+long so that they qualify for the TikTok creator program and auto post them so that you can let AI
+do the work for you as you watch your followers grow. Because how it works is you basically give
+it any topic. In this example we provided it the sea animals idea.
+And once it runs every day or even every hour if you want to, it will create the prompts to
+generate the images, which will then be animated into full video clips, including sounds overlaying
+those video clips and putting them all together to create monetizable more than a minute long
+videos like this one.
+And what's great is we are using this free open source tool called FFmpeg under the hood,
+which is the most cost effective way to produce these videos right now. And all of that happens
+fully automated, runs on the frequency of your choice, and fully customizable to the
+niche that you want as well. And we are also using NoCode tools so anyone can do it even if
+you're a complete beginner and have never worked with anything technical before. Because all you
+literally just need to know is how to drag and drop things and you can learn this from scratch.
+And learning about AI automation is also one of the best uses of your time given the demand for
+it which you can clearly see if you just type it over in Google Trends. So invest the next few
+minutes or so learning about AI today and watch till the end because this might just be one of
+the most essential skills that you will ever learn. By the way if you're new here my name is Jay and
+it is my sole mission to make AI easy to learn for anyone who wants to, whether you have a
+technical background or not. And in fact to make this as easy as possible what I've done is collate
+all of the resources and
+prompts and everything you need in this page in our community with a specific callout for this
+blueprint file which you can just download and import to the NoCode tool that we are using and
+it will create that workflow for you without you even having to lift a finger. Let's dip into this.
+So the framework of what we'll set up is actually very simple and is already cleanly illustrated by
+the workflow that we are facing here because it's basically a multiple step process where
+here at the top you provide some sort of input which is your starting idea
+and
+then you go through the steps below where you generate the prompts, you generate the images,
+the videos, the sounds and then get the final video at the end of it. And this may look
+intimidating but the good news is it's actually more than simple to set up because a lot of the
+nodes here are quite similar so later you'll see that we'll actually just be duplicating them to
+make it much simpler. And for us to start the tool of choice that we will be using for this
+tutorial is N8n which if you click on this link that will take you to N8n's website where you can get a free trial.
+And if in case you haven't heard of N8n before it's basically a no-code automation tool similar
+to Zapier or Make.com if you've heard of those others. But you can see if you just look at Google
+Trends it's risen in popularity quite recently and even exceeding those two platforms because
+of how flexible it is with integrating into a lot of the AI tools that we have today. So it's the
+best time to learn N8n right now and it's not really that complex if you have someone to guide
+you. So once you've signed up to N8n you'll land on your dashboard and all you need to do is to click
+on create workflow here at the top right and then just name it with whatever that you want so that
+you know which workflow this pertains to. And then if we go back to our end in mind automation here
+we'll be starting with these two nodes which is going to give us our starting idea every day or
+even ever if you want. And the way to do that is to add your first step and just search for this
+schedule trigger node and if you look at this what that will do is just run your workflow on a given
+time. So we'll leave this as running every day for now but you can obviously change that to any
+day that you wish and that's a special node because that's the trigger to this workflow
+that essentially tells the N8n automation on when to run and how often. So if I just continue this
+the next thing you would want is this open AI node specifically the message a model action. And
+once you click that you'll see N8n's common design of working which if you're new to N8n
+is probably a good idea to step back and just understand how it works because if we check
+any sample node in N8n the structure of it is similar across each one really. So you would have
+this function which would be all the data all the attributes that are coming from all the previous
+nodes that precede this specific one that you're configuring which is then being passed to the
+node itself. So this green area is where you configure a lot of how the node works. So on
+this section every node would be different but then using that input and using this specific
+configuration it then passes along this area which is the output that now goes to the next nodes in
+N8n. So if we go back to the workflow we're setting up you can see that design of working is
+all and you can also resize this as you see fit. But anyway this open AI node will just rename it
+into something like create new idea and renaming is important just so that you know what this
+workflow does so that you can get back to it. And the way for you to set it up is to set up
+your credential first which is the way by which you connect to open AI's services in this case.
+So if you click that you can see it's waiting for an API key which if you go back to our community
+you can just find this link which if you open that that takes you to a link to open AI's
+application platform where you can create a new secret key and you can just copy that and paste
+that here and click on save. So now just to configure this node itself you can now just
+choose a model so at the time of this tutorial 4.1 would be the best one so we'll stick to that
+so just choose that. This is going to be your prompt to chat GPT essentially so if you just
+go back to our community here we already have this pre-prepared prompt that you can just copy
+and paste here but before you do that just make sure to change it to expression so that you can
+also click here to preview it and I won't go through all of this in full but it's basically
+a guidance to the language model on what is the output that we are hoping to get out of it and
+if you scroll down the only things that you want to make sure are ticked on would be simplifying
+output as yes and outputting content as JSON which stands for JavaScript object notation
+which is basically a standard way that most third-party services online accept requests
+like this open AI included. So if you click on test step there you'll see that the schedule
+here at the left as its input and as an output of this node it provided us this title of the idea
+which is what we would want a description of the idea itself and an environment prompt which is
+important to keep the several clips that we'll be generating consistent across all so that's well
+and good and if you look at our ending workflow that's actually the input section already done
+and if you want to add those notes that I have you can just add a sticky note change the color here
+and then just change this to something like input starting idea and you can resize it as you see fit
+so in this exciting portion we will be generating the prompts and then the images for step one and
+step two so to do that you just want to extend this and then find a Google sheet node specifically the
+append row in sheet action you can see that it's the same design of working where you have the
+inputs coming from your previous node here at the left and now you'll need to configure your Google
+sheets here in the middle so to do that again you just need to create a new credential and what's
+good about n8n is they have this single sign on with Google so you just log in there and
+you're connected to your Google sheets and then make sure the operation is append a row and I'll
+explain in a bit why that is now for the document you'll be finding a Google sheet template here and
+what we've done to make it easy is we've created that template which you can just check on this
+link and that will take you straight to it and if you just check what this Google sheet template it
+is basically going to log those ideas that captions environment prompts and so on and so forth for
+every video that you create just so that you have a proper tracking of what you are generating so
+to make use of this
+you can either just copy these columns or you can go to file make a copy and that will just create a
+copy of this sheet in your Google Drive cool so for me it will be this template called r29 so I'm
+just looking for that sheet in my Google Drive and then for the sheet this is going to be sheet
+one which is basically this tab right here and then if you scroll down it should automatically
+grab the columns that you have in your template and you can see that this node is asking you for
+values to send to that Google sheet so very simply what we'll just do is to grab this idea attribute
+into here grab the title which would be our caption in this case grab the environment which
+would be here and you can see it's filling it up dynamically with this piece of code and also a
+short preview of what that would do so to fill in the final columns here under production just say
+that this would be for production which indicates that we're going to generate this video and then
+in this simple Excel formula which would basically just get the row number minus one this is sort of
+just a numeric ID that we can use to track the ideas so now with all that set up you can just
+click on test step and you'll see that it ran successfully and now if we go back to our template
+there you go it just populated those ideas and captions straight from n8n into our Google sheet
+and this Excel formula also translated properly to a proper integer so that's good and also just
+to make sure that rename this
+node to something like log the idea so that you know what it does so now if you look at what we'll
+do next we'll now take those ideas in our Google sheet and generate the image prompts for it which
+needs to be more described so that the images would turn out to be adherent to what we want
+so to do that just go ahead and click on this control C and copy it to make it simpler and
+then attach it like so and then if you open that up you can just rename it into something like
+generate prompts and what's great about this is that your credentials and everything else
+here
+is already set up the only thing that you need to change would be this prompt section which again if
+you go back to our Community page we have in there a piece of text that you can just copy and paste
+into your generate prompts area making sure that it's within expression and if we open that up
+this is a lot of text but if you just go through it it is just guiding the language model GPT 4.1
+in this case on what it is that we are needing and what's great about this is that we are actually
+defining what the desired format is and you can see that there are 13 scenes here so in the end
+of this video we'll have 13 scenes which are 5 seconds each so 13 times 5 seconds would be
+65 seconds which is what we want because we want our videos to be at least a minute long now
+something to mention here is that you can see that this piece of text is green and the reason why
+that is is because these are actually dynamic values that we are mapping from previous nodes so
+the core input of the idea
+we are getting that from this create new idea node that we were setting up before and what we'll
+actually pass on would be this idea specifically which was generated by our language model in the
+previous step and then the environment which would be the environment prop would be here as well so
+that's probably already familiar to you and this also points to why renaming the nodes are important
+because if you didn't rename your node into create new idea so for example if you renamed it to
+something like create new idea 2 then n8n won't be able to reference back the node that you were
+talking about because the naming convention is not mapped correctly so just take note of that and also
+if in case it doesn't work for you and you just want to make sure that it does you can just go
+ahead and delete that section and find your create new idea and get the idea itself drag it here and
+it will result to the same thing where it is mapping that dynamically correctly so now that
+is ready you can just click on test
+you can just click on test
+so now that is ready you can just click on test
+so now that is ready you can just click on test
+step it may take a while because there's 13 scenes in there but if you go now to schema
+you'll see that there are 13 scenes all different and are ready to be sent into our image model so
+that they can start generating these scenes so now the last thing that we just need is to organize
+that output so that n8n can make use of it and i'll explain that in a bit but essentially what
+you would need is to find this code node rename it to something like unbundle prompts and then
+for the code here you can just delete that placeholder from n8n and again in our community
+you can just copy this piece of text put that in there and now if we click on test step you'll see
+that it unbundled these prompts which in n8n's instance exists as just one item and it unbundled
+it into 13 and that will be important later on because each of these items will be passing along
+as one specific instance for n8n to generate the images for and then the videos for before we merge
+them back together and there you go that is the step one already done so you can just clean that
+up if you want and also as a tip make sure to save your workflow because if you exit out then n8n
+doesn't have an autosave feature yet for some reason and also if you want to save on ai model
+processing power what you can do is to just select all of these nodes and if you do a right click you
+can pin these five nodes which would make them purple and what that will do is the next time you
+come back to this workflow if for example
+you need to exit out the content that is already processed here like for example these prompts that
+you just generated will be pinned so it's saying here that the data is pinned and that's just
+useful so that you don't have to run it again the next time you come back to this workflow so
+that's something that we'll be doing for the length of this tutorial but cool we now have
+the prompts and so it is now time to generate the images so again just extend that and create
+another row and what you need to find is this http request node and this
+is one of the most useful nodes in n8n and what this will do specifically is to create the images
+so you can just rename it as such and an http request is used when you're trying to call a third
+party service so in this case we'll be calling on an image model to obviously generate an image
+coming from these prompts that you just prepared so to do that just change the method to post
+because we'll be posting a request the same way that you would post a mail and then for the url
+we'll actually be calling the url of the state url and then we're going to call the url of the
+service that we will be using which in this case would be a service called file.ai so you can just
+click on this and if you head to file.ai what it basically is is a service for automators like us
+who are using n8n to easily use some of the image models that are being developed so a good analogy
+for it is say you want to order from a restaurant an easy way for you to do that is to just open
+something like uber eats and since they have connections to each of these restaurants you'll
+have to go to that single app and have it delivered straight to you so in a way file.ai is similar
+and it's like uber eats in that analogy where if you want to reach a certain image model
+you just go into file.ai specifically their model gallery and you can see that they have
+so many models here so that you can use their technology and this is actually why file.ai
+is really good because they're updated with all the most recent models and they have like more
+than 200 plus models in here which is something you rarely see in services similar to file.ai
+so anyway if you click get started there you'll be able to set up your account because that is the
+service we'll be using to call on ai models for the rest of this lesson so to continue with this
+create images request you would need a url which is going to be a file.ai url if we go back to
+our community under create image you have this url which you can just copy and paste in there
+and this essentially is a file.ai url that calls on the model called flux schnell which is one of
+the most popular models in the world and it's a very easy to use and it's very easy to use and
+it's not good and the to call on that service what you need is to toggle this send headers as on and
+then under name you need to type in authorization and the capitalization plus the spelling of this
+is very important because if you just have like an extra space there this is not going to work
+so this is file.ai's rules and how most abis work actually and under value you want to type this
+exactly as well and type in capital k e y and space so this is going to be your pass key to
+that you just need to sign up to file.ai which you can easily do via github and if you don't know
+github that's kind of similar to like a social media channel but for coders and automators but
+once you're here you just need to find your api key which you can just check here under api keys
+and go ahead and add a key so once you create that you need to copy it because you won't be
+able to view it again and then if you go back you can just paste it here and that will be sort
+of like your password in this case so anyone who has your key would be able to access your file.ai
+account which is not good so example for me after this tutorial i'll just disable this passkey
+because it's obviously just for illustration purposes so the last thing that you just need
+to set up here is to toggle send body as on and then other body content type change that to raw
+which gives us a bit more flexibility and just type in the content type as application slash
+json again paying attention to the capitalization and spacing and then under body you just want to
+go back to our community page and copy this and then change that to expression
+and paste that in and if we expand that it's very simple it's asking for an image that is
+a portrait for this prompt which we just generated now the last thing that you would want to do
+which is optional in this case but a smart thing to do is to add in batching to that options page
+and if i set this as one and the batch interval as let's say 2000 milliseconds what that will
+essentially do is pass along your 13 prompts one by one every two seconds and this is important
+sometimes if you pass along 13 items simultaneously it can cause some alerts from
+the third-party tool that you are calling that might treat you as spam so now if you click on
+test step and a good way for you to check how that's doing is if you click on this url under
+generate images it will take you to file ai's model page for this model in particular which
+is actually a good page for you just to understand how this model works specifically but if you go
+under requests you'll see that we have started passing along some requests
+here and if you count them there will be 13 of them and you'll see that we now have some pretty
+good images that came from the prompts that we just submitted so that's very good and also very
+quick so if in case this resulted to errors for you one of the reasons can be that you just don't
+have a balance in your account which if you just go to this link dashboard slash billing you'll
+be able to just add credits there and the models that we're using are actually very cheap so you
+can see this flux chanel model if you go to the playground you'll see a cost there which is like
+which is why even for me i've been setting up this tutorial for a while and my spend so far is
+only like 3.5 dollars so fall has one of the cheapest pricing models out there if you are
+looking for the best tool right now but if you go back to our flux chanel requests and you're
+somehow not yet satisfied with these images you can actually use a better model that is
+not as cheap but is much better so just to illustrate that here in our page we have this
+image model which is also flux but it is the flux pro which is good but is not as cheap so if you
+all you need to do is to go back to your create images node and change this url from chanel and
+copy this url instead which points to the flux pro model paste it here and then test step again
+so now if we go to flux pro's model page you'll see that we passed those requests along and got
+even better images than the previous one so that's good but you can see here in n8n the output
+of that create images node says that the status is in queue so the next nodes that we'll set up
+would be to get those images and load them into n8n so to do that just click on this plus
+and set a weight node which we'll be configuring in a bit but for now just set it for one second
+and then click on test step when you finalize a workflow later we'll set this into something like
+three minutes to give time for the model to generate the images because you can see here
+that each of these images actually took something like 10 seconds to generate so you'll need to wait
+for the model before you can grab the images from file ai but for now since we know that those
+images are generated we can just proceed and for us to load the images in n8n we just need another
+http request which you can just copy this previous node that you have and control c control v that
+and link it to here and now if you open this you can just rename it to something like get images
+and then change this method from post to get because we'll be grabbing some data there
+and for the url you just need to change this to the get url for file ai and if you go back
+to our community you can just copy this if you're using flux pro if you're using flux
+schnell which is the cheaper one you can just grab this one but for us we are currently using
+flux pro so you can just put that in there and what you can just do is to grab the request id
+from your weight node and put it here and basically that will form a url that will be
+grabbing your request specifically and the only thing you need to change here is to
+toggle send body as off and you also won't need to do batching for this one
+so if i just click on test step you'll now see in the output that there are 13 items here each with
+the image url which if you just copy paste this put that in an incognito tab you can actually see
+the image now already available for n8n to use so that's very good and also just make sure to pin
+all of those nodes to select them you can just hold shift and select all of them and click on p
+and when that turns violet then that means it is pinned so you can just go ahead and organize this
+so that you know what that step is doing so now if you look at our end in my workflow here it's now
+time to turn those images and generate videos out of them and we just do this because models
+generally work better if they have an image they are working from and just animating that
+image instead of using the text to generate a video which is much harder and usually less
+accurate to do so the next node that you want to connect is another open ai node but this time we'll
+just go ahead and create a video prompt for this node and what this node will do and so we'll just
+rename it is it will create the video prompts for us and the great thing about this node is that
+you can actually feed it an image it will analyze that image and it will use that analysis in order
+to come up with a prompt that is making sense so from the models just choose the latest one to your
+liking let's use chat gpt 4.0 latest and then for the text input you can just go ahead and copy this
+section under the video prompts in our community page make sure to change that in the
+to expression and if we open that up you'll see that it's basically setting a set of rules for
+the ai to follow and we have this dynamic value again that is coming from our unbundled prompts
+which if you remember were our original image prompts to begin with so the last thing that you
+just want to set up here is to add in the url from your get images and drag it here because
+we'll be feeding it the images through those urls and then just change the detail under options
+from auto to high which is something you can experiment with if you want to consume less tokens
+but if you click on test step there and once that's finished processing you'll see that you'll
+have 13 items that you can check in this table view which are basically video animation prompts
+that matches your images that you just fed it which is very good and so now we'll be calling
+on file ai again sort of our uber eats in this case to contact another restaurant which is
+an ai model in our analogy and the ai model that we'll be using is
+called cling but to call on that basically an easy way for you to do this is to just copy
+these three notes ctrl c and then hit ctrl v and then just connect this node into this
+new set that you just duplicated and then arrange them accordingly so if we open these
+up so that we can set them up individually first off you can just rename this into something like
+create video so that you know what it does the method remains as post because now we'll be
+posting a request to another model which is going here in our url and if you go back to our course
+you can see that we will be using cling which is an image to video model there are two options
+here again similar to what we did before one is standard if you want a generally good model but
+is also cheaper but for our exercise just to illustrate what it can do i'll be using this pro
+one which is a bit more expensive but should be the best one overall at the time of this recording
+so if i copy that and paste that there the authentication is going to remain as is and so
+the only thing we need to change is this body that we're sending
+so if i just copy this from the create video portion of the community page and paste that here
+then if we open this up you can see that we're essentially passing along a prompt which is
+coming from the nodes that we just used to create those images and a few values here like the
+duration in seconds the aspect ratio the negative prompt is what to avoid and a cfg scale is how
+adherent your generated video is to the prompt that you are feeding it so 0.5 is the default but
+that's not always the case it's actually a pretty easy thing to do at a later time when you're
+in the software or when you're running it and then you can just simply do whatever you want
+and that's the way to do it just click on the video that you want to do that's the way to do it
+and now you have your images the value key the time is the value because you have them and then
+you have some drivers and so the image can be não um um um so for agency we've prepared a
+set of parameters that we're going to introduce and then we're going to copy and paste our
+images back to the previous image and then we're going to remove this and do a request with it
+here's the request
+test step here so that you can continue building out the workflow and once that's finished
+processing you can just proceed to the get value here and obviously we will be renaming this to
+get video and again we will be changing this url from flux because that's no longer the model that
+we are getting from into this value which is the url for cling pros requests so change that into
+this and just to make sure the request id should be coming from your previous weight node it should
+automatically be logged in there but if in case it's not just drag this latest weight nodes request
+id and drag it here and everything else should be okay so you can click test step it will likely
+error because it is still in progress which is as expected because amongst all the models that
+we're calling the image to video one is actually the most time intensive and processing intensive
+so usually per image it will take something along around four to five minutes but the good news is
+those requests do run in parallel so you don't have to worry about that.
+it went in parallel so it's not like you have to wait like a whole hour for the video but to check
+how your videos are doing what you can do is to again just check the model page of the model
+we're calling in this case it is this cling video 1.6 pro again just in our community course page
+and if I go again to requests you'll see that we have our 13 requests here and you also will
+see how long it took so this one took roughly around four minutes and so on and so forth.
+So if you hover over each
+these you actually will see a preview which is pretty good so now that you've validated that
+these have been successful what you can just do is to click on your get video node again and just do
+another test step there and there you go now it is successful you got 13 items here along with the
+url that if you can just copy and paste in any incognito window you will see those images now
+translated into videos which is very good and you now have 13 of those which you will be stitching
+together in just a bit and so now that is your generate video step now done so you can just pin
+those data just to make sure that you can come back to them and so if we just clean that up we
+can proceed to the next step which if we look at our ended my workflow is just the sounds itself
+right so you now have the video you would now need the sounds to overlay below that so that
+you will have a fully formed clip in the end of it so we'll be doing it here
+so the next thing to set up is actually going to be another message model so you can just copy
+this one and paste it here and then just link the final node you have so far into that next one and
+then we can go ahead and set these up so you can rename this into something like sound prompts
+because what this will do is to create our sound prompts you can leave all of these as is and then
+just change this output content as json and toggle that off because this time you'll be generating
+text not really like a json script system so that is the next thing to set up so now if you look at
+structured format. And also this prompt section obviously will need to change because that was
+from a previous step. And now if you go back to our course page, you can just copy this
+sound prompt and paste that there. And what that will do is provide you a very basic instruction
+on what this model will do. So not only will you provide instructions, you will also feed it a few
+of some specifics per image, such as what is the environment? What was the photo idea? What was
+the video idea? And so for every one of those 13 videos, it will have some knowledge of what type
+of sound it will generate, which is just good for the model to understand what's happening.
+So if you click on test step, it will ask for an unpinning, which is that's fine. And that showed
+up because we basically copied it from a previous step that had some pinned data. And when that is
+done, again, you will have 13 items now with some sound prompts that you can feed into our next
+model. So that's good. And now for the next piece, we'll do the same thing where we
+will be copy pasting these three nodes, and then just link them to our next step there. And again,
+you will need to unpin them so that you can set them up. Because this time, if I open this next
+succeeding node, this will now be to create the sounds instead of the video. So just go ahead and
+rename that. And once again, we'll be replacing this URL with our new model, which is going to be
+this mm audio v2. So you can just copy that and paste that here. And then everything here should
+be the same except for again, this body section, which you can just delete. So now you'll just copy
+this piece of text and put that into the Create sounds node. And if you open that up, that
+basically is a simple prompt that will guide this model on what to do. So this is the sound that
+you'll be making. And importantly, you have the duration in seconds plus the video URL that you
+are feeding it. Because under the hood, mm audio is this model that will actually take a video input
+from what's happening in that video that it's analyzing. So it's pretty cool. So if you just
+click on test step, you'll now have 13 requests in queue again with file AI. Now once that is
+submitted, what you can do to check the status of that is to again, go to the models file AI page,
+which would be this one. And when you're there, just head to requests. And you can see that my
+requests have been successful with a status code of 200, which means a success. And if I open just
+half a cent, which is very economical. So that's one of the benefits of this model. And if you
+download that, you can preview it along with the video. So that is sounding and looking pretty good.
+So now that we know that those outputs are available for us, we just proceed with the
+rest of the nodes here. And again, this weight node, you can just click on test step, so that
+we can proceed with the automation. And then to get those sounds, just click on this, change that
+to something like get sounds and everything.
+Here will remain apart from this URL, which again, if you go back to our community page,
+you can just copy this get from URL, place that there. And then make sure to add in the request
+ID from the previous weight node into this section so that you'll be able to get them
+correctly. So now if I click on test step, that should now load all of those URLs that you're
+seeing in your file AI dashboard into any end. So any of these URLs, same thing, you can just
+copy in any window, and it will download or preview.
+For you, which is great, because that's what we need. So there, you now have the completed videos
+with sounds. So if you just organize them and make sure they're pinned for next time, what we can now
+do to complete this workflow is to put all of those clips together in our final step. And to do
+that, you'll see that we have another model or service in order to stitch those clips together.
+But before we can do that, we just need to pre process them through these two very quick,
+simple nodes. And so to continue, just go ahead and
+find what's called the merge node, and then change the mode to combine. And what this will
+basically do is it will combine inputs from different nodes so that it's combined in one
+output cluster. And you can just change this to combine by position to make it simpler,
+and leave the number of inputs as two. So in reality, this is actually an optional step now,
+because in the middle of creating this tutorial, it used to be that this get sounds is actually
+passing along an mp3 file, which is a sound file. But now as you were able to see earlier,
+the get sounds node is actually already passing along the video. So in a way, it already combined
+the video with the sound. So this is more of an optional step. If in case you are working with
+more elements down the track, this is a nifty tool to do. But just to illustrate how it works,
+if in case further down the line, you need to combine several elements apart from video and
+audio, you can just drag the end of any of these get nodes and drag it into input two.
+And so now if we click on this merge node, and click on test step,
+what it will do is just merge the outputs of those two nodes together. So you'll see that
+you'll still have 13 items here. But each of those items not only contains the video file with the
+sounds that we just generated, it will also contain whatever other node that you tag along
+with it. But again, as I mentioned, this piece we actually won't be using, but it's just good so
+that we can continue with the workflow. So the next thing that you want to set up is this code
+node. So just add that in. And what this code node will be doing for us is it will
+list the elements for us and make it simple so that n8n is not anymore dealing with 13 items,
+but it will deal with only one. And that's going to be important because to use the
+succeeding model to sequence them together, you will need to have just one item in order to run
+it. And so to do that, you just need to replace this placeholder by n8n with this piece of text
+in our community page under list elements. And if you paste that there, and then click on test step,
+what that will do for you essentially is it will list down all your video,
+or else as one item, which is good, because the last thing that we would need is to again,
+call on file AI for another service. And so what we'll do is to copy these three nodes again,
+paste that there. And then again, do the relinking. And just go ahead and unpin them
+to make it simpler so that you can freely edit whatever's inside. And this time,
+instead of creating sounds, this will be to sequence the video. And again,
+we'll be posting a request to a certain file AI service. So we'll be replacing this URL
+with this URL in the community and paste that there. And just to explain what this is,
+FFmpeg is actually an open source tool that's been here for like 25 years already,
+which is probably why it has its own very detailed Wikipedia article already. And it
+basically stands for fast forward MPEG. And it's created by this guy called Fabrice Bellard
+from back in 2000. And the reason why it's so special is because it is entirely free,
+anyone can use it. And it does things such as automatically sequence videos,
+put different
+elements like sounds and videos together and a couple other things. And what's good is what
+file AI has done is integrate FFmpeg into their own service to make it simpler for you to call
+on FFmpeg without having you to do any manual setup. So if you just go back to our course page,
+click on file AI's model page for FFmpeg, you will see under the playground that they
+still charge a very, very minimal for this service. But because it's open source,
+it's almost negligible. To be honest, they practically just charge this because obviously
+some processing and electricity costs in order for their computers to run this for you. So later,
+as we run this and put those clips together, I'll show you how much it will cost in the end.
+But for now, if we go back to our workflow that we're building, everything here remains the same
+as usual, but change the body into the text here in our sequence final video page,
+just copy that in and paste that there. And now if we open that, and just zoom out a bit,
+so you can see the pattern. It's very simple. It basically goes through all your 13 scenes, list
+them one by one, it would tell FFmpeg, which URL to find them in, if you just check this result
+that provides you your video URLs, it will tell FFmpeg, what is the timestamp on where that video
+will begin. So obviously, it's in increments of five, and the duration is also five in total. And
+so if you put this together, theoretically, you will have a video that is 65 seconds long for the
+13 clips that we are generating. So if you just click on test step there, and once that's done,
+you'll see that our request is in queue.
+And if you go back to the models page here for FFmpeg, that request would be this one,
+which already succeeded after something like a minute or so. And so if we continue this workflow,
+by just again, clicking on test step on the next wait node, you can now get that final video,
+if you click on this node, change that to get final video, rename, and then copy this URL back
+in our course page, and place that here and drag again the request ID there in the end,
+and then click test step. And when that's done,
+you'll have this video URL, which you can copy and paste in any window,
+and it will download the full video for you, which you can preview.
+And there you go, you now have a minute long video, which you can post to TikTok and turn
+on monetization for. So now just to complete this workflow, the last thing you would need
+is to make sure that you log that URL into your Google Sheets. So we'll just
+open a Google Sheets node as our final step. And click on update rows in sheet,
+you can just name this as log final video, keep the operation as update row,
+find your template that you are working with, choose the sheet that you are working around.
+And then when it fetched the columns, what you just need is to match the column based
+on the idea in this case. And then in the input, if you scroll all the way down,
+and look for the other Google Sheet node, you can see the idea there.
+You can just drag that into here. And it can change this from item into first with an open
+and close parenthesis. And you'll see that it will just look for this idea in your Google Sheet so
+that it knows which row to update. And so you want to change this production column into done.
+And the final output, you now want to log in the final video URL, which is coming from your get
+final video node here at the top and place that there. And now if you click on test step here,
+you can see that the row containing your idea has now been marked as done by your automation.
+And the final output is available here. And there you go, you just created a workflow that creates
+minute long videos, which you can post to Tiktok, Instagram or YouTube and monetize them right away.
+Now there's a few final steps to activate this. And that is basically for you to just set up
+these weight nodes on the appropriate number of seconds. So to configure those weight nodes,
+all you have to do is to click on each one and set up the appropriate number of seconds so that
+your calling can have the time to produce the output that you need. So for example, this one
+is for waiting for images. And for this, you can set it to something like three minutes or 180
+seconds click away for the video because that one takes a bit longer, you can set it to 600 seconds
+or 10 minutes from my experience works well, then for the sounds also three minutes. So you can
+rename this to wait for sounds and set it for three minutes or 180 seconds. And finally, this is for
+creating the final video, you can set it to something like four minutes or 240 seconds. And
+then you can go ahead and unpin this data by selecting them and clicking on P if you configure
+your schedule trigger to be doing this every hour, it will create a new idea, produce the prompts,
+produce the images, videos, sounds and put them all together in one video. So now to take those
+videos and post them to any social platform of your choice, like Tiktok, or YouTube or Instagram,
+I can recommend you this tutorial in our page, because that uses a tool,
+that is the easiest and cheapest at the moment to do exactly that. And that tutorial was actually
+co developed with Sabrina Ramonov. So you may know her from Tiktok. She's a well known AI educator
+there. And that uses Blotato, which is her software in order to cross post to several
+platforms the easiest way. She also did a learning session with the robo nuggets community a few days
+ago, and also provided a discount code for members of the robo nuggets group. So you can check that
+out if you are part of the community. And also for FFmpeg, just to get back regarding the costing.
+If you look at our requests here,
+and just open one of them up, you'll see that the cost actually shows up as NA because of how small
+it is. So I actually need to go to my usage tab here, which you can do as well. And you can see
+in my most recent runs, I use FFmpeg two times, the cost to run it is something roughly below
+two cents. So at that very low rate, you're most likely just paying for the processing power and
+the electricity to run this model from file AI servers. But I bring that up as an important
+point, because previously to do this stuff that FFmpeg does, you need to subscribe to
+tools like FFmpeg, and then you need to subscribe to FFmpeg, and then you need to subscribe to tools
+like Creatomate, or JSON to video, which are actually $50 a month. So it's actually much more
+economical to use FFmpeg in your automations. But given the title of this video, if you do want to
+use FFmpeg for free, and that less than two cent cost is still too high for you, then that's
+something you can do as an option. But some of the prerequisites is that you need to be self hosting
+in n8n, which we cover in this other tutorial here actually on how to do and you'll also need
+some technical skills to run commands in your self hosted n8n setup. So if you want to explore
+that the best path that I can recommend, which is a great open source initiative is this ncaa
+toolkit by Steven Pope, who I actually got connected with in a recent event, along with other
+AI educators. And you can check out the no code architects toolkit in this GitHub repo. And if
+you're part of the group, you can also get access to a learning session about the ncaa toolkit that
+Steven did recently, which the community is very grateful for. So thank you, Steven. And talking
+about the cost, this skill that you just learned wouldn't be complete if you don't have a sense
+of the business case surrounding it. So if we just look at the account example that we provided,
+you see they're getting millions of views per video. And on Tiktok, you get something around
+50 cents per 1000 views is the going rate of the Tiktok creator program at the moment. So if you
+just become really conservative, and instead of a million, consider that you'll get like 50,000
+views per video, then with a Tiktok creator fund, you'll get a revenue of around $25. And the cost
+to make that video is only around $3. If you're using the standard settings, which is overall,
+very good and much lower versus if you were producing this manually. And this cost is only
+something that we are able to see right now and unlock because of AI. And so if you do that simple
+math, then you'll have like a margin of around $22, which is around 88%, which are actually
+quite high margins for a business overall. So that's very good. And also remember, these costs
+will only go down, just like cloud storage, just like the internet, just like electricity. Right now,
+most of these models are less than a year old. But in a few months or years time, as more
+competitor and open source models, hopefully, you'll be able to make a lot of money off of it. So
+if you do that, then these costs will go down as well. And so now that you have learned this skill,
+you'll be well set to take advantage of that trend. And last but not least, remember that
+you are building a brand. So if you just go to this page and look at the comments, most of them
+are actually okay with it being AI as long as it's clearly labeled. And so that points to the fact
+that people still find value and entertainment in them, whether it's AI made or not. So if I were
+the owner of this account, for example, what I would probably do is make a brand out of it,
+and link to a website that is for a good cause.
+So for example, saving the seas or saving animals, and those kinds of charitable websites,
+or even sell some merch where a significant portion of the proceeds goes to a good cause.
+And I think that would be a very good use case of how AI can be used for good. And last but not
+least, obviously, this is not limited to just see animals as a niche, you can apply it in any video
+niche that you want. And in fact, if you're part of the group, you can get access to this custom
+GPT that will co-ideate your niche for you as well as output the prompts which you can just use to
+replace them in the workflow.
+that you just built. So there all of that is just available in our community, which if you're not yet
+a part of, check it out. There's a lot more tutorials here around AI and automation, each
+with their own ready to load blueprint, which you can just upload in the tool of your choice. We
+also share a lot of paid opportunities and partnership offers here shared by myself and
+other members of the community. And in fact, this tutorial was made with the contributions of some
+of our most active community members, mainly Dragan, who created the initial workflow for the
+sea animals piece.
+which you can also access in our group if you're a part of it. And also Umid who introduced me to
+follow that AI and he has done some extensive research here on the different tools available,
+which you can also just find in our group. So if you like this lesson, go ahead and share a
+post over at the positive focus section of our community page, so that others will get inspired
+of taking this course as well. That's it. See you guys next time. Thank you.

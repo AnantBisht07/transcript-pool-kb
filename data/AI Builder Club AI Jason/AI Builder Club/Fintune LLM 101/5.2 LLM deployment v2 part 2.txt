@@ -1,0 +1,314 @@
+# language=en
+# probability=0.9990
+
+now as you can see it ran three different runs and on average it took 51 seconds now we'll see
+the same with let's say b16 so we'll just change the 16 and we'll restart the runtime notice one
+more thing let's run this at zero of the two megabytes when we load the model on the gpu
+using b416 it occup it will occupy some memory in this case it occupies somewhere around 2.7
+2.8 gigabytes now let's run the same experiment with this here you can see it is running the
+experiments and it is only using 14 gigabytes almost half so that's where 16 bit precision is
+almost close to half it is going to use only half the memory as compared to floor 32 so that's how
+you decide the fuse the speed and the memory usage in case of speed as well it is using just
+five seconds so it's 10 times faster as compared to 32 and nowadays mostly all the models are
+under b416
+because it takes care of both the good parts of 16 and 432 and when you choose the model
+the precision based on the inference accuracy or the inference metrics or let's say evaluation
+metrics what you do is you do the comparison so you run your experiments under 432 precision
+or b416 precision and then you start running your experiment under 416 or maybe int8 and then
+compare how much accuracy drop or how much score drop you're getting in case of those precision
+finally
+once you have the model you can basically choose the inference pipeline based on that or the
+inference engine now how do you choose a platform for deployment in this case we have two options
+one is the serverless second one is a dedicated gpus in case of serverless we have few options
+like runpod.io model.com replicator edge maker in case of dedicated gpus it basically means you
+rent out some gpus you deploy your model on all of those gpus and they are running 24 7. but in case
+of serverless you pay only for what you use in case of serverless you pay only for what you use
+so for example if you compare dedicated serverless gpus it completely depends upon your use case
+on a very high level you can say if you are getting requests all the time 24 7 it is best
+to rent out dedicated gpus but if you're getting requests not every time maybe based on sometimes
+when you're getting some requests or they're not very frequent and your gpu is not going to be used
+all the time then you can go for serverless so usually for newer applications when the
+new applications don't have a lot of users people
+prefer serverless but once you have a lot of users it is best to go for dedicated because dedicated
+gps are cheaper as compared to serverless now setup is almost same i would say if you need to
+have a little bit more experience when you do dedicated gpus but nowadays for serverless is
+very simple and we'll check out some of the platforms and how to deploy on them and we'll
+also compare pricing to see which one is going to suit for you and for your use case now the
+serverless gpu scales based on your users or the request for example if you're getting a lot of
+traffic it scales based on how much traffic you are getting and allocates more gpus when you are
+running under serverless in case of dedicated gpus that's not the case because it doesn't scale with
+number of requests you already define how many gpus you want and those gpus are running all the
+time for example if you're doing fine tuning it is preferred to use dedicated gpus because
+finding jobs takes a lot of time but in case of influencing influencing should not take a lot of
+time the latency should be very low and the latency should be very low and the latency should be very
+should be low so in that case this makes more sense now how do you choose the platform there
+are few factors for example the main one is pricing and in case of pricing you should also
+check out the hidden cost network storage additional services for storage you might
+be paying more so based on that compare different platforms for pricing in case of serverless you
+need to check how it auto scales once you get a lot of requests how it auto scales up and down
+once you get a lot of requests does it auto scale will elevate more gpus and once it auto
+scales down number of requests are now low it will out some of the gpus and you pay only for
+views if your number of requests or traffic is pretty low third one is cold start and
+execution speed by cold start let's say when you're using serverless whenever a new gpu is
+allocated you can say a new machine is allocated there is there is a setup cost or setup time that
+needs to happen basically it happens using docker images in most of the use cases we'll discuss what
+is docker and what are images and what are containers shortly and you can see on a very high
+level when a new gpu is allocated a new machine is set up boot up time is basically cold start
+time before that machine can start processing your users requests there is a boot up time
+that needs to happen and that basically defines what is a cold start so for example if you
+currently four gpus are running and you get one more request then in that case let's say a new
+gpu is going to be allocated how much time is going to be taken to serve that request and it's
+going to be more because your new gpu is not up it is going to take some cold start time and then
+it's going to happen fourth one is what all gpus that are available we'll see how to find out
+which gpu is good for your use case and then we'll see platforms like different platforms
+have different available gpus and different pricing and we can compare pricing to decide
+which platform we use fifth one is customer support and community if the community is really
+good for the platform and there is good customer support then it basically is out the deployment
+process for you sixth one is how easy to do ci cd mostly all of these platforms
+that we are going to discuss will have a very streamlined ci cd pipelines fifth
+last one is dynamic patching it's a little bit more complex but you can say dynamic patching
+is a construct where you don't run just one request you run multiple requests more users
+don't have to wait for the previous request definition you can merge those requests into
+a single response next how do you select the gpu it's pretty simple you just run some experiments
+and see what is the memory usage for ugp and what is a token per second or let's say the speed for
+the gpu that you want to use based on how much memory does that gpu have and how much latency
+you are willing to spend for your application we already ran that experiment in this case we were
+using an 800 gpu which had 40 gigabytes of memory and we saw that b416 was using somewhere
+around 14 gigabytes so by 14 gigabytes that means we are almost wasting 426 gpu of ram
+or gpu ram that means might be an overkill for the specific gpu for this application now to compare
+to check what all gpus are available on different platforms it's pretty simple you just go to let's
+say runpod io model.com and replicate now these are three platforms that are let's say quite
+popular and that you can use to do serverless requirements in case of runpod you just go to
+serverless in case of model.com you can go to pricing and in case of a replicator go to pricing
+and compare which one is the best for you now there are certain differences on how you could
+deploy the model
+in case of runpod model.com and replicate which we'll discuss now it's pretty clear let's say
+from this application we need if we deployed in under b416 it is going to use 14 gigabytes of
+memory then we can go to the platform come and see which gpu is good enough for us each
+gpu has a different memory usage or available memory for example in case of h100s are 80
+gigabytes in case of a hundreds there are like two different a hundreds one is 80 gigabytes
+second one was 40 gigabytes which we were using for our own application google call app
+and there are more 8 8 ng that you can use there are t4 which is actually 20 gigabytes which you
+can use for your application you can compare the pricing based on the platform like for different
+platforms for example let's compare runpod and model.com in case of runpod you just go to
+serverless you go down now runpod has two different let's say more workers or the gpus one
+is the active workers second one is the flex workers so active workers you can say are
+available all the time like dedicated gpus we already discussed flex workers are the serverless gpus
+thanks for watching
+and don't forget subscribe to my channel for future videos
+so never forget to click the bell icon and turn on notifications so that you don't miss out on
+every video i'll beHH ل fleet focus on xia online youtubegraph all the best gps will be available with powerlite we already described flex workers are the serverless gps
+Flex workers are the serverless GPUs.
+If you have a lot of fuses and new dedicated GPUs, you don't have to go for
+flex workers because you're not going serverless in that case and eventually
+more users means you're going to pay less for the same number of GPUs or the
+full same type of GPU you're going to use.
+Active workers are going to be up all the time.
+That means they're not going to have any cold start.
+So active workers will have zero cold start.
+And in case of flex workers as well, it is almost minimal.
+So from user's point of view, you will not see much difference in a cold start
+time for finding new applications.
+You can use a active workers for, uh, intrinsic ways you can use flex.
+Now let's compare the pricing.
+It's pretty simple.
+You select a specific GPU that you want to use, and then you just literally
+go to the pricing page and see how much money you're going to
+spend for this specific GPU.
+So for simplicity, we'll just compare it on an hourly basis.
+Now, in case of Nvidia, 880 gigabyte for a mall.com.
+You're going to pay $3.4.
+And in case of run pod, you're going to pay 2.72.
+So you can see a hundreds are cheaper in case of a run pod as compared to mall.com.
+Let's compare H hundreds are going to four point going to be $4.56 per
+hour in case of mall.com and in case of this one, it's going to be 5.59.
+So you can see it's cheaper in case of mall.com, but it is a little bit
+more expensive in case of run pod.
+Now, all of these things that you need to consider when you decide which
+GPU you want.
+And which platform you want to use.
+For example, if you find out this one is good enough for your use case, then
+you can just use run pod because you're going to save a lot when you use run
+pod for your inference, there is one of the platform called replicate.
+You can go to pricing and check how much you're going to pay.
+In this case, you're going to pay four points, $5.04 per hour.
+And it is again expensive as compared to both model.com and run pod IO.
+You can see the same GPU, same serverless option, but different pricing on each
+platform.
+And the second thing that these platforms differ is how you deploy the model.
+For example, in case of run pod, you can check out the docs run pod is completely
+Docker based if you don't know Docker.
+Docker, you can say is a way to create system for your hardware.
+So let's say if you have a machine and you want to run Linux on your MacBook or
+run software that needs a specific, uh, Ubuntu, you can use Docker.
+Docker has two things.
+One is images.
+Second one is container.
+So images, you can consider images as the whole system or the full software part of
+your machine that runs on any hardware and in container, you can see, uh, actual machines.
+Once you have an image, let's say a windows image or a Ubuntu image for video
+requirements, or let's say just a Python image, you can literally add multiple containers
+out of that image and have multiple short machines running on your big machine or your
+Mac.
+Now the way these platform works, for example, in case of run pod.
+It's completely Docker based in case of model.com we'll check out model.com model.com is also running
+everything behind the scenes inside Docker, but for the end user or for the client, when they deploy the model, it is
+completely Python based and in case of replicate, replicate is also completely Python based.
+So let's check out a run pod in case of a run pod.
+If you want to see how to deploy the model, you go to the docs, you go to serverless, you go to quick deploys, get
+started, gives you a quick option on checking out how you're going to deploy the model.
+For example, in case of run pod, you need to have Docker on your system and you can go to docker.com and install it.
+I'll check out some tutorial on how to install Docker.
+Once you have it, you create a Python file called handler.
+You can name it anything else, but it should have this format.
+You need to have a handle function.
+You need to have a this run pod serverless start method being called inside this file.
+Once you have this, you will get the request under event when you run the model or run it.
+And you can process it accordingly.
+You can also test it locally, just run Python RP handler.
+You can test it locally, but if you want to deploy it on run pod or on pod GPUs, you need to create a Docker file.
+So this is a Docker image.
+Docker file defines the blueprint of the image.
+Once you have this, you build and push it to Docker.
+And later you specify that Docker image and a run pod is going to run this.
+So you can check out run pod, how to work run pod on somewhere.
+But in this, in this experiment, we'll completely focus on model.com.
+And in case of model.com, it's completely Python based.
+So let's start run using model.com.
+Now, in case of model.com, we have two things.
+One is the client that is going to call the API.
+And second one is going to be the script that basically creates the model and deploy it.
+Now let's check out model.com.
+So in case of model.com, it's completely Python based.
+As I told you, model.com also uses Docker behind the scenes, but you don't need any Docker knowledge.
+You can specify everything inside Python itself and model.com is going to handle all the blueprint or let's say the boilerplate stuff to create the images and deploy the container.
+So let's understand how it works on a very high level, and then we'll go deep dive into it.
+So what I'm doing in this script is I'm creating two machines on model.com.
+One is going to run the model inference and second one is going to be the server.
+Now, first one is going to use the GPU and second one is not going to use the GPU.
+So let's work them one by one.
+So what we do is we import model.com model.
+We import Python based model.
+Now all the requirements are specified over here.
+What do you need is you need model SDK, you need PyRantic and you need .env to load the environment variables.
+In this case, what happens is you define the model app name and then you define the image.
+In this case, you define it directly using Python.
+So it is using a Debian based image.
+In this case, we're using Debian with the Python version 3.11.
+We're installing the required packages that we need to run.
+The experiment and we are setting up the environment variables.
+So in this case, we are going to use transformers to run the experiment on 800 GPUs and a fast API to create a server.
+And this is a blueprint from model.com on how you define your model or how you deploy your model for inference.
+Now, once we have defined the image, you're going to have some Python tech.
+These are similar to what OpenAI takes.
+We take a chart.
+We specify the chart settings when we specify whether we need to stream the response.
+Okay.
+So chart settings contains temperature, top K, top P and max new tokens.
+Temperature defines how creative you want the model to be.
+If you set it to zero or close to zero, it is going to give you the same response again and again for the same prompt.
+But if you set it to a little higher value, then the response will change a little bit.
+Now, what we do is we take that image, we define the class and we specify the GPU you want and the container idle timeout.
+model.com for the models have two things.
+One is the build.
+During build.
+You need to download the tokenizer, the model, which from hugging phase and load the model onto the Ram or GPU.
+Once you have this, then your generate method would be up, which can be called using fast API service.
+So generate method basically digs in the generated quirks.
+Basically you get the request from here.
+You send this request.
+It creates all the generation quirks and then gives you the response.
+What generate quirks is doing is it is taking the request, which contains all the
+chart settings and it is creating the pipeline to run the model inference.
+In this case, what's happening is it is taking chart settings, max new tokens,
+stock key, temperature, whatever it is, and formatting the chart for the inference.
+So chart basically contains text.
+When we want to run the inference, you will need to tokenize it and send it to the model for inference.
+Once we have the output, we detokenize or decode the tokens to generate the actual response.
+In case of stream, we use TextStreamer from hugging phase to stream the tokens one by one.
+When they're available to the user to run the inference, we need a fast API app or an API to create the API.
+We are using a fast API and creating a web endpoint called predict, which will reload the model inference or refer to this specific class from the other machine and remotely we'll call this method depending upon whether we are streaming or directly generating the response.
+It's pretty simple.
+We are defining a different image, which is using Debian slim.
+It is installing fast API.
+It is installing with audio.
+We are the end.
+We are.
+Basically loading up the token again or the environment variables.
+Now we define the endpoint and once you have the endpoint, we'll just call the response.
+When you send the request from your client, we'll check out the client.
+It first goes to this method.
+Once we have the request available here based on the request type, it goes to the machine to run the inference.
+Once that is done, it gets back the response over here and send it back to the client.
+So client is directly interacting to this machine and internally this machine
+is interacting to another machine, which is running on GPU and which is actually running the inference.
+The client is pretty simple.
+We define a URL.
+We get the URL.
+When we run it locally, we define the headers.
+We set stream as false.
+This is pretty similar to how open AI has.
+We have a system prompt.
+We have a user, and now we getting the assistant response.
+We specify the chart settings.
+We specify the stream and we do a post request to that URL using those headers and using the data.
+And if it's not streaming, it is just going to print the response.
+Now let's run this.
+To run this, we'll go to ModelServe, model.py.
+ModelServe is going to deploy everything locally, and you're going to run inference locally, and you can test out your application locally without actually paying anything on the GPU.
+And once you have it running locally, you can deploy it on model.com.
+It is running the app.
+Now let's make a request.
+It gives you an URL.
+We set that up and we also set up.
+Slash predict because slash predict is the end point where the request is going to go.
+Now let's run the client.
+So when we actually ran the client, it is loading up.
+This is like the cold start time where it is setting up everything and we're going to get the response.
+It is taking some time because cold start is taking some time locally to run it.
+In that case, it is going to be a little faster as compared to running locally.
+But once it is up, let's say once you send us single request, warms up the containers and it is not going to shut down the container until some time.
+When you send.
+Another request, it is going to be faster, which we'll see right now.
+As you can see, we just got the response and it took some time.
+Let's run another request and we got the response very quickly because this container was already running.
+There was no cold start time and we got the response very quickly.
+Now, once we tested everything, we can deploy it on model.com.
+Now to deploy it on model.com, we just change serve to deploy.
+It is going to take some time.
+It is going to basically create the image and then gives us the end point for the web interface.
+Now it's almost same.
+But it just removes the dev part of it.
+So this is the end point that we are going to use to get the response.
+And we're of course, again, going to call the predict method.
+Now let's check out model.com.
+We go to model.com.
+We go to dashboard and we go to this.
+So here you can see, as I told you, we have two different machines running.
+One is using 800 GPUs, a hundred GPU, 40 gigabytes second.
+Second one is using just a CPU, which has the end point that we are going to interact with.
+So let's call this again.
+And in this case, it might take a little bit time initially because cold start time is going to be there in case of first request.
+So let's wait, as you can see, we got an input over here, a request is being sent and one running request is being processed.
+It will send it to LLM inference.
+Once the request is being processed by LLM inference, it will come back to fastcpa and fastcpa is going to send it back to the client.
+Now here you can see the request was available on fastcpa.
+It is being sent.
+And once it is processed, it is back, sent back to the app, sent it back to us.
+Now let's run it again.
+See, we got the response pretty quickly because the container was already up.
+There was no cold start time and we can send multiple requests multiple times and get the response very quickly.
+Now once it's done, you can stop the application if you're not going to use it because you will end up paying more if no one is using it.
+So this is how you deploy the model.
+Once you have the final model, you need to choose two things, the inference pipeline and the deployment model.
+So this is how you deploy the model.
+Once you have the final model, you need to choose two things, the inference pipeline and the deployment hardware.
+You set up the inference pipeline based on inference engine and the precision.
+Then you choose the hardware, the GPU you want, the platform you want the GPU to run on.
+You decide what you want, serverless or dedicated GPU.
+We saw an example of how to deploy on serverless and serve it for the users.
+Once you have the endpoint, you can set it up in your application and process the request or the LLM inference for your users.
+That's all for the LLM deployment.
+If you have any questions, you can reach out on the community.
+And I'll be able to answer all of that.
+Thank you.

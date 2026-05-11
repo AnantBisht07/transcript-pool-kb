@@ -1,0 +1,136 @@
+# language=zh
+# probability=0.9907
+
+虽然说我们现在的软件是不Secure
+不应该是Frontend做Core的API
+我们下一个就会做一个Backend的版本
+下一个Chapter
+我们做一个Backend的版本
+但是我们去下一个Chapter之前
+我们都想将这个网站
+即现在HTML在自己的电脑开
+试试Live了它
+可不可以连接到Server里面
+Live有很多不同的Server可以用
+但如果只是Live Frontend的网站
+最便宜 最易用就是Netlify
+不用钱的
+我们可以去这个网站
+netlify.com
+Sign up 网站
+我已经Sign up了
+不用钱的 非常好
+而且很容易Live
+你看看
+Sign up了之后我们就按Add new site
+Deploy manually
+接着之后
+将整个网站放进去
+这样
+因为它
+是要一个Folder扯进去
+我如果扯进去
+就会将这个Document的Folder
+Document的File都放上去
+不过不要紧
+让你看看
+你自己可以删除Document的File
+如果不喜欢的话
+我整个Folder扯上去
+这样就搞定了
+Open Deploy
+可不可以
+这条Link就是它给的Link
+我试试
+三天旅行在曼谷
+其实一样的没问题
+只不过之前的Code放在这部机器里
+现在就放在这个Server里
+OK
+但是我跟他说不Secure
+你自己小心点
+就是这条API是Exposed了出来的
+所以正确的做法
+API Call是在backend里做
+但是这是很好的软件来的
+你这里可以直接
+Domain Management
+你可以Link up到你自己的Domain
+你可以在这里买一个Domain
+或者你自己有一个Domain拨下去
+这样你就做了一个网站
+Live的每个人都看到
+非常之强
+一个Live的神器
+Netlify
+就是这样
+这一节我就想带出这件事
+我们如果做frontend的简单Chatbox
+我们做到了
+我们也试了用到一个有智慧的Model
+就是怎样
+就是叫他
+就是给一些东西input他
+他output一些东西出来
+那就是纯粹
+就是用
+这个而已
+是不是
+这个而已
+就是
+说给一些东西他
+然后他output一些东西出来
+超简单
+其实用这些AI呢
+他现在全变成API
+直接call就可以了
+我们之后做一些图像
+或者是做一些复杂的
+就是将很多东西串在一起
+这样去做而已
+这个智力已经在这里了
+那么我们下一部分就是做什么呢
+我们下一部分呢
+我们下一部分做一个backend的版本
+OK
+就是一样功能
+只不过我backend版本
+backend就不是用HTML
+CSS
+JavaScript去做
+Programming
+backend我们用那个都是JavaScript
+但是用Node.js
+对了
+一是用Python一是用Node.js去做而已
+那你看到TypeScript就是JavaScript
+就是Node.js
+Python
+一是用Python
+那只不过我现在统一他呢
+因为我自己就喜欢简单的
+因为你frontend又可以用JavaScript
+backend又可以用JavaScript
+做APP又可以JavaScript
+写DesktopAPP又可以JavaScript
+其实什么都可以写
+所以我一个JavaScript
+就打天下
+不搞那么多了
+不再搞Python了
+Python我就不是很熟的
+但是我们做backend的东西
+要怎样呢
+又是有些东西要保底
+我和你讲过
+有几个chapter是重要的
+一定要保底
+就是要学习command line的应用
+但是不是很多东西要学的
+15分钟左右都学完
+所以下一part我们就会去
+开始做backend
+就是讲command line
+又是一些旧片
+知识是一样的
+但是先学了

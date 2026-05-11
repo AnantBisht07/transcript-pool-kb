@@ -1,0 +1,163 @@
+# language=zh
+# probability=0.9648
+
+我们现在就尝试把这段曲推到我们的Github
+Github是不用钱的
+但不用钱的话
+你就要把repository public
+即是每个人都看到疏缩
+如果你是想疏缩别人看不到
+你就要付钱
+如果我们做练习不用钱
+public了它
+没所谓的
+练一下
+暂时
+我就assume你注册好了
+部机安装好Git
+练好Personal Assets Token
+你亦都config了Git
+你的email
+那些东西
+即是你这些一次性的东西
+即是我们之前旧的影片
+你跟着做
+你config好了
+我们直接就行
+这个就是Initial New Project
+我们就可以
+在Github那里
+我们按New
+做一个新的repository
+就是autoworkdemo
+我就pilot了它
+即是你们可以public
+因为你们没有付钱
+我就pilot了它
+就create这个repository
+就行了
+create了这里
+create了这里之后
+我们同一时间
+我们在这个terminal里
+我们进了google search这个folder
+即是你没有进去
+就cd它
+这样这个folder
+你会见到
+刚才其实它很厉害
+已经帮你自动
+做了一个gitignore
+.gitignore的file
+这个就是说
+有什么东西
+不放进去Github
+就是nootmodel不放
+因为这些都是dependency
+你每一次按npm install
+就可以装回
+.environment
+这个是放password的东西
+所以不放的
+行不行
+这些都是不放的
+我们就行command
+就是开一个新的project
+就git
+就这里git
+initiate
+initiate了它的project
+gitremoteadd
+就add我们这个
+就应该是gitremoteadd
+github.com
+slash
+我的username
+slash
+我的project名
+对了
+sorry
+gitremoteadd
+origin
+接着还要https
+对了
+gitremoteaddorigin
+https github这里
+最后.git的
+对了
+就是如果跟着我这个写法
+对了
+每一次我都是
+就是这个是第一次
+才要行的
+之后不需要那么烦
+对了
+那add了它
+是吧
+add了它之后
+我们下一个呢
+就gitadd.che
+对了
+就是将这堆
+即是这一个project的东西
+add了进去
+然后git commit
+firm your commit message
+对了
+那我就
+这里就转回
+两个引号
+1 first commit
+对了
+即是第一次
+commit了
+那我这里贴回去
+first commit
+那它就将
+这些东西commit了
+对了
+接着set个branch
+做main
+对了
+即是我只要打而已
+接着push
+git push origin main
+对不对
+那我们push完之后呢
+我们可以在这里refresh
+我们那个github这里
+那你就见到呢
+其实它就将这些东西
+push了出来
+对不对
+除了.environmental
+和
+和那个nootmodels的folder
+那这个index.js
+就是什么
+就是我们刚刚写的东西
+对不对
+我们很完美地save了
+save了在第一个commit里
+对吧
+这是第一个commit
+对了
+即是我们做过一次改动
+对不对
+那我们呢
+成功地用了github
+这个功能
+那我们
+稍后做多几次不同的东西
+我都会示范
+怎样把它再push上去
+那其实
+其实呢
+如果一会要push
+我就走这三条command而已
+即是你做多一轮
+要push就是git add
+git commit
+这样就会push出来
+那我稍后就示范给你看
+对了

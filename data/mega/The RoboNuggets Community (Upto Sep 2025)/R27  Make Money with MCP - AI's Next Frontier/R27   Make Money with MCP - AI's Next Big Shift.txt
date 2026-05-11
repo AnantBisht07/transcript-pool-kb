@@ -1,0 +1,493 @@
+# language=en
+# probability=0.9976
+
+this is how to make money with the model context protocol or mcp for short which you should learn
+about if you want to know how to take advantage of ai fully in the coming weeks to months because if
+you just look at google trends you can see that mcp has already exceeded the combined search
+demand of other trending topics in ai and i myself went through more than 300 mcp servers
+and consumed and read hours worth of content on mcp in order to teach you the top three ways that
+you can make money with mcp right now as well as a full downloadable workflow that implements these
+mcp methods in a way that's simple to understand and what's great is since we are using no code
+tools anyone can do it and anyone can understand it even if you're a complete beginner all you
+literally just need to know is how to drag and drop things and you're set and this video will
+also use the least amount of time and resources to help you with this video so make sure to subscribe
+to the channel and hit the bell so you don't miss out on any of our new videos and don't forget to
+hit the bell so you don't miss out on any of our new videos and don't forget to hit the bell so
+make sure that even if you're non-technical you can understand what we are doing and last but
+not least if you are watching this that means that you are still quite early because if we
+go back to google trends you can see that people who know about mcp is still very small compared
+to those who know about ai's most popular tool chat gpt which means that if you invest some time
+today to watch till the end you may just learn the most valuable skill in ai before anyone else
+by the way if you're new here my name is jay and it is my sole mission to make ai easy to learn for
+anyone who wants to especially if you want to start earning from this wave and in fact to make
+this as easy as possible i've collated all the resources and prompts you need for this lesson
+in this page in our community with a specific call out for this blueprint file which you can just
+download and import to the tool that we will be using and it will create that automation workflow
+without even having to lift a finger all right let's dip into this so the framework of what we'll
+learn is actually very simple because before we can understand how to make money with mcp
+we first need to understand what mcp is in the first place
+so we'll be explaining it in the simplest way possible but first let's do a recap
+because for you to understand what mcp is you first need to understand what an ai agent is
+and very simply if you think about a chatbot like chatgpt what it basically allows you to do
+is it gives you the actions that you need to do, while an AI agent does the actions for you. So
+let's say if you want to order a burger from McDonald's, you put that into ChatGPT, it will
+basically direct you to McDonald's.com to order. It can't really do the ordering for you. But an
+AI agent, which is coming up in a few months to years, if you ask it to order a burger from
+McDonald's, then it will probably ask you to confirm your order, and then will proceed to
+buy it if you want. And to take another example, which can be set up right now, if you want to send
+an email and you ask ChatGPT to do that, it will probably give you a draft of that email to copy
+paste to Gmail. But an AI agent goes beyond that and actually sends the email for you. But there is
+a huge problem with AI agents right now. And that is simply the fact that it is quite difficult to
+set up an AI agent because every action that they can take needs to be set up separately. So if we
+imagine our AI agent to have their
+own computer or tablet where they do all of their tasks and actions, if you were the AI agent,
+you would prefer to just have one Gmail app in your computer, right? But the problem right now is
+each and every action that they can take, there is a separate app for it. So imagine if in your
+own computer, you need to open up a separate app to be able to read mails, to be able to send
+mails, and so on and so forth. It would be quite confusing. And so it would be for your AI agent
+as well, which is obviously not ideal.
+But the thing is, that is actually how it's set up right now. So if you take, for example, in N8n,
+which is one of the popular AI agent builder softwares out there, that is exactly how it's
+set up. So you would have a different node for sending emails via Gmail for replying to emails
+for creating drafts, and so on. And you who is the AI agent builder would also need to set this up
+one by one. And if you unpack each of those nodes, these are direct screenshots from N8n,
+and you can see that each action.
+different formats and different attributes that you would need to set up which is not ideal for
+yourself as the builder and for the ai agent given the variety of actions that they need to take
+so the value add that mcp does is that it takes the ai agent setup from this to something closer
+to this where you basically centralize all of the actions that a certain application does
+in this case gmail into one single node which is obviously good news for your ai agent because now
+it is much simpler so that's well and good but how does mcp actually do that well the short of it
+is that mcp sets a protocol that applications need to follow so ai agents can understand those
+applications or in other words each app needs to provide their mcp recipe book for ai agents
+to use because if you think about a recipe book that obviously has recipe pages inside of it
+and each of those recipes would have a description of
+a recipe book that obviously has recipe pages inside of it and each of those recipes would have a description of
+what that dish is about what are the ingredients that you as the chef should bring into the table
+so that you can create that dish and a specific set of instructions which you can execute to get
+to the final product and so it's the same with an application's mcp server so an mcp server
+for example gmails is basically going to be a recipe book where each page corresponds to a tool
+or action for example there may be a tool or action around checking unread emails that's
+named as this and obviously there's a couple more that you
+can do with gmail but each of those tools or actions would have a description which is
+important because this is being fed to the ai agent as well so that they can understand what
+this tool really does each tool will also have a set of parameters or ingredients that the ai agent
+will need to bring to the table in order to use this action so for example the agent would need
+to define who's the sender or when's the date of the unread emails that it's looking for which
+is quite common if you have done it yourself and have searched through your mail in each
+tool will also have a package which is going to be a set of instructions on how to execute
+that tool and usually that package is going to be a piece of code which you don't need to know about
+as the agent or as the user because in this case for example it's a piece of code that is stored
+in google's servers or computers somewhere in the us and your agent just needs to click a button to
+call on that set of instructions by typing a piece of text such as this so that's basically mcp in a
+set of instructions that gives instructions to the chef or put in other words it's basically a
+protocol that gives context to the ai model which is also why it's called mcp or model context
+protocol in short but there is another big question right because yes we talked about let's
+say gmail having an mcp but does that mean every application will have an mcp and who even makes
+them in the first place well the thing is if you just type mcp in google search you'll see that
+it's only the past few months really that it has taken a while for the mcp to be able to do that
+which is not surprising because it was first launched sometime in november but despite that
+there are actually more than 3 000 mcp servers already available in the market and they are
+mostly done by the open source community so it's basically people like you and me who are doing
+this out of their own interest and are creating mcp servers for gmail for microsoft teams
+and literally three thousand other applications all done by the open source community and that's
+important to understand because that's actually a key point in to understand
+how to make money with mcp because if we look at history it doesn't repeat itself but it often
+rhymes and usually what happens in history is that when people start using this new thing businesses
+would need a way to be present in that thing so to make that more real let's take one business for
+example let's say mcdonald's which we know has been around for decades even before the internet
+became a thing right but in the 90s when people started using the internet mcdonald's needed a
+website to be present in the internet because that's where people started using the internet
+are and the method by which they created a website needed to adhere to something called tcp
+which is short for transmission control protocol which we won't get into but it's basically a way
+to standardize the creation of websites similar to how mcp is now and then somewhere in the 2000s
+when people started using smartphones mcdonald's also needed an app to be present in smartphones
+because how else would you order your cheeseburger if not through a smartphone app
+and the protocols that mcdonald's needed to adhere to is of course ios for apple
+and android for everything else because those are the only ways by which you can be present
+in people's smartphones and so similarly now in the 2020s when people start using ai agents to do
+their tasks for them mcdonald's may also need an mcp server to be present for those agents
+because how else can an ai agent connect to mcdonald's to order a cheeseburger for their human
+right and the protocol that seems to be most likely in creating these mcp apps would be the
+model context protocol itself
+and obviously this is going into the predictive territory but let's say if chatgpt or openai
+goes all in in enabling ai agent capabilities for their app maybe in the future you can open your
+chatgpt app and install different mcp apps in there that will basically allow chatgpt to connect
+to mcdonald's to connect to different services so that chatgpt as your ai agent can actually do
+those tasks for you and from recent use it does seem that openai is actually supporting the model
+protocol which points to the fact that it is very likely that the mcp is going to be adopted
+as a way for ai agents to interact with different apps and this is a big thing that openai supports
+it because mcp was actually launched by their main competitor entropic sometime in november
+so the fact that the two biggest players in ai openai and entropic are supporting it points to
+brighter futures for mcp as a skill to learn if you want to get ahead in the ai space so there
+are a lot of different ways that you can get ahead in the ai space for mcp if you want to get
+more info there you can just talk to chatgpt and ask more technical questions but in a nutshell
+that's what you need to understand so that we can get on with our main topic which is how to make
+money with mcp and there are basically three paths that you can take as of right now and they range
+in difficulty as well from things that are hard to to things that are easiest which we will actually
+get into a demo in just a bit and the first of these paths is to create the mcp app store which
+we talked about in more detail by this great podcast from greg eisenberg when he interviewed
+professor ross mike about mcp and what's great about this interview is that professor ross mike
+actually built a mock-up of an mcp app store which you can go to by just going to mcpappstore.com
+and the idea for it is similar to any app store that you can think of where it just shows the
+different set of mcp apps and if you do an install then you'll be able to use that tool
+for your ai agent now obviously the reason why we put that in the difficult bucket is because we
+don't know yet exactly how people will find their mcp apps so it may be too early to dive into that
+space it's possible that because chat gpt is the one that people use so much right now so that app
+store idea may be monopolized by them but it's too early to tell which is why i think it's in
+the harder part of the difficulty spectrum here but obviously if you have an app store then of
+course there is an opportunity to create mcp apps and as we have talked about earlier it's possible
+for you to create it for some incumbents so the mcdonald's
+of the world will obviously need developers still to create these mcp servers for them
+and so having that skill in the next few years is going to be crucial
+if you want to cater to this market or you can also create entirely new apps for ai agents
+similar to how let's say uber or airbnb became so big when smartphones became a thing so what
+are those versions of services that people would want their ai agents to be able to have access to
+or do and the best place to learn right now on how to create these mcp servers
+is of course the model context protocols official documentation which we have linked also in our
+community and you can refer to these different sdks or software development kits and it's also
+available in different coding languages so if you're comfortable with python let's say then
+you can start with that now obviously documentations like this is more in the space
+of developers who have experience in this platform so it's still a bit difficult to get into right
+now but since chat gpt and other language models can actually help even a non-developer start
+then this may be a good time to invest some hours to learn these sdks in order to get you
+prepared for this space but there the second path is for you to create mcp apps which may still not
+be so accessible for some people so the easiest and the one that we will be going through today
+is the third path which is how you can create an ai agent that is using mcp and what we will be
+doing is to build out this ai agent step by step and show you how you can use mcp to power the
+itself so it's going to be what i'm calling an infinite leads ai agent that is powered by google
+maps mcp and its purpose simply put is to automatically collect leads from google maps
+use ai to analyze each one and generate a lead score for it which is basically going to be a
+measure of how ready they are to accept our services and also create a personalized email
+based on the service that's best for them using the data that we are gathering from google maps
+and just to demonstrate how it works
+it's an agent that you can talk to so for example if i ask it to give me five restaurants in sydney
+what it will do is activate the agent extract some information from google maps using our mcp
+connection and you can see once it's finished processing it has provided me those restaurants
+which you can see you can actually freely explore those five restaurants in google maps
+if you want a more visual representation but the most important for us in this case is this csv
+file which if we open will show you a lot of relevant information around what those restaurants
+are and their address their contact details and social media channels which you can use to
+reach out to them and most importantly these columns that our ai agent created where it
+basically assigned a lead score as well as a reasoning behind that score so for example
+this lead in particular is assessed to be a good business to offer a service to
+because it doesn't have a website yet it doesn't have good social media presence yet
+and there's a high percentage of one star reviews so most likely they will need some help to manage on a good level.
+to manage all of that. And you can see if you just read through these what the different aspects are
+that are being analyzed by the agent and we'll go through each of those later in full. And what's
+also good is that it creates a draft email for you which you can just feed into another automation
+for you to be able to send it to the client of your choice. And each of these emails are
+customized as well based on the lead score reasoning. So you can see if you expand that
+this basically talks through that this establishment can probably optimize their
+review management and visual content because our agent was able to identify that they don't have a
+lot of images or website and their reviews are mostly one to two stars. And that's actually a
+pretty simple workflow to set up and it's something that you can sell as a service to businesses who
+are trying to find leads or maybe you can use the leads yourself if you are running an agency
+yourself. And the tool that we will be using to build this AI agent is called N8n which if you
+don't know what N8n is it's basically a
+no-code automation builder quite similar to Zapier or Make.com but you can see in Google Trends that
+it has risen in popularity quite recently because of how flexible and easy it is to make AI agents
+from within this tool. And to build out the agent we will basically have two steps to the process.
+We will first set up our self-hosting to N8n then we will build the actual workflow. And just
+to quickly explain what this self-hosting means usually when you start using N8n you do it via
+their website called n8n.io and this is actually the cloud instance of N8n so the automation
+workflows that you create are being stored and managed by N8n the company itself. Meanwhile if
+you self-host N8n then your workflows are basically going to be stored by yourself in the
+computer or the server of your choice. And just to do a quick comparison the reason why we will be
+self-hosting in this instance is simply because at the time of recording the cloud N8n doesn't
+need to be self-hosted while the self-hosted version does. And also there are a few benefits to it such as
+the cost. So in cloud N8n the lowest price tier is something like 27 USD per month while when you
+do the self-hosted version it can be as low as five dollars a month or even less if you have your
+own custom personal setup. That said it does take a few extra steps to set up but if you follow along
+then you'll be able to try out self-hosting N8n in the easiest way possible. And the tool that we
+will be using to self-host is called Railway.com.
+So if you just click on that link at our community it will take you to Railway's home page where you
+can just sign up. And just to quickly step back Railway is basically a service when you can hire
+servers or computers for rent. And the computers that they use run 24 hours a day seven days a
+week which is basically what you need for self-hosting a service like N8n. And the great
+thing about them is how simple everything is to set up. First you need to sign in and make an
+account with Railway. So just click on sign in and click continue with GitHub. And if in case you don't
+already have a GitHub account just go ahead and create an account here and once that's done you can
+click sign in and authorize Railway app. And the reason why Railway uses GitHub is simply
+because GitHub is one of the most common ways by which developers and people in the tech world
+share resources to each other. So now you can just accept the terms and conditions of Railway
+as well as their fair use policy. Feel free to read through that as intended. And now it will
+direct you to create a new project which you can just click on deploy a template and go ahead and
+n8n and you can see there's several options here but the template that's most popular and most
+reliable would be this n8n with workers so go ahead and click that and you can see that these
+are ready to be deployed so just click deploy and if in case you encounter an error it's likely
+because railway has started implementing limited trials at this point so you will just need to
+upgrade your plan to the hobbyist tier which is only five dollars a month so that should be
+accessible for most people so once you've subscribed and you have the hobby plan already
+just go to railway.com slash dashboard click again on new and now if you deploy n8n with workers
+that same template so just go ahead and wait for it to finish and once it's successful you should
+have this activity log that says successful on all of those four deployments so feel free to
+maybe screenshot this and paste it to chat gpt if you want to understand some of these other
+workers here but the key piece that we need is this primary node which if you just click
+on that it will provide you this link which you can see is being hosted by railway themselves and
+if you click on that there you go you now have your self-hosted version of n8n so similar to
+n8n you just need to create your own account here so go ahead and sign up to that then click next
+and once you get your account set up just click on get started and this is an option for you to
+get some paid features for free so you can enable that if you wish by sending yourself a free license
+key and there you go you are set and you can now create your very first workflow in your
+hosted n8n instance so now that we've done the self-hosting in n8n it is time to build the
+workflow itself and to do that you just need to click on create workflow here at the top right
+and then name this workflow with whatever is appropriate and just click on add first step
+and this first step is always going to be a trigger so if you just search for chat you'll
+be able to select the chat trigger and just click away for now and that basically allows you to chat
+to your ai agent which we can set up in the succeed
+step so just click on plus search for ai agent and click on that and before we go any further if
+it's your first time using n8n it's probably a good idea to just step back to explain the design
+of working in n8n because every node in n8n is actually configured the same way there's basically
+three sections when you open each node up and the one at the left is the input section which is
+basically attributes that are coming from all the nodes at the left that precedes the node that you
+are configuring this green section would be the
+configurations basically what you want your node to be doing and then this section at the right
+would be the output area which shows the values that it will be passing along to the succeeding
+nodes so you can see here in our ai agent node it is working pretty much the same
+and obviously the input will be a chat message in this case so there's no info there yet but
+to set this up just make sure that this is set to connected chat trigger node and it will
+automatically get the chat input that we can try out in a bit so once that's done
+click away and you can see there are a couple of sub branches here which you need to set up
+and the one in asterisk is the chat model so that is the one that is required so just click on that
+and you can use anything here that you want you can see they're all language models like deep
+seek openai and google gemini for the purpose of this tutorial a good service that is actually
+good to learn as well is this open router chat model so just click on that i linked the url for
+open router here you can see it's basically a service where you can switch between the
+language models quite easily so i found that it is a nifty tool to learn so just go ahead and sign
+up here and to set up the open router chat model in n8n basically you will need a credential to
+connect with so just click on that click on create new credential and you can see that it
+is requesting for an api key so if you go back to open router and once you've signed up just head to
+settings and click on api keys here on the left and just go ahead and click on create key give it
+you go you now have your new key which you can copy and paste into this field so click on save
+and there you can see the connection has tested successfully and by the way this api key is also
+acting like a password so don't give it away for myself for example i'll just be deleting them
+after this tutorial and what's great about open router is that with that credential connected
+you can actually see that you can just switch between models quite easily here
+and if you just search on free then you can find several models here that are available on openrouter.com
+are free to use without incurring any cost, which is always good. So feel free to try that out in
+your own time. But for this tutorial, I suggest to use GPT-4.0 because that provides the best
+results for what we are about to do. And now you can see that this has been properly set up without
+any reds or errors and just click on save. So now if you click on open chat, you can see it brings
+up this chat window where if I just talk to my AI agent, you can see it uses GPT-4.0 to reply
+back to us with a proper hello. So now if we look at our N in my workflow, you can see that the next
+thing we need to set up is our MCP connection to Google Maps. And for us to use MCP in N8n, we
+actually need to install the node for it. So if you just click this link in our community, that will
+take you to this GitHub page, which is basically just documentation around the community node
+itself. But the way to install it is quite simple because if you just click on this ellipsis and
+click on settings in a new tab,
+and go to community nodes here in the left, click on install a community node, and copy this piece
+of text in our community page, and paste that here, click on this checkbox, and click on install.
+And there you go, you successfully installed the N8n MCP node. So now if we go back to our
+workflow and do a right click and click on add node, if you type in MCP, you should be able to
+see that it's actually a node from the open source community. So just click on that. And for
+this example, let's use the list available tools action. So just click here. So when you did that,
+you can see that it just created this MCP list tools client, which we will just use to illustrate
+how MCP works. So just double click there and rename it to something like MCP list tools tester.
+And to set this up, just click on Create new credential.
+And you can see that it is asking for a couple things here, command arguments and environments.
+So what are those? Well, if you go back to our analogy from a while ago, this is basically the
+part where you provide the ingredients, descriptions, and instructions to your AI agent
+through the MCP recipe book. And in our community, if you just go to this MCP servers lists,
+this is basically going to give you a few directories of where to find those recipe books.
+So this one is the most popular. So let's look at that first.
+And this is quite a long document, but you can see there are links here to 300 plus applications,
+which your AI agent can connect you via MCP, which is quite neat because there's so many options that
+you can do. And in fact, if you go to this URL in our community called mcphub.io, there's even
+some search engines now, which let you find the MCP servers for your use case. But for our use
+case to illustrate the one that we will be using is the service called Apify.
+So if you just click on their link here, which you can also find here in our community,
+you can see that this provides some documentation around Apify's MCP server. And if in case you
+don't know what Apify is, it's basically a service that integrates a lot of web scrapers.
+So you can see there's one here on Google Maps, which we will be using in a bit,
+and a few others around TikTok, Amazon, and a couple more. So once you get to use this,
+you basically will be able to scrape and get a lot of data from different platforms, depending on
+your use case. But for our purpose, the key thing that we want to understand is how to use this MCP
+server in N8n. So what you just need to do is to find npx, and that will directly take you through
+this instruction sheet, which basically gives you the building block to connect N8n to your
+MCP server of choice. You just need to copy this command called npx into N8n here in the command,
+and then also copy the arguments. So just copy that in and paste it here. But you will just need
+to do this. So it's going to be "-y", and then this piece of text that calls on the Apify MCP server.
+And then for the environment, instead of actually pasting this one, just go ahead and go back to
+our community and copy this piece of text. And just so you can see your text, just change that
+to expression, and then paste that in. And from my testing, this sort of format is the one that
+works. And now you're able to feed this MCP connection that we are setting up with the
+building blocks it needs to make use of the Apify MCP server.
+So the npx command basically instructs N8n to execute the MCP server's code, which is available
+in this directory that is being hosted by Apify. And the password that basically lets you access
+Apify servers is going to be your Apify token here, which, if you go to apify.com and just
+head to go to console once you've signed up, you can just head to settings here on the left,
+click on APIs and integrations, and you can create a new token here, give it a description,
+and click on create.
+if you copy that ap5 key you can replace this part within the brackets into that key that you have
+and just rename this credential to something like ap5 so that you know that it is connecting to
+ap5's mcp server so now if you click on test step and with your operation set as list tools what it
+basically did there is connect to ap5's mcp server and n8n asks the server what tools is available in
+its arsenal and if you just scroll down here there's a couple ones already provided and
+supported which if you go to schema it's much easier to work through that and if i just collapse
+some of these you'll be able to see this specific tool which we'll be using to extract google maps
+data with and again back to our analogy if the mcp server is the recipe book then each of these tools
+would be the recipe pages where the tool or actions name is given here the description of
+the recipe is given here
+and you can see for this given mcp server there are five recipe pages or tools which you can make
+use of so if you click away that's well and good now the last thing we just want to show before we
+go and complete our ai agent is just go ahead and add a node and search for mcp again and this time
+choose execute a tool and then name this as something like mcp execute tool tester
+because this is just a good way for you to test yourself how to connect to this mcp server
+before you instruct your ai agent to do that for you so just go ahead and place that here and you
+can see it's basically asking for a tool name and tool parameters so this is going to be the name
+of our recipe in this case and the parameters are going to be the ingredients that we will be
+providing it so as mentioned before the tool name that we'll be using is this one so if you just
+head to our community and copy that in you can just paste that here making sure that letter
+and then under tool parameters if you head back to our community and just scroll down to execute
+tool tester just copy that in change that to expression and then paste that in and now if
+you look at this it's basically the ingredients that you will be executing this tool with
+which is the query for the location in this case we'll try out sydney
+max scroll places per search is going to be the quantity of listings that we will get
+and restaurants is our search string so now before you hit on test step it's just good to
+install this tool from within your ap5 dashboard first so you can see the runs happening in real
+time so to do that just go to your ap5 console and then click on ap5 store and then search for
+that tool in particular so if you search for google maps it should be one of the very first
+results there which we of course also link in our community so you can just click on that
+and it will take you to the tool that we will be using that this service incurs some cost so
+currently it's at nine dollars for a thousand results which is actually
+value and not really a blocker for most people hopefully so now if you click on test step here
+as it executes when you go back to the tool within apify and click on runs you should see
+that there is one run here where we are starting the crawler and this is n8n reaching out to ap5
+in order to get some information from google maps and now that that is done if we go back to n8n
+you'll see that it gave us some information here on two restaurants
+sydney which is what we need and now we have validated that we are able to connect to apify
+and execute this tool using mcp so just go ahead and click away and click this bin icon just to
+clear out the execution there so now we are ready to provide that tool to our ai agent so
+just click on tool here on the bottom again search for mcp use this mcp client tool and
+just rename this to something like mcp google maps so this is important
+because the ai agent actually looks at this name to determine if they need to use this tool or not
+as well so for the credential to connect with the ap5 credential should appear there for you already
+and then for tool description you can leave that as to be set automatically and then for the
+operation we of course want to execute that tool and then for the tool name again just put in that
+same tool name as before but now under tool parameters what you want to do is head back to our
+mcp client and select the tool that you want to use and then for the tool name you want to use
+this tool parameters for ai agent copy that in change this to expression and then copy that
+whole piece so if i just expand this just to show what it looks like you can see that it's the same
+ingredients as before so we're giving it a location query max scroll places per search so
+these are all as per the tools documentation what it needs in order to run as well as the search
+string which is the keyword that we are searching in the previous step we were looking at restaurants
+this one skip close places so that we skip the places that have already permanently closed but
+you can see that i have a piece of text here which starts with from ai and this is actually a unique
+function that n8n has which is quite genius actually because when you use this function
+you basically let the ai agent define what to put within this area so if for example i ask it
+for five restaurants in japan the ai agent can get the context from that request and put japan
+here put five in here because that's the number of restaurants that the user wants and then put
+the keyword of restaurant here because that's again what the user wants to look for which is
+pretty neat because that's the ai agent doing its own thinking on how to structure that request
+so that is well and good click away and now before we test this the other thing that you
+just want to set up is by double clicking on this ai agent and we want to provide this ai agent a
+system prompt by clicking on add option and click on system message and again if you head back in
+our community you can just copy this whole thing then change this to expression and copy the whole
+thing there and now if we expand this piece you can give this a read if you want but this system
+prompt is going to basically be this ai agent's purpose in life so you can see it's describing
+what the role of the ai agent is you can see it's describing what are the tools that we will be
+setting up one is the tools that we are going to be setting up and the other one is the tools that we are going to be setting up
+this mcp google maps tool which we just did and a couple of other details which i'll go back to
+in a bit but for now click away so that we can test it out and click on save so now if we open
+chat and ask it for something like give me two dentists in new york you can see that it is now
+going to use the mcp google maps tool to get you those two dentists in new york and again if we
+go back to apify you can see that the crawler has been started to get us that information and there
+you go you can see that it was able to give us two dentists in new york now if it took some time for
+you like it did with me you can actually double click your ai agent and go to logs here in the
+output section and just inspect the logs here to see what could have gone wrong at least for our
+case and maybe what will happen for you as well is it likely tried repeating the process
+they
+because it was not yet able to upload information to google drive because we haven't set up that yet
+but that should be okay because that is what we'll be setting up next so just click the bin icon here
+to remove that instance and now click on tool and set up your google drive by clicking on this
+google drive tool and then to set this up you will need a credential to connect with and for you to
+do that just click on create new credential and you can see that it is asking for your client id
+and client c
+here so to get that i actually link here a tutorial from previously which you can just click
+and that will take you to a one-minute tutorial of how to set this up in google cloud so that you
+can get your client id and client secret so once you have that set up you can just go ahead and
+sign in with google and that should connect your account to n8n now for some instances if you are
+facing this view where it's asking for the authorization url and grant types you can just
+fill in these details which we have also made available in our community page so just click away
+and now you should have a google drive account credential connected here and the only conflicts
+you need to change is set the operation as create from text and for the file content you can
+actually just click on this sparkles icon and that will allow your ai agent to define what to put
+here automatically which is pretty neat and then for the file name you can just name this with
+whatever honestly but if you want you can also just copy this piece in our community and just
+change this to expression and put it there and what that will basically do is put in today's
+date as the file name and then this piece is going to be your chat input which you will see in a bit
+now for these pieces you just need to select the folder where you want to put your files in
+for my case i point it towards this r27 folder and that's it you have now successfully set up
+google
+drive so now if you click away click on save and open chat and now we can try something like get
+three pizza places in new york you can see that it has provided us with information on those
+pizza places and have now gave us the csv file so if you click on that it's properly
+named with today's date as well as the query that we just gave and if you open that it gave
+us all the information we need including this lead score a reasoning for that score and a
+draft email that we can start with to contact this lead and if we go back to apify under the
+runs of that tool that we are calling if you click on that specific run that we did you can see that
+it also gives you this url which is quite neat because with that you can preview the locations
+of those establishments which you just search for so if you just click on that it will provide you
+the results neatly laid out in google maps so now just to go back to that system prompt if you
+double click on the ai agent and you can see that it has provided us with information on the data and
+and just expand the system prompt here it's just important to go through this once so that you can
+edit it to your liking because as mentioned this early portion is just around giving the agent
+awareness around the tools that it has access to such as the mcp google maps tool as well as
+the google drive tool and then a few critical requirements around the formatting just to make
+sure that the csv format is not messed up but you can see here that these columns we are getting
+here are
+□ the tag
+□ the
+full
+seems
+▟
+fair
+as well
+△
+false
+△
+maybe their review management is not up to spec
+and could use an assist.
+It also checks for image counts.
+So if there's only something like one to three images
+of their food as a restaurant,
+then you can offer them services in that regard
+so that they have more photos of their menu.
+If they don't have a lot of social media presence,
+that's also something that can be provided.
+And lastly, their Google business profile,
+which is basically their listing profile in Google Maps.
+This is important because if it's unclaimed,
+that means that they're listed in Google Maps,
+but the owner has never probably seen that.
+And so they probably have never seen the reviews
+that are available there.
+And so this portion is just the instructions
+around getting the lead score and the personalized email.
+And there are just a few more formatting prompts here
+just to make sure that it is correctly
+following your instructions.
+You can, of course, chat to your agent here,
+but if you just switch this to active and open this trigger,
+you can toggle this chat to be publicly available.
+And it will provide you this chat URL,
+which you can click and paste in another window.
+And it will provide you a chat interface
+that is much easier to work with
+and which you can even start to provide to your client
+if you are offering this as a service.
+And there you go.
+You just learned what MCP is,
+what the top three ways to make money with MCP is right now,
+and also build your very first AI agent
+that is powered by the Model Context Protocol.
+This is obviously still the beginning,
+and so for sure this will not be the last
+that we will hear of MCP.
+So if you like this lesson,
+head over to the Positive Focus Discussion category
+and share what you learned just so that people
+can be inspired to take this lesson as well.
+See you guys in the next one.
+Thank you.

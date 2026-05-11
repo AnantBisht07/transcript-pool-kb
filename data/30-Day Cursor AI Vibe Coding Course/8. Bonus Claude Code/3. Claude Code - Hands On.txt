@@ -1,0 +1,391 @@
+# language=zh
+# probability=0.9761
+
+好了,我不多说了,我们今天用Cursor,我会开我的Cursor出来
+我们就开一个新的Folder,我例如在这个Folder里开一个叫做Demo的Folder
+我就在我的Cursor里,File,Open Folder,选这个Demo的Folder
+我就当你安装了这个Core Code,如果你还没安装的话,可以看我们前一条影片如何安装
+如果你是在一些Entropy不支持的地区,你就要开VPN才能做到的
+好了,然后我们当我们今天做什么软件,我近来的朋友出书
+他要把他的网站链接印一个QR Code在这本书里,他就上网找一些QR Code的软件
+但是他发现现在上网的那些软件,很多都是打了一条链接,人们scan,就会去他的网站先
+然后再redirect他的网站,然后他就问我有什么软件可以用
+其实就正好了,我现在可以很快地用这个软件给他用,就是QR Code Generator
+我就可以开了我们的Folder,我先开一个File,index.html
+开了这个File
+我用QR Code最懒的方法,我都是按这个Run QR Code
+他就问你,要不要run
+如果你是第一次连下去,他就应该会连回去你的网站,和你的网站连结了
+连结了,就是用你的username,password登入
+那QR Code有几个plan的,就是他有20美金,有200美金
+还有一个不用钱的plan,我是用不用钱的plan的
+我是跟API收费的,我发现如果你用得多是没那么划算的
+但是如果你小小地用,有空才写两句,那你当然是跟API收费,用多少收多少
+但是如果你经常用的话,你就可以用20美金的plan
+有些人就直接用到Max plan,就这个随你
+这里我就按一按这个框架
+你要注意这个位置是Terminal
+所以你学了Terminal的课先用
+好像一个Terminal操作,就不可以在中间插点纸
+这里是Yes, Please Proceed
+每一次我新增一个项目,我都是要按这个slash
+其实你按slash,你就会看到有什么指令
+我其实最常用的都是这两个指令,因为是Initial
+就是我第一次要run的,第一次的项目一定要用的
+就弄一个core.md,让他知道,overall
+就算我这个项目是空的,我都要run一次
+我现在试一下,slash initial
+之后他问你是否要做,就是他要read the file,就Yes
+其实很多东西都是按Yes,是按Yes Proceed
+那
+你会看到,你用这个resource studio code
+或者cursor的core code extension有个好
+就是它会有这些弹出来,就是你现在这个档案有什么
+红色就是产的,绿色就是新增的
+那它就新增这些东西在core.md那里
+那我就Yes啦
+那我也很喜欢它core code的一点
+就是它很有幽默的
+其实这些什么Fingering,这个是Fingering
+这个是
+它是有些幽默感在这里的
+就是说我现在在做什么
+有时候好像控制一个人一样
+那它就弄个core.md,其实就是没什么,就是说空的
+那我现在就可以说
+可能make me qr code generator
+那我就这样打而已
+其实我应该打长一点的,因为我可能要跟他说用什么的
+css framework,用view3,cdn之类的
+之前你们也有学过
+那但是我呢就做一次打少一点东西
+那为什么呢,因为我想示范一样东西给你看
+就是例如我按Enter
+那它现在在wiping,在弄我
+那它现在就
+那我现在发现有些东西漏了打
+不是哦,我要用另一个framework了
+那怎么办呢,我立刻按excav,excav
+按两下
+按多了一下,按两下就可以了
+那它就interrupt了
+那我就可以补充了
+不好意思,你有些东西做错了
+或者
+please use tyreen css and view3的cdn
+因为我用的cdn就是不想搞那么多东西
+直接拿一个js framework下来用就可以了
+那这个
+如果大家不知道是什么
+这个就是一个css framework
+令到写外观容易一些
+view3就是做一些interactive的东西
+cdn就是直接拿一个script file直接用
+最适合就是我们这些简单的application
+按Enter
+这个是常用的
+有什么东西错了,立刻按xx,继续做
+之后就是等它做而已
+刚才我说它的优势感就是这些
+i-dilting,这些是优势感来的
+不知道你怕不怕得到这个优势感
+没有这个字,它自己作出来的
+那我们等一会
+做到一个file了
+它就说,因为就是新增这堆东西
+那如果你ok,没问题
+自己就按yes
+但如果你是做prototype的话
+你不理,你可以选这个
+这个就放
+放任它,继续做
+那我就选yes
+那如果你觉得不对
+有些东西写错,你就按no
+然后就跟它说有什么写错
+所以它一个不好的地方就是
+就是你没得哪一part要,哪一part不要
+cursor是可以的
+所以这一part我觉得就是
+所以有时候就算做一些agentic的东西
+虽然它是好10-20%
+但我还是用cursor做
+因为我可以很精准地
+选到我要用的东西
+那例如这里它就是用pythor
+喂,不用用pythor
+那我就用no,选no
+no,need,backend
+just frontend
+因为其实你用qr code generator
+这些这么简单的东西
+你用frontend的library都可以
+不需要
+搞那么多东西
+不需要backend了
+那它现在就做到了
+我试一试行不行
+可能不行的
+它不知道有没有get错我的意思
+那我就copy这个error
+就说你一来就error
+i mean the function to generate the qr code
+is done in frontend
+就是你不需要专门开个backend来做
+就是你frontend library做到的东西就做
+不用搞那么多东西
+yes
+那它又做了一堆东西
+我也是yes,让它做
+好了,那我们试一试
+喂,都是错的
+那我唯有将error message给它
+去fix的
+其实跟cursor一样
+好了
+yes
+有它自己修的
+中间
+我可能fast forward一堆
+就是背后它修的东西
+好了,试了一次
+这是什么
+哦,它直接将qr code
+我试一下
+我试一下将我打一个
+这样的qr code
+然后我试一下用
+机器看看能不能输
+喂,不对哦
+the qr code is not correct
+please use a popular library
+to do
+also
+I need to
+press submit
+to submit
+the url
+是的
+就是我应该按一下提交什么
+是的
+是的,那它就可以做了
+喂,你都错了几多次哦
+那么
+yes
+其实这个qr code的威力呢
+就是现在我只有单一的档案呢
+它的体现不是很体现出来的
+是的
+其实都是
+你就会发现和cursor是差不多
+是的
+但是那些很多档案呢
+其实它是有些优势的
+你会见到
+是的
+就是我不知道迟些cursor会不会更新一个版本
+是
+就是更新到跟它
+就是又好了
+也不出奇了
+是的
+但是我们今天就
+想教你这个的
+怎样用先
+好了
+那么
+看看先
+好了
+一开始有个error message
+我不管了
+我看看是否会jam到
+还是jam不到
+那么我
+right click
+inspect element
+console
+它也是不行的
+那我就不断给它error message
+是的
+好了
+这次我试一下
+好了
+那么我jam了qr code
+之后我就试一下
+我的手机
+是可以的
+去到一个网站的
+可以吗
+那调了一轮
+就成功调到了
+那么
+这里要说
+就是当我成功做完这个功能
+做到这个功能
+我准够做下一个功能
+是吧
+那我就
+可能
+就怎样
+我们可以slash qr
+qr了它
+是的
+就reset了它
+是的
+那就再做了
+新的功能
+那么还有一个常用
+就是
+你在cursor都会的
+就是
+当你有很多档案的时候
+你要选择那些档案
+是吧
+那么这里一样
+你就add
+是的
+那么你就直接打档名
+index
+然后按enter
+那么就选了它了
+OK
+那么有时候呢
+你选了
+如果你真的很长的档案名
+你就打index
+是的
+接着之后呢
+这里呢
+你是上下左右选的
+是的
+你可以先按enter
+接着之后呢
+再回过头
+再选
+是的
+什么意思呢
+就是当
+当我现在
+我开一个新的folder
+叫做
+test
+在里面呢
+再整一个叫做
+12.html
+是的
+是的
+那么我是可以怎样呢
+你可以add
+test
+是吧
+那么它自己帮你
+看到了
+但是呢
+如果你选了这个folder
+你可以
+退
+按backspace
+退回头
+那么你就选
+里面有些什么
+行不行
+是的
+那为什么我要
+专门讲这件事情呢
+因为有时候你很多档案的话
+你就用这个上下左右去选
+选一些档案的
+是的
+那么另外它有时候会有些bug的
+是的
+就是呢
+它这里有时候会
+IDE disconnected
+那么disconnect了的意思就是呢
+它每次做完changes
+你这里呢
+现在每一次做完changes
+你会看到有什么绿色
+有什么红色
+有什么改动
+是吧
+那么如果disconnect了呢
+就看不到的
+但是这个是
+有时它有这个bug的
+就是它
+我想它可能迟些会fixed的
+那暂时都是
+要
+如果这个bug发生
+你可能就要关掉整个
+terminal去
+关掉整个机器去
+是的
+那么另外就是呢
+如果你想做回
+找回以前的conversation
+就是怎么样
+你就
+即是当我terminal了去
+或者关掉了个cursor
+是的
+那么然后呢
+我再
+回到这个cursor
+那么就可以terminal
+terminal
+new terminal
+即是在这个terminal里
+正确地
+在这个terminal里
+就能够
+就能够
+就能够
+就能够
+就可以
+就能够
+就能够
+就能够
+就能够
+就能够
+正常呢
+就是打call而已
+是的
+那么它便会
+开你的call
+就是这个打call
+就是和这个一样
+是的
+那么
+如果不是
+如果不是
+这里按Ctrl C出来
+如果不是
+就call
+slash
+resume
+这个也是经常用
+你就选择
+之前
+例如我现在在
+这个的
+是吧
+那么它就看到
+之前做的东西
+即是以前的conversations
+就可以继续做下去
+行不行
+是的
+那么这个就是
+常用的用法
+當你看到autocompatting
+自己醒目
+沒什麼記憶
+做一個新的conversation
+跟cursor很像
+大致上就是這樣
+你要自己試一下才知道
+希望
+你用得
+順心順手

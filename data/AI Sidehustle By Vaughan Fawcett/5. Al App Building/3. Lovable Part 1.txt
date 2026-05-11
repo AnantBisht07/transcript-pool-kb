@@ -1,0 +1,116 @@
+# language=en
+# probability=0.9980
+
+In this episode we are going to build a live app together using Lovable. Now Lovable is a no-code
+platform so this means that we can actually build an app without writing a single line of code
+and out of all the platforms you can do this on, Lovable is by far the simplest because this has
+all the back end so everything that makes it work in the back end, the databases, everything
+combined in one place so you literally just speak to it like you're speaking to chat dbt
+and by the end of this you're going to have a full app ready to go. So I'm going to show you
+how to do it but you can even follow along and build your own app. So we're actually going to
+build a AI fitness trainer so I've been having this idea so I've had this idea for a while of
+an AI personal trainer because I actually use AI every single day in the gym. I use it to give me
+workout plans but what it lacks is the ability to track my progress and also the voice functionality
+of speaking to this thing live while I'm in the gym sort of egging me on and telling me what to
+do. But first off I'm going to give you a quick demo of the Lovable platform.
+I'll leave the link below for this. I've also spent over like 15 hours learning this thing
+and I put all the information into one custom GPT which I'm going to leave the link below this
+module so you won't even need to learn how to write these prompts. So I was going to do a
+whole module on prompt engineering for Lovable in terms of how to actually write and ask the
+right question to get the right results out of this but I don't see any point because I've built
+a custom GPT here and you would literally just drop your you know crappy prompt into it and this
+GPT here is going to fix it for you create a perfect prompt so we don't need to do that module
+I've done the hard work so you can just cheat code your way shortcut your way to success and get
+straight into building apps with this thing. So first off we're inside the platform now and I'll
+just go over pricing quickly because this is a paid platform you can get a free tier but you know
+you're going to run out of credits pretty quick with that so the model I'm on is actually $25 a
+month and basically you get a credit system so every message essentially acts your credit unless
+it's a text message then that would probably represent two credits but the key here is
+essentially to not waste your credits by just asking stupid questions that's why I built this
+custom GPT for you so you can have your idea build it inside chat GPT and then you can just
+put one prompt into Lovable and it's going to build this entire thing from one prompt. Now
+another thing you can do with Lovable is integrate something called GitHub so GitHub is basically like
+the Google Drive for code so we would connect our GitHub to this and then anything we make in Lovable
+we save all the code to GitHub and I will go over this later on in this in this lesson but for now
+we'll leave that to the side but GitHub is just your Google Drive essentially for what you have
+built. Lovable will also save your project inside Lovable but GitHub is where we put all the code
+as it is a code repository. Now this is a chat you can join and you can basically join over 7,000
+people who are also you can also join over 119,000 people that are building stuff with Lovable but
+obviously you've got this community as well this is the best community to be in so don't worry about
+it and then we can these are a few projects I've made so we scroll down this is your bar where you
+type it in your your prompt and then it's going to start building for you we can use voice mode as
+well we can also attach any files that we want if you've got any previous pictures or PDFs of you
+know information you want to include in it you can literally attach them there and we can also
+take screenshots or import Figma designs as well I don't personally use Figma but if you use Figma
+you can connect it here and we can also use either Lovable's cloud database or super base now for
+more simplicity of it I'm not going to confuse you with it we're just going to use Lovable's cloud
+database which basically means what we had to do in the past with Lovable was connect an external
+database like super base but now recently in the last few days actually they've built their
+own database so we don't need to worry about any of that so if we have things like authentication
+or we need a database to store people users data Lovable's going to handle all this for us so
+there's no need to worry and then below we've got my projects and then we can also see what
+other people have built and we can even build off these things so we can preview them
+have a little look at them and then we can even steal their ideas as well so we can have a little
+look through here we've got websites consumer apps b2b apps as well so and then we have the
+Enterprise option so this is going to be if we're working with bigger clients we might go for this
+option but for now we're not going to be using this now let's just have a quick look at the
+features at the office so features we've got visual edit so we can literally upload pictures and
+everything like that and use that as the base for it we've got code mode so this is not something
+in this session but they've recently integrated this so this is a little bit like core code which
+is another platform so we can actually go in and edit the code but we're doing this from a no code
+perspective so I'm not going to use that and then the Lovable cloud which I was telling you
+about so this is the internal database and as of right now you get 25 free usage which is by
+far enough to build multiple projects with and if your project doesn't even include database and
+you're not even going to use these credits so it's nothing to worry about at all then Lovable AI now
+has a super interesting feature because no matter what platform we were using you always had to
+integrate an API key an API key like I told you an API key is basically just a way where our app
+can speak to a large language model like chat GPT like Claude or Gemini or any of them this
+would allow us to speak to it and that was the bridge essentially but now we can unlock this
+with no setup and no API keys so they are integrating this into the platform which is
+super cool because it saves you playing around trying to you know add credits to your GPT
+account to your Claude account and trying to find this API key and connect them so they're just
+making it simpler and simpler and easier for us and then we have custom knowledge so we can create
+a chat with its own custom knowledge so if we wanted a Lovable chat that was specifically
+designed say on designing apps for healthcare we can put custom instructions in so it knows
+specifically to design them in a certain way with a certain infrastructure that would you know allow
+the data to be more securely stored so that's super cool as well and then collaborations if
+you're working in a team
+you can just simply get your team members email and they can have access and edit this thing as
+well which is super cool and obviously you've got a custom domain you can connect any domain you want
+to it and that's pretty it now they do have sections of prompt engineering but as I said I've
+literally gone through all these documents I've watched this hour-long video for you and I've
+compiled it all into into one custom GPT so this is going to handle all that information for you so
+let's just get into building something so I'm going to use an app on my Mac called whisper
+flow so this is the app you can download this if you want
+and all this is it's a voice dictation app so I'm just going to press when I press the command button
+I think it's command the little world symbol on a Mac it's going to dictate for me so the app we're
+going to go with is the personal trainer one so I'm just going to speak to it now this is one of
+the best ways I found to build apps it allows you to articulate your ideas a lot better and you can
+just sort of flow with it and it's going to like to understand you know the process and logic a bit
+better rather than typing and thinking through it you can just speak and this thing's going to get
+it straight away now we can use this function as well
+but I'm just going to use my whisper function so we're just going to go for that now so I want to
+build an AI fitness app it will be voice first so it'll have an integration of the open AI real-time
+API so it will speak to you through your AirPods while you're in the gym and it will be a continual
+conversation so you won't need to keep pressing buttons it will time you in each task it will
+give you a workout to do it'll give you time in between to rest and you can also speak to
+it and update it on your weight and what you're doing how difficult
+find it essentially it'll be an assistant that's in your ear constantly and it will also have a
+database where it can progressively overload your workouts by increasing them on a weekly basis and
+it also keeps tracks also keeps track of what workouts you did in the last session so there
+we go just like that we've got the prompt type and I was going to let this thing go to work so
+we're going to let that run and what we can see here on the left this is where it's going to build
+out the project for us so this is like you imagine speaking to chat GPT this is where we're going to
+do and if we click up here we can either view it in mobile or we can see it in web version now this
+this is where we can see the code it's building in the background but we're not going to be using
+that and then as I told you before we can connect our GitHub account here so for that you just go
+to GitHub you're going to sign up for an account with these and you're going to create a new
+repository and you're going to call this the name of the app you're working on so we're going to call
+this lovable test and then you would leave all these settings as they are create repository and
+just so when we connect our GitHub account it's literally going to save all the code to that so
+as you can see here it's thought for 21 seconds for 27 seconds and it said I'll build a voice
+first AI fitness coach and then it goes over the first version features of voice interface so open
+AI real-time conversation design modern Fitness app with tech forward energetic feel dark themed
+design dark and then it's going to go over all the designs and then basically it's going to say
+let me start by enabling lovable cloud for the database back end and we're just going to allow
+this so we're going to press allow and then this thing is going to go to work

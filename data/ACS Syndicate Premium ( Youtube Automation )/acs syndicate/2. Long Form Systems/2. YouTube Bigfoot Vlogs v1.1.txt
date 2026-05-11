@@ -1,0 +1,273 @@
+# language=en
+# probability=0.9976
+
+Hey guys, this is the quick setup guide for the Bigfoot Vlogs V1.
+I'm going to walk through this as quickly as possible on how to set up the workflow
+and get all the APIs set up as quickly as possible, okay?
+If anything I say doesn't make sense because this is going to be quick to just set up all the APIs,
+you can watch my full YouTube video right here at this link
+and that's going to walk through everything in detail.
+Also, in the classroom, you can go to the troubleshooting section in the classroom.
+It's with the gear icon.
+And that will walk you through any problems you might have, okay?
+And you can also make a post in the community if you're stuck
+after walking through the troubleshooting section, okay?
+And the YouTube video.
+So, just click right here.
+Resources, YouTube Bigfoot Vlogs V1.0.
+Download the JSON.
+Once you download that, come into N8N.
+Create a new workflow.
+And then come up here to the three dots.
+Import from 5G.
+File.
+Click wherever you downloaded it.
+Find wherever you downloaded it.
+Click it and then click open.
+All right, this is what it should look like.
+All of the purple is the setup guide, okay?
+All the information that you will need.
+So, let's get straight into it.
+Right here, this is the chat model for the story writer.
+I'm using Anthropic.
+You can use ChatGBT if you want to figure that out as well, OpenAI,
+but I'm using Anthropic.
+So, for that, in the school,
+click this link right here, console.anthropic.
+If you don't have an account, make one.
+And then once you're on the console.anthropic,
+API keys, API keys, and then create your key.
+Name it something.
+Copy your key, write it down, and make sure that you have at least a little bit
+of money on here so that it works, right?
+Then,
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+I'm into N8N.com.
+Double-click here.
+Click here.
+Create new credential.
+Paste your API key that you copied from here after you made it.
+Paste it right here.
+Hit save, and then you're good to go.
+The model I'm using is CloudForce on it.
+Once that's set up, you're done.
+You're done with that part.
+All right, next.
+Key AI, this is where the videos are generated.
+So come in here.
+Open Key AI.
+This link right here.
+You're going to have to log in and make an account.
+And then once you're logged in, this is the link again.
+Key AI, API key.
+Click create API key.
+Name it something.
+Copy it.
+Write it down, right?
+Same process.
+Here's where you can copy it.
+And then again, come down to billing and make sure you add a little bit of money
+or credits onto your account so that it works, okay?
+Because this needs to be filled up for it to work over and over and over again.
+This is these credits out of all the APIs on this workflow will be used up the fastest.
+Okay?
+So once you've copied your API key from here, come back into Aniden.
+As you can see here, we have the details for the authorization.
+So we're going to go to the purple nodes here.
+We'll start with this one.
+And as you can see, it's authorization.
+And bearer, your API key.
+So if we double click on this, you can actually copy this right here.
+Bearer, your API key.
+We copy that.
+Come into this purple node.
+Look for header auth right here.
+Header auth, okay?
+Click that.
+Create new credential.
+And you have the name and the value.
+Switch this to expression so that you can see it.
+Otherwise, it blurs it out.
+Paste that in.
+Bearer, your API key.
+Right here.
+Delete that.
+Paste your API key from key AI.
+Paste that right here.
+Okay?
+Then, once you've pasted that, just leave it.
+Make sure there's just one space in between.
+For the name, you have to type authorization.
+You can't have any spelling mistakes or it won't work.
+It has to be exactly like that.
+Name it for simplicity's sake.
+Key AI.
+And then hit save.
+I'm just going to close that because I already have mine set up.
+Then that's going to be set up there and then you can easily come to the next node.
+Click right here, header auth again, and you can click on key AI or whatever you named it and it will sync up the same authorization.
+And that's done now.
+These two are both done.
+Next is file AI.
+We'll come to the school, file AI, click right there.
+That's going to bring you here.
+Make sure you log in, make an account.
+Again, add something.
+Add some credits onto your account.
+I have $10 on here.
+Click add key.
+Name it.
+Create the key.
+Copy it, write it down somewhere.
+Usage and billing, this is where you add credits, I think.
+And then once you've added some credits and you've copied your key, come back into N8N.
+And as you can see here, we're going to do for the name, authorization for the value, key, your API key.
+All right, it's, yeah, it's kind of annoying.
+They all have their own way of authorizing, but we just have to follow that.
+So again, the two purple nodes are all we're changing.
+So we're going to go into combine video, look for header auth again, create new credential, name it, file AI, just so you know, name, authorization, value.
+If you remember from the purple node above, key, capital K, make sure everything's in the right place.
+Make sure everything's the exact same, space, and then I would paste my file AI API key right there, and then I can hit save, and that's good to go.
+Then we can come into get video.
+Again, look for header auth, and then click on the file AI that we saved from just now.
+Now those are done.
+Now, Bloatato, okay?
+So you can access Bloatato right here.
+Or right here, once you're on Bloatato, and you've logged in for API access, you will need the subscription.
+Okay, then once you copy your API key right here and come into this node, again, the purple node here, and here's the name, here's the value for the authorization.
+So let's open this up.
+Header auth.
+Create new credential.
+The name from there, you can copy it from there, but it's Bloatato-API-Key, exactly like that.
+Then for the value, you can just paste it in after copying it from here, paste it in right there, name it, hit save.
+I've already done it.
+So there it is, Bloatato.
+Then we can come down here to YouTube publish.
+Header auth.
+Bloatato, again.
+And then as you can see down here, we have the account ID in the JSON.
+So we have to actually come back to Bloatato.
+Once you've clicked log in with YouTube, you're going to log in with your YouTube account that you want the videos to be posted to.
+It's going to show up right here.
+And then you click copy account ID.
+Then come back to N8N.
+Where it says account ID, you just paste it in right there.
+It's 6039, that's my account ID.
+It won't work because you don't have my API key, but yeah, you just paste it in right there.
+Replace those numbers.
+Okay.
+With yours.
+And then that is Bloatato setup.
+Now, the final step is come back to the school.
+Click this spreadsheet right here.
+When you click into that spreadsheet, it's going to open up.
+Now, you can't use this file because this is a public file view only.
+So that anyone can...
+So that anyone can...
+So that anyone can make a copy of it.
+So you have to come to file, make a copy, name it something, and then click make a copy.
+Now, you have your own file that you can edit.
+Okay.
+So here's mine.
+It's called Bigfoot YouTube test.
+I'm signed in on this specific Google account.
+Make sure you know what account you're signed in on.
+And then now you can come back to N8N and open up this node right here.
+Spreadsheet node.
+Click here.
+Credential to connect with.
+Click here.
+Create new credential if you're not already signed in.
+Sign in with the Google account that you have connected.
+Okay.
+Sign in with your Google account that the spreadsheet's on.
+Right?
+Then once you're signed in, keep everything the same.
+But the document right here, you're going to have to click this.
+Click here.
+You're going to load your documents.
+And then click whatever you named it.
+It'll show up in here.
+Once you click that, then you click sheet one.
+And all of this will clear.
+It'll clear up.
+You have to fill this in.
+Right?
+Leave this the same map, each column manually.
+But all of this is going to be empty, so you have to fill this in.
+So where you get that is over here on the right.
+This.
+Video number.
+So double click.
+You know, you can scroll up and down.
+Video number.
+So you would copy this.
+Control C.
+Come back in.
+Paste it here.
+Video number.
+Paste.
+Make sure these are on expression if they're not already.
+Same for title.
+Expression.
+You get the title.
+We come in here.
+Open this up.
+Copy that.
+All of it right there.
+Control C.
+Then we come back in.
+Paste it right there.
+And we do that for the rest of them.
+Okay?
+We do that for all of those.
+And then that node is complete.
+We've already done these two.
+And for the final one, again, same thing.
+Come in here.
+Click your spreadsheet.
+Click sheet one.
+Map each column manually.
+Column to match on is title.
+That'll all be default.
+And then we just have to fill in this information if it clears.
+So title using to match.
+Come out here.
+Double click.
+Title using to match.
+Copy that.
+Paste it in right here.
+And then for the status, we've just set it to posted.
+But this is what's going to change the spreadsheet after the video has been posted, right?
+And after that, you're all done and good to go.
+This is your schedule trigger right here.
+As you can see, days, one day at midnight.
+You can set this to hours if you want.
+However many hours.
+Like four hours, then it'll go off like what?
+Six times a day.
+Which would be insane.
+But yeah, I just have it set to one day.
+And.
+And then up here at the top inactive, just click that and it will set it to active.
+Make sure you save as well.
+And you're good to go.
+Your YouTube channel is going on its own on complete autopilot.
+Again, if you have any trouble, if it's not working right, you're going to want to test the workflow to make sure it works as well.
+You can go to the troubleshooting section in the classroom.
+And if that doesn't work, then you can make a post.
+And you can also go through the YouTube video right here where I go very in depth on how everything works.
+Okay.
+So, yeah.
+Happy Bigfoot vlogging, man.
+All right.

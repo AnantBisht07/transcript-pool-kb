@@ -1,0 +1,65 @@
+# language=en
+# probability=0.9990
+
+All right so I will teach you how to set up the UGC creator agent system using this fresh
+N8n instance. So if you head to the R38 setup instructions page in our community course page
+down there you'll be able to find the R38 UGC ads creator template which you can just download
+and when that file has saved to your computer what you can do is to just create a workflow
+and the way that you import it is via this ellipsis at the very top and just select import
+from file and once you select that file you'll be able to just load the template into your workspace.
+Now there are a couple of red nodes here so we'll just be setting them up as we go. So starting from
+this area basically for the brief this is pretty much all set you can just edit this based on the
+tutorial that we just did but for this analyze image what you want to do is to set up your OpenAI
+account.
+So to do that just click on credential click on create a new credential and it will ask you for
+your API key which if you go back to this course page there's an easy link there for you to get
+that so if you click that that will take you to the OpenAI APIs page which here if you just click
+on create new secret key you'll be able to generate your API key there. Now if in case you haven't used
+this before you should also top up some credits into your OpenAI account and using their models
+is not really that expensive so even if you just
+top up some credits into your OpenAI account you should also top up some credits into your OpenAI
+account and using their models is not really that expensive so even if you just top up like five dollars that should be more than enough for several use cases so if you go to this URL that will take you to this page where you can just go and add to your credit balance here but once you have your API key you can just paste that here and click on save and just make sure that your OpenAI account is connected here and that is all set now there is one more OpenAI node here which is this GPT chat model that is attached to the AI agent so you just double click that and also attach your credential to that node.
+which should now be available here since you just did that setup for that GPT so if you click away the red
+there should now disappear and now the remaining steps is for you to set up your key AI credentials
+which are these four nodes in the middle so let's just open this first one and you can see
+that you just need to have a key AI credential here so to do that just click on create a new
+Credential here name it to something familiar like key AI credential and under name you just want
+type this out exactly authorization with a capital a and then for the value before you type anything
+there just change it to expression so that you can see what you are typing type in bearer with
+a capital b and then followed by a space and then you will be entering your api key in this section
+so how do you get that well if you go back to your course page you can just go to key.ai slash api
+key and you should find it there if in case you don't have a ki account yet that will take you
+to key.ai's home page where you can just sign up and here is where you can create your api key
+and you'll be able to copy it and just paste it like so just making sure that there's no extra
+spaces after this value that there's one space here and that the capitalization is followed
+where the bearer has a capital b and authorization has capital a and again no trailing spaces after
+those words this is just the standard when it comes to calling on apis for years now whenever
+using these tools programmatically so that's the reason why there's
+so many of these tools that you can use to call on api's for years now whenever using these tools
+some of those constant words for a lot of these services so if you click on save that should now
+enable your ki credential to be chosen here which you can do so now on ki you also would need to
+add some credits there the good news is if you go to billing you actually do not need to subscribe
+to a monthly plan you can try this out for as little as five dollars and you're pretty much
+well set so this is where you would do that but back in n8n you now have your credential set up
+here and i believe everything here should be all good so if you just click away
+the red there will disappear and the good news is for the rest of these you can just click on them
+it should map to your credential pretty automatically and you can just click away
+and that should be fixed this one too ki credential that's good and then this one as well
+we are mapping to our api key in there so that is once again already fixed so last one output
+is sort of optional for you depending on what it is that you prefer to use i just recommend it
+box and then you can just click on it and it should map to your credential pretty automatically
+here because box.com is actually quite easy to set up and their free plan has like 10 gigabytes
+free so that's pretty good especially for beginners but you can use whatever that you already have set
+up like either dropbox or google drive but i just find box.com is much easier because if you just
+click on create new credential here you'll actually have a single sign on on this page
+which we are about to do as soon as we sign up to box.com which you can just select here
+so let's get started there individuals and teams
+there you go you have the free plan here and once we've signed up that's pretty much what we need
+and let's just click on connect my account that should open a window and you just need to grant
+access to box very easy so now that is looking green it says account connected and if we go
+away then it is now all good that's it there you go so last thing that you just need before
+running this is to just edit this briefing section to the links that you need so i kept
+the google drive link here if in case you want to experiment
+that would give you access to this photo which you can just try out for yourself so in fact
+let's try running this so that we can see if we didn't miss anything all right so that succeeded
+now let's go to box and just refresh and there you go we just got our ugc video

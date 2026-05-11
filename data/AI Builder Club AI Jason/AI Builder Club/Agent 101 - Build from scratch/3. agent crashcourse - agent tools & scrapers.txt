@@ -1,0 +1,96 @@
+# language=en
+# probability=0.9971
+
+yourself and i want to show you a quick example of how can we build a research agent
+and firstly we're going to define a list of functions for the research agent there are
+probably four basic functions we can start with like scraping website google search extract
+linkedin profile and maybe extract instagram posts i will show you example of what kind of
+tools and platforms you can use to access those external data very easily so firstly
+for scraping website i'm going to use a platform called spider cloud spider cloud is a platform
+where you can give it a url of website and it will extract all the content in markdown format
+and similarly you have other service like genus reader api as well as firecrop they're kind of
+doing similar thing which is taking a website and turn into a large language model ready data i just
+choose spider cloud because i found it the fastest and also cheapest one here is an example of how
+do we use spider cloud we are basically just calling its api if you don't know what api is
+you can imagine platform like spider cloud build a whole bunch of function to
+allow you to use spider cloud and then you can use spider cloud to build a whole bunch of
+function to allow you to access website normally the way it works is that it will give you a url and
+point that you can call in header you normally pass on the api that you get from the platform
+and then the request body will contain what kind of website or information you actually want to get
+so we'll pass on the url but also you can define the format you wanted to return and how many pages
+on this website that you want to script and we're going to use a request which is packaged that
+allow you to do those kind of api requests in python normally there are common methods like
+post or get and in most cases you'll just use post
+so this is the first function of scripting website next function we're going to call is google search
+and again the format is almost identical we're just going to use another platform and calling
+their api service and this service we're going to use is called a surfer server is a google search
+api that is really fast and cheap they have code example that you can use so we'll have a header
+to pass on the api key that you'll get this payload will be a search query and then do a post request
+to this url and get response back the next one is extract linkedin profile so i know linkedin scripting
+is pretty...
+common scenarios so i'm going to introduce you to two different platforms that i use quite a lot one
+is called rapid api another is apify so they are both kind of api marketplace where you can just
+go and find all sorts of useful scraper for linkedin zillow amazon instagram and you can give
+those scraper to the agents so that it can access a lot of different data source and the way you use
+it is you can search for a specific script that you want to use like linkedin then it will return
+you a few different results below there are scores how reliable it is as well as how long does it
+normally take and if you choose one of them on the left you can see there are a bunch of different
+endpoint can call from personal data company data the post data and job search so for this case i
+just want to use getperson profile based on the linkedin url on the left side you can play with
+different type of settings that you can use like whether you want to include skills and whether you
+want to include the organizations and on the right side it will give you the code snippet
+a
+can just copy paste so i'm going to use exactly the same script pro there i just show you i will
+pass on the headers and the parameter will be the list of different parameters in the code example
+but i will pass on the linkedin url and then we're going to call this endpoint using get this time
+and return the response so this is how you can connect to any source of script on rapid api
+similarly you can also use apify to achieve the same task for example you can go to stores either
+browse or search for category and in this case i want to try out this instagram scraper you can
+try to pass on a instagram url and the max results at default is 200 posts but just for testing
+purpose i only want five because otherwise it will take a very long time and you can also choose
+what type of data that you want to script for each page there are more settings that you can set as
+well and you can test out by clicking save and start here it will take you to this screen and
+you can preview the results here to see if the script actually returns the data that you want
+if it doesn't
+looks like what you want then you can go back click on this api button it has this api client
+python this is basically how you can call this uh specific api scraper you can just copy those in
+and create a function here again we're going to pass on the api instagram url but this time making
+sure you change result limit to something like five or one otherwise it will take a very long
+time that's pretty much it uh this full function should enable us to build a pretty good research
+agent next we actually want to create a schema of all those tools there that
+the agent can call and what kind of inputs you need to put in and the structure will look
+something like this for each function you will need to give very detailed explanation about what's
+the name of the function what's description you can put strict to be true that basically means
+larger than your model will have to return exact input schema which is recommended and then you can
+define different inputs for this script website only have one input which is url but you can give
+further descriptions so this is something you can write yourself but you can also use openis playground
+where if you click on
+functions here they have a generate button one thing i would normally do is i would just copy
+the function that i wanted to use and paste in here and click create then it will try to generate
+a schema for me so i have much better starting point so i will define type function and now we
+can just paste in the function key and that's pretty much it you might need to change things
+a little bit to true and false in python format but that's pretty much it you can repeat this
+process for every single function so that you can create the schema properly
+one thing as we mentioned before the description of inputs and description of tool is actually
+quite important so description of tool will help agent know when to use this tool and description
+of inputs will guide agent to generate a specific format like for this extra linkedin profile you
+can see here i will give some example for the linkedin url inputs so that it will include prefix
+like https and www same for the extract instagram in the end we will create a tool mapping so that
+agent will be able to use this tool to generate a specific format like for example if i want to
+use script website i can just return text and tell us to use script website which specific function
+to call and this part will be used here so that's pretty much it if i try to run this query
+research where did json from random ci work previously you can see if first a larger model
+decide it will try to call this function google search and then we'll call this google search
+function which will return a list of different organic results and one of them including my
+linkedin profile url
+and then we'll call this function called extract linkedin profile and automatically extract
+linkedin url from the previous results and then we call the extra linkedin profile function get
+results looks like this including my whole linkedin profile and after that agent decide
+it has the full information they spit out the answer so this is our 40 autonomous research agent
+this agent will be able to do multiple different type of tasks like you can also ask it what did
+trump post recently on instagram then it will try to firstly do the google search find the
+link to the link to the link to the link to the link to the link to the link to the link to the link
+google search find donald trump official instagram then based on search result it
+will try to call extra instagram function then ap5 return us a list of posts in the end agent
+summarize the post for me so this is how you can build a fully autonomous agent from scratch next
+i will show you how can you deploy this agent as api endpoint that you can call in other workflow

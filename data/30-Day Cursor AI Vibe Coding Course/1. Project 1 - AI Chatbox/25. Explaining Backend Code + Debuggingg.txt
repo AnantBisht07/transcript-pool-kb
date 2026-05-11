@@ -1,0 +1,38 @@
+# language=zh
+# probability=0.9497
+
+接下来我们继续看一看图表
+其实NUGES一开始我们会把要用的package
+全部拿下来,例如我们要用environmental variable
+ASOS就是用来call API的
+然后它就读一条key
+这个console.log
+通常就是写console.log
+但是console.error就是
+你刚才的terminal,这些log
+这个位置就叫console
+可能它就说,如果没有key就有error
+之后就弄了一些function
+你看到ASOS,这个就是call API
+call这个openrouter API,用这个model
+之后就
+没有,你看到它loglog
+log这个就是
+就是这些东西,check with AI
+use model
+都是你打一些东西,然后行这个function
+很基本而已
+如果你说,另外我也要说一下debug
+在backenddebug就舒服一点
+因为直接通常我们有什么bug
+就直接console.log了它
+现在我们直接log了
+OpenAI回来的response
+如果有时你遇到什么bug
+你就叫它log了它
+直接在这个terminal看到
+那backenddebug就直接一点
+frontenddebug就要在
+chrome的inspect element
+console那里去看
+OK,对了

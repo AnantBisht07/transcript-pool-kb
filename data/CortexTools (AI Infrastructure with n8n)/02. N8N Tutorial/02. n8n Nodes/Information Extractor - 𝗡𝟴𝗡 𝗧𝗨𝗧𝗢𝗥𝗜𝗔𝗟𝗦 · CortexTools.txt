@@ -1,0 +1,46 @@
+# language=en
+# probability=0.9995
+
+All right. Next up, we have the information extractor node. This node is actually really,
+really useful, especially if you have a automation or workflow that takes on a lot of info or a lot
+of text and that text isn't necessarily organized or put in a way that is, you know, quote unquote
+useful. I built this little example here just to show you guys how these nodes work and kind of
+how they can be applied to other workflows. First things first, we have this little trigger node
+right here. So very simple. You just execute upon clicking, which pretty standard there,
+nothing crazy. We have this kind of example here that I wrote out, which is basically a sample
+customer email that I wrote out. So we have this field, then we have the email text, and then we
+have this part here, which is just all the texts that we're getting from that email. And you can
+do this with a form trigger too. You can have people submit info and then it will flow through
+this like edit fields. And then this will give you kind of the text from the email.
+This is just an example though. We have blah, blah, blah. I'm John Smith from acne Corp. Here's
+my phone number. Here's my, you know, whatever. Um, they just kind of give some info in there
+and then it outputs right here as this email text. Then we move into the information extractor
+node, which is this one right here. Um, I labeled it extract customer info, but normally it would
+just be called the information extractor. Um, and as you can see, it's hooked up to chat GPT.
+So that way it can use AI to process this info. And inside of this, you can see,
+there's a couple of different things that we can do. Um, what are the things that these
+are really good at is figuring out things like attributes or specific things that are
+unique to, let's say a person or a profile.
+And in this case, we have info in this email, this sample email that I wrote. We have some
+very basic info, like their first name, their last name, their obviously their email address,
+their phone number, um, and things that might be important that they also mentioned. And
+as you can see here,
+these attributes, we have things like I just said, the customer name, uh, the company name,
+their email address, their phone number, and we can keep adding these different attributes
+as we go down the line.
+Uh, as we see fit, I just click on this little ad attribute button. I type in what I'm looking
+for. I type in the type, which it's going to be a string in this case. And then the
+description, um, which is basically just telling obviously what it is. So obviously for this
+one, employee count, number of employees, phone number, phone, right. So on and so forth.
+And then if you look at the very right side here, we can see that this is the output
+with everything from that email address, neatly organized with labels. So we can clearly tell
+what is what, uh, and we can extract the necessary info from those emails.
+So we can literally just get to the important parts and essentially organize all that information.
+That is what these are mainly supposed to be used for and really good at being used
+for is extracting those important details and important pieces of info. And then being
+able to basically put them inside of this, where you can then use them later down the
+line in the automation or in the workflow, or maybe that's really all you need, right?
+You're just trying to pull people's phone number out of a bunch of emails. You're trying
+to pull their last name or their first name or whatever info that you need.
+Uh, these information extractor nodes can be really, really good once. And if you guys
+have any questions, don't be afraid to DM me personally or post them in the community.

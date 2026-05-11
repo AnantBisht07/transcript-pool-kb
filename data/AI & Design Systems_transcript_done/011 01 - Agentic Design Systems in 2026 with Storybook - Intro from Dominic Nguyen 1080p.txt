@@ -1,0 +1,135 @@
+# language=en
+# probability=0.9995
+
+Hey everyone, we're all here today because we make design systems and they have cool names,
+maybe something elemental or in a different language. The components are like bulletproof.
+The docs that you've made are a work of art and have all these features, but agents don't use it
+properly. They don't use the design systems properly. And we got to ask why, right? We want
+agents to reuse components to generate code. And instead they just ignore existing patterns and
+invent their own. And the whole time they're saying you're absolutely right. And you don't
+know what to do. So look, the world has changed. The way we learn design systems isn't suited for
+today's agents. Agents don't interpret things like humans. They consume context like metadata
+types and examples. And when that context is flaky, they don't ask questions. They just make
+things up. And our job here is to figure out how to get the information.
+To these agents from your design system in a way that encourages them to actually use
+the patterns that you've worked really hard on. I'm Dominic, the founder of Chromatic,
+the company behind Storybook. And Brad Frost is joining me today. He's my friend and the author
+of Atomic Design. I'm sure he needs no further introduction. This live session is about agentic
+design systems and the underlying structures that power them. The folks in attendance here
+are leaders and seasoned pros. So again, don't hesitate to react and talk to each other and
+chat. That's what it's all about. That's the community that we're trying to build here.
+Before I jump into things, I want to say hello to Brad and really ask you a question, Brad.
+When I saw you last year, you were the first person to demo AI plus design systems. You were
+super excited about it. And I guess like in the intervening period, a lot has changed, right? It
+went from, I don't think Sonnet 3.5 is released yet. So I want to ask you like, Hey, what breaks
+first when agents start to use design systems? Yeah, it really depends. And yeah, we've been
+picking at this for a while before like MCP and all of that stuff came out. So we've been
+exploring this terrain and what breaks really depends on what day I feel like.
+There's still a lot that is,
+involved to get these agents to pick up the appropriate context and to carry it forward,
+even if it gets the components, right. If you are using web components, for instance,
+and you have DS dash button and stuff like that, it will use those things, but it's often pretty
+milk toast responses. You don't really get like the, Oh wow. Like this is actually a
+lot more like, what's the name of this thing and then you use the, or you can just pick from
+the, or you can just use the type of thing that you want and then go back to it.
+So there's definitely like, even if the ingredients are there, there's a lot that gets lost in translation between the two.
+And then of course, then there's just like the multifaceted nature of design system.
+So we're obviously talking about the code aspect, but there's a lot of, these different seams that some of which we're familiar with, right.
+The design, comp into the dev world.
+implementation, that's all changing. And there's new seams as agents are being introduced.
+These seams are opportunities, but this is also where we see those things breaking down because
+a lot gets lost in translation. Yeah, that's a really great point. It's like the seams are
+where the drop-off occurs. And when those seams aren't like seamless, I guess, not to overdo that
+analogy, but when the seams aren't actually seamless, the loss in translation, loss in
+fidelity just happens. And then, so I guess it makes sense to me then that agents get lost all
+the time and they get lost in different places. And we feel that as human beings, right? It's
+we have the loss in translation stuff, which is why for ages, we've all just been like,
+how do we automate just making this stuff just plug and play? Or like, how do we automate,
+make sure that our Figma environment is...
+It's in sync with our storybook environment and vice versa and all that stuff. And so it's like,
+we're used to this kind of loss in translation and we're reaching for technology to help address it.
+But then here comes this new paradigm, this non-deterministic paradigm that actually
+gets inventive. And it's so, it's helpful in certain ways, but that it's also kind of
+takes us a step further back in other respects. Fascinating.
+Totally. That's the same kind of analogy and the translation analogy is a nice segue into
+where I wanted to like move us next. For us in storybook land, we're thinking a lot about kind
+of two different seams and under the branch of structure. We think that like how far agents can
+go really depends on your system structure. And that breaks out down into coverage and validation.
+Coverage tells agents what to reuse. Since agents, as you said, like you really use what's
+modeled, what's explicitly modeled there. And they don't really, they don't have that human
+judgment layer that we do. We need to make these patterns predictable. That means types, normalized
+examples, predictable composition rules, and things like test coverage and the missing patterns
+when the patterns are missing, that forces agents to improvise. And almost always the
+improvisation is not really what you want. And as a part of coverage, once we establish that
+kind of core coverage, we need to transform it into machine readable content.
+And this is like the engineering stuff that we're working on that we're going to get to later.
+This is a critical optimization step because it reduces token usage and increases speed.
+And when tasks are chained in agentic workflows, any kind of adjustment in speed or token usage
+actually has a multiplicative impact, a compounding impact as you do the work.
+Validation, on the other hand, tells agents what to respect. This is where design system teams
+really enforce their UI standards. Tests must pass.
+Humans must.
+And since we care about production code here, not prototypes, at least on the engineering side,
+it makes sense to tie the, what you deem agents success to concrete validation signals
+like tests and human sign-off. In a nutshell, you need both. You need coverage and validation.
+Coverage provides the patterns while validation keeps that code output on track. Brad, we just
+listened to a bunch of consider, we just listed a bunch of considerations. What gaps do you think
+or have you found are like the most overlooked by design system teams?
+Yeah, right now I feel like there is, there are a lot of gaps. I think what we still see
+is that they're certainly in the testing department. Teams have certain flavors of
+tests, but not others. People have pieces of the puzzle put together. Some things are uneven.
+Some components are further along, but there's still a lot of kind of,
+we'll say discrepancies or inconsistencies, even with things just based on, oh yes,
+this component was made three years ago and we just organically drifted and changed our coding
+standards. So there's like a lot of stuff that comes with, here's this component library that's
+ostensibly there to operate as a group, but we tend to see some of that unevenness that occurs.
+So I think that all of the great work that you all have been doing,
+to date around testing and getting like the interactive tests and stuff and other stuff
+and the visual tests, like it's, it can't just be kind of like one flavor of that stuff. So many
+of the teams that we've worked with, and I'll admit it, I hate tests myself, but I understand
+to get something across the finish line and to actually be able to launch something with
+confidence, like you actually need it. But for the longest time, it was just like, oh yeah,
+let's just tick the unit test box.
+We're going to figure out the way to just get the green checkbox to show up so then we can move on.
+But I think that as we're entering this new era, it's those tests are actually like the sauce for
+how we can actually say with a degree of confidence that like what these agents are starting to
+assemble and how they're using them in addition to just human beings continue to use them themselves.
+That's where we get the like,
+we can actually answer that question.
+Is it good with a higher degree of confidence?
+And right now, like this is what we're seeing is that those gaps in the tests and in the kind of consistent
+quality in a component system are feel like the biggest impediments to actually being able to really take advantage of this moment.
+I think something you and I talked about in the past is like this idea of like garbage in garbage out when it comes to design systems.
+Mm-hmm.
+Yeah, you can have a button, but if it doesn't like work properly, if it, the things that, and the areas that you need it to do, like a human has no, no hope of figuring that out because they're referencing your design system as this is the bonafide.
+But at the same time, think about like an agent referencing the design system.
+They're, they don't even ask questions.
+They're just going to say, I guess I'm going to copy this broken pattern.
+Um, yeah, yes.
+Thanks for sharing that Brad.
+Of course, as you can see, like things aren't really as simple as flipping a switch if they were like Brad and I wouldn't be here.
+They're on stage, like talking to you about operation, operationalizing agentic design systems.
+And we just talked about like coverage and validation.
+The next thing to dig into is really a workflow and seeing how the entire system or the entire loop works together.
+So Brad foreshadowed this in his earlier response.
+Look, agents work in a loop and your design system is just one part of that loop.
+The loop only works when each step reinforces the next.
+So,
+let's
+talk about the first couple of steps.
+Agents start by referencing your design system patterns, and then they generate code, right?
+That code is then tested and the tests serve as guardrails for the objectively wrong outputs, like functional bugs, like rendering issues, accessibility violations.
+So you need to get resolved because the agents are just going to reuse that stuff.
+If you don't actually pass this test and when those tests fail, errors and warnings get piped back to the agent to iterate and what we'll
+work on with Storybook is how to make this part really autonomous, right?
+Humans, to respect human time, as Brad says, you want the agent to do as much work and as much bug resolving as possibly for you before a human has to review it.
+But once the humans sign off and the tests have all passed, your validated components then can go back and update the design system.
+And so that kind of creates this kind of self-updating record that gives design, that gives agents kind of up-to-date context.
+The next time.
+They go about building.
+And so when you have a complete loop, your design system actually is the basis is like the operational kind of like truth for any AI workflows that you want to put it, throw it.
+And the connective tissue here is MCP.
+That's probably one of the reasons why a lot of people signed up today.
+Storybook at Storybook, we're working on an MCP to provide this like connective tissue to every user that every project that, that, that has Storybook enabled.
+And it's the.
+Underlying tech that connects these agents to existing UI patterns that you already have.

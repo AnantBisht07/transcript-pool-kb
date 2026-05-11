@@ -1,0 +1,399 @@
+# language=en
+# probability=0.9971
+
+i just built this ai system that builds an ai knowledge agent on autopilot because if you're
+not aware these ai helper agents which are basically chat gpt models trained on a company's
+business specific data are fetching upwards of a thousand dollars per month with mid-market chat
+bots falling into the 800 to 1200 per month price range and you can actually automate the creation
+of these using ai and no code and this is the only video where not only will we build an ai knowledge
+agent end-to-end in our no code tool we'll also go through how to find the ideal client for this
+service right now and how to easily find contacts as well as a pre-made script to contact them with
+and you only need to set this up once and you can literally just type in the name of the business
+you're building this for run this workflow in the background for a few seconds and you will get your
+ai knowledge agent that you can hand deliver to your client in less than five minutes and what's
+great is since the tool we're using is no code anyone can
+do it even if you are not technical or you're a complete beginner you just need to know how to
+type on your keyboard and click on your mouse and you'll be all set and learning about ai rag agents
+is also a good use of your time because if you just look at google trends you can see the demand
+for this is unprecedented so invest the next few minutes learning about this skill because it may
+just be life-changing knowledge that you can learn in just a few minutes by the way if you're new
+here my name is jay and it is my work
+and i'm going to show you how to make ai easy to learn for anyone who wants to especially if you
+want to earn from this unique point in history and in fact to make this as easy as possible
+what i've done is collate all of the resources and prompts and tools that you need for this
+lesson in this page in our community with a specific call out for this blueprint files
+at the bottom which if you just download and import to the tool that we'll be using
+and it will create that workflow for you without having to lift a finger
+let's dip into this so the framework of what we'll set up is basically illustrated here and it's
+composed of three parts we first need to figure out who to offer this service to then move towards
+building the agent itself and then lastly cover how to sell it and we'll cover each of these
+sections in turn and before we actually build the agent itself it's quite important to understand
+who we should offer this to and what's the pain point really that we're solving and really the
+good news is this kind of solution can be quite useful for any company with a lot of business
+specific info because if you think about it how companies or communities or any group really get
+their information now especially if they have a lot of business specific information is they
+probably ask around their group and wait for answers or if there's documentation then they
+search through those documentation themselves but with ai you can have an agent that is always on
+available 24 7 and is trained on company information so it's really a no-brainer of how
+they can be used for their business or communities but obviously that is still quite broad so to
+narrow that down further what we basically need is a category of customers who number one need it
+and number two whom we can easily create a prototype for and for this tutorial what we'll
+be focusing on are youtube educators because for these people they usually have a community
+to manage either through platforms like school or circle and importantly as well is they already
+have a wealth of content to train an agent on
+which are their youtube videos and for most of these educators a common pain point is really
+the fact that them or their team usually spends a lot of time helping members with questions
+which is important especially if you're trying to run an educational community
+but obviously setting up a team just for troubleshooting and being able to offer 24 7 support
+is quite difficult and costly to do without ai and if you just look at some of the examples you
+can find on youtube there's actually quite a lot of them that cut across several industries
+so there's educational content on communities around crocheting around barbering there's one
+in video editing on how to grow on youtube so communities and educators like this are really
+growing in prominence in recent months and if we take just one example here you can see that this
+channel about video editing has a lot of videos there's a lot of information for new members of
+this channel to work through and if we go to his community he already has 380 members here
+and a wealth of content that for sure requires a level of management and a lot of time and effort
+in order to support them with questions and this one is another example with 21 000 members so you
+can just see how beneficial it would be for this community and this one's another example from
+circle which if you scroll down you can see there's a lot of courses here that would be just
+great for community members if they have an ai agent to talk to to understand which specific
+lesson they need to go to in order to learn something very specific and if you stick to
+the end of the video i'll show you a very simple way to find youtube community members
+educators like these but for the sake of this tutorial what i'll be using as an example is
+video copilot who was one of my favorite channels when i first learned about video editing
+and there that is basically setting the stage for understanding who this service is really meant for
+and now we can go towards building this automation that in the ai space a lot of
+people are calling a rag ai agent so it's probably worth just stepping back a few seconds just to
+understand what rag even means and it's quite simple really because what rag stands for is
+just simply retrieval augmented generation and even though that sounds too technical that
+actually simply explains what this technology does specifically because if an ai agent is built via
+rag what that essentially means is that that ai tool can retrieve information from a certain
+knowledge base it will then augment it instead of just copy pasting the information from the
+database and finally it will generate an output for the user so that's all there really is to it
+just abbreviated it to rag for short so now for us to start building it there's basically two
+workflows that we'll be setting up one is to build the database that our agent will be referencing
+and the second one will be to build the agent itself and the tool that we will be using is
+called n8n which if you go to the community or in the link in the video description there's a url
+there which you can click and that will just take you to n8n the no code tool we'll be using where
+you can get a free trial and if in case you haven't heard of n8n before it's basically an
+automation tool similar to zapier or make.com but you can see it shot up in popularity quite
+recently if you just type it on google trends and that is simply because of how easy it is to use
+coupled with how flexible it is to be used for ai agent workflows like the one we'll be setting up
+so once you log into n8n you can just go ahead and click create workflow here at the top right
+and just go ahead and rename this with whatever you want and the first thing we'll set up
+is a workflow to build our database so if you look at our final workflow here what this
+basically does is is if i give it any youtube channel it will get the transcript of all of
+the videos in that certain youtube channel and then store it in our database here which our
+ai agent will be referencing later on and we'll go through each of these nodes in turn to make it
+as simple as possible and the very first step is to select a trigger now for this workflow
+since we won't be scheduling it every day i'll just set this to be triggered manually so it
+will run whenever i click on test workflow here at the bottom and the next node that
+you want to set up is basically a set of nodes to get the videos from a youtube channel as well as
+a transcript of those videos so to do that just find this http request node and name that
+appropriately so that you know what it does and before we go ahead and set up this node if you're
+new to n8n it might be worth stepping back just to understand how the n8n node configuration works
+because each node actually has the same design of working you basically have this window at the left
+of the channel where you can see what the inputs look like coming from a previous node the center
+portion is always a configuration of that specific node and each node varies here in this section
+and finally you'll have the output which shows what the node will pass on to succeeding nodes
+using its inputs and the configurations that you have set it as so very simple and if you look at
+the node we're trying to set up it also follows the same design of working all right now to get
+those videos from your channel what we'll be doing is do a post request so if you're watching this
+you can just change this method to post and we'll be requesting from a third-party service and what
+we'll put under url is the third-party service that we'll use to get the videos from youtube
+and that service is called apify.com so there's a link in the community which you can just click
+and basically apify is like a marketplace of tools which you can see here they are mostly
+around extracting data from common platforms so if you just click on get started you'll be
+able to sign up and once you're in your dashboard you can just head to the ap5
+and search for the youtube scraper now there's a lot of results here but the one that we need
+is this one in particular from api dojo and to make it easy i've just put the link of
+that one here in our community which if you click will take you to this page and what's
+good about apify is that a lot of their tools are actually really cheap so for example this
+one is only 50 cents for a thousand videos and with the free trial that's more than enough for
+testing so what you want to just get here is under api here in the top right click on
+api endpoints and then scroll to find this line item saying run actor and get data set items and
+just click on copy to clipboard here because this url is what you want to put in this section in
+n8n and if i just expand that here you can basically see that it points to the url of apify
+specifically that tool that we are using and it even has your api key in here already plugged in
+for you and this api key is a password so don't share it with your friends and family if you're
+sharing it around and for example for me i'll be disabling that after this tutorial and then all
+you need to do here is to toggle this send body as on and then leave the body content type as json
+and then this specify body you can just use json and you can see it's waiting for input here and
+what you can do is if you head back to our community you can just copy this whole thing
+and paste it there and if you just quickly inspect that this is basically the format that the apify
+tool is accepting and we're basically just getting all of the videos here
+excluding the shorts and for this one we'll be getting 10 as an example but if you need to
+extract the whole channel then set this as something like 1000 or maybe 2000 even and
+then what's important is this start url should contain the channel that you are getting the
+videos from so in our example we'll be using the video copilot channel and so now if i
+click on test step you can see that in the output window it now returned 10 videos here
+if you just check on schema it has all the information and most importantly
+youtube title and the video url so now we have what we need from that node and so the next one
+that we'll set up is another http request and this time if you just rename this this is now to get the
+transcript of those videos and by the way it's important to rename these nodes because not only
+do they make it clearer for you to understand what they do but any and actually uses these names as
+well for referencing previous inputs so it's just good to get into that habit and for this one what's
+going to happen is that you can also use ap5 for this one so just change the method to post and
+for the url if you go back to apify and just type in youtube transcript in the api store
+again you'll see a lot of options here but the one i found to be the best would be this one
+which if you go back to our community there's an easy link there which you can just click to get to
+that page and similar to earlier what you just want to do is click on api on the top right
+click api endpoints find the one where it says get data set items and copy the
+data in and then if you go back to n8n just paste that into this url section if you do an inspect
+it basically points again to ap5 using that tool in particular and providing your api key as well
+so now you just click on send body and same thing for the body content type use json and
+specify body will be using json and if you head back to the community under youtube transcript
+json there is that piece of text which you can just copy you can just paste that into this field
+json and make sure to change that to expression and if you just inspect that by clicking on this
+to maximize it you can see that basically this is just the format that that ap5 tool
+is accepting so you can look at the documentation to change these if you want
+but what's important is this url that we are passing on and it is green because it is dynamic
+and it's coming from the inputs from the previous node and if you look at the result here on the
+right it's basically showing that youtube url which is exactly coming from the previous node
+up so now if i click on test step and once it's completed you can see here in the output that
+it again returned 10 items for each of those videos and importantly it now outputted the
+captions which is in a text format called xml and if i click on this table section here you can
+pretty much see that the captions were captured correctly so there's pieces of text here which
+you can recognize if you just watch the video but obviously it's not exactly human readable
+so what we want to do as a next node is actually clean that up so if you just find a node called
+code what this node will do is it's going to give you a text format called xml so if you just find a node called code what this node will
+now do is take those captions and make them a bit more human readable so we can just rename this
+into clean text and within this code area to make it easy if you head back to the community
+under this code cleaner you can just copy that whole thing and paste it here
+now i didn't write this code i just had help from jackgpt to write this code with me so you can
+also do that if you wish now before you hit test step you just need to make sure that the mode
+would be set to run once for each item because you want this code to be run
+for each of these 10 videos and now if you click on test step you can see that it returned 10 items
+and now the text is much more readable where it shows the youtube title and the youtube url
+and then it starts with the transcript itself along with the timestamps now if in case this code
+isn't working for you a common issue is if you scroll up to the top where it's defining the
+youtube titles and youtube urls you can see that this piece of text right here denoted by the
+prefix with the dollar sign
+is actually getting the get vids node which is this one which i renamed just before so if you
+didn't rename this properly then it's possible that that won't be able to reference that node
+so either change this name to yours or just go back and rename this node
+so it's the same thing with a youtube url so just check that if in case
+you are not getting the titles and urls properly now the next thing we want to do
+is with this piece of text that is now cleaner we actually want to create text files from this
+and you can use any services toward them but the one i like to use is google drive
+because it's much simpler so just click on that and then for the action click on create file from
+text now if you haven't set up google drive in n8n before what you can simply do is to under
+this credential to connect with click on create new credential and you can see that it is asking
+for a client id and client secret here and for you to get that you can actually just watch this
+previous video i made which if you go back to our community you can click just this link which if you
+click on that it will take you to the part of the video where i talk about how to get that client
+id and client secret from google cloud so once you have those just paste them here and then the last
+thing to make sure is to enable the google drive api in the google cloud console and the way you
+do that is if you head back to google cloud just again click on apis and services and under library
+you can search for drive and if you click on this google drive api you can just click enable for it
+so now once you have that you will now have this credential that you'll be able to connect with
+and to finish setting up this node you just want to have under file content
+drag this clean text attribute into that box and under file name you can just scroll down
+and find the title of the video and put it there and you can see it's providing a preview here
+and this section is just directing google drive to which folder you want to put it in
+and you can choose from a list but what i like to do is just select by id and if you navigate to the
+folder that you want to store it in for me it would be this i would just grab this id at the top
+which is right beside the folders word and put it there so now if i click on test step you can see
+that it's successful returning 10 items and if i go back to my google drive folder there are now
+10 text files there which if i open one of them you can see it in a much more human readable
+format where you have the youtube title you have the youtube url as well as the timestamps and the
+actual transcript here
+also notice that after 15 lines or so we repeat the title and the url and we'll go through in a
+minute why that's important another piece to take note of is if in case you see that there is no
+transcript in this text it doesn't automatically mean that the workflow is incorrect because this
+video in particular if i just watch it you can see that it's actually just a teaser for one of their
+products and so there's actually no spoken words here so there's no transcript to get so just fyi
+youtube channel that may have videos without any spoken words so now that g drive node has been
+completed and let's just rename this to something like create dot text to make sure that we know
+what it does now if we go back to our end in mind workflow here basically the remaining step is for
+us to transfer those text files into a vector data store or database and this is actually not
+as complex as it looks because if we just quickly step back and understand what a vector database is
+it's a very simple and easy way to do it you can just go to the technical definition of it you can
+probably look up in chat gpt but simply explain a non-vector database for example your google drive
+how it works is if you type in let's say the keyword fruit there actually won't be any results
+there if the word fruit isn't stored exactly but in a vector database for example pinecone which
+is the service that we'll be using in a minute if you search for something like fruit it can actually
+find your related items like apple mangoes bananas because the database inherently understands that
+those two words are related and they have similar meanings and so the user may be interested in
+these and so you can see there why that's important as context for an ai agent to use so now if we just
+continue the workflow that we're building just add in another google drive node and this time
+what we'll be doing is to just download those text files which we have now created and so you can just
+rename this to something like download text and for the credential that should be pre-filled up for
+you and then you can change that to id and drag this id attribute into this and now if i click on
+test step you can see that it returned 10 items under the binary tab here and if we just open one
+of them by clicking on view it will provide for you the contents of that text file so now if we
+click away and just organize this a bit so that they don't take up too much space what we can now
+do as a next step is extend this and look for that pinecone vector store that we just discussed
+find the action add documents to vector store and for you to set this up you will need a pinecone
+account so to set that up just click on create new credential and you can see it is going to
+ask for an api key here so to get that you can just head to pinecone through this link that we
+have in the community and once you're there you can just go ahead and sign up and in here you can
+just click on ai agents and once you finish signing up you can actually just directly copy the api key
+that they will give for you or if you miss that you can just head to api keys and click on create
+api key and go ahead and paste it here and click on save and you can see the connection tested
+successfully so now you can use that account in your credentials so now to finish setting this up
+you would need what's called a pinecone index which is basically like a folder where you would
+store all of your text files so to do that you just want to head to database here on the left
+and under indexes you can just click on create index and then name it with whatever you want
+and for the configuration this one's important you can choose this open ai text embedding
+small for our use case that's more than enough and if you scroll down everything here should be
+fine and just click on create index so once that's initialized you now have an index which is basically
+going to function as a folder for our text files which we will be adding in a bit so now if you
+click away and just open that again just to refresh this list you should now see your pinecone
+index in there and just select that and that is now done for that window now you can see there's
+just two more things to set up here one of them is that you can set up your api key and you can
+of which is this piece called an embedding and if you click that there are several options here and
+basically what they all do is these would be the models that would embed the meaning in the text
+that you will feed this vector store which is why these are all language models that you may
+be familiar with for this example it's important to use the one from openai because that's the one
+we selected earlier and if it's your first time connecting with openai you can just set up your
+credential same as the others create new credential and the only thing you need is this
+api key which if you go back to your api key you can see that you can set up your credentials
+and you can also set up your credentials in the same way that you would in openai so if you go back
+to our community there's an easy url there which you can just click and head to so that you can
+sign up in openai's platform and here you can create a new secret key give it any name and
+then just go ahead and copy this in and paste that there and when you click save that will say
+the credential is tested successfully and now you're connected and under model it's important
+to just choose the same one that you chose earlier for our case it is this embedding tree
+small so click away and that's now set up and under document this is basically going to be the
+default file that we're going to use to define how we'll load the data so we'll just choose this
+default data loader and then as to the type of data let's just choose binary because that's
+how the text files will be read and then just click away and then you can see that it's also
+asking for a text splitter here so you just click that click on recursive character text splitter
+what this will now show is it will ask you for the chunk size and chunk overlap so what are those and
+what does that mean so basically chunking is a way of doing that because this may affect the
+performance of your ai agent later on basically chunking is cutting a piece of big text into
+smaller pieces so let's say if you have a transcript that is 3 000 characters in length
+if your chunk size is 1 000 characters that means you will get three chunks and it will just divide
+your transcript into three parts so very simple and then if we talk about the chunk overlap what
+that basically does is overlap some of the chunks so that it retains some of the context from the
+context of your model so for example if you have something like 250 characters then it may look
+something like this and the reason why that's just important is because you can't decide the chunk
+size on your own and it's just important to understand how that affects the performance of
+your model and this is obviously very simplified as a general rule of thumb if the chunk size is
+big then the ai cost to run is also big which is not good but the ai context is also big which is
+generally good and what we mean by context is because what your ai agent will actually do is
+it will read by the chunks and provide information to the user based on those chunks so if you just
+provide it a huge chunk then it will take a lot of time to read it that's why the cost is much
+sizable but it will also have a larger context and then if the chunk is small then the reverse
+is true where the cost you can keep us small but the context is also small so to decide the chunk
+size really is just a matter of testing usually somewhere in the middle it's what's best so if
+you go back to our workflow
+usually just set this for 2500 characters because if you think about youtube videos
+that's roughly going to be three minutes of words on average and then for the chunk overlap usually
+something like 10 to 15 percent of the chunk size is best so you can just keep that as 350
+and there you go that is now fully set up and if you just clean that up and you click on your pine
+cone vector store again and click on test step you can see that it returned you 107 items because
+it's a lot of time to do that so the next thing you can do is take those 10 text files and divide
+them into individual chunks so this one for example you can see that the page content
+is a chunk of the very first transcript and it got lines 1 to 56 and if you go back to pine cone
+and just refresh that you will now have a lot of records here which correspond to the chunks that
+you just loaded and if you just inspect any one of these you can see why it's important to retain the
+youtube title and youtube url
+each of the transcript so that if for example your ai agent looks at chunk number four not only is
+it able to capture the transcript or what it said in that portion but it will also have context
+always of the youtube url and the title of the video that it's from which is why if you go back
+to our text files it's important to have these titles and videos intermittently put into the
+text files but there you just set up your very first pine cone vector store which is important
+because that is the
+database that our ai agent will be retrieving information from so just click on save for that
+one so now the last piece to build is the agent itself which is a much simpler build so now if
+you just go back to the init and home page click on create workflow again name this with whatever
+you want at the top left and then for the first step the trigger you want is this one called chat
+trigger and we'll be setting that up later but for now just click away and for the next node just
+search for the ai agent
+agent so click on that and then click away because now to set this up there are just a few branches
+here that we would need the very first one is the chat model that will power this agent there's a lot
+of options here but since we've already set up open ai let's use that and for our use case 4o
+mini would be applicable for us so we can just use that one and click away and then under memory
+click on window buffer memory because what this will basically do is have your ai agent retain
+with the user and for the window length just set this as 10 for 10 messages in the past and click
+away and finally under tool you want it to be able to answer questions with a vector store so just
+look for this node and click on that under data name you can just name it with something like
+transcripts and describe it with transcripts from youtube videos and this one has sub branches of
+its own so we just click on model first again we can just use the open ai chat model to make it
+let's retain gpt 4o mini for our case and click away and for the vector store this is now where
+you will look for the pine cone vector store and for the index find the one that you were working
+with just now for me it would be this case and then just click away and if you just dragged it
+here the final thing to set up is the embedding which again would be open ai because that's what
+we used and keep it as text embedding tree small and there you go that's basically all the setup
+behind the picture so once we're done that's it we just clean this up a bit and you can
+also add a background to it by adding a sticky note renaming that to something like agent build
+and then changing the color to grey then you can just
+clarify that this whole part is just the building blocks of our AI Agents so now our setup is almost
+complete but the last thing you need is to make sure this ai Agent understands its role so if
+you just double click on that what you can do is add an option here called a system message and what this basically does is instruct all things using the
+name from above thisоже
+example I should click it so most
+this agent of its role in life. So right now it just says you are a helpful assistant but if you
+just go back to our community we have a system prompt there which you can just copy and paste
+back here. So now if we change that to expression and expand that you can see that it is basically
+system instructions specific to what we are setting up which is much better versus having
+a generic one. So the only thing to change here is to make sure that you provide the name of the
+channel or the community that you are building this for and now that is fully set up. So now if
+we click on chat that should now open a window for you to chat with your agent and if you just talk
+to it here you can now see that it replies back. And obviously what's important is this is different
+from ChatGPT because it has access to specifically trained data that you just provided to it through
+this Pinecone Vector Store. So if you ask something specific like which of Video Copilot's videos
+will teach me about glitch effects you can see that it is grabbing information from the Pinecone
+Vector Store. It pointed me to the specific video where I can learn from and even the link to that
+tutorial which if I click would take me straight to the video which is important because if you
+have dozens of videos it can get confusing for your community or your viewers on which video to
+watch. And to take it further I can actually talk to this assistant around that specific video
+so if I ask it something like what part of that video talks about fractal noise because it has
+access to the timestamps it actually can suggest to me parts of the video where I can learn more
+about that topic. So now for you to demo this to your client what you basically just need to do is
+click on the trigger and then make this chat publicly available and now you can see that there
+is this URL which you can just copy and paste into a browser and you'll be able to talk to it. But
+before you do that make sure that you change this
+workflow to become active so that that link can work. If we grab that and paste it in any window
+you can see that there is now this chat window that is easy to demo to your client. So to customize
+this a bit you can just change the initial message here into something like this and under options
+the key ones to add is this subtitle and this title which if you go back to that link this is
+basically the title and this would be the subtitle. So now with that changed so now if I click away
+and click on save if I copy that
+URL again it should now update those values depending on what you set here and you can talk
+to it similar to what you were just doing earlier. So you can see here if I ask it the same question
+it was able to provide me a helpful answer. And there you go congratulations you just built your
+Rag AI agent. And so now that we know how to build it the only remaining part is to learn how to sell
+it. And the first thing you need in that process is to first look for prospects that you can offer
+this to. A simple method that
+you can use is to just copy this snippet in our community and if you go to Google you can just
+paste that in and replace this keyword with whatever you want. So for example if I'm looking
+for communities about video editing and if I just search that what it is now providing me is several
+YouTube channels who also have either a school community or a circle community being advertised
+in their descriptions. So now this is your sweet spot of YouTube creators who are educating their
+clients and is also actually managing a community. So from here you can actually click each of these
+in order to just contact them. But to make it easier what you can also do is to just go to
+ChatGPT and if you head to our community there is a prompt sample there which you can use and
+copy. And if you just paste that and send it you can see that basically what this will ask ChatGPT
+to do is to summarize our Google search results into a clean table format while
+creating an initial email for them for your first contact. And of course you can customize it
+however you wish but you can see now that I pasted that to ChatGPT it is now waiting for me to paste
+the Google search results. So if I just go back to Google hit on Ctrl A and then copy everything
+there or hit Ctrl C then I can paste all of that information here and just let ChatGPT summarize
+and clean that up for me.
+You can see all of these channels being summarized along with the URL to their community as well as
+a personalized outreach script which you can use to contact them. So now if I copy this whole thing
+I can now just go to Google Sheets and just paste that in and now we'll just have a tracker for you
+to be able to reach out to these community owners and to get their contact. Basically what you can
+do under each YouTube channel you can view their email address here by clicking on that and just
+submit your email. And that's it. Thank you so much for watching and I'll see you in the next video. Bye.
+submitting that Captcha so this part is quite difficult to automate because of that Captcha but
+what's great is most YouTubers do have this email right there on their channel and if they have
+Instagram then that's a good way to contact them as well and when they're interested what you can
+just do is to run this automation once change their channel here in this initial node when you
+load their transcripts and then get this chat URL to provide them as your demo and also the final
+product.
+it is a good MVP so the one already provided by n8n is actually already a good MVP or minimum viable
+product but in a future video I can make a tutorial of how to customize the look of that further so
+that you can brand it to the specific company you're working on this for especially for big
+clients so tuning for that and subscribe to the community if you want to get updated when that
+is available and also just remember that this is sort of the tip of the iceberg when it comes
+to this service because this type of AI agent can really be useful to any company or any business
+with a lot of company specific information and there you go you have just built your first RAG AI
+agent and have understood the fundamentals of who best to offer it how to build it and how to sell
+it so if you like this tutorial feel free to post over at the positive focus discussion category in
+our community so that others can also be inspired with taking this lesson see you guys in the next
+one thank you
+you

@@ -1,0 +1,52 @@
+# language=en
+# probability=0.9995
+
+So, customer win-back flow.
+Goal here is to convert old customers who are about to churn.
+And I like to set this up in a very specific way.
+So, the trigger here is basically just has not placed an order in X number of days, right?
+And the X in order to solve for this is just 2 to 3X the average repurchasing cycle.
+So, for example, if you're selling a supplement and supplements are like each bottle of that supplement lasts 30 days, right?
+So, the repurchasing cycle in that case would probably be around day 25 of them receiving the supplement, right?
+Because you want them to place an order just before they run out of the good, right?
+So, the trigger here should be, you know, has not placed an order between 50 to 70%.
+Right?
+Because it's 2 to 3X the average repurchasing cycle.
+Now, in terms of filters, it's just placed order zero times since starting this flow.
+Content suggestion-wise, you know, it's something along the lines of like, hey, we haven't seen you in a while.
+Here's a special offer because, you know, we'd rather you stay than leave.
+So, you know, here's something special, right?
+And in terms of email too, it would be to introduce some sort of degree of customer support.
+Because maybe they're just confused about using your product.
+Maybe there's some sort of underlying objection, right?
+You could even have someone reach out if your client has like the resources to do so.
+But most of the time, it's just like introducing some sort of live chat option or like a phone number or whatever, right?
+And then also, you can remind them of why they actually purchased the product in the past, right?
+Was it that they were trying to solve for a very specific problem in their life?
+Or was it that it was just something that they wanted to try out?
+But kind of like...
+Like forgot that they need to reorder it, right?
+Maybe it was that reordering constantly every 30 days is a bit of a pain in the ass, right?
+So suggest bundles maybe, right?
+Also, another thing is giving proof that it works.
+Because one of the reasons why a lot of people wouldn't have purchased from you again is because either they might have purchased the first time and just like lost trust with the brand, right?
+So reiterating that social proof also works in email too.
+And then again, obviously, reiterate the special offer that you're giving them, right?
+So in terms of content suggestions, I've given you four here.
+I would probably pick two of them and stick with them as the main angle.
+In terms of email three, this is completely optional, but it's just adding a bit of urgency to the offer, right?
+And then using a combination of points that you haven't mentioned in the previous emails.
+In terms of like how to actually set this up, I'll show you what that kind of like looks like.
+Pretty much you want to have the trigger be placed order, as you said, right?
+And then the delay would be this number of days.
+So how you would actually filter for this is placed order zero times, canceled order zero times since starting this flow.
+And in terms of the 75 days thing, this is something that you can customize, right?
+Because if they've placed an order and then you wait 75 days and they haven't triggered any of that.
+The flow filters and boom, you're in the game, right?
+And in terms of the delays between emails, you know, you can have anywhere from a five day delay, four day delay, whatever.
+It doesn't really matter too, too much.
+It's just that the initial delay needs to be done right, right?
+And then also in terms of the time zones and the time delay till specific time of day, you can either have this checked or unchecked.
+Again, doesn't really matter.
+There's arguments for doing it both ways in this.
+So, yeah, that's kind of like how you would operate a customer win back flow.

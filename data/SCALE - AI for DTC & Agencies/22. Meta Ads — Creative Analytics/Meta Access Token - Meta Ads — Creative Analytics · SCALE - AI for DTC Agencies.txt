@@ -1,0 +1,121 @@
+# language=en
+# probability=0.9995
+
+Hey guys, in this video, I'm going to show you how to set up your meta API access token.
+So this token is needed if you want to connect your meta API to get all of your data from
+your ad account into different workflows, into different apps.
+It could be for N8N, it could be for a custom app that you have inside the community.
+And I'm going to show you that step at the end specifically for this meta tool that I'm working on.
+But overall, the process is the same for getting your access token.
+Now, I will say this is a multi-step process.
+Meta does not make this easy.
+So set aside 10 to 15 minutes to get this done because there's many steps involved.
+All right, so the first thing that you need to do here is obviously you need to be logged
+into Meta.
+And I'm in developers.facebook.com.
+And then you'll see in the top right, we have my app.
+So click into that.
+All right, you can see I have a couple of test apps here.
+So you want to come in here and click on the create app button.
+So you need to give your app a name.
+So this is an internal name.
+It can't include Meta or Facebook.
+So I'm going to call mine scale 2.0.
+And then just a contact email, then click on next.
+All right, so on the use cases.
+You want to select this first option, at least in this interface.
+Meta does change this a lot, but we want create and manage ads with a marketing API.
+Then click on next.
+Now on this screen, you need to select your business portfolio.
+If you have multiple, choose the one that manages the ad accounts that you want to access.
+So I'm going to select my scale AI and then click on next.
+Now on the next screen, there should be no requirements.
+So just click on next again.
+And then on the overview page, just click on go to dashboard.
+Now you may be prompted to reenter your password here.
+You can do that.
+And now it's going to create your app.
+All right, now we're going to go to part two, which is creating a system user.
+So we're actually going to go over to Meta business suite.
+So business not facebook.com.
+And then in the bottom left, you want to click on settings.
+And then under users, you want to go to system users.
+All right, so now you need to create a new system user here.
+You can see I already have mine created.
+It has access to my ad account.
+It has access.
+It has access to my apps.
+So in the top right, click on add, give your system user a name.
+So you can call it whatever you want.
+AI bot for system user role.
+You can select on admin and then click on create system user.
+I'm not going to do it because I already have mine.
+But when you click on that, you should see it pop up in the system users.
+All right, now that you have your system user and you need to assign it access to the ad accounts that you want to have access to and the app that you just created.
+So you can see again, I'm in this system user.
+And then these three little dots on the top right, you want to click on assign assets.
+Now, this is where you can assign different assets.
+So I've got my ad accounts selected.
+And then you click on under full control, click on manage ad accounts.
+So turn that on.
+So now what we're doing is we're assigning all of the ad accounts that we're managing to the system user.
+And then the next thing you need to do is right under there.
+Click on app.
+And now you want to assign the app that you just created.
+So if I was doing this in this example, the one that I just created would scale 2.0.
+And then again, under full control, click on the toggle under manage app.
+And so now you can see there's two assets that you're adding to your system user.
+The app that you created in all of the ad accounts that you want it to have access to.
+Once that is done, click on assign assets.
+And when you do, again, under your system user, if I click back in here, you should now see those assets under the system user.
+So you can see I have this ad account and you can see the apps that I have as well.
+And if there's a save button that pops up on here, make sure that you're saving your changes.
+All right.
+Now, last part in terms of broadly generating your access token.
+All right.
+So you've got your system user.
+You've given them access to your ad accounts and the app that you created.
+Now you need to generate the token.
+So you can see.
+There's the button up here that says generate on token.
+In the first drop down, you need to select the app that you want to generate the token for.
+Click on next.
+Now for expiration, this is important.
+Change this to never.
+If you leave it at 60 days, you're going to have to create a new token every 60 days.
+So make sure you select never.
+Click on next.
+On the next screen, you have to assign the permission.
+So in the drop down, what I would recommend doing is selecting these five right here.
+Ads management.
+Ads read.
+Business management.
+Pages read engagement.
+And pages show list.
+Just in case you ever assign your Facebook pages to this account.
+So select those five permissions.
+And then what you want to do is click on generate token.
+Now, I'm not going to click on this because it's going to reveal a very private token.
+But once you click on generate token, you should see some kind of pop-up box.
+And Meta is going to give you a very long token.
+Now, to be clear, this is the only time you will ever be able to view.
+Or copy this token at all.
+So I recommend saving it somewhere secure so you can access that at a later time.
+If you're trying to include it in N8N, for example, or any of the apps that we build out.
+But now you will have your access token.
+All right.
+Now, going back to our specific app in this specific use case, what you need to do is go into your settings.
+And you can see we have the Meta Facebook API.
+And here is where you can paste in your token.
+Now, after you paste it in and click on save, what you want to do is click on test.
+And so you can see for me connected as system user one ad account found.
+And now when I go into my accounts and click on ad account, you can see that is my actual ad account.
+Right.
+And so I can click on that.
+And now I can click on sync.
+And now you can see after the refresh completed, it's showing that I have two creatives, which is true.
+And now I can click on save.
+It shows the last sync date.
+It shows that we're active.
+And so if I click into my creatives, you can see them over here.
+So that is how you add your access token into the settings here and get this synced up.

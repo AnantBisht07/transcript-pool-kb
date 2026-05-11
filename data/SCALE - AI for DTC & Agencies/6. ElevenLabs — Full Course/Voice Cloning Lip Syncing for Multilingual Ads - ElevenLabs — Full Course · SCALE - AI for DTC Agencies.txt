@@ -1,0 +1,219 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I'm going to show you how we can do voice cloning plus lip syncing
+for multilingual ads using 11 labs.
+So this was an idea from Christian.
+He was requesting this tutorial.
+I thought it was a great job since I was in the middle of filming this 11 labs course.
+So I want to show you how to do this step by step.
+So let me show you the outcome and then I'll show you the process.
+So I'm starting with an ad from Groons.
+I'm in their Facebook ad library.
+Here's the video that I chose.
+So let me just play this for a second.
+I make the same resolutions, work out more, journal more, read more, stick to my skincare
+routine, you know, the drill.
+But this year I'm deciding to focus on the one thing that supports everything else.
+All right.
+So we've got this UGC style ad for Groons.
+Obviously it's in English.
+How do we get this into different languages?
+And not only switch the language, but also add lip syncing so that the lip syncing actually
+matches up with the new language.
+So let me show you a preview of the result that I got.
+All right.
+So here is the output from 11 labs.
+All right.
+So the quality here is really, really good.
+The voice, the translation.
+But also the lip syncing in all of the expression.
+So let's walk through how to do this step-by-step in 11 labs.
+All right.
+So the first thing that we're going to do is clone the voice of the original video.
+So presumably you have that MP4 file of your ad or your organic video.
+And what we're going to do again is clone that voice so that it sounds like the original
+creator.
+So inside of 11 labs, I'm on the homepage here.
+What you want to do is click on voices.
+And that's it.
+Top left corner.
+And then what you want to do is click on create or clone a voice.
+And then what we're going to choose here is the instant voice clone, because we only need
+10 seconds of audio for this to work.
+And it's pretty quick.
+So click on instant voice clone.
+Now here you can drag either the full video file or the, just the audio from the video.
+So it is a limit of 10 megabytes each.
+So if your video file is larger than that.
+Okay.
+What you can do is use a tool like this MP4 to MP3 converter.
+You can upload your MP4 file and then convert that to an MP3 and that should get you below
+the 10 megabyte limit.
+So that's what I've done here.
+I've uploaded an MP3 file from that video.
+Now I'm going to leave on remove background noise from audio recordings, but now it says
+that it's ready.
+So I'm going to click on next and then on this page, you can preview the voice exploration
+is the adventure that makes life richer.
+All right.
+So that's pretty good.
+And then you can give it a name here.
+So just give it a name, whatever you want.
+Our language is English.
+You can give it a description.
+If you want, click on the check box, and now you're going to save that voice, right?
+So now we have effectively a copy of that voice that we can use across different videos.
+I'm going to skip this step because we don't need that.
+And now the next step, what we need to do is generate the translated audio.
+So we're going to take the original video and translate the script into a
+new language.
+And in this example, we're going to do German, and we're going to swap out the kind of default
+AI voice for the custom voice that we just created in the previous step.
+And so this ensures that the voice stays consistent across different languages.
+All right.
+Now to do that, we're going to use a different 11 labs feature in the left sidebar.
+You can see the dubbing option.
+So click on dubbing.
+Now you want to click on, create a dub, give your project a name, the source language you can leave as
+detect.
+Now, this is where you select your target language.
+So the last one I did German for this one, why don't we try French?
+So I'm going to select French here in the target language.
+Now in the source file, they do take Tik TOK and YouTube links here.
+I have not experimented with that, but what I'm going to do is upload the original video file, right?
+That original ad from grooms.
+All right.
+So you can see here is the original video I've now uploaded in here.
+Now let's scroll down a little bit under create dubbing.
+And I'm going to click on create dubbing.
+And I'm going to click on the project.
+We're going to check this box on.
+I'll tell you why in a second number of speakers we can leave alone time.
+We can leave alone.
+And now we're ready to create this dub.
+So click on that, create dub button, and it's going to process.
+All right.
+So that is in progress and we'll come back when that is done.
+All right.
+So you can see that new project come in FYI.
+I did have to refresh my page to see it.
+All right.
+So here's the new project.
+We can see.
+What's coming up is some kind of editor here.
+Don't be intimidated.
+We're just going to do a couple of clicks here.
+All right.
+So you can see at the very bottom, it's showing two different settings here.
+The original voice that we uploaded and then the translated version of that.
+So I want you to click into the French version or whatever version you're doing.
+And by the way, you can kind of preview this in here.
+.
+.
+.
+All right.
+So it sounds good.
+.
+And 11 labs has kind of assigned a voice there, but what we want to do is actually assign the voice that we created in the previous step.
+So I'm going to scroll down in the very bottom left where it says speaker one French, you can see there is this setting tab here.
+So I want you to click on that setting tab.
+And so right now it's using the clipped cloned voice, but we want to change that to the one we created.
+So in the dropdown.
+Here, it's going to show the recent voices and this grooms scale.
+One is the one that we created in the previous step.
+So I'm going to select that voice.
+Okay.
+Now we've got our actor using the voice that we generated.
+Let me X out of here.
+All right.
+Now to apply those changes in the very bottom right hand corner, potentially behind my head, there's a button that says generate stale audio.
+I want you to click on that button and what it's going to do.
+What it's going to do is apply that voice now to the video.
+So let's give that a second to finish up.
+And now again, we can preview this just by hitting the space bar here.
+You know the song, but this year, I decided to focus on the only thing that supports everything else.
+These little gums cover so many things.
+Their ingredients support.
+All right.
+So the audio sounds great, but you'll notice the lip syncing is a little off, right?
+Since we've changed the language, it doesn't match up perfectly to her lips moving.
+So in order to prepare for the next step, which is the lip sync.
+We need to.
+Export and download two different files here.
+Number one is the actual full video file, but we also need to export the audio file as well because that's required for the next step.
+So again, in the very bottom right hand corner, probably behind my camera here, there is a black export button.
+So you want to click on that button.
+And so here's the pop up to export.
+We're going to export in French and first we'll do the MP4 video.
+So I'm going to leave these.
+Settings as is, and then click on export and you can see that's going to start to render here at the top.
+Now we also need that MP3, as I mentioned.
+So in this dropdown here where it says MP4 video, I'm going to switch that to MP3 audio.
+Again, this will make more sense in the next step.
+And I'm also going to export that.
+And now you can see both of those files are starting to export.
+And when they're done, we'll have to click a button to download them separately.
+All right.
+So.
+Both.
+Of those files have finished generating and I'm going to just download each one.
+So here's the MP4 and then here is the MP3.
+So now I have both files on my desktop.
+All right.
+So let me X out of this editor here, click that button.
+And then I'm just going to go back here in the dubbing setting.
+All right.
+So now we're going to do the lip syncing step, which is kind of where the magic happens here.
+So we're going to give the AI, those two files, the video file and the isolated German audio.
+So the AI.
+Is basically going to analyze those German sounds and then kind of warp the pixels of the actor's mouth to match those new sounds perfectly.
+So inside of 11 labs, we're going to click images and video.
+And if you haven't seen at this point, 11 labs is, and this is off topic, turning into a full feature AI image and video tool along the lines, somewhat of Higgs field, where we can access all of these different.
+Models.
+Right?
+So I'm now inside image in audio.
+So the first thing that you want to do is actually change the model right now.
+It's on VO 3.1 fast.
+So I'm going to click the model.
+And what I want here is this lip syncing option.
+So I'm going to click on lip syncing, and now there are two different options that you have.
+Number one is Omni human 1.5, which I would assume is the best of these models because it's.
+20 times.
+More expensive than the other one.
+I'm going to use V the lip sync, just because I don't have a ton of credits.
+So choose whichever model you want.
+You can test out one against the other.
+If you're on a paid plan, go with Omni human, by the way, I forgot to mention my video has a watermark because I'm not on a paid plan.
+If you're on a paid plan, you're not going to have to worry about the watermark, but anyway, I'm going to select the cheaper one, which is V lip sync.
+And now what we need to do is upload those.
+Two.
+Files that we just downloaded.
+Remember we exported the MP4 file and the MP3.
+So in the video, I want to click on that and now I'm going to upload the MP4 file, which we just downloaded.
+Now, same thing for speech.
+I'm going to click on speech and I'm going to click on upload and I'm going to pull in that MP3 file.
+All right.
+So we've got the video, we've got the audio.
+Let's hope I have enough credits left.
+I'm going to click on this generate button.
+All right.
+It looks like I have enough credits.
+All right.
+So we can see.
+That this is generating now.
+The one before is the German video that I showed at the beginning.
+So let's give 11 labs a minute to finish rendering.
+All right.
+So we can see that video finish up.
+So let's click in here.
+Each new year, I take the same resolutions, do more sports, write more in my journal, read more, respect my skin care routine.
+You know the song, but this year I decided to focus on the only thing that supports everything else.
+Really, really good output there.
+So the voice is spot on and the lip syncing really is good too.
+These little gums cover so many things.
+Their ingredients.
+They support intestinal health, energy, immunity, beauty, cognition.
+All right.
+And from here, you can upscale this video and here you can download it to your computer.
+Again, if you're on a paid 11 labs plan, you don't have to worry about the watermark, but that is how you create multilingual ads with voice cloning and lip syncing inside 11 lab.

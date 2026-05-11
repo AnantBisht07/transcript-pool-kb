@@ -1,0 +1,813 @@
+# language=en
+# probability=0.9995
+
+I just built this AI system that recreated the method of this channel,
+which got 457 million collective views through his 200 plus videos,
+all by reframing movies into vertical clips
+to show more of the scenes that people know well and love.
+And this account, for example, already has close to 600,000 followers.
+And you can see some of the videos that they posted only last week
+are still getting views by the hundreds of thousands.
+So you can just imagine if you have a system like this
+helping you automate the production of these clips,
+just how much the growth opportunity can be.
+Because every time this system runs,
+which you can schedule every day or even every hour,
+it produces videos like this.
+And you can also use this same workflow to turn your VO3 generations,
+which are mostly horizontal,
+into verticals.
+Cold plunges are great for increasing blood flow and improving your mood.
+Or if you're a YouTube content creator
+or someone who's working with a content creator client,
+you can easily turn their videos into vertical clips
+so that they can expand their reach into the short-form social channels
+like TikTok or Instagram Reels.
+The city is doomed, Commander Fistfight.
+I've poisoned the water supply.
+Actually, because you poisoned the water supply,
+we discovered that the city's pipe infrastructure is really severely outdated.
+So thank you for bringing our attention to that.
+And the great thing is,
+since the tool that we are using is low-code,
+I think anyone can do it,
+even if you're a complete beginner in the space,
+especially with AI tools like ChatGPT being able to assist you now.
+And learning about AI automation is also one of the best investments of your time
+if you just hop over at Google Trends
+and see the demand for it,
+which is steadily rising over the past few weeks.
+So if you have the time today,
+invest the next few minutes to learn about AI
+and watch till the end
+and pick up an important skill
+that will take you to the edge of what's possible now
+with artificial intelligence.
+By the way, if you're new here,
+my name is Jay.
+We run RoboLabs,
+which is our agency helping mostly content businesses
+use AI in meaningful ways.
+And we also run the RoboNuggets community,
+which is our AI education arm.
+We have more than 1,600 members now
+who are all AI practitioners located across the globe.
+And here at RoboNuggets,
+our mission is simple,
+is to make AI easy to learn for anyone who wants to,
+no matter what your background is.
+In fact, to make this as easy as possible,
+we collated all of the resources and prompts you need,
+in this page in our community,
+with a special call-out for this blueprint file,
+which you can just download
+and import to the no-code tool that we will be using,
+and that will create the automation for you automatically.
+So check that out,
+in case you're not new to N8n and want a quick shortcut.
+But if you're a complete beginner,
+I advise that you watch this whole video
+because we will be going through each of these nodes
+step-by-step so that you learn the principles
+of how to create an automation like this.
+All right, let's dip into this.
+So the framework of what we'll set up
+is cleanly illustrated,
+created by this workflow that we have on the screen.
+Because basically to do this,
+there are just three steps with an optional step zero,
+which you can just do
+if you need to feed the system with a YouTube link.
+And all this step really does
+is to get the video details,
+like the title and the caption,
+as well as download the actual video file
+to load it into your N8n instance.
+It's optional because if you're already generating
+the videos yourself in N8n,
+similar to our previous tutorials,
+then you actually don't need to do this step.
+But for our use case,
+and especially if you're working with a YouTube,
+content creator client,
+then this may be a requirement for you.
+So we're going to illustrate it anyway.
+But basically, once you have that YouTube video
+loaded into N8n,
+your step one is to just split that video
+into 30 second chunks.
+And the reason why we need to do that
+is simply because the model that we'll use for this,
+which is LumaLabs' reframe model,
+currently has a max video length of 30 seconds.
+So step one will be just to split
+that long form video into 30 second chunks,
+which I'll teach you how to do for practically free.
+And then we pass along those 30 second chunks
+into the LumaLabs,
+reframe model automatically.
+And that will be our step two.
+And finally, our step three
+is to just stitch those clips back together
+to form the final video that we need.
+All right, let's get started with step zero.
+And the low code tool that we'll be using in this case
+is N8n, which you can get to via the link
+just in the description.
+And that will let you sign up to N8n for a free trial
+if you don't have an account yet.
+And if in case you don't know what N8n is,
+it's basically a no code automation tool
+similar to Zapier or Make.com.
+But you can see it's spiked in demand recently
+because of how flexible it is
+with implementing a lot of these,
+AI systems, which you'll see in a bit.
+And it's also not that complex
+if you have someone to guide you to do it.
+So it's a pretty powerful tool
+that I think anyone can learn really.
+But once you sign up to N8n
+and you're in your dashboard,
+just click on create workflow
+and then name this workflow with whatever that you want.
+So for me, I'll just name it as the tutorial.
+And then for your very first step,
+you'll need to set up a trigger.
+And the trigger is just a special node in N8n.
+It is the node that will dictate
+how your automation is triggered.
+Is it on a scheduled basis?
+Is it triggered when a certain action is done?
+And so on and so forth.
+So for this case,
+we'll just use this schedule trigger as an example.
+And we'll just leave this be.
+You can read through it.
+Basically, it says that it will be triggered once per day,
+but you can tweak that settings if you want.
+And if you click on this plus,
+we can continue building out this workflow.
+And the next node that you want
+is this Google Sheets node,
+specifically the get row in sheet action.
+And when you click that,
+it will open up N8n's common design working,
+which if you're new to this tool
+is probably a good idea to step back
+and just understand how each node is configured
+because it's quite simple.
+Because there's basically three
+areas here that you'll see.
+At the left in this yellow area is the input region
+where you will find all the data and attributes
+that are coming from previous nodes,
+which are then passed along to the node
+that you're configuring in this green area
+where you can set up the config
+for the node that you have opened up,
+which according to that config,
+it will take the input and transform it
+so that it provides you this output area
+that now shows the data and information
+that will be passed to the succeeding nodes.
+So if we go back to N8n,
+you'll see that for this Google Sheets nodes,
+the common design of working
+also shows.
+So the first thing that you want to do here
+is to just rename this into something like get vid link
+so that number one,
+you know what this node is doing.
+And number two,
+N8n is actually using these names as reference.
+So if you want to follow this tutorial step by step,
+I recommend you renaming it already now.
+But to set this up,
+essentially you just need to connect
+your Google Sheets account to N8n,
+which you can do here
+by clicking on create new credential.
+And what's good about N8n
+is they have a single sign on already here.
+So you can just click that
+and it will connect to your Google account.
+And once you have that,
+all you'll need to do
+is to find your sheet under this document tab.
+And to make it easy,
+you can just click on this link
+for the Google Sheets template.
+And that will bring you to a template that we can use,
+which if you just click on file,
+make a copy,
+that will then make a copy of that Google Sheet
+into your instance.
+So now back in N8n,
+we just select that template that we just copied
+and then select the sheet
+where our information will reside.
+It's a sheet one in our case.
+Now under the filter here,
+this one just lets you identify
+which row you want to work with
+every time this automation runs.
+And so under this column,
+just select the production status column
+and filter for the ones
+where the production status is set as for production.
+And then the last thing that you want to set up here
+is to add an option for return only first matching row
+and toggle that on
+because every time this automation runs,
+we just want to work with one video at a time.
+And so back in our Google Sheet template,
+what you just need
+is to load an example YouTube video here.
+So we'll use this matrix video
+and put that in their horizontal links
+and then set the production status as for production.
+So if you're working with multiple videos,
+you can just do this pretty easily.
+To fill these up
+and just set the status as for production
+for all of those
+once you have this automation set up.
+So once you have that data loaded,
+you can now click this execute step or test step
+if you're running an older N8n version.
+And you can see that all that did
+is to load that specific row into our N8n instance,
+which is what we need.
+So now if we go back to our Ended My Automation,
+you'll see that all we are really going to do
+with that YouTube link
+is to use it to get our video details
+so that we can get the caption
+as well as the video file itself
+and load it into N8n.
+And to do that,
+the node that you want is this HTTP request tool,
+which is one of the most popular nodes in N8n
+because it is the primary way
+by which you can call on third-party tools
+and use them in N8n,
+which makes this tool super flexible.
+So for this,
+just make sure to rename it into get vid details
+if you want to follow this tutorial step-by-step
+because that is what this node will be doing.
+And under the method,
+change this to post
+because what we'll be doing
+is to post a request
+into the third-party tool that we'll use,
+similar to how you'll be posting a mail.
+And the request will basically say that,
+hey, this is our YouTube video.
+Can you return to me the title,
+the caption and other details of this YouTube video?
+And the third-party service we'll be using
+is this very useful tool called Appify,
+which if you go to that link,
+you'll see Appify's homepage.
+And they're very popular in the automation industry
+because they have so many useful tools here
+that allow you to scrape and extract data
+from multiple sources.
+So you can see TikTok, Google Maps, Instagram
+and whatever other information you need.
+So once you sign up there,
+you should have some free credits for you to try out.
+And then,
+if you go to the Appify store,
+you just need to search for YouTube here
+and that will provide you with several options.
+But the one that's most popular
+and the one we'll use would be this one,
+which by the way,
+we also put in our community page
+if you can't find it.
+And basically for our use case,
+what this does is
+if you provide it a YouTube URL,
+it will give you details of that YouTube video back.
+And so if you go back to N8n,
+remember our intention with this node
+is to post or send a request to Appify,
+particularly that YouTube scraper,
+so that we can send them this YouTube URL.
+And when you're posting,
+a mail for example,
+you of course would need an address to send that to.
+And so this URL is where you put that address in.
+And so back in Appify,
+the easiest way to get that URL is by clicking this API,
+click on API endpoints and look for the road.
+It says run actor synchronously and get data set items
+and then just copy this URL and paste that there.
+Now do note that Appify has actually made this super simple
+because they already included this API token into this URL.
+But this token or API key,
+is kind of like a password.
+So if you just give it around to people,
+they'll be able to use your Appify account.
+So in my case,
+for example,
+I'll be disabling this after this tutorial.
+So just FYI that this specific password is quite sensitive,
+but that's good because that makes it quite simple for us to use Appify.
+You of course need to include in that mail,
+what you are requesting specifically.
+And so to do that,
+you just toggle this send body as on,
+and then change the body content type into JSON and using JSON.
+And to make it easy,
+you just need to copy this piece that we have in our community page.
+Change this to expression and then paste that there.
+So if we expand this via this button,
+you'll see that we just have a few attributes here,
+which we got from that Appify tools documentation.
+But the only thing really special here is this URL,
+which you can see is a green text here,
+which means it's a dynamic value.
+And so you have this expression that's enclosed in two brackets.
+But in reality, in this result tab,
+you'll see that what is actually being passed along
+is that YouTube URL of that matrix video,
+which we just got from our previous input node,
+which is the Google.
+Sheets in this case.
+So that's perfect because that's exactly what we need to pass along
+to our post request into Appify.
+And so now if we click on execute step,
+it will just take some time for Appify to extract those video details for you.
+And once that's successful,
+you can just go to schema here for easier viewing.
+And you'll see that we have tons of information here,
+such as the caption as well as the YouTube title.
+So that's perfect that we have that already loaded into any end.
+But if you look at this,
+the key piece that is missing here is the actual video file
+of that YouTube clip.
+And of course, we need that because that's what we're going to send
+into our reframe or model in order to expand it.
+And so if we click away here,
+the last node that you'll just need to add here is another request to Appify.
+But this time requesting for the actual video file of that YouTube clip.
+And so to make this easy,
+you can just highlight this node and click on control D and that will duplicate it
+and just connect it like so if we open this,
+we can just rename this into get vid file because that's what we need.
+The method remains as post.
+But under this URL, we'll actually be needing another
+Appify tool in order to get the video this time.
+So if you go back to the Appify store, search for YouTube video download,
+you'll see a lot of options here.
+And honestly, all of these may work.
+But when I was testing them out, I think this one would be the cheapest.
+It's called the YouTube Video Downloader by The Net Aji,
+which, if you need an easy link, is just available again in this page.
+And to use it again, all you really need is to click on API API endpoints.
+Find this get data set items row and then copy
+that and then paste that in this URL section.
+So that's good.
+And then also we would need to change this body because this new tool will have
+a different format in terms of what it accepts.
+So you can just copy that in our course page and paste that here.
+And if we expand that, it is quite simple.
+You just have a few attributes here again.
+But importantly, you just pass along the URL of that video again as a dynamic value.
+So if we click on execute step there and again, that will just take a while because
+it's downloading the video.
+And once that is done, you'll now get this download URL,
+which is what you need to proceed to the next step.
+And so if you click away, that's already step zero already done because you
+already have the video file and the details.
+Now, just make sure to save your workflow or else you're going to lose it.
+And also a handy tip if in case you want to get back to this workflow at another
+time, but keep these details, you just want to highlight all of the notes you've
+set up so far into a right click and click this pin feature
+and press P for the shortcut.
+And that will just turn your notes into violet, which means that the next time you
+come back to this workflow, the video that you just downloaded essentially will
+still be there, which is useful so that you don't have to rerun these notes again.
+So if you clean those up and if you want
+to add a note similar to what I had in the final workflow, just do a right click
+and add a sticky note and then just change the color of this.
+Let's change the contents and place that there.
+And there that is now step zero done.
+And now we can proceed to steps.
+Three, which, if you can see, we're pretty much just using the HTTP request
+node, so it will be much easier from here on for you to set these up yourself.
+So now if we continue this, just drag along this plus icon to add
+your next node, which will be a code node in this case.
+And this also commonly used in N8n because of how flexible it is.
+But for our use case, we'll just rename this into timestamps
+because all this will really do for us is generate some timestamps based
+on the duration of our video file. So when we run this,
+you'll get what I mean. But basically here in this code node,
+you just have this input for any custom node, which you can just delete that
+placeholder, which if you go back to our course page,
+you can just copy this piece of script under timestamps code node and then paste
+that there. Now, this looks complex because it's in JavaScript.
+And to be honest, it actually is.
+But the good news is I actually didn't write this myself.
+I just asked ChatGPT to do this for me, given my set of instructions,
+because if you click on execute step for this and switch to the table view,
+you'll see that what it basically gave
+to you is four items which corresponds to the specific timestamps that we will
+be splitting our video into. Because remember, the reason why we're doing
+this step one is because we can take any video and split it into 30 second chunks.
+Because at the moment with Luma Labs'
+reframe model, they only accept 30 second clips to be reframed.
+And so you'll see the output here shows
+that your first clip will be starting from zero seconds up until 29 seconds.
+We didn't set it as 30 seconds just so
+there's a bit of headroom with regard to that limit.
+And then you have 29 to 58 seconds, 58 to 1 minute and 27 seconds,
+and then 1 minute 27 seconds until 1 minute 32, which is the end of our video here.
+Now, if in case this code didn't work
+for you, it may be because of this line in particular.
+Because remember when I said that it's important to rename the nodes?
+This is one of the reasons why.
+Because a few nodes ago, we renamed this HTTP request into get vid details.
+And so when we pasted in this script,
+it was able to properly reference that node because we type in that name exactly.
+So for you to fix it, just make sure that the name of your
+previous node for get vid details is the same as what you have here in the JavaScript
+expression. And once you have this, we're now ready to proceed into actually splitting our video.
+And so to do that, the next node that you want is once again our trusty HTTP request
+node and just rename this into split video because that is what it is going to do.
+We change again the method to post because we'll once again be posting a request.
+And then for the address that we'll send it to, just copy this URL and paste that there.
+So you can see that the service that we'll be requesting in this case is this tool called
+rendy.dev, which if you go to their website, you'll see that it's basically a service that
+allows you to use this very useful software called FFmpeg, which if you haven't heard
+of FFmpeg before, it's one of the most trusted open source projects around video automation.
+In fact, it was released like 24 years ago and is still being used to this date
+because of how practical it is. But to use FFmpeg in a lot of automations,
+usually you need to be quite technical in order to install it yourself.
+And so this team,
+under rendy.dev, basically they just installed it in their own server or
+basically their website so that you can use FFmpeg without having to install it yourself.
+And so when you sign up to rendy.dev, what's great about their service is
+that they're actually very generous with their free tier.
+So you can see every month they provide you with like 10 gigabytes worth
+of processing and I'm a heavy user and I haven't even finished up like 20%
+of that quota and it's already the end of the month.
+So if you're just starting out,
+I think you'll be able to use this service practically for free.
+But under API Dashboard,
+under here, this is basically the URL that you will need.
+And so that's how we got that URL that we just pasted.
+And so if we go back to N8n, once again, we have the address of where to send our request.
+We obviously still need to declare what it is exactly that we are requesting.
+And so we just toggle send body again as on, have the body content type be JSON
+and have the body specified as using JSON.
+And so under here, you can just copy this piece of script
+in our course page, change this expression and then paste that there.
+And so now if we expand this, you'll see that the format for Rendy is
+pretty standardized where you provide it with your input file, which in this case
+is, again, a dynamic value because we're passing along that video file coming
+from Appify and then it's also asking us to name the output file.
+You can actually name this with whatever you want, but we just made it as
+an expression so that it's properly named for tracking later on.
+And then most importantly, you have this FFmpeg command,
+which if you've never used FFmpeg, this probably sounds very foreign to you.
+But the good news is you don't really need to understand it because it
+is quite complex. If you do want to understand it,
+you can just plug this into ChatGPT and it will tell you what it will do.
+But in a nutshell, what it really does is just take this video
+file and get the clip that starts at second number zero and cuts it 29 seconds
+after that, and that's all it really does.
+And so if you click this arrow at the top,
+you'll see that we're passing that along four times.
+And the only change here is we're passing along the different start times here so
+that we can crop it properly. And again, as I mentioned earlier,
+if you're naming convention for the previous
+nodes are wrong, then this won't work as well,
+because even just a minor spelling error, like a capitalization being lowercase,
+that would throw off your expression as well.
+So just make sure that the names of those nodes are exactly matching what you have
+in your input section so that it's good.
+But if you click on execute step here,
+it will actually fail because it's telling you that you don't
+have your credentials set up. So this was easier with Apify set up.
+But usually with HTTP requests, you, of course, need an address to send it to.
+You would need the contents of your request on what
+exactly you're requesting. But back to the mail analogy,
+you need some sort of stamp to let the service know that you actually have
+the proper authorization to request their service or else the general public will
+just call on their service infinitely, which is not good.
+And so to set that up is just here under authentication.
+A couple of options here, but the most flexible one that I would
+advise is this generic credential type and look for the header authorization.
+And under header auth, just click on create a new credential here
+and then name this with something like Wendy Credential.
+And then you'll see here that it's requesting for a name and a value.
+And so if you go back to your rendy dashboard, just scroll down and click
+on headers and then you'll copy this called X API key,
+making sure that the capitalization is correct.
+And then under value, you just select this and copy it there and then click on save.
+And when that credential is successfully
+created and you hit on execute step again, you'll see that it executed successfully
+and it returned to you four items, which are basically IDs for those requests that you made.
+Now, you don't have the final videos yet because what's happening under the hood
+is rendy is executing your FFM peg command.
+And so it takes some time to do that.
+And so what you literally need to do as
+a next node is to wait for that execution to finish.
+And later we'll set this to something like
+60 seconds because it roughly takes a minute for that to complete.
+But for now, just set this as one second and then click execute step.
+And this is just good for the setup so
+that we can quickly move on and pass along those values into the succeeding nodes
+and click away.
+And so now for the final node for this step, you can just copy this HTTP request
+that you did already for rendy and link that here.
+And then when you open this up, you can just rename this into get splits
+because that is what it will be doing and then just change the method now
+from post to get because what we'll essentially be doing is to get the status
+of those requests that we've sent and then under the URL,
+you can just copy this piece under the get splits portion in our course page and then
+go ahead and replace that and make sure that it is an expression because what's
+really happening here is that you are passing along those command IDs from the
+previous step under the credential, make sure that's the rendy credential.
+And you just want to remove this body
+because we actually don't need to send that now.
+We are just going to get the status of our request.
+And so if you click on execute step, if an appropriate time has passed,
+you'll see four successes here and more importantly, this storage URL,
+which ends in .mp4,
+which if you paste in any tab in your browser, you'll be able
+you'll be able to preview that.
+That's basically your YouTube video cut in 29 second increments.
+And so if you preview each of those MP4 files, that's what you would get.
+And there you go. That is now that step already done.
+And so if you want, you can just pin these notes again by clicking
+on P while highlighting them and also adding this note.
+And so now the next step is for us
+to actually reframe those clips into vertical and to make it really easy.
+What you can do is you just
+highlight these three notes you already set up.
+Just go ahead and duplicate them
+and then link this last note that you have into this one.
+And so now we'll be setting up this HTTP request note.
+But instead of splitting the video, what this will do is to reframe the video.
+So we can just rename that as so.
+So now we'll be posting a request to reframe these videos that we have,
+which are currently horizontal, to make them vertical.
+And so the address that we'll be sending it to is this URL.
+So you can just copy that and paste that there.
+And here you can see that.
+We are using LumaLabs as a service.
+And basically what's great about LumaLabs is that they're the first to introduce
+this tech that allows us to reframe any video to whatever aspect ratio that we want.
+And recently they also introduced their
+API for it, which allows us to use it in automation tools like N8n.
+So that's good that we now have the address of where to send that request to.
+And just like before,
+we will need to declare what it is that we are requesting from them.
+And so you just need to amend this and copy this piece of script here.
+And if you paste that in and expand it,
+essentially this is just coming from LumaLabs' documentation where we're
+asking it to reframe the video, the model that we'll be using in this
+case is their RayFlash2 model and the aspect ratio we want is 9 by 16,
+which is essentially the vertical frame.
+And then obviously you have the URL here, which we are passing along one by one.
+And again, if you shuffle through that,
+you'll see that we'll be making four requests because when we chopped up our
+video into 30 second increments, we got one, two, three and four clips out of that.
+So that's good. But again, if you click on execute step,
+here, it will ask you to unpin and that should be OK.
+It will most likely fail again because
+the credential that we have currently is with Rendy.
+We, of course, need to amend this into LumaLabs.
+So what you can do is to just create a credential for LumaLabs in this case.
+So just click on create new credential here.
+Name this into LumaLabs credential.
+And to get the values here,
+you just need to go to this link, which is the page for LumaLabs' API.
+And if you haven't used an API before, it's an application programming
+interface basically allowing you to use third party tools like this one.
+So if you just log in, that will take you
+to your dashboard where you can go ahead and create a key there.
+And to use that in your credential, what you just need to do is to type in
+authorization here under name, making sure that the capitalization and
+the spacing is all as I type here and under value, change this to expression so
+that you can see what you are typing and type in bearer space and then your API
+key similar to what I have here. And again, just make sure that this is type
+exactly with one space after bearer with a capital.
+That will be essentially exactly what we have, because this is just the
+standardized way of requesting from LumaLabs.
+And so we just need to adhere to that.
+So now if you click on save, that should set up your credentials nicely.
+And if you click on execute step,
+LumaLabs should now recognize that you have the rights to request for their service.
+If in case that failed for you, you may need to add some credits into LumaLabs,
+which you can do under billing and credits here.
+And the good news is with their API, it's not subscription based.
+So you can add something as small as five dollars for you to test this out first.
+But once that request has been successfully passed, you'll see that you now have four
+items here or four requests where they are all queued.
+And that's the same thing as before,
+where now LumaLabs is hard at work with expanding your videos.
+And so the next node here is, again,
+just a wait node, which was set as something like 10 minutes later.
+But for now, just for us to set this up,
+you can just click on execute step here so that we can pass along the values
+and continue building this workflow. So if you click away, this next note is to get
+reframed clips. So we'll just rename this as get reframed.
+The method will remain as get.
+But the URL will now be changed because that still says Rendy and it needs to be
+the LumaLabs get request URL, which is this one.
+So if I paste that there, you see that there's an expression here just
+getting the ID of our request with LumaLabs, which is this one.
+And then for the credential,
+just make sure that that is changed to your LumaLabs credential.
+And now that is set up, you can click on test step or execute step
+and you'll see the state or the
+status of each of your generations, where with LumaLabs, if it says dreaming,
+that basically means that it is still in progress.
+So this will take a while, roughly,
+I think, around five minutes to complete it, depending on your video.
+So just wait a bit and then later on,
+we'll be rerunning this node and show that they are completed.
+So now that time has passed, we just re-executed that step.
+And now you can see that the state of those requests say completed,
+which is what we need. And now if we scroll to the right,
+you'll be able to get
+this video URL, which if you copy that and paste it in any window,
+you'll be able to preview the clips that you just expanded in that tab.
+And you can see that it's looking pretty good.
+So you had the original video somewhere here and then everything to the top
+and everything at the bottom has been generated by AI.
+And it's pretty good quality, honestly.
+And you can see this is 29 seconds long.
+And if we preview each of these clips, they're all 29 seconds long.
+And all we really need to do
+now is to combine those four clips into one so that we get the final video.
+And there that is now step two completed.
+So just make sure to again save your
+workflow and pin these nodes so that you don't have to run them again.
+Now, finally, with our step three,
+all that really remains is for us to stitch those videos back together.
+And so if we continue this, we just need another code node.
+And what you can name this node as is stitch command, because all it will really
+do is provide us with the FFM PEG command that will stitch these videos back together.
+So you can just delete that placeholder.
+And the script that you will just copy is here in our course page.
+So if you just copy that and paste that here, if you have a look at this,
+it is quite complex. So if you want to understand this line by line,
+I suggest you just paste this into ChatGPT.
+But if we execute this step, you'll see that what it did is take our four
+items, our four video files, and load them in a cleaner format here, one by one.
+And then we have the name of our output file here, which we're also declaring.
+And finally, this FFM PEG command.
+Which, once again, looks complex, but all it really does is stitch those videos
+back together and also add this animation of the black bars expanding from horizontal.
+So now that we have this prepared, we can proceed to the next step.
+And to make it easy, since we'll be using
+Rendy as well for this next set of nodes, what you can just do is to copy these
+three nodes and paste that there and connect them like so.
+And also unpin the data here by clicking on P.
+So if we open this first node here, let's just rename it to stitch videos so that we
+can see what its purpose is.
+The URL remains the same, which is good.
+The credential remains the same, which is good as well.
+But this body, contents of what we'll request, will need to change.
+And here, all you really need to do is to drag this Rendy underscore job into
+that field, and now if you expand this, that command that you just created, in
+reality, it will translate to the actual JSON body that you would need as a request
+for Rendy, which you can see here in the result.
+So if you click on execute step
+here, if you have everything set up properly, you'll have the command ID given
+to you, which means that you were able to successfully request for that job to be done.
+Now, all we have to do is wait.
+And so we have another wait node here,
+which we'll set as something like 60 seconds again later on.
+But just click on execute step there so that you can pass along that value.
+And finally, if you open up this final
+get node, just rename it into something like get final video.
+This should be already correctly set up for you and just click on execute step.
+And this actually doesn't take a while.
+So within seconds, that video has been stitched and you now have this storage
+URL under the output, which you can copy again, paste in any browser tab,
+and you'll be able to preview your creation in full.
+We are under attack.
+So that's looking pretty good.
+And then it runs for the whole length of the video, which is what we intended.
+And now just to make sure you don't lose this URL, the final node you need is to
+just log it back to your Google.
+Sheets.
+So if we find the Google Sheets node and this time we will be updating a row
+and sheet as the action, you can just change this to the name of log final video.
+Your credentials should be already connected here.
+The operation should be update wrote.
+And then you just find the Google sheet you were working with.
+For me, it's this one.
+And again, sheet one, which is where our data is residing.
+Now, what this operation will do is it will
+just find the row specifically that you want to update.
+And so it says it's matching on the ID, which if we go back to our Google
+sheet, you can remember it is this column that we have specifically.
+And so to find the ID of one dynamically,
+because that's the road that we were working with, what you just need to do is
+to scroll down all the way to the bottom with this first Google sheet.
+Know that you have and then get the ID there and drag it in.
+You'll see that the dynamic value here is
+red because if you have a workflow where you're dealing with multiple items like
+what we did here, sometimes anything can find the right row.
+So what you just need to do is to change this item into first with open and close
+parentheses.
+And then it will get the value of one, which is what we need.
+And then now that you know which row to update, you just need to let in it and
+know what to update. So we want to update the production status as done.
+And then this vertical links column,
+which if you remember is here in our Google sheet, that would be our place
+to store the final storage URL, which you can find in the get final video
+and just place it there. And then you also have a place here under caption.
+And this is entirely up to you.
+For me specifically, I've just put in film vertically and then I get
+the title of the original video, which is under the get vid details, if you remember.
+So if you just drag this in, it will be again red.
+But that's fine. We just change the item to first.
+And then now you'll see that this is
+looking like a pretty good caption to be posted to TikTok and such.
+And then under date produced, you can have this as a dynamic value as
+well, just so you have a proper tracking of when this was created.
+So if you change that expression and then type this in exactly so you have double
+brackets and then dollar now, that will just return today's timestamp.
+So if I click on execute step here, it will take some time to complete.
+And now if I expand this, you'll see that it just updated that job
+with the final generated video as well as a caption.
+And there you go.
+You just recreated the workflow that we started with.
+And so as a final step,
+remember that we currently have our wait notes set to one second.
+So obviously we need more time for that.
+So for this first one, just put in two minutes or 120 seconds.
+And that should be usually enough
+for this next one, because that is the one that will reframe the video.
+600 seconds would
+be safer. And finally, to stitch those videos back
+together, you can just put in 120 seconds here at step three.
+So that is looking really good.
+So now if you activate this workflow based on the schedule that you've set,
+it will now look at that Google Sheet regularly for videos that you want
+to convert into vertical.
+But obviously the final output of this
+workflow is this video that you just logged in the Google Sheet.
+So if you want to publish that automatically as well, then you can just
+check out another tutorial we made, which is essentially going to use this
+Google Sheet as a base and then auto publish
+it to several social channels, depending on the frequency that you want.
+Now, before we end, there's just a few bonus tidbits that I'd like to share.
+One is if you actually don't want this black bar animation appearing,
+you can actually tweak this workflow quite easily to do that.
+And in fact, in the template I uploaded in our community, I included this extra node
+where basically if you open that up, that just has a specific script that will
+allow you to stitch the videos together, but without that black bar.
+So to use that, you can just replace this stitch command here.
+Click this trash icon.
+This trash icon and then swap that in to be relinked to your automation.
+And that should allow you to generate videos without that black bar animation.
+And also, if you need a summary of the costs, I just put them all in this slide.
+And the main variable cost that we have is, of course, the Luma Labs reframe model.
+So with the method that we just set up, that's roughly four point eight cents per
+second of video, and then you just have some fixed costs here, which are
+incremental only if you're not already using these tools.
+So after the free trial, these are service based businesses as well.
+So there are costs associated to them.
+And finally, if you're a bit more advanced
+and you are using already File.ai for a lot of your APIs, just FYI that they
+actually also recently introduced the Luma Labs reframe models in their toolkit.
+So you can see these are new.
+But if you click on those and scroll down
+here, you'll see that the video generation is a bit costlier.
+So it's six cents per second of video generation, which is 20 percent higher
+versus the method that we just went through in this tutorial.
+And with that cost and the method that we
+just went through, we are using the cheaper and lighter model.
+But if you want the best of the best in terms of the generation,
+you can use this Ray 2 model, but this one is much more expensive.
+So it's 20 cents per second of video.
+So it's almost four times the cost
+of the workflow that we just created together.
+All right, that's it.
+Hope you guys learned something new from this lesson.
+And if you are creating something using
+this template as the base, then feel free to post it over at our
+positive focus discussion category, because in that category, we regularly do
+a recap of that.
+We also select a top weight of the period,
+which we provide just a free month of membership.
+And also just a plug that right now we
+still have our incentive for doing our first meetups, which you can just find here
+in this post, we have a couple already happening around the globe in these areas.
+And of course, the meetup perks, we have them extended up until the middle of July.
+So if you want some free membership and also to grab a bite and drink on us,
+then have a check on this meetup post for you to organize something in your local area.
+So that's it. I'll see you guys on our events.
+And thank you for watching.

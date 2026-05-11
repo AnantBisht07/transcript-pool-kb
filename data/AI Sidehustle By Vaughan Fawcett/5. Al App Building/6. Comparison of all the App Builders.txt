@@ -1,0 +1,189 @@
+# language=en
+# probability=0.9990
+
+so today i'm going to show you how to vibe code an app from scratch so this will work even if
+you're a complete beginner and i'm just like you i've never wrote code in my life and by the end
+of this you're going to be able to build a working app of whatever your dream desire and i'm going to
+show you how to do this on multiple platforms mainly because there's a few different ways you
+can do it but they all require natural language so it's a little bit more complicated version
+we're going to use claude but they all require natural language so the first version we're
+going to make is on gpt5 and how you do this is you go to this little plus button here you go down
+to canvas and this allows you to create apps inside here now bear in mind you can preview
+this app inside gpt5 but to actually launch it you would then want to take the code and put it
+into something like cursor but don't worry i'm going to show you how to do that later in the
+video don't let it go over your head honestly it's super simple super easy to do and i promise
+you you can start vibe coding today and become a vibe coding expert we're going to be a little
+bit fun with this because most people do these videos and they make like apps for like i don't
+know for figuring out what insects are which i think is pretty boring so what we're going to do
+is we're going to create a music app and i'm not a dj but it's a pretty fun app to make so you guys
+ever heard of fred again machine fred again not fred again machine it's called fred again but
+uses this little machine like this um so basically we're going to build this as an app inside gpt5
+but they're going to build it inside minus which is another general agent app and then we're going
+to use claude code and now this is what people get a little bit scared of sometimes claude code
+because this looks the most like a code in terminal but it's actually pretty simple once
+you get it so a little bit more difficult
+than the rest that's i'm going to show you the easy versions first and then we're going to have
+that run in the background and we're going to figure out which one makes the best version of
+this so this machine let's figure out what it's called i think it's called a it's literally called
+like machine it's called an ni machine plus this is it so this is the machine we're going to make
+so we're going to go to chat gpt5 select make sure canvas select on and we're going to say
+i want you to create me a web app of a ni machine plus that will
+play ai generated garage beats so super simple like people are actually shocked by how easy it
+is to make apps these days like that is the most simplest prompt you can think of i want you to
+create me a web app of an ni machine plus that will play ai generated garage beats it must look
+like the real thing with colored buttons let's go for the american version and spell it colored
+buttons i'm doing this very simply but with this thing you can be as in-depth as you want with
+these prompts and you can do a lot of things with these prompts so i'm going to go ahead and show you
+how to create a web app and then you can go into specific features or if you're not sure how to do
+this or how to even design an app you can go to chat gpt open up a new chart ask it to act as a
+prompt engineer you're going to give it your your prompt from what your app is and then it's going
+to improve it for you because no one knows better than ai how to speak to ai so that is just like
+the little cheat code of getting the best answers possible to build the thing so we've got this
+running i just want to quickly show you the terminal shoots it should open up the terminal
+in a minute but while this is running we're going to go to manis and i'll leave links to all these
+below
+but manis is like a general agent this was like gpt5 canvas before canvas even existed and i was
+playing around with this thing in the past to build websites almost instantly and we're going
+to pour exactly the same prompt into this so we're going to go back to so we're going to copy
+and paste this and you can see what by the way what this is doing so chat gpt5 is opening up a
+code in terminal so it's writing all the code out to build this thing and then once it's ready we
+can preview it and actually test this thing inside gpt5 so as you can see we've not wrote any code
+in here we're just going to let this run in the background this might take a few minutes i think
+i've tried this before with another app it took like two three minutes um so let's go to minus and
+build the same thing so we need to grab this prompt here i'm going to go to manis and we're
+going to go to web app i'm just going to close this off and then we're going to let this run in
+the background and now we have another one so we have lovable so you've probably heard of this one
+this is probably one of the easiest to use by far and this has already got built into it quite a good
+interface or the way it looks basically the aesthetic of it looks pretty sick but the only
+problem with something like lovable is that it's very expensive to use i think it's like first of
+all it's like a 20 pound a month membership which don't get me wrong you know you have to pay for
+minus as well but you can get a lot of free credits and gpt you know it's like 20 a month
+but yeah i think everyone has this at this point but lovable i actually found they run out of
+credits pretty quick with this thing but we're just going to drop the same prompt in and we're
+going to run that in the background now we're going to go to claude code
+i know it looks a bit scary right now because it's and i was scared of it at first but i promise you
+you know it's just the same as gpt5 but with this more like code looking layout but we'll figure
+it out together don't worry don't be getting scared but i will leave a cheat sheet on how to
+set this up you do have to obviously pay for a premium claude subscription for this um but you
+know if you don't like it just cancel it you know no one's going to come after you and i've got this
+cheat sheet here so put together this google doc and how you do it so you just copy and paste these
+into your terminal you press enter and then it's going to run you through the steps and set this up
+for you but we're going to copy and paste the prompt that we used in manis and sorry in gpt5
+so we're going to take this again i'm going to go to claude um let's see what this thing comes up
+with now i found that claude tends to take the longest to respond in terms of it thinks through
+it longer but you know i've heard this one is the best i've not built too much with claude yet so
+let's see what we're up to so so far gpt5 has wrote hundreds of lines of codes that look code
+it looks like and it's still going and so let's check on lovable so lovable is still going and
+you can see here what it's done so it has laid out an outline of what it's going to build so
+it's going to create a web app that mimics the native instruments machine plus professional
+music equipment aesthetic featuring 4x4 grid colored design inspiration from the real machine
+led illuminated pads with vibrant colors so this is looking pretty promising so let's go ahead and
+check out february in case anybody wants to start a game with claude if you are new to the game
+just lightly hit the subscribe button and click the bell icon and that's it your game has been
+recorded so let's take a look at that so just so you can see in the description if you don't know
+what an api key is it just means so an app can talk to another app through an api key and with
+lovable you can just directly drop the api in and it does all the backend for you you can do this
+with claude as well but it's a little bit more complicated in terms of you might need to set
+certain files up um but let's check on minus minus by far i think would take the longest
+at least from me and they're both very simple and i think they're not going to be that bad Xp
+out of all of them. Okay. So GPT-5 has now finished. So let's have a little look at this
+thing and you know, it might not be perfect straight away, but I can guarantee it's going
+to be pretty good if it works. So let's hopefully it works. Fingers crossed guys.
+So it's installing the packages to let that run. Okay. So let's put the sound on for this one.
+Okay. So this is pretty, pretty cool. I don't actually, this is actually a stupid idea to me
+because I don't know how to use it. Oh, it doesn't seem to be playing sound anymore. Okay.
+So it seems to be broken, but this looks how it should look to be honest. Oh, start. Okay.
+I'm slowing this down a bit before we obviously redline the mic. So I don't actually know how to
+use this machine, but I think this sounds pretty cool. I can imagine this is what Fred again uses.
+I'll drop a little video of what Fred again actually does with this thing.
+But
+this is pretty insane, but this would be useful. Oh, okay. I'm getting a beat together now.
+Okay. I think we, Whoa. I think we just made a beat in seconds.
+Okay. Enough of that. That's probably sending everyone's head west support.
+Let's see if this thing has run. Do you want me to create? So this, what I would recommend with
+claw code as well is select the second option where it just lets you edit it. Otherwise it's
+going to run. So let's see if this thing has run. So let's see if this thing has run. So let's
+click on, let's see if this thing has run. So let's click on, let's see if this thing has now
+required you to keep pressing. Yes. Confirm. Yes. Confirm. So just put, yes, allow all edits
+during this session. Let that run. Let's go and check on lovable and lovable. Seems to have
+created something now. The interface on this doesn't seem as good, but you can you see the
+difference in terms of the way it actually builds things right now. So lovable is more of a
+user friendly version, but I can say, you know, with all my heart that GPT has got so fucking
+good now that this is one of my favorites by far because everyone knows how to use chat GPT.
+And I would say that this is one of my favorites by far because everyone knows how to use chat GPT.
+dbt you know it's super simple to use so let's try this one lovable doesn't seem to be playing
+any sound let's press play so it looks like it's doing the job but it's not actually playing any
+sound so i'm going to figure out what the issue is with this dubstep so all we're going to say
+if we ever get an issue with any of you know what we're using we we literally just say to it we say
+it's not playing any sound fix it so let's see what if it figures out there's an issue with it
+or not or maybe i've muted it no definitely not so there's some sort of issue with this one okay
+so that's going to fix that in the background so let's go and check on manis so manis is still
+going this thing is taking a while it's pretty clunky and slow at this point but this used to
+be one of the best tools and what i will give to manis and why i would definitely recommend it and
+we can see it's actually so it's researching what they look like or it seems like it's actually
+built the app so far oh yeah it has built some of it so this is what it's looking like over here
+but manis
+is amazing for designing websites for free so a little side hustle idea for you go on manis if
+you've got a client or a web design client go on there get it to design the website for you and
+then you can go and put that and host it on a platform like frame or something like that you
+can just export the file that it made because i actually made my company's website for one of my
+e-commerce companies on this and then it was absolutely amazing it would have cost me you know
+like 100 to 500 to a thousand pounds to design design it for free on manis pretty much and then
+i give it to a shopify developer to just
+put it into shopify but this should be finished soon and let's check if lovable has fixed it so
+you see as you can see you get i'm on the free version here but the credits run out pretty fast
+so let's test this thing so this seems to not be working still but i think you know lovable tends
+to be more of like a it's more of a show than actually working on the back end so it does look
+pretty good but as i said it's not really working so that's a little bit disappointing so in terms
+of this experiment lovable has failed but this is still very good for getting it done so i'm going to
+go ahead and run it and see what claude has come up with so we're going to say so it seems to have
+made it i'm just going to say run and open this app let's see what it does i should probably put
+this on full screen for you but so it's going to run it in a local server which means it's just
+going to run it on my machine so i'm going to back out of this yes proceed okay so claude has done
+a very good job of this i would say
+and we can play with the volume does this work okay then buttons don't seem to work
+and we don't have the option to change the bpm okay i like the sound of that
+so this is very good so far
+okay i'm going to stop that because that is absolutely top watcher for anyone listening
+so far i'm going to say gpt and claude come out the best
+we've not actually seen any of that so far
+okay so now we have manis's version so let's have a little look at this
+so we're going to open it up
+so let's have a little tester do we need to publish this let's just publish it and try it out and
+visit let's see what manis has made so this looks pretty good it's obviously not as aesthetic as
+the other ones i would say but i would say this is pretty good to be honest and we've got a lot
+of options here don't know what they mean again very stupid idea to build something i don't even
+know how to use it but i'm going to open it up and see what it does
+all my dj friends i do have a few dj friends they're probably thinking just press that or do
+that but this looks pretty good i'm going to give it to manis with this one i quite like this
+you can play with the volume the tempo let's do some sampling i'm not sure drum reflection
+okay so we're making a song
+okay let's see if we can do anything with it
+oh i'm very impressed by manis's so far okay and now i'm going to stop that but that's pretty good
+i'm going to say that's pretty close because this does have a lot of functionality that the other
+ones don't have but you know i hope this will give you an idea of how easy it is to actually
+build apps using these platforms now i know it's only a short video because it literally does not
+take that long to use these things people think i need to go and do a course about vibe coding
+and everything like that yes if you want to launch these things what you could do is you could ask
+lord or something to export the code file and then you can host it on something called versell
+which is where anyone can use it then versell is just like a hosting platform for apps i'll just
+show you this quickly and you can get the code you can launch it on versell and then anyone can
+visit this and have a little play around with it rather than it being run locally so this is local
+you would say so the way it says local host is basically run on my machine other people can't
+get access to them unless i share a link with them which i think weirdly actually with manis
+i might be able to possibly share this link with people i don't think because it says local you
+can't share it but what you can do as well if you don't understand if you want to understand the code
+that is written here you can open it up inside something like cursor so cursor is just another
+code editor and it can help you understand the code a little bit better but honestly
+when you've got core code i don't see much of a need for cursor anymore because
+you can do everything that cursing does without the clunkiness of cursor but i find it a little
+bit clunky the way it has i don't really when it opened up files and stuff like this
+i find it a lot easier to use other stuff but as you can see we could drop the code into cursor
+here and in natural language it's going to explain what's going on on the side there
+so i hope you enjoyed this video guys you know have a little play around with it as you can see
+the best option so far definitely claude gpt5 and manis has done pretty good on this experiment
+as well so i'm very impressed with manis and you know i do actually like them quite a lot so if
+you want more videos like this showing you how to build apps quickly then or you want any other type
+comments and i'll make it for you guys because this channel is for you guys you know it's not
+for me but you know maybe one day i'll get paid from this because i do really enjoy it so thanks
+for watching guys and see you in the next one

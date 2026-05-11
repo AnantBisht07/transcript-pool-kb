@@ -1,0 +1,1411 @@
+# language=en
+# probability=0.3787
+
+you
+you
+you
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+Hi, is there a trainer here?
+that you can utilize the chat section right right it's good it's good yeah yeah a few of
+you are also requesting to record so no worries i will begin the recording
+recording is already being done so you don't need to request it somebody was requesting for
+recording you don't have to worry about it as usual you will get it on your learning management
+system that is the lms okay so let's begin today's session obviously you know i am a new face for all
+of you right you would have not seen me before so i will tell you a little bit about myself then we
+will begin with today's session right yeah so my name is kartik and i will be your instructor for
+today my core area of research and you know of teaching has been machine learning core data
+science core artificial intelligence so hardcore maths hardcore coding that is what is my expertise
+so i will also tell you a little
+bit about my area of research first of all tell me have you guys ever experienced that you are you
+know talking to somebody on whatsapp and maybe you type that i like nike shoes right you type such a
+simple message and suddenly out of nowhere your amazon your google starts showing ads of nike
+shoes have you experienced such a phenomena before right and then you say is the you know
+is the mobile listening to our conversations
+is the government spying on us is whatsapp sharing our data right so this i think has
+happened with all of us right so what do you think is whatsapp really sharing your data
+do you think whatsapp shares your data with google with facebook with amazon it you know
+sends your chat away it sells your chat away do you think so no right no no no many of you are
+saying yes so no no whatsapp is not sharing whatsapp at the home screen itself promises
+theежничi
+no or what which is what has happened in the msg-knowledge group right so if you have like 2
+videos or you do like 2 airfare videos at the same time which no Mother Earth has ever done the
+things is you need any content to be shared between all of us right you need 20 different
+people that make everyone feel like you are a social citizen if not everybody will feel the same
+so do what actually you need if you haven't you also want to participate thenions
+right that's my kind of research sure is your opinion but then i meant did you understand
+right because it's a full story i still told you in the comments section of this video right you not
+meet us in the comments at least during the video now so for you people blown off the
+know i have i have been a machine learning researcher and that is my core area of research
+so which is pretty interesting right from the name itself it seems pretty interesting
+and from the use case as well well i will tell you more about my research as well
+right so no worries but obviously to reach a particular level we have to cross some building
+blocks and such building blocks we are going to you know cover up today also we will start
+with some basic amount of math some basic statistics we will do some amount of coding
+as well so that one day you know we also reach that kind of level that's why we are beginning
+today okay so any doubt if you have at any point of time in between you can utilize the chat option
+right you can chat you can type your response i will cater to your doubts as and when i find time
+otherwise obviously all of you know about our you know calendly link of booking one-to-one
+doubt sessions so that also you can do meanwhile the best way would be to you know directly write
+your questions in the chat i will respond to them
+otherwise at the end of the session we will also keep a 15-20 minute you know q and a session
+so there also you can discuss your doubt so you have two three options right okay so let me you
+know first of all tell me since we are going to utilize some amount of coding how familiar and how
+confident are all of you in python have you taken some courses you know have you already completed
+the sessions for python or are you unfamiliar with it so that would give me a fair idea
+yeah because you know i was informed that you have already completed few sessions in python
+right so yeah not not you know not something large level of python i require just that you should not
+be afraid right you should have seen few amount of python at least the print statements etc only
+that much i require i'm not saying to you that you should be expert building web pages with python
+just you should not be you know feel that this is something new and alien when i share the google
+collab notebook
+right so you should have seen it before that is my only requirement otherwise we will be
+understanding everything from the scratch so you don't have to worry about it right
+okay okay that is good okay okay so let's begin i am going to share my screen we are going to begin
+with a little bit of math okay right so most of the times when i say obviously i cannot see
+all of you right now but you know math is not a very popular subject from my understanding
+so people shy away a little bit from math
+so people shy away a little bit from math and
+so people shy away a little bit from math and so
+so people shy away a little bit from math and so
+on but like they most of them say that calculators can do math why do we need to learn it
+but one day yeah it is true that calculators your machines your computers
+your whatever mobile phones will start doing the math your machine learning will do the math for
+you but to teach the machines to do math you should know some amount of it right for example
+if you are a manager and you have to you know assign work to your people working under you
+you yourself should know that work then only you will be able to assign the work
+properly so to make our machines understand the math understand machine learning we should have
+a little bit of idea about it right we should have a fair bit of idea about it so that's the
+idea of understanding math right so everybody ready shall we begin today's session right
+okay okay good okay let's
+begin today's session once again it's going to be a little bit of you know math poker session
+so any doubt in between at any point of time you can tell me right okay so i hope all of you you
+know see the whiteboard that is in front of us right i hope the whiteboard is visible yeah it's
+visible right right right okay cool okay so we are going to begin with a little bit of
+statistics right we are going to begin with something called as statistics let me write
+that down quickly statistics first of all tell me have you heard the term statistics or what do you
+understand by statistics anything anything type out your responses in the chat what do you understand
+by statistics what is statistics according to you and i am not asking for a you know correct
+definition anything that is coming to your mind you can say it to me currently none of the exam
+is going on so you can you know say anything i am not judging you on the basis of your responses
+okay so a few interesting responses i see arte says mean median
+i see malik saying statistic means probabilities okay that's also correct
+i hope by pronouncing your name correctly she says mean median mode math and calculations
+yeah jolly obviously there will be lots of math and calculations figures
+sang mitra is asking do we need
+any specific something for this class no we don't need anything specific you just have to you know
+keep asking your doubts that is all that is required otherwise you know keep listening to me
+the class will go on smoothly making sense of figures collecting organized collection of
+organized data right so many of you are quite correct in the responses that you have given
+some have given you know a little bit of a response some have given a little bit of behind
+response well the correct answers answer is statistics is the science of
+it's a field it's the science of collecting
+organizing
+and analyzing collecting organizing and analyzing what data
+right so it's the field of connecting uh collecting organizing and analyzing data
+right that is what is statistics
+so first of all we will understand about all these three collecting organizing analyzing
+but first tell me what is data what do you understand by data data is just some information
+data means information about something for example uh maybe we have the data of the marks
+of the student right so you have the information about how much everybody scored you have data
+about the income of people so you know everybody's income you have data related to some politician
+right you know about his past works you have information about his background and so on
+that is what is the meaning of data in simple terms it is information about something or anything
+right information about annual income information about marks and so on so different things right
+so to make sense of this data right data can quickly grow into a huge number if you start
+collecting the annual income of everybody inside of your city right or inside of your country there
+will be millions of numbers right so you know about his past works you have information about
+atmosphere right there will be thousands of numbers you will not be able to cater to all of those numbers
+right so that is what is the challenges and statistics helps us to make sense of all of
+these numbers all of this data so that we are you know not bogged down we are not jumbled by seeing
+millions of millions of figures we are humans we can only process a limited amount of information
+at one time but if i give you thousands of numbers to process it once you will say to me
+sorry we cannot process this much amount of data
+are not a computer right so to make the sense of data to make the process of collecting the data
+effectively and accurately the process of organizing the data after collecting it
+right organized in proper ways and finally getting some more useful information from that data
+analyzing the data is called statistics right that is what is the meaning of statistics i hope
+now everybody is clear and you know have a rough idea and you can now say a one-line definition
+about statistics right clear to everybody right and all of the people you know typing yes so i
+really like to follow a convention called as ones and zeros right so if you understand something
+you can type one in the chat the numerical one otherwise you can type zero now why do i utilize
+one and zero because
+the
+you know, one and zero are the only things the computer understand, right? You would have heard
+it that one and zero are the only, you know, two digits that our computers understand. And since,
+you know, machine learning, data analysis, everything is focused towards machine only.
+So that's why just to keep things a little bit fresh, I like to follow this convention.
+If you understand, you know, correctly type one, otherwise you can type zero.
+One also means on, it's the state of on, right? You switch on something and zero means off. So
+that also in that way also it matches. So ones and zeros will be our convention at least for
+my sessions. Okay. So now there are two types of statistics. The first type of statistics is
+descriptive. Or let me choose different. Yeah. The first type of statistics is descriptive.
+And the second type of statistics is inferential.
+Inferential, right? So these are the two types of statistics available to us. We will be utilizing
+both of them. Descriptive is obviously, you know, the initial one. It's very useful. It's very
+useful. This descriptive statistics is very useful, but this inferential is more powerful. So both
+have their own purposes. I will tell you about both of them and how they are utilized. So let's
+talk about both of them. Descriptive as well as inferential. So descriptive statistics means
+that you describe something. So you describe something. So you describe something. So you
+describe something, right? So maybe you collect the marks of students, right? So that is one
+example. You collect the marks of all the students or you collect the collect data about the annual
+income or maybe the height of the people, right? So such simple things. Height of the people. So
+maybe you want to find what is the average height, right? What is the average height of all the
+students inside of your school? So you will go to each of the students. You will ask their height.
+You will note down all the numbers. So maybe the first person has a height,
+a height of 78, right? The second person has a height of 77. Somebody has 64, somebody has 68 and so on, right?
+So you collect the height or the heights of everybody and then calculate the average. So this is what is
+descriptive statistics. Maybe you can draw a few graphs. You would have seen some figures. We will
+cover all of the figures so you don't have to worry about it. But this is about it. This is what is
+descriptive statistics. I will tell you once again, you go out and ask the height or ask the knowledge to
+ask the income or ask the marks of everybody and then calculate your averages or some else
+statistical measures that we will study. This is what is descriptive statistics. Everybody clear?
+What is descriptive statistics? The main thing to note down is you go out to everybody and collect
+all the information that is available. If you want information about marks, you go to everybody and
+collect marks from everybody. Ask each and every person. If you want the annual income, you go out
+and ask each and every person. If you want the annual income of your neighborhood, you go and
+ask the income of everybody available inside of your neighborhood and then perform your further
+calculations. This is what is descriptive statistics. Now tell me guys, is it always feasible
+to go out and ask to everybody, to each and every person, their annual income?
+If you want the average income of some country, maybe we want to calculate the average income of USA
+or the average income of Africa or the average income of India, then will you go out and ask to
+every person of USA about their annual income? Is it feasible? Is it possible? No, it's absolutely
+not possible. So then what we can do? Then what we can do? Maybe I will ask only within my city.
+So I live in USA maybe.
+So I will ask only within my city. And I came to know that people are earning, on average, they are earning
+$78,000 every year. So then I can say that, okay, if in my city, people are earning $78,000, maybe in the
+whole USA, people are earning on average $78,000 only. I went out and asked 5000 people, the average came out to
+be $78,000. So maybe for the whole USA, this is true. Everybody is, you know, on average earning $78,000.
+Now tell me how many of you align with this answer? How many of you say that? Yeah, it's good enough
+approximation. I asked 5000 people, they are on average earning. So it, you know, it kind of
+represents the whole USA. It's good enough. Or do you say no, no, no, this is completely wrong.
+I want to know on what side all of you are. You can type, right? One means that you are okay,
+that okay, I asked 5000 people.
+This is also a very big number of people to ask the income. I took the average. So it's good enough.
+And many of you can say that no. Right? So I see the responses in the chat that many of you are not
+agreeing with this figure. So can any of you also give me the reason why you are not agreeing with
+this? Why do you think this is not a good, you know, reason? And in simple terms, I see few of the
+students, you know, giving correct answer, but in quite technical terms, they are not agreeing with this.
+As I told in the beginning, nothing technical we are going to cover, we are going to keep everything
+intuitive. So explain to me intuitively only. Somebody is saying I don't think it is a correct
+estimation. Yeah. So it's not a very correct estimation. Right? So Prachi says income varies from
+state to state. Example cost of living. Yeah. So obviously, right, right. So Prachi is quite
+correct. Prachi is quite correct. That maybe I live, you know, in a very high end state in a very, you
+know,
+I would say in a very posh locality where there is, you know, millionaires living or, or basically
+some high end people are living. So it is the average income of those people. It cannot represent
+the whole USA. Or maybe I am living in an extremely poor region. And they are the average
+income is this, right? So it cannot represent the whole USA. But we cannot go to everybody in USA.
+But this 5000 also you are not agreeing with. So what is the solution, guys? We cannot go to
+everybody in USA. So what is the solution, guys? We cannot go to everybody in USA. So what is the
+solution, guys? We cannot go to everybody in USA. So what is the solution, guys? We cannot go to
+everybody in USA. So what is the solution, guys? We cannot go to everybody in USA. So what is the
+solution, guys? We cannot go to everybody in USA. So what is the solution, guys? We cannot go to
+everybody in USA. So what is the solution, guys? We cannot go to everybody in USA. So what is the
+solution, guys? We cannot go to everybody in USA. So what is the solution, guys? We cannot go to
+everybody in USA. So what is the solution, guys? We cannot go to everybody in USA. So what is the
+solution, guys? We cannot go to everybody in USA. So what is the solution, guys? We cannot go to
+everybody in USA. So what is the solution, guys? We cannot go to everybody in USA. So what is the
+the solution? Well, the solution is given by inferential statistics, right? Inferential
+statistics says that you go out to this 5,000 people only, you calculate their average income
+and then I will give you a confidence level. Inferential statistics will give us a confidence
+level that how correct is this answer. Maybe this answer is 95% correct. We can have 95%
+confidence on this particular answer or maybe we can only have 80% confidence. So, inferential
+statistics helps you calculate the confidence you can have on this particular answer that I have
+95% confidence that this is the average income of everybody. That is what is inferential statistics.
+Since you can't go out to everybody, it gives you a confidence level for the small number of sample
+for the limited number of people you have taken the average on or some other statistical measure
+on. This is what is the meaning of inferential statistics. Is everybody clear with the
+meaning of descriptive statistics, meaning of inferential statistics and the difference
+between them? If not, you can put your doubt in the chat. Right? Only intuitively you have
+to understand. It's not right you have to understand the exact core of it. We are not
+going to, you know, become statisticians or mathematicians. We are here to become data
+analyst, data scientist and so on, right? So, only intuitively you should know how these ideas
+work. The actual work is going to be done by coding itself. There will be functions for
+everything. You will just write few lines of code. Everything will be done. When you get the
+result as 95, you should know intuitively what is the meaning of it. You shouldn't know how to
+calculate this 95. You should know what is the meaning, intuitive meaning of this 95. So, now
+tell me, is everybody clear? Any doubt you can put in the chat? Any doubt guys?
+You can put in the chat. I want you to understand everything intuitively. When from now on somebody
+says descriptive versus inferential statistic. So, you should not say that I do not know this
+every time. You should be able to explain intuitively. That is what is my motive.
+Here? Okay, cool. Let's proceed. Okay. So, as I told inferential statistics, we will cover later.
+We are beginning with descriptive statistics, which means we will go to everybody and calculate
+few statistically interesting things, right? That is what we will do. Okay. So, let us proceed.
+Let us proceed. So, now statistics is obviously here to help us. So, maybe our problem for today
+is that we want to open a luxury car showroom. Luxury car showroom. This we are opening today.
+Right?
+We want to open a luxury car showroom and we have decided some city, city 1. We have decided some
+city, city 1. Now, tell me guys, what will be a correct way to check whether this city, whether
+this particular city is suitable for opening a luxury car showroom or not? Give me a few ways
+whether this will be suitable or not to open a luxury car showroom in this city 1. What is the
+question that you will ask me or what things you will check?
+What is the question that you will ask me or what things you will check?
+Right, right. Average income, lifestyle. Your lifestyle is also, you know, kind of affected
+by average income only. Somebody is saying lifestyle, but lifestyle is also, you know,
+directly, I think quite heavily related with your average income only, right? So, yeah,
+many of you are saying average income, average income. Yeah. So, average income, whatever is
+the average income.
+If the average income is high, you know, millennials are living here, then obviously our luxury
+car showroom will work pretty well. But if people are living on government aid in this
+particular region, I don't think it will make sense to open a luxury car showroom.
+So, quite correct answer, average income. So, let us suppose that there are, I think,
+around, yeah, six people living. Let me write down their names or maybe give me a minute.
+I will directly bring the table here itself. Right, then we can do the calculation.
+Right. So, we have this data with us. We have the names of six people. There are only six people
+living in this city. I am taking a small because we are humans. We are not computer that I give you
+100 people and you will be able to process. So, I am taking a little bit smaller, right?
+So, suppose only six people live in this, you know, city. Rob with a monthly income of 5000,
+Rafiq with 6000, Neena with 4000 and so on, right? So, these are the people living. So, we have
+Now, tell me how many of you don't know how to calculate average?
+I want to know the person who has not calculated average before, who has not, you know,
+done the calculation for average. Is there anybody who doesn't know how to calculate average?
+So, we will discuss it. Otherwise, we will directly calculate the average.
+So, if you have not calculated it before, now is the correct time to tell me.
+Okay. Okay. No worries. So, let us quickly do it. Let us quickly do it. Okay.
+So, to calculate the, what is the meaning of average? It is meaning on average, how much the
+people are earning, right? On average, somebody is earning 5000, somebody is earning 6000,
+somebody 4000, but to just make all of this into a single number, right? Instead of saying,
+you know, I am going to calculate the average. So, I am going to calculate the average. So,
+the average. So, what is the average? What is the average? Like, you know, you get five, six,
+saying six individual numbers, I only want to say one number, which kind of represents
+all of these numbers, right? It's the average value. It's the mean value, the kind of, you
+know, the middle value, right? That is what I want. I want a single number that can represent
+the average of all of these. So to calculate the average, the formula is very simple. It
+is sum of everybody, sum of everybody divided by number of everybody. How many total number
+of people are here? Number of people, right? So sum of the income of everybody divided
+by the number of people that are here. So it's pretty simple. Maybe meanwhile, I am
+doing the calculation. You can do it quicker than me. So let's see who performs the calculation
+first to calculate the average.
+What you need to do, you need to add all of these up, divide by the number of people.
+Nobody will use calculator. Let's do it by hand. Let's see who performs the calculation
+first. Obviously, I will win, right? I have been teaching this for so long. I will win.
+Let's see. Let's see who wins. Who calculates first? I hope nobody has given the correct
+answer up till now, right?
+Yeah, I am not looking at the chart. I don't want to see if somebody has given the correct
+answer. No, no, I will win. Let me do the calculation. Ah, under pressure, my calculation
+skills are not working under pressure. No, no, I am not looking at the chart. I don't
+want to see if somebody has given the correct answer.
+Oh, no, I just look at the chart. I see, you know, four of you have given the correct
+answer. Okay.
+Okay. No worries. All of you won. Okay. Yeah. Yeah. No worries. Today might not be my day.
+Okay. So I will take the answer which you have given, which is all, which is correct
+itself. So the average income is coming out to be 6250. How did we calculate it? So the
+sum, which is the, you know, the numerator value, it is coming out to be 37500. I am
+taking it from the responses in the chat divided by six, which is equal to dollar 6250. I am
+taking, I am trusting.
+The responses in the chat. I don't know whether this is the correct answer or not. You didn't
+let me calculate. I am taking the responses from the chat. If this is wrong, then it is
+your responsibility. Okay. So 6250 is the average income in this neighborhood. That
+means on average, everybody's earning around $6,250. That is what is the meaning of average.
+This is the average income, or there is another word for it. It is also called the mean. So
+you can call it anything average or mean. Mean is more of a,
+you know, the term which statisticians or mathematicians use and, you know, normal
+enthusiasts, machine learning people like us who are more interested in machine learning
+use the word average. Otherwise mean, you should also know both of the terminologies.
+So around, averagely people are earning 6250, right? So this is the average income. Maybe
+it is good for opening a luxury showroom. Maybe not. That we can decide later. Okay.
+Okay. Now let's move on. Let's move on. Now things are going to get interesting. Now things
+are going to get interesting. 6250 is not sufficient, right? People earning 6250 monthly,
+I don't think they will, you know, buy a BMW or Mercedes or some Rolls Royce kind of car.
+I think they will buy a more normal car, some Honda Civic or something, right? So this is
+not an ideal place to open a luxury car showroom. Okay. But now something interesting happens.
+As we were making our decision, as we were making our decision, now rest of the neighbors are same.
+Elon Musk came to live in our neighborhood. He came to live in our neighborhood. Obviously,
+his monthly income is, yeah, around $10 million per month, per month, right? Elon Musk came to
+live in our, you know, neighborhood. Now tell me what will be the average income now.
+Now tell me the average income. Let me tell you the average income now. Okay. You don't have to
+calculate. Let me tell you. The average income is now going to be 1.43 million.
+$3 million, right? If you take the average of 10 million, 7,000, 8,000, it is going to,
+and divided by 6, it is going to come out to 1.43 million. That is what is going to come as
+the answer. So on average, on average, people are earning $1 million per month in this neighborhood.
+How many of you agree with this statement, which I just said? On average, people are earning around
+1.43 million.
+Per month in this neighborhood. Do you agree? Okay. Josh is asking why divide by 6, right? Josh,
+you are right. We will divide by 7. Yeah, you are correct. Thanks for pointing out. We will divide
+by 7 because there are now total 7 people. So 10 million plus 7,000 plus 8,000 plus this,
+plus this, plus this addition of all of these numbers divided by 7, we will do,
+right? So on average, people are earning 1.43 million. Do you think this is the correct way?
+To make a decision? Do you think this will be the correct way? Now I will go and open a luxury
+showroom. Will it work well? No, this is not a correct way. This is not a correct way. So mean
+or average is a, you know, good measure. We every day hear average of this, average of that,
+average marks, but it is not always correct to utilize average that we have realized from this
+example. So we need something else. We need a new type of, you know, tool or new type of formula to
+measure the middle value. It is called median.
+It is called median. Mean we have already covered. Now we are calculating median.
+So median means the middle value by position. Middle value by position, by position. I will
+explain to you what, what this means. You don't have to worry about it, but median means middle
+value by position, by position. So first of all, first of all, take all of these numbers,
+take all of these numbers and arrange them in a
+ascending order. Arrange them in ascending order, right? So let me quickly do it. Let me quickly do
+it. First will come 4,000. Then I think we have 5,000. Then 6,000. Then we have 7,500. No, 7,000.
+Then we have 7,500, 8,000. And did I put an express zero? No, it's correct. And I think 10,000.
+10,000. 10,000 at the end, right? This I have arranged. This I have arranged in the ascending
+order. Now tell me how many total numbers are here. So 1, 2, 3, 4, 5, 6, 7. I have arranged
+them in ascending order, right? I have arranged them in increasing order of their values. Smallest
+number at the first, largest number at the end, and all of the numbers in between at their
+appropriate places. Now tell me what is the middle value by position? This, 7,000.
+Why is this middle value by position? Because below it there are three numbers. After it there
+are three numbers. So this is the middle value. This is the middle value by position or this is
+the median. This is the median of our current data set. So now do you think if I say on,
+you know, around, people are earning around 7,000 in this neighborhood, will that be much
+more correct than saying people are earning around 1.43 million?
+Right? This is much better statistic. This is much better statistic because six people
+out of seven are earning, you know, around 7,000 only. Okay. Elon Musk is nowhere close
+to 7,000, but I need to cater to the larger population, not, you know, cater to one billion
+year person there. We are performing a no bias statistic, no rich, no poor. It should
+cater to the maximum amount of people, not to one billion year. So I would say that people
+on average for at least 1.43 million people, they are earning around 7,000. So I need
+for my showroom, people, average income, you know, or the middle income is around 7,000.
+So I think opening a luxury car showroom will not be good here. Okay. Josh is saying zero.
+He says that Elon Musk, you know, we are completely ignoring Elon Musk. But do you
+think only for that one Elon Musk, we should assume the income to be 1.43 million and open
+a store here? Obviously not. We are catering to the larger population. We are catering
+to the larger population. So 7,000 is a good measure. That means we are not going to be
+seen as a result of this. So if you look at the median, even if there are extreme values,
+there are extreme values there are some billionaires living in our neighborhood, median can help
+you avoid them and give you a better measure of the central, of the central value of the
+around value of the middle value. Right? Everybody agrees, median is more powerful
+than median, median is more powerful than mean. Everybody agrees to this statement?
+Or do you feel like 1.43 million was good?
+I'll say no. Yeah. I mean, I feel like what I've been saying is right. We've been arguing,
+right i think everybody agrees that median is much more powerful it can avoid the extreme values
+right and can give you a better measure of the average value of the central value kind of the
+middle value right so that is what is median okay so let me just quickly tell you many of you might
+be thinking what if you know one person is not here so only this 4000 is here this 5k is here
+6k 7k 8k and 10 million right i removed one person i removed one person so then what will
+be the middle value now tell me what will be the middle value now we can clearly see that middle
+value are both of these right because below these there are two values above these there are two
+values so we don't have a single middle value the best way to take the average of both of them
+so you can say the median will be 6500 right 6000 plus 7000 which is
+13000
+divided by 2 which is 6500 right this is the median value this is the median value so if you
+have this kind of situation where there is no single number in between there are two numbers
+so take the average take the average of those two numbers basically add those two numbers and
+divide them by 2 that is how you come to this number right so that is how you can deal with
+uh median in different cases i hope it is clear to everybody right oh i hope no doubt it is
+there till now
+right right right clear okay okay okay now let's do something interesting we have understood about
+mean and median why were we studying mean and median let me tell you when we collect data in
+the real world many times you know somebody went out you gave him the task that go on and note down
+the annual income of everybody in your neighborhood maybe human error he is going out physically to
+everybody asking everybody for you know you know you know you know you know you know you know you
+know a computer cannot do it you have to physically go and ask the income so maybe he missed the
+income of somebody right he missed somebody's income so he had you know he calculated rob's
+income so rob was 5000 then he calculated rafiq rafiq was 6000 then he calculated me and then he
+asked nina what was her annual income so her was 4000 then he went out and asked sophia what was
+her annual income and he whoever was collecting her annual income was 4000 and he went out and asked
+nina what was her annual income and he whoever was collecting this information forgot forgot to note
+down sophia's answer he forgot then he went to mohan and asked him so mohan said 8000 then he went
+out to tao tao said 7000 and finally we had elon elon with this 10 million income right nobody is
+matching that 10 million income but somehow by human error he forgot to note down the income of
+sophia right sophia he forgot rest of the income he noted now what we should do
+now what we should do how should we work with this missing data this data is missing
+we cannot proceed further before we go out and find the income of sophia one way is to obviously
+you know go out again to sophia ask her over a call that we forgot to note down your income but
+we are taking a smaller example in reality you can imagine you know 5000 6000 10 000 people
+it is not feasible if you know around 10 or 20 people's income have been missed it is not feasible
+go out and once again you know reach out to 20 people ask their income so many times it can
+happen on a larger scale this number can be larger maybe around 50 people the number was missing so
+what should we do what should we do how should we fill this missing value how should we fill this
+missing value tell me guys something needs to be done we need to do something about sophia's income
+we cannot go and ask her again we need to do some estimation some kind of calculation what do you
+think will be a good measure of Sophia's income? What do you think will be a good measure of
+Sophia's income? What do you think I should say? Should I say she is earning 5000? Should
+I say she is earning 10,000, 12,000? What should I do? What should I do? Okay, so a
+lot of interesting ideas I am getting. So, Renderan is saying take average and Nagin
+is saying, Nagin is also saying take average and I see Frank also saying take the average.
+Guys, tell me what will be the average of these numbers? What will be the average we
+just now calculated? It is going to be 1.43 million. It is going to be 1.43 million. Do
+you think 1.43 million will be a good number to replace in Sophia's income? What do you
+think? 1.43 is a good number. I think it is this kind of situation, right? Sophia is
+having 1.43 million. The koala is as shocked as me, right? And everybody in the neighborhood
+of Sophia will also be shocked if they discover that she is earning 1.43 million whereas all
+of the others are earning, you know, 5000, 6000. So, this is definitely not a correct
+way. This is definitely not a correct way. So, yeah, median. We just now understood
+that median is 1.43 million. So, this is definitely not a correct way. So, yeah, median.
+median will be a better measure. Let's replace our income by the median. So, whatever the
+median will be, once again, we will arrange them in ascending order. So, you quickly arrange
+them in ascending order. Calculate the median. Okay, guys. Calculate the median of the remaining
+numbers and tell me the correct answer. Tell me what will be a good measure of Sophia's
+income. Tell me, guys. What will be the median of the remaining numbers? Calculate
+it quickly. What you need to do? Arrange these.
+1, 2, 3, 4, 5, 6 numbers in ascending order. Take the middle 2 values and add them, divide
+them by 2. Take the average of the middle 2 values. There are 6 numbers. So, there
+will be 2 middle values. You need to take the average of them. Calculate it quickly,
+guys. I want to see everybody answer for median so that I can be sure that you can
+now calculate median. Obviously, code can do it for you but you should be able to do
+it by hand as well.
+Do it correctly, guys. Do it correctly. There are 6 numbers. So, there will be 2 middle
+values. You need to take the mean. You need to take the average of the 2 middle values.
+I do not see a lot of correct answers. So, do it a little bit carefully. Arrange them
+in ascending order. Calculate the median of the remaining numbers. Calculate the median
+first of all. These are not in ascending order. Okay. Let us do it. Let us do it. So,
+I am arranging them in ascending order. So, 4,000, 5,000, 6,000, 7,000, 8,000 and 10
+million. Which are the middle values? These 2, right? Because above these, there are 2
+numbers. Below these, there are 2 numbers. You take the average of them. So, you need to
+take the median of them. So, 6,000 plus 7,000 divided by 2 which is 6,500. Right? This is
+the average income. This is the median. Median income and this will be a good measure for
+Sophia. Maybe Sophia is a millionaire. Maybe she was earning 1.43 million. But I think
+to take a guess, 6,500 is a much better guess compared to guessing 1.43 million. There are
+very less chances of, you know, her actually being a millionaire and earning that kind
+of amount.
+So, I think 6,500 is a good enough guess. Right? So, that is how median works. It helps
+you fill missing values. It helps you fill missing values inside of your data set which
+can many times happen because of human error, because of some computation error. Maybe
+some data got corrupted. Maybe few values are missing. They are not correct. Maybe
+somebody, you know, missed out some values and so on. Lots of things can happen. We
+are human. We commit mistakes every day. But what is important as a data analyst,
+as a data scientist to handle the missing values...to handle the missing values, and
+we know that mean is not a good way. Mean is not a good way. Median is a good way. Right?
+Median is a good way.
+Okay. So Javed is asking, what is the logic behind ascending order? So yeah, Javed...Obviously
+inside of mathematics, everything has a logic but how I approach it especially for data
+analysts, for data scientist is you do not think about the logic behind everything. You
+think of it as a procedure.
+This we need to do. Here, what we do, here...we take all the data. We put them all in one thing.
+to do and it gives us the correct answer that will be much better for you it will keep your you know
+brain clutter free to focus on the important parts of data analysis of the data science to focus more
+on the conclusion instead of the process so i would i can give you the logical reason you can
+read the logical reason online you can even think about it if you think about it hard enough but
+it's more important to see it as a procedure focus on the result focus on the outcome what
+we are doing we are handling missing values what tool is helping us this median how was median
+invented what is the logic behind median why did some mathematician think about it let's leave it
+to the mathematicians let's focus on sophia's income right so that is that is how i like to
+approach it otherwise we can someday discuss what is the logic behind median as well or behind
+ascending order right okay so i hope it is clear okay so let's move on let's move on so we can see
+how is the logic behind median as well or behind ascending order right okay so i hope it is clear
+what is mean and median use inside of you know descriptive statistics you can you know do some
+descriptive statistics such as we were doing we were deciding for opening the car showroom
+what is the average income or you can do inside of data cleaning data cleaning means handling the
+missing values filling the not available values right so sophia's income was not available
+na means not available right not available so we handle sophia's income nan not available number
+that is what is the full form of nan so filling the not available
+number values did doing some amount of data cleaning that all can be done utilizing median
+right clear to everybody and now comes the important part comes the important part this
+elon is called something special this elon which we have seen is you know for quite some time
+disturbing our data setting the income of setting everybody's income making everybody into a
+millennia on average he is called an outline outline
+what is the meaning of outlier outlier means that from the normal trend of our data this particular
+person has some extreme value this particular person is having some extreme value which is
+nowhere near matching our data set it is somehow spoiling our whole data set that is what is called
+an outline so we can see for if we include elon in any of our you know experiments or while performing
+machine learning and so on our results are not going to be accurate he is not a general value he is
+some outlandish, some outlier kind of value, right?
+So we need to have a special focus on these values because we need to remove it.
+Whenever we are performing some analysis, we need to remove these extreme cases.
+We are not catering to one or two small cases.
+We want the answer to be okay for a large population, not for few people.
+So we need to focus whenever we are doing some kind of analysis on outliers so that we can remove them, right?
+So up till now, is the story clear to everybody?
+Up till now, is the story clear to everybody?
+Because next we are going to move on to one interesting topic, which is called as percentile.
+Percentile, which is a very interesting topic.
+It is not percentage.
+I am saying percentile, which is a very interesting topic.
+Maybe some of you would have heard it.
+So up till now, you can have a look, have a sip of water, revisit what we have done up till now.
+Ask questions.
+Ask me any doubts if you have up till now.
+And then maybe we can proceed.
+We are having a short two-minute break.
+You can have water.
+Two-minute and three-minute break.
+If you want to see something else, I will scroll up to that part.
+Any doubt up till now?
+Anything you want to share for whatever you have learned up till now, something interesting you found, you can say.
+We are having a two-minute break.
+I promise you guys, percentile is going to be our last.
+I know it's a little bit math-heavy.
+It is getting a little bit math-heavy, but don't worry about it.
+We are soon going to go into the interesting coding part as well.
+And I will even give you...
+I will give you a short exercise to complete today itself in the class that you will complete.
+So we will do a short example, which we will do together.
+Then I will give you a bigger example.
+You will have to solve it in the class itself.
+So it will be an interesting practice also.
+So just, you know, stay around with me for a few more minutes up till we cover percentile.
+Then we will go into the coding part as well.
+Josh is asking,
+Can we apply the same logic you applied to the missing figures?
+You applied to missing figures anywhere in the list.
+What exactly do you mean by Josh?
+Anywhere in the list?
+Obviously, if Nina's income is missing, then also we can replace.
+If instead of Sophie, Nina's income was missing, then also you can say that she on average earning around 6500.
+That is also a good guess.
+It will be correct for this person.
+Correct for this person.
+Correct for this person.
+This.
+This.
+This.
+6500 is the correct value for all of these.
+It will not be correct for Elon, right?
+If Elon's income is missing and we assume it to be 6500, it will be incorrect.
+But that is our best option, right?
+That is our best option.
+If we don't know Elon's income, it's better to say 6500 because everybody here is earning around this amount only instead of saying some extreme value.
+So, yeah, we can apply the same logic to anywhere in the list.
+It will be correct in 6.
+This is the 7 K6 but that is our best possible option.
+Good.
+So let's proceed.
+Let's proceed.
+Everybody ready now?
+This is going to be a...
+I would say this is going to be an interesting topic.
+Percentile.
+Something.
+I think many of you had some idea about average, about median also might some of you would have heard.
+These ideas we had already seen.
+But now, is this something interesting called as percentiles?
+Percentile.
+Percentile is a counter.
+Percentile is a counter.
+Percentile is a counter.
+which many a time learner are not you know familiar with or they have not heard it everybody
+has heard percentage but what is this percentile now okay so let me write down everybody's income
+once again so just give me a minute i will instead take a screenshot that will save some amount of
+time right so we have everybody's income here nina rob rafiq tau sofia elon musk etc right
+okay so focus on this focus on this person tau and you can see the values have been arranged in
+ascending order right these are in ascending order in increasing order of their values
+focus on this person tau how many people are below tau t how many people are above tau
+right so you can see 50 percent of the people are below tau
+right
+50 percent of the people are above tau so let us first of all ignore the above person
+only focus on the percentage of people below tau 50 percent of the people are below tau
+so tau is said to be at 50 percentile
+if 50 percent of the people are below a certain value then that certain value is called as 50
+percentile right
+let me give you
+another example it will become more clear it will become more clear let me copy it
+let's for let's not think about tau let's think about somebody else
+let's think about maybe elon musk how many people are below elon musk how many
+how many people are below elon musk
+all of them six all of them all of them right all of them 100 percent 100 percent of the people are
+Elon Musk so this 10 million this 10 million income is called as 100 percentile why is it
+called 100 percentile repeat after me 10 million is the 100 percentile value because 100 percent
+of the people are below this value 7000 is a 50 percentile value why because 50 percent of the
+people earn less than this particular value 4000 is a zero percentile value because zero percent
+of the people earn less than 4000 is this clear to everybody if it is clear can you tell me what
+is the
+what is the 25 percentile which value is 25 percentile
+if it is clear to you tell me what is the value which is 25 percentile
+which means 25 percent of the people earn below this value
+25 percent of the people earn below this value
+lot of you are saying 5000 but okay that's a little bit correct but i think you can do better
+i think you can do better rob 5000 is approximately correct but i think your approximation can get
+better we are doing math for over one hour now i think it can get better it can get better
+you
+can do a little bit better approximation it's not a person the answer is not a person it's a value
+below what income below what number 25 percent of the people lie
+okay so let us see let us see there are total one two three four five six seven people
+i need to find out 25 percent of seven so i am utilizing my calculator
+i am typing 25 divided by 100 into 7 which is coming out to be 1.75
+means to find the 25 percentile value i want a income below which 1.75 people are
+can 1.75 people exist can you give me one person and 0.75 of a person no so let us
+approximate it to two people
+let us approximate it to two people so now tell me now tell me what value below what value two
+people are there below what value two people are there rafiq's income which is 6000 would be kind
+of okay enough but i don't think we should go up till 6000 because we only already overestimated
+here right we wanted only 1.75 people we came to two people so let's keep the value a lower
+so it is somewhere between 5000 and 6000 let us say 5500 below 5500 25 percent of the people lie
+25 percent people lie do you agree with this statement or do you want to revolt against this
+statement do you want to say no no no we don't agree with you or do you say that given the
+scenario i think it is the best approximation of the value of the people so let us say 5500
+we can do once again it's all about estimation all about approximations so yeah it's not you
+know completely correct i wanted 1.75 people i took two people then i didn't take 6000 i said
+let's keep it 5500 it's lots of small small assumptions but yeah it's it's good enough it's
+good enough right clear to everybody okay few of you are asking to explain again no worries i will
+explain again i will explain again i will explain again i will explain again i will explain again
+this is something new this is something new first of all whoever is asking to explain again
+you have to answer me now okay you have to continuously answer me in the chat first of
+all tell me are you clear with the 50 percentile value why is 7000 50 percentile because 50 percent
+of the people have the income below 7000 are you clear with 100 percentile yes 10 million is the
+100 percentile value because 100 percent of the people have below this income
+now uh sorry 4000 4000 is the zero percentile value 4000 is the zero percentile value why
+because zero percent of the people earn below this amount now i am asking to find 25 percentile
+first of all first of all tell me what will be the definition of 25 percentile
+it will be some value some value below which 25 percent of the people lie
+25 percentile will be some value i don't know what will be that value in dollars but it will be some
+value below which 25 percent of the people inside of our data set life so total there are seven
+people how much is 100 percent of seven people seven how much is 50 percent of seven people
+3.5 how much is 25 percent of seven people 1.75 so if 1.75 people lie below this value i will say
+that this value is 25 percentile clear to everybody clear up till now if 1.75 people lie below this
+value i will say that this value is 25 percentile but 1.75 people we can't have so i am rounding it
+up i can either say one i can either make this one or make this two so obviously it's better
+to make this two because 1.75 is closer to two so now i will choose a value below which two people
+below which two people lie now coming back to our data set now six thousand is a particular value
+below which two people lie below which two people like but i don't think we should go as high as
+sixty five thousand six thousand six thousand i don't think we should go as high as six thousand
+why because we already you know we only needed 1.75 of a person we just to make the calculations
+a little bit more in intuitive we made it to two people so i don't exactly need the whole amount of
+people to be beyond this number so let me just you know shift the value a little bit back it is
+somewhere between rob and rapid somewhere between rob and rapid so let me take 5.5 let me take 5.5
+right let me take 5.5 dollars i think around if there were you know if i could divide people into
+0.75.25 i feel like below 5500 1.75 people live that is why this is the 25 percentile
+everybody clear now i think no doubt should be there right intuitive idea is clear otherwise
+calculation you will not have to do i am once again telling you calculation will be done by a
+very simple line of code by just two or three words you will not have to calculate the percentiles
+you will have to only intuitively understand that okay this is the value below this 25 of the
+people are there out of the total number of people available is it clear to everybody now any doubt
+any doubt because you know soon i am going to tell you a joke about percentiles
+and you will only laugh on it if you understand percentiles completely
+so to understand the joke which i am going to tell you you should be clear with percentiles
+first of all so i want that everybody laughs on that particular joke but for that percentile
+should be clear to everybody right okay so aziz is saying in the chat that 75 percentile is 8500
+maybe would somebody like to verify can somebody verify quickly whether aziz is correct or not
+aziz is saying 75 percentile is 8500 can somebody verify
+let me make this a little bit down
+right can somebody verify quickly whether aziz is correct or not is 75 percentile 8500
+do the rounding correctly do the rounding correctly
+should you round up or round down i think the number of people will come out to be
+uh 75 percent of 7 is 5.25 right that is what i am getting on my calculator 75 percent of 7.
+75 percent of 7 is 5.25 so just to make the calculations a little bit easier i am taking
+it to be 5. so below what value five people are there 1 2 3 4 5 these are the five people and
+this is the person this is the person which is mohan but let's not you know
+let's once again take the middle value itself because we rounded down rounded up a little bit
+on so i think seven seven five zero would be a good answer seven seven five zero would be a good
+answer right rounded up rounded down and so on it's a good answer the exact answer can be a
+little bit different that you don't have to calculate that python will do we will explore
+it today itself but kind of kind of i think seven seven five zero would be a good enough answer
+clear right clear okay cool cool good so percentile is clear to everybody right
+percentile is clear to everybody any doubt guys in percentile we have completed this topic of
+percentile as well any doubts guys in percentile you can ask me now obviously this was something
+new it will take a little bit of time to digest but at least for now it should be clear once you
+you know re-revise it after the class it will become ultra clear to you so don't worry about
+it okay clear to everybody okay so now let me tell you a joke
+this joke is actually will be more of a test of who have understood percentile
+because if you understand it then only i can say that you have understood percent time okay so let
+me tell you now so there is a competitive exam you know in india there is a competitive exam
+called as for for college entrance exam so around 10 you know uh let me say 10 lakh people give the
+exam so in million it will be around you know one million people one million people give the exam
+10 lakh students 1 million students get that exam
+it's a college entrance exam for college entrance just like gre or you know set
+yeah close to sat it's like a college entrance test right 1 million students give that exam
+okay so 1 million student give so there are 6 zeros in 1 million right now one of my friends
+one of my friends the answer the results were given in percent time the results were decayed at 10 years
+the results were given in percent time the results were decayed at 15 years
+cleared in percentile okay so one of my friends scored 97 percentile 97 not percent 97 percentile
+his parents were very happy his parents his teacher were very happy they were all congratulating him
+meeting him that you scored 97 percentile because all of them were thinking that we are 97
+percentile
+he has scored very good marks
+100 out of 97 out of 197 percent what was happening but now can you help me calculate
+what is his actual rank in this 1 million students
+right
+can you help me calculate what is his actual rank in this 1 million students
+he is ahead of how many students 97 of the total number of students which is 1 million
+so can you calculate his land
+can you calculate his rank no no johnny do the calculation correctly you missed a few
+zeros here and there prachi has given a correct answer i want everybody to calculate his rank
+rank
+rank is done from 0 to 100 percentile so he is ahead of 97 percentile 97 percentile
+rank is done from the other end betty rank is done from the other end right
+from highest to lowest so these are the the number of people you have written he is ahead
+of these many people so what will his rank be
+simon you have missed a single zero do your calculation once again all the numbers are
+on your screen so let me even draw a diagram so these are the 1 million students he is
+ahead of 97 percent of them 97 percent of them are below him
+out of 1 million 97 percent people are below him so i want to know how many people are
+ahead of him that is what is ranked this person will have rank one right so how much was his
+rank how much was his rank i want everybody to calculate it
+yeah so 30 000 is the correct answer his rank was actually 30 000 you don't get a good college
+in 30 000 rank right he didn't get uh admission into any of the college he actually got a
+good college he got a good college he got a good college he got a good college he got
+had to once again prepare for the exam and give it next year when his parents when his teachers
+realized that 97 percentage is not same as 97 percentile then he was told it that you hadn't
+studied you know for the whole year you hadn't performed well in your exams otherwise for one
+month until everybody realized he was congratulated a lot right so that is what happened that is the
+day i realized the difference between percentage and percentile and now you also know it is
+everybody clear with this everybody clear with percentage and percentile why his parents were
+congratulating him earlier and what happened on the day of the actual result right clear to
+everybody one month later he was actually scolded for the result that was declared one month before
+right only because teachers and even parents didn't know you know percentile percentage
+they thought it is the same thing he has scored 97
+percentile
+instead he had scored 97 percentile which means 30,000 right okay clear to everybody cool
+cool okay so let's proceed let's proceed now just one more thing how do we remove outlier
+by this percentile how do we remove outlier utilizing this percentile
+right we just now discussed what is outlier we just now discussed what is outlier
+outlier is somebody having some extreme value of income having some extreme value of weight or you
+know having some extreme marks or anything else anything that is we are measuring so elon musk was
+an outlier elon musk was an outlier why why was elon musk an outlier because you can see he was
+sitting at hundred percentile he was sitting at hundred percentile so percentile is generally
+represented by this symbol i will show you percent and then ile percentile right so elon musk was
+an outlier we need to remove him we need to remove him from our data set to do the calculations
+correctly we need to remove him right so the only special thing about is that he was sitting at
+hundred percentile so if i remove the people above 99 percentile i think above 99 percentile whoever
+exists is an outlier because he was sitting at 100 percentile he was sitting at 100 percentile
+outlier right that's a good enough idea that 99 of the people i am taking but the one percent
+people at the top most values i think they are some extreme people only who are one percent
+people at the top right in any exam in any of the things the top one percent people are something
+different right even in real world we always say that we need to go into that one percent
+but currently that one percent of people is you know ampering our results so we will remove them
+we will only keep up till 99 percentile is everybody you know agrees only this much is there
+does everybody agree that 99 percentile is good enough or do you feel like no no no we should
+have kept Elon Musk why did we remove him he was something different he is something different
+he is the top one percent so i am removing him i am only keeping the 99 percentage people who are
+in this range in this 99 percentile the top one percent people i am removing that is how i will
+remove out
+layers from my data set and that is a very you know interesting technique to remove outliers
+this is many a times followed we remove 99 percentile or sometimes even 99.9 percentile
+we remove the top 0.1 percent people if the data set is too large 10 million 100 million
+so we remove top 0.1 percentile people right so that is what we do clear to everybody
+clear how utilizing percentile we can remove outliers
+do tell me guys do tell me guys we are going to go into the coding part
+we are going to go into the coding part
+one or two students are writing zero so it will also be better that i am giving you two
+minute you can also type out your doubt as well that would be better right so that i
+specifically know what you didn't understood it's it's good to see many of you have understood as
+well any doubt you can type in the chat that will be much more helpful
+that is how we remove outline so meanwhile the students are typing that out let me give
+you a quick summary so first of all we understood about average about mean next we saw that average
+is not a very you know good measure because it makes everybody a millennia 1.43 million was
+coming as the answer which is not a good way so we moved on to median okay then we understood
+how median is useful how to calculate it median is useful for you know descriptive statistics for
+seeing the average income or the middle income of everybody right getting an idea of the middle
+income and for filling the missing values we filled sophia's missing values as well utilizing
+median because mean was not giving us the correct answer of 1.40 million we utilize median to fill
+the middlemost value next we saw about percentile which is once again a very interesting concept
+percentile is quite different from percentage i have given you the practical example as well
+it was a real life story right and then we saw that outliers are there is inside of our data set
+who you know spoil our data set change the mean and so on such as elon musk so we remove the top
+one percent people we remove the top one percent people only keep the 99 percentile range and that
+is a very standard technique for you know cleaning your data set before we begin any kind of processing
+right clear to everybody okay so let me take a few doubts now
+then we will proceed to the coding part so shailaja is asking why would we remove the data
+will it not cause inconsistency in our result so shailaja once again for example if you want to
+decide that you want to open a luxury car store or not a very real world problem right this is a
+decision that you need to take today whether you want to open a luxury car showroom or not
+so what will you do will you take the average by taking elon musk or will you say i will not focus
+he is just an extreme case let me do the further calculations only for most of the people
+obviously your answer would be let me do the calculation for most of the people that one percent
+let me remove him i will talk to him personally later so that is why we have to remove the
+outliers so that our machine our computers can learn can work on the data correctly it will not
+lead to inconsistency outliers are leading to inconsistency they are showing us some extreme
+value which doesn't actually represent the rest of the population
+right so that is why we need to remove them i hope it is understood malik is asking can there
+be outliers at both end obviously obviously malik elon musk was earning 10 million maybe a
+unfortunately a homeless guy is living in our locality so something or the other he is a
+homeless guy he is earning 200 dollars per month only everybody is earning around 5000 6000 he is
+earning 2200 so he is also an outlier you cannot take the average
+and say everybody is earning 400 per month he is somehow earning a you know extremely less amount
+so outliers can be on both end very less income also very great income also right any other doubt
+guys we are going to go into the coding part now right clear to everybody i just need to see few
+ones in the chat and then we will proceed to the coding part if it is clear to everybody otherwise
+you can type out your doubts
+or type out few ones that i am confident enough to go into coding
+nobody is feeling scared right i am sorry to deliver you you know mathematics on my first
+session itself but that is what is my expertise right it's my job to you know teach you mathematics
+only so that is what is my area of expertise so yeah you will always see me you know working
+around with math and math and math and math and math and math and math and math and math and math
+forcing you to do calculations you know insisting you urging you to think intuitively not focus too
+much on the calculations but yeah you will most of the time see me playing with math itself so yeah
+that is what is the curse of mathematics but yeah i hope it is clear to everybody
+right okay cool cool cool cool okay let's proceed let's proceed let's proceed to the coding part
+so yeah let's proceed to the coding part first of all let me quickly you know create a
+excel sheet with our uh with our income group we will perform all of this you know the missing
+values etc so let me quickly type type all of it out so who was the first person it was rob
+then rafiq then nina then sophia then mohan tao elon and their incomes were
+thousands six thousand four thousand seventy five hundred eight thousand seven thousand and one two
+three four five six seven ten million right and let me insert one row above and let me type name
+and let me type monthly
+income in dollars right i hope that is correct yeah so let me save this as a csv file
+we save it as a csv file guys just give me a minute i am creating the data set you know here
+itself so let me name it something else so let's let's let's keep it simple let's name it data
+right data is what i am naming it and i am storing it at the let me store it inside of data sets
+right so it has been saved going into collab now
+just give me a minute i am setting up the collab and everything
+right meanwhile having a
+need out you can ask
+right once again going into coding path any doubt in between
+obviously coding some things can be new some things can be old right okay so let's
+name our file correctly let's name it uh statistics because that is what we are doing
+or let's give it a fancy name okay statistical modeling yeah that seems heavy enough okay so
+first of all we require two libraries which i hope all of you might be familiar with we have pandas
+pandas libraries utilized you know for converting the data into table into a data frame table
+right most of the data set we see is in the form of a table even now the excel file that we created
+you can see it is in the form of a table only, right?
+It has rows and it has columns.
+So to import our data set correctly in the form of a table
+so that we can utilize it,
+we can perform few actions on it,
+we can calculate the mean, median, etc.
+We utilize the Pandas library
+which has lot of inbuilt functions
+and I am giving it the nickname PD
+because I don't want to write Pandas again and again.
+So I am just giving it a nickname PD.
+Next, we require the NumPy library.
+Okay, NumPy is also once again
+a very famous library inside of Python.
+It is the short for Numerical Python.
+NumPy, numerical, N-U-M, numerical and Python.
+So obviously from the name it should be clear
+that it helps to perform numerical calculations
+efficiently and faster inside of Python, right?
+And it also gives us a data structure called as arrays, right?
+It is just an efficient way to store data.
+So these are the two libraries.
+I am assuming you have seen
+both of them.
+So going a little bit quickly over them.
+Otherwise, if you have not seen them before,
+if you are having doubt, you can ask me.
+Right?
+So this has been done.
+Now I am clicking on this file icon
+which is available in the left-hand corner
+and I am clicking on upload, this button
+because I want to upload my dataset, right?
+So we have desktop, dataset
+and this is our data, right?
+Which we just now created.
+So it is being imported.
+It has been imported now, right?
+So now to read this CSV file,
+what is the meaning of CSV?
+CSV means comma separated values, CSV file, right?
+So that is what is the CSV file, right?
+And now we need to read it.
+We need to convert it into a table.
+So to do that, we will simply utilize our Pandas library,
+which I have given the nickname p.
+And from this Pandas library,
+I am utilizing the read CSV function.
+Pandas.readcsv and we have to just give it the name
+of the file, which is data.csv.
+And let me store it inside of the table,
+inside of a data frame.
+I am giving the name df to the data frame,
+which is a standard name.
+You can name it anything.
+You can name it Karthik.
+You can name it anything, right?
+But currently I am naming it df.
+So that is what we need to do, right?
+Okay, and now let us see the first five rows.
+First five rows of our dataset utilizing the df.head function.
+df.head gives you the first five rows of our dataset, right?
+That is it.
+That is what df.head does.
+So let me run it, right?
+Up till now, clear to everybody?
+You have seen this before, right?
+You have seen all of this before, I suppose, right?
+I think you have done some EDA, right?
+I think you had few sessions on EDA.
+So I think you should be familiar with all of this, right?
+So we have all of our dataset
+and their incomes.
+Which I created, df.describe.
+Let me type this and run it, right, right.
+A few of you are asking to share the CSV file, so just give me five minutes.
+I will share you not only this CSV file, but the exercise file also, which you need to
+complete now.
+Okay.
+So just give me five minutes.
+We are doing it.
+Then for the last 15, 20 minutes, I will give you the file to practice on your own.
+Just focus along with me.
+df.describe.
+Let me give you the standard thing, such as the mean.
+You can see the mean is 1.43 million, which we calculated by hand as well, right?
+You remember we calculated the mean 1.43 million because of Elon Musk.
+We have the median as well.
+Median is 7,000 as we calculated, right?
+50 percentile, middle value, median, 25 percentile, we also calculated 5.5, remember?
+Everybody remembers 75 percentile also, maximum value, minimum value.
+Right?
+All of this we did.
+All of this we did.
+Remember everybody?
+So yeah.
+You don't have to do it by hand.
+It is good to know how to do it by hand, but otherwise computer is going to do it for
+you.
+Okay.
+So now we have this function, df, which is the name of our data, data frame, dot income,
+which is the name of our column, right?
+Income.
+Okay.
+The name of our column is monthly income, so let me copy it.
+Let me copy it.
+This is the name of our column.
+Right?
+Okay.
+Okay.
+This is the name of our column and then dot quantile, quantile, and then you can type 0.5.
+So it will give you, you know, the 50 percentile value, or you can type 0.25.
+So it will give you the 25 percentile.
+You can calculate 75 percentile.
+You can calculate something random, 45 percentile.
+This is the value below which 45 percent of the people live.
+So utilizing this quantile function, you can perform lots of things, right?
+You can calculate the percentile as per centile.
+Okay.
+You can calculate the percentile as per your own need.
+Okay.
+Okay.
+Now tell me what will be the answer of this very quickly.
+Quantile one.
+One.
+Quickly tell me the answer.
+Tell me the answer guys quickly when I run this piece of code, what will be the answer?
+Quantile one.
+Think about it and answer.
+Tell me guys.
+Quantile one.
+Do the math.
+Okay.
+remember 0.25 is 25 percentile. 0.5 is 50 percentile. 0.75 is 75 percentile. So what will
+1 be? What will 1 be? 100 percentile. 100 percentile. 100 percentile. So what will be the
+answer? What is the income below which 100 percent of the people lie? 10 million. 10 million. Right?
+Elon Musk's income. 10 million. 10 million. So quantile 1 means 100 percentile. And what will
+be quantile 0? 4000. Neena's income. Neena's income. Remember? Neena's income. 4000. Right?
+So 0 and 1 can give you the minimum maximum value. And in between, you can calculate anything. 0.65,
+so 65 percentile and so on. Okay. So now let me get all of those people,
+TF and
+monthly income. Only those people who are greater than, you know, who are greater than or maybe,
+yeah, give me one second. Now we remember, right? We need to calculate 99 percentile. Why? Why do
+we need to calculate 99 percentile? Because I only want those numbers. I want to remove the
+rest of the numbers. So I am calculating 0.92. Right? I am calculating 99 percentile because
+above this, I want to remove.
+So you can see this is the 99 percentile. Below this value, 99 percent of the people
+line. Below this value, 99 percent of the people with their income lines. Right? Clear
+to everybody? So this is the 99 percentile. Let me, you know, store it somewhere. Let
+me type percentile 99. And let me store it in percentile 99. Percentile 99 is the same value.
+Okay.
+So below this value, 99 percent of the people lie. I am repeating it once again. Right? So now let us
+see how many people lie above this value. So our DF, once again, DF, monthly income, and only those
+people whose monthly income is above this value, who lie above 99 percentile, who lie in the top
+1%. That is what we need to calculate. Right? So what do you think will be the answer when I run
+this piece of code? Elon Musk.
+Elon Musk. Let me explain it to you once again. There are three steps to it. First, we are calculating
+the 99 percentile. Below which value? Below what income 99 percent of the people lie? So this is
+that income. Next, we found out all those people who are above this 99 percentile value. So these
+are the top 1% people, which is obviously Elon Musk. Everybody clear up till now.
+Clear with the three steps. We calculated the 99 percentile. We stored it in some variable. Found out
+the people who are above this value. Means they are not in the 99% of the people. They are in the
+remaining 1% of the people. Clear? Clear? Cool. Right. But now what we need to do? Do we need to
+keep Elon or do we need to remove Elon? We need to remove Elon. So let me create a new data frame.
+DF no outlier.
+That is what is the name I am giving. You can give any name according to your convenience. And let me take
+the opposite of this. Because I don't want Elon, I want everything apart from Elon. So instead of
+greater than, I am utilizing less than. I want the 99% people, not the top 1% people. Right? So that is
+what I am utilizing. And let me even print it. Outlier. Let me run. So you can see now our data set is
+good enough. Elon Musk has been removed. And only those people who are above this value can be removed.
+And only those people who are below 99% have been taken. The 99% people have been taken. The top 1% have
+been removed. That is how you can remove outliers in very few lines of code. Once again, a very powerful idea.
+It might, you know, look simple. It seems simple. But let me tell you from my experience, this is being
+utilized every day. Every day inside of data cleaning, for data analysis, by data scientists, removing the
+top 1% tile, taking the bottom 1%. So that is how you can remove outliers. And once again, a very powerful idea.
+Minimum 99% tile. This is being utilized every day by the people. Calculate the 99% tile using quantile
+function and appropriately select only those people who have value below this 99% tile. That is how you
+remove the extreme values. And we have successfully removed our first outlier as well. Everybody clear? I hope
+everybody is clear. Right? Okay. Okay. So now let us remove Sophia's income.
+Right? Let me remove Sophia's income. Let me banish this Sophia's income. Obviously, currently it is
+here. So I will have to manually, you know, remove this particular value. But in real world, generally
+it is automatically removed. It is automatically not present. So Sophia is on the third number.
+So let me set the third value to not available. NP dot not a number. NAN. Right? What I am doing,
+you can see Sophia is on the third number. So I am going to the monthly income,
+which means this column and third number, which is Sophia. And I am selecting this particular value
+and replacing it with NAN, not a number. I am removing Sophia's value. Okay. So a little bit
+of changes in the library. Right? So a lot of, you know, warning is being given to me because
+this is not something you will do every day. Why will you yourself remove the values? I am just
+showing it for educational purposes. In real world,
+it will automatically be not there. So you don't have to worry about it. Let us display our DF no
+outlier. And you can see, okay, on, oh, I should have called it on DF no outlier. I instead called
+it on DF. No worries. No worries. Let us see DF only. Let us see DF only. Right? Sophia's income
+has been removed. Right? Sophia's income is now banished. Now we need to fill Sophia's income
+with something. We need to fill Sophia's income with something. So what should we fill it with?
+Tell me guys, should I fill it with the mean? Should I do DF dot fill all the NA values with the
+mean of the monthly income dot mean? Should I do it? Should I do it? What, what will happen if I
+do it? You can see Sophia is now a, Sophia is now a millennial. She's earning 1.67 million per month,
+per month, which is not correct.
+Not correct. Not correct. So let me set it to NA once again. Let me set it to NA once again. And
+instead of mean, let me fill it by median. Let me fill it by median. So what will happen of the
+monthly income? Median will be calculated and all the NA values will be filled by this median.
+Right? All the NA values will be filled by this median. So let me make a new data frame out of it.
+DF new. And let me fill all of the NA values in our original data.
+Right? And let me even, you know, explore it. DF new. So you can see now Sophia is earning 6,500,
+which we already saw, which we already saw. Right? So clear to everybody how we utilize median to
+fill in the, you know, the missing values. This coding part is quite mechanical. There is nothing
+new. I already told the functions are going to be quite simple. I think what was much more
+interesting is doing it in a different way. So let me fill in the, you know, the missing values.
+But let me, let me do it by hands. Right? We did this by hands, right?
+There was the thrill. This coding is seeming pretty mechanical. Okay. We have already started,
+all over this, but yeah. At the end of the day, it is coding that you need to do,
+you know, even if you are doing it utilizing chat GPT or something else. But at the end
+of the day, it is the code that you need to run. You cannot do it by hand. Obviously,
+doing it by hand was much more interesting. So do tell me guys? Is that two things clear to
+you? How do we remove the outliers?
+And how do we fill the missing values?
+Outlier removal using precise- bands.
+Sheldon carga How do we remove down sign、
+moving using percentiles, missing values using median. Jolly, you are saying zero, so it will
+be better. You can type out your doubt if you want something to be repeated. Otherwise, to
+everybody, it is clear. Do type out one in the chat so I can get a feel and I can give you the
+exercise now. Right, it's good. Lot of you have understood. Okay, Jolly is asking, go back at the
+last two stage. Not exactly, you know, I am getting you, Jolly. No worries. At the end of
+the class, I will, you know, take your doubt once again. Let me proceed towards the exercise
+because we are a little bit constrained on time.
+You don't have to worry. I will discuss it with you or you can even book a one-to-one session
+and our subject matter experts will help you. That can also be there. So, let me give you the
+exercise now. Let me give you the exercise now. This is our exercise. The exercise is, there is
+an Airbnb dataset which I am going to, you know, it is available on this particular link. Let me
+share the link with you so that you can download this particular dataset. Right.
+I hope the link is visible to you. So, you click on this download and you download the dataset.
+Right. Go to this link. Download this particular dataset. Click on download. Click on download
+dataset as zip. It will be downloaded. Then you just need to extract it. You need to extract
+it. It will be a zip file. So, go to this dataset. Right click on it and click extract.
+Inside, you will find this CSV file. Right. Inside, you will find this CSV file. So, this is
+the dataset you need to work with. Quickly tell me guys, are all of you able to reach up to this
+stage? Are you able to access the dataset? Are you able to access the dataset? Everybody
+downloaded, extracted it. Once you are done with this, then what you need to do is, you need to
+remove the outliers using percentile. You need to remove the outliers using percentile based on price
+per night. So, inside of this dataset, let us have a look at the dataset. There is a column price
+per night. We need to remove the outliers for price per night utilizing the 99 percentile method
+that we just now studied.
+Right. So, you can see there are lots of columns here. But do not focus too much on the other
+columns. Only focus on this price column. This price column and perform the calculations in
+exactly the same manner that we did. Calculate the 99 percentile and clean the data. Remove
+everybody from this data who are above the 99 percentile. Is everybody able to access the
+dataset and understood the question? Tell me, guys. Not yet. No worries, Swati. Do it. Download
+the dataset. The link is in the chat. The procedure is that you click download. The file will be
+downloaded as zip. You need to extract it. And then the exercise that you need to perform is do
+the same thing. Remove the outliers as we did.
+Okay, Frank.
+It is required to sign in to Kaggle. No worries. Let me share the dataset itself. That will be much
+quicker. Right. Let me share the dataset itself. That will be quicker. Give me a moment. Yeah.
+Okay. It is saying because I have opened it. No worries. Let me close it. Now I can send it.
+Okay.
+I will send it. Give me a minute.
+Okay. So I have sent the dataset itself in the chat. Yeah. This is faster. This is obviously
+faster. But do, you know, always keep signed in to Kaggle because a lot of datasets are available
+here. So I have shared the dataset. Yeah. I have shared the dataset. Download it. And the same
+thing you need to perform. This 99 percentile that we did here. Right. These two things are
+three steps and the above steps you need to perform. Create a DF no outlier. Create a DF no
+outlier. I have given you the dataset. First of all, read it into a data frame utilizing read CSV
+function. Then simply calculate the 99 percentile. Remove everybody who is greater than 99 percentile
+and keep everybody who is below the 99% time.
+Based on the price column,
+the name of the column is price.
+How the name of the column was monthly income here.
+Similarly, now the name of the column is price.
+So we have, you know,
+I think everybody is now clear with what you need to do.
+So let's see who performs it first.
+Let's see who performs it first.
+As soon as you perform it,
+you can send a screenshot in the meeting chat.
+Let us see who performs it first.
+I received the answer from Severin.
+Okay, that's good.
+We will have to, you know, verify the answer
+since I have not performed the exercise.
+So let us see what others have gotten at the answer.
+So I am still waiting for, you know,
+column name, Prachi column name is price.
+Open the data set once, you will have a look at it.
+Price is $1.
+Price is $1.
+Price is the name.
+So you will do import Pandas as PD.
+Import NumPy as NP.
+Upload your data set.
+Upload your data set.
+I am just seeing the column name.
+Just confirming the column name.
+It's being uploaded.
+Meanwhile, I can write PD.readCST.
+Okay.
+And pf.net.
+Yeah, price is the column name.
+Price.
+Price.
+You need to remove the top 1 percentile.
+Keep the values below 99 percentile based on price column.
+Let's see, guys, who is going to do it first.
+I am still waiting for somebody to confirm Severin's answer.
+Okay, Prachi is also saying $7.99.
+Can you share the link again?
+Can you share the link again?
+Sangmitra, I hope you are asking for the link of the data set, right?
+So I will share you the data set itself.
+Okay, Hartej and Prachi are also saying $7.99.
+So I think, yes, Severin, your answer was correct.
+But maybe let's get a few more confirmations.
+So let's see who is going to perform it next.
+Let's see.
+Let's see who is going to perform it next.
+I am waiting for the response.
+Swati, nothing is the question.
+The question is to remove the top 99.
+You know, just as we removed Elon Musk,
+you need to remove the top 1 percentile people.
+Remove the outliers.
+Keep the 99 percentile people.
+So similar to how we did here.
+You remember, right?
+You followed along here, right?
+We calculated the 99 percentile.
+Saw who was the 99 percentile guy.
+Removed him.
+Removed him.
+Created a DF, no outlier.
+So you need to do these three steps on the data set that I have shared.
+Everybody trying, guys.
+Everybody trying.
+This is the gist of today's session.
+So you need to complete this in today's, you know,
+session.
+Only it is very important to complete this today itself.
+This is the gist of whatever we have studied today.
+This is the outcome, the nectar of all the hard work that we have performed today.
+So everybody should perform.
+I'm waiting for an answer from everybody.
+I'm really very grateful.
+I'll wait till you see my next video.
+Goodbye.
+Goodbye.
+Goodbye.
+Goodbye.
+Good night.
+Good night.
+Good night.
+Good night.
+Good night.
+You have to do it like this, as you can see.
+You can't upload it, so just a refresh will fix that.
+Refreshing your tab will fix that.
+It sometimes happens with me also.
+I cannot upload.
+Refresh it from here.
+It will fix it.
+Okay, Malik, correct answer.
+Javed, correct answer.
+Nagel, I hope I am pronouncing your name correctly, right?
+Yeah, correct answer.
+Hartej, correct.
+Prachi, correct.
+Severin was obviously calculated.
+No worries, Simon.
+Since it is, you know, a system-specific thing,
+so it will be better if you book a one-to-one session in Calendly
+and take it from there, right?
+I will provide you the link.
+You can book a one-to-one session.
+Our subject matter experts will help you.
+No worries if you cannot try.
+I hope you have understood.
+Simon, you have understood, right?
+Whatever we studied today, you can try it later.
+Okay.
+Yeah, waiting for an answer from everybody.
+Who has not answered?
+Ade?
+Anusarika?
+Anasuya?
+Aziz?
+Shailja, I have, you know, shared that.
+I have shared the code inside of the...
+Sorry, I have shared the dataset inside of the chat,
+so you can download it directly.
+You do not need any link.
+Shivani, you want to see the code?
+Which part of the code do you want to see exactly?
+This one, I suppose, right?
+Reading the file is pretty easy.
+Outlier?
+Yeah, this one, this one.
+This one is the outlier one.
+Aziz, did you not try it?
+Betty?
+Frank?
+Mona Lisa, Mujib?
+Solomon, Shivani, Swati?
+Are you guys trying it?
+If you have any doubt also, you can ask me.
+Otherwise, you can try it.
+Yes.
+I have a doubt.
+I have a doubt.
+I don't know how to get that part
+where you load the dataset onto your code.
+Okay, so here it is.
+Here it is.
+You are asking about upload, right?
+Yes.
+You can use this button to upload.
+I tried that, but it's not...
+It's giving me a warning.
+Yeah, yeah, no worries.
+Accept that warning.
+Accept warning.
+Okay, I'll do that.
+Just a second.
+It's not loading now.
+Yeah, so a refresh, you know, sometimes a refresh fixes that.
+Okay.
+Okay.
+Surendra is asking, what's the column we are looking?
+Price.
+Price column.
+Surendra, price.
+Yeah, Mujib, the code is correct.
+You have calculated correctly, the 99 percentile.
+For all the, you know, students having the doubt
+related to, you know, uploading the dataset
+or having a little bit of system-specific doubt.
+So, yeah, sometimes it happens.
+Maybe doing a little bit of refresh.
+Going here and there, this can happen.
+So, if you're having these kinds of doubt
+and not any doubt related to what we are studying.
+So, don't worry about it.
+I will provide you the link.
+You can book a one-to-one session.
+Our, you know, mentors will help you.
+They will give you a one-to-one timing for 20 minutes,
+25 minutes, 30 minutes, you will be with them.
+They will fix all of the system-specific errors that you are having.
+So, if you are not able to run it now, no worries.
+If you understood everything, then that much is enough.
+You will get to run it as well.
+So, don't worry about it.
+Right?
+Sometimes a system or some software updates can break this, but no worries.
+Mujeeb, you have to book a session.
+You have to book a session on Calendly.
+Sometimes mail takes 48 hours, you know, to get back.
+So, it is much better to book a session.
+You get into a Zoom meeting with our mentors, they will help you.
+Yes.
+Right?
+Yes.
+Yes.
+Did you try booking a link?
+I think that shouldn't have happened.
+No worries.
+No worries, I will tell the team to get in contact with you.
+Prachi, so you got the data to know outlier?
+Well, that was the, you know, exercise.
+That was the exercise only to remove the outliers.
+That was the exercise.
+You have to do nothing next.
+Nothing we will do next.
+Okay.
+Now, the question is, did we run the session?
+Yes.
+Yes.
+Yes.
+Is it the right question?
+Yes.
+Yes.
+Yes.
+Yes.
+Yes.
+Yes.
+Yes.
+Yes.
+Yes.
+Yes.
+do tomorrow when we will study few more topics i will give you one more exercise so for now just
+practice all of the math all of the stuff that we studied right maybe take few data sets from
+kaggle go on to kaggle download data sets fill the missing values remove the outliers
+no no prachin don't make them nan go to kaggle find some data set you will find the data set
+with missing values automatically they will be nan so try filling them right this is this will
+be a good practice go on to kaggle take any data set remove the outliers fill the missing values
+yeah sanmitra that is also correct swati correct answer jolly correct answer
+uh sorry frank you are requesting to share your screen but it will be much better you know
+that we can take it you can take it up in a one-to-one session
+since there are
+you can take it up in a one-to-one session
+you know all the learners are here so it will be a little bit difficult
+but it will be much better if you book a one-to-one session there i can guarantee you yeah
+it will be much better you will be able to share your screen as well
+okay guys so i think you know many of the students who were able to access it have performed 799 i
+think everybody since it is getting 799 that will be the correct answer so with this we come to an
+end of today's session we learned today you know we began with some statistical modeling
+we learned about descriptive statistics inferential statistics then we saw how you know average mean
+is calculated then we saw that mean is not that useful median is much more useful how to calculate
+median right then we talked about percentiles as well right so and what else did we do yeah we
+calculated percentiles we saw what percentile and percentage actually mean how do we remove
+outliers and finally how do we fill missing values we also perform these two exercises in coding a
+very good way will be to download some data set from gaggle remove the outliers fill in the missing
+values so identify any numerical column take any simple data set there are lots of data set on
+gaggle maybe you can even you know do a quick google search for practicing filling missing
+values or even you know go on to chat gpt ask him for a specific data set he will give it to you
+so practice filling in missing values practice you know removing the outliers that will be quite
+great i hope everybody enjoys today's session so let us meet tomorrow then and we will continue
+statistical modeling okay guys okay so the session is over you can leave and if you have any doubt
+also you can type it in the chat otherwise you can leave thank you so much for attending today
+yeah yeah few students are requesting to share the file so nobody's i will share it
+otherwise i think the code is too easy right you
+can even type it on your own but no worries i will share it to you also
+otherwise the resources will also be you know can be made available on your lms as well
+uh you can even ask for them on the mail also yeah and
+okay i will also provide you the link to book one-to-one session if you want right
+yeah here is the link for booking a one-to-one doubt session if you want
+you are not able to click on this calendar link book a slot according to your own needs
+that will be really great
+so
+you can also use the link in the description box
+and you can also use the link in the description box
+and you can also use the link in the description box
+and you can also use the link in the description box
+and you can also use the link in the description box
+and you can also use the link in the description box
+and you can also use the link in the description box
+and you can also use the link in the description box
+and you can also use the link in the description box
+and you can also use the link in the description box
+This is the condition that I want only those where the monthly income is greater than 99 percentile or less than and from where do I want it from the whole data frame.
+This is the condition.
+This is applying this condition to what data set?
+The DF data set.
+That's by double DF.
+Okay.
+Yeah.
+Simon, I have given you the link to book a one-to-one session.
+I think it will be much more helpful, right?
+If you can book the session and then share the screen.
+It's a little bit, you know, unfeasible in the class and everybody will request to share the screen.
+So, it will be a little bit unfeasible.
+Much better to book a session from the Calendly link that I have shared.
+There you can share your screen, discuss your doubts in a one-to-one session.
+Right.
+You can leave, guys.
+You can leave if everything is clear.
+I will see you tomorrow.
+Okay, guys.
+So, I think there are no further doubts.
+So, let's meet tomorrow.
+I am ending the session for now.
+Have a great day.

@@ -1,0 +1,72 @@
+# language=en
+# probability=0.9941
+
+Now let's talk about page experience report.
+Just as a quick introduction, page experience affects ranking.
+Google tries to find pages with the best information overall, but in a case where there are many
+pages that may have similar relevance, page experience can be much more important.
+So yeah, page experience affects ranking.
+There are multiple page experience signals such as Corvo Vitals, and part of that is
+how fast it loads to the users.
+Also they check if this website is mobile friendly and if the page is served over the
+secure protocol called HTTPS.
+And now we can go back to our Google Search Console.
+You can see that just 1% of pages have good page experience.
+And they fail at Corvo Vitals.
+There is a bit better situation on desktop, because more than half pages have got good
+page experience.
+Yeah, but on mobile the situation is much worse.
+So the mobile users may suffer, because when they open that website and it's loading, like
+very slow, they can bounce, they can go to competitors.
+So it's not only a ranking problem.
+But also like user experience.
+Right here we can move to Corvo Vitals tab.
+And here we can see the number of pages with poor Corvo Vitals.
+In the case of mobile and desktop.
+There is a huge problem with mobile, because most URLs are classified as poor.
+Some of them needs improvement.
+But there are no good URLs.
+I would say there are no URLs with good Corvo Vitals.
+So there you can open the report and then you can see what problems are detected in
+the case of Corvo Vitals.
+So as you can see here, there is a problem with largest contentful paint.
+So users have to wait over 4 seconds to see the largest part of the content, which is
+quite long.
+And also there are some problems with cumulative layout shift and first input delay.
+I don't want to go into details.
+Okay.
+So you can see that there is a huge problem with cumulative layout shift and first input
+delay.
+So you can see that there is a huge problem with cumulative layout shift and first input
+delay.
+And then you can see a sample of URLs in the case of which you should improve your
+Corvo Vitals.
+And then you can get information about group population and the average cumulative layout
+shift for the group of URLs.
+And then if you know that there is cumulative layout shift issue, then you can type in Google,
+how to fix cumulative layout shift.
+And then the first result shows you information about how to fix it on WordPress.
+But also here you will find some other interesting tutorials.
+It's a bit beyond the scope of our course, but I would say that if I wanted to include
+that, the course would take at least 10 hours.
+And then going back to our main report.
+Yeah.
+You can also click on mobile usability.
+Okay.
+So here you can see that.
+Okay.
+Great job.
+So yeah.
+Your pages are usable.
+So I will just try to find another property.
+Let me do that.
+So yeah.
+So here, as you can see over 1000 pages are not usable.
+And then you've got the exact issue.
+Text too small to read, clickable elements too close together, viewport not set, et cetera.
+So yeah, again, you can click on specific issue and then you can get the sample of URLs
+over here.
+And then it will allow you to fix the issue.
+Okay.
+So now we've got mobile usability and we are over page experience reports.
+Now let's go to the next sections.

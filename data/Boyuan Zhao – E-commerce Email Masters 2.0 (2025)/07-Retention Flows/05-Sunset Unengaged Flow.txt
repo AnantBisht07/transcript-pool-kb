@@ -1,0 +1,90 @@
+# language=en
+# probability=0.9985
+
+Hey guys, welcome back to this program where I'll be showing you how to set up the Sunset Unengaged series.
+So essentially this is a flow to mark people who are in your list, mark contacts who are in your list as unengaged,
+as they haven't shown any interest or activity or engagement with your emails, your website, etc.
+The reason why you want to have this flow is because you don't want to be sending emails to people who just consistently do not open your emails
+because in the long run that hurts your deliverability significantly.
+So to do so, you want to have a series that automatically routinely cleans your list for you.
+And to do this, you want to have it set up like so.
+So just need to go back.
+In terms of our general structure, you want to...
+You want the trigger to be set to whenever someone joins your unengaged segment.
+And in terms of filters, you want to filter out anyone who has opened or clicked your email since starting this flow.
+Now in terms of flow filters and basically everything about this flow, it will change post iOS 15.
+I'll keep you guys posted.
+There are ways around it in terms of other ways to kind of like measure your engagement.
+But I need to kind of figure that out for my clients first and make sure everything actually works
+before I can publish the results.
+So I just want to give you guys the results to you guys.
+In terms of the length of this flow, I like to set it as two emails.
+So email number one being a simple goodbye email plus an offer incentive.
+Email number two is offer urgency and a option for them to unsubscribe.
+And then you want to mark them as unengaged if they haven't opened or clicked any of the previous two emails.
+Right?
+The reason why you don't want to make this flow too long in terms of three to four emails is just because most likely it's not going to be open anyways.
+Right?
+So you don't want to be sending a massive email to someone who just opened a flow.
+a huge volume of this so yeah in terms of email one content plus examples there are generally two
+ways you can go with the sunset series you can either go down the plain text route or you can
+go down the design route so plain text would be something along the examples of below right
+so it's been hard to reach you etc etc if you don't want to talk to us again we totally understand
+hit unsubscribe right or you can go down the design example which is hey you know goodbye
+this is maybe our time to say goodbye and part ways it's been a while do you still want to hear
+from us if you do check out our range and see if there's anything that takes your fancy right or
+you can just and then obviously include like an unsub option at the bottom if they have opened
+your emails it shows engagement it shows that most likely you're not landing in their spam
+which is a really really good sign and then
+subsequently exit it out of the flow in terms of email two content wise you can introduce an
+offer in this email as like a like a parting gift so the offer can be pretty big since retaining
+this customer is hugely valuable to you right so just imagine this customer was about to churn
+and completely leave your brand and most likely not come back again if you can kind of like
+rescue them and pull them back into your ecosystem and into your peripheral i guess
+it's incredibly valuable so feel free to give a substantial amount of margin while staying
+profitable here right so essentially the messaging here is hey this is the last email from us you're
+not going to hear from us again if you choose not to you know but we wanted to give a parting
+gift so that we leave on good terms something along those lines and yeah you can basically
+have an email like this as email number two in terms of the unengaged segment configuration
+set aside different things like like with like social network you can everything and
+also like.
+So like I said earlier once ios fifteen kicks in i'll need to change this definition but
+for now i'm just testing to see with my own clients and how it works and how.
+The list will interact et cetera so in terms of the definition it it will be open zero
+zero emails in the last ninety days or whatever you're highly engaged segment number is so
+for example viewing list it super super engaged right I'm talking like 30% open rates while
+you're sending like two to three campaigns a week.
+Then you want to show that in the cycle second.
+slightly because you want to make sure your list is always super super strong but generally speaking
+i like to have it uh no more than 120 days and no less than 60 so yeah actually yeah 60 i generally
+never do i've only done that once and i prefer the sweet spot for me is around 90 and from what
+i've found uh but i've found kind of like 90 to 120 all works pretty much fine um actually no
+yeah basically anything from the 60 to 120 range works right uh you want to have every all of the
+logic be set to and not all make sure that is the case and the reason why we have the clicked email
+zero times in the last 90 days filter as well sorry criteria is because uh sometimes
+you can't do that because you can't do it because you can't do it because you can't do it
+sometimes you can't do it because you can't do it because you can't do it because you can't do it
+sometimes clavio just doesn't fire correctly and doesn't quite catch everything so yeah and in
+terms of received email you want to make sure they've received a high enough number of emails
+to where it makes sense that if they haven't engaged um in recent times then that means they
+just you know haven't really been paying attention to their inbox you also don't want to add people
+who is already suppressed to the list and as well we have we have a active on site metric here
+reason i've started using this is
+because i've started to actually prepare for ios 15 already in terms of uh using more relying more
+on active on site metrics and pixel metrics as opposed to just relying on things like open rates
+but in terms of this segment right here open rate is still going to be a huge driver for who
+enters this segment so in terms of how this actually looks within clavio you can see right
+here open email zero times last 90 days clicked email last 90
+days received at least 15. um you can bump this up or down depending on how what the frequency
+your campaigns go out at so for example if over a 90-day period you send at least like i don't
+know like one a week then you want to bump this up uh to maybe like 20 something along those lines
+right but let's say over a period of 90 days let's say you send 20 emails i would recommend
+you have this number set to something like maybe closer to the 15th so if you've got a number that's
+20 emails below what you actually sent because most likely as through smart sending and things
+along those lines some people inevitably get filtered out so they might not have received
+all 20 emails in terms of uh suppression make sure you have this active on site done right
+and also because active on site is a slightly higher interest metric than in my opinion a
+click or just a um open uh that's why i have it in the last 45 days and not 19 right so
+once that's all done uh you want to go create this and then use the trigger so whenever someone
+joins a segment you want to put them into this flow thank you guys so much for watching and i
+look forward to seeing you in the next one

@@ -1,0 +1,169 @@
+# language=en
+# probability=1.0000
+
+The Midjourney AI can be extremely simple, but it also has a dark side. On one hand,
+they made it easy enough that a panda could do it. He just needs to type slash imagine,
+slap the keyboard with some bamboo to write a prompt, and hit enter. And Midjourney does the
+rest. However, there are a ton of high-level tools that we can take advantage of in Midjourney
+that might be too advanced for a panda and maybe even too advanced for a hedgehog.
+And maybe some that even us as AI art legends need to be careful with.
+In the last video, we went over two key features in Midjourney beyond the basics,
+which were style and aspect ratio. However, in this video, we'll explore the most advanced
+commands and features we have access to in Midjourney, plus some of my personal tips
+and tricks that go beyond the basics. We'll go over a few that are extremely powerful,
+but also extremely dangerous, like how to completely reverse engineer an image
+in Midjourney.
+So be warned. And then we'll finish with some of the weirdest and most chaotic designs Midjourney
+can possibly generate. Let's start with a feature that has sort of been the laughingstock of the AI
+image design world for a while, but has actually made leaps and bounds of progress without many
+people realizing. And that is including text in your generations. In Midjourney, if we include
+notes about adding text to the resulting image, the AI will do its best to write out that text
+in the image. But I want to stress that you need to include the texture you're looking for
+in Midjourney. So if you're looking for a text that's going to be a little bit more
+in-quotation marks, otherwise it will not work. Here's an example I did asking for a modern logo
+with the text of muscle. Honestly, pretty incredible. There's maybe only one tiny error I
+see with that C in the top right, but all the others look like they were created by a pro-graphic
+designer. So definitely don't overlook this concept. It's not as integral for making digital
+prints to list for sale on Etsy, but it can be huge for logo design or the inclusion of graphic
+overlays or info cards in listing images.
+From here, let's move on to one of the most important and straightforward of the advanced
+features. This feature builds off the last video on the basics of style and aspect ratio. So
+consider checking that out if you haven't already. This command is similar to style,
+but works in a very distinct way in our generations. What I'm talking about here is
+dash dash style raw. This is a binary operation, meaning it's either on or off. If it's not
+included in the prompt, then the Midjourney model subconsciously adds some default
+aesthetic to our output. Think of this as filling in the gaps based on what Midjourney
+considers beautiful designs. It does its own inference based on our prompt to make a design
+with all the right elements. However, if we manually tell the model to give us the raw
+output by including dash dash style raw, it removes all of that default aesthetic and instead
+gives us exactly what we asked for in the prompt. Which can be good in some cases, but can also be
+bad. Midjourney considers style raw to have less automatic beautification of the model. So
+which can result in a more accurate match when prompting for specific styles. Here are a few
+examples right from Midjourney where they generate the same prompt but include style raw in the
+second response. Do you notice the difference? It seems to do exactly what Midjourney said would
+happen, where there is less general beautification added and the resulting images are a more direct
+correlation of the prompt. For icons, I actually think this helps a ton. Just take a look at this
+example. However, we obviously have much more responsibility here to make our prompts
+perfect and ensure that they include everything we want in the output. So use your best judgment.
+In general, for most oil paintings, I tend to keep this off. However, it can be insightful to
+experiment with the command included for some of your prompts. You can also go into slash settings
+to turn it on for every prompt with the click of a button. The next advanced prompting tip is a
+simple one. Dash dash no. This command does exactly what one would expect. If you enter a prompt that
+has potential to generate some fruit, but include dash dash no.
+fruit, you will in fact end up with images that do not include fruit. Very complex, I know. However,
+make sure that if you do want to exclude things from your results, you use this command explicitly
+instead of adding notes saying like, do not include fruit, for example. Here's an example
+of that still life painting, but with that message added to the end. Midjourney did not get the memo.
+A bonus tip on this is that you can add dash dash no items in a comma separated list. So just
+write the command and then the words you want excluded, separated by commas to have a list of
+subjects excluded. Another advanced midjourney concept is this idea of multi-prompting. If we
+use the double colon operator, we can turn a phrase into essentially two prompts in one.
+Take this example of a spaceship. If we write slash imagine spaceship, we'd get output that
+any of us would expect. However, if we enter in space colon colon ship, we now get space
+and a ship.
+It's hard to describe in words here, but check out the output. On top of this, we can give each
+phrase its own weight in the prompt. So we could do space colon colon two ship to give space twice
+the importance as ship. Note that the prompt before the double colon and the weight level is
+what gets that weight, which sort of seems a little confusing at first. Here is a funny blend
+of the two features. Instead of doing dash dash no, we could do a still life gouache painting,
+then double colon fruit, double colon ship.
+The next feature is a little more complicated, and this is called remix mode. We can turn this on
+in the slash settings menu by selecting remix mode. What this does is essentially allows us
+to edit our prompts text or parameters after generating an image. So for example, we could
+generate a simple prompt of a line art stack of pumpkins, hit very strong as normal, but then
+we'd get a new prompt where we could type in a completely new description or a new text.
+We can change the aspect ratio, the no command, and anything we want in the description like
+subject, composition, or medium. This is a pretty complex feature. I've generated almost 20,000
+images with mid journey, and I keep this off, just as an FYI. I can usually get everything I
+need with just the general mid journey actions and some solid prompt writing. The next feature
+is less of a generation tool and more of a writing assistant.
+And that is slash shorten. With this command, you simply type in slash shorten and paste in a
+prompt. And the AI will generate four options with just the absolute necessary keywords that it
+considers relevant. Again, I don't use this often, but I think it's pretty slick to get a
+feel for what words are actually important to the AI, especially if you're new and starting out
+with mid journey. Another feature that works more with images than with prompting is the slash blend
+feature. This command prompts you to upload two to five images, then has the mid journey
+option. This allows the AI to analyze the options, work its magic, and output a single image with
+all of the original images blended together. This feature is actually pretty wild. Check out this
+example mid journey gives of it in action. You can even specify the aspect ratio of the output,
+but other than that, the command doesn't allow you to input anything related to the output.
+Again, not often used, but super cool that it exists.
+The next one is a powerful, but also dangerous one. And that is image prompts. Most aren't
+aware of this, but you can actually paste images right into your mid journey prompts to have them
+take massive inspiration from the original image. You simply upload an image to discord by pasting
+it in the chat box. Then you can drag the image into the slash imagine prompt at the beginning.
+Then whatever prompt follows will be built based off that provided image. If you take a second to
+process this, the ability to do this is wild, but also a little dangerous. Just be aware that using
+this feature is not recommended. The guidelines on this are always changing and it's always better
+to be safe than sorry. So for this feature, it might be best to stick with stock photos or non
+copyrighted images to use for our prompting. But I wanted to mention it and give my two cents on
+the functionality. Powerful, but dangerous. Along those same lines, we also have the slash describe
+functionality. This is an extremely powerful feature that again needs to be used wisely. To use
+it, we just type slash describe into the chat box. Then we can either choose to upload an image
+directly or drag and drop one from the discord chat. After a few seconds, we get four example
+prompts that mid journey comes up with that it thinks would have created that image. So
+essentially slash describe gives us the power to reverse engineer images into prompts. Yeah, I know
+very powerful. But again, I want to stress that there are potential copyright issues here.
+So be sure to use this feature.
+wisely. For a reliably safe use of this, we can always find public domain art, meaning artwork
+that is over 100 years old to reverse engineer using this process. This gives us a copyright
+free way to use this feature to discover exactly what prompts could be used to generate literal
+masterpieces. Or if nothing else, guide us on the words that we should use to create the best images
+possible. Okay, let's get back to some less hazardous features. One really cool feature that
+we have never heard anyone discuss is the tile command. If we write a prompt with slash imagine,
+then add dash dash tile to the end, we get tailor made output that is specifically meant to fit
+together in a giant infinite puzzle. Check out the output from this prompt slash imagine a pattern
+of colorful watercolor fall leaves dash dash tile mid journey gives us just one square of this image.
+But if we lay more and more of the same result next to each other in a grid, we get an infinite
+pattern that could be used for wallpaper, fabrics or really unique prints to add to your shop on
+Etsy. Just make sure that after you lay the pieces together, you crop the output to a proper aspect
+ratio, like 16 by nine if we were to use this for TV art. The last two advanced features I want
+to cover are some of the wackiest mid journey has to offer. But real quick before we get there,
+I want to show a really helpful feature that allows us to generate mid journey designs in bulk.
+If you know anything about this channel, I love automation. So this is actually one of my all time
+favorite features. And that is the permutations function. This function is simple, just type in
+a mid journey prompt as normal, but include brackets around a certain description word or
+subject. Take this for example, slash imagine a naturalist illustration of a bracket, pineapple,
+comma, blueberry, comma, rambutan, comma, banana, close bracket, bird, and hit enter.
+You'll run into a confirmation dialog that asks if you are sure that you want to create four
+based on the template and hit yes to see that mid journey then generates that exact same prompt
+four times, but with the type of bird switched out to each of the four options. And the magic of this
+is that you can use these wildcards with more than just single words, I can write a prompt of slash
+imagine an autumn landscape bracket, filled with trees, comma, filled with wildflowers,
+close bracket. And I'll get two prompts as well. Meaning with this feature, we can effectively
+template ties prompting
+through mid journey, which is extremely powerful. I'll cover this more in future videos on
+automation. Okay, let's get into the last two wacky features starting with this idea of dash dash
+chaos. By default, mid journey uses a zero chaos value, which essentially means that all results
+generated will be similar. Check out these results from a silver seashell inlaid with pink
+and green accents. They look about as you would expect. Now let's crank up the chaos a bit, we can
+see that we have dash dash c, then a value from zero to 100. Let's start with 10. So we'll enter
+the same prompt but add dash dash c 10 to the end. See any differences? Right away we can see that
+there's a bit more going on here. These seashells seem to be similar, but now we've got some in all
+kinds of different environments. But ultimately not too chaotic. But let's raise our chaos even
+further. Let's try dash dash c 25 with that same prompt and see what we can get. See any more
+these shells are looking wackier and wackier. Plus, they seem to be placed in even more random
+backdrops with all kinds of different lighting and different styles in general. But we're not
+done yet. We still have two levels to go. Let's crank up the chaos level to 50 and check out the
+output. Half of these are barely even seashells at this point. I think this one on the top right
+is just a pin. And don't even get me started here on the bottom right image. This is the chaos of
+mid journey in action. Let's check out our last step on the chaos train.
+Chaos level 80. Again, it just gets crazier and crazier. Now we're getting entire snails and
+rings and even pots. Personally, I have no idea when we'd have a necessary use case to crank up
+the style. But I think mid journey just thought this feature was funny and wanted to give us the
+ability to create very diverse images with a single prompt. Okay, these features can't get
+weirder than that, right? Well, I'll let you be the judge of that as we turn to our final advanced
+feature we'll be covering in this video.
+After we just went through chaos, I think you can come up with an idea of how this will work here.
+Let's take this example. Slash imagine a cyanotype cat. And step through the weirdness. So let's
+start with the default of weird zero. Then weird 250. Then weird 500. Then all the way up to weird
+1000. That got a little weird. And what mid journey describes as weird is simply how unusual the images
+compared to previous mid journey images. In contrast, chaos controls the diversity between
+the four resulting images. Again, I have never used these features in practice. But I think it's
+awesome that mid journey gives us the flexibility to control stuff like this. And with that we have
+covered some of the most impactful advanced features that we have access to within mid
+journey. Consider liking or subscribing if you found any value from all these features, but of
+course you don't have to. And don't worry if this all seems like too much to operationalize. In the
+following videos, I'll be walking through the advanced features of mid journey. And I'll be
+walking through the actual steps to mix and match these features to use them in practice. So stay
+tuned. Until then, I'll see you in the next one.

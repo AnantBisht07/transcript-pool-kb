@@ -1,0 +1,147 @@
+# language=en
+# probability=0.9966
+
+Hey guys, this is the quick setup guide for the WaterShorts workflow.
+Really quick, one of the community members actually set this up.
+This is like a new account, look, there's barely anything on it.
+And there's already over 100,000 views generated using this workflow.
+So this is pretty awesome.
+Now there's something really important inside of N8N.
+Before you import it, don't import it yet.
+On the left over here, you're going to have to come to Admin Panel
+once you're signed in on N8N.
+Let's save.
+Admin Panel.
+Click Manage.
+Turn on Verified Community Nodes.
+This is so that Blotato, we can install the Blotato nodes that are easier to use.
+Then click Save Changes down here.
+And then on your dashboard, it might restart.
+Just click Open Instance once it's done.
+Then you can create a new workflow.
+I already have mine right here.
+But once you've created your new workflow, up here, these three dots, click here.
+Import from File.
+Click that.
+And then...
+Actually, sorry, you have to download it first.
+So at the bottom of WaterShorts here, you can see it right here.
+Click that.
+Click Download.
+And then inside of N8N, you can import from file
+from wherever you downloaded it on your computer.
+Then we have three things we need to set up.
+The chat model, EAI, and Blotato.
+So for the chat model,
+the link is right here, Anthropic.
+It's also right here.
+On the Anthropic console, once you're signed in,
+you can come over here to API Keys.
+API Keys.
+Click Create Key.
+And then copy the key that it gives you.
+Keep in mind, you also need to add a little bit of a balance on here
+so that it actually works.
+Once you've copied your API key,
+you can come over here.
+Double click right here.
+Click here.
+Create New Credential. Paste it in there.
+Click Save. And you are all done.
+Next,
+Key AI.
+Same thing right here. Key AI. There's the link.
+Once you're logged on
+to Key AI, you're going to want to come to
+Billing. Make sure you add some credits.
+The cheapest is $5.
+Then, and each video is
+640 credits. Keep in mind.
+So you have to keep this topped up
+pretty well.
+The API key over on the left.
+Click right here.
+And then,
+pardon me.
+Click Create API Key.
+And then copy your API key from
+Key AI. Now setting it up on here,
+there are a few details
+that you need to be aware of.
+Once you've copied your API key,
+now we have to worry about these two purple nodes right here.
+So I'm going to open this one.
+We're going to go to Header Auth.
+Create New Credential.
+The name. Now, this has to be the exact
+same way. Authorization.
+Exactly like that with a capital A.
+For the value, go to
+Expression. Type Bearer.
+Space. And then
+paste your API key right there.
+Activated my Siri somehow.
+Then name it
+EAI. And hit Save.
+The name up here doesn't matter. It's just so that
+you know it. Then hit Save.
+And you're done.
+You also have to do that in this
+one as well. But you can just come here to Header Auth.
+Click here. Find whatever you named it.
+And that will authenticate it for you.
+Next up is
+BloTato.
+So you can click this link here. Or there's also a link in the
+school right.
+And once you are signed up for
+BloTato.
+In the settings in the
+bottom left down here.
+You're going to want to. Wait, what is this one for?
+Yeah, YouTube Shorts. So log in with YouTube.
+So log in with your YouTube account on your browser.
+And then you can come here. Click
+Login with YouTube. And that will walk you through
+the steps to connect it to BloTato.
+Once it's connected
+to BloTato.
+You can come up here to API.
+Click generate API key.
+And then copy your API key.
+Bring that into NNN.
+Open up the upload
+media node. Or the other one. Doesn't matter.
+Click here. Create new credential.
+Paste your API key right there.
+And hit save.
+And you are all done for that.
+Same thing for the create post node.
+Credential to connect with.
+Use the one you just saved. BloTato.
+Then the only other
+thing you need to do. Is this is on
+YouTube account. Click here.
+It will load your accounts.
+As you can see. That you have connected.
+And just click on your account.
+And from there. You are
+all done.
+Actually I'm also going to add. Made for kids.
+And just keep that off.
+It's just a default setting that they have.
+It's just good
+practice to have that there.
+Then from there.
+You can come into the scheduled trigger.
+Choose how often you want.
+It's currently set for once per day.
+And then you can come up here to
+inactive. And just click that.
+And that will make it active.
+And that will make it running automatically.
+So that is how you set up the water shorts workflow.
+If you have any questions. Feel free to send me a message.
+And there is also the YouTube guide right here.
+Which goes more in depth into
+the workflow process.

@@ -1,0 +1,177 @@
+# language=en
+# probability=1.0000
+
+Hey, in this video, I want to show you how you can create consistent characters inside of Sora 2.
+So this is unique to Sora 2. It's not something that VO3 offers at this time.
+So you can create a character inside your Sora 2 account.
+You can save that character with a name, and then you can call on that character in different scenarios, in different videos, right?
+So you can have a consistent character in different videos using Sora 2.
+So in this video, I just want to show you first how we can do this.
+So you will need a Sora 2 account.
+At the time of this video, there may be some restrictions outside of the United States.
+Get yourself a VPN if that is the case.
+So you definitely need a Sora account, which is through your chat GPT account.
+So what we need to do.
+Is prompt Sora 2 to create our character.
+Now the downside of Sora 2 as opposed to VO3 is we cannot upload a reference image of a person, right?
+We can't upload an image of a person that we want to create and then have Sora 2 create the character based on that image.
+It will get rejected.
+So we have to do strictly a text prompt.
+So I'm going to use a JSON prompt that I used in one of the earlier.
+Videos.
+Let me go find it inside of Higgs field.
+All right.
+So I'm back inside of Higgs field and I have some images here that I generated in the previous videos.
+Again, using that JSON Gemini gem that helps us create these images of our characters, right?
+So here's one that I created and we can see that nice long JSON prompt over here.
+So in Sora, too, we can create characters with a product and without a product, right?
+And it's important that you kind of keep this in mind because if you're trying to use a consistent character that's holding your product, we want to create the initial character with that product.
+What you don't want to do is just create a blank character and then upload a reference image of your product and try to get that character to hold that product that way because the product quality is not good.
+So we need to create the character holding the product to begin with.
+So in this video, I'm going to do both.
+So all I'm going to do is I'm just going to reuse this JSON prompt.
+Again, this is from the video where I showed you the Gemini gem to help create our images in nano banana.
+I'm going to use the exact same prompt.
+So I'm just going to copy this prompt to my clipboard.
+Now, going back inside of Sora, I'm just in my drafts folder right now.
+I'm just going to paste that prompt in there.
+As is, there's no dialogue in my prompt, which is fine.
+I'm not trying to create a video right now.
+I'm trying to create the character.
+So Sora 2 will add some kind of audio.
+I don't really care.
+That's fine.
+All I'm concerned about is generating the look and feel of the character with this JSON prompt.
+So again, there's no dialogue.
+There's no scripting or scenes in here.
+This is basically a nano banana prompt that I'm feeding into Sora 2 just to create that base character.
+So I'm going to send that off.
+And what's going to happen is it's going to queue up a draft.
+Now, I already did a very similar prompt with this character right here.
+So let's just keep going instead of waiting for that video to load.
+Hey, it's Mike from the future.
+So there were some audio issues in the middle of this video.
+So I'm going to be here to refilm parts of the video.
+So what I was saying is that this is a character.
+And let me turn my volume up a little bit here.
+I've been trying to cook at home more lately, but I still want easy wins.
+So I started planning out three things.
+So I started planning out three things.
+So I started planning out three things.
+So I started planning out three go-to dinners every week and I keep the ingredients.
+All right.
+So that's a character that I created using a very similar Jason prompt.
+And this is the output.
+You can see the prompts over there and this character looks really good.
+She looks very realistic.
+And so to create a character out of the character in this video, we're going to click on the three dots at the top.
+We're going to click on create character, and it's going to ask you to trim your video.
+I'm going to leave the selection as is in hit next.
+And then after this, it's going to ask you to give.
+Your character, a profile name, and then a display name as well.
+All right.
+So here we can see it's asking for the username.
+So the username is going to be the act, the character name that you're going to tag when you create videos with this character.
+So I'm going to name this Mike Futia scale demo based on when I recorded this earlier and it didn't work just so it matches up.
+And just so the name matches up, I'm going to give it the display name here.
+So the username again is really the important one.
+It's what you're going to tag when you're creating videos with the character.
+The display name really doesn't matter all that much, but you need to fill in both like this, then click on continue.
+All right.
+On the next screen, you can add a character description, which as Sora says, will guide how Sora represents the character.
+It's probably worth playing around with this.
+If you want a lot of control over how the character kind of interacts on camera for right now, I'm going to leave this blank and hit continue.
+All right.
+So you can see our character is here.
+Now, this is the last step and it's very important in order to use this character in different videos to be able to tag the character.
+You need to set the permissions to everyone.
+Okay.
+So I'm going to select on everyone and then click on save.
+And now you can see we have our character Sage Sienna, and this is her username and you can see in the URL up here, this is the character ID.
+So going forward.
+When we create.
+Videos using this specific character, we can do it by calling this username, which I'll show you in another video, but that's how you create a character without holding a product right now, in terms of creating a character holding the product.
+It's pretty similar and pretty simple.
+So actually let me go back to my profile here.
+Let me go into my drafts.
+And here is the one that just generated by the way, the one that I just did, and this is one of her holding or one of a character.
+Holding the product.
+But let me show you how to prompt sort two with the prompt line.
+So all I did is I took my base prompt, right?
+This is the Jason prompt.
+It's effectively a nano banana prompt.
+And what you can do is go into Gemini.
+You can paste that prompt in as is next.
+You want to upload an image of your product.
+So let me find that image of the grooms gummies.
+All right.
+So I've uploaded the image of the grooms gummies.
+I have my base prompt.
+Now what I'm going to do is let's add a few new lines.
+I'm just going to ask Gemini, please update the below prompt to include the character holding the bag of grooms naturally in her hand.
+Please only update the prompt.
+Do not create an image.
+I'm going to put that there because anytime you include an image or mention images, Gemini will try to create an image and we don't want an image, right?
+We just want Gemini.
+So I'm going to ask Gemini to update this prompt, but include a new line or two that she's now holding this bag of gummies.
+So let's send this prompt off to Gemini.
+And hopefully what we're going to get back is that same Jason prompt, but this time there'll be a line in there about holding the gummies.
+All right.
+So you can see Gemini has come back and it's saying it's modified the subject to include action and updated accessories prop to specifically describe the grooms bag and how it's being held.
+So it did.
+It did.
+It did.
+It did.
+It did exactly what we wanted to do.
+It updated our Jason prompt.
+So I'm just going to copy this prompt to my clipboard.
+Let's go back into Sora.
+Now I'm going to paste that prompt in here, but importantly, I'm also going to include an image of the gummies.
+So in the attachments here, I'm going to click this plus button and I'm going to upload the gummies up here.
+So the gummies are at the top.
+I've got my full prompt down here.
+And by the way, I should have mentioned in the settings.
+You can control the.
+Orientation and the duration here.
+So I'm going to fire that off and what's going to happen hopefully is it's going to create a new character holding my gummies.
+But again, while that is running, I'm going to continue with the one that I created off camera, which is this video right here.
+All right.
+So this is again, that same Jason style prompt Gemini updated the prompt for us to include the grooms.
+And I also uploaded the image like I just showed you.
+And so now we have a character who is nicely.
+Holding our bag of gummies.
+And so now if we want to use this character in different scenes or different settings and different outfits, maybe your hair is different, but she's still holding the product.
+Now we can generate that character in different situations.
+So it's the exact same process as creating a character that's not holding a product.
+Of course, we can click the three buttons on the top, right?
+Click on create character now to trim the video.
+It's going to give us the product at the very beginning of this clip, which I don't really want.
+So I'm just going to drag the slider off that product a little, just like that.
+Then I'm going to click next.
+And just like before we need to give this a username.
+So I'm going to try to match the video that I did where the audio was all messed up.
+So this was grooms demo.
+And then the display name from last time was low guru Gia.
+So again, you want to give your character a username and a display name.
+I'm just going to leave this as is, but you can definitely customize.
+Your.
+So I'm going to hit continue.
+So just a heads up Sora sometimes will reject.
+I don't know if it's the username or the display name or both.
+When I tried to submit that, I got some kind of moderation error.
+So I just changed the name.
+I did it to something very generic like Aaron indoors or something like that.
+So just FYI, if you get rejected on the display name or username step, just try to make it very generic.
+But anyway, we're back at the character description step again.
+I think it's worth.
+It's worth playing by describing the character on how you want it to appear in Sora.
+But for me, I'm just going to leave this blank and click on continue.
+And again, we're back at the step where we need to change who can use my character to everyone so that you're able to generate it in multiple scenes.
+And then I'm going to click on save and now I have my new character.
+So, yes, the username I changed to Aaron indoors or Aaron indoor.
+And then the display name.
+I also had Aaron indoor.
+And it rejected.
+That so I just changed it to Aaron and that worked just FYI.
+So again, we can call this specific character different scenes, different settings across different platforms now that we have her profile name or her username, which we will do in the next videos.
+But anyway, that is how you create characters inside of your sort to account, both with holding a product and without holding a product.

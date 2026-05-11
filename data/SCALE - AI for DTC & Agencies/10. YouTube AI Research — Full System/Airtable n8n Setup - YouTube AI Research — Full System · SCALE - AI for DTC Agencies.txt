@@ -1,0 +1,245 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I just want to walk you through how you can set up this YouTube AI research agent inside your N8N and Airtable accounts.
+So I am on the walkthrough video inside of school, and again, I'll point your attention to two things.
+So number one, the N8N template is actually at the very bottom. We'll get to that second.
+The Airtable base you'll see is right here, and I'll get to that in just a second.
+But a quick call-out on the accounts that you need. Obviously, you need N8N, you need Appify, you need Airtable, and you need a Google Gemini API.
+Now, if you have not seen yet in the classroom, the very first course here are these different setup guides,
+which walk you through getting all of these different API keys and credentials.
+So if you don't have any of these credentials yet, make sure you watch the appropriate video.
+All right, so once all of that is squared away, let's do Airtable first, right?
+Let's get a copy of the Airtable database in your account.
+So what you want to do is just click this link that says copy base to your Airtable account.
+That's going to open up a new tab, and what you want to do here, this is a read-only version of the database.
+So what you want to do is get it into your own account.
+So you can see this little drop-down.
+You can see this little drop-down arrow in the top.
+You want to click on that, then click these three dots, then click on duplicate base, and then rename it here.
+So I'm just going to rename mine scale copy, but give yours a name.
+And then what you want to do is leave on duplicate records.
+You can turn off duplicate comments, and then just make sure it's in the appropriate Airtable workspace.
+Mine is in the right one, but you can change it at this link right here.
+So once this looks good.
+Click on duplicate base, and that's going to spin up a copy of the Airtable database, but it's going to do it now in your account where you have full access to, to edit it.
+All right.
+So you can see it has duplicated successfully.
+So you want to click on open base, and now this is your version of the Airtable database inside of your account.
+All right.
+We're going to get back to Airtable, but let's go to N8N next.
+So back inside.
+School again, at the very bottom, you're going to find the N8N template.
+So click that link and then click on download, and then it's going to download this file, this JSON file to your computer.
+Okay.
+So once you have that file downloaded to your computer, come back into N8N, click on create a new workflow, click on these three dots, and then you want to import from file.
+And then after you've selected that JSON file, you're.
+Going to get the workflow imported into your version of N8N.
+Now your Airtable nodes are likely going to have red X's around them because they're not configured yet, but that's what we're going to do in this video.
+So there's really only three things that you need to be aware of.
+So number one is obviously all of these Airtable nodes.
+Number two is the Appify node.
+That's this globe.
+And then number three is this Gemini node.
+So.
+Let's start with the easiest one, which is Gemini.
+Again, if you do not have a Gemini API key and account, you need to have this set up and this is inside the classroom.
+But what you need to do is just double click into this node and then you'll see on credential to connect with in the dropdown, you need to select your Gemini credential.
+Okay.
+That's it for Gemini.
+The second one here is the Appify node.
+So we need to get your Appify API.
+Key in this node, right?
+So you want to double click into here and actually where the API key is going to go is at the end of this URL.
+So in this URL field, I'm going to hover over it and you'll see this little pop out arrow show up, click that arrow.
+And what you're going to see here is the full URL.
+Now, at the end of this URL, you'll see that I've typed this in here for you, your Appify API key.
+So you know where to copy that over from.
+So if I go into my app.
+Appify.
+Appify account, and I believe it's under settings.
+Yep.
+And then API and integrations.
+This is where you're going to grab your Appify API key.
+So you're going to copy that to your clipboard.
+You're going to go back into an eight N and you want to paste that in after the equal sign.
+So you want to delete or I put that placeholder and then you want to paste in whatever your API key is, right?
+So pretend that's my API key.
+You're going to paste yours in right there.
+Then you're going to X out.
+And it's always a good idea to just save.
+As you go along.
+So now we've successfully updated Gemini and we've successfully put your Appify API key in there.
+All right.
+The last thing you need to do is update all of these air table nodes with two things.
+Number one, your, your air table credential.
+And then number two, your air table base or your air table database, right?
+The one that you actually copied over.
+So how you do this in air table is you just click open each node and what you need to do is change two things.
+So the first thing is going to be.
+Your credential.
+So in the dropdown here, you want to select your air table credential that you've set up inside of NAN.
+And the second thing that you want to change here is the base.
+So sometimes when you change the base in NAN, it only happens sometimes.
+I don't know why.
+Sometimes it will wipe out the table, right?
+So you can see the table is set to jobs.
+If you change the base, sometimes it will clear that out completely and then clear out everything below this.
+And other times it will leave it as is.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+So a good idea is to just take a look at the settings down here before you change the base, right?
+So we can see in values to update.
+We're only updating one field, which is the ID field.
+And so if I just copy that to my clipboard, just in case, but what I want you to do is go into the base and then find your air table base, right?
+The one that you created.
+So I'm going to go in here and search for mine.
+So there's the one that.
+I just created, it's this scale copy.
+Now, when I click on that,
+you can see that it did clear that out.
+So the table was jobs.
+And remember, I saved the ID to my clipboard.
+So if I just go to expression,
+I can paste that in like that.
+And now I have it.
+That is an annoying thing with N8n.
+It's just something to be aware of
+that when you change the base,
+sometimes it will wipe out the table
+and the fields that you have.
+And so if there's a decent amount of fields here
+that are filled in,
+what you can do is maybe take a screenshot of it
+or kind of copy and paste it into a Google doc.
+Cause there is a chance that when you change that base,
+the table will get wiped out.
+And when the table gets wiped out,
+all of the fields that I've pre-populated for you
+will get wiped out as well.
+Just a heads up there.
+But anyway, Airtable, I've changed the credential.
+I've changed the base.
+I put the table back to jobs
+and I put the ID back
+to this expression.
+Now you wanna do that for every single Airtable node here.
+So same thing, credential,
+make sure you're using your credential.
+And then again, so same thing here,
+before I change the base,
+I'm just gonna make a mental note that the table is jobs.
+And the only field that we're filling in here
+is this record ID.
+So I'll just copy that to my clipboard.
+Now, when I go to change the base here,
+I'm gonna find the one I just created.
+Now, in that instance,
+it kept the table as is and kept the field.
+Again, I don't know if that's a good idea.
+Again, I don't know if that's a good idea.
+Again, I don't know if that's a good idea.
+Again, I don't know if that's a good idea.
+Again, I don't know if that's an end bug or whatever,
+but it's just something to be aware of.
+But you need to do that process
+for all of the Airtable nodes.
+All right, once you've done that,
+we're gonna go back into Airtable here,
+and we're gonna go into the automation tab at the top.
+Now there's one automation on the back end
+where we need to change this script.
+So you'll notice that Airtable
+automatically turns this automation off.
+We need to turn that on
+and something you need to keep in mind
+that that automation needs
+to be turned on.
+But first let's tweak the script.
+So you'll see this in the middle of my screen here,
+run a script.
+So click into that.
+And then on the right hand,
+the bottom right hand side,
+potentially behind my camera,
+you'll see where it says script and then edit code.
+So I want you to click on edit code.
+And don't worry,
+we're just changing one thing in here real quick.
+So you'll see at line 11 in the code,
+there's a webhook URL.
+There's a webhook URL.
+Between those two single quotation marks.
+So I'll try to highlight mine like this.
+So that webhook URL,
+again, it's between the two single quotation marks.
+We wanna replace that with your webhook URL.
+So I'm gonna delete that.
+Okay, so my cursor is still there
+between those two single quotes.
+You wanna go back into your N8n workflow.
+And then it's this very first node here, this webhook.
+You wanna double click into yours.
+Then you wanna click on production URL.
+Then you wanna click this link
+to copy it to your clipboard.
+Then go back into Airtable.
+And then again, between those two single quotes,
+you wanna paste in your webhook URL.
+So this should show your N8n cloud account like that.
+Click on finish editing.
+And again, remember to actually turn this on.
+So click into the automation
+on the left hand side of the screen here.
+And then just up here a little bit, you'll see,
+and then just up here a little bit,
+and then just up here a little bit,
+you'll see the off button.
+You wanna click that on.
+All right, so that's gonna turn the automation on
+to make sure that it's running.
+Now, the last thing you need to do is go back into N8n.
+And by the way, you can unpin this node if you want
+back into N8n.
+And you just wanna make sure
+that you turn your N8n automation on.
+I might get an error because I've duplicated this
+with the same webhook, which is totally fine.
+You're not gonna get that error,
+but just click on this button.
+So it turns green and then it should say, N8n.
+And then it should say active at the top, right?
+So the N8n workflow should be active
+and your Airtable automation should be active as well.
+All right, so at this point,
+it should be ready to test.
+The Airtable interface should be able to test.
+And the way that you access that, by the way,
+so at the top where I am right now, I'm in automations.
+I can click into data
+and this is gonna give me the raw data field.
+It's empty right now because this is the empty copy.
+But the way that you access your interface
+is you just go
+to the top right and you click on launch.
+All right, so now this is the form that I showed
+in the video before this.
+So this is where you run your searches.
+This is where you see your videos
+once they've populated over here.
+And if you ever wanna get back to that data view, FYI,
+you just click this arrow in the top left
+and you can see this view data.
+So if I right click that in a new tab,
+now I'm in the data view.
+But anyway, you should be able to test at this point
+to run the automation at this point.
+If you run into any issues,
+just tag me inside the community.

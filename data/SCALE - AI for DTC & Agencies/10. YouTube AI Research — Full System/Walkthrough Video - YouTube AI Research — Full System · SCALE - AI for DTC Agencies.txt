@@ -1,0 +1,76 @@
+# language=en
+# probability=0.9995
+
+Hey and welcome to this video on the YouTube Research Scraper. All right so this is a full
+system built in Airtable and N8n that allows you to do keyword research basically with YouTube
+videos at scale and we're going to use AI to analyze the videos and analyze the hook. So
+obviously this is a really great tool to speed up any kind of creative research or niche research
+that you do on YouTube because obviously YouTube is a gold mine of ideas of tracking videos that
+do really well and then being able to extract the ideas out of those videos with AI very quickly is
+a very valuable tool to have. So in this video I'm going to just demo what this tool is and
+how to use it and how to get the most functionality out of it and the video below I'll show you how to
+actually set it up inside of Airtable and N8n. All right so here is an example of the type of
+output that you can expect. So this is a job that I already ran. I actually misspelled the keyword or
+I left a word off the keyword. I was meaning to search for best eyeliner but I think YouTube
+figured out what I was searching for right. So what this table is doing and by the way all of
+this is configurable.
+You can sort you can filter inside of Airtable here. We have the title of the video the keyword
+that we search. We have the video URL. So if you want to open this up on YouTube
+you can do it directly from Airtable. We're pulling in all of the information you would
+expect right. So when was the video published. We're showing whether it was a short or a long
+form video and I'll show you how to search for that as well. We've got the channel name. How
+many subscribers the channel has.
+How many views that video got. And if you want to sort by views which I'm doing here right you can
+see what are the most kind of viral videos around this topic. So this video at the top got almost
+four million views. Then we're calculating what I'm calling here a viral score or a virality score
+and what this is looking at effectively is how many views the video got in relation to the number
+of subscribers the channel has in relation to how
+recent the video is. And we're coming up with this again kind of score that's going to show you
+relatively how viral these are right. So this video at the top here is from a channel that
+only has 968 subscribers and the video was published less than a week ago and it already
+has 4600 views which for this channel is actually quite a lot of views. So that's what this score
+is looking at here. And again you can sort this however you want in Airtable.
+Just by clicking the buttons. Now we're also pulling in the transcript and then doing an AI
+analysis based on that transcript. Right. So you can click into any result in here and it's going
+to give you all of the information about these YouTube videos at a glance. Right. So we've got
+the URL here. We know what keyword was searched for. Here's the channel name the number of views
+in the angle. Right. Like what is the angle of this video. So again we're having AI analyze the
+transcript here. Right. So it's saying women over 40 are applying eyeliner using outdated techniques
+that make them look older and more tired. This video demonstrates modern softer application
+methods specifically adapted for mature eyes. And then it pulls in the hook. This video is going to
+be controversial because I'm talking about eyeliner mistakes that tends to age us. Again
+it's got seven hundred and sixty thousand views. So there's something about this topic this angle
+that this hook that's resonating with the audience. And then the AI is also pulling in the
+theme. Right. So as you age makeup should evolve from harsh heavy lines to softer blended techniques
+that flatter changing features and enhance your natural beauty. So we're able to pull out all of
+these insights from the video. The angle.
+The hook and the theme using AI and all of this obviously is automated at scale. So what I love about this
+system is how easy it is to use and pull in this information. So let me show you how you can use this
+inside of Airtable. So the Airtable interface consists of just two pages. So the second page is the one
+that I was showing you before. This is all of the output. Right. This is all of the search results.
+Now to actually use this you're going to use the first page which is.
+A new search request and there's just a couple of fields that you want to fill in here. So the first one is going to be your
+keyword or your topic. Right. What are you trying to research in your niche or about your audience or about your
+product or pain point on YouTube. Right. So this is the keyword field. So maybe I want to search for best
+electrolytes. The second field is you want to choose the video type. So we're able to break this out between
+shorts and lights.
+Longs or both. And so there's a drop down option here where you can choose. So in this example I'm just going to choose
+shorts and then we're able to sort by two different things. And this is the setting in the appify scraper that we're
+using. We can search by raw number of views or we can search by relevance. Personally speaking I recommend searching by
+relevance. You're going to get better more relevant results. And then if you want to search
+or
+filter by views we can do that on the back end. So I do recommend sorting by relevance. But the option is there if you want to play
+around with it. Then we have the max number of videos which is exactly how it sounds. Just a quick heads up here in the video
+type. If you select both that it's going to search that number for both video types. Right. So if I change this to both and then in max videos I put seven I'm going to get
+four
+14 videos back. Right. Seven per video type. And that is explained right here. Now if I only search one that I'm going to get that number exactly back seven. So I'm going to search for seven shorts. Finally we have the date filter. How far back do you want to do your search. Do you want to do the last week the last month or the last year. I'm going to search the last month. So these are the options you have on the front end. You're going to hit
+create. And that's going to fire off the N8N automation in the back. Right. And when you go to your videos you'll see the job populate in here when it's done. So that job has finished up. And what we can do in here is we can use the filter. Right. So I'm going to add a condition and I'm going to select the job. So I'm going to select electrolytes. And what that's going to do is filter on the videos obviously only.
+Only for that specific job. So here you can see the seven videos that came in. You know not a lot of viral videos in this example. But you can see we have it sorted by views and it's pulling in all of the same information. We're using AI to get the angle hook and the theme we're pulling in the transcript. We can open up these videos. High quality H2O from Alaska Glacier. We can pull them up in YouTube. And again we can get all of the AI analysis right here inside of Airtable.
+Which is great for research. Now again I'll show you the N8N setup in the separate video below this. But I just want to quickly show you what's going on in N8N. This is actually a pretty straightforward automation. So we're using a web hook here. So anytime a new job is submitted in Airtable what's happening is we're running an automation on the back end in Airtable. So when that record is created it's firing the web hook to N8N to start
+it off. Then we're just claiming the job record in Airtable. So with all of those details that were submitted with your search like do you want to search short or long time frame keyword. We're grabbing that information in these two Airtable notes. Then this is the Appify scraper. This is where we're taking that information and we're sending it off to the Appify scraper to bring back all of those
+videos right and bring back all of those results that Appify is going to grab. So you can see this is kind of the raw data that Appify is getting. And so we're going to take this data and all this code node is doing is it's basically cleaning that up and putting it into a format that is friendly for Airtable. Right. So then we're sending that data the raw YouTube metrics like the views and the likes and the transcript and all that stuff. We're setting that to Airtable to update
+over here. Then we're using Gemini to take the transcripts and we're going to analyze that transcript. We'll talk about N8N in the next video. If you want to change up the analysis right like the prompt in what you want the AI to look at. If you know your way around N8N in Airtable you could potentially change this up as long as you know what you're doing. But you can see here I'm looking at the hook the angle and the
+theme. So that's why it's pulling in those three outputs because I'm prompting it specifically for that. And then once Gemini is done with that analysis we're just cleaning up the formatting a little bit right here. And then we're sending it back into Airtable with the results right with with those three AI analysis fields. And then we're just updating the status to complete. And that's really it really is a straightforward automation. And again in the video below I'll show you how you can
+set this up in your account. Actually just one more thing that I do want to show you. So this is obviously the interface view. But in Airtable we also have the data view right. This is kind of the raw data. So you can see if you want to look at all of your jobs we have the jobs table. So this is kind of the information that you're submitting on the front end. And then you can see that status column that I was telling you about before. That is this field over here. So this is just keeping track of all of the
+searches that you submit. And then the other table in Airtable is just the videos right. This is the raw videos that we're displaying in this video interface right over here. So it's all of that information. It's just in this kind of table format. Now as it is with any Airtable database you can delete things in here if you want. So for whatever reason if you don't want the record anymore of that electrolyte search in the jobs table you can remove it from the
+from your jobs. And then also in the video table what you can do since I deleted that it's not going to show up there but I can highlight all seven of those videos and delete those records right. So that's how you can control the actual database. And so this is again the back end view of that interface where you can delete records.

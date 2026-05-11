@@ -1,0 +1,153 @@
+# language=yue
+# probability=0.7168
+
+API呢個詞彙呢
+如果係你哋做關於Tag嘅工作呢
+都會成日聽到嘅
+咁但係好多人其實都唔知佢哋係乜嘢嚟嘅
+今日我會同大家解釋下
+乜嘢係API
+乜嘢係KUD
+同埋乜嘢係RESTO API
+API全名呢叫Application Programming Interface
+中文呢叫應用程式介面
+喺而家呢個世界通過互聯網
+好多嘢都連埋咗一齊
+包括唔同嘅軟件、硬件
+比方話你喺網店上面買嘢
+係可以用信用卡去畀錢嘅
+而呢一個網店就已經連住咗信用卡嘅系統
+而信用卡系統又連住咗你嘅銀行戶口
+呢啲唔同嘅系統、軟件、硬件
+其實理應係唔可以直接咁樣互動嘅
+要令到佢哋可以連埋一齊
+互相溝通就要透過一個Interface
+亦即係API
+API大致上面嘅運作係咁樣嘅
+有軟件A同埋軟件B
+軟件A可以向軟件B發出一個Request
+而軟件B收到呢個Request之後
+就可以作出一個Response
+例如話我喺個網站上面
+撳一下買嘢
+網站就會同背後嘅Server
+發出一個Request話要買嘢
+Server收到呢個Request之後
+就可以作出一個Response話
+咦?你已經成功購買啦
+呢一個就係API運作嘅簡單流程
+網站對Server發出嘅Request
+通常會係
+通常都有四個唔同嘅動作嘅
+佢哋就係Create、Read、Update同埋Delete
+亦即係Code Operation
+事實上當你識得做Code Operation之後
+就其實已經可以做到九成嘅Backend嘅功能
+我哋睇下一個Code Operation嘅例子
+例如話你而家要做一個類似Airbnb嘅網站
+網站上面當然會有酒店嘅資料
+咁所以用家就可以
+Create建立新嘅酒店
+Read讀取現有嘅酒店
+Update更新現有酒店嘅資料
+同埋Delete
+刷除現有酒店嘅資料
+咁樣嘅四個動作
+其實就已經涵蓋咗對酒店資料全部嘅操作
+呢一個就係Code Operation
+REST代表Representational State Transfer
+其實呢個名你唔需要深究
+但你只需要知道
+RESTful API係一種設計API架構嘅風格
+我哋可以用REST嘅架構去建立API
+進行Code Operation
+咁樣就係RESTful API
+當我哋睇下
+呢一種嘅架構風格係點樣
+我會用返先前Airbnb網站上面
+酒店嘅例子作為例子
+要對呢啲酒店資料進行操作
+會有一個API Endpoint
+例如話
+airbnb.com
+slash API
+slash Hotels
+咁前面呢一訣
+就係我哋嘅網址
+後面Hotels呢一個
+就係我哋要進行操作嘅資料
+我哋叫做Resources
+呢個例子就係Hotels酒店嘅資料
+我哋會透過對呢一個API Endpoint
+發出唔同httpmethods嘅request
+去進行Code Operation
+呢個係四種通用嘅httpmethods
+佢哋分別係
+Get 去讀取資料
+Post 去新增資料
+Update 去更新資料
+同埋Delete 去查除資料嘅
+等我哋重溫一下啦
+我哋啱啱學咗Code Operation
+佢哋就係Create
+建立新嘅酒店
+Read 讀取現有酒店嘅資料
+Update 更新現有酒店嘅資料
+同埋Delete 查除現有酒店嘅資料
+Create 建立新嘅酒店嘅話
+我哋會利用httpmethods
+Post 到去呢一個API Endpoint 上面
+並附上呢一個新建的酒店資料嘅
+成功嘅話
+我哋就會收到呢個新嘅酒店資料
+作為Response
+Read 讀取全部酒店嘅資料嘅話
+我哋會利用httpmethods
+Get 呢一個API Endpoint
+成功嘅話
+我哋就會收到全部嘅酒店資料
+即係一堆Array嚟嘅
+作為Response
+Read 讀取個別酒店嘅資料嘅話
+我哋會利用httpmethods
+Get 去呢一個API Endpoint
+仲會加埋呢一個酒店嘅ID
+成功嘅話
+我哋就會收到呢一間酒店嘅資料
+作為Response
+Update 更新現有酒店資料嘅話
+我哋會利用httpmethods
+Put 去呢一個API Endpoint
+並附上要更新資料嘅酒店嘅ID
+以及要更改嘅酒店資料
+成功嘅話
+我哋會收到呢個已更新嘅酒店資料
+作為Response
+Delete 刷除現有酒店嘅資料嘅話
+我哋會利用httpmethods
+Delete 去呢一個API Endpoint
+並附上要刷除酒店嘅ID
+由此可見
+RESTful API 大概會有五條嘅
+佢哋分別係
+Post 建立酒店
+Get 全部酒店
+Get 某一間酒店
+Put 更新某一間酒店
+同埋Delete 某一間酒店
+其實咁樣就可以控制曬
+全部嘅酒店資料
+放到酒店嘅
+非常之方便
+好啦
+呢一個呢就係API
+Put 同埋RESTful API嘅概念啦
+好啦
+今日呢教學呢去到呢度啦
+最後呢記得Subscribe我哋嘅Email List
+我哋會有更多更精彩嘅內容呢
+借畀我哋嘅Email Subscriber嘅
+有咩問題呢
+都可以留言問我
+下次見啦
+拜拜

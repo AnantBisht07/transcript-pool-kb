@@ -1,0 +1,57 @@
+# language=en
+# probability=0.9985
+
+okay so uh in this tutorial i'm going to show you exactly what to do if your deliverability is bad
+or if your deliverability is dead right i'm going to provide definitions for those either so
+if your deliverability is bad meaning your last 90 day engaged segment gets 25 or less to open
+rates right in which case what i would recommend to do is you want to send to last 60 day engaged
+right check the open rates so basically drop your last 90 day engaged to last 60 day engaged check
+the open rates and you want to do this until you see deliverability being good again 25 or above
+open rates then you want to wait until wait like three to four weeks right and then broaden it back
+out to the last 90 day engaged um and boom you're done right so that's how you fix deliverability
+if it's just kind of like you see it going down but not drastically right this is how you do to
+fix it um if your deliverability is dead meaning you're consistently getting
+18 uh open rates or under or just to be honest under 20 right um this is what you do so first of
+all you need to check which domains are actually getting less opens because 90 well 99 of the time
+i have yet to see an account that doesn't follow this rule is not every domain not every uh email
+provider is going to be putting your email into spam right so you need to check which domains are
+getting less opens meaning
+going into campaigns going to view campaign going into analytics for the last let's say
+i don't know five to eight campaigns that have bad performance right and check which esp is
+performing badly meaning you look at uh what the open rates are for gmail icloud hotmail outlook
+things along those lines right and generally speaking with the recent gmail update most
+likely the reason why you see a drop in deliverability is because your gmail deliverability
+and that's also because 60 to 70 of your list is probably going to be gmail right so
+now if that's the case then this is the exact protocol to follow right first of all you need
+to check which sending domains have bad deliverability right whether it be gmail
+hotmail outlook icloud the two that matters the most is going to be gmail number one by far right
+and then hotmail outlook and icloud if even if they suck ass you shouldn't really see your
+drop by a lot right that's why most of the times it's going to be hotmail and gmail
+right then you want to be creating two segments or by the way it could be a combination of
+a couple of them right hotmail and gmail for example at the same time or gmail and outlook
+at the same time right what you want to do is you want to create a problematic segment
+last 30 day engaged and a non-problematic segment of last 90 day engaged because what
+we don't want to do here is we don't want to be excluding people from domains that have good
+deliverability for the sake of it right so that's why a lot of agencies and brands and email
+marketers what they would do is they would just reduce their highly engaged till last 30 days
+right but that would cut out last 90 days of people um who are getting good deliverability
+right so you want to go isolate it down to problematic last 30 days and you would then
+how you would define that segment is it would be um someone with a property where emails contains
+the problematic domains right
+um so you would put that in the last 30 days and the non-problematic go into last 90 so this
+would be everything else outside of the existing segment right and then you want to be sending
+campaigns uh the same campaigns but you would clone them right one targeting the problematic
+domains and one targeting the non-problematic domains the reason why we keep them separate
+is because we want to be tracking um which kind of like segments perform better
+right and seeing what the deliverability on the problematic segment specifically
+is so you want to do this until your problematic segment deliverability improves and the way you
+notice that is if you see open rates consistently going above 25 which to be honest you should be
+seeing after let's say like uh two to three campaigns right and every uh week you want to
+be expanding the problematic domain deliverability by uh 15 days so for example you would go from
+problematic last uh last 30 days to problematic last 15 days sorry last 45 days last 60 days last
+75 days last 90 days right until do this until you're back at 90 and you want to put a pause
+on this so let's say you know after a week you see the deliverability still not really improving
+then you want to wait a week and then do the 15 uh day increment the week after right so
+this is typically a four to six week process uh whereas this should be a kind of like three to
+four week process right so this is what to do if your deliverability is bad versus dead and how to
+distinguish the two i hope you guys found this useful and i'll see you guys in the next

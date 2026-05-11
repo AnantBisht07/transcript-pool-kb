@@ -1,0 +1,170 @@
+# language=en
+# probability=0.9995
+
+Welcome to Pickaxe, a simple no-code platform for building AI tools,
+sharing them with other people, and monetizing them by turning them into products and businesses.
+Let's quickly go over what it is and how it works.
+Here we are in my account dashboard. These are all my studios, which are basically collaborative
+workspaces where I can organize and work on tools. And these are a list of all my tools
+and where they are. We'll hop into one of these and go over what a studio is and everything about
+it. But quickly, let's just look at how to make a Pickaxe, because you'll be spending a lot of
+time doing that on this platform. There are two types of tools, forms and chatbots. Chatbots are
+open-ended conversations, very similar to ChatGPT. The user says something, the AI says something
+back. They're open-ended, and at this point, the most familiar type of AI to most people.
+Forms are more structured experiences. You, the builder, create input fields that are either
+where people type in text or pick from a multiple choice option. Then they hit submit and an AI runs
+in the background and generates a response. We have dedicated videos about how to make both,
+but for the purposes of this video, I'm just going to run you through the chatbot builder.
+The two builders are very similar. In both of them,
+you can build your tool and on the right-hand side, you can test it.
+Let's just make this a Spanish tutor bot. Over here in the prompt tab, we're going to write
+our instructions in natural language for our bot. I'm going to make this one super simple.
+Translate what the user says into Spanish.
+Here we can pick which model we want. Open AI models, deep seek,
+cloud models,
+llama. We're always updating this list so that you can stay on top of the best models.
+You can also give it capabilities. Here users can upload files into the chatbot if you wish them to.
+You can even give it a little introduction. Tell me something and I'll translate it to Spanish.
+In the configure tab, we can change the image, generate our own, upload one, change the chat icon
+over here.
+Placeholder text and even go into some more advanced settings about token
+limits and how many tokens we actually wanted to this. We won't really get into that if it's
+kind of an advanced setting. In the knowledge tab, we can upload files into our chatbot.
+This can include files like PDFs and Word docs in addition to web pages, even YouTube videos.
+All of these will be added into our pickaxe and used via a RAG system.
+We have a whole video about that and how it works if you're interested in it.
+In the action tab, we can give our bot the ability to do things besides
+just generate text such as make PDFs, send emails, generate images, generate audio,
+even trigger basic webhooks for Make, Zapier and automation systems like that.
+We have a whole menu of actions that you can connect over here and even the ability to
+build your own if you're comfortable with a little bit of coding.
+We also have a video dedicated to actions, which is a powerful part of pickaxe,
+so I won't get too much into it.
+Let's quickly go into one of these studios and see what's inside of it.
+So here in our studio, the first thing you'll see are all your tools that are inside of it.
+The whole list right here.
+Now, I quickly want to tell you what a studio actually is.
+It's a workspace where you can build tools and group them together and very importantly, it also
+has a website component.
+Here's mine.
+It's called Shakespeare Dot Tools and it's a convenient place where I can bundle all of my
+tools in addition to some simple text so that other people can use them.
+I've even added some rules so that after five credits, they need to sign up.
+Let's talk about this just a little bit.
+Here with my three pickaxes, you'll see there's a tab called Website and my tool is either
+listed in it or unlisted.
+What that means is if a tool is listed in it, it's either listed in or unlisted.
+What that means is if a tool is listed in it, it's either listed in or unlisted.
+The tool is listed.
+It shows up in my studio's attached website.
+If it's unlisted, it doesn't show up there.
+I can still use it.
+I can still send it to people.
+It just doesn't show up there.
+It's very similar to YouTube if you're familiar with it.
+If you have an unlisted video on YouTube, people can still watch it, but it doesn't
+show up in search and you wouldn't even see it on someone's channel.
+So let's just make this unlisted really quick, which I can do by clicking here and see what
+happens.
+So if I click here and here, I can't see it.
+Just like that.
+So I click here and click on this.
+It shows it's on my list of unlisted videos.
+We'll get into the website and great depth a little bit later.
+Right now, I want to quickly show you all these tabs.
+Let's click into a pickaxe and see what's actually on this page here.
+We'll see some high level settings about it and details so we could actually switch it
+back to listed if we want.
+Edit it if we want to.
+we can click here to see a quick preview and use it and over here we have a link
+that we can quickly visit or share of other people and again this link will
+take them to the website if it's in the website if it's unlisted it'll just be a
+link directly to that tool if we want to embed the tool directly into our own
+website a third-party website or maybe a notion a WordPress site we can we just
+click this create embed button and we'll go to an embed customization screen
+where we can change all sorts of things about it what it looks like how it works
+all sorts of things that I won't really get into right now and once we like it
+we would just save it and copy the code then we can embed it to our own website
+and people can use it in the design tab we can set some high-level stylistic
+choices that all of our pages
+and studios and pickaxes will inherit here we can look at different ones so
+maybe we want to look at this quote suggestion and change the color to make
+it more pink or red we can leave it the same we can look at all different types
+of pages here even our landing page and pricing page and content pages I won't
+get into all of these here but importantly once you like them be sure
+to hit apply changes so they're saved in the users tab we can see some high
+level activity of all the activity in our tab with these AI summaries and if
+we click view more we can view the actual exchange these summaries exist
+both for form tools and chat bots it's a powerful way to make sure that your
+tool is behaving the way you want it to in the user memory tab we can create
+memories that we like traits that we want the studio to track for specific
+users for example I'm asking this studio to
+track
+specific work of William Shakespeare someone is working with so here we see
+this users asking about Macbeth and that means in future interactions this tool
+will remember that and use it to provide a more customized and better experience
+for the user it's not super logical or reasonable to use for this one the
+Shakespeare studio but if you're dealing with people things about to do with
+location or jobs or salaries or fields or industries this is a very powerful
+tool if we click on the user this is anonymized because this is an
+unlocked in user but normally you would see emails here we can actually see a
+little card about them we can see what they're doing how many credits they have
+left and all sorts of cool things in the manage user tabs we can do this and it's
+taken to the next level we can click on users and change their credit counts
+give them products for free and do all sorts of things in the knowledge base
+tab
+we can upload files into our studio files are shared and stored at a studio
+level so that all the different pickaxes can access them if you'd like but files
+are actually turned on or off for specific pickaxes in the Builder in the
+access tab we can control some settings about who can use our studio and how
+much they can use it we can make our studio public which means anybody who
+finds the URL can see it and use it
+or private which means that only people with email that have been already been
+approved will actually be able to see and use the website otherwise they'll
+just hit a sort of login wall to request access or login if we're going
+to connect collect payments we can connect to stripe here we can control
+the different uh messages that people get when they run out of credits and
+here is a very important section where we can control how much people can use it
+in the guest settings section we control how much
+guests which are users who have not bought a product yet can use the tool
+here I'm letting them use my tools for free five times then they'll have to buy a product
+let's make a product together we'll make this one called Shakespeare Pro it's going to cost
+twenty dollars and people will pay me once a month for it though I could choose these other
+options if I was interested when they buy this product they'll get 50 credits that means they'll
+to use tools 50 more times if we want we can also lock specific tools behind products so if we open
+this we'll see that currently these three tools can be used by guests that means guests can use
+their five credits on any of these three tools but let's say i thought this one was special
+i can lock it behind this tier which means guests would not be able to use it only people who had
+paid 20 for my shakespeare pro product would be able to use this tool in the settings tab you can
+control a lot of miscellaneous other settings you might think of it as the everything drawer we have
+our studio's name the profile picture the language we want it to appear in which will change all of
+the end user facing interface language whether we want it to collect history or not whether we want
+to host it in a custom domain we'll see that mine is hosted at a domain i bought shakespeare.tool
+we can add api keys if we want so that our tool will use an api key as opposed to our pickaxe
+credits and we can even inject a special code to do things like add cookie pop-ups
+track stuff for google analytics or track things for google ads and facebook ads and stuff any of
+that you can put here but now let's look at our actual website at any moment you can edit it here
+when you click this you'll go into a visual website editor what that means is you'll see
+the page right here and if we want to edit it we'll simply click here and then we can start to
+add new text here in addition to change many of the stylistic elements here if you like your
+changes just hit save i'll discard these because i don't really care about them at any moment we
+can add tools more tools for our website here in addition to folders where we can put things into
+content pages content pages are exactly what they sound like a place to put content so if we edit one
+here we could call this my content page we can edit all sorts of stuff and add new sections
+either in markdown a lightweight way to like make things bold and big and make things look
+good or html which is a little bit heavier and will let us do more custom stuff if we like this
+content page at any moment we can go and set it as our home page
+this means that when people go to our root url in this case shakespeare.tools
+they'll end up at this page currently my landing page is my home page but i could make it this if i
+want that was a high level overview of what pickaxe is and how to use it if you have questions
+i encourage you to go to the blog where we write posts or the community forum where you
+can connect with other users at the bottom of the page you'll also see things like our
+youtube tutorials and even a page to hire experts which are other pickaxe customers
+who now do work for hire
+building tools studios and even other work that is not necessarily pickaxe but related to it you
+can also talk to our pickaxe doorman which is an ai bot we the pickaxe team have made to answer
+questions you can answer most simple questions and if it doesn't know it'll just tell you to
+email us and ultimately that's the last thing you should do if you have questions email us at info
+pickaxeproject.com we're always happy to meet customers talk to them and help solve their
+problems thanks
+you

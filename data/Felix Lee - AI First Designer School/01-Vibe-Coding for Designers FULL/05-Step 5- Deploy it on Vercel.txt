@@ -1,0 +1,30 @@
+# language=en
+# probability=0.9990
+
+Okay, welcome to the final official chapter, which is how to deploy your app and go live.
+So on this part, we're going to use Vercel. There are many alternatives out there, but Vercel is
+one of the best world-class. So we're just going to go with Vercel. It is basically a cloud platform
+that allows you to deploy websites, right? So if we were to go to Vercel, what you can do here is
+to click on add new project. And you actually have already, when you first create Vercel,
+it's going to ask you to link up your GitHub as well. And you are going to see a bunch of
+sort of buttons that will allow you to import your repository. So I can import this repository
+and it will automatically create a website. But what I want to do is I want to deploy it
+directly from Cursor, right? So I will say deploy this website. So what happens here is that when
+you actually click right on deploy directly to Vercel,
+it's going to ask you for a bunch of permission. Just click tap yes. And eventually it is.
+So now, as you can see, it has successfully deployed to Vercel. So this is the URL and I can
+go to Vercel. And I can see this right now as my project setting. It's called Felix Lee website,
+just right here. But before we dive into it, okay, so this is basically creating a Vercel
+project. Very, very simple. Or you can choose to commit directly.
+So once it's connected, anything you make changes that you make on by committing to GitHub,
+it will automatically also get pushed to Vercel because it is now connected to that repo here.
+Very important to note is that this is a shout out to Cursor's team is that when you deploy your
+project to Vercel, your latest deployment will always be public, right? So it is okay for your
+personal projects. But if you build anything with real company data, you want to make sure
+that you have certain Vercel authentication. Now, those Vercel authentication is obviously
+on paid plan. So it's up to your discretion. But if it's company related or deep data related,
+please, please protect your security and data first. And there you have it. You have deployed
+it to Vercel. And let's take a look. So I'm going to see the live URL. And there you have it.
+This is a link that is shareable.
+To your friends, family, network, et cetera. It works perfect. Now it is live. And this is
+something that is not only on your local host, but anyone can access it.

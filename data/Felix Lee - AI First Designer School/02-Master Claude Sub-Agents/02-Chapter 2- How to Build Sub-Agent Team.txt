@@ -1,0 +1,142 @@
+# language=en
+# probability=0.9990
+
+Hi everyone, welcome back to chapter 2 on how to build your sub-agent team, a practical
+playbook.
+So today, let's build our expert design review panel that helps us review our design in 15
+minutes.
+So what I'm going to do is that I am going to build this entire thing on sub-agents and
+show you the power of real sub-agents.
+So let's put this user query.
+So basically, my user query would be a piece of design, a landing page design, and I'm
+going to get the design reviewer, which is my primary agent, to delegate the task to
+three sub-agents.
+Sub-agent 1, which is a UX heuristics reviewer, sub-agent 2, visual polish designer, and then
+sub-agent 3, accessibility and edge cases reviewer.
+So three main sub-agents.
+And what this does is that it's going to give me great recommendations by the end of it.
+So let's get started, right?
+So as usual, what we're going to do is we're going to go to cloud code via cursor.
+So I'm going to open a project called Sub-agent Design.
+Okay.
+And I'm going to open it.
+So we have many things here.
+So I'm going to creating our sub-agents within this particular project.
+All right.
+So I'm going to say create a.
+So what it's going to do is that we'll be creating an agent folder where all of my project
+sub-agents will live inside.
+So as you can see, it's already creating this agent.
+And now it says it created this, and I can create my sub-agent markdown files here.
+So this is how you create an agent.
+You simply just slash agents.
+And I will say create new agent and project cloud.agent, okay, generate, and it says create new agent, describe what this agent should do.
+So I'm going to go back to my Figma, and I've actually got a very simple basic prompt here for my first sub-agent.
+So I'm going to go back to cursor.
+I'm going to paste it inside.
+So what it does is that it's actually going to generate an agent from this.
+It's going to say.
+I'm going to give it a description, give it tools, you know, give it a name, increase sort of the quality of the prompt that I just put in as well.
+So what it's doing now is that it's asking me, what do I want to enable for the tool access?
+So I'm just going to say continue, basically just going to let it run by itself.
+Sonnet, that's the normal one.
+And I'm just going to say automatic color so you can assign colors to your agent so that it knows what to use.
+Okay.
+Now these are all the information UX.
+Here.
+Theuristics reviewer descriptions system prompt.
+So it's actually has a very long system promise, you can see, and I'm just going to say and the safe and right now we do see it here, right?
+So under agent.
+So apparently it's created two files.
+I'm just going to delete this one for now and I'm going to create a new another agent.
+Going to say the same one recommended going to go back here.
+I'm going to.
+agent tool which is the visual polish designer so ask me to give it the tool access sonnet automatic
+color i'm going to say enter and the last agent that we will create will be the accessibility
+agent under this project so we're just going to go back to figma and we're going to copy this
+back to agent and it's done all right okay so now we have three different agents we have
+the accessibility edge case reviewer.md we have the ux heuristics reviewer and then we have the
+visual polish designer so as you can see what it does is that it gives it very specific system
+prompt now we talk about in chapter one that system prompts are really important so it gives
+it its own specific system prompt the principle is that it gives it a specific system prompt
+should follow, checks, quality, so on and so forth. So as you can see, it
+does all of this for you. And now
+we're going to do the final thing called the orchestra agent.
+So we're going to go back to Figma and
+we will see that there is this, what we call the
+main design reviewer. And this is the primary agent that delegates the
+tasks to all three sub-agents. Now in this case, I want all of them to run.
+But let's just understand the concept of what is an
+orchestrator primary agent.
+So it is the one that goes on and delegates the task
+and you could choose to create a sub-agent that calls different sub-agents
+or you could just create it as a cloud.markdown file.
+I will demo it in just a bit. But here's when you need a
+main agent, a main primary orchestra agent
+versus no need.
+So when you do not need is when you just have one or two sub-agents
+that you just use manually for a task. For example, I'm just going to use
+sub-agent accessibility for just a quick check.
+I do not need to create one
+primary agent just for that. Now what is worth it is when you want
+to have a set of rules that is always running through one
+single primary agent. So for example, you have three sub-agents that
+should run in parallel or sequence.
+Research design code then QA. This is when you likely want
+an orchestrator primary agent that is going to help
+you dictate and delegate all of these tasks. So what I'm going to do
+is that I am going to replicate this flow of having
+a main design reviewer but on cloud MD file. So I'm going
+to tell it to create a cloud.md file so that every time I run
+and scans my design, it will always
+be using three sub-agents.
+I'm going to copy this path
+starting from UX agent to
+visual agent and finally accessibility agent.
+So it's now going to create a rule
+under cloud.md that every single time I run and scan my design
+it will go through all three sub-agents
+starting from the UX one to visual and then finally accessibility agent.
+It is creating a cloud.md file for me with all the instructions.
+And if you have not seen the vibe code for designers course,
+please take a look at it. That's where I explained cloud.md.
+It's basically a file that tells cloud what to do every time it enters
+this project. Okay. So let's see it has this rule that now says
+review pipeline. Okay. Use this. Use this trigger words. Review my design. Scan this UI.
+so and so forth so I can actually even just add in you know more things here right but we should
+not do that for now and let's test it okay page so as you can see it is connected to my Figma MCP
+I will create a totally separate new course for Figma MCP but all I need to do is just to copy
+link to selection and I'm going to say using my Figma MCP please
+I'll give you this design and give me feedback I'm going to copy the link okay and enter
+all right so now once you enter it it's going to ask you to proceed
+give you all the permissions from Figma MCP
+as you can see it's going to ask you to proceed and then it's going to ask you to copy the link
+as you can see it's getting a screenshot getting design context and all the components
+so what you can see is that it tells you I have the design it's a marketing landing page
+let me run the full review pipeline so what we can see is that interestingly it's already
+calling our first sub-Asian UX heuristics reviewer and it's going to call even more
+after that used up quite a bit of tokens and now it is going to go to visual policy
+designer review and it has this very specific prompt so it is now running a visual polish
+designer and it has moved on to the last one which is the accessibility and edge case
+reviewer and once that is done we're able to see the results and the aftermath of the entire
+review now it has all the entire analysis of the design moonshot landing page so from UX heuristics
+lots of critical issues and then it's going to ask you to proceed and enter all the permissions
+for the site you have developed in the site and then let the user navigate to the site
+through the virtual machine and you can see that they can actually check the site and
+it also says that you can also use user Спасибо to use some visual improvements accessibility
+wins as well so I might go a step further and say can you create a markdown file for
+this and also is it possible for you to directly annotate on that figma design via the figma
+MCP
+and what I'm asking it to do is to export a markdown file that will show here so I
+the Figma design via the Figma MCP. I've not tried the second one, but hopefully it works.
+Now it has exported a design moonshot review markdown folder. So with all the issues from
+visual to UX, all the way to accessibility and edge case, it even tells me the high priority
+issues that I should be resolving, right? So edge cases to handle, so on and so forth.
+Now, apparently it cannot do the Figma MCP issue. So I'm going to say,
+dev mode, help me.
+So I'm going to ask it to help me use the dev mode on Figma that can reference this document here.
+So apparently there is no way they can mark and annotate each and every comment.
+Which sounds like a great opportunity to build something on this, but it has actually sent the
+file here that everyone in the team can view under dev mode. So this, with that being said,
+we have now completed the entire sub-Asian course and module on how to build a sub-Asian team.
+Hopefully you find this helpful and let me know if you have any questions. Thank you.

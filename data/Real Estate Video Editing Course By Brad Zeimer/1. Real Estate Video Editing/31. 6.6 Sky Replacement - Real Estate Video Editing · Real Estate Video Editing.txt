@@ -1,0 +1,710 @@
+# language=en
+# probability=1.0000
+
+Alright, so every once in a while, you're probably going to have a shot that the sky just isn't popping the way that you want it to.
+Or you want to add something to it, or you want to fix something.
+And there's lots of different ways that you can go about it with photos.
+But for video, it seems kind of out of reach for, honestly, a long time.
+We're actually able to do this in DaVinci.
+Now, I'm going to show you some of the basics.
+If you want to do a full sky replacement for an entire shoot, I want to warn you right now, it's not easy.
+You're going to be doing a lot of work.
+You're going to have to work on a lot of stuff.
+You're going to have to learn a lot of new tools.
+And the tools that I'm showing you today aren't even the only tools available to you.
+However, this is going to get you started so that you can use it on a few shots if you just want to give it that little extra something.
+So, we've built out a fusion composition already that you can import and you can use.
+And we're going to talk about how you do that in here.
+And I'm going to go through some of the nodes and all the stuff that we have to use to be able to do that.
+And I'm just going to kind of give you a good idea of how you can use it on a clip that is very cooperative.
+Now, if you go and do this yourself, again, your mileage will vary.
+You will have to do some tweaking.
+This is definitely not a drag and drop kind of effect.
+This is a good tool if an agent's like, hey, you need to come back out and reshoot this whole.
+Because I don't like the way the sky works.
+If you're trying to avoid doing something like that and you want to fix it in post, this is the tool that you're going to want to learn in order to be able to do that.
+So, let's dive into it.
+So, first thing I'm going to do is I'm going to go ahead and grab in our clip that we're going to use here.
+I'm just going to go ahead and get rid of the audio so that we don't have to listen to all of that.
+I believe we already have it selected where it's actually moving.
+So, I've already trimmed the ends of the clip.
+So, right now, you'll notice you look at the sky like, oh, the sky looks perfect.
+Like, why would you?
+Why would you want to change this?
+For this kind of sky, maybe we wanted more clouds or maybe we wanted a little bit of interesting because it's just a big, like, thing of blue, right?
+And maybe we don't want that.
+Maybe we want it to look a little bit different.
+So, we want to make some changes to it.
+So, we're going to go ahead and fix this.
+Another time that we've used this is actually if we take a night sky and we want to add in, like, extra stars or extra, like, interest into a night sky.
+Because those can get pretty boring if you don't have any clouds.
+So, that's probably a better use case.
+And.
+We'll take some different skills and all that kind of stuff.
+But here, we'll jump into it quick.
+I'm going to show you here.
+I'm going to put in our LPG power grade so you can see where we're working.
+So, we can kind of see what we're currently working with.
+And when we're going in and we're changing our sky, kind of some of the things that we'll have to do in order to get that to look proper.
+So, when we're looking at this, one thing that you need to remember is that when you go to Fusion.
+So, right.
+We see our clip.
+We can see that we've got our.
+Full color grade and everything like that.
+But what you'll notice is when you go into Fusion.
+It's not color graded.
+It's not actually showing you all the color grading work that you've done later.
+So, basically what happens is you go.
+It goes through Fusion.
+And then it goes through the color page last before the output of what you're seeing.
+Right.
+So, if we're trying to replace the sky and we're stuck looking at log footage.
+How do we know that it's actually what we're doing is going to work?
+So, the very first thing that I want to highlight and I want to show you about.
+Is that when you click on the media out, you've got a new option here and you've got color grade, none, color or mix.
+So, if you hit color, look, now it's showing us the image after color grading.
+So, this is really important when we're working in Fusion and you want to see what it's going to look like later.
+Make sure that you're clicking on this.
+Because without that, you're going to be kind of flying blind.
+So, that's one thing to keep an eye on.
+And also, one thing to note here is your one and two keys.
+You'll notice on your Fusion nodes here, you've got these little dots, these blank dots here.
+I'm going to hit one and watch.
+Now, it puts my media in one in my first viewer.
+And then if I click on media out two, you'll notice the dot is on the second dot.
+Which means that we have that in our media two.
+So, you can keep an eye on what you're looking at.
+And when we're doing this sky replacement, you're going to need to do this a lot.
+So, that's why I want to teach it here.
+Now, before we do anything else, we need to actually get the Fusion comp.
+That we've provided for you guys.
+If you're watching this video right when it's kind of coming out.
+Right when we're adding it to the course.
+Just go ahead and send me a DM on Slack.
+Because it wasn't in our initial files that we shared with you.
+If you're watching this and you already have the Fusion comp in your assets that you downloaded with the course.
+You'll get it there.
+But if you don't have it right now.
+Because this is just coming out.
+Then just go ahead and send me a DM.
+And I'll get that sent over to you.
+But what we're going to do.
+Is we're going to go ahead and import our Fusion.
+And the way that we do that.
+Is we go to file.
+Import.
+And then you see right here.
+Fusion composition.
+So, you're going to go ahead and import the Fusion comp.
+Wherever you have it saved on your computer.
+Alright.
+So, now that you've got that imported in.
+You're going to see a whole mess of stuff.
+And you're probably going to wonder.
+What the heck is going on?
+Why is all of this stuff in here?
+Why do I even have to mess with any of this?
+Well, the answer is.
+Is because replacing this guy in video is hard.
+Sorry.
+But.
+But, going through here.
+I'm going to show you a little bit of how we want to do this.
+I'm going to go ahead and click my sky that I want to put in here.
+And I'm going to show you where to put it.
+So, we can kind of see what we're doing with the rest of the tools.
+We'll do that first.
+And then we'll go through everything.
+I have just gotten an image of a sky.
+That I want to use.
+Now, this image of the sky.
+Doesn't have to be an image.
+It can be video.
+It can be anything.
+Now, with video.
+You just have to make sure that the video is long enough.
+So, before we've used the time lapse of the night sky.
+And so, we ended up having to.
+Like, stretch out it.
+Stretch out the time lapse.
+Make it longer.
+And then we had to go back in.
+And like, export it.
+And then bring it in again.
+So, that we could have enough usable.
+Like, star movement.
+Because we use it for night sky.
+So, if you're going to use a video.
+Just be aware that you might have to do a couple extra stuff.
+To make sure that it's long enough for the clip that you're trying to use it on.
+So, going through here.
+I'm going to grab my image.
+And I'm going to drop it down here.
+Now, there's a couple stuff in here.
+That you'll notice.
+That when I say media in 2.
+When I drop that in.
+It says media in 2.
+You'll notice some of these nodes say media 2, media 2, media 2.
+That's to help you remember.
+That that's where this is supposed to plug in.
+Because I can't program this to actually get it to just automatically work and everything.
+So, first thing that I'm going to do.
+Is I'm going to hit 1 on media in 2.
+And what you'll notice is.
+This is supposed to be popping up right here in this window.
+I don't understand why.
+This is doing this.
+And your DaVinci might not do this.
+It might be a setting that I have set somewhere.
+But for some reason.
+It's not liking my image.
+And I have to go in here to global in and out.
+And I have to move this down to 0.
+And it suddenly magically appears.
+I don't know why it's doing this.
+I wish I could tell you.
+I wish I knew why.
+But I cannot tell you how many hours of banging my head against a brick wall.
+It took for me to figure out why the heck that wasn't working.
+So, we've got that.
+We've got our media in 2.
+So, you can see our sky.
+You can see our final image.
+We're monitoring our media out 1.
+So, you can see what we're working with.
+So, I want to go through this node graph.
+And kind of explain a little bit of what's going on.
+Right?
+So, we're starting with our media in 1.
+And it's going to 3 different places.
+Number 1.
+It's going to our planar tracker.
+We're going to use this later.
+Because our planar tracker isn't plugged into anything.
+But it's receiving information from media in 1.
+So, we're going to go into that later.
+But just know it's getting information from media 1.
+Then we also have merge.
+Where we're merging our media 2 and media 1.
+And then we're also sending stuff over here to our keyer,
+Mac control, and then eventually going back into our merge 2.
+Before we go ahead and do our media out.
+Now, that was a lot.
+We're sending that one clip to a whole bunch of different places.
+This is what's so great about Fusion.
+Is that you can take that same clip without destroying what you're going to do later.
+And utilize the original information.
+And that is why this is so useful.
+Because we can send it so many different places.
+So, that's our main.
+That's our main chain for media 1.
+Now, our media 2, our picture.
+We've got our picture coming in.
+Now, the picture that I put in is in Rec. 709.
+Or something similar at least.
+So, what we're doing is we're taking our.
+We're doing a color space transform on that Rec. 709 image.
+And we're moving it from Rec. 709 to our Sony S-Log3.
+Why are we doing that?
+It's because in our color chain.
+So, we work in S-Log3.
+We're shooting with our cameras in S-Log3.
+So, what we do with those cameras.
+Because we're shooting everything.
+Because that's how we're doing color grading.
+We want to get this image back to something that our color grading chain.
+Which is further down the chain is expecting.
+So, by converting this from a Rec. 709 image to our S-Log3.
+It's going to give us a easier time.
+A better time of trying to match the colors between the two clips.
+And so, we have better control.
+Now, speaking of colors.
+Once we have our sky.
+We can't change our sky individually in our chain.
+Unless we do it right here.
+So, what we have is a color corrector infusion.
+Now, I hate the color corrector infusion.
+I wish there was another way.
+I wish there was a way to somehow access this node in the color page.
+I wish there was a better way.
+Because the tools here are kind of terrible.
+But you do have some basic controls to be able to adjust things like your contrast.
+You can see down here.
+Your contrast, gain, lift, gamma, brightness, hue, saturation.
+And there's a whole bunch of other stuff over here.
+There's stuff that you can do to actually have an effect on it.
+And so, you can have some control to be able to try to get things to line up more easily.
+But all of that said.
+We have to be monitoring our post color grade view of our fusion clip.
+Because if we're not looking at that.
+We won't really know if it's looking right or not.
+It's very easy to like think that everything is looking good.
+And then you go into the color page.
+And you realize that your sky is completely oversaturated.
+So, this is how.
+This is why we kind of do this this way.
+So, we have that.
+The next thing that we have is a media transform.
+So, I'm taking that image.
+And I'm actually putting the sky.
+I'm lifting it up.
+Because I want to do.
+What I want to do is I want to match the horizons.
+So, if the horizon of the sky that you're bringing in is really low.
+In your overall like final image.
+What happens is the gradient of the sky just doesn't look right.
+Because if you look at the horizon like just in real life.
+Right?
+You'll notice that it gets closer and closer and closer to white.
+As it gets near the horizon.
+So, we want to mimic that.
+And so, we want to create the.
+We want to make the horizon line up with the horizon.
+So, you can get a more realistic overall look.
+So, that's what we're doing here on the transform.
+And then finally we're taking media 2.
+And we're merging it into our chain.
+Now, if we left this as is.
+It would just throw this image right on top.
+And you wouldn't be able to see the original footage behind it at all.
+And so, we have to do something.
+We have to do a key of our original sky.
+And so, that's why we're sending our media 1.
+Over here to delta keyer.
+Now, delta keyer is what you use for like a green screen.
+Or a blue screen.
+Or if you want to take a specific color.
+And make it transparent.
+So that you can input something else.
+Right?
+This is if you've been in video for any amount of time.
+Right?
+You've probably looked up how to green screen at some point.
+This is the control where you would actually do this.
+Now, instead of choosing a green screen this time.
+We're actually choosing a sky.
+We're choosing a specific color.
+Or a specific shade.
+Or whatever it is.
+Right?
+We're choosing something.
+And using that as our reference to be able to cut out the sky.
+So, that's what that delta keyer is.
+Now, there's a problem with delta keyer.
+Is when you use that to cut out the sky.
+It introduces a lot of noise into the final image.
+And let me tell you.
+We spent hours on trying to figure out where this noise was coming from for a long time.
+It's just delta keyer.
+For some reason, it just adds noise.
+So, the way that we get around that.
+Is we actually take the matte out of the delta keyer.
+We give that what the delta keyer is doing.
+And we're putting it into this matte control right here.
+And so, it's taking what the delta keyer is detecting.
+And then using the matte control to actually cut it out.
+And so, we're sourcing that original footage.
+You'll see here.
+Where we're just splitting it.
+This is just a little elbow.
+That is like.
+It's essentially the same as this media in one.
+And we're splitting it into two different places here.
+And then we're putting that.
+And we're using merge 2 to bring that back into our chain.
+And then finally, we have our media out.
+And again, because we talked about.
+We want to look at our colors after the color page.
+We have our media out set to color.
+So, those are the stuff that you need to know.
+As far as how this is working.
+We talked about planar tracker.
+Planar tracker.
+We are taking information from the original footage.
+To be able to motion track what the sky is doing.
+So, you can use that.
+And then you can import that data later in the chain.
+So that you can get your new sky to track properly with your footage.
+Right?
+And then we also have something called poly mask down here.
+It's just hanging out here below merge 1.
+Basically, what poly mask is going to do for you.
+Is help get rid of some of the data that you don't want.
+And hide it from other parts of your image.
+So that it's not making your whole clip look funky.
+By putting the sky in.
+Like somebody's t-shirt.
+Or on the cement of the house.
+Right?
+If you want to mask out where the sky is going.
+Poly mask is where you'll do it.
+And then you would take the output of this.
+And put it right into this blue section here on merge 1.
+So, we won't go into that today.
+But just know if you need extra control.
+This is where you would do that.
+So, let's go through our whole chain here.
+And let's kind of get this set up.
+So, we've brought in our sky.
+I'm not going to do anything with any of the moving.
+Or the color correction.
+Or anything like that.
+Until I get my key set.
+So, I'm going to go ahead and click on delta keyer.
+And I've got this there.
+I'm still monitoring the out.
+So, what I'm going to do.
+Is I'm going to take my background color here in delta keyer.
+And I'm going to drag it.
+And you'll notice.
+Look.
+As soon as I drag it.
+I'm starting to pick which colors I'm wanting to replace with the sky.
+So, I'm going to go ahead and do this here.
+I'm going to go around and see which one looks best.
+I think.
+Right about here is good.
+That will give us a pretty good look.
+Now, what you'll notice is.
+The matte is really good.
+Right away.
+It seems like we've gotten a really good result.
+And that's because of the sky on this specific clip is very uniform.
+We've got a very nice clear color that we're working with.
+But, you'll see a problem.
+That right away is like this sky looks ridiculous.
+Here.
+And if we look at our none.
+If I switch over to none.
+So, that we're looking at our original color.
+And I'm going to log.
+If I look at it here.
+The sky doesn't look that bad.
+Right?
+It looks pretty normal.
+And that's the power of hitting this color button.
+You can see that.
+No.
+I don't actually like the way the sky works.
+That the sky looks.
+Right?
+So, I'm not doing anything to adjust my mask right now.
+I'm not doing anything.
+I'm just looking at the color.
+And I'm like.
+I don't like the color.
+And usually.
+Kind of.
+Some of the stuff that we're going to actually do.
+To like fix this.
+Is going to be over here.
+I'm going to maybe.
+Brighten that up a little bit.
+There.
+Saturation is a huge thing.
+It just really doesn't like it.
+Now.
+That looks a little bit more.
+That looks a little bit more.
+Realistic.
+Right there.
+I'm just going quick and dirty here guys.
+I'm just.
+Doing a little bit.
+To show.
+Kind of what this tool can do.
+I would probably spend a little bit more time dialing in this guy.
+So, it would look right.
+But you can see quickly how.
+You can.
+Get a much more.
+A much more pleasing image.
+Than what we were first starting with.
+Right?
+So.
+That's what we got here.
+We've got a pretty good matte.
+Now I want to.
+I want to go ahead.
+And look at our.
+Our key here.
+So I'm going to go ahead.
+And click on matte.
+So we can adjust our matte.
+And I'm going to.
+In the view mode.
+I'm going to go ahead.
+And click matte here.
+And then I'm going to make sure.
+That I'm going to hit.
+One.
+So we can look at here.
+So now you can see what your matte is.
+So.
+What we're looking at.
+All the black.
+Is.
+Passing through.
+All the white.
+Is the stuff that's being cut out.
+And this is of the.
+Original.
+I'm sorry.
+The opposite.
+Of what I said.
+You get the idea though.
+The black.
+Is where we're going to be putting the sky.
+That's where.
+All of the information.
+From the sky.
+Is going to be.
+Pushed through.
+But you'll notice.
+That we have a lot of white.
+Which is good.
+Then we have some gray.
+We've got some gray.
+In the.
+In the water here.
+We've got some gray.
+Over here.
+On this bench.
+Right here.
+Same with the sky.
+In here.
+It's actually cut out.
+And so.
+If you want to adjust.
+Your threshold.
+You can.
+Do some of this.
+And you can have.
+This.
+Greater control of.
+What is.
+And isn't.
+Considered your sky.
+And you can do stuff like.
+This here.
+You.
+That.
+We can guarantee.
+That we're not getting anything.
+Down there.
+You can have.
+So.
+You can restore.
+Some of your fringe.
+You've got a rotor dilate.
+Do you want to make.
+It a little bit bigger.
+A little bit smaller.
+What that's really good for.
+Is if you have.
+Kind of like.
+You can.
+Do something.
+To fix that.
+Now.
+One thing.
+You should know.
+With sky replacements.
+Is the more.
+That you have.
+In focus.
+The easier.
+Sky replacement.
+Is going to be.
+If your background.
+Is blurred.
+And you're trying.
+To do a sky replacement.
+It's good.
+You're going to have.
+To really mess.
+With this.
+A road.
+Dilate.
+Setting.
+A lot.
+In order.
+To get that.
+Blur.
+To look.
+Realistic.
+We are.
+Looking.
+Pretty good.
+Here.
+I'm pretty happy.
+With how.
+That's.
+Working.
+Now.
+The last thing.
+That I want.
+To do.
+Is that.
+I want.
+To actually.
+Track.
+The sky.
+Because.
+Yeah.
+The sky.
+Is not.
+Moving.
+A whole.
+Lot.
+And honestly.
+If we look.
+At the.
+Original.
+Sky.
+It's a little.
+Bit.
+Of.
+Sideways.
+Motion.
+I wouldn't.
+Need.
+To.
+Track.
+It.
+So.
+The way.
+That.
+You're.
+Going.
+To.
+Do.
+That.
+Is.
+You're.
+Going.
+To.
+Track.
+Something.
+Now.
+You.
+Can.
+Do.
+A.
+Sky.
+You.
+Can.
+Guarantee.
+That.
+The.
+Sky.
+Is.
+Going.
+To.
+Move.
+More.
+Realistically.
+So.
+That's.
+Something.
+That.
+You.
+Want.
+To.
+Look.
+At.
+You.
+Want.
+To.
+Look.
+At.
+Something.
+In.
+Your.
+Sky.
+So.
+What.
+I.
+Do.
+Want.
+To.
+Show.
+You.
+Is.
+That.
+From.
+This.
+After.
+You.
+Do.
+Your.
+Tracker.
+After.
+You.
+Do.
+All.
+That.
+You.
+Can.
+Hit.
+This.
+Little.
+So.
+That.
+If.
+You.
+Need.
+To.
+Use.
+It.
+Or.
+If.
+You.
+Don't.
+Use.
+It.
+Whatever.
+It's.
+Just.
+Hanging.
+Out.
+There.
+Ready.
+To.
+Go.
+That's.
+Why.
+We.
+Built.
+It.
+This.
+Is.
+A.
+Way.
+To.
+Replace.
+The.
+Sky.
+That's.
+The.
+Way.
+That.
+We've.
+Done.
+It.
+We.
+Don't.
+Do.
+It.
+Too.
+Often.
+But.
+If.
+You.
+Have.
+A.
+Shot.
+Where.
+You.
+Like.

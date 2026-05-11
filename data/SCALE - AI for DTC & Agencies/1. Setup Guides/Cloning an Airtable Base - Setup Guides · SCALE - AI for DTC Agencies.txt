@@ -1,0 +1,42 @@
+# language=en
+# probability=1.0000
+
+All right, so super quick video here, but this is an important one.
+I'm going to show you how to duplicate an Airtable base
+because in a lot of our AI automations, we're going to be using Airtable.
+I will have a nice template set up for you,
+but you need to get that template into your account.
+So let me show you how to do this with an example Airtable base.
+So here is a TikTok flow that I'm working on.
+And in this example, you want to copy this Airtable base to your account.
+So the way that you can do this,
+and I'm going to just copy this link address like that.
+You can definitely click this to open it up in a new tab,
+but I want to use a second Airtable account here.
+So what I'm going to do is take that link.
+I'm going to paste it into my browser.
+And now what this is, is a view only version of my Airtable,
+but you don't want to do that.
+You want to create a copy of this.
+So then you can go in there and edit things.
+So the way to do this, to get it into your account is come up to this drop down
+and then select these three dots and then select duplicate base.
+And here you can rename it if you want,
+and you can pick the workspace where you want to duplicate this.
+Don't worry about the records and comments.
+The ones that I give you shouldn't have any records in there.
+You can just leave that on.
+And now when you click on duplicate base,
+it's going to create a version for you.
+To now use in your automations and inside of N8N.
+So it's creating that duplicate version right now.
+All right.
+So it's done.
+And now when I open it up, now you can see, I don't know if you noticed,
+but the URL changed.
+Okay.
+So now this is your own base and you should be able to come on here
+and actually make edits.
+Okay.
+So this is now your version of the Airtable database that we're using and are
+in our automation, but that's how you make a copy of my Airtable into your account.

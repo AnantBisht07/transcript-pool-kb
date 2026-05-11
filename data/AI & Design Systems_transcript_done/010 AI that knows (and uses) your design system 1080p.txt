@@ -1,0 +1,1363 @@
+# language=en
+# probability=0.9946
+
+Welcome to the webinar on AI and design systems.
+I wanted to start with a little bit about my experience
+prompting and using AI.
+This is pretty much an image of what it's like most of the time.
+I think I put in the perfect prompt.
+I've added the relevant files into context
+and the output still looks like a dog's breakfast.
+And I don't know why, right?
+Everything that I know about the coding,
+about AI companies and LLMs,
+it's that the coding is like the battleground
+for these LLM labs.
+And so the industry at large is trying to figure out
+how to improve code quality.
+And I myself have discovered
+that there are just a bunch of wrong answers.
+As developers,
+I think we all have a lot of questions
+and I think we all have a lot of questions.
+And I think we all thought LLMs would speed us up,
+but more often than not,
+it feels like prompting is more cumbersome
+than actually just doing it ourselves.
+Did you prompt that?
+Right?
+Because if so, it did a great job.
+Great for this slide.
+So, hey everyone.
+My name is Dominic.
+I'm the co-founder of Chromatic,
+the company behind Storybook.
+We're here today to talk about combining AIs
+and design systems.
+And I'm just thrilled to bring TJ up on stage,
+who's joining me.
+He's the founder and CEO of Southleft,
+a design systems consultancy
+that I've worked with folks like Stanford
+and Caterpillar and PetSmart.
+TJ, do you want to say a couple of words?
+Sure, yeah.
+So my name is TJ Petrie.
+I live in New Orleans, Louisiana.
+I've been running Southleft for going on 14 years now.
+And the better part of a decade
+has been pretty much focused solely on
+design systems and enhancing design systems
+and working with design systems teams
+and augmenting teams for product acceleration
+and all that good stuff.
+Our primary focus is on front-end design and development.
+And yeah, it's been a super exciting last year or so
+with all this new AI advancement technology.
+Thanks so much.
+And yeah, we're going to see a lot more
+from Southleft and TJ in just a moment.
+But before we begin,
+let's talk about what's inside,
+what we're going to show in this webinar.
+First of all, you're going to see
+connecting your design system to an LLM,
+generating UI that's on brand with your actual components,
+prototyping fast without sacrificing quality.
+And all of this will be through the lens of a live demo.
+And during the demo, don't hesitate to ask questions again.
+So as we all know, LLMs can generate code fast.
+But without your design system's context,
+the results are actually pretty unpredictable.
+And for me, they're kind of unusable.
+A design system, just to recap,
+is a living showcase of your organization's blessed patterns, right?
+And even though LLMs have trained on billions of lines of code at this point,
+they don't really know anything about your operational context.
+And your operational context is the thing that ensures the code actually gets shipped.
+So at best, in the old way,
+you ended up with generic output, right?
+Not super useful and not super different than any kind of template
+that you could have pulled off the shelf in the past.
+What you want is for the LLM to use your blessed patterns
+from your design system.
+And we're going to use an MCP server today to connect the two things.
+Here's a high-level approach that we're going to showcase.
+So first, Storybook as a system.
+A system of record for your components, stories, and documentation.
+MCP as the vehicle for supplying context.
+And finally, LLM for code generation.
+In this case, I believe we're using Cloud.
+So I'm going to hand the mic over to TJ now to get into it.
+Don't hesitate to ask questions,
+and we'll raise them during the demo
+and afterwards during the dedicated Q&A.
+TJ, yeah, you have the floor.
+Thank you.
+So before I screen share,
+I can just kind of give you a little background info.
+We do a lot of exploration with AI and just different, like,
+AI-infused workflows and products and tooling.
+And I think one of the main things that brought us here
+was a lot of the work that we're doing with the various abilities
+or capabilities that MCP has, for those who haven't heard about it,
+and the capabilities that we have in terms of, you know,
+what we're doing in terms of, you know,
+what we're doing in terms of, you know,
+what we're doing in terms of, you know,
+for those who aren't aware, model context protocol,
+ways for AI to consume information similar,
+not very different from the way APIs work,
+and then all of the different ways that we kind of inject
+that technology along the workflow that we mostly work within,
+which are design system workflows.
+Specifically, one of the things that led us to this conversation
+that we're having right here was almost like a,
+it was like two things that had happened.
+One,
+was we started to dabble in using,
+we're always using like AI agents and AI clients
+that had agentic capabilities to be able to kind of help us scaffold up our code.
+And that was great.
+And we were using a disable tool to help generate component data
+based off of some YAML files and things like that.
+And then we moved on to this thing that we called Figma Bridge,
+which is a VS code extension that used your personal access token to Figma
+and a link to like the canonical source component.
+That brought down like a JSON payload,
+which made it easier for the agent to read and understand
+how to assemble these components.
+Then came along the Figma MCP,
+but not the official MCP.
+It was like a community driven MCP.
+Now I think it's called Framelink
+and chatted with the person who created that.
+And that actually worked for us really well.
+To me, that was like what eclipsed like,
+okay, wow, now this is starting to like really get real
+because the quality of the code that it was producing was really legit.
+And then at the same time that was happening,
+we were having a lot of these conversations
+with a lot of different projects that we take on.
+And a lot of those conversations happen around,
+or at least like the parts where there's like a gray area
+when it comes to negotiating price on a project
+comes around like the recipe or higher level organism area
+where people want to see more templates
+that are assembled using the components
+that have already been created.
+And sometimes it's hard to price those things
+because like people want to see something like a job board.
+And it's like, all right, so job board,
+it's like one template, sure.
+Maybe it's just like a recipe
+where maybe there's no header and footer or something on it.
+And then they want to see it with like very little data
+or they want to see it like very densely populated
+with lots of pagination and exposed filters.
+And it's like, well, technically that's one thing,
+but maybe it's just like variations of one thing.
+And the components are already there.
+It's like, it's not really difficult
+to scaffold this thing together,
+but then we don't want to get carried away.
+And one thing leads to another thing.
+So that led us to build this product network,
+what we're calling Story UI.
+And Story UI was a way for us to say,
+okay, we were already dabbling in all this MTP technology
+and we're a team of senior front-end developers.
+So what's stopping us from leveraging this technology
+and doing something on our own?
+So we built it for our purposes.
+Just to be able to like,
+so I can go into a design system
+and then just kind of scaffold these things up together
+and see what we can do with them.
+Originally, it was mainly built to do things
+like card components and a lot of story inventory.
+Because if you've ever built like a date picker
+and you have to build like every version of a date picker
+and like how it works.
+And it's like, it's a significant amount of work
+that goes into building every story and every variant
+for all of the different ways
+that some of these more flexible components
+should be displayed.
+So Story UI was the easy way just to go,
+all right, let's just rattle off all these stories
+and we could do it within 45 seconds.
+So the variations can blow out the scope for sure.
+Yes, yeah.
+It's such a huge task and people don't underestimate it
+even for like a button, right?
+But to the worst.
+Hundreds, thousands of variations.
+But to the worst offenders,
+because people always want to start design systems with buttons,
+even though like buttons are arguably
+one of the most complex things to build in a design system.
+It has the most variants and states.
+And properties to go along with it.
+So anyway, without further ado,
+I'll share my screen.
+And I'm going to be brave and I'm going to share
+like my whole screen.
+So apologies if I have focus mode turned on
+so no notifications that pop in.
+Let's see.
+So this interface is Story UI as you would get it
+if you were to download it today.
+It's available.
+TJ, you might want to zoom in a couple notches.
+Zoom in on this?
+Yeah.
+Like that?
+Like a command plus, yeah.
+Great.
+I hope it doesn't break anything.
+Okay.
+It should be all right.
+So Story UI is a node module that you can install
+into any Storybook capable,
+any Storybook environment,
+any environment that has your components
+and Storybook installed in it.
+Let me give you just a quick rundown
+of what the process looks like.
+So this is just a mermaid chart.
+Once you...
+Can you zoom in on this too, by the way?
+Yeah.
+I will get some requests in the chat.
+Is that good?
+Yeah, I think so.
+Okay.
+So this is just a standard node package install.
+So npm install Story UI.
+And then the Story UI installs.
+Then there's this interactive setup
+where you just do npx story-ui-init.
+And that's going to do a couple of things here.
+So that's going to detect the design system
+that's in there.
+There's ones...
+It detects popular ones.
+So like Chakra, Ant, Material, Mantine.
+I want to say one more.
+There's probably another one in there too.
+And if not, then it'll detect your directory structure
+looking for...
+Right now, this is React specific.
+So it looks for certain file extensions.
+And it also works with, obviously,
+custom design systems as well.
+It installs this configuration file.
+So this configuration file kind of looks like this.
+It's just some data that's specific to your setup.
+And copies the Story UI component.
+So this is like the Story UI interface
+that it copies as a story in Storybook.
+Generates an environment file.
+Updates the gitignore to ignore that environment file
+if it isn't ignored already.
+And then it updates your package.json.
+So once that configuration is complete,
+you go ahead and add your Cloud API key.
+And then run...
+npm run Storybook with UI,
+which will do two things.
+It spins up your Storybook dev environment.
+And then it also spins up the MCP server.
+The MCP server is this.
+I could show you how this will work
+when we start generating stories.
+I like to run them separately
+because I like to see the logs
+that the MCP is spitting out
+because it gives me a lot of indications of
+where it's running into errors,
+where it's having component issues,
+where it might be hallucinating on some markup,
+or any errors that I see,
+it's going to come out in this verbose mode
+that I have in the CLI.
+And yeah, so once this...
+And then this will spin up your dev instance
+and then you get this,
+which means you can just start prompting away.
+So that's set up.
+That's the story behind it.
+And then let's get to creating some layouts.
+What I like to do early on is just kind of warm up.
+And I like to go with the...
+I have a couple of prompts
+and copying and pasting from over here.
+I like to start with
+just like the inventory way of doing this.
+And this is something like
+generate all button variants on one page.
+So this is a pretty quick...
+The more complex the component that you're prompting,
+the longer it's going to take.
+I want to say under the hood,
+this is using Clod Opus 4,
+but you could put any API model in there to mess with.
+And then here's all the different button variants.
+I should mention the design system
+that I'm working with in here is Mantine.
+I like it because it's comprehensive
+and it's kind of like a one size fits all design system.
+Ant is great at this too.
+But I'll show you later on
+another design system that we're working with.
+That's a custom design system.
+This was originally on our internal design system, Altitude,
+which is a web component based design system.
+And we were using it on our React wrapped version of it.
+So here's all the button variants.
+And they're all working.
+Working in interactive.
+And yeah, so this is a good way.
+And if I asked it to,
+instead of putting it all on one page,
+I asked for it to put it all on one page.
+If I didn't,
+then it would generate it as specific individual story variants.
+So I'd have a long line of other links down here to click on.
+So TJ, real quick.
+First of all,
+if you don't mind zooming in a little bit more,
+there's some folks in the chat.
+Yeah.
+I was just going to question that.
+Second of all,
+you mentioned Mantine as the design system
+that you're pulling in as the reference point
+for these buttons and for the story generation.
+Can you talk about how you're doing that?
+Yeah.
+So it's a node package.
+So I NPM installed Mantine.
+And Mantine core, Mantine tokens, Mantine icons,
+all of those pieces.
+So all of that exists in node modules directory.
+Part of the...
+We have a function in story UI
+that's called enhanced component discovery.
+And it does a full search of certain directories
+that are by default.
+But then you can also, in the options,
+set up the directories that you want it to search.
+And it'll go and find those particular components,
+save them to...
+The MTP is what stores all the information
+and all of the data associated with it.
+So it has an awareness of all of the props
+and everything that's associated with each one of these components.
+It might help to see...
+So this is a story that's generated.
+So if we go in the actual story that it generated,
+which is button variance.
+So if I open this and make it a little bigger,
+you can see that it's using a stack component,
+title component, group component, button component,
+and all the different variants that it detects.
+Yeah.
+And so it's giving it a title order.
+It's using the properties for the title.
+Yeah.
+And so on and so forth for each one of these.
+So the button is from Mantine.
+Is the title and the group and the stack
+also from Mantine as well?
+Yeah.
+It uses the components of the design system
+to assemble the layouts,
+even if it's like an inventory type layout.
+Right.
+That's cool.
+And so let me get this right.
+You have store UI.
+That's an NPM package
+that has a bunch of functions
+or ways that you can...
+provide references to the design system.
+When you run store UI,
+it creates an MCP server that includes that context.
+And that MCP server is the thing that,
+I guess,
+store UI proxy and cloud is talking to.
+Is that right?
+Yeah, pretty much.
+So this is the MCP server.
+And I send it a query.
+And let's see.
+Trying to find out where it started.
+So here's where the story generation
+that I just did started.
+So it's saying it's a validation successful.
+Cloud's run will find a response.
+And then it starts to assemble.
+It does a component discovery
+because it does this check in real time.
+So if I added more components to it,
+the purpose of this in the beginning
+was to have it happen in real time
+because we were constantly creating components
+for these projects.
+So like two to three of them a week,
+we would...
+We would be working with.
+And then we wanted to make sure
+that we were able to generate layouts
+that included any of those new components.
+Yeah.
+So it was important that we get them right away.
+So when you run that prompt
+is when it just rechecks and reindexes and caches it
+and on the MCP server.
+And then it goes through
+and then it looks at this.
+This is something we could talk about in a little bit too.
+It checks the documentation.
+We have a docs directory
+where optionally you can add your documentation
+if there's a certain way that you like to use tokens
+or if there's best practices for things like layout,
+like I prefer flex over grid
+or if there's components that do similar things,
+but you want one to prioritize over the other one.
+Typically that would be somewhere in your documentation.
+Right now, Mantine doesn't need that
+because it's so well designed and well put together.
+So this is just...
+I didn't put any documentation in there.
+And then there's this considerations file,
+which is like your last line of defense.
+So like your considerations file would be things like
+in instances where your AI is starting to hallucinate on stuff,
+like maybe it's not using subcomponents correctly
+or maybe it's using emojis in place of icons.
+So this is where you would say,
+hey, I saw you using emojis.
+Let's not do that.
+Like, let's make sure that we're using,
+you know, the React icons
+or whatever library you have in there.
+Right.
+And then, so it goes through it.
+Hey TJ, just one quick question
+that might clarify something.
+In this demo, you're using Mantine.
+Do you have to use Mantine?
+Can you use any design system?
+It seems like there's some clarity needed there.
+No.
+The one I was going to show later on,
+this is Workday.
+Workday's Canvas kit.
+So that's a publicly accessible design system.
+You can grab it from NPM.
+And I installed that one.
+And then this is me just doing the same thing with that one.
+It does have more documentation that I add to it
+because the way it works,
+the way Workday's Canvas kit works,
+there's very specific ways
+to include the icons and tokens.
+So I added that all into the considerations
+and the documents
+so that way it knows how to create these things.
+Spacing was an interesting thing
+on the Canvas kit design system.
+So it was important that I put in some considerations
+for default spacing
+for things like vertical spacing
+and horizontal spacing.
+But yeah, so this is a very similar thing,
+except it's not like a custom
+one-size-fits-all design system.
+This is one that's very much specific
+to the products that Workday creates.
+And it works with that just as well.
+All right.
+So then a couple follow-up to that.
+All of those are React projects?
+Does it have to be React
+or is that just what you're comfortable with?
+It's React right now.
+Okay.
+It's my number one priority ticket
+to address to make this available
+for Angular and Vue and Svelte
+and other.
+It's just React is the one that right now
+most of our projects are React-based.
+And so we built this as a tool for us
+and for the clients that we serve.
+But ideally, I want to move into
+making this more available to others.
+But I've actually gone in another direction
+where I've been doubling down on it more
+and building more features into it.
+So it's been a fun ride
+and it's been a great experience.
+Just to watch its evolution
+and all the different things
+I've been able to incorporate into it.
+So yes, I do want to extend it
+to other libraries and frameworks
+and it is on the roadmap.
+Okay, cool.
+Thank you.
+Yeah.
+What else?
+So I guess I had planned
+that just like going through
+and showing some like neat things
+that we do with generations
+and then kind of taking through
+some of the things
+or some of the other neat things it can do.
+So like inventories are great.
+That's a nice thing to do.
+But sometimes you want to see like things
+like tabbed interfaces have interaction.
+So this is something that we can use.
+I'm saying show tabs with underlined pills
+and default variants.
+And then this could do something like this
+where here's different versions
+of these interfaces.
+And these are all active
+and it just took about 30 seconds
+to put that together.
+And then if I look under the hood
+at what it created,
+I can go into this tab variant.
+You can see that it's using tabs,
+tab list, tabs tab,
+and then given the title value in there.
+But this is the actual component code
+that it produced.
+Right.
+That's really cool.
+So far you showed like inventory
+of like buttons and tabs
+these are based on like existing components
+that are documented
+or that are like from Mantine
+and you're expressing the total totality
+of like their APIs.
+Yeah.
+Let's have some fun then.
+So let's build some layouts.
+So I'm a sucker for a good card component.
+So I'm going to say generate three cards side-by-side
+one with an image title description
+one with just text content
+and another one with a header footer action.
+That's three buttons or actions.
+So it's probably going to put some buttons in there.
+And I said make the content Taylor Swift related.
+And then here it is.
+So here's all about Taylor Swift.
+Sometimes I get these broken images.
+To fill in these images,
+I'm using pick some,
+which is like a free image thing.
+So sometimes I have to refresh it.
+So I fill it.
+There it is an actual image.
+And then here it is three different cards
+with the content that I asked for.
+And then with the call to action buttons here,
+got some tour dates and some Taylor Swift stats.
+So it's cool that not only can you actually generate
+component structures or inventory,
+you can also dictate the content that goes into it as well.
+So if you're doing QA things like
+I want to know the character limit
+that's comfortable for a card,
+then you can say generate a card component
+with an image, a title, a deck,
+and then make that deck be 16 paragraphs
+or something like that,
+or load it up with button groups.
+And then just to see the way it works.
+So it really has a limit with this kind of stuff.
+It's really cool.
+So what you're doing here is like you're extrapolating
+from the design system that you've already provided
+and asking to do different things
+that generate new variations
+that have not existed in this design system before.
+Exactly. Yeah.
+So a lot of it is just iterating,
+like it's about proof of concept testing.
+So product owners, project managers, designers,
+before they even think about bringing this into Figma,
+they might want to just noodle over it
+and story UI to see if it's something
+that they even want to consider investing any time
+in design with,
+or what it generates might be great,
+just out of the gate.
+And then you might want to just send that story
+over to a product engineer to, like I said,
+let's put this in a ticket somewhere.
+So that was a three card layout.
+So let's do something a little bit more robust.
+Also want to mention that this is,
+the more riskier I get with these layouts,
+the more error prone it might be.
+So I haven't had any bad things happen with it yet,
+but also this is a live demo.
+So these are usually prone to having things happen.
+So right now I'm asking you to generate
+a Kanban style dashboard with backlog ready
+in progress and done.
+That's like a pretty tricky one.
+If I asked ChatGPT or Claude just to do that myself
+without this, I would get,
+I'd probably get a much, much worse result.
+It nailed it.
+I mean, I could probably say,
+maybe a little more metadata in here,
+but it looks like a Trello board.
+Yeah, it's fantastic.
+But I think it did a pretty good job.
+Obviously they're not draggable.
+There's no draggable components in the system.
+But if they were,
+if you had that ability to, you could.
+So I do want to show another feature of this
+that helps tie it into,
+kind of takes it away from the,
+the interface of Storybook.
+Not that we want to get away from it,
+but the power of the MCP part
+is that the MCP doesn't have to live inside of Storybook
+or live inside.
+It doesn't have to necessarily just be tied
+to the Story UI, Chat UI.
+It can be used anywhere where MCP clients are available.
+So Claude code is one that you could use it on.
+But then if this product is,
+if this feature is mainly used for,
+or should be used by people who probably don't have
+code editors or,
+or command line terminals available to them,
+then the low hanging fruit for this is,
+is Claude desktop.
+It's a, you just download it.
+You can plug in the Story UI MCP in there.
+It's a very minimal configuration to get it set up.
+It's like two lines of code.
+And then you could prompt away at it.
+So I can ask it,
+is Story UI available to you?
+But do you mind zooming in real quick?
+Oh yeah.
+Can I do that in here?
+Yes.
+Oh, it doesn't say,
+it doesn't have,
+I wonder why it would be saying that.
+Yeah, it was,
+I was having some issues with Claude earlier.
+Let me just,
+if this is what was happening,
+it was,
+it would never stop the query.
+I would have to stop it.
+I would have to start a brand new one.
+This happens all the time.
+It's a live demo thing.
+I get it.
+Oh, absolutely.
+Well, it was happening.
+I tested it right before I got on here.
+And then I said,
+maybe it'll fix itself after I quit it.
+But let me just give it a shot.
+Use Story UI to create a basic card component
+with a image title and call to action.
+A lot of people in the chat are,
+are corroborating that the Claude
+is,
+is the guy who created the card component today.
+Oh, here we go.
+Yeah.
+I saw there was a Anthropocad,
+something.
+So anyway,
+it's found it.
+So,
+oh, there it is.
+So it's something going on.
+Oh, so this isn't me.
+This is the Figma dev MCP servers is being buggy,
+but I'm not using that right now anyway.
+So I think that's fine.
+So just to show you what it's doing.
+So I just said,
+create a basic card component.
+I hope everybody can see this.
+Create a basic card component with the following.
+I just said this,
+and then it goes ahead and does this.
+This is using Opus four.
+And then,
+and then the beautiful part about this is that story UI,
+chat UI on the storybook interface is kind of a one way street.
+It's like I can prompt it and then it'll be like success or fail.
+And then I can say,
+all right,
+we'll iterate over it and make this,
+do this thing this way.
+And then it'll do a full pass on it.
+The way it does the full pass is it passes in how the MCP or the AI
+interpreted what the layout should be.
+Both on top of whatever the,
+whatever the next prompt is.
+So the odds of you getting a slightly different variation are,
+are it's,
+it's,
+it's minimal depending on how different the,
+the,
+your prompt is or what it is that you're trying to make different.
+But the beauty with this is that it's a two way street.
+I can keep talking to it.
+Usually if it wasn't,
+if it wasn't continuing to do this here,
+I can keep talking to it.
+But even if I press the stop button,
+it doesn't seem to stop.
+But it did generate a card.
+So here's the car that it generated.
+And then it went a little extra and it grabbed along with a different
+image,
+which really doesn't matter,
+but it also changed the button variant.
+And then it gave me this little compact version,
+which I think is cute.
+So that's fun.
+And so I wanted to show how we can iterate over this stuff and how
+it has complete awareness of the story ID in here.
+So I can iterate over it endlessly and I can delete it.
+I can generate it.
+I can create a new one if I wanted to,
+but I can't,
+I can't get it to stop the,
+I can't add another prompt in here.
+I want to say like add two call to action buttons,
+but I can't enter them.
+Yeah.
+While,
+while it's like loading,
+we had a question from Chad just to confirm,
+like,
+where does it create the story?
+I think you,
+you showed it really quickly in,
+in cursor earlier,
+just the file system.
+Maybe you can take us through like,
+Hey,
+where's the image in CTA?
+Where is that?
+Where's the story actually living?
+It's in a,
+so in the initialization,
+in the process of getting it set up,
+it has a,
+a path where you want to put it.
+So it's in stories.
+And then I create a directory called generated and it puts them all in
+these generated,
+but you can make it whatever path you want.
+When do you,
+when you initialize it.
+So,
+so it is updating your source code then it is.
+Yeah.
+So it's like dropping a file in a story in a generated directory.
+Yeah.
+Yeah.
+I think it might be wise to pause and handle some Q and a for a
+little bit.
+It's stacking up quite a bit.
+And so I I'd like for it to inform the rest of the demo,
+if that's okay.
+Well,
+so it looks like I got,
+so I had to restart on Claude.
+I want to show this part.
+So this is me updating the story.
+So it found the story.
+And then now it's,
+it's going to do the part where it updates it.
+And then this is the,
+this is the story there.
+And then you saw it happen in real time.
+So it just updated and added two in there.
+Yeah.
+And then it tells you what it did,
+but like,
+man,
+what a time for Claude to be having issues.
+So this isn't my fault.
+Everybody could see that.
+Maybe some other people experiencing it too,
+but I love how it gives you like an explanation of what's going on,
+which is great.
+Yeah.
+I'll stop for some questions.
+Yeah.
+That'd be great.
+And I do just want to say the Storybook team right now is working on a
+Storybook MCP server.
+And one of the specific things,
+the abilities that we're building in is making it so that your,
+your LLM can report back a working story URL,
+like consistently.
+So there can like close that feedback loop a little bit because how
+Storybook generates those URLs is a little bit of like a black box.
+And so we're,
+we're exposing that.
+All right.
+One of the questions is just kind of general.
+Do you have any thoughts about this?
+Security concerns of MCP?
+Like somebody who's trying to use it for their,
+their work and they were told to stop because it could like inject
+things into the prompt,
+which could produce malware or take over a machine or whatever.
+Security concerns about the MCP.
+I don't not for this,
+because this is a custom MCP that,
+that,
+that we created.
+So it's not like we're using anything off the shelf for this.
+So I'm aware of all the functions.
+That are available in the MCP.
+And the only external connection is the cloud connection.
+So it's the anthropic API.
+Connection.
+And then we do like,
+in terms of like what's coming back,
+the MCP gives us like it's logs.
+Of what comes back.
+So I kind of.
+I have a good idea of.
+What's being sent and what's being communicated to cloud and to give
+it enough.
+Information about the components to be able to properly solve the
+problems.
+And then we can then.
+To properly select and choose the ones to create this layout based
+on the prompt.
+Yeah.
+So I imagine it's similar to other things.
+Where like.
+The server being open source is a huge boon where you can go look
+at the code yourself.
+You can know exactly what it's doing.
+Yeah.
+Yeah.
+It's all available.
+Okay.
+Another question completely different is.
+How does the quality of the design system in Figma.
+Relate to the quality of the output?
+Like the generated code.
+That's a, that's a great question.
+And there's a, there's a, this in the, the flow of the,
+the way that we envision a lot of this.
+AI and if you use design systems.
+Working is.
+It's all about context.
+And we try to stress as much as we can.
+Putting in.
+As much time and effort.
+And, and eyes.
+Into the source of truth, which.
+If we would all agree that Figma is that source of truth.
+Then really.
+Understanding the metadata and properties panel.
+Ensuring that descriptions are added to the components and then the
+variants.
+What we want to do moving forward is try to give the AI as much
+context as we possibly can to help make better informed decisions about
+how these components should be laid out and what the intended structures
+that these components are.
+So like we say the words.
+Purpose and intent.
+So we can leverage those description fields to pass that information
+through something like a Figma MCP into your code base to further.
+Educate the AI to determine how the code structure should be created.
+And so like the, the AI, there's some other things that we do to kind of
+outside of the context of this call, but when you're leveraging something
+like the Figma MCP, there's all of the information that it's gathering from.
+The component that you're pulling into your code base.
+And then it's also referencing other components in your code base to look
+for things like.
+Coding methods.
+Token structures.
+So what we do normally with our prompting is we'll give it a token path
+to understand where to find those tokens.
+So that way it, it, it saves on a couple of there's two tokens here.
+So there's design tokens and then there's token expenditure from AI to
+save on the token expenditure.
+So if you can kind of.
+Allow it to do less thinking by feeding it more of that information,
+then the results would be better.
+So it's like, you know, the more input to better input you get,
+the better the output will be.
+So giving it those reference components for, I like to use the example
+for banner a lot because the banner component that we typically work with
+has it's a composed structure that consists of maybe two or three other
+components.
+It has slotted elements for things like icons.
+It has a expandable and collectible.
+Area that includes another power, like a potential paragraph of text.
+So there's some interactivity in there.
+So when that MCP pulls it through there's things that it can gather from
+the description where you could tell it that this is an expandable and
+collapsible one.
+I like to use the accordion, for example, like sometimes accordions,
+you'll allow all of the accordion panels to be exposed.
+Sometimes you only want one to be exposed,
+but the only way that for the MCP to know that is if you describe that
+somewhere in the Figma, in the tech specs and the,
+the component specs.
+So once you say that, then when it generates that accordion or like the
+accordion panel or accordion group, then it'll know how it should operate.
+I'll caveat this by saying like it rarely ever hits it a hundred percent,
+but the more reps you put in and the more you identify where the gaps are,
+then you start to realize what you need to do on your end to be able to help
+the AI to be able to produce the best results.
+So we have a couple of sub agents that we've created called Figma MCP
+helpers.
+That when the Figma MCP does its thing and the code generating,
+it enlists the aid of these sub agents that'll go through and comb and
+check things like accessibility and interactivity, prop definitions,
+strict typing,
+like all the things that are normally associated with the code base that
+these components are being generated within.
+Thanks for that.
+It seems like a maybe overly reductive,
+but summarizing that would be like,
+you define quality in Figma as structure.
+Like the more structure you can provide,
+the better this translation will go.
+Structure and intent.
+So it's like the,
+in the accordion example,
+it's like,
+well,
+the expectation is for this accordion to operate like this.
+And then that's one of those things that would indicate to the AI that,
+okay,
+this is some sort of interaction that needs to happen where,
+you know,
+if this is open,
+then I have to make sure that everyone else needs to close before the
+open.
+Okay.
+There've been a lot of questions about using this tool with internal
+versus like published open source design systems.
+If,
+if you could talk to like whether there's some configuration differences
+there,
+or if you've seen.
+So I've used this.
+So the ones that I have loaded up and,
+and every week I just clean out the testing ones that I'm working with
+and then load up new testing ones.
+So in this one,
+I have ant base,
+which is,
+you know,
+you know,
+you know,
+you know,
+base,
+which is base is Ubers design system working with that one.
+Chakra is in here.
+Material Tamagoy.
+I have one in here for,
+but before that I was using Polaris by Shopify.
+I've used Atlassians.
+I figured with the,
+with the name of that one was material.
+Obviously that was one of the first ones that we tested on.
+So the first one that this was tested on was our,
+this is altitude,
+which is our design system.
+We have this web component and react version of it.
+This was the one that it was originally tested on.
+Like the,
+the very early stages,
+it was actually built to be a part of this design system.
+And then it wasn't until I made a demo on it where someone was interested
+in,
+Hey,
+what was that thing that you did at the end?
+And I was like,
+maybe this thing has something that I could do with it.
+And then it took a while to kind of detach it from this code base and
+bring it into its own thing that could be used in other code bases.
+But once I was able to do that,
+it was great because I was able to just kind of drop it in.
+And there isn't like,
+it's not a one size fits all because everybody has different ways of
+creating the architecture of their design system.
+And that's the main reason why we put in that considerations,
+Markdown file and,
+the documents directory for the AI to process,
+to make better informed decisions for any uniqueness that comes out of
+that design system.
+And I can show you,
+this is like what the Markdown file looks like.
+So this is,
+I don't have anything in this right now,
+but it's just this story,
+UI,
+AI considerations.
+And there's like core principles,
+component usage rules,
+layout components,
+spacing,
+color system,
+import guides.
+So all of this is like do's and don'ts.
+Yeah.
+And like I was saying,
+this is like the last line of defense.
+Like don't use inline styles or anything.
+Don't use like FX props and,
+make sure that you're,
+you're doing things in accordance with the way that the component library has
+been structured.
+And then this is like the UI docs.
+There's nothing in here right now,
+but when you initialize it,
+it'll put this story UI docs in here.
+And then you can break them up into each one of these different categories.
+If there's anything specific about,
+components,
+guidelines,
+patterns,
+tokens,
+governance,
+and this little read me where you can kind of talk about what,
+what should usually go into those.
+And it accepts JSON or markdown.
+A lot of questions around like the portability of it.
+Like my understanding is because you built it as an MCP server,
+this will work anywhere where you can tell an LLM to use the MPC,
+MCP server.
+But is that correct?
+It's right now it's local,
+but okay.
+That if you had this on a server somewhere,
+you can convert the MCP to be remote.
+And then,
+then you can,
+so you'd have to,
+there's,
+we've done this before where we've put the storybook in kind of a dev mode
+on a server and then allowed,
+just attached to your password protected,
+publicly accessible domain where you can access it.
+And then,
+you can then send it to anyone.
+I mean,
+obviously like depending on your organization,
+you might want to put some restrictions on that on,
+you know,
+maybe like wipe the stories out every 24 hours or something like that.
+But as far as the MCP,
+I've mainly only been using it locally,
+like with the claw desktop situation,
+but it wouldn't be difficult to extend it to,
+if this is on a remote server,
+dial into that,
+like expose that remote MCP,
+expose that as a remote MCP.
+And so I,
+I think there's a lot of,
+a lot of things that I've been doing in this space that I can't do
+anymore.
+So,
+yeah,
+it's a,
+it's a,
+there's a,
+there's a bunch of questions around the form factor of like using your
+own chat and story UI using Claude,
+like to prompt using cursor to prompt using what have you to prompt,
+I think maybe just to let me,
+I'll try to,
+The way that story UI works is that it allows you to, um, to use whatever like form factor
+you want, whether it's cursor, cloud, what have you, you install the MCP server and you
+can prompt from there and the story UI exposes tools, uh, for that, that, um, whatever form
+factor like cursor to, to use.
+And, uh, it'll generate the stories in your local file system and show them in the storybook
+sidebar.
+Is that, is that all right?
+That's correct.
+Yeah.
+All right, great.
+So I'm like clear out, um, a bunch of questions here.
+Yeah.
+Um, this is a fun thing to do too.
+Sometimes if you ever wanted to, I like this exercise, I just recreate.
+Yeah.
+If you ever want to see the way, uh, a popular layout looks in your own design system.
+So this is a one-shot prompt that saying recreate, it's got a sticky header, but I think that
+might have to do with my, uh, with the, with this piece.
+Oh, maybe not, but, uh, it's nice.
+I want to be able to see, I want to see Facebook in my design system and then you could prompt
+it.
+And it's like, this is relatively close to LinkedIn.
+Yeah.
+Sure.
+Um, another, uh, class of questions is like, uh, around the confusion of like, where does
+Figma fit into this?
+Um, if you don't mind, I'll take a stab at that too, TJ.
+Um, so a design system can, uh, can have Figma components.
+It can also have storybook stories.
+Um, what we're here today to talk about is.
+Like, um, design systems that expose like code as, as their API.
+Um, so the stuff that's inside of story, you are, doesn't really have a huge bearing on,
+uh, the Figma file or rather like there's, there's really isn't really a connection there.
+Um, is that right?
+TJ?
+There's no connection there.
+No.
+I think the, the idea with this is that story, uh, Figma has done its thing and, and all
+of that work up front.
+Has been done on the Figma side in order to make these components as comprehensive as
+they could possibly be in order for AI to know exactly what to do with them.
+So, uh, whether or not you use this tool to iterate over layouts, to refine, to bring
+back and refine in Figma, that could be a flow, or if they're just good enough and you
+want to keep it the way it is, then, uh, then maybe it's more move that into development
+to refine, or maybe it's, uh, or just, you know, we like it as is let's refine it in
+on the product side.
+Right.
+Right.
+So for the designers here, um, CM, I think, uh, Abraham, uh, um, this is probably has
+less to do with like your Figma workflow and, and, uh, then, then you might think, um, really
+what we're talking about here is, um, the, a development workflow and if it, how it gets
+back into Figma is going to be up to, um, your organization.
+And like, yeah.
+You as a, as a developer or designer, rather than, um, something that like a tool can, can
+connect for you.
+Yeah.
+Um, okay.
+So, uh, people are wondering if you're going to show the visual builder tab.
+Yes.
+Yes.
+So one of the issues that, that we get with, um, some people who I was explaining this
+a little earlier, and this is the, so visual builder is very much in, in dev mode.
+And then I'm on the dev branch of visual builder right now, but I'll show you where it's at.
+Um, sometimes you just want to tweak vertical spacing and you don't want to ask AI to just
+reiterate like the, uh, another prompt on top of the follow-up prompt to generate another
+version of that, because it's similar to, um, and I make this analogy a lot.
+It's like, um, like context engineering versus prompt engineering, like you, the, there's
+a level of, um.
+Uh, detail that would need to go into your prompt in order to ensure that the iterative,
+whatever the next iteration for the update is that ensures that everything else stays
+in its place, but that one little piece changes.
+So if you look at like creating an image in mid journey, then if you ask it to update
+something, then there's likely going to be a lot of artifacts in that image.
+That's going to change.
+So the same thing happens when generating code.
+So the idea with visual builder.
+There was that you can generate something like this and then you could bring it into
+visual builder.
+And then you would get this type of, um, almost like a, I don't know, like a, uh, a web flow
+type layout where you can highlight these different components that are in here.
+So this is the image component that it's highlighting.
+It's saying the source that it is, it's saying the alt tag that it applies to it, um, all
+the properties that appear on the media image component, uh, aspect ratio.
+You know, whether it's fit cover contained fill, uh, and then you can adjust all these
+spacing things.
+So if I wanted to, like, I want more room at the bottom, so if I click that, it pushes
+that down.
+And if I wanted to do something like make this a bow, so I could do that.
+And then I don't like this preview button here, so I'm just going to delete that.
+And then I could save the story.
+It says, okay, we saved it.
+Of course I'm going to get an error there.
+Uh, okay.
+Cool.
+So what this normally does, the issue with this is that it, it has, sometimes it has
+trouble, uh, finishing the story.
+Let's delete the story.
+Then we'll try again.
+Like I said, this is very much in, uh, development right now.
+So we'll do something simple, like, uh, I'll just choose that button and then I'll delete
+that button.
+Save that story.
+That's still going to be an issue.
+Okay.
+It's fine.
+But I would try to just leave that as it is and then I could delete it.
+So I changed my screen area.
+You can do that.
+It should be okay.
+So I'm going to do it.
+I'm going to delete that.
+Stay right there.
+We should do it.
+So I'm going to delete this.
+Okay.
+So it will delete the error.
+Oh, is it deleted almost?
+Oh, so there's the error.
+So that's the error.
+Let's do it.
+So let's do it again.
+That's not the error.
+That's a zero.
+So we're running our things correctly.
+Now it needs to be deleted.
+I'm going to delete that.
+And then we, it needs to go all the way back to where it started.
+So we're going to delete that.
+like for it to reference um then it does the best guess improvise improvisation
+like it'll go in and try to assemble other components to um to but we've had this issue
+before where i was working with a design system that didn't do layouts where they they there was
+like part of the design system didn't do box containers flex grid anything like that so what
+it was trying to do is slip everything inside of a uh of a accordion believe it or not um so i
+think this one just worked i just deleted like four buttons from right here and then it'll put
+it in this uh edited section i can click on it you can see i just deleted those buttons from
+right there um it's it's about the visual builder is about i don't know 65 of the way there it works
+most of the time the more con the more content the more component that it has to
+you know it's it's it's it's it's it's it's it's it's it's it's it's it's it's it's it's it's
+uh run through the more difficult it is for it to process but um it does feel very promising
+and i'm happy to get it to where we've actually gotten it also i know you've probably been seeing
+on the the we do have the ability to do regular icons too because i know a lot of these have
+been producing like emojis for these icons um but i was demoing this earlier today just kind
+of doing a dry run through and because i'm on the visual builder branch the visual builder
+is having some issues with like icon properties because it's got to load all those in so you can
+do like a little icon selector and and so i just i turned that feature off so so we get we get emojis
+all right uh there have been some questions about does it have to generate storybook stories
+or can it use figma to generate actual application code that'd be storybook
+stories because it's using the actual coded components yeah okay and then also
+maybe related is like so figma is perhaps like the primary source for this but does it also pull
+in like if you have existing stories for example will it try to like use the the patterns found
+there if you have so you could tell it what directories to look in to you could designate
+a subset of components that you want to use to generate layouts or inventories but uh it's not
+limited to that so you could
+direct it towards a directory that has every component and then in the considerations file
+if that if that directory structure has some deprecated components you can like list out
+which ones not to use and then the ai would know not to ever pull those in
+gotcha
+so uh valentine asks what are some things you don't want this project to do i get the sense
+that it's not intended to create components for you um the outputs are intended to be
+demos for clients um uh do you see more ephemeral stories uh do you see this more for ephemeral
+stories or for ones that are maintained as documentation any and all it really depends on
+on the the intended business use so originally i liked it because it's it like we said earlier
+just takes a lot of time to create stories to show every variant and and that was one of the
+the biggest
+uh efficiencies that were that we got out of it just to kind of move it forward and then
+the other piece was being able to show clients how the components that we've developed
+come together to create things like an inventory dashboard or you know some of these more complex
+composites of of components um but uh some of the other things might be the storybook instance
+that they're using is maybe a little aged and and maybe the storybook instance that they're using
+is maybe the storybook instance that they're using is maybe the storybook instance that they're using
+resources are lighter these days as they were before and product owners and project managers
+need ways to see what's available maybe documentation isn't great and we need ways to
+link to specific instances or specific combinations of components this would be a quick way to show
+what those things look like when they're coupled together i like comparisons like if you want to
+compare dark mode versus light mode you can say show me all buttons in dark mode versus light mode
+in a second and then you can say show me all buttons in dark mode versus light mode in a second and
+in a second and then you can say show me all buttons in dark mode versus light mode in a second and
+side by side two column grid and it'll just print them all out for you in 15 seconds
+so it's little things like that that are outside of you know build me a linkedin clone it's other
+things that i think are helpful more along the lines of show me all of the validation states of
+a form field show me all of the form fields with their validation states and that could be a qa
+part where it says okay it looks like we're missing you know validation on a upload file
+upload field so outside of the form fields you can see that there's a lot of validation states
+inside of just like like you know this cool accordion but there's there's lots of other
+things that that we found value in yeah there's like power when you give people the ability to
+solve their own problems yeah using your design system and sometimes they're like from a qa
+perspective it's exactly as you said show me all the the variations um from a uh composition and
+layout standpoint like uh like show me all the the variations um from a composition and layout
+standpoint like uh like show me all the the variations um from a composition and layout
+standpoint like uh like show me this button in a card component inside of this page alongside
+these other this other kind of demo layout so um it's almost like stress testing tj yeah that's a
+great way yeah i haven't i haven't used that term before but i think that's a great way to do it
+because you can abuse it like you could just do like whatever with it and it's not like it's
+costing you a lot of tokens because the it's you're not exhausting a context window it's relatively
+uh simple to put these things together and look i created a game boy
+so if you just wanted to have fun with it you could do this kind of stuff too
+it's not a great game boy but it's actual buttons that it used to and these are icon buttons
+uh maybe you could tell us like uh we have a question in chat and this is kind of a
+pervading question like how is this different than um like clod code or cursor that has access to
+because the purpose of this for us for non-developers the purpose of this was never
+intended for unless it's a developer that wants to use it just to play around with it
+or just to create additional stories because that was part of the task is like developing qa and run
+tests on that component and then generate a story for every single or story variant for every single
+button or put all of the buttons on one story so that way we can compare and contrast this is just
+a quick if you have to if you have a component library that consists of 50 plus components then
+that's a lot of work like over time so you could probably salvage a week or two just by using a
+tool like this but
+go ahead no finish your thought was was not really made for developers that's why i was stressing like
+using mcp clients like like claw desktop which isn't an id or isn't a command line in the face
+that way that anybody who has a windows machine can can uh can pull it up and then prompt away
+from that uh pending that that you know we were using a remote uh mcp connection and this is
+somewhere that's accessible via a web
+browser so i was gonna ask if you could clarify specifically what kind of non-developer people
+have actually used this thing uh project managers product owners mostly project managers and
+designers too because i think it's one of those things where sometimes you just want to see some
+stuff put together and i think that's one of the cool ways of of uh other fellow agency owners and
+people playing around with it um but yeah that's that's the intended use for for people who just
+don't have access to a code base or if your team is already prioritized on other revenue generating
+things and there's some ab testing or just some proof of concept testing that you want to do this
+is a good tool for that and it's made for the people who would typically be doing those types
+of tests yep thanks thanks tj i i
+recognize that we are uh approaching or are at time and um of course there are a bunch of like
+questions um still um which we probably won't get to answer yeah yeah i think the the reception for
+for this stuff like is so fantastic i want to stress that we're all like this is all new to
+everyone right i have no idea what i'm doing we're still trying to figure out
+exactly what use cases there are for ai inside of uh developer workflow and and development teams
+and yes while it can seem like there are um these like large uh large language model companies
+that are kind of pushing the boundaries like not everyone's still trying to figure things out
+and um so i i really want to to express my gratitude tj for you kind of leading um leading
+back here showing us what's possible and uh for the folks that are in the chat that are asking
+questions and that are wondering about this i encourage you to like explore this try try out
+story ui try out um cloud code try out all the things um and then come up with uh ways that you
+can um add it to your workflow and and maybe we'll um have you up here to share share some
+things that you're working on too um so we can all learn together um kyle or tj's do you have
+anything uh anything to add yeah uh thank you dom thank you kyle for inviting me here uh i know
+dominic had a lot of conversations before leading up to this and i've been loving seeing what y'all
+are doing big storybook fan for uh since day one so thank you for everything that y'all do
+um i know there is a lot of questions i'm available literally literally anywhere
+the design system slack multiple slacks um linkedin i'm pretty active on so if anybody
+wants to see like the evolution of story ui and where it's come from from
+months ago to where it is now or any new features that are rolling out linkedin is probably the
+place to be feel free to connect feel free to dm me i'm happy to answer any of those questions
+there as well if you don't mind um yeah uh share your screen and open linkedin so that people can
+kind of see what you look like and what your your avatar looks like so they can find you
+yeah so just do the browser this time while he's doing that i'll just second uh tj does
+an excellent job sharing progress of like things he's excited about what he's working on
+what's coming yeah he's a fun follow yeah absolutely i i'm i definitely connected to
+them on linkedin so uh yeah adam follow him uh tj is there any uh any other place that that
+you want a thing you want to shout out while you're here um yeah so if anybody's interested
+in any design systems consulting or design systems team augmentation or product development
+acceleration type stuff i own a front-end design and development agency that's uh
+for going on 14 years work with a lot of large organizations but also uh smaller mid-tier no
+project too small no project too big um and we love collaborating with other partner agencies
+as well so if anybody wants to reach out about anything we're happy to just chat and talk
+through stuff it doesn't have to be anything project specific but if you have any questions
+happy to help awesome thanks so much for demoing everything today tj really appreciate it
+um we've got to have you on again sometime absolutely thanks
+great thanks everybody that has joined us and for your questions and enthusiasm makes it fun yeah
+excellent thanks everybody see y'all bye y'all talk later

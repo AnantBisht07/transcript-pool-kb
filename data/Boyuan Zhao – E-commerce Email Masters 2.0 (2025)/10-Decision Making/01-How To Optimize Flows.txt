@@ -1,0 +1,59 @@
+# language=en
+# probability=0.9980
+
+Hey guys, so today I'm going to show you how to split test in flows, right?
+So as you can see, I'm just opening the abandoned checkout of one of the brands.
+And by the way, ignore the metrics.
+These guys are just sold out on pre-order.
+That's why like everything kind of sucks.
+But yeah, so let's dive into it.
+So you can see this is a pretty standard abandoned checkout flow.
+You know, dynamic segment goes in here and everything.
+Boom, done.
+I think the content of this is the same.
+Yeah, it's different.
+Okay, cool.
+So let's dive into it, right?
+So in order to split test, you're just going to want to hit create an A-B split test into the email.
+And now you should be brought to a screen like this.
+You've got to be very careful how you name them because it can be very easy to get confused, right?
+So for example, in this email, let's say we're split testing for open rates, right?
+So OR SL.
+PT1, right?
+So this is open rate, changing variables, subject line, and preview text, variation one, okay?
+And then variation two.
+So you would go ahead, change the subject lines, things along those lines.
+I always like to have automatic distributions turned on because once I start a split test, you know, it can be easy to kind of like get everything lost in the process.
+And if you're not tracking properly, that is.
+So this could be a really easy way to allow Klaviyo's AI to help you distribute it themselves.
+By default, it's always optimizing for click rates, but if you hit configure, you can hit click rates and things along those lines.
+Klaviyo, if you hit this, it'll allow Klaviyo to automatically end the split test once it reaches a high level of statistical certainty that one variation is better than the other.
+So feel free to hit save on this setting.
+Okay.
+And, you know, you can also add some notes.
+So, for example, optimizing for open rates, changing subject line, and preview text, text, adding emojis, right?
+This is like the specific variable.
+So, yeah, once you have that, you can go ahead and publish the test.
+Obviously, once you've changed the subject lines, preview text, and, you know, you might want to even play around with it.
+You might want to even play around with sender name a little bit, right?
+So that's how you do that.
+And obviously, with the click rates thing, it's literally the same process as split testing campaigns, right?
+So all you've got to do is instead of changing the subject lines and naming it this way, you would just do click rate, and then you would change, I don't know, like CTA placements, right?
+This would be the variable that you change, for example, to something along those lines.
+And then you're going to want to hit.
+Configure again, and then you're going to want to hit click rate.
+And then the same thing with this click rate tests are going to take a little longer just because, you know, obviously, less people click every single email in the flow.
+So that's how you actually conduct a split test in email flows.
+How you actually determine which email in the sequence to test.
+Well, most people actually go for the lowest performing ones.
+But if you look at across all of the flows, the lowest performing ones are 10.
+They're typically the late last email that's been sent, right?
+And my way of optimizing goes after the highest performing emails first, right?
+Because the purchasing intent here is going to be much higher compared to right here and way higher than compared to, let's say, email five of the abandoned checkout series, right?
+So when it comes to abandoned carts, abandoned checkout, sorry, you're going to want to optimize for email one first, right?
+And then email two.
+Email three, so on and so forth.
+So that's actually how you're going to want to conduct split testing.
+Hope that helped.
+And if you have any questions, feel free to let me know and more than happy to share some insights.
+See you in the next.

@@ -1,0 +1,371 @@
+# language=zh
+# probability=0.9600
+
+下一个步骤是把结果锁定之外,把结果放到Google Sheet
+这一部分应该要多做一些,因为又要连到Google Sheet等等
+我就开一个新的window,按加
+我就把index.js放在这里
+我就说,给它一个environmental variable,就是我现在连到Google
+除了就这样锁定之外,我想它save到Google Sheet
+这里就变成agent mode,送Nexus 3.7 send
+那么它就要你现在的变化去设定的,任务就叫它来设定
+它就说要edit,我们说accept
+它弄好了很多事情
+我们就说accept
+如果我们去acceptall.env,他会说你还有一个叫googlecreditancelpass
+spreadsheetid和sheetname
+其实他next step都教了你了,就是你要去googlecloudproject
+然后要下载一个googlecreditancel的东西
+我们就跟着他去做
+我们就去googlecloud这里,然后我们搜寻iam and amin
+然后就去surface account
+他就叫你create一个新的surface account
+对了,那就
+autoworker
+test
+对了
+他就有一个email address
+对了
+我们就copy了这个email address
+我们一阵可能要用到
+跟着create and continue
+with editor access to google sheet
+这里有很多东西,我看看有没有google sheet
+那我就问他,我copy这些东西
+What role should I select
+那他就叫我选editor
+对了,editor
+那就continue
+那这个呢就
+我想不用理了
+不要理了,先登了它
+那我就做了一个
+这个
+generate and download a json key file
+那这里就应该可以
+按manage keys
+这里按三点按manage keys
+那我们create一个new key
+json
+那我们就download了一个json file
+对了
+那这里呢就是
+这个
+那我就将它放进去
+我们ai worker
+google search的这里
+对了
+放进去这里
+那我们
+将它改个名
+现在是googlecredential.json
+那所以就将
+我们这个
+改名,按enter
+改名
+googlecredential.json,行不行
+那将这个json
+jsonfile改了这里
+那呢
+那就应该现在要create一个新的google spreadsheet的
+对了
+那我就去我的googlesheet
+对了
+我去google找googlesheet
+对了
+按进去googlesheet里
+那我就sign in回来
+sign完呢
+我可以加一个新的googlesheet的
+那ok
+那加完之后呢
+这里就应该有个id的googlesheet id
+对了
+这里就应该是它的id
+那我就将这个id呢
+放进去
+就是它说fine in the url,行不行
+那name是sheet1
+对了
+那就
+像些东西一样
+接着这里呢
+要share it with the surface account的
+那所以呢
+我们呢
+刚才有个email的嘛
+是不是
+就是这个呢
+是我们下载了那个surface account的email
+那copy回这个email
+就是我们刚才
+刚才
+这个email来的
+是不是
+我们弄了surface account
+那我们这个spare sheet呢
+就应该要share
+share给这个account
+save了它
+share给这个account
+都是做一个editor
+send了
+那这个呢
+就可以share了给它
+对了
+那我问它一点东西先
+Do I need to add google sheet API access
+on
+google console
+因为呢
+我们之前做那个
+search那个呢
+都enable了API才做得的嘛
+那这个google sheet呢
+我不知道是不是要
+enable那个API
+对了
+它说yes了
+对了
+那我们又要去回这个
+google sheet
+对了
+然后search API
+and services
+API and services
+API and services
+然后去library
+之后就search
+google sheet API
+对了
+按下去
+enable了
+对了
+这样呢
+就应该搞定了
+对了
+enable了呢
+就试一下1
+好吗
+就做了很多东西了
+试一下1了
+那我们呢
+都是nootindex.js
+那它一开始都是downloading
+那些file而已
+然后就save到google sheet里了
+那它说save完
+真的可以
+厉害
+对了
+这样呢
+就save了
+save了result下来
+行不行
+虽然好像很复杂
+很多设置
+但是呢
+就做到的
+对了
+有时候用AI写code
+如果不是IT人
+最烦的就是这些设置
+这些设置其实都很多设置
+但是呢
+其实写code就更难了
+就是更多东西搞
+但是现在它就帮你搞完
+那我们就只要
+做好设置
+组合好API
+这样就
+行了
+那现在我们就
+就是我们这个script1
+就
+会把result
+打进去
+那
+打进去我们可以
+怎样呢
+就是良好的习惯
+我做好一个功能
+我们就
+将这些code
+push到github里
+那就是
+行什么呢
+每一次就是行这三句
+行不行
+就是
+git add
+价格点斜
+然后git commit
+-m
+这个又给了你
+-m
+这样呢
+我们可以打一个
+commit message
+就是
+save in google sheet
+对了
+然后git push
+这个region main
+对了
+因为这几句经常打
+打到我都熟悉了
+对了
+那push完之后呢
+你就会见到
+refresh你的github
+你就会见到
+就
+index这个呢
+就save了下来
+行不行
+就是这个是最新
+最新那个git来的
+那OK
+对了
+那
+唯一一样东西
+就是它googlecredential.json
+都和我save下去了
+那其实这个呢
+这个是密码来的
+对吧
+这个密码来的
+这个密码呢
+就不应该save的
+那所以应该呢
+放回在git add-no这里
+对了
+对了
+这一个json file呢
+都不应该save的
+行不行
+那我就
+来多一次
+git
+git add
+就是我可以按上
+上就找回上面一段command
+git add
+git commit
+还有git push的
+那我们refresh回来
+refresh回来呢
+refresh回来呢
+都还是在这里
+这个的file
+我呢
+就
+将
+这里呢
+就
+即是将这个googlecredential2
+都是
+即是我们现在就add-no两个file
+googlecredential
+和googlecredential2
+然后将这个googlecredential
+rename做
+2
+对了
+那我们这里git add-no
+就save了
+那现在我push多一次
+就应该
+现在我push多一次
+就应该
+就应该
+就应该
+就应该
+就应该
+push多一次
+就应该
+因为我删了一个file
+这个file就不会给它
+这个file就不会给它
+上github的
+上github的
+那我呢就
+来一次
+git add.
+应该cd google search先的
+应该cd google search先的
+应该cd google search先的
+应该cd google search先的
+对了
+叫git add.
+叫git add.
+git commit
+git commit
+fm
+remove
+git push origin main
+git push origin main
+git push origin main
+git push origin main
+对了
+现在我们refresh
+现在我们refresh
+就应该没有了
+可以吗
+但是其实
+你看回以前的commit
+都会找到这个file
+都会找到这个file
+但是
+但是
+如果要真的整个history抹走
+如果要真的整个history抹走
+就要多点东西搞
+就要多点东西搞
+那我不搞了
+我们暂时就
+我们暂时就
+搞到这个位
+那我就
+搞到这个位
+那我就
+那所以我index那里
+那所以我index那里
+environmental那里
+要转回这里
+google calculation 2
+要load回这个jsonfile
+要load回这个jsonfile
+可以吗
+可以
+Unshaven
+那我
+那我
+那我
+为保安全
+我再一次
+搜寻整个file
+lootindex.js
+对了
+对了
+那我整个
+全部删掉
+这个Excel sheet
+搜寻多次
+对了
+叫它做多一次
+整个动作
+拿10个result
+拿10个result
+打下Excel
+打到
+可以吗
+对了
+那我们呢
+就成功
+就成功
+做完
+第一个
+第一个步骤
+做研究

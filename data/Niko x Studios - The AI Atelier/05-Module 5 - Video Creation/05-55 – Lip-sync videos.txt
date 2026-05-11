@@ -1,0 +1,138 @@
+# language=en
+# probability=0.6074
+
+hello and welcome back today we are talking about lip sync videos and what do I mean by this
+a lip sync you have a character or a person in a video and essentially what happens is that you
+have a voice track and you essentially marry that voice track to that video of that character
+making it look like the character is saying whatever is in that voice track before we jump
+into a tutorial I'm going to lay down the groundwork in terms of the core principles that
+you should be applying before you ever even step into creating a voice track or a lip sync
+a lip synced video at all first things first using a high quality isolated video track step one
+using a high quality isolated video track so this is somewhere where a lot of people actually get it
+wrong so they typically just
+speak in and just do sort of a dubbing by themselves and as a quality that the sound
+track that they are giving the AI is really not great quality quality you want to make sure the
+voice track that you are giving the AI is super crisp super clear there's no music in the
+background there's no you know weird sounds or echoing in the background it's simply just a
+clean version of your voice or the AI voice that you're using if you've created a track there are
+a few ways to make sure that the voice track is clean number one if you record your voice directly
+in a tool like 11 Labs and I'll show you that in a bit you can make sure that you are removing any
+background noise number two if you are using sort of your own voice as the the background for the
+lip sync video you want to make sure you are using a noise cancelling microphone and you can
+find those easily on something like Amazon equally you can use tools like Adobe enhance or crisp to
+clean up that audio track that you have the second thing that you want to do is make sure you're
+matching the voice tone with the face of your character it means that you can't have for
+example a character of a 10 year old girly child with pink curly hair and then give her the voice
+of a man that is inherently make it look like there is a significant disconnect between your
+video and the voice and in a sense that's just not gonna work it's gonna look weird it's gonna look
+strange the third thing and I'm always terrible at this is slowing down your voice AI really needs
+to be able to hear your distinct voice how you pronounce things shall I say and it needs to be
+able to interpret what you're saying in order for it to produce that when it's generating the lip
+sync video and just to give you a background of how it does it in the background of that AI when
+it's doing that lip syncing it's listening to the audio dub and it's understanding what's
+being said in the audio dub and then based on what is being said it then correlates the lip
+movements to align with what's being said similarly make sure that the image or the
+video that you're using is not covering the lips it's not covering the chin that there's not a lot
+going on if you can especially where AI is right now you want to make sure that you're using one
+image of a person it's a person directly up front no weird angles no backwards and sidewards and you
+want to be able to really clearly and distinguishedly see the mouth of that character if you want to make
+number five you want to make sure that you'll be using the right prompts in some cases you will
+produce the image then you'll just produce a random video and then it's after the random video
+then you'll produce the lip syncing so you'll line the video so in that step two you want to
+make sure that you're using the right prompt for example in Kling I'll show you an example of this
+to indicate that the mouth is moving
+the person is for the rest of their body moving their hands or moving their legs or making it
+look natural moving their head a little bit and what this is going to do is when you then convert
+that into a lip sync video it's going to make sure that all the other movements around the hands
+and the face and the facial expressions are matching up to the type of facial expressions
+that one would get if they are truly speaking out loud number six and I will always always say this
+it's better to start with short frames
+really small clips rather than asking the AI to produce a 10-20 minute video where you will have
+all of these inconsistent errors because it's not used to doing that it's rather best to work
+in smaller chunks 10-15 second chunks a minute if you can get it up to that long but anything
+beyond that you are asking for a little disaster let's go into the tools that we are going to be
+using to do our lip sync the first tool we have here is 11 labs this is what I use to create my
+clean audio is particularly you'll hear it on my page the next is Higgs field you'll see that it
+has here a bunch of ways that you can create a video and for different things highly in mode
+where you're really using these facial expressions and so forth and then finally we also have cling
+the steps are a bit different the steps are a bit different in each but let's start off with first
+things first which you'll need cling
+which is creating a voiceover typically when I create a voiceover what I will do is produce the
+script first and the reason that you want to do this is so that you speak in a very clear audible
+straightforward way it also helps regulate your pace I don't have a script now but what I will do
+is just record off the bat and say a few things what I would do is I would go into 11 labs I would
+click this tool here which says
+text to voice if you hover over it and then I would record my recording I'd also make sure that
+these key values key things are toggled on so remove background noise making sure that audio
+is going to be super crisp and super clear then the second one will be speaker boost so making
+sure there's an alignment between my voice and the synthesized voice again it just helps add to
+that clearness of voice then what I'll do is simply start and just to re-establish my voice
+you don't necessarily have to do an 11 labs voice it could be a voice that you have it could be your
+own voice but you just want to make sure that audio is crisp and clear another tool that you
+can use if you've already created an audio track if you're using CapCut and that does a thing where
+it removes the background similar here it moves the background noise for you and it really cleans
+that up that voice track let's just start with recording I'm just going to keep it super simple
+I'm going to say something
+Hi
+Hi
+Hi
+I am recording a sample for the AI Atelier and I really hope you are enjoying this module
+I really hope you are learning lots of stuff thank you as you can see there
+I've just generated that track it's going to be smooth it's going to be clear
+I've also selected a voice that is going to align with the character I use and then we're going to
+go from there so let's just play that
+I'm just going to keep it super simple I'm going to say something like
+Hi I am recording a sample for the AI Atelier and I really hope you are enjoying this module so far
+I really hope you are learning lots of stuff thank you
+so now we're going to download that just like so and then what we're going to do is we're going to
+go to Higgs field first let's try this first and then we'll go into the next tool and so here with
+higgs field what you're going to do let's just start with the main page we're going to go into
+create we're going to go into speak so this is its tool called i speak as you can see i use this for
+my other platforms and then i'm going to choose a tool which kind of makes it feel more natural
+so i'm going to go here with selfie i'm also going to select my avatar so i created an avatar
+previously or an image previously so like if i open here let's go explore
+and you'll see previously i made these images of our consistent character so let's go with this
+image here so copy this we're going to click here and then we're going to paste that image
+it's going to use that image to generate our text and then here we're going to just
+remove this old audio we're going to add a new audio
+let's click upload this 11 labs video or sound that we previously made
+super simple i'm going to say something like hi i am and as you can see we can insert that
+now you just want to make sure that you are double clicking
+into that like so it's changed our
+image so let's just add our old image back copy this paste this and now what i'm going to do is
+pause you can also select the quality so medium i tend to go for a medium and then what you can do
+is pause this or click generate if you want to add an extra prompt you can do so but because we
+selected the selfie mode it's already going to do those hand movements so we don't need to do the
+extra prompting around that but we're going to pause this generate and then we're going to click
+hit generate and i'll see you on the other side while we're waiting for hicksville to do its thing
+let's jump into cling so cling is a little bit different in the sense that you can't go directly
+from image to lip sync you need to go from image to video to lip syncing video
+and so what i've done i've shown you how to do this before i've created an image
+and what i've done here as you can see with this
+with this prompt is i've made sure so she stares directly into the camera with her face
+her face remains mostly still she blinks slowly a few times the mood is quiet eerie camera stays
+still ultra realistic style so by things saying like her face is mostly still let's just play this
+you'll see that she has quite natural facial expressions and what you want to do
+is ensure that there's some movement in the in the outside of the video outside of her
+to make sure that when she does start lip syncing the video does look natural
+and so similar concept now that we did with hicks field we're going to hop into lip sync
+we're going to click upload local dubbing we're going to click here and we're going to
+get that video that we had all that sound that we created with 11 we're essentially
+going to do the same thing and hit generate so we're going to click add speech you'll see here
+that the
+the speech is actually a longer section than the actual video itself
+so we'll crop this so if we're doing this directly for a longer piece of content we'll
+either ask the ai to make a longer video so a video that's maybe 10 15 seconds extend that
+video out or equally we can do it in smaller parts and smaller frames so then what we're
+going to do is we're going to hit generate let me just pause that and we'll go from there
+and now let's see the result from cling i'm going to say something like hi
+i'm just going to keep it and here's the result from higgs field super simple i'm going to say
+something like hi i am recording a sample for the ai atelier and i really hope you are enjoying
+this module so far i really hope you are learning lots of so as you can see that's how you do it in
+insight probably could have spoken a little bit slower just so the AI model had time super simple
+I'm going to say something again you can add a prompt if you want to discuss their mood you can
+say she says this sadly with a sad facial expression or a cold facial expression so you
+don't get as much animation in the facial area or if you do it's almost like a downcast facial
+expression of the two tools you can tell I prefer Higgs field so much more cling is great but I do
+not feel like I'm just going to keep it super simple I'm going in the same sense that it
+animates the rest of the body which is key when you're doing this kind of thing

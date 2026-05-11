@@ -1,0 +1,50 @@
+# language=en
+# probability=0.9985
+
+So today I'm going to show you exactly how you can get NAN completely free by hosting this thing
+locally and I promise you this is super simple even if you've never done anything like this
+before hosting an app locally on your computer you're going to be able to do this in a couple
+of minutes and you're never going to have to pay for NAN again so let's jump in. So first off we're
+going to need to download the app called docker now this is free to download and the version I
+bring it on is completely free as well and we're going to want to make sure that you're downloading
+it for the right version of your laptop so if you're on a newer apple mac you want to go for
+silicon if you're an older one you're probably going to go for intel and then obviously you've
+got your linux and windows versions as well then once you've downloaded it it'll go into your
+download folder you'll run the file open it up it'll ask you a few questions about getting set up
+and you won't have any of this here so just imagine this is blank and then you're going to
+see this section in the corner says images so you're going to press images and then up here
+you're going to search NAN.IO slash NAN so we're going to search that and then this one here that
+has a hundred million downloads next to it we're just going to press
+this pull button and then once you press pull it's going to kick it might take like up to a
+minute to do this but it's going to show up here in your images section then once it shows up like
+this it might it'll be loading for a little bit for you we're going to press this run button here
+and we're going to go to these optional settings now for the container we're going to just call it
+NAN container just like this then for your host port you're just going to put what it says here
+which is 5678 now don't worry if you don't know what this means it's basically just where it's
+located you don't need to understand this to make it work so just follow me along now for the host
+path we need to create a file to put all this NAN data into so so what we're going to do is we're
+just going to go and create a new folder so the way you would do this on a Mac I'm not sure how
+you're doing Windows just press new folder and you're going to call it NAN data just like this
+file here then we are just going to select this file here so we're going to type NAN data I'm
+going to select that file I'm going to press open and now for the container path we're going to put
+forward slash home forward slash node forward slash dot n8n and then for our environment variables
+these are optional so we don't need to put anything for these if you don't want to yet and then we're
+just going to press run and then once we press run I'm going to cancel that because I've already
+installed this we'll press run here like that and it's going to open this screen for us
+so it's going to run through the files and then what it's going to do it's going to give you a
+little link at the bottom to get access to it and then it's going to open NAN for us now for
+you you'll have to sign up and make a separate account because the cloud version of NAN which is
+what you've probably used before on the internet this is different to this version so you will have
+to create a separate account and also you will have to import anything that you've made on your
+cloud account into this account well I'm going to show you how to do that so when we press start
+from scratch here it's going to open up a new workflow and then we're just going to go back
+to my old NAN account on the cloud and say we want to use this crypto trading agent I've made
+we would literally go to these three dots in the corner we go to download
+it it's going to download the JSON file for it and then we can go back to our local hosted ones
+this is the one we're hosting with Docker for completely free now we can go back to the three
+dots import from file and then we can see the file that we've just downloaded here the crypto
+trading JSON agent and just like that we've now got a free version of NAN that runs locally on
+our Mac and it's as simple as that now there is some other features we've been going a little
+bit more in depth but for today if you just want to use this thing for free that is all
+you're going to need essentially so I hope you guys enjoyed this video and if you want more
+tutorials like this please comment them and I'll make them for you so see you guys in the next one

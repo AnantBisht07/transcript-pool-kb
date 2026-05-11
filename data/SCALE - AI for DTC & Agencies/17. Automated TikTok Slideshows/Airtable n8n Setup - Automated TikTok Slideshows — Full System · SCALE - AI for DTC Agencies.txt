@@ -1,0 +1,173 @@
+# language=en
+# probability=0.9980
+
+Hey, what's up everyone? Let's do a video on how to get this automation set up inside of your Airtable and your N8n.
+So for this, we are going to use Anthropic for the Claude API key.
+We're going to use FalAI to create the images with NanoBanana.
+And of course, if you want to auto post this to TikTok, we're going to use Blotato, which will help us auto schedule this.
+So let's get started first inside of Airtable.
+So if you go down to resources right here, you can copy this Airtable base by clicking the link.
+So this will open it up in a new tab.
+Now you're not going to be able to do anything from here.
+What you want to do is go to the top right.
+Sorry, the top.
+Top left, click the three dots, click on duplicate base, and you want to give this a new name.
+So make sure to name your Airtable base.
+You can turn off duplicate comments, leave on duplicate records.
+There will be one record in there just for you to look at, and you can delete that, obviously.
+And if you need to change the workspace for Airtable where you want to put this base, you can do that down here.
+But once you're done, click on duplicate.
+So it's going to create a copy in your account.
+Now click on open base.
+Now this is your version.
+You can see the name has changed up here.
+Again, we have three tables, automations, slideshows, and slides.
+I did leave this in here just if you want to look at it.
+If you want to delete all of this data, obviously you can.
+Just select all these records, right click, and hit delete all selected records, and you can clear this out.
+So now we have this.
+Set up inside of your Airtable.
+We will come back to Airtable, but let's talk about N8n next.
+So the N8n template is all the way at the bottom here.
+So when you see this resources, if you click this link, it's going to open up a window like this.
+You should download this file to your computer by clicking the download button.
+And now we're going to go import this inside of N8n.
+Now real quick before we import.
+We're using, again, BloTato, which is a community node, which means you need to actually manually download that.
+So if you go to search, and you search for BloTato, you can see I already have mine installed.
+So I'm not going to get a message, but if you click on this, you're going to see some kind of message here that is going to prompt you to manually download this.
+So just click whatever button.
+You can see mine's already installed.
+You're going to get some message that's prompting you to install it.
+Click the button.
+It's going to take 20 seconds.
+And then you'll have it inside your account, because you need to do that in order to use the BloTato node.
+So make sure you've done that, and then go back to a blank canvas like I have in here, or a blank workflow.
+And you're going to import that N8n file you just downloaded.
+Click the three buttons in the top right, and then click on import from file, and then go grab that file from your desktop.
+So I just double clicked the file from my desktop.
+And you can see it's going to import.
+It's going to import the N8n workflow.
+And if you did that BloTato step before, the BloTato node should look like mine.
+You should not get any kind of error there.
+All right, so now we have the N8n template inside of your account.
+Now let's go through updating the nodes that you need to update to get them in your account.
+And just FYI, if any of these nodes are pinned for whatever reason, you can see these three have this purple pin on it.
+You can just click on the node itself, hit P on your keyboard, and then it'll unpin that.
+So sometimes it will pin, but I'm just, again, clicking into the individual node, and you can see it has this little pin on there.
+Now when I put P on my keyboard, it's going to unpin that.
+Just do that.
+Make sure you hit save.
+And if you are on the N8n version that has publish, just publish that as well.
+I'm going to get a conflicting webhook error, which is fine, but you're not going to see that.
+All right, let's talk first about Airtable.
+So there are, I don't know, 14 Airtable nodes in here.
+And what you need to do is open up each Airtable node and connect your Airtable account and your Airtable database to each one of these nodes.
+So if I open up this first one, right now what this is doing is it's trying to connect to my personal Airtable.
+Now you don't have access to that, obviously.
+So what you need to do is, number one, make sure in your credentials to connect with that you are choosing your Airtable credential.
+And just as an aside, in the classroom, the very first course here, which is setup guides, this walks you through getting your cloud API key,
+getting your Airtable credentials, how to clone an Airtable base, which we just did, getting your file API key.
+So if you have not done any of these steps, make sure you go back to your Airtable database.
+Make sure you go through these, especially getting your Airtable credentials set up because you're going to need to do that.
+But anyway, back inside of NNN with credential to connect with after you've created your Airtable credential,
+you need to select your Airtable account from the dropdown.
+Now the next thing that you need to change is the base and make sure your Airtable base is selected.
+So you can see I created a copy called Scale Demo,
+but that is not what is selected here.
+so all you do is click the drop down and search for your base so i'm searching for scale demo
+here and here is the correct base so i'm going to select that and the table for that sometimes it
+will clear the table out and sometimes it will not i don't know why but the table for that one is
+automation so you can reselect that in the drop down that is a bug i don't know if it's an n8n
+bug or air table when you change the base sometimes it will clear out the table so just be aware of
+that so let's just do one more air table node again you have to do every single air table node
+let's do the second one let me click into here so again i need to change this base as well as
+the credential but it should already be on your air table credential after you do the first one
+i need to change the air table base to my base right so this is scale demo tick tock slideshows
+now i might make a mental note here that the table for this one is automations but let me
+change the base so i'm searching for it here i'm searching for it here i'm searching for it here
+here again i can select it i see it right here so i'll select that now that time the table stayed
+so again just be aware of that issue with n8n and air table so i've selected my credential
+i've selected my base and i made sure that the table is the same now you need to do that
+for every single air table note all right let's do blo tato next so to be clear what blo tato
+allows you to do is auto post these slideshows to tick tock so i am in
+side of my blo tato account and the url is just blo tato.com so if you want to use this it is a
+paid service obviously it's i think 29 per month now once you're inside your settings the first
+thing we'll do is actually connect our api account so if i click into the blo tato node
+you probably don't have a credential yet so on the drop down you can select create new credential
+and then what you want to do is give this a name so lo tato
+2.0 now all you need to do is copy in your api key here so if we go back to blo tato again i am in
+my settings at the bottom left here i'm going to click into api i'm going to click copy api key
+and i'm going to paste in my api key like that i'm going to click on save it's going to say that
+it connected successfully and now in this node you can see that credential is here for me to select
+it's that 2.1 the one that i just created so that's the first thing you need to do with blo tato
+is to create your api key and then in this node create your credential with that api key
+now the second thing you need to do is connect whatever tick tock account you are using
+for this automation to blo tato so again inside of settings under accounts you can see there is a
+tick tock option now when you click this button and you follow all of the steps on the following
+screens what it's going to end up doing is connecting your tick tock account so you can
+see i have this ai avatar account connected to blo tato with tick tock so this ancient shepherd
+tick tock account is connected through blo tato so you need to do that step as well and you'll
+know that you're connected because you'll see it under your connected accounts now back inside of
+n8n after you've connected your tic tock account you'll see that it's connected to blo tato so you
+can go back into the blo tato node and you can see the platform is already pre-selected for
+tick tock so the only thing that you need to do here is in the account in the drop down you
+should see your tick tock account that you linked up to blo tato so you'll need to select your
+account there now while we're on this node let's just talk about a couple of options and really
+what's going on here so the text is just the caption that's being generated by
+the ai the media urls these are the actual slides for the slideshow the slideshow title
+is the title that's being generated by the ai so you want to leave all of those alone
+now there's some options down here that you can choose to toggle on or off so for example there's
+an ai generated tag i have that tagged on if you want to tag that off you can tag it off there's
+also an option here which i think is very useful to automatically add music
+to your slideshows this has it toggled on but again if you want to toggle that off you can do
+that setting in here now you will have blo tato saved and connected in an amen all right let's
+keep going so what you need to update next is this message a model so this is a clod or
+anthropic node so if you double click into here you'll see there's a credential to connect with
+and in the drop down you can select your
+api key again in the classroom there's a whole video on doing this if you have not done it yet
+so you can select your credential from that drop down once you've created that and then after
+you've done that you're all set with this node and after that there's just one more node to
+update it's this http request node we're going to be using fal ai to generate the images with
+nano banana again in the classroom in the setup guides there is a separate video here
+on how to get your fal api key and connect it to daven so make sure you do that and then
+when you come back to the workflow in the fal node what i can do in the authentication and then this
+header off field right here you'll see a drop down and you should be able to select your file ai
+account as a credential after you've set it up so make sure you select your fal ai header off in
+this node and after that you are all set and an android connection will be available for that.
+actually all set with n8n overall and again you can save this it's not going to allow me to publish
+because this is a duplicate but if you're on the n8n version where you need to publish make sure
+you publish the node as well now we're almost done we just need to change a couple of things
+in air table all right so in air table if you go so i'm in the data tab right now if you go into
+this automation tab you'll see there's two air table automations that we need to edit and then
+also turn on all right so the first one is this run now automation and if you click into the
+run a script button over here and then just open up this edit code we need to just swap out this
+webhook url so right now this is calling my webhook url which you do not want so again this is online
+now
+four it's this url between the two quotation marks okay so i'm going to go and just delete that
+now what you want to do is go back to your n8n and it's the first webhook on the top row this
+one where it says generate slideshow one double click into that then click on production url
+and you'll see this url right here so copy that it's going to go to your clipboard
+go back to air table and just paste it in between those two
+quotes where you deleted my webhook all right so now your webhook url for that first one is in here
+just click on finish editing if you get a message to update the status just make sure to click
+update now we need to do the exact same thing with the second air table automation which is
+this render workflow so it's the same idea click into the render workflow click into run a script
+click into edit code and now this one is on line three you can see this url between the quotes is
+my url and then you can see that it's going to be the same thing with the second air table automation
+you want to delete that keep those two quotes there go back to n8n x out of here now this is the
+second webhook on the bottom row right so this one right here the webhook render images one
+double click that same idea make sure to click production url then hover over the url click it
+once to copy it to your clipboard go back to air table paste in your url and then click on finish
+editing all right so now you've swapped out both webhooks and you've got your webhooks
+urls for your own now we just need to turn these on so i'm going to click into render workflow and
+then up at the top click that button to turn it on now we need to do the same thing with the first
+automation run now click onto that and then click onto on now those automations are turned on and if
+we go back to n8n what you want to do again is make sure you save and then make sure your
+automation is on hit publish if you have a publish button here and then you're going to be able to
+so now this automation is on it's on inside of air table again i have some data in here that if you
+want to delete it you can delete it if you want to look at the prompts that i used i left it in
+here so you could kind of check that out now to test this what you want to do is to access the
+interface you want to click on that launch button and this is where you can fill in the information
+based on the first video so follow what i went over in the first video to actually create and
+do your automations if you have any questions just let me know inside the group

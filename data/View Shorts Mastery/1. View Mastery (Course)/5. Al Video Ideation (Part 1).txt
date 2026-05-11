@@ -1,0 +1,96 @@
+# language=en
+# probability=0.9995
+
+so welcome to the ai powered framework okay in this video in this emoji we're going to be using
+the powerful ai to basically analyze find patterns and basically advise your video research this is
+extremely crucial if we want to reduce as much trial and error as possible we want to learn from
+the data that the successful channel already has and the data that competitors already have so like
+i said before you proceed you should have done your success rate test which i taught you how to
+do i think in the in module three so do that before proceeding with this because you're going
+to need those channels the more data you feed into these ais the better they do so first of all we
+have three ways that we go about into leveraging ai in our ideation process so you're basically
+going to be
+using it to reverse engineer successful content when you use it to reverse engineer successful
+content and extract the formula behind them like i told you earlier it's not completely locked you
+can predict okay although sometimes youtube shots feels like that you can predict that basically
+even though you're in the right niche you can also push your success rate as high as possible
+so not only am i going to be ensuring that you're in the right niche i'm going to be
+ensuring that you're making the right video
+so the way you're going to do that is you're going to use your skills i'm going to use my skills
+and i'm going to be making videos so the last piece of the puzzle should only be just make videos
+so method one is going to be subtitle screen this is for videos with voiceovers and subtitles
+and we're going to go through it in this video i'm going to show you how this works
+this is for videos for with voiceovers and subtitles okay so basically you i'm going to show you how to scrape the data
+for this it's gonna scrape the title the subtitles and the view count it needs this so you can
+identify which videos did better than others the second thing is for niches that don't have
+subtitles so they don't have voiceover so contrary to popular belief ai some ai's right now can
+actually watch videos and i'm going to show you how to do this okay so just because a niche doesn't
+have a voiceover or a way for the ai to understand it you can actually still make use of that niche
+in ai analysis so the method three is going to be basically this is going to be
+full-fledged strategy identification so it's going to make your strategy free it's going to
+analyze the data you give it and the competitor channels you're given and basically
+with this one method theory we're still gonna make it scrape the internet give us video content ideas
+and basically for about a week so it can help you plan it can help you avoid mistakes avoid things
+that leads to low views and basically remove as much red flags as possible before you go ahead
+and begin so we're gonna test these with the channels that we've already went through and
+i've saved a bunch of them just so for you to understand how this works because i want to
+transfer this skill to you so method one is going to be subtitle scraping so and we're just going
+to go ahead and do this right now and this is the prompt that we're going to be using so we're
+going to go ahead and copy it right here you're going to find this attached in this module on
+warp so if you scroll down you should be able to find this prompt attached right there
+so
+I just copied this so another thing this is going to be the software we're going to be using
+the code basically the script that's going to go ahead and get our short scripts it's going to
+structure it as a csv it's going to structure it it's going to have three columns it's going to
+have the titles view count and the transcripts and this is what we're going to be feeding to the ai
+so
+i'm gonna go ahead and show you how to use this so i'm on mac so what i have to do is basically
+you have to install python so this is pretty easy it's not complicated all you have to do
+is download that folder download that script and go to chat gbt and tell your operating system
+and say help me run this code and it's gonna guide you to do it it's pretty easy so it's
+not complicated to run this script so finally got it running i had to install some modules myself
+so i switched pcs but anyway so basically it's running right now all you need to do next is
+enter the channel url which we're going which we're going to find with vhunt and the channels
+were already saved so already logged in let's see the channels we saved and so i'm going to
+demonstrate the subtitle one so we need something with voiceover this is general commentary we
+could do with this but i want something a little bit more niche down okay this is a this is a
+really good case to test it on because this is more specific than just general commentary so
+what we're going to do is copy the link
+go to our tool paste it
+select the number of videos we want and it has 300 videos
+usually i'd say you need a hundred plus for each channel so let's do something like 120 because if
+you go too much usually sometimes it just causes errors but the more data the better so just to be
+safe for this video
+i'm gonna say
+130 yeah 130 should be fine
+i was pretty short because i was using this for long form as well
+man it's actually really good for long form as well
+but so now it's begun scraping so we can just wait and come back when it's fully done so while
+that is happening and it's loading what we have to do is to prepare the environment
+the
+ai we're going to be using with this data so there are so many tabs bro what the so i don't
+actually use chat gbt for making these data discoveries i use cloud or i use gen spark
+gen spark basically kind of uses cloud but this is an agent so it's more sophisticated but
+this one has access to the internet the reason i was using this more often is because it doesn't
+this didn't have access to the internet but i think that with a new update it does now have
+access to internet so if we still have our so we're going to go ahead and copy our prompt again
+and begin you know what we're going to use both gen spark and core to see which one gives us
+better results but don't use chat gpt for this i just never like the results it gives in their car
+so we're going to use this o'clock script see what happens when we're going to copy this
+and just keep it with us and it's going to become a little bit more easy
+to use so we're going to be using chat gbt for our final output i'm going to use this
+commentary niche so i'm just going to say transcripts attached
+so we're going to be attaching it please analyze please analyze these tranks here to compare how i've
+can actually i'm going to show you how you can take a clip or an event or a story and just put
+it into the ai and say using this formula that he discovered for us write the script in a winning
+format so it really takes away so much that we have to do on our end the mostly what we have to
+do now until it becomes automated as well is going to be the editing but everything else is taken over
+by ai and they can do it so much better than us so include specific notes so yeah this is basically
+all we need and we just need to wait for this we just need to wait for it to fully download so
+i'm going to pause the video here before i pause the video i wanted to add so what you should be
+doing now is you don't want to only use one channel okay like i said since you're analyzing
+for success or you should
+have a bunch of channels doing similar things and also seeing decent results you want to download
+those videos as well and put it one after the other and see what you can learn and tell it to
+find your patterns that are common in all those channels that are leading to more views
+so the more data across different fields that you can get the better

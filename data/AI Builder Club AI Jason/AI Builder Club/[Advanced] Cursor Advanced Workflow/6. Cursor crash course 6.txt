@@ -1,0 +1,108 @@
+# language=en
+# probability=0.9990
+
+So this is actually how you can build a new feature on top of
+projects that already exist.
+And the last part I want to show you is how can you make
+your UI looks a lot better?
+So I'm sure you definitely heard about vZero, which is kind of a generative
+UI platform introduced by Verso.
+A lot of people were talking about it, but it might be not super clear to
+you about when should you use vZero.
+From my experience, you can basically use cursor to build out the
+functionality of your application.
+And in the end, you can go back and ask vZero to make your UI looks a lot better.
+And it's a lot easier than you thought.
+I will show you how.
+So I will basically ask vZero to help me update UI page by page.
+For example, I will go back to my app and choose page.tsx, which is kind of
+like homepage where I display all the Redis and what I will do is I will
+basically just go to vZero and paste in the page.tsx and then I will give
+the instruction I'm building a Reddit analytics platform above is homepage
+displaying all the sub Redis available.
+Please keep this functionality exactly like above, but make UI a lot better.
+Remember only changes UI.
+Do not change functionality.
+And variables.
+So I will click enter.
+What it will do is that it will start spit out the UI.
+It might give you some error, but you can ignore that.
+I will just come here and copy paste this code and go back, save.
+You can see the UI looks a lot better and different.
+So this is basically how we gonna update UI.
+We basically just need to change things bit by bit.
+So next thing is I want to update the add sub Reddit button.
+So now I'm going to go back to components and let's change
+add sub Reddit model button.
+So I'm going to copy things in above.
+Is add sub Reddit model and button.
+And again, I'm going to copy the same kind of code, same prompt here.
+Please keep the functionality exactly same as above, but make UI a lot better.
+And once I finish, I'm going to copy this over paste in.
+Okay.
+One thing I did try again is add this part, making sure the same style
+as the previous page you created.
+So that things will be consistent.
+All right.
+I will copy this in save.
+Okay.
+So now you can see the button is also in the same style.
+Okay.
+If I click on that, it will give me the kind of dark mode model.
+And next thing I want to change those, uh, cards that display in the sub
+Reddit as well, so I will go to sub Reddit card, basically do the same
+thing, copy those things over and I will just copy exactly same prompt.
+Okay.
+So the card has been created.
+Uh, I can copy this paste in, uh, great.
+Now the style you can see is the same as everything else on the platform.
+Next, I will go to sub Reddit page and then I will firstly go to sub Reddit
+page and paste in and use the same prompt and, uh, give instruction grade above the sub
+Reddit page, displaying the detail of this sub Reddit analytics, uh, and enter.
+Okay.
+Once this is finished, even though it shows arrow here, but I'm going to ignore that
+and just copy this paste in here.
+Cool.
+So you can see that the overall structure looks more and more similar.
+We only have a few things left sub Reddit tabs, uh, copy that in and paste over.
+Okay.
+Still look a bit wrong, but I will just copy this code over and, uh, go back to
+cursor, save it, uh, and go back here.
+Okay.
+It actually does look pretty good.
+It kind of blend into the dark mode.
+Same overall.
+Um, the next thing I want to do is that I want to update the table.
+So I will, uh, go back to the post table, copy this and paste it over.
+Nice.
+So it looks a lot better now with the right color scheme and, uh, uh, add some
+icon as well.
+Obviously you can prompt it further to get the right style you want.
+I'm just going to move on to the last part, which is same card.
+So our paces and paste in.
+Awesome.
+So you can see that now the UI is a lot more fleshed out than before and
+everything looks a lot more cohesive.
+And obviously if you don't like the style, you can prompt V zero to change
+your style as well, but I would suggest you do at very beginning.
+So this is how you can set up a fully functional web app with
+beautiful UI and backend set up.
+The last thing is that.
+We actually want to bring this app live so the rest of work can see it.
+And to do that, we're going to use Verso, which is company behind next
+JS, and they made it a deployment a lot easier.
+Uh, so you can basically go to Verso, create account and choose this purchase
+GitHub repo and going through a deployment process, which normally involves
+some kind of debug process as well.
+I'm not going to go into details.
+And if you want to learn details about how do you actually deploy the web app
+valve Verso, you can check out the other video where I dive deep into
+every single step that is needed.
+To put your app live.
+I've put that link in the description below so you can check out.
+So this is some of the, my best practice workflow of how do I use cursor to build
+fully functional application by creating very detailed documentations.
+I hope you find this useful.
+I highly recommend to try out and even build some kind of more advanced
+function that maybe chat with this Reddit data, and if you want to learn
+detailed things, like how do you build user authentication with cursor?

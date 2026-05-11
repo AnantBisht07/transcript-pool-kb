@@ -1,0 +1,118 @@
+# language=en
+# probability=0.9995
+
+hey there i just want to make this quick video walking through getting set up with tempest and
+downpour and specifically some common faqs so let's get into it it should be a quick video
+we're just going to talk about mid journey files in the tempest script and then downpour image and
+file name setup okay so let's let's get into it so in discord i created two ghost upscaled art
+designs like this okay so let's go ahead and download them as if we're making art right now
+i'm trying to upload it to etsy so one and two and just as an example i'm downloading these manually
+and i'm just going to grab them like this and copy them to my input folder okay if you've watched the
+tempest script video you'll see that this looks familiar this is an example folder that i'm using
+but input mockups output videos so i'm putting these in the input folder and as you can see
+they have the kind of ugly mid journey file name
+so the biggest thing that i want to talk through here is what is your discord mid journey name
+and the answer is whatever is before the prompt okay so oil painting of a moonlight pumpkin patch
+these are the same prompt they're variations but look at this common string before the prompt
+alec phelps dot underscore zero four one two three okay i signed up with mid journey through
+my gmail but mid journey auto
+event tracking id which is a very common string in a lot of software since your gmail cpu has
+became more popular and it's a very common string okay and then this comes up here with this much
+information about the file name and then what we need to process off of it what the automation
+script needs to process off of it really so it's always going to be this first section before the
+underscore before the prompt okay so just go ahead and copy it it might not have these crazy letters
+or anything that you know but you're gonna have that section at the top so i'm gonna go ahead and
+copy and paste it on here and i'm gonna just copy and paste it on here and i'm gonna have all these
+thing but it's just do your best to try to find the name what looks like a name before the
+underscore and before the prompt okay and there actually is a secret way to do it um if you go
+into your account here you actually can see it here it depends like i actually am linked with
+discord um back when i made this account and there's my name so it actually it is it is somewhere
+but really all that matters is seeing it here at the beginning of the string
+so if you watch the tempest video you'll understand why we need this and it's because
+when we run the script like this um and then we do horizontal when we're renaming it asks us for
+a discord name okay i'm just gonna uncheck that so this is pretty important to have be this
+beginning kind of prefix all right with the next
+order
+or current depending on when you're watching this update to tempest um when we drop the bundle
+automation it'll have tempest memory so it will be able to remember this name when we hit okay here
+and it'll commit it to memory forever so this is the one time you have to set this up but it's
+important that it's correct okay so horizontal yes all right so let's run with it and you can
+see right away boom h underscore one and then it cleans up the name no weird id at the end
+same with this it's indexed so we're all good okay so that's
+that's an important step just to make sure everything's clean and everything gets properly
+formatted for the next step which is downpour okay so h underscore one right that's just
+cranking out the mock-ups right now okay cool so that was number one uh
+yep now let's quick go over downpour and a couple kind of faqs and gotchas with that
+with the file and image names so extensions and the screenshot method so
+here we are in downpour i attached google drive to this template in my shop but i'm turning it
+off for this example it doesn't really matter uh just to kind of demo this so this is the
+listing image name section where you fill out your mock-ups essentially but it's a dynamic
+template it's like a skeleton because we have multiple um folders here with the same mock-ups
+so they all have the same name right each folder has
+a horizontal beach wood frame displayed center above a bed dot jpeg but it's going to be flipped
+out with which art designs in there right so that's the whole point here these names need
+to go in these tiles and you can rearrange them and essentially like build your listing through
+this template okay now here's gotcha number one there's a way to do this with a screenshot method
+where you take a screenshot of this entire folder and then you paste it into this spot right here
+but
+check out what happens if i zoom out a little bit you see these file names
+it looks like some of them look good but some of them look not good so this is wooden shelf
+with mood lighting but in this picture we only see mood light it and then dot dot dot we don't
+see dot jpeg we don't see anything and same with these so for example if i do screenshot these
+let's just do these three here uh move my face clear this hit paste
+oh we'll go over here um that was the tempo script finishing if you heard that
+uh so now it processes and you can hit end um little hack you can hit end to go to the end here
+and like look horizontal would frame
+above a desk. So this is a longer file name, but you might have longer file names. So this is just
+an example. You have to make sure that these are big or you go to view details and make sure these
+are expanded. And then you can do the screenshot method, copy it like that, paste it in, and then
+everything is all good. Okay. And same thing with the cropped images section. So like the two by
+three dot JPEG, all the upscaled files, make sure that's right too. And kind of same thing with the
+script. Once you do this once, you just hit save and then it's kind of committed to memory. Okay.
+So yeah, so we're good though. And then one thing to do as a test before you ever start uploading,
+I would, I would personally advise just giving it a one-off test. So if we go back,
+like normally I say just drag and drop this entire horizontal folder, but you can just go
+and grab one of these, like H1 and chuck it in. Okay. And then you can make sure,
+everything processes correctly. Do a quick count, right? 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.
+Right. Perfect. I didn't add the files, but the mockups are all good. And, and if this isn't all
+good, maybe we did the dot, dot, dots, and it got cut off from number one here. If I try to AI
+auto-generate number one, it's not going to work. This will be grayed out or it won't do anything
+because it's like, what mockup do you want me to analyze? I don't see number one because it didn't
+get snagged. It didn't get attacked. It didn't get snagged. It didn't get snagged. It didn't get
+snagged. It didn't get snagged. It didn't get snagged. It didn't get snagged. It didn't get snagged. It didn't
+get snagged. It didn't get snagged. It didn't get snagged. It didn't get snagged. It didn't get
+attached by downpour because it, the template, it was looking for the wrong file, right? If this
+name is off. So it's really important that those are right. So yeah, that's kind of that gotcha.
+And then the last, last gotcha is these just need to be JPEGs. Okay. That's the biggest thing.
+I've had a couple of questions about like, if you add these as
+mockups dot PSDs, it's like people doing the screenshot method like this,
+that will not work correctly. It's all about the output folder. Once we, once we get to downpour.
+Okay. So the mockups folder is great and it helps us with Tempest and it helps us create these
+output folders, but it's all about this. It's all about these two. It's all about cropped images.
+This is an example with Google drives. There's a lot, but it's all about these. Okay. So they
+have to be the JPEGs, right? And even as an example, like copy and we just paste it in,
+right? Paste JPEG. So the screenshot,
+screenshot method is a way so you don't have to copy and paste. But yeah,
+super important for this to work properly. Okay. So discord file name, make sure it's the kind of
+prefix that you get when you download your images right from mid journey. Even if it looks a little
+bit weird, just make sure it's that part before the prompt and then everything should work
+properly. And secondarily screenshot method, make sure the ellipses aren't showing, make sure
+everything is expanded fully. Make sure these are JPEGs. You can use the arrow keys to get to the
+bottom of these to make a, to check.
+them out and like see the exact file name. Because if you, if you, all right, if you clear this and
+do this and this and this, and then drag in this with a clear template, you'll get this right? No
+videos, images or files found based on the template. Okay. So if you get that, that means
+these, this skeleton didn't connect with anything in this folder. Okay. So
+that's kind of a key indicator, or if you only see a couple of the images in the listing there,
+then that usually would mean something similar that the template just might not be set up
+correctly. So yeah, and you can always do a test, drag and drop one folder and then hit this,
+this clears everything and totally resets the entire, sorry, it doesn't reset the template,
+but it just resets everything processing to as if you never dragged and dropped anything in the
+first place.
+Uh, yeah, I think that should be it. So those are a couple of just kind of FAQs, gotchas and common
+questions that I get as people are getting set up. So hopefully this helps. And yeah, happy automating.
+Super excited to have you here. And these are just some of the one time setup steps that you, the
+human element that needs to go into this in order to get this set up, but then we can automate 95% of
+the rest of the process. Right. So yeah, super excited for you to get started with this. And yeah, thank
+you. I'll see you in the next one.
+Bye.

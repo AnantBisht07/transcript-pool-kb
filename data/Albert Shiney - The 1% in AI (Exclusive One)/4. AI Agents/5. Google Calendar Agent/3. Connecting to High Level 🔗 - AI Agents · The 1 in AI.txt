@@ -1,0 +1,105 @@
+# language=en
+# probability=0.9946
+
+When we have completed the main agent build, we have customized the prompt so it sounds exactly like we want to.
+And we have tested it inside of the AI test lab.
+Now I go inside of launch.
+And I just create a new sub-account and I call it something like high-level agents, something like this.
+And I just choose the new sub-account that we just created.
+Then I click add agent.
+And I just call it something I remember, like go high-level agent, for example.
+Click continue.
+And here comes the important thing.
+We choose the custom agent right here because this allows us to connect to any platform via webhook.
+And I just click continue.
+And then we choose the main build that we just created that we call main.
+Click that.
+And I click create agent.
+This gives us the information that we need in order to be able to call our agent from go high-level.
+So we need to do this no matter what kind of agent that we are creating.
+Cool.
+Now to actually integrate it into go high-level.
+And this step is also the same for all different platforms.
+Like WhatsApp, Insta, Messenger, etc.
+First step is that you create a go high-level account if you don't already have one.
+If you are inside of this group, you can actually get free unlimited high-level accounts in the first link right below this.
+If you have your own go high-level account and you're not using the ones inside of the free group,
+then I've also linked the snapshot right below so you can get access to this snapshot.
+First thing that we do is that we actually head over to make.
+And I just create a new scenario.
+And I call it something like BMA connection, something like that.
+And then just like before, I click more.
+I click import blueprint.
+I choose the file and I choose the one that's called go high-level BMA blueprint.
+And I insert that, which now looks like this.
+Then I create a new webhook.
+So I go to the webhook step, I click add, I click save, and I copy this webhook that we just created and I click save.
+And then we go back into high-level.
+Inside of high-level, we click settings, we click custom values, and I search your webhook up here.
+Which is going to show us the SMS webhook, the Instagram webhook, and the Facebook webhook.
+Then I insert the value just like this.
+Then I insert the value just like this.
+And I insert it into all of them.
+Perfect.
+Back inside of this make automation flow right here, we need to update some values.
+And you'll have.
+My values right here, which is already be set up, but you need to change those up with your own values.
+So you go back into this build my agent page right here, which is inside of the sub accounts that we previously created.
+And the first thing you do is that you take this webhook right here and you insert it in the URL field.
+Then you take the webhook secret, you copy that, and you insert it into the webhook secret field.
+You only need to change the URL and the webhook secret.
+You don't even have to change anything else.
+And you just click save and you click save down here to save the workflow.
+Last thing you need to do to get it to actually be able to send data back to high level is that you click this right one right here.
+You click add a connection if you haven't already.
+And you choose the go high level company deprecator.
+And you want to get an API key.
+The way you do that is back inside of high level.
+You click the settings tab bottom left corner right here and you click business profile.
+And for you, we'll say that.
+You can generate an API key right here.
+I already did it, but you just click generate API key and then you copy it.
+And then you go back into high level, insert the API key, and then click save.
+And then the start is going to say like not found or something.
+If it does that, you just click save and then you click back into it and it will automatically show.
+And I just click save like this.
+Now we need to test the flow.
+And the way we do that is that we go back into high level and we just create a test contact.
+So under test contact.
+Right here.
+I just click add a contact.
+Call this test name test last name.
+Doesn't really matter.
+And for here, I just have it as test account at shark.ai, but you can change to whatever you want.
+This doesn't matter.
+This email doesn't even exist.
+And I just click save like that.
+Now we have our test account right here.
+I then go back into automation.
+So right here.
+And I go inside of the one that's called make initial test.
+So I just test workflow.
+I click the.
+I click the contact that we just had, and then I go back into make, and I make sure that it's running and that like fun test, which will error here at first, or at least it won't update so you can see it triggers the webhook.
+If you have set up the make correctly, you'll now make a response to our back end, build my agent.
+This response will have these two response and thread ID, and it will send it back to high level.
+Last step we need to do is that we just need to take this response that we got from this.
+And we need to insert it.
+Into the go high level step.
+So you need to find the one that's called fret and for the fret, you insert the fret ID.
+And then you need to find the one that's called AI response and control F search for AI response right here.
+And we insert that.
+I click save and I click save a bunch of times.
+This was a bit quick, but let me explain how, how this is set up.
+Now, what happens is that these workflows right here, they can trigger this webhook and they, this webhook.
+Triggers.
+This is the build my agent step.
+It triggers the build my agent server, which gives us a response from the agent that we created.
+It then takes, it then returns data like this with a response and a thread ID, pass this as Jason, which basically just means that we get each one of them.
+And then we pass it to go high level.
+So it's basically just an automation that connects go high level with our server.
+And you can just follow this step by step, take it slow, watch back to make sure you do everything correctly because then it will work.
+And you just click run and say, I'll just like save like this.
+Now comes the fun part, which is connecting this text-based agent to Instagram messenger, et cetera.
+And I'll make a video for each of them for that to work.
+You need to have done all the previous steps in this guide.

@@ -1,0 +1,172 @@
+# language=en
+# probability=0.9995
+
+Hey, what's up, guys?
+So this is how you get the Meta Static Ads Generator tool
+hosted inside your Replit, all right?
+So I'm in the Replit setup step.
+FYI, you do need these two API keys,
+Gemini, which is gonna write the prompts,
+and then File AI we're using to generate the images
+with Nano Banana Pro.
+So you need those two API keys before you go any further.
+All right, so what you wanna do is go to the bottom,
+and under Resources, you'll see this Replit zip file.
+Click on that, and you'll see this zip file.
+You wanna download this to your computer.
+All right, let's go into Replit.
+Let's go to Import Code or Design.
+Let's go to Zip File, and now go find that zip file
+that you just downloaded and upload it right here.
+All right, so I've got mine in here.
+Now you wanna give it a name, Static Ad Generator.
+Keep it on Private.
+Click on Import from Zip.
+Now while that's importing, let's go back to School.
+Let's grab this prompt, right?
+So the initial prompt for Replit.
+So I'm gonna copy this entire thing to my clipboard.
+Go back to Replit.
+It's ready to go.
+Let's click on View App,
+and now we're just gonna paste that prompt into the chat,
+and we're gonna cross our fingers,
+and hope that Replit can initialize this from the get-go.
+So give it a second, give it a minute,
+and what we want is Replit to get the app running,
+and then we're gonna need to give it those two API keys.
+All right, so after about two minutes,
+it rendered the app on my screen,
+so it looks like it is up and running.
+You can see Replit on the sidebar is still going,
+so let's just give this a second to keep finishing,
+but this is a good sign.
+So it's gonna restart the workflow,
+and what we're gonna need to do if it doesn't ask us
+is, again, we need to provide it with those two API keys,
+the Gemini API and the FAL API key.
+All right, so it prompted me for my API keys.
+I actually already have mine saved, but that's okay.
+So I'm gonna paste in my Gemini API key,
+and then I'm gonna go grab my FAL API key as well.
+All right, so let me paste in the FAL API key.
+Then I'm gonna click on Continue.
+All right.
+It says that it has saved the API keys.
+It's gonna confirm that everything is working.
+All right, so now it's saying
+that we're all set to start the app.
+All right, so now what we need to do is just do a quick,
+I would recommend doing a quick setup and a quick test,
+and then you can really dive into all of the settings,
+all of the brand setup.
+The first thing you're gonna wanna do
+is actually go to Brand Setup
+and just test to see if this works.
+Again, just do a quick test.
+Don't spend a lot of time on this.
+So I'm just gonna say, I'll put in Groons.
+I'll just say healthy gummies for kids.
+I'll even leave the colors and the font and all that alone.
+I'm not trying to test that out right now.
+What I do want you to test out
+is kind of the brand intelligence.
+So again, don't spend a lot of time here.
+The goal here is just to test.
+Now I do have a deep research report
+that I was working on my YouTube video.
+So I am gonna paste that in.
+But the idea here is, can I save the research?
+All right, that worked, right?
+I was able to save my research.
+And now if I click on Generate 10 Profiles,
+will it actually generate the customer profiles?
+Okay, so again, this is using Gemini.
+It's taking this context
+and it's gonna create those 10 profiles.
+So this is a big step to test as well.
+All right, great.
+So you can see those 10 profiles come in
+and you can see that it is actually mapping.
+It's mapping to the Groons audience.
+So we know that it makes sense here.
+All right, so that is done.
+We've got our brand profiles in there.
+Now, just to quickly test the app.
+Now up here in the client box,
+what I can do is just try to rename this.
+So it says primary client as a default.
+You can rename that to Groons.
+All right, that worked.
+Let's just save the brand kit again, just to be safe.
+Now, if you want,
+it's prompting you here to upload some product images.
+So if you click here, again,
+this is where you enter,
+this is where you upload images of your products, right?
+Or products that you want to appear in your ads.
+This is not where you upload your templates,
+your template ads.
+You upload your actual brand assets.
+So let's test this step as well.
+So I'm gonna click on upload brand assets
+and I'm gonna drag in this Groons packaging.
+So over here, you can pick a category.
+It's not really important.
+I'm gonna call this product image, save category.
+All right, so that worked.
+I've got a product image in here.
+Now, another thing that I would test
+are the actual templates.
+So this is where you want to upload references
+of your winning ads.
+So you can click on upload as template.
+I've got some templates in here.
+I'm gonna just try to upload one, give this a name.
+All right, so that worked as well.
+So now I have a template in here.
+So at this point we can test running an ad, okay?
+Or generating an ad.
+So what you wanna do is go into campaigns, okay?
+And now you can test the new campaign builder.
+So the first thing you wanna do is select that template.
+So here's our winning ad, that works.
+Now select your brand asset.
+You could also upload these from here, by the way,
+if you want.
+So my brand asset is the Groons packaging.
+That worked.
+Next, click on campaign brief.
+So again, what this is gonna do,
+it's automatically gonna pull in
+all 10 of your profiles.
+If you want, you can unselect, you can select all.
+You can select certain ones if you want.
+I'm just gonna select all of them.
+I'm gonna click import.
+And now it's bringing in those 10 profiles
+that are generated on the back end.
+You can test to remove these.
+You can add an optional CTA here if you want.
+I'm just gonna go to output volume.
+Now this is where you generate the number of ads.
+Now remember I selected 10 profiles.
+So if I do this, I'll say, if you want to add a profile,
+I do 10 ads here, it's going to do one ad per profile. If I do 20 ads, it's going to be two
+ads per profile. If I do an off number, kind of like 12, then you're going to get one ad per
+profile for the first 10. And then you're going to get two extra ads with two additional profiles.
+I'm just going to select 10. You can select your aspect ratio if you want, then click on preview
+plan. So this is going to give you kind of a preview of the profiles, right? So this looks
+good. I'm going to click on generate ads. And now this is kind of the moment of truth. Now,
+fair heads up. We're using the foul API. It takes in my experience about a minute per image. Okay.
+Fair heads up. It's not instant. Even with nano banana, when you're using it in Gemini,
+it's not going to be instant. So this does take a few minutes. So let me just pause.
+All right. So you can see our ads are coming in. So we know that is working. I did not add a font
+by the way. All right. So the image generation is working. It's using our product. It's using
+our messaging and it's matching the reference ad. All right. So at that point, it's fairly
+safe to say that you have configured it correctly. Now from here, obviously, as with all of these
+replet builds, you can just use it as is. If you want to make customizations, if you want to make
+changes, then just chat with the replet agent. Okay. This is effectively clawed code, or it's at
+least clawed 4.6. It's a very, very, very smart agent. If there's something you want to accomplish
+or change in this app, then take the time to vibe code back and forth with replet. And chances
+are it will be able to do it for you. But anyway, that's how you get it set up inside of replet.

@@ -1,0 +1,69 @@
+# language=en
+# probability=1.0000
+
+If you want to understand how to use AI to your advantage, then we need to understand the tool
+itself a little bit more. But before we dive into that, I first want to clear something up.
+AI is just a rebranding of machine learning. You know how in the early 2000s, every single
+tech product had HD slapped on it, right? Like if it was a remote control car or a camera or a TV
+or a microphone or just, I mean, if it had electricity in it and it had some sort of
+circuitry, it had HD in the name. It's just, I don't, that's, I don't make the rules. It's just
+how it was. All of that branding made everything seem more high tech. And so therefore it would
+drive sales. And guess what? That actually happened. That's exactly what happened in the
+2000s. So come 2020 and everything's got AI slapped on the name. It's just the brand new
+version of HD this, HD that, right? Look at DaVinci itself, right? There's so many tools
+within DaVinci that used to just be there that now have AI slapped on the front of the name.
+Music Remix.
+Mixer is now AI Music Remixer. Voice Isolation, AI Voice Isolation. And Dialogue Leveler is now
+AI Dialogue Leveler. Or if you use the tool that creates subtitles from your audio, guess what?
+It's now in a sub menu called AI Tools. So if you are wondering where they put it, it's there.
+All those tools were already there. And now after an update, they just have AI tagged on the front.
+So even though it seems like AI has suddenly become really popular, it's actually just machine
+learning. We are nowhere near true artificial intelligence. It's all just rebranded
+machines.
+Machine learning. So those are all the tools that we're already using. It's just machine learning
+doesn't sound as cool as HD, right? But all that aside, how does it actually work? To put it simply,
+AI is kind of this black box that compares your input with all of its training data
+and the most statistically significant output based on what its training data is and what the
+last generated word or pixel or frame or whatever. But the problem is understanding how that black
+box actually works. So let's use the generated words example. Have you ever typed something in
+your phone and you know how those little words show up at the top of your keyboard with predictive
+text of what it thinks the next word is going to do? In its most simplest form, that's exactly what
+an LLM is, a large language model. It's taking the last word and the last sets of words and
+determining what the most statistically significant word might be next. But if you've ever decided to
+text somebody and only use a predictive word in the middle, if you just keep pressing that same
+button, you end up with really weird sentences, right? So it's not perfect. It's not actually
+determining what your sentence is. It's not actually determining what your sentence is. It's
+just coming up with the next most likely word based on the last words. Now for an image
+generator or a video generator, it's a little bit more complicated, but it's going to use the
+same kind of system to predict the next pixel or the next frame or the next surrounding area
+in a process called tokenization. Now we're going to go more into tokenization and how to write
+prompts and how to understand that whole thing in a later lesson. So I don't want to get into it too
+much, but just understand that all of the words and all of the things that you're talking about,
+the AI is,
+referencing, it's going through a process of translation called tokenization. We'll get to that
+later though. But once you give AI a prompt, what does it do with it? That depends largely on what
+model you're using. Now, an AI model is usually comprised of a few things, an algorithm, training
+data, and some amount of stuff that's kind of controlling what it can or can't output or how to
+make it more efficient or, you know, some other rules for it. The main reason that you have
+differences in output from one model to another is because of these components, right? If you have
+a different data, then you're going to have a different output. If you're going to have a different
+algorithm for determining the likely next word or the likely next pixel or whatever, that's also going
+to have a change. And if you have different rules around how that output stuff and what efficiency
+it does and its tokenization system, like we talked about earlier, changes to all of those is how
+you end up with different results on different models of AI. For example, if you have one model
+that's trained on all realistic photo images and another model that's trained all on classic
+cartoons, if you ask it to generate an image of a rabbit, it's going to be two very different
+things. So by using this knowledge, you can actually have a better idea of which model you
+should use for which thing, if you can understand its training data and what its strengths and
+weaknesses are. We've talked about the prompts, we've talked about the model, but where are you
+going to actually use this stuff? Now, you can use it directly on websites that are associated
+with that model, say Kling-01 or NanoBanana or, you know, any of these models you can have a direct
+website to to be able to access, or you can use a third-party system that's what I would call a
+third-party system to be able to access multiple models all through the same interface. Now, the
+main thing that's happening here is that they're reselling access to these different AI models and
+guess what? They're a profitable business and they have to make money. So they're probably going
+to upcharge a little bit, but a lot of these services have extra kind of like gadgets and
+extra kind of like quality of life improvements to be able to make your creative process a little
+bit easier. So that's the main difference that we're going to be talking about when we're talking
+about different platforms.
+Quality of life kind of changes. In the next section, that's exactly what we're going to talk about. So let's dive into it and get kind of a high-level overview of all these different platforms that we're using currently.

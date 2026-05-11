@@ -1,0 +1,656 @@
+# language=en
+# probability=0.9980
+
+How can you build an iOS app 10x more effective with AI IDEs like Cursor and WinServe?
+So AI coding platform like Cursor and WinServe has become extremely popular in the past few months.
+We saw people building all sorts of different applications.
+Some of them are very sophisticated, but it was never easy to build an iOS app with Cursor.
+One reason is that if you're building an iOS app, you have to use Xcode as a development environment.
+Even though you can still open the project file with Cursor, there's still a lot of contacts that Cursor won't have.
+For example, if there are error messages, it's very difficult to bring all those error messages as contacts back to Cursor so that it can debug and fix issues.
+And as we know, clear and precise contacts is one of the keys to make AI coding assistance effective.
+On the other hand, there are also frameworks like React Native and Expo,
+which is a framework where it helps developers to just build a code base once,
+and it will transform into Android iOS.
+The problem is that the best large language model out there like Cloud 3.5 don't really have much knowledge about Expo and React Native.
+So often the code it writes is just not good enough.
+So both those two challenges made iOS development quite challenging.
+But the good thing is for the past few days, I learned some new workflows and tips that are going to make your iOS development 10x more easier.
+You can almost develop an iOS app just like how you build a web application.
+I will show you step by step what does my workflow look like.
+And also take you.
+Here are three examples of how can we bring Jing Yan's seafood app idea to life.
+What would you say if I told you there is an app on the market?
+We're past that part.
+Just demo it.
+Okay.
+Let's start with a hot dog.
+Holy shit.
+Yes.
+It works.
+Oh, mother fuck.
+Huzzah.
+Do pizza.
+Let's do pizza.
+Yeah.
+Okay.
+Pizzah.
+Not hot dog.
+Wait, what the fuck?
+Huh?
+That's that's it.
+It only does hot dogs.
+No.
+And not hot dog.
+Yeah.
+This app idea where you can just get AI to tell what food it is.
+Val's picture just seems so magical a few years ago.
+But now it's actually very easy to build.
+And no, we're not going to build a hot dog, not hot dog app.
+I'm going to take you through example.
+How can you rebuild the Cal AI app, which is the app where allow user to take picture of food and automatically analyze calorie intake using multimodal large range model.
+If you don't know Cal AI, it is an app that built by 17 year old high school students.
+They already made more than 1 million monthly revenue.
+So without further ado, let's get it.
+But before I dive deep into this, one question I got asked a lot is what does the roadmap look like for learning programming?
+That's why I want to introduce you to this free ebook that did by.
+Google's principal analytics lead and data scientist, Sundance Khaled, where she wrote down all the secret tips and methodology that she used to learn coding and design a personalized learning roadmap that cater for your needs.
+It covered all the fundamentals and basics of coding, like how to choose the right coding language to start with for your purpose.
+Best practice prompt for different coding scenario, like debugging and optimizing the code, as well as detailed roadmap of how to master Python in just four months.
+With a purpose build.
+Cosmic GPT that contains a lot of learning resource and detailed video tutorial showcase step-by-step of her workflow.
+So I definitely recommend you go take a look.
+If you just getting started with your coding journey, I put a link in the description below for you to download for free and six hubspot for putting together this awesome material for free.
+Now, let me take you through my new iOS cursor development workflow.
+The first thing we've got to do is that we're going to transform your cursor windows serve into a proper iOS IDE.
+And one of the key components that you're going to use is something called sweet pad.
+So sweet pad is a VS code extension.
+It will bring all sorts of X code functionality into VS code directly.
+And because cursor and windows serve all built based on VS code, you can just install this extension directly to do that.
+First step is that you can open cursor and click on extension button here and search for sweet pad.
+This should pop up and you can click on install button.
+And after you install, you should see sweet pad showing up here and you can just pin it as well.
+So it will be easier for you to.
+Access later.
+And this is where we're going to run the project and open the iPhone simulator later.
+So with sweet pad installed your iOS development experience with cursor is already 10X better, but there are also a few things you can do to bring it even further.
+One is that you can install this Xcode build server.
+So Xcode build server enables advanced code navigation for feature like auto complete, where it can show all default variables and things like arrow highlights.
+So you can just go to terminal and then do brew install Xcode build server.
+And we also need to install the.
+iOS deploy.
+This will allow you to run terminal command to install mobile apps in your iOS device or simulator.
+And on the other hand, there are also another packaging you can install called XC buildify.
+This will make Xcode output much easier to read in VS code.
+And this is particularly useful for things like arrow logs.
+So again, you can install this by doing brew install XC buildify.
+And last one can also install this brew install suite format.
+And this again is a tool for automatically formatting your Swift code.
+Follow consistency.
+And you can also do this by using the Xcode build server in your Xcode build server.
+And you can also do this by using the Xcode build server in your Xcode build server.
+And the last but not least, if you haven't installed Swift language support in your cursor, you can go to extension and install it.
+So with all those setups, your cursor now is becoming an iOS IDE.
+And I will show you what I mean.
+So to get started, let's open Xcode and create a new project.
+And I will choose app.
+You can give a name and I will give a name seafood.
+And for testing system, I'm just going to choose none for now and click next create.
+And after this is created, we can go to cursor and open the folder.
+And now the first step we're going to do is we're going to create a new folder.
+And now the first step we're going to do is we're going to do command shift P.
+And this one option called sweet pad generates build server config.
+And this will create a build server dot JSON file.
+They allow the Xcode build server to work with your project directory.
+So you can choose a project here and after finish, you should see a build server dot JSON file here.
+And this pretty much it.
+You can now start running the application directly from cursor.
+So if you go to sweet pad tab and click on this play button for the first time, it will ask you to choose the simulator.
+So if you go to sweet pad tab and click on this play button for the first time, it will ask you to choose the simulator.
+So if you go to sweet pad tab and click on this play button for the first time, it will ask you to choose the simulator.
+And you can choose any simulator.
+But on the other hand, you can also connect your iPhone or iPad.
+And then open the destination and then just refresh the destination iOS device here.
+And you should see the device show up.
+And if you didn't see that, make sure you go to Xcode and set up the device properly.
+So in this case, I'm going to open iPhone 6, 16.
+And below that, you can see that the app has been running.
+And you can see the simulator is open and running our test app automatically.
+Now we can open the GitHub.
+So I'm using GitHub desktop app.
+And I will click edit.
+I'm going to go to the existing app and choose a photo where we create this Xcode project.
+Now let's try to build and launch an iOS app.
+The one I want to showcase how to build is this app called cal.ai.
+They allow users to take a photo of food and automatically analyze and log calorie consumptions.
+This app is generating more than 1 million monthly revenue.
+And this is just classic example of how can you bring any niche idea you have to the market.
+So firstly, this is one setup we do need to do.
+If we go back to the Xcode, click on the project icon you have here.
+And go to info.
+So we need to do something here to actually generate a file called info.plist.
+This is where we will write the device permission access to things like camera, location.
+And Xcode at default didn't really expose that file.
+So we just need to open anything like document types, add a new one, and leave it empty.
+But now you will see that's a new file created called info.
+And if we go back to Xcode, you can see that here is one info.plist file created.
+So now cursor will be able to see it.
+And cursor will be able to update this file to manage permissions.
+And on the other hand, before we just ask cursor to build the application directly,
+there's some best practice setup that I often see people didn't really do.
+One is cursor rules.
+So all major AI IDE like cursor, WinServ, VS Code, all have this component of project specific rules.
+All you do is basically create a new file called dot cursor rules if you're using cursor.
+And then the information you put in here basically becomes a system prompt for the cursor agent.
+So we can put a random instruction here that always start with yo.
+And you can open the side panel and just say hi.
+And you will see that it will start with this random face that we put at top.
+But to make your cursor rules actually effective, you want to making sure the rules you put in here is concise and necessary.
+I know there are platform like cursor.diary that aggregate also different cursor rules that people have been putting out there.
+But one mistake I saw people doing is that they will just copy whatever cursor rules other people have and use for your own project.
+This often didn't work very well for a couple of reasons.
+One is that you want to keep the cursor rules to be as concise and necessary as possible.
+Because the more context you feed the AI agents, the more likely it will forget details and not following the rules.
+So by just copying other people's cursor rules, very likely you're going to include some stuff that is not necessary for you.
+And the way I would structure my cursor rules normally looks something like this.
+I firstly give a one line description about the context of the project.
+And here I won't dive deep into specifications about all the requirements of the project.
+I will create a new file called instruction.md later for detail requirements.
+Here I will just give a quick context.
+And there are two things I almost always put in.
+One is that I will ask agent to always add debug logs and comments in the code for easier debug and readability.
+And second one is that every time they choose to apply rules, explicitly state the rules in output.
+Because quite often it's hard to tell whether agent actually are adopting the rules that you list out here or not.
+And by doing that, it will make it clear.
+And next I will have a section called.
+Existing project structure.
+This is where I will give the project structure so that agent will know which file already exists and which file didn't.
+And to get the information, I can just open terminal and then do tree.
+So tree is a package that can generate the file structure of your current file.
+And L3 means it will go down three layers deep.
+So I can just copy the project structure and paste in.
+And next I will also put tag stack.
+So this tag stack section is particularly useful if you are using third party library for certain functionalities.
+Meaning prevent cursor from implementing a functionality with a different package which might mess things up.
+And in the end, depending on the type of project you are developing, I will also put in some Swift specific rules.
+And again, in here I normally just put in situation where I observe agent often make mistakes.
+If you never saw agent make certain mistakes, then there is no point to including the rules here.
+So with this cursor rule, it should give us a pretty good starting point.
+The next one is that I will also create a folder called instructions.
+And inside instructions, I will create instructions.
+And here is where I will create the specific product requirement docs.
+It normally includes things like the scope and purpose of project and then list out the key features.
+And for each feature, I will number it so I can dive deep into the specifications.
+And if you don't know how to build it, I will also show you how did I get this product requirement docs ready.
+So typically I will use powerful model like O1 to generate this product requirement docs.
+What I will do is that I will take a screenshot and I will give instructions.
+I'm trying to build an iOS app called Seafood.
+They auto-calculate log calories.
+It should have key functionalities like blow, take a picture of food, analyze food, and history view.
+Help me think through how should I build this and how should I structure the PRD doc for engineers.
+And PRD should have sections of project overview, feature requirement for each feature, data model, API contract.
+Be explicit about dependencies, variable name, API to call so it leaves no ambiguities.
+And it will generate product requirement doc.
+You should always review this doc and see whether any part doesn't really align with work.
+So it is breaking down into four different features.
+Capture food image, analyze food, edit and confirm result view, history looks good.
+The only thing is that I plan to use OpenAI's multi-model model ability.
+And together I normally need to provide some kind of code example of how can you use this API endpoint.
+And the easiest way to do that is I can go to the OpenAI playground or choose the right model.
+And then the response format, I will use the JSON schema.
+So this is where we're going to use a structured output feature from OpenAI.
+Just click on this generate option.
+You are an AI calories calculator.
+You will be given an image of food and output what ingredients does it contain and calories.
+For example, the title, description of image, ingredients, which I will use this to indicate that it is array and total calories health score.
+And I will click enter.
+Then this will generate the JSON schema.
+And I can update it a little bit to my food calories analysis.
+And here I will change it to be image description.
+Describe what food do you see in the image.
+And here I will change it to be image description and reasoning.
+Then ingredients, which is array.
+And for each array it has title, calories per gram, and total gram, total calories.
+And since I changed the title here, I will need to also change it here.
+And click save.
+I'm going to just take a picture of some food.
+Like this is a pancake.
+So I will go back to here and do a test.
+Okay.
+So you can see that it output the information properly.
+It identified it is French toast.
+And all the ingredients it contains.
+So this looks pretty good.
+So what I'm going to do is choose a code option.
+And change it to CURL.
+Copy this and go back to our PRD chat GPT session.
+So I'm going to paste in here.
+For the larger than model API service, we will be using OpenAI's latest model with structural output function.
+Below is the latest code example.
+And this is where I will paste in this code example here.
+And also copy this example output.
+And tell it this example response.
+Now help me update doc to reflect this.
+Making sure you use the latest syntax in the code example above.
+And here it didn't exit.
+It actually returned me the full PRD.
+So I'm going to ask it to return me the full PRD.
+Cool.
+So now it returned me the full PRD.
+What I will do is I will copy this and paste in the instruction.md.
+If you want to get the full prompt as well as the cursor rules I'm using here as a reference.
+You can click on the link in the description below to join the AI computer club.
+Where I have the full prompt paste in here.
+You can just copy paste.
+As well as a ton of other practical AI coding examples that you can take as reference.
+But more importantly, there's a community of top AI builders.
+Who might already experience problem that you have today.
+So you can just come here and post any questions and challenges you have.
+And both me and other community member will just come and provide advice.
+So that's pretty much it.
+We can getting started.
+I will open the cursor composer in the right side panel here.
+And I will give prompt.
+Help me build iOS app based on instruction.
+Let's first say do step one capture full image.
+And I will accept all.
+And again for all the code that generated by cursor.
+I think you should try to look into each file to understand what is implemented.
+So on one hand it will help you to be better developer.
+But also it will allow you to just quickly check and see if there are any issues.
+So you can see here it create two files.
+One is camera view.
+This is a code where it will define the UI.
+You can almost think of this as HTML.
+So you can see that it shows a camera preview view.
+Add a space.
+And also add a button.
+And also create a camera view model.
+So this is a common structure for iOS app.
+Called model view view model.
+You basically use the code under views to render the UI.
+And the view model.
+Is where you will process the data that will be rendered on the UI.
+This will make the code easier to maintain.
+Without further due let's get started.
+I will go to sweep pad and click on this build run button.
+So you can see we got some arrow.
+And this is the best part of using sweep pad.
+We can just copy those arrows from build file to the end.
+And then paste those arrows in.
+And accept this.
+And I will run again.
+And this time you can see that the build has been run successfully.
+And if I open the simulator.
+It has this app with this button.
+Click on scan food.
+It will open the camera view.
+But one thing is that with simulator.
+You can't really test out the camera feature.
+That's why I will also try to install and test this app on my phone.
+And I will just open QuickTime for you to be able to see on screen.
+After you connect your phone to the Xcode.
+You should see an option here.
+And we can try to run this.
+And here it says the OS version didn't really match.
+And this is where we can go to general and change the iOS version to 18.
+And now the arrow is gone.
+And now I will go back to cursor.
+In destination you should see an iOS device here.
+If you click refresh.
+This option should show up.
+And what I will do now is that I will do command shift P.
+And select sweep pad select destination.
+And in here you should see your device showing up.
+And you can click on that.
+And click build and run.
+And that should reinstall the app on your mobile phone.
+And now I can try to use it on my phone.
+Okay.
+So here is one problem.
+Even though I can see the camera view pop up.
+There is no actual live view of the camera.
+What I do is I will copy those commands in.
+And then open the cursor.
+I give a prompt.
+The app is installed and running.
+However after I click scan foot.
+It brought up the sheet of camera with camera button.
+But it didn't show me actual live camera view.
+Below is a log.
+Help me adding more debug information.
+And figure out what is the issue.
+So here is one thing I often do.
+Every time when there are arrows.
+I always ask it to add in more debug information.
+And here we found an issue.
+The camera view isn't showing.
+Because we need to properly set up preview layer.
+And its frame.
+Okay.
+I will click accept.
+And let's try again.
+Okay.
+So the issue didn't seem to be fixed.
+But now we actually have more debug information.
+So I will copy those things in.
+Paste it.
+The issue is not fixed.
+Still the same behavior.
+Here is the logs.
+And now it says the issue it found is that preview layer frame is 0.
+Which means the view isn't getting properly bounced.
+And I will try it again.
+So here you can see.
+This is the benefit of always asking it to add in more debug information.
+Because it will really help you to identify the root cause.
+Okay. Great.
+So now you can see this camera view is working properly.
+Now we can move to the next step.
+But before we do that.
+I will just open my GitHub.
+And give a command implement camera view.
+And then I will go back to instruction.
+And currently after I click on take camera button.
+It didn't really take me to the confirmation screen.
+So I will ask it to implement the rest.
+The camera view is showing up properly.
+But it didn't take me to confirmation after I take the photo.
+Help me finish the rest of capture full image requirements.
+So this time it mainly created a new view called confirmation view.
+And now if I click on the camera button.
+It will take me to this confirmation screen.
+Where I can use the photo or retake.
+Alright.
+So now let's do the step 2.
+So now I will add a new commit.
+Add a confirmation screen.
+And then go back to cursor.
+Great. It worked.
+Now let's do step 2.
+Because this time it created a folder called service.
+Where it created open AI service here.
+And it also created an endless view.
+To present the result from open AI API.
+It also updated camera view model to include this endless functionalities.
+And one thing I will do is that.
+I will quickly check the open AI service.
+To see if it is implementing things properly.
+And as expected.
+You can see there are some parts is not working well.
+It's using the old model.
+Which I will change to 4.0 model.
+The last thing is that.
+I will also need to replace API key.
+So I will just search.
+And I am going to replace my API key here.
+So I will click accept.
+And let's run the app again.
+Okay.
+And this time we got some more arrows.
+But the good thing is that.
+We have those arrow messages here directly.
+So I am going to paste this in.
+And say got arrows fail to build.
+And let me run again.
+Okay.
+So this time we got some different build fails.
+So I will just.
+Again paste this in.
+More build fail.
+Okay.
+Now we have more arrows.
+So I am again just going to copy those arrows in.
+Paste in here.
+More build fail.
+Okay.
+Great.
+So this time it succeed.
+And let me try.
+I am going to pick up an orange.
+And it is showing the small text analyzing food.
+And I can also see the log here.
+But it showed a failed message.
+So I am going to copy those arrow in.
+The app build successfully.
+Got this arrow after receiving the response from OpenAI.
+So here it thinks the arrow is because of model name.
+And I know for sure it is not the case.
+So I am going to update the message here a little bit.
+So the app build successfully.
+But got this arrow after receiving the response from OpenAI.
+The model name is not the issue.
+It should be GPT-40.
+Help me add more debug log to understand the root cause.
+Okay.
+So this time it gave me the proper arrow message.
+As you can see.
+It is missing the required parameters.
+Response format dot JSON schema.
+If I check the original code example.
+You can see the key here should be JSON schema.
+So probably this is the issue.
+I will change this to be JSON schema here.
+And let's run again.
+Okay.
+And this time it gave me more arrows about the JSON schema.
+Let me just double check.
+So here we put JSON schema into full analysis schema.
+And it has type properties.
+And if we look at the properties schema.
+It should have name, strict.
+So I think the problem is that the schema here isn't correct.
+What I will do is I will go to the instructions.
+And I will copy this example code response.
+And put in here.
+I will also do the add mention.
+OpenAI service.
+I still got arrows.
+I think the JSON schema full analysis schema is not defined properly.
+It has to have same structure like code example.
+I paste it.
+Please update the code.
+Okay.
+So let me accept this.
+And we can run again.
+Okay. Great.
+So now we get response from OpenAI properly.
+And I can't stream directly on the screen.
+But you can see on my phone.
+It is popping up a proper analysis like this.
+Great.
+So I am going to make a new commit.
+The OpenAI integration.
+And then let's do the next step.
+Now let's do the step three.
+I finished.
+It created a new file called editable full analysis.
+Which is data model.
+So as we mentioned.
+We are using this model view.
+View model structure.
+And model is where you are going to store those data structure.
+So in this case.
+That means for each full analysis.
+We will have those data.
+Which is title.
+Image description.
+Ingredients.
+Total calories.
+And health.
+And this will help system to validate the data type.
+Making sure all data is in the same structure.
+And also create a view for editing.
+And now let's try to run this.
+Okay.
+And we got this arrow.
+I am going to copy those in.
+Got.
+File.
+View.
+Arrows.
+So I can run this.
+Take a photo.
+And here one thing we can optimize further.
+Is image compression.
+So currently it sends the original image to OpenAI.
+Which is probably too big.
+If we compress it.
+It can make the image processing much faster from OpenAI.
+So this is one optimization we will do after we finish the whole application.
+Okay cool.
+So I can see this editing button.
+If I click on that.
+I can go start editing the view.
+But there are some changes.
+I need to make.
+So I will give some feedback.
+A few things to fix.
+One editing view.
+User should only be able to edit the gram of each ingredients.
+And calories per gram.
+This should not be able to change total calories.
+That should be calculated based on the value above.
+If they change gram or calorie per gram.
+The total calorie calculation should be updated automatically.
+And second issue is that the editing experience is not great.
+The UI looks crowded.
+And after I type in character.
+The keyboard automatically close.
+Help me fix above.
+Okay.
+And I click now accept.
+And try again.
+So let me try again.
+I will take a photo of orange.
+And waiting for response.
+And got response back.
+And I can click on edit.
+So now if I change the gram to be.
+Let's say this 80 instead.
+You can see the calorie calculation will be automatically updated.
+And I can add a new one.
+Let's say I also had milk.
+So this part is still not fixed.
+But in here.
+If I change the calorie per milk to be 0.2.
+And amount is 100 gram.
+The total calorie will be calculated.
+But there are still some issues.
+User should not be able to update the total calories and health score.
+And when updating ingredient names.
+After typing each character.
+Keyboard close automatically.
+Which made the editing quite difficult.
+And let me try again.
+And one thing up to this point.
+Is that I actually didn't care too much about the actual UI.
+Because I'm going to come back and fix all the UI later.
+Okay.
+Let's try again.
+And I click on edit.
+So now I can change the calorie here.
+And you can see the top calorie will be automatically updated.
+And if I add a new one.
+This typing experience still not fixed.
+Which we were asked to fix.
+But if I add a milk to be a new ingredient.
+The total calorie will be automatically updated.
+So that's pretty good.
+I'm going to just ask to fix one last thing.
+The calorie calculator is fixed now.
+However the editing of ingredient name is not fixed yet.
+After I type in any character.
+It will automatically close the keyboard.
+And help me fix this.
+And this time it added a temporary title to handle this.
+And also unchanged modifier to maintain the focus.
+And it got some error again.
+So we're going to repeat the same process.
+Try again.
+Take photo.
+Got.
+And I click edit.
+If I try to change this.
+That's weird.
+Still the same behavior.
+This is very strange.
+So I'm going to give debug information.
+Still the same behavior of auto close keyboard while editing ingredient title.
+Help me add debug logs to understand the root cause.
+OK.
+So now we have some new logs.
+I can copy those logs in here.
+And then say those behaviors still the same.
+And above is the log.
+So this time it found the issue is because the view has been recreated every time when title changed.
+Which is causing this focus loss.
+And now if I try it again.
+I think this issue should be resolved.
+OK. Great.
+So now you can see that this editing behavior is also implemented properly.
+The last thing is.
+I want to ask it to implement the view history.
+So I will say.
+Great.
+Now it worked.
+Let's add feature based on instructions.
+And let's try to run again.
+OK.
+Again I'm going to copy those error messages in.
+OK. Cool.
+So you can see now the home screen became the calendar view.
+And for each day I can click on scan food.
+Take picture.
+Analyze it.
+And save this.
+The problem now is that after I click save.
+The log is not showing in the history view.
+I'm going to give prompt.
+After I click save for mail analysis.
+The log is not showing in the history list view.
+What could be the issue?
+Help me add debug log to find the root cause.
+And copy the error again.
+OK. Let's try it.
+So this time I'm going to prompt.
+Still seeing behavior.
+No mail found after click done in history view.
+Is it because data was not saved?
+Let's try again.
+OK. Great.
+So this time you can see that it is working with proper saving behavior.
+So this is my workflow.
+Of how to use cursor to do iOS development.
+If you enjoy this video.
+I will also make some content about.
+How can you build Android app with cursor and windsurf.
+As well as how to make beautiful iOS app UI.
+Using cursor.
+So please comment below.
+If you want to see more of this type of content.
+Meanwhile if you want to get the full prompt.
+As well as the cursor rules that I am using.
+For this type of iOS application.
+You can join the community that I'm building.
+Called AI Builder Club.
+Where I continuously posting in-depth content.
+About how you can use AI IDE.
+Like cursor, windsurf.
+To build production ready applications.
+As well as large-line remodel agents.
+But more importantly.
+We have this community of top AI builders.
+Who might already experience the problems.
+And challenges you are facing today.
+So you can just come to the community.
+Ask any questions and challenges you have.
+As well as learn from others tips and tricks.
+I have posted a link in the description below.
+So you can click and join.
+Our channel is sharing interesting learnings.
+And projects I'm doing in AI.
+If you enjoy this content.
+Please like and subscribe.
+Thank you and I see you next time.
+Bye bye.

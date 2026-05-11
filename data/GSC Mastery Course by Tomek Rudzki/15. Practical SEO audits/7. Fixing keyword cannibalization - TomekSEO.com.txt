@@ -1,0 +1,42 @@
+# language=en
+# probability=0.9976
+
+As I already mentioned, Google Search Console gives you information about
+queries bringing traffic to your website. Then you can click on a specific query
+and then when you click on pages you will see exact pages that are ranking
+for this specific query and that opens the room for a lot of possibilities
+because this way you can detect cannibalization on your website and let
+me quickly explain what cannibalization is. So as I wrote in my e-book
+cannibalization happens when your rankings in Google suffer because of two
+or more pages on your website compete against each other for a given set of
+keywords and here I wrote a very interesting example when at Walny we
+published two articles.
+One article was about the fact that Google Search Console has a very strong
+one was about crawled currently not indexed which is the most popular problem
+with indexing and the second was discovered currently not indexed but
+article discovered currently not indexed was getting zero traffic. Then I spotted
+that another article about crawled currently not indexed was ranking for
+discovered currently not indexed. You may think that they are very similar so
+everything should be fine. No no that wasn't the case because we
+were getting zero traffic for this discovered currently not indexed article.
+The one that was ranking was crawled currently not indexed and that had a very
+negative effect on our rankings because Google wasn't ranking high and users
+were not clicking on this kind of results because that wasn't relevant to
+them but the fix was very easy so we just put a link from one article to the
+other and then we could understand that was the issue. If you want to detect cannibalization at all sites.
+using Google Search Console you can do that. I think it's doable but we can do
+it in a better way. So there is something called Google Search Console API and a
+lot of tools are using this API to get most of the results and fortunately
+enough you don't need to know how to use the API and it just requires you two
+minutes of your work and Hannah Rampton created a very interesting Google Search
+Console Explorer to let you see Google Search Console data in a more visual way.
+We can simply create a copy of this report. So I already did that. It's a free
+of charge and here you can click on consolidate and find cannibalization and
+then you can search. I can recommend searching by URL clicks because this way
+you will see the most like queries that can bring you the most traffic. So in
+this case YouTube
+search is getting almost 500 clicks and eight landing pages are competing each
+other for this query. So when you click on this query then you can scroll down
+you will see the exact list of pages competing for this query. To fix
+cannibalization issues I strongly recommend you read in an article
+written by Ahrefs. You will find a link in the materials related to this lesson.

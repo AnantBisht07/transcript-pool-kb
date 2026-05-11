@@ -1,0 +1,200 @@
+# language=en
+# probability=0.9995
+
+so i've got a super exciting video for you guys today so i've just built this crypto coin agent
+so i'm going to give you a quick demo how it works and i'm going to show you exactly how to build the
+thing from scratch you can go and use this straight away i'm not going to leave anything
+out you're going to get the whole thing so stick around to the end but this site works essentially
+it's going to execute this workflow and it works off telegram so what we'll do is say we have a
+cryptocurrency that we want to look at we would type the symbol for this in on telegram just like
+that and then this agent is going to go and grab the last 250 minute candles from binance then it's
+going to grab the last 201 hour candles it's going to do the same for the one day candles
+and what it also does as well is it runs through any news articles from the last three days
+categorizes them by the most popular and then runs sentiment analysis on these on these news articles
+and then it combines it with the candlestick data runs it through an expert crypto agent so i'll
+quickly show you the prompt that was used where it's going to both give you a
+short-term analysis and a long-term analysis on the potential trade and if it sees the trade
+output it's going to give you a trade with an entry price a stop loss a take profit and a
+rationale explaining why to take that trade so this is super interesting i don't see traditional
+traders being around in the next five years when we have things like this which can grab so much
+data and compile it and compile it and combine this with new sentiment as well which is an
+absolutely insane system so we've got the analysis back now it's saying in near 15 minute scale it's
+going to give you a trade in so there you go so now let's build this thing from scratch and this is
+a super simple build as well so first off the trigger we're going to be using is a telegram
+trigger so we're going to do a telegram on message and then what we need to do next is just
+add a little code node now the reason for this is the binance which we're using for the api data for
+the candles it pairs cryptocurrencies with usdt now don't worry if you don't understand that but
+that's just basically the symbol that it uses inside binance
+we don't want to have to type btc slash usdt every single time until we just want to be able to
+type you know btc and get result or eth for ethereum and just get this result straight away so
+what this code node is going to do it's basically just going to tell this thing to whenever we put
+a cryptocurrency in you're going to combine this into a json format where it's btc or ethereum
+slash usdt so that's all it does and i'm going to give you exact code as well so i did actually
+the same super simple but i'm just going to open this up so feel free to take a screenshot of this
+so that is up to line 27 and then from line 27 onwards pause it here take a few screenshots
+there you go so that's the code for that node now the next one is going to be the http request so
+these are the nodes that are going to go and grab the data from binance so we're going to do http
+like that and we're going to leave this method as get because when we send the request we want
+it to then go and retrieve the data rather than post and then the url
+url you're going to use for this is going to be that so take a screenshot now for this one we've
+got 15 minute because this is going to grab the 15 minute candles and the limit means how many
+candles it'll grab so this is going to grab the last 200 candles so a candle is them little green
+and red things you can see on a trading chart if you don't know what that means so for this one
+it's going to be that i'm going to change this for the second one so we're just going to leave that
+as it is and then we're going to call this the 15 min then we're going to create we're just going
+to copy and paste and do another one and this is going to be called the one hour one h now this
+time we need to change this to this 15 minute here to one h and the limit stays the same at 200
+and we're just going to attach this to the code node like that and then we need to do one more
+which is the one day chart connect that up and we're going to call this one d and for this one
+we just need to change this to one d just like that and what i always like to do just to make
+sure this thing's actually working
+is we're just going to test this workflow right now so i'm going to make sure this is on the right
+telegram account first off so we're going to use telegram one i'm just going to use the same chart
+i used before so i'm just going to type in eth for example or and this thing should run
+so there we go and what we can see here is the 200 candlesticks now if we click into these here
+we can see that we just got a load of numbers essentially these aren't titled
+as the 15 minute candles so we're going to add an edit fields node net
+which is going to be the 15 minute candle so we're going to add an edit fields node net
+which is basically just going to label these candlesticks for just to keep the data clean
+and we know exactly what candles they are so i'm going to do an add edit fields it's going to be
+edit set fields and then we are going to change this to json and we're just going to paste this
+in so feel free to copy and paste this but we can see here it's now formatted these candles for us
+so this says 15 minutes we can just copy this we can go and set another one we can in fact we can
+duplicate this three times and we all we're going to change
+the time frame so for this one we're going to go in and change this 15 m to 1 h and then we're going
+to change the next one so we'll copy this to 1 d just like that and we'll name this 1 d one day
+i'm going to call this one one hour let me call this 15 min so now we have 600 pieces of data
+getting output so we've got 200 for me that's 600 in total so we now need to merge these all together
+so we're going to add a merge node next and this essentially just puts it all puts all three inputs
+into one clean data set so we're going to go to append i'm going to leave this as three
+and then we're just going to connect these up in order like this
+and now just to clean this up even more i know it seems like i overkill but we have to do this
+we now need to add another code node now don't get scared i also use chat gpt to write this one
+code to put in so you don't need to do that so i'll open the box up let you take a screenshot of
+this but basically all this is doing is saying combine all this data into one json format that
+says all candles so that's exactly what it's doing it's saying here items array of input of
+items from merge node each item.json is a single candle object and it combines them under all
+candles and it just makes it easier for the agent to read down the line so now we need to actually do
+the news sentiment part of it so for this we're going to be using 12 data and i'll show you how
+to do that in a minute but we're going to add another http request so i'm going to add this here
+and this is going to be connected to your code node just before just after the telegram trigger
+now this is the website we're using for this node now this is completely free just sign up make an
+account and it's going to give you an api key to put in here and i promise you completely free as
+i said so don't worry about any costs or anything like that and the url you're going to leave the
+method as get and the url you're going to put is everything and now we need to send some query
+parameters and this is for our api key and also to basically tell it what type of news articles to
+look for so we're going to give it coinbase and bitcoin but we'll get to that in a minute let's
+first put your api key in here and make sure the key has a capital k i know it sounds weird but
+that is just how 12 data want you to document the api key so then you would just put your api key in
+here i'm just going to leave this blank for now and i'll add it later on just to make sure it
+works but just so everyone doesn't steal my api because a few people have done that my own fault
+just trying to help you guys out so put your api key here and i'm going to add another parameter
+which is going to be we're just going to put this as q and then we're going to put crypto or bitcoin
+or coin desk all the capitals on the start of each word so exactly like this and then we're going to
+add one more parameter and this is just going to be a little bit of json so we're going to put
+expression i'm going to leave this here and this is just basically telling it you know from the
+date now to when we want it to grab the news articles from and we're going to call this from
+and i apologize there is actually one more parameter of just
+thought of and this is to rate them by popularity so this is going to grab like almost unlimited
+news articles that are available you know within this time period so we want it to only grab the
+most popular articles because they're going to represent you know the majority of the data if
+you imagine prato's principle the 80 20 principle you know 20 of the news articles are actually
+going to represent 80 of the data so for this we're just going to do sort by with the capital
+by uh lowercase s sorry and then we're just going to call this pop you larry
+t just like that and then we're going to call this grab news articles and then that one's done
+now what we want to do is add a open ai node that's essentially going to analyze these news
+articles now any end does have their own sort of built-in you know sentiment analysis tool
+but it's not actually sorry nan does but it's not too good there's limited functionality on it
+so we are gonna prompt our own version of this so we're gonna add a message a model
+node so we're gonna do message so we're gonna do open and then we're gonna add a message model node
+ai we're going to do messenger model we're going to select 4o latest and then the prompt we're going
+to put in here i'm going to give you this so you can take a screenshot of it so i'll open this up
+so take a screenshot of this so it just says basically you are highly intelligent accurate
+sentiment analysis analyzer specializing in cryptocurrency markets analyze the sentiment
+provider using a two-part approach short-term analysis long-term analysis and then basically
+we just have this little piece of json at the bottom that basically stringified all the results
+it just puts them together in a neat format so that's what we're going to do and then we're
+gonna show you what you want to look like and then we're gonna take that part and then we're
+going to be able to show the content so the agent can actually read this thing down the line so take
+a screenshot of that there's part one part two and then we just want to leave this as simplify
+output and then we want to output content as json just so it's formatted all correctly because
+everything else is in json so you want this to be in json as well now i've made one mistake here
+we have actually missed a node out so we can just disconnect this one for now and we're going to
+add another code node so the way we actually put lc query parameters in here that we wanted the most
+executed this and took my api key out but we can see it's going to give us all these results but
+it's going to give us loads of data that we don't actually need such as publish that you know urls
+or image description title basically an author all we need is basically a description and a title so
+we're going to add a code node next it just filters this data so we only get the essential
+data that we actually need for the sentiment analysis tool so we're going to add a code
+node we're going to call this filter news articles and then we're just going to drop this piece of
+javascript in which again i wrote with chat gbt i'm going to save you the hassle take a screenshot
+now drop this into chat gbt and say extract the text a little cheat code for you but now that's
+going to filter news articles if we execute this we're now just going to get we now basically just
+get the title and the description which is much better and much cleaner for our agent to read
+down the line but now we have two outputs
+so we've got the news sentiment output we're going to connect this back up and we have the candlestick data
+so we now need to add another merge node because we've got these two inputs we need to put them
+together so that the agent can read them so we're going to add a merge and this time it's going to
+be two two outputs uh two inputs sorry so we're going to connect this to input one and then this
+is going to be input two and then we have one more code node i promise and this is just to make sure
+the data is formatted correctly so we're going to add another code node and you're going to drop
+this job
+script into it so open it up take a screenshot there you go so now the fun bit now we're going
+to actually add the agent that's going to do the analysis on this data so i'm going to add an agent
+node now for this i'm using chat gpt but you know feel free to use whatever model you want
+i'm going to do define below i'm going to call this the crypto analyst and then you're going to
+put this exact prompt into it so it just says perform the following steps group the data
+candle data this is all the candle data come through in a string
+you're going to analyze the data in detail do short-term analysis and long-term analysis and
+then you're going to generate a trade recommendation so buy sell or hold and you're gonna analyze and
+discuss volume trends market sentiment macro factors and combine these elements into one
+comprehensive explanation which is what you've seen before which are outputted to us on telegram
+i'm going to leave that as it is we're going to add a chat model and we're going to use 400 mini
+4.1 mini sorry so we leave that as it is and now because we're analyzing so much data and we're
+going to add a chat model and we're going to use the increment model and then aайтесь Casting in.
+and leaving about a third we're just going to add from the district chart to back and what so
+much data it's gonna probably hit the limit for telegram so i think telegram has like a three and
+a half thousand character limit maybe four thousand so basically we want to add another
+code node i promise he wasn't gonna pin anymore but this is a super simple one this is just to
+make sure that it's going to split the message up so if it goes over the limit it's going to split
+the message into two or three parts depending on how big the analysis is so one last code
+node we're nearly done and we're going to call this split message and then you're going to drop
+this piece of code in and i'll open this up so you can screenshot this again so that is line one to
+27 and did actually use chapter b to write this you know i can't write json myself but ai is so
+good now it can just write this for you so that's the character limit 4096 i think maybe it's 4000
+um so it might be slightly over that's line to 1 to 27 and then this is so this is 27 to 53
+and then we've got the last half so there you go take a screenshot
+of that and now we have one last node to make this thing work and that is the telegram so
+we're not telegram and we're going to do send a text message and now for your chat id i've
+seen a lot of people do this before they can't find this basically how you find your chat id
+is and make sure this is on fix because it does come into some issues with expression
+but you're going to grab your chat id from the first node so so if we go back to the first node
+and you can actually find it inside this message as well but we've not executed this yet
+but if we go
+to telegram trigger we're going to go down to not this first section where it says message id but
+chat id here on the chat this number here we're just going to type in so it's 586357283 and we're
+going to leave that as fixed we're going to also go and add a field and do pass mode and we're
+going to put this as markdown legacy and we can change this to html as well but i found you know
+it tends to work better when it's in markdown as i like to go and do further analysis on it but
+you know feel free to
+pick either html or markdown legacy for this we'll put it as html for now it'll be coming to an
+issue we might change that later but i'm going to test this entire workflow now so let's execute
+this so everyone i've just put that in the wrong box so everyone just see me publicly fail so
+let's try this again execute workflow text so we're coming to an issue so what i'm going to do
+i'm going to disconnect this for now i'm going to execute the workflow and i'm going to reconnect
+it while it's running so i'm going to do eth for ethereum i'm going to run that we're going to
+run it again and run it through the ethereum language code to get the same results it's
+going to do ethereum code for ethereum and that's going to be right now because i've wasn't really
+happy with that and i'm going to just make sure we get ethereum code out and put this back up
+quickly before it goes through and this thing should be working also you know i've shown you
+how to build this thing but if you did just want this pre-made and ready to use you can get it
+inside my school community or if you have any other agents or anything like that that you need
+help with i do do weekly calls where we can jump on i can talk you through it all which is very
+and that's because we've not added the text yet so all we would do is we drag where it says message
+here in this last node into text we're going to press execute and let's see if we get an error
+see if this works and there we go it's come through and we should check and we'll check
+on telegram and there we go we have some analysis that has come through so got this big long piece
+here and then we've got a shorter message that's split into two and it is as simple as that you
+now have an expert crypto analyst at your fingertips so if you want more builds like
+this please like and subscribe or drop in the comments any more agents you want me to build
+and i'll send them across see you guys in the next one

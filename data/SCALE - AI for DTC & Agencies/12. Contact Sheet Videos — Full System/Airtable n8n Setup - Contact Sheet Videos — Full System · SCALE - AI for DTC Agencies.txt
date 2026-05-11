@@ -1,0 +1,250 @@
+# language=en
+# probability=0.9995
+
+Hey, so in this video, we are going to walk through how to get this N8N automation on contact sheet videos set up inside your N8N account and inside of your Airtable account.
+So you are going to be looking at this page, which is the actual walkthrough of the automation.
+And now below this page, you can see we have our resources.
+So the N8N template is actually all the way at the bottom right here.
+And then we have the Airtable base.
+So I like to start with Airtable, right?
+So the goal is to get a copy of my Airtable base into your Airtable account.
+So what you can do is click on copy base to Airtable.
+Now, this is going to generate a read-only copy of my base, right?
+My base.
+So what you want to do is copy this into your account.
+So in the top left, we've got this little drop down.
+Now, after that drop down, we get these three arrows, click those three arrows, click on duplicate base.
+And what you're going to see is a pop up here that's going to tell you to rename this.
+So I'm just going to call mine scale walkthrough.
+You can call yours, obviously, whatever you want.
+Now there's no comments to duplicate.
+We can turn that off.
+I'll leave it up to you, whether you want to duplicate my records or not.
+Maybe I think it's helpful to see live examples in here.
+So maybe I would.
+I meant duplicating the records.
+You can always delete those later.
+So let's go down here where it's going to ask you to select the workspace.
+I have multiple workspaces, so I have this option to change it.
+You may have only one workspace, which is fine, but this is where you want to choose the workspace where this base is going to be copied into.
+So I'm going to click on duplicate base in which that's going to do is spin up a new copy, right?
+So it's successfully.
+Duplicated.
+Now I'm going to click on open base and you can see the URL actually refresh in my browser, right?
+So this is a different copy of that air table base, right?
+So now we've got the air table set up in your account.
+All right.
+So we are going to come back to air table, but first we want to get the N eight N workflow set up inside of your N eight.
+And so what you want to do again, at the very bottom of this lesson inside of school.
+We have the N eight N file, right?
+So if you click on this resource and then you click download, it's going to download a Jason file to your desktop.
+So I want you to do that.
+I want you to click on download.
+It's going to download a file.
+And then after that, we're going to go into an eight N into your N eight N account.
+You want to be in a, in a fresh workflow here, and then the three dots at the top, you want to click import from file, and then we're going to go.
+Select that Jason file that we just downloaded.
+All right.
+So I selected my file.
+Now you can see the entire workflow come in.
+Now I always say this, yours is going to look different.
+You're going to see some red Xs, you know, along your air table and probably this chat GPT node.
+It doesn't look like that on mine because this workflow has already been configured to work on all of my accounts, not yours.
+So what we're going to talk about next.
+Is.
+Which nodes to update to, to sync them to your accounts and not mine.
+All right.
+So before we go in here and start to update some of these, I'll, I'll do a few of them with you on this video.
+Let's identify what you need to switch over to your account, right?
+So the web hooks, we'll talk about that later, actually.
+Um, so all of the air table nodes, all of these nodes, you need to change to your account.
+I'll show you how to do a couple of those.
+You don't need to worry about this code node.
+This is an open AI node that we're using.
+You're going to want to swap this over to your open AI account.
+You don't have to worry about this one here.
+We're using a Gemini chat model, so you can choose either to change this to a different model.
+If you want, it's probably easier to just use your Gemini account, but either way you will need to change that again, all of the air table nodes.
+So on this row, the air table ones, we're going to update this note is well with your foul AI credential, we'll get into that, going down a little bit here, same idea, all of the air table nodes.
+This is a foul AI node as well that you'll want to update and then finally at the end, of course, all of the air table nodes.
+Here's a foul AI.
+Here is a foul AI.
+And then the air table.
+So listen, it's a lot of air table ones.
+Okay.
+it's four file AI nodes that we need to do,
+and then there's a couple of kind of AI ones.
+So again, I'll walk through one or two Airtable ones,
+one or two file AIs, so you kind of get the hang
+of how you can kind of swap out these accounts.
+Now, by the way, before we continue,
+there is in the classroom, right, these setup guides,
+which I'm still adding to as I'm filming these, right?
+So if you have not created a Gemini API account,
+there's a video on that,
+creating your Airtable credentials,
+you will obviously need for this workflow.
+If you have not done that,
+if you don't have an Airtable account
+and it's not hooked up to N8n,
+stop this video right now and watch this video
+and set this up,
+because you do need Airtable for this, right?
+This talks about cloning an Airtable base,
+which we just did,
+and then this is about using your file API key,
+which I'll show you how to do quickly in here,
+but there's a video on that,
+right, so there's kind of all these separate setup videos
+that I'm going to keep adding to,
+but the Airtable one by far is the most important, right?
+Because when we go back to the workflow, right?
+So again, your Airtable ones are going to have
+some kind of like red mark or red X down here.
+All you want to do is open this up,
+and now what you need to do at the top
+is the credential to connect with, right?
+So right now it's trying to connect to my credential,
+but you're not going to be able to do that.
+So what you want to do and just real quick
+before I kind of look at this,
+because sometimes this will change,
+you want to keep an eye on the table
+that we're going to be doing,
+which is the project table, right?
+So just to go back to Airtable here,
+we have two tables, one's projects and one is scenes, okay?
+And so sometimes in N8n when we change the base,
+the table will get wiped out and you might not remember,
+remember what table it is.
+So let me just show you an example, right?
+So for your credential, again,
+I already have my Airtable credential,
+so it's already selected, but you'll need to select yours.
+Then you'll need to choose your base from your account,
+right, whatever you called it.
+So I called mine contact sheet generator scale walkthrough.
+So I'm going to go into my dropdown
+and search for that scale walkthrough.
+I can see that this is the correct base, all right?
+So you need to do the same thing.
+You need to go into that dropdown
+and select whatever you named that Airtable base.
+So I'm going to select this.
+All right, projects stayed there, which is good.
+Sometimes, I don't know why,
+sometimes it gets removed and you have to reselect it.
+So that's the only two things you have to change
+in this Airtable, right?
+Your credential, make sure your credential is connected.
+And then you definitely need to go into the base
+and then search for your version of the Airtable.
+And then just make sure,
+make sure that the tables is properly synced, right?
+Projects is correct, sometimes it will be blank.
+But you leave the record ID, you leave that alone, okay?
+Let's do one more Airtable.
+The process is exactly the same for every single Airtable,
+just to be clear, but we'll do one more.
+So on this second one, same thing.
+I like to keep a mental note here
+that the table is going to be projects.
+But again, the credential
+is going to be my Airtable credential.
+And again, I have to change
+the base here to get the scale AI version
+or the scale walkthrough version.
+So I'll click the base dropdown here
+and search for that one.
+All right, and there it is all the way at the bottom here.
+It's this contact sheet generator, scale walkthrough.
+Projects stayed the same, which is great.
+That did not move at all.
+There's nothing in here to update at all.
+So that is the process for Airtable, right?
+You're making sure your credential is selected.
+And importantly, it's connected to your base.
+Okay, and then again,
+make sure the table stays the same,
+but you do need to update all of these Airtable nodes
+one by one, so I would do those first.
+All right, let's talk about ChatGPT.
+Now I'll be honest,
+I tried to do this with Gemiini Analyze Image
+and for whatever reason, it did not work.
+So I opted to use ChatGPT.
+So this is a,
+chat dbt node so if i open this up you'll see that you need to connect this to your open ai
+credential right now at the time of this filming i don't have a separate video on that on how to
+set that up but i will get that done but the bottom line is you need to connect this credential
+to your open ai account okay and if you don't have one you need to click that new create new
+credential because you're not going to be able to use mine but other than that everything else
+in here is going to say exactly the same you just need to map it to your open ai account all right
+let's go to this gemini node down here so it's the same story click into this the only thing you need
+to do is connect this to your google gemini credential again i have a separate video it's
+actually the first one in here on creating your gemini api
+api key if you haven't done it definitely watch this video for this chat node you need to connect
+your gemini account there just leave everything else alone all right let's keep going again i'm
+not going to do any more air tables but i will do a couple on fal ai right which are all of these
+purple http requests now again to go back to these setup guides i just filmed this one on the
+fal api key so this walks you through how to set up your
+api key and it walks you through how to set up your credentials so i'm not going to spend a ton
+of time in this video but you do need fal ai for this so watch this video there's a whole sop on
+how to get this set up so once you've already done that you can go into this purple http request
+node double click it now you can leave all these settings the same but you do need to make sure
+and again i don't know if these three are going to change so let me just walk through it because
+one of the more irrelevant thing is i want it to last noire debe it should be it won't get
+interlinked
+all of the file ai's right and there's four of them one two three four so other than that i mean
+i know there's a lot of air table modes but it's just air table it's that one open ai it's the one
+gemini chat and it's the four file api keys in terms of like doing that configuration all right
+let's move on to the kind of air table automation slash n8n webhooks right so the way that this is
+kind of laid out right there's four layers here right which is kind of four separate automations
+and there's four separate webhooks and they're all named so what we need to do is get your webhook
+url which i'll show you connected into your air table so go back to your air table account and
+in this so i'm in the same uh base right so i'm in the data view but when you click into this
+automation view you'll see
+that i've created four automations for you which is great but you need to swap out the links to
+your webhooks it's it's it's pretty easy so first you'll notice that air table turns these off by
+default so you'll want to go in and turn all of these on because the automation will not work
+if it's not on all right so you can see they're all on now and before i forget you obviously need
+to be active as well right so n8n needs to be active in terms of the status of the workflow
+and then your air table automations need to be active as well so all we need to do for each one
+and we'll go one at a time is swap out the link so i'm going to try to hide my face here but i
+don't know if that's going to work but on the on the bottom of the webhooks i'm going to try to
+right of the air table potentially hide behind my face you'll see something that says script
+and then it says edit code so you want to click on that edit code and it's going to open up
+something that looks like this now don't worry we're just swapping out one thing and let me
+zoom in here what we want to swap out is this link right here right this webhook url which is
+between these two quote marks so what you need to do is put your webhook url
+in there instead okay so where do you get that again we're in the first of the automations here
+and so we'll go back to n8n right and this is the generate prompt workflow right so this is a webhook
+that you have and what you want to do is double click this go to production url right so this
+should have your n8n url in here right not mine but go to production url click on it that's going
+to copy it to your n8n url and it's going to copy it to your n8n url and it's going to copy it to
+your clipboard then you go back into air table and then you want to replace my url
+with yours just like that so you paste that in let me zoom out and then you click on finish
+editing and you can see it's going to prompt you to update the automation which you definitely
+want to do so you go and click update and again just to make sure this naming i tried to make it
+similar to the n8n right so this says trigger prompt generation
+and if you click on it it's going to prompt you to update the automation and if you click on it
+if we go back to here this one says generate prompt now the second one we'll do one more
+right so this is going to generate the core image okay so if we go back to air table we can see the
+name of this second automation is trigger core image right so we know those two match up now
+same idea behind my head potentially the edit code button which is next to the script click
+on that edit code button it's going to open that up and we want to do the same thing right we want
+to save it and we want to save it and we want to save it and we want to save it and we want to
+swap out my webhook url for yours go back to n8n and again we want this second webhook now we're
+on the second one right generate core image open it up click on production url click to copy it to
+the clipboard go back to n8n remove my webhook which is between the quotes paste in yours click
+on finish editing and again you're going to update that so click on update all right so i'm not going
+to do the other two but it's the exact same process for these last two webhooks so we're going to
+do the other two but it's the exact same process for these last two which again correspond in n8n to
+these last two webhooks all right so now at this point you've swapped out all of the webhooks the
+automations are turned on your n8n workflow you've swapped in all of your credentials and
+you've made the workflow active at this point you should be able to test it and use it right so in
+order to do that you can just click on this launch button and that's going to launch the interface so
+we're at the point of the first video the video above this where you can add a project name and
+upload the character image in the product image and do all of the stuff that i demoed in the video
+all right so that is the technical walkthrough hopefully i covered every step if you have any
+questions just feel free to tag me in the community

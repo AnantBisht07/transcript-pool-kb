@@ -1,0 +1,102 @@
+# language=zh
+# probability=0.9746
+
+接下来我们会教大家如何使用GitHub
+GitHub是一个很出名的版材控制系统
+意思是我们之前制作了一些项目
+有时候不小心删除了一些项目
+就想之前有没有一些复制可以看回
+这样我们就可以用到这些版材控制系统
+其实它做的事情是什么呢
+就是可能你写了一堆的项目
+做了一堆的改变
+然后你可以将这些改变save了
+下次你做一些新的改变
+又可以将那些改变又save了
+但是每一次save都是有一个不同的版材在
+可能版材一、版材二、版材三
+所以
+你每一次做的改变你都可以追溯回来
+就是可以看回之前制作了什么
+有什么事都可以重复之前的source code
+另外一个就是这些版材控制系统做的事情
+就是可能你有几个计划员一起去做同一个项目
+你可以一起去做一些贡献
+一起去维护这个项目
+好吗
+那么很常见
+那么我今天教的是一些最基本的用法
+最基本就是说
+如果只有你一个人去做一个项目
+就是你没有其他人的做法
+那么就学了这个最简单的先
+接着之后呢
+因为如果你出去做一些IT工程
+可能每一间公司对于Github
+他们的处理方法有少少不同
+到时候就跟着你去那间公司做
+但是基本的做法我就教了你
+首先我想你去Github.com注册一个account
+Github.com
+如果我去一个新的视窗是可以注册的
+你sign up了一个account
+不用钱的
+它怎样收费呢
+正常用就不用钱的
+现在private repository都不用钱了
+现在不用钱的
+我们就用这个不用钱这个
+因为我记得好像以前
+如果做一些private的
+就是如果你上那些sourcebook不让人看到就要sign up
+现在可能都不用钱
+那么就更加好了
+大家join for free
+申请了一个account先
+当你申请了一个account
+之后我就上你在这个dashboard
+你应该有一个dashboard的
+然后你这里有一个new的
+就可以新增一个repository
+例如我们之前可能做了两个app
+一个frontend一个backend
+你可以是一个
+就是30的backend一个30的frontend
+我现在就做一个叫test的repository
+就纯粹给你们演示一下
+public就是个个都可以看到
+里面的sourcebook
+如果你不想public就可以private它
+就借你自己才看到
+我按create repository就ok的
+这个就是我们的link
+github
+然后就是你的username
+然后你的link
+这个我们就是第一步申请了一个account
+第二步我们其实因为做github都有一大堆的commands需要行
+我就在这个课程底都attach了给你
+首先我们去这条link就要join了一个github的program先
+在这部电脑里面
+我们通常有几个情况会用到github的
+一是你这部电脑做development的那部电脑
+我们做完这些development
+最后关机就可能将这些东西都push到github里面
+或者我们的server
+我们的server走linux都可以join这个github
+有什么好处就是可能当我
+我在这部机做完这些东西
+然后我可以push到github里面
+然后我在那个server里面就拿一些东西进来
+那我就不用人手把那些file扯来扯去
+我直接经这个github去transfer那些file
+这样就非常之方便
+好了那如果你mac机就window机就download这个installer
+mac机就download这个installer
+那你download了都是跟着去装的
+装完之后呢
+你可以在部机里面走这个installer
+这个叫做github version
+那你见到load到有个version
+那就是你装的好了
+行不行

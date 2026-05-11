@@ -1,0 +1,59 @@
+# language=en
+# probability=0.9917
+
+Hi. In this tutorial, I'll share how you can use Kling 2.6's motion control feature to mimic the movement of one character and then swap that motion onto any character you want.
+There are actually multiple ways to do this, but in this video, I'm specifically going to talk about how you can change the character, change the location, and still keep the same motion and performance, using another element to mimic it.
+For example, if one character is dancing, you can take that exact same dance, the same style, the same movement, and apply it to a completely different character, in a completely different location.
+Alright.
+So, the first thing I needed was a dance reference.
+I found a really good dance clip from a character, a famous YouTuber, and I wanted to mimic the exact same dance that he did.
+But instead of keeping him, I wanted to apply that dance to new characters, like Shrek or other random characters.
+So, in order to mimic the right dance, I needed character images.
+The first thing I did was go to Midjourney.
+Inside Midjourney, I went to the Explore section.
+From there, you can go to Random, or you can go to your Likes.
+I picked some random images from there, images I had already saved.
+I selected a character, opened the image, right-clicked, and saved it.
+I did the same thing with Shrek.
+I picked the image, saved it, and then generated a few more characters as well.
+In total, I collected six or seven images, because what I wanted to do was mimic one dance, but replace it with seven different characters.
+Each character.
+would be doing the same dance, just as a different version, as you saw in the initial video.
+Now, once you have these seven images, you'll notice that every character has a different background, and honestly, that doesn't really matter.
+In this tutorial, we don't care about the background.
+We only care about the character and the motion.
+So, in this video, the character will be different, the background will be different, but the motion, the dance, the expressions, and the timing will all be mimicked from the original video.
+from the original video. Once I had the seven images, I saved them all. I placed all of them
+into one folder so they're easy to work with. Next, I went to Cling. From there, I went to the
+video section. I selected Video 2.6, which supports audio as well. Then, I clicked on Motion Control.
+Motion Control currently only works in Cling 2.6. If you try this in 2.5 or 2.1, it will not work.
+The next step was adding the video of the character whose motion I wanted to mimic.
+So I uploaded the original video, the one with the famous YouTuber dancing. He's doing a rap-style
+dance, and that's the motion I wanted to replicate. There is no strict 6-second or 10-second limit
+here, but with Motion Control in 2.6, you can use longer clips. After uploading the video,
+I added a character image. I used one of the images I downloaded from Midjourney.
+At this point, I didn't add any text prompt. I simply uploaded the motion video and uploaded
+the character image. I kept the settings on Standard, selected one output, and clicked
+Generate. This produced a new video where the character performs the exact same motion.
+Then, I repeated the same process. I added the same motion video again,
+selected a different character image, and generated it. I did this again and again,
+each time using the same motion.
+I added the same motion video, but swapping in a new character image. So in total, I created
+seven different videos, each one showing a different character performing the same dance.
+Once all of the videos were ready, I downloaded them. After that, I moved over to CapCut.
+Inside CapCut, I imported all of the videos and stacked them on top of each other on the timeline.
+If you look at the timeline, you'll notice that the top layer is always visible.
+So as you move forward, whichever
+clip is on top will appear on screen. What I did was space them out evenly so each clip
+gets its own moment on screen. All of the videos start and end at the same time because
+they share the same motion control source. That's why the dance sequence stays perfectly
+synced across all characters. I placed Shrek at the end, then the other characters before
+him and adjusted the timing so each one appears smoothly. And that's it. This is how I created
+the final video.
+Using one motion control source and applying it to multiple characters in different locations.
+I hope you enjoyed this tutorial. In the next video, I'm going to show you something different.
+This time, we'll still use one motion control, but instead of changing the location,
+we'll keep the same environment and only swap the character. For example, if someone is dancing
+inside a room, we'll apply that same dance to another character while keeping the exact same
+room. That's what I'll cover in this video. Thanks for watching.
+I'll see you in the next tutorial. Bye!

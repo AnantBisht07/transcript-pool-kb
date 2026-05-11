@@ -1,0 +1,54 @@
+# language=en
+# probability=0.9990
+
+So now that you have your Facebook Pixel installed and your conversion API has been set up,
+our next step is to make sure that everything is running correctly before you even get started with ads.
+So in this case, we will have to test an event code.
+You can do this by going to Events Manager, Data Sources, and go to Test Events.
+But since we're already on this page, do not move and just scroll down.
+And you can click Launch Test Events.
+And you will be directed to the same page.
+You just have to select the right ad account.
+I'm going to select the correct ad account right here.
+For this example, I'm not using an active ad account.
+I'm going to be using my backup ad account.
+So there's no ad running, and I'm not doing something in there,
+and I'm not messing up my functioning ads.
+The hyperlinks.
+My ads are high-performing at the moment, and I do not want to mess up.
+Okay?
+So once you're in here, all you got to do is click on Test Events.
+And what you will need is to confirm that your server's events are set up correctly.
+So click this.
+You will have to run the test on your website.
+So for Thrivecart users, you can follow along because I'm using Thrivecart.
+This is where...
+I'm going to test it.
+You have to copy this test code.
+And then we will go back to Thrivecart.
+So you see this test event code here.
+You can paste the test code here.
+And then be sure to save it.
+The next thing that you have to make sure is in your product settings,
+at least in Thrivecart, if you are using another provider,
+make sure that you are in test mode.
+If there's no option for test mode, you might go live.
+But be sure that you are on test mode for Thrivecart for these to work.
+So just click on test mode and again, click and save URL.
+Okay?
+That's the only way that you can test this properly in Thrivecart.
+Now go back to the Events Manager.
+And once you have confirmed it, you have to copy the link of the...
+So for example, mine is the low ticket engine.
+Copy the link of the website in here, and then open website.
+So once you click open website, it will redirect to the website that you have set up.
+And to make sure that the site is working, you can look at the overview page
+and that you will see these displays right here.
+Okay?
+So if you see display page view right here, that means you have set up
+the website.
+That means you have set up the conversions API properly.
+Now, if you don't have a sales page ready at this point, you can simply go back to these tests later on.
+So you can just set up the sales page, go back to this.
+Just make sure that you set a reminder to ensure you do this part and don't miss it.
+Otherwise you could be missing a lot of important information from your ads that will be vital for your ad performance.

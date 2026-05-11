@@ -1,0 +1,75 @@
+# language=en
+# probability=0.9995
+
+all right so in the previous section i showed you how to import this workflow
+we'll just go through that again and adding credentials because that can be a bit of a
+struggle sometimes so in the two systems nodes here you can find whatever workflow you want
+again you come down here to resources once you've found it so you click here click download
+and then once you're you've created a new workflow inside of nn you come up here import from
+file click it and then click open and that's going to put it right into your your workflow so
+once it's in here i set up these purple little notes right here
+which have all the information that you need to set it up so depending on the workflow you used
+you can just click play on this video and then i just go through
+how to set it up for each workflow basically how it works
+is some of them are integrated like this anthropic chat model right um
+but some of them are these http requests so for example if we come up here and hit
+plus http click here to add that node where is it here it is as you can see it's empty
+so there's the url right here which tells it which
+to go to and use and that's all we're doing with these nodes so if we open this create video
+node from earlier there's the method post so post is send and then get is get um but post
+is basically just means send right probably only use post and get usually you have the url right
+here and then for the authentication sometimes see the send headers right here this is turned on you
+can add a parameter there's name and value now i'm going to delete that actually i'm not going to
+delete that so there's name and value if you come here to my little setup note which is on
+all my workflows there's name and then there's value now if you put it in here you have to put
+it in every single time so i'm going to delete this and as you can see what i've done is under
+authentication i've chosen generic credential type this is just so you can kind of understand like
+going on with the credential and how this is easier generic credential type i've chosen
+header off and then under header off you can come here and i've just saved all my different
+services so all you gotta do is create a new credential it's the same thing name and value
+and then you can name it whatever service you're using so this one would be hey gen
+and you can put it in there and then whenever you have a new http request node right like this one
+all you have to do is come in here and then you'll find it already
+it saves it to nnn so that it's easier and you don't have to add like
+a new send headers every single time
+so that's how you can authenticate an http request for example um and typically
+see this send body with jason what this usually is is basically
+like we said earlier it's sending a request to hey gen for what to make so this is hajan i can
+show you really quick right
+p
+we go to create video for example create portrait video
+right you can type what you want you can use your own avatar this is just an example avatar they
+have that's basically what it's doing when we send the http request through here
+a
+if we come down here send body jason using json if we open this up
+b
+this is essentially telling it what it should be so it's telling it what avatar
+a it's telling it what we want to be what avatar it's telling it
+it what we want it to say, speed, what voice we want it to use, the dimensions of the video.
+It's giving it information. So it's like sending an order to a kitchen and then the kitchen
+cooking it. And then this one's like the kitchen sending the food back, right? So that's
+essentially what this is right here. And for integrated ones like this, right? Like for
+the chat model, they're usually integrated. So there's Anthropic. So if I delete this,
+yeah, we're going to go through that after. But essentially, when you authenticate it,
+it's way easier. You can just literally connect with just a single API key. And you can choose
+your model really easy. So this is Anthropic. You just click create key once you're on here.
+And again, like when I use a chat model, I walk through
+the chat.
+How to connect it usually, but sometimes I won't just because they're so commonly used
+for like nearly everything. So the main ones I use are Anthropic and OpenAI. So this one's
+Anthropic, right? So you can come up here, do API keys on the left once you're logged
+in. If you want to test this out, you can find it at this link right here. And then
+you can just click create key, whatever workspace you name it, and then it gives you a key that
+you would copy.
+And then you can go back to NNN and then authenticate right here, put it in there, and then you're
+all connected and good to go. Well, after you add some money to the billing section, right, you got
+to add a little bit of money so that you can use their, when you use their servers, you're not
+using their energy and power for free, right? So that's how that works with the billing and
+connection for the chat models and most credentials.
+That you'll need to use, right? Even with Bloatato, it's the same thing, header off. And whatever
+workflow you're importing, I have the note here so you can see what you have to put in, right? So we
+would have to put in for the name, X API key, and the value, we have to paste in the API key from
+HeyGen. If you're confused where the API key is, again, all you got to do is come back and watch
+the video, the setup video for that particular workflow, and it will show you where the key is to
+get it set up and running.
+Thank you so much for listening.

@@ -1,0 +1,184 @@
+# language=en
+# probability=1.0000
+
+So included in this course, of course, is our power grade, our kind of our node tree outline,
+exactly how we're, you know, it's the framework for how we color grade. So we're providing that
+to you guys so you can follow along and kind of experiment with maybe some more complicated color
+grading techniques, color correcting techniques. We'll get into that a little bit later. But
+first of all, if you haven't downloaded that yet, you need to download it now. We're going to go
+over it so you can look around at everything. There was a couple other things that we included
+in the software section where we talked about a LUT that we use as well as a DCTL. Those are
+both necessary for us to continue. If you put this power grade in your DaVinci, it's going to
+give you a bunch of warnings. It's going to say this LUT's missing and this other thing's missing
+and it's going to be unhappy with you. So before you go any further, what I need you to do is I
+need you to actually go into your settings, go into your color management and scroll down over
+here where it says open LUT folder. When you click on this, it's going to open up the LUT folder.
+It's going to show exactly where all the files are that DaVinci is trying to reference. I'm going
+to show you where I have mine. So you're going to open it up and what you're going to see is
+basically the LUT folder. This is where you put all of your stuff. So the DCTL, we're going to
+put in this same folder. Let's go down here. You see right here, DCTLE. We're just going to leave
+it in this LUT folder. Same with this 2383DWG to DWGV2.cube. That's where these need to be.
+Now, if they're inside of a subfolder,
+so this one specifically wants to be, it wanted, it told you to put it in the CKC folder. We're
+not going to do that. Just leave it in the LUT folder. Take it out of there. If you've already
+installed it and it's already in that folder, just go ahead and leave it right where it is.
+Now, the reason for this is that the power grade that we're using is looking for stuff
+in this folder. So if you put it in a subfolder, it's going to mess it up and it's going to give
+you some errors. So make sure you leave that stuff right here. And when you install,
+that it's going to work the way that it should. You also need to import your power grade into the
+gallery. If it's not already there, if you're working on a new project or whatever, and you're
+not using the template, you're probably going to have to import it, right? So you can just go and
+grab the file and just drag and drop it into the gallery section right here. So we're on the color
+page. We want to make sure we have gallery open and that's where you'll find this. So when you
+mouse over it, it's going to show you a preview of what that grade will look like. And so we're
+going to drag and drop it here. And we've got this nice power grade with all of the windows that
+we use. And you'll notice that it's taken our footage now from log. And now it looks more
+normal. It looks like an actual shot that we might use. Now we have not done any color correction
+on this. We have not done any color grading on this. This is just us taking our power grade
+steps and just immediately applying it. Now going through this, I want to explain a little bit of
+what's going on here. So I'm going to right click this and I'm going to say clean up node graph.
+And so what this is going to do is make this a little bit more organized. So we can see a little
+bit of what's going on here. I'm going to bring these down here and I'm just going to focus up
+here first. So looking up like this, if you're ever in a position where you're like, man, there's
+so much going on here. I don't understand what I'm looking at. Just go ahead and right click and
+do the clean up node graph. And that should help you out and help you understand what it is that
+here. So there's a lot of nodes. There's a lot of stuff going on here. So I want to go through and
+explain what every single one is doing in the way that we have it set up. Of course, you can do
+whatever you want. I'm not saying that this is the best way to do things. This is the way that
+we have found. This is the way that we've learned from other creators that makes sense in our stages
+of color grading. So the first thing that we always want to do is we want to take our footage from log
+of other color space. Now, if you watch the last video where we talked about what that exactly is,
+this is the stage that we're doing it. And you'll notice that in when I was talking about it,
+we actually convert it back as well. And so that's going to also happen in a stage. So the
+very first thing we have what's called a color space transform. Now, when you click on it,
+if nothing comes up, just go up here and pull up settings. You might have library open and you
+click on it and it's not coming up. Just go ahead up here in your library and hit settings. And
+it's going to show all of the settings for this color space.
+Transform. Now, you have to know what exact camera and what exact settings they were using
+when they captured this footage. You can't just throw this on and expect it to work. Now, we
+primarily work with Sony S-Log3 because that's what the majority of our shooters use. It has a
+really great, has a really great, what is it? It has a really great base ISO for interior stuff,
+for real estate especially. So,
+that's what we have ours built out to do and expect. Now, we have a couple people that use
+Canon. We have a couple people that use, you know, some other companies, some other stuff. But
+everything is built with the idea that it's S-Log. And then all we have to do is go and
+change this part right here. So, if you're not working with Sony S-Log3 footage, this is where
+you're going to actually go in and change it. So, right here, you see input color space, input
+gamma. If you click this drop down, there's going to be a whole bunch of stuff.
+So, say you're doing Canon, right? So, we've got Canon in here. Let's see where alphabetical
+Canon Cinema Gamut. So, you can go ahead and click that. And all of that stuff has to be set up
+properly. And it's just these first two right here. Now, notice we're taking everything from
+our S-Log, our S-Log3, and we're moving it to DaVinci Wide Gamut. This is what we like to
+color grade in. It's the color space that DaVinci is kind of tuned to. So,
+the tools work really well with it that are just built into DaVinci. And we like that. We don't
+want to have complicated setup for our editors. We want to have a simple workflow. So, we're taking
+everything from S-Log and we're putting into DaVinci Wide Gamut. Now, I'm going to turn off
+this. And you're going to see, this is what DaVinci Wide Gamut looks like. Now, if I turn
+off our initial transform, you can see this is what S-Log is, and this is DaVinci Wide Gamut.
+It doesn't seem like it's doing a whole lot, but we're putting all of our color
+into DaVinci Wide Gamut. So, we can work in this nice large color space. I'm simplifying things.
+If you have technical corrections that you want to offer for me, please let me know. I'd love to
+learn more. I am always here to learn more about it. But this is what we found that's working for
+our workflow. So, I want to communicate this without overwhelming people. And then at the very
+end, we're taking that DaVinci Wide Gamut and then we're converting it to Rec. 709. Rec. 709 is what
+the vast majority of
+screens are expecting or going to display or can translate it themselves. So, you've got this,
+when we turn this back on, it's taking everything from S-Log 3 to our DaVinci Wide Gamut, and then
+we're turning it back to Rec. 709 at the end of the chain. So, all of our changes end up in the
+middle in this DaVinci Wide Gamut color space. So, that's kind of what we're bookending this with.
+And so, our color space transform we've got, and then we're splitting it three
+different ways. Up here at the top, we're going through our color balance. This is going to be
+stuff where we do like our white balance. If we're shifting where if, you know, if everything's too
+warm or too blue or too green, you know, you know, white balance stuff. This is where we're
+making those adjustments as well as exposure. We're going to change our exposure here. This
+is also where we're going to handle some of our contrast. So, we're going to adjust the exposure
+as well as our contrast. Make sure we get our black point, our white point in the right spot.
+And then saturation.
+If for some reason we need to adjust the saturation, this oftentimes doesn't get used,
+I'll be honest. This is where we're going to make those adjustments is in the saturation
+node. Now, notice that we split it three ways here. So, we're taking that same input and putting
+it into this chain up here. Then we're taking another of that same input and putting it into
+this other tool. This is our window fix tool. This is, it's not meant to be a one-click solution,
+but it's meant to be pretty close. So, there's a couple of things that happen on here, but you
+can turn it on and you'll notice that it targets the brightest parts of the image. And it brings
+the, it brings that exposure down and warms it up a little bit and tries to recover some of the
+details in the brightest parts of the image. You don't have to select any windows. You don't have
+to do anything crazy with it, but you'll notice that it does affect a lot of the image, especially
+if you have a bright exposure. So, like I said, this is something that you have to dial in,
+but it's something that you can do. So, if you have a bright exposure, you can do a lot of the
+that you can get pretty close really quickly and make some adjustments. And sometimes maybe
+magically it'll work perfectly right sometimes. So, just know that's what it is. Now, what's
+important about this, the reason that it's down here and not somewhere else is that we want to
+take the original data. We want to take the, all of the original file. We want to take all of the
+original data before we've made any adjustments to it, right? So, up here, you'll see we have our
+that we've changed. We've had our exposure that we changed. We have our saturation. This is a tool
+where we're trying to recover stuff. So, we want to get stuff, we want to get the most unchanged
+data that we can to be able to make that recovery. And then what we're going to do at the end of
+that is we're going to bring it back into our stack. We're going to bring it back into and
+merge it all together to be able to overlay that on top of some of the other stuff that we're doing
+and not adjust our, or not mess up our exposure and retain those highlights. So, that's why it's
+there. By default, it is off because you usually don't need that. If you're shooting your stuff
+right, if you're shooting your properties with the right mindset for ISO and everything, this
+shouldn't have to get turned on. But when it does, it's there. So, that's why it's turned off by
+default. This is your secondary adjustments. We like to use the secondary adjustments for removing
+our problem colors. So, what are our problem colors? So much of real estate is trying to
+from what you're trying to see or what you're trying to focus on. So, if you're in a room that's
+got really strong window light and this really horrible, ugly yellow light over in the corner
+that is just, you know, having this horrible yellow cast on everything, you can actually go in
+and use a secondary adjustment and remove some of that yellow without making the whole image
+cooled down, right? We don't want to take all of the yellow out, but we can actually target some
+of that and get rid of some of the dullness. So, if you're in a room that's got really strong
+distracting, really saturated parts of that yellow so that it looks more cohesive and it doesn't,
+you know, run away from us. Same thing if you have a window that's just really blue. Maybe it was
+really dark out or the storm started rolling in, the clouds cover came in, and now your windows
+are just crazy blue, but the inside looks right. You can go in and use secondary adjustment, use on
+this node and take some of the blues out and eliminate that distracting color and bring it
+back to normal. Now, after that, we have our parallel mixer.
+This is going to bring all of those feeds back together into one channel, and then we're
+immediately going to split it up again. We've got a couple of things here. Now, we have a horizontal
+vignette and a vertical vignette. So, if we're doing a horizontal project, we're going to use
+the horizontal one. Here, we've got vertical. So, if I turn that on, absolutely nothing happens.
+We'll talk about that when we're actually color grading, but you'll have to go in and make
+adjustments. The mask is just already there. And then, finally, we have our power windows. This
+is where we want to actually go in and say,
+I didn't like how underexposed his face was. Maybe I want to increase the exposure on his face.
+I can create a power window. I can do some of the masks. I can do all of that. And I can keep doing
+more and more and more stacks between these two parallel mixers and bring them back to the color
+grade after that. So, that's what this is for. That's where we're going to be doing a lot of
+those selective edits. Aside from the window, of course, we want to get that earlier because we
+want to make selective edits. That's what power windows are for, is if you want to make selective
+edits on certain parts of the image, but not others. And that's where you're going to have
+your vignettes and stuff like that. Now, everything after this is where it gets a little
+bit to taste, right? If you like this versus another person likes this versus whatever.
+Everything up to this point is color correction. Everything now in these three nodes, this is where
+color grading happens. Now, this is where you want to get creative. This is where you want to start
+doing your split tones.
+Anything like that, that's going to all happen right here. And you can add in more nodes. You
+can add in as many nodes as you want here before this look node here. And this is kind of where
+that creative section is, where you can start going crazy with your colors, your split toning,
+all that stuff. And then after that, we've got that LUT. So, if you didn't get your LUT put in
+the right folder, you're going to have a warning and it's going to be because of this right here.
+So, that's where we put the LUT. And then finally is where
+DCTL is. This is kind of our, the second half of our color space transform. It's a little bit
+different. Without getting too technical, it just is color space transform, but different.
+Yeah. So, we're taking our DaVinci Wide Gamut, DaVinci Intermediate, and we're putting it to
+Rec. 709. You can see that right here. And we've got a couple other settings too. Now, there's some
+stuff that you can play around with here. Now, if you have some windows that are hard to control,
+if you were able to play around with this, you can play around with this. You can play around with this
+very good in the secondary adjustment. There are some very fine controls that you can do here in
+your purity slider. You can adjust some of the blues and we can maybe, you can maybe bring that
+down a little bit. And then same with the, I think it's highlight rotate. Yeah. Highlight as
+well is something that you can play around with to hopefully recover some of those windows so that
+it is more of a natural look. So, we'll play around with this a little bit, but for the most part,
+we don't touch those. Those are just, those are just there in case we need it on a random shot.
+So, and as well as handling all of our, you know, our transform back to Rec. 709. So, that's our
+whole power grade. That is the whole structure of what we're doing. And this looks really
+complicated. And you might be thinking to yourself, there's no way that I'm doing this for every
+single shot. And to be honest, a lot of our shots, we don't have to do a whole lot to. What we
+actually primarily use is a lot of our shots. So, we don't have to do a whole lot to. So, we don't
+is our exposure and our color balance. And then everything else is there for when we have stuff
+that we want to fix. That's pretty much it. The majority of stuff is just exposure, just color
+balance. And then if something else is going wrong and we really don't like the shot, we can,
+we have the tools in place to be able to do something about it. And that's what all of this
+is. As far as how we're going to actually use those tools, you're going to find out in our
+next lesson where we talk about color correction.

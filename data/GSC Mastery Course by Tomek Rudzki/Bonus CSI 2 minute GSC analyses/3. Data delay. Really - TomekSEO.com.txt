@@ -1,0 +1,57 @@
+# language=en
+# probability=0.9985
+
+It's time for another very interesting case.
+As you can see, more or less at the very beginning of October,
+this website lost a huge amount of traffic.
+So like 20,000 versus 11 versus 12.
+So more or less 50% traffic drop.
+So it was at the very beginning of October.
+And then when we scroll, we can see that more or less
+it's the time when Google de-indexed lots of pages.
+But then we can see that there is slight delay in the reports, like it's 14th.
+And then here it's more or less 5th, 6th, maybe 9th.
+I mean, there was a continual decrease in the number of clicks.
+Yes.
+And more or less...
+It stopped at the second part of October, but still there is some delay between what we can see in indexing and the performance.
+And this delay can be caused by various things.
+Like Google thought that these pages are no longer relevant, so it stopped ranking them.
+And then after it stops ranking them, these pages got de-indexed.
+But if you followed my advice.
+On best practices on managing Google Search Console accounts.
+If you have e-commerce store, you could create a various properties for one
+property for product pages, second property for category pages, the next property for blog posts.
+This allows us to analyze these kinds of reports on a deeper level.
+So as you can see, there was a huge indexing drop before it was 85,000.
+And then it was.
+35,000.
+So Google de-indexed like 50,000 pages.
+So it's clear to us that it's not category pages that got de-indexed because there are no 50,000 category pages, but it should be mostly about product pages.
+So let's check the specific property related to product pages only.
+Give me a second.
+Okay.
+So now I opened this specific property.
+And then we can see that the biggest drop happened more or less in the 14th of October and bingo.
+This is the exact time when Google de-indexed most of the pages.
+So this gives us a strong clue that this traffic drop is related to indexing drop.
+So then we can go to indexing pages.
+Then we.
+Sort by the number of affected pages.
+Then we see there is a huge increase in pages with redirect, crawled currency not indexed, and of course, pages not found.
+So yeah, the biggest increase is in the number of pages not found.
+So then we can click.
+Then we can see that the biggest increase in the number of the indexed pages because of 404 happened after.
+The 14th of October, which is the exact time of our traffic drop
+so this gives us a strong clue that the pages classified as 404 and then what I recommend doing is to check a sample of affected pages, and then ensure if the pages that have appeared is correct.
+have to be 404 because this increase in the number of affected pages can be caused by
+improper server configuration.
+So it may happen that let's say you wanted to set up 404 based on the regular expressions,
+but you set up 404 for all product pages because you put slash P or something, or basically
+just you're not aware that because of some weird server configuration, Google bot is
+getting 404 while you are getting a normal page.
+Like it happened, but this is something that you need to investigate deeper.
+And I believe it's not a coincidence that exact time when Google index lots of pages
+is the same time when this website lost the most traffic.
+So this is something that.
+You need to investigate deeper.

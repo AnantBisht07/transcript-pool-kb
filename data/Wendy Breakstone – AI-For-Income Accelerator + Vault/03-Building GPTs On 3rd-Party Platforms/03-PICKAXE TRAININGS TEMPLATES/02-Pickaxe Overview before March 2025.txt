@@ -1,0 +1,329 @@
+# language=en
+# probability=1.0000
+
+Today, I really want to share with you and kind of go into this tool called PickX.
+And the reason is because if you build custom GPTs for your clients to use or your team
+to use, or you have a membership, you may want to create more user management structure
+around it.
+And with custom GPTs, they're great and I love them and they're my tool of choice.
+But if you have a membership, for instance, or if you have clients that come and go and
+you want to be able to revoke access if they leave, custom GPTs might not be the right choice
+for you because you can't really wall them in, right?
+There's no user management.
+The user management with a custom GPT, basically, if you change the title of a custom GPT, it
+changes the URL.
+And so that's really the only way to say, oh, you can't get back to this custom GPT
+for somebody that maybe is already out of your program.
+With PickX, you can embed custom GPTs and chatbots into your webpages.
+Into your lessons, if your tool of choice allows you to embed, like if you use Teachable
+or Thinkific or one of those, high level, and for your course curriculum, Kajabi, you
+can embed right into a lesson.
+And then that way, you're creating an opportunity where you give them the functionality of the
+custom GPT, but then if they leave your program, they lose access to your program and they
+also lose access to those AI tools.
+And what's happening is those tools are becoming...
+They're so valuable because they save your clients so much time.
+And, you know, like Jackie, who's on the call, for instance, she has basically, she has told
+me that some of her clients, like, you know, if you have a cohort, and then at the end
+of the year, the end of the six months, the cohort is going to churn out.
+And then they have this moment of realization, like some of Jackie's clients did, that they
+had this like, oh, no, if I leave, will I lose access to the AI tools?
+And the answer is, absolutely.
+If you are not paying, you don't get access, right?
+But with custom GPTs, that's hard to do.
+So.
+We start thinking about, well, what are ways that we can control access a little bit more?
+And one of those ways is this tool called Pickaxe.
+I'm going to share my screen and I'm going to walk you all through it.
+And I'm not going to lie, Pickaxe has some pros and cons to it.
+So when you log into Pickaxe, you're going to end up on a dashboard.
+Now, let me just quickly give you the lay of the land.
+In Pickaxe, you create these, they're basically custom GPTs or AI chatbots, very similar to
+what you can build in chat GPT, except you build them in this platform.
+Here's the pros.
+When you build them on a paid plan, you have access, not just to GPT 4.0 and all of the
+OpenAI LLMs, you also have access to Claude.
+So you get to choose which large language model you want to run in the background of
+your Pickaxe.
+There's three different ways to build them, but we're going to focus on two different
+ways.
+One of the ways is you can build them like a form, for instance.
+So let me show you one here.
+I'm going to show you this one.
+So you can build Pickaxes like a form.
+Where the user fills in the information and hits submit.
+And then in the background, the Pickaxe or the GPT does its thing.
+Now, let me just show you what that would look like.
+You still give it the information.
+You still structure it very similarly to how I've taught you in a custom GPT.
+But what happens is you end up using these like little fill in the blanks.
+And each of these fill in the blanks is either required or not by the end user to fill in
+before they hit submit.
+Okay, so you can see here, I've asked them what the name of their business is.
+There's a user input, short summary, user input, user input, and then you tell it the
+step by step tasks that you want it to do very similar to custom GPT.
+You can choose, again, which large language model you use.
+I typically use GPT 4.0 because that's what I'm used to.
+But sometimes I'll use Claude and test Claude to see if it writes better copy.
+And you can tell it you can upload knowledge docs like you can into custom GPTs.
+The user can upload a document.
+And it acts very, very similarly to a custom GPT.
+Now, there are some caveats to this.
+That is, number one, when you fill in the form this way, typically, if you wanted to
+have a longer conversation with the chatbot, it doesn't work really well when you do it
+in form style.
+The other caveat is, is that sometimes, for whatever reason, the depth and breadth of,
+of the results aren't as clear.
+Now, there are ways to work with the instructions to get it to be more.
+But what's happening is, is that the information is being passed through an API versus just
+straight into the LLM like you would with chat GPT, right?
+So sometimes the API isn't working as well as it can.
+When you use Pickaxe, you can also decide to use the credits that you get with your paid
+account, or you can test using your own API key.
+And that can change.
+The results a little bit too, perhaps you've maybe noticed that anytime you sit down with
+chat GPT, it gives you a different answer every single time, right?
+There's never, it never gives you exactly the same answer.
+And so you can expect that as well, if you use a tool like this.
+Okay.
+So the pros are it's very user friendly for your audience, especially if your audience
+is AI adverse or a little AI or tech inept, basically.
+Like if they're afraid of tech, if they don't like it, if they, if this isn't comfortable
+for them, filling in.
+In a form they're used to, they can pull that off and they can get the results.
+The results typically, depending on what you're building them for are still going to be.
+Above and beyond what anything they could write in three, three minutes, right?
+Two minutes, a minute, right?
+So it's still going to be very robust and much better than anything that they could
+probably sit for three hours and write on their own.
+So I'm still, you're giving them that speed and personalization piece.
+That is the reason why, you know, you want to use custom GPTs and AI, the other big pro
+is again.
+That you can embed this by clicking on deploy and clicking embed, and then you can customize
+this with your style and embed this basically this iframe right into a lesson.
+And that is amazing because then again, if somebody leaves, if you, especially if you
+have a membership or hot weather turn is high, you want to use a tool like this.
+You want to sacrifice a little bit of how good the output is for the ability to control
+users.
+Like that's just the trade off.
+And I think that that's a pretty good trade off.
+And then there's different ways that you can embed them and there's different, you know,
+like you can show the picture, show the title, whatever, right.
+It's pretty customizable, which I think is kind of cool.
+When I first started building these for my micro audio summit system, this was like before
+custom GPTs came out, I started using this tool because I wanted to give my clients in
+that program, the ability to think of names for their micro audio summits and think about
+like the types of topics they want.
+And they were getting really hung up on that.
+And so tools like this, especially this one is the one I use.
+As it helps the client get out of their own way.
+So that's number one that I want to go into, um, I'm going to go back to the control panel
+here and I'm going to click on back to the dashboard.
+So when you get in and you go to the dashboard at the top, you're going to see what they
+call studios.
+And at the bottom, you're going to see all of your individualized pickaxes.
+You could create a studio in pickaxe, you can create up to three studios on their gold
+plan.
+The studios can in and of themselves be, you can even monetize a studio, or when somebody
+uses your program, you give them access to your studio and a studio allows you to add
+individual pickaxes into it like this, this studio has my micro audio summit pickaxes
+in it.
+For instance, it allows you to add certain pickaxes so you can give somebody access
+to this studio.
+So let me give you an example.
+If I have a couple of clients that are, that are using school, one of them has a wedding
+business.
+She works with wedding preneurs.
+Okay.
+And so it's a cool niche.
+And she has a program that helps wedding preneurs write copy and content and social
+media and emails and all that.
+But school again, doesn't allow her to embed these pickaxes into the lessons where they
+should be or where they naturally would show up.
+So she's created a studio that accompanies her lessons, her school, and all of her pickaxes
+are in her one studio.
+Because then what happens is you can monitor who has access.
+So for instance, I'm the owner, and then this is a member.
+This is also me, by the way.
+This is just my example playground for y'all to look at.
+But let's say Wendy B610 bails and stops paying.
+I can remove her.
+I can remove her access.
+She will no longer have access.
+So you're creating this like user management walled garden for your clients and for your
+proprietary information.
+In this model, you can revoke access and that increases the value of your program because
+people will stay in so they don't lose access because you've given them speed plus personalization.
+So that's I think a really interesting feature.
+Now, let me talk to you about a few use cases for this besides like a membership or a cohort-based
+program.
+If you work with clients one-to-one, this could be a great way to create studios for
+a particular client.
+So I'll give you an example.
+If I was creating a studio for each one of my private clients, then they may have something
+that's customized, a customized pickaxe that's pre-built for them in their studio.
+Another use case.
+I'm going to use Tamsen as a use case here for a minute.
+So Tamsen's clients come to her for VA support and her VAs do different tasks.
+The VAs that are working with different clients at different levels could have different access
+to different studios that contain various pickaxes.
+The other thing that she could do is create separate pickaxes depending on how many clients
+you have.
+This could get a little unwieldy, but you could have like for your highest end VIP clients,
+where maybe one VA, one or two VAs is really focused on just that client.
+You could create a studio just for that client's work.
+So then it's all contained.
+The studios give you some interesting features like you can see that the users are running.
+You can go back and you can see.
+So that's about the studios that I kind of wanted to go into.
+There's a lot of different ways to design them, to change the typography.
+As far as pages go, you can do folders.
+As far as account management goes, there's some different features.
+You can bring new pickaxes in, remove them.
+With access down here, you can decide if it's a public studio, an invite only studio, which
+I highly recommend.
+Don't give your stuff away for free.
+And by free, I mean open to the public.
+Even if it's free, they should still go through an email wall so you can capture emails.
+You can set up subscriptions, one time payments, set up tiers, organize them by different folders.
+So it's kind of cool.
+One of the things it doesn't do, unfortunately, is it doesn't have a zap.
+So for instance, like if you, if somebody bought into your program and then you wanted
+to zap them an invite, you can't do that yet.
+Apparently it's coming, but it hasn't arrived yet.
+What I would do personally, if you are going to invite people to it in their welcome, when
+they join, you would have a link that says, here you go, here's your invite.
+Create your pickaxe account or create your studio account so that you can get access.
+So that's another kind of cool thing you can do.
+And then you can set up your Stripe.
+So that you can charge right through here.
+They do take like 8% or 10%, which I think is too much.
+So I honestly do it that way, but it's an option.
+So I just wanted to put that out there.
+So again, the caveat is if you go to create, you can create that form, which I showed you
+where people input stuff and then it outputs.
+But the problem with those is talking back and forth.
+Like the AI, the API did its thing.
+It sent the data, but then sending data back through and expecting it to be in the same
+chain of thought, it doesn't do it well.
+And so if you are good with kind of like a one and done response, use a form.
+But if you want it to have a conversation back and forth, then you would create a chat.
+And a chat is very, very much like a custom GPT.
+And I actually built a few this morning that I wanted to show you.
+And I tested them because those people that, you know, want that capability for their clients
+to go back and forth and using the chat is going to be better than using the form.
+So let's look at that for an instance.
+Again.
+If your clients are like AI afraid or not AI savvy, then you probably want to use the
+form style.
+Okay.
+So I think all of you have my email profit framework.
+This is a, and if you guys decide to do this, by the way, one of the things that I'm building
+for pickaxe is some templates so that I can share them with you right into your account.
+So for instance, I've set this up to share it.
+I've made it generic, but you can then, I can basically let you clone them.
+This into your own account.
+So let me give you an example.
+This is built on the email profit framework, target audience expertise, offer name, unique
+philosophies, tangible offers called action.
+And then I always add your name.
+And here's why.
+Because.
+People forget to copy.
+They can't go back and see it once they've closed the browser window or once they've,
+you know, moved forward, but you can see it in the back end.
+So from time to time, you'll have clients that are like, oh, I really want that information.
+I forgot to save it while you can do them a solid and send it to them.
+But here's what happened.
+So I tested this this morning.
+I put in all my information.
+It gave me the outputs as expected.
+They're very similar to what I would get if I did this in my custom GPT over in chat
+GPT.
+So if I click on this little chat, let's see what's going to happen.
+I think this is running on chat GPT, but let's just see.
+Let's see what happens.
+This is great.
+Now give me five more content outlines.
+Let's see what it does.
+Sometimes it'll do it.
+And sometimes it won't.
+Typically.
+So I'm going to do a form.
+See, like it, it, it, it doesn't know what I'm talking about.
+So anytime I do a form, I will usually see where it says enable chat responses.
+I usually turn it off so that I don't get a bunch of clients like being bummed out that
+the thing doesn't work.
+So that's just one of the caveats.
+So here's what happens then if you do it as a chat bot.
+So there's no form, basically they just have to, you have to instruct your user the same
+way you would with custom GPT, what to drop in and then it does the output.
+So similar to exactly how it works over on, um, in the email profit framework, I just
+dropped in my information.
+This is, this one's running on Claude by the way.
+So it's a little bit more like exciting.
+Wow.
+You know, woohoo.
+It does the outputs.
+Great.
+Unique philosophies.
+Great.
+The content outlines much better.
+And then I said, let's see, you click on this.
+I said, I said, that's great.
+Can you give me five more content outlines?
+And it said, absolutely.
+And it gave me five more.
+So when you use the chat bot feature in here, it's going to require you to, as you would
+with a custom GPT, explain to your clients, like from your workbook, copy and paste this,
+just drop it in and it's going to go to town.
+It's got that same functionality.
+And then it can have the longer conversation.
+And I've been having this ongoing conversation about like the pros and cons of both.
+And one of the cons, the biggest con is people want their clients to be able to have ongoing
+conversations, especially if your clients are a little more savvy and have used custom
+GPTs or chat GPT to have contact two way conversations.
+This is the answer to that.
+And it was simply by create using the chat feature instead of the form feature.
+Okay.
+I'm going to stop there and ask if anybody has any questions on that.
+I think we're done for this session.
+Thanks for watching.
+See you in the next.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Session is over.
+We're going to run out of time.
+So I'm going to go and stop the live broadcast now.
+And I'll just keep going.
+So yeah, thanks everyone.
+I'll see you all next time.
+We're going to go and have a great time.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you

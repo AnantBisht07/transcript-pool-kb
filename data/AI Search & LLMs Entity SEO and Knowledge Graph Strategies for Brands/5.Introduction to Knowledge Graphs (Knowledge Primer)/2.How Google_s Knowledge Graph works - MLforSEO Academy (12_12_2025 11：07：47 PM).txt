@@ -1,0 +1,204 @@
+# language=en
+# probability=1.0000
+
+The first question that you might be asking is how can you enrich Google's knowledge graph or
+otherwise how can you add entities to Google's knowledge graph? So in a pattern, they describe
+that a knowledge panel is triggered when a search query references a known entity and the search
+system determines that displaying relevant factual information about the entity would improve the
+user's search experience. Google first classifies the search query in terms of the general intent
+and then if factual information can enhance the user experience, then it will trigger a knowledge
+panel. The process considers different factors like topicality, click-through rates, and the
+availability of content to decide whether to show the knowledge panel and how to display it and what
+information to include in it. So how the process generally works is first they receive the query,
+they obtain search results responsive to that query, then they identify entities referenced by
+the query and choose a specific entity from the first set of entities that is eligible,
+to have a knowledge panel displayed based on how relevant might be to search results,
+and then they decide whether to display a knowledge panel for the entity with the search results based
+on the content of the panel and the characteristics of the search results that it has. And the panel
+includes content from at least two different sources. So that is very crucial to know that
+knowledge panels very rarely include information from just one source. Then the final step is
+displaying the knowledge panel to the user. What does this mean for SEO? The relevance of the
+entity to the search query.
+It plays a crucial role in determining whether a knowledge panel will be triggered. Focus on how
+topical and relevant your content is in relation to the queries that you have identified as
+opportunistic for your business. Another thing to consider are factual entities. Identify which
+entities are related to facts. So those could be specific people, organization, concepts related
+to a search query. And that doesn't just mean the entity itself, but also all the queries that
+reference this entity. Because as we can see, Google processes the query,
+it identifies the entity, and then based on that information, it decides whether to show the
+knowledge panel. Understanding not only the entities, but also the queries that reference that entity
+can help you to understand when a knowledge panel can be triggered and whether this potentially
+could impact the click-through rate. Another thing is that we can see from the panel that
+Google uses content from multiple sources. Knowledge panels display content from multiple
+sources, such as Wikipedia, the official websites, and other sources that Google
+considers authoritative in the niche. So what this means is that Google can see the content from
+multiple sources. So what this means is that in order for you to add an entity to the knowledge
+graph and maybe get a knowledge panel for your brand or for yourself as a personal brand, you
+need to focus on having a consistent image across multiple different sources that reference you as
+an entity in a consistent way. Also focus on content distribution across these trusted sources
+to increase the chances of that content being picked up in those descriptions of brands and
+people being processed by Google. Knowledge panels are triggered when a
+search query refers to a recognized and relevant entity. The entity should have consistent content
+across different sources, and the query should align with the entity's topicality. Both of these
+aspects are important in order for a knowledge panel to be triggered. And you should also consider
+another aspect like disambiguation and dominant entity panels. Consider cases where multiple
+entities might match a query, where a disambiguation panel or a dominant entity panel might be shown
+that highlights what is the most relevant and relevant content. So this is a great way to
+identify the most relevant entity for the search query. So what I mean by this is that maybe there
+might be two John Adamses, and one is a poet and another one is an SEO professional. And Google sees
+that whenever people are searching for that name, most likely people would like to see the poet and
+not the SEO professional, but Google still recognizes that the SEO professional exists.
+Another example is London in the UK as a city and London in the US as a city. London has a
+massive population and is more, you know, well known worldwide. And there are a lot of people
+who might be more relevant for people searching from Europe, for instance, Google might use all of
+these different data points to decide to show the London UK knowledge panel for people searching in
+Europe. Now, whereas if someone is in the US and they're searching for the same query, Google will
+incorporate all of these different data points that show the knowledge panel that is more relevant to
+that location. And that user, we've already discussed how knowledge graphs are used for query
+refinements and query augmentations. Whenever a search query includes an entity references to
+distinct queries,
+identifies attributes related to each potential entity that they can surface information for.
+And these attributes are used to generate augmented search queries, to refine and expand
+the original search results, to provide more comprehensive and organized information, and
+to possibly also expand and improve the search experience for the user.
+And of course, this approach leverages the knowledge graph to identify potential query
+augmentations that reference the same entity or closely related entities to it.
+This is just one way that traditional keyword-based search is replaced with a more entity-centric
+understanding, which allows for Google to disambiguate the query and retrieve information
+in a way that is more useful for the user, incorporating real-world concepts and data.
+So how can you actually enrich Google's knowledge graph?
+Or otherwise, how can you add entities to it?
+Google's knowledge graph is regularly updated through something that is referred to as a
+reconciliation process.
+Google keeps its knowledge graph accurate.
+It's complete and up-to-date by finding and adding missing entities and relationships.
+And what this means, essentially, is that they add new entities, new circles, if you
+wish, the nodes, and they add the new relationships between these entities.
+So how are they related to one another?
+And here we're going to be introduced to another concept related to knowledge graphs,
+which is tuples.
+And a tuple is the relationship between an entity, which is a subject, and a fact about
+that entity, or a predicate-object pair, a basic unit of a knowledge graph.
+A tuple can be a tuple, which includes two entities, a subject entity and an object
+entity, and a relationship between them.
+So tuples essentially represent real-world facts.
+Consider something like Maryland is a state in the United States.
+So this sentence would have a subject, a verb, and an object.
+But a tuple can also include information like context information, statistics, audit, data
+about the edges, and so on.
+So this is what a knowledge graph with tuples might look like.
+Whenever a tuple exists as an element of a knowledge graph, it's a subject, a verb,
+a knowledge graph.
+There will also most likely be attributes related to that tuple that indicates essentially
+where that fact is coming from, amongst other things as well.
+It could be what is the language, which user this is important for.
+It can include a score also for the original source for the tuple.
+So where did you get the fact from, for instance, and how authoritative is the source that you
+got this fact from?
+But that's one way that Google might be working with tuples in their knowledge graph.
+How are new facts, or otherwise, tuples?
+Are they added to the knowledge graph?
+There is a patent that specifically talks and addresses this question and shows us one
+of the approaches that Google might be using.
+Consider this scenario.
+The knowledge graph can sometimes lack information about some entities, entities that it found
+on web pages, for instance.
+And what do they mean?
+But there's no one person or team that manually will go and check and update this information
+in their knowledge graph.
+So they have actually found ways to automate this approach.
+So one way is.
+If you look at the image here, you can see that if Google discovers a statement in a web,
+let's say Planet of the Apes was released in 2001, the inverse fact that it will query
+in its own database is whether 2001 is the release year of Planet of the Apes.
+And that is one way for it to query across multiple data sources and across its entire
+index of pages.
+And when Google finds new reliable information, it then merges it into its index of pages.
+So that's one way for it to query across multiple data sources and across its entire
+index of pages.
+And the other way is to use the knowledge graph to fill in the gaps and add additional details.
+But of course this process has to be validated across multiple different data sources in
+order for a fact to be added to the knowledge graph.
+How does Google find missing information?
+Google looks at data from different sources and groups them together based on the information
+that they have shared.
+If for instance, it includes multiple sources that mentioned Maryland, Google is going to
+cluster them to decide what the facts about Maryland should be.
+And that will.
+Cluster.
+The potential tuples by the source, the score associated with the source in terms of authoritativeness,
+the subject entity type, the entity name, and so on.
+And within these clusters, Google is also going to amplify the importance of facts that
+it knows that are certain.
+Like for instance, Maryland is in the USA to further organize data and distinguish different
+entities that might hold the same name.
+So for instance, Maryland is in the USA, but are you referring to the state Maryland or
+the Maryland university?
+Google will actually have different type of information recorded in the knowledge graph
+to actually distinguish between these two.
+So how is the knowledge graph actually updated?
+Google systems identify information that's missing from a collection of data and it generates
+its own question and answering service based on the missing information and uses the response
+from the question to update the data collection that it does.
+The sources are comparing properties associated with an entity reference from which they have
+identified missing elements.
+For example, Alexandries, It'll be key to think about either student or класс at this
+point in time and then reviewing take them up and dropdown activity until they noticing
+that at the end of the both purposes take them are missing elements.
+We're looking at all of these features to see if there's a security feature in
+the knowledge graph.
+facts that it doesn't have within the knowledge graph in order for that process to be triggered.
+What this means for SEO, Google detects whenever information is missing or outdated or incorrect
+in its knowledge graph by analyzing user queries, search behavior. For instance, if they detect that
+users are frequently searching for information that is not present in their knowledge graph,
+that will trigger their systems and signaling a potential gap. They also have a question
+answering mechanism to address these gaps where Google will generate specific queries aimed at
+retrieving the missing information in order to add it to its knowledge graph. And by processing
+these queries, Google will gather relevant data to update and enrich its database. Google, of course,
+uses multiple different data sources to do that, including web pages, other structured databases,
+and user interactions with those web pages in order to extract the information that's accurate
+and up-to-date at all times. Another patent actually shows us that Google can actually
+answer questions by utilizing its knowledge graphs as well, of course.
+The way that this works is through a two-step machine learning model that is described in this
+patent, which has an encoder and programmer component. The first part, which is essentially
+the encoder, refers to building and maintaining the knowledge graph using all of these different
+processes that we have mentioned in this lesson already. And the second part is actually the
+programmer model or otherwise how it answers questions. And we see this implemented in
+several of the SERP features that aim to provide the zero-click experience and provide the
+answers to the questions that are asked. And the second part is actually the programmer model or
+directly in the SERP. The user submits a natural language query like, who is Barack Obama married
+to? The programmer model translates the natural language question into an executable program,
+which is a set of instructions used to retrieve the information from the knowledge graph.
+Then the program will query the knowledge graph by navigating all of the different entities and
+relationships to find the relevant answer. It will search for relationships or parts of the
+knowledge graph that show the links related to the entity, the node, Barack Obama, that
+knows the answer to the question. And then it will search for the answer to the question.
+Something along the lines of is married to or something related to marriage. And then it will
+extract that information presented to the user in a clear and concise manner. Some possible additional
+queries to further encourage users to continue interacting with the SERP, like who Michelle
+Obama is, whether they have children and so on. There are several different patterns. And this,
+as I said, is only scratching the surface that show that knowledge graphs are also used for
+personalization of the user experience as well. And so, if you're interested in learning more about
+this, you can click on the link in the description. And that could be in different contexts. One
+context is via voice search. Another context is in mobile searches. Google uses knowledge graphs as
+a way to provide personalized responses for people using different devices, you know, searching on
+Google in different contexts, and also combined with the information that Google has for users,
+like specifically their search history, browsing history, and so on. They can use the knowledge
+graph to tailor the responses that they see in the search experience that they have.
+Another question that you might be asking is, which query,
+trigger knowledge panels? So, in two separate patterns, we have the answer for this. Knowledge
+panels are triggered in queries that are directed to learning, browsing, or discovery, which would
+give us an indication of some of the intent buckets or intent categories that, you know,
+we might be expecting to see a knowledge panel. And it's typically provided for queries that have
+been determined to reference a particular entity, which is very important, like we have already
+identified and shown by. And that entity could be a concept, it could be a
+subject, person, place, and so on. So, all of the different entities that Google records might be
+triggering knowledge panels at some point. And here's a few examples of an entity or a location
+that exists in New York. It could also be triggered for a definition or a concept that
+is referenced in a what-is type query, which we would traditionally categorize as informational,
+but that expresses a learning need, right? It could also be an entity-attribute pair,
+so the height of the entity empire state building, which is a factual query,
+it is informational, of course, but it is something that is not exploratory in nature,
+it is a very zero-click activity that the user is trying to perform, and it does have a single
+truth answer that Google directly pulls from its knowledge graph in order to provide
+the knowledge panel that you see.

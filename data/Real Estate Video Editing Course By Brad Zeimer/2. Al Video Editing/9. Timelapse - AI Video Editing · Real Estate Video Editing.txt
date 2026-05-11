@@ -1,0 +1,187 @@
+# language=en
+# probability=0.9990
+
+All right, so now is the time that we're actually going to dive in and start doing some of these AI editing effects that you see on our page everywhere.
+So the first thing, the most common thing that we get questions about is how we're doing our AI time lapses.
+And this can show up a couple different ways if you're doing day to night.
+We talked about that in the day to night lesson.
+So if you're wanting to learn how to do that, go back to that lesson in our real estate video editing course.
+And that's going to have more information on how to do the day to night time lapse.
+But specifically, what I want to talk about this is our construction time lapses.
+Now, this is a little bit difficult for AI, especially if you're just trying to dive into it and just be like, hey, make this time lapse.
+You can't get the AI to actually just do it for you.
+You kind of have to create like these checkpoints.
+So you're going to start with your image of the house built.
+Of course, obviously, that's the ones that you would have.
+You would have the actual full house there, right?
+So what we're going to do is we're going to actually.
+Take the image that we have, and I've already got that saved here, so you can go ahead and look at that.
+This is what we're working with.
+I thought it'd be interesting if we included the whole pool here so we can have a little bit of foreground in how we're doing this.
+So I think this will be a good a good clean slate.
+Now, one thing to note is that if you do have a slightly angled up shot, like if you're doing like a drone shot and it's like looking down a little bit, you're going to get a better like overlay of the whole thing.
+Whereas this is you're going to you're kind of limiting what you can and can't.
+See, so but that's OK.
+Like all we're trying to do right now is just work with this and you can kind of see some of the shortcomings of when we do that.
+So the very first thing that we're going to do is we're going to go to Higgs field and we're going to create an image.
+So as it's loading up here, I'm going to go ahead and choose nano banana just because I like the results that we've been getting from there.
+You can see some of our our Christmas stuff that we're working on here.
+But what I'm going to do is I'm going to load in our photo we've loaded in our photo and then we're going.
+To put in this prompt, create an image of this house in its unfinished stage of construction.
+So we're going to go ahead and generate and what this is going to do is we're kind of building a time lapse backwards.
+We're going to start with the finished house, right?
+That's the photo that we have.
+And then we're going to go kind of just one step back.
+All right. So here we have a very, very messy looking construction site.
+And you can see a lot of the different stuff here is still be worked on.
+Oh, and even put a little put a little worker there for us.
+So that's nice.
+Now, for the second step, what we're going.
+To do is we're going to put this prompt in here, create an image of this house during construction with the foundation for the concrete frame installed.
+Now, there's two ways that you can do this.
+You can continue to use the original image, but the problem with that is when you generate it, when you generate off of the original, it might pick different stages.
+It's not going to reference the stage that you already have generated.
+So when you try to create the multiple things, you can end up with some kind of weird results.
+So what?
+So what we're going to do is I have downloaded our generation for the last image.
+I'm going to remove this and I'm going to add in that downloaded one.
+Upload that.
+All right.
+And then we're going to do that and we'll have the I generate for that.
+All right.
+So we've run into our first problem, right?
+All that we really have changed from the last image to this image is that there is extra concrete that has been added to the pool.
+So we've created an image of this house at an earlier stage of construction with only the foundation port.
+So what we're going to create here is by adjusting the generation that we're doing for this image, we're specifically saying, hey, this is earlier in this house.
+We're being very specific.
+All we're saying is during construction with the concrete frame installed.
+So it took that as instead of the house.
+because of the tokenization process uh what ended up happening was it only recognized the pool as
+needing a foundation so it was like oh yeah we're going to add this as the as the construction
+process so it didn't quite work out that way now we have our new generation here and we've got
+exactly what we're looking for just the foundation of the house where we've got all of the stuff
+there so now we've got that now what we're going to do is create an earlier stage
+much in the same way that we just did boom all right so now we've got this prompt we're going
+to generate from there and so again i've replaced the image so that we have the image that we're
+working off of so it knows that like hey we're trying to move towards that but in reverse i
+guess um so what we're doing is we're specifically saying hey this type of work is done with heavy
+machinery let's make sure that we see the heavy machinery in there this is going to be important
+for when we switch over to the video side of things now
+what's super interesting about this is that it really doesn't it really wants to pretend that
+this pool has just always existed and has never gone away so it's really permanent in the way
+that it's having that which isn't the worst it's not it's not the worst thing it's not how you
+would actually build a property like this however we do have some machinery so we can at least do
+that and then now finally i'm going to do this same step again i'm going to oops i'm going to
+download this stage and then i'm going to go
+one further grab this so now what we're doing is we're telling it to go backwards we want to make
+it look like it's just a normal field like nothing's gone here and if you're ever looking at
+building a house right you pretty much go to a field that's just a plot of land and you're like
+yep that's where i want the house cool boom so that's what we're trying to mimic and that's
+where we're going to start and so what's going to be very interesting is yeah it gives actually
+really long grass um i don't know that
+normal construction site would have this many wildflowers in it but i'm not opposed to it
+it looks pretty cool so now we've got all the different stages of construction now what do we do
+with that all right so now we have to take these photos and create a time-lapse video around that
+so pretty simple we're going to keep everything on general here uh for the model we're going
+to go to i want to say it's cling 2.5 turbo there we go boom we got that and now we've got our start
+frame and end frame nice and easy so we're going to go through here that's going to be our start
+frame boom and then our end frame we're going to do as our next step in the process there we go and
+for the prompt we're going to say create a smooth realistic time lapse so what we're going to type
+out is create a smooth realistic time lapse of a house the house is a foundation being dug out
+and prepared for construction to begin
+say workers are busy
+with construction so we're asking it to add in some people there as well so duration i'm going
+to keep it at five seconds um 1080 yeah i'm good with that um the reason i keep duration at five
+seconds instead of going to 10 seconds i've said this before in this course too the longer that you
+make it the more likely the ai is to do is going to do weird stuff with it so we're going to go ahead
+and let that cook for a second and see what it gives us what i do want to mention here what
+you'll notice that we're doing is that we're
+giving these kind of checkpoints for the ai to hit so that we have a little bit more control on the
+final generation like we we're going to do the time lapse we're going to speed through that
+whole thing but if we do things this way we can have a little bit more control and let the ai kind
+of stay a little bit more focused if you ever are generating things and it keeps having these weird
+movements or these unintended consequences or these unintended like stuff like popping in frame
+what you might consider doing is generating some sort of in-between
+frame and then splitting up the generation as you know instead of going from point a to point b
+maybe have like half a point in between there so that you can give a little bit more clear
+direction on what the whole transition can be so let's look at this first one here
+i'm gonna go ahead and play it back boom there we go that grass just kind of magically like
+wipes away which is which is pretty funny um but we've got everything looking pretty
+good there um there's probably a couple of stuff that i would probably tweak about this
+specifically um i would maybe have the construction equipment like actually clearing away stuff
+um rather than the grass just kind of like doing this weird wipe and disappearing
+but for the time lapse this first part is going to be super quick anyway so i'm not
+too worried about that all right so a couple of things that i'm going to change out this
+middle portion here where it says create a smooth realistic timeline of the house so we'll see what
+what it does and this is this is kind of like this is the name of the game when it comes to ai
+you're just kind of testing stuff out if you put this in what's going to happen when we did our
+stranger things video um if you haven't seen that we have posted it before in the
+like main like group page um so just search stranger things video maybe and they'll pop it
+up um but we talk about in the process of that like when we're working with characters or we're
+working with um you know pop culture stuff you can reference characters and sometimes
+it will come up and understand what that means what that character means
+but other times it might not have an understanding of what that character is
+because it's more of a common name or something like that so for instance i typed in like add the
+mind flare to the sky and if you watch stranger things you know what that is um but that's also
+something that appears in other stuff like dnd or you know other kinds of like stuff so the ai
+doesn't have a good understanding of what you mean when you're saying mind flare because it does have
+to have a bad understanding of what kind of thing you mean so it's not a bad know-how but it's
+not a bad thing to ever mention um because at the end of the video it says like you should
+think about yourself and then finally i'll get that question out at the end of the video
+so yeah there you go like let's just see where we're going with this but for now let's take a look
+at the second example and i'll be answering these questions and the questions don't come up
+as many as we should um but all right so a little bit of action going on the cement truck just drove
+on on top of the foundation that's all right and is pouring cement onto the grass
+things in here you're going to get some people to hate on it you're going to get some people to
+comment and be like oh my gosh this is ai this is so this is so dumb all right the cement truck
+isn't even you you'll have people in the comments pointing out these things and guess what it does
+nothing but help the reach of your video um you do this kind of stuff and more people are going to
+comment on it they're going to talk about this and it's just going to show facebook or meta or
+wherever it is that you're posting this that you're getting engagement and people are interacting
+with your stuff which is what they want uh and so it's going to put it out to more people uh so
+sometimes you're kind of like better off leaving some of this stuff in here
+i know this isn't actually talking about time lapse necessarily but you're getting a bonus
+tip in this in this lesson all right now that we've got our next step uploaded we're going to
+create a smooth realistic time lapse of a house's framing so what you'll notice is we're
+keeping kind of the same bare bones parts of of what it is so we can keep like kind of like a
+coherent time lapse of a house's framing so we're keeping kind of the same bare bones parts of what it is so we can keep like kind of like a coherent
+piece of style of what we're doing if we want to take this a step further we can maybe even
+reference some of the seeds that are being used in the previous generations or something like that
+um but by using some of the same language at least we're going to hopefully
+get the ai to kind of stay within the same style all right let's see what we got
+framing's going up
+boom all right so we got that we're going to download that we got the next step
+all right we're going to switch there boom and then
+finally finally we're going to go to our last frame that has the whole assembled house all of the
+you know the original photo that we took all right so now we've got our generation um let's go ahead
+and take a look at it make sure that nothing too weird happens there uh the camera moves
+a little bit there so that's a thing that's happening and yeah boom we got it so we've
+got all of the video clips that we need now it's just time to put it in the timeline and put it
+all together all right let's name these all right let's watch it i'm going to watch it fast forward
+just so we can see it was very interesting how as we did that it kind of like jumps around a
+little bit um i don't i don't hate that if you really wanted to get that fixed what i would
+recommend doing is tracking a point
+somewhere that doesn't move and use that as a reference but what you'll notice is that it seems
+like for the most part it stays pretty consistent um but what you'll need to do is just find
+somewhere in the shot and actually track it and then use that same tracking point for all of them
+what might be a good point would be maybe like this corner of the pool seems like that corner
+is the thing that like doesn't move it
+you wouldn't be able to start until here but it looks like the whole beginning doesn't actually
+move so that's what i would do so i'd take this and lock the point of that into the same spot
+i mean you can do it that way now uh we have a clip that is 20 seconds long 20 second long thing
+so what do we do if we want to actually speed this up you could go into each individual clip
+and speed it up but that's not what i want to do because i want to do it easier than that so we're
+going to do a new compound clip
+boom there we go now we've done one big clip that has all of our clips together
+hit r go to rate go to let's do 200 and it'll go twice as fast
+whoa okay so we've got that i'm going to actually change that even a little bit more let's do 400
+so what's going to happen when you're speeding this up enough it's going to start taking some
+of those weird things and make them too small for you to notice like the grass wipes away you know
+you might notice that but you probably won't ever notice the fact that the
+uh cement truck just drives up onto the foundation instead of doing actual work
+or that there's stairs that just kind of disappear on the side of the house or you know
+stuff like that uh but that yeah that's exactly how we would do that and then you
+throw that into a real throw that into a project do something like that um you can do some other
+camera move you can now take this compound clip run it back through ai add a camera move
+specifically to this and you know continue down the path of trying to make you know all this cool stuff
+stuff happen, I guess. Yeah, that's it. That's Time Lapse. Go try it.

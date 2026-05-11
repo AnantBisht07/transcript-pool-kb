@@ -1,0 +1,113 @@
+# language=en
+# probability=1.0000
+
+Now, you can sell AI automations pretty easily. And this is something that's worked really,
+really well for pretty much most of the agency owners that I personally know that are running
+successful AI agencies. But this program is much more about this little thing that I have in front
+of me, which is known as an AI infrastructure. And essentially, AI infrastructures are really,
+really similar to a basic N8N workflow or an AI automation workflow that you might build for a
+business. The really crucial key difference here is more so in the way that it's packaged,
+in the way that it's sold, and in the way that it's presented. And in this video,
+I want to discuss with you guys this kind of business model of AI infrastructures,
+and in my opinion, why it is so much better and so much easier and so much more profitable
+to package up your AI automation services into these types of projects. And we're going to go
+through kind of how the basics of this work, and I'm going to show you one of the reasons why I can
+sell this for 10 times more than I would be able to sell just a regular old normal AI automation.
+So first things first, what even is an AI infrastructure? Well, it's usually going to
+be a combination of two things, at least in the cases that I,
+I'm going to present them to you today. Now, the first thing that it's going to be
+is this lovable project that I have right here. This one's called Vortex AI. It's just a random
+name that I came up with. And it's really, really simple. This is an AI video generator,
+as you can see, as it says in this little kind of subtext right there. You basically upload
+whatever old source file that you have, and then you have a video description for what you want
+to generate. And then you click this generate video button here.
+And then what you have is if I head over to this NA and workflow, this is a really simple example
+here. And this is not fully built out yet, but this is just for demonstration purposes.
+This is what the kind of backend NA and automation will look like. It's basically a webhook,
+an AI agent, and then we'd probably connect to like an HTTP request for Google VO3 or something
+of that nature, right? And this is basically the kind of brain of the infrastructure. This is how
+the infrastructure actually operates.
+And then we just have basically the user interface or the front end of the AI infrastructure where
+the, you know, in client or the customer or whoever it is you're working with, this is what
+they're going to access. This is what they're going to be able to see on their end. One of
+the reasons that this increases the perceived value of this automation is that it gives a much
+more simple, much more easy to digest and just overall better branded way to, you know, to
+interact with these automations and actually get the results that you're looking for inside of
+them. And that's kind of what this guy does right here. Now, just to show you a demonstration of
+how this works, when you're doing and building AI infrastructure, so almost every single time
+you're going to be starting with what's called a webhook trigger, which we've made a whole
+tutorial video on that. So go check it out if you haven't already. We kind of give the lowdown on
+how they work and how you can use them. But essentially in a nutshell, it's basically using
+post URL right here inside of this application that I built in lovable just by using natural
+language prompts. This was the original prompt that I typed in basically to build this really
+simple user interface. And then I think I gave it one more follow up prompt where I just said
+basically now brand it and give it a brandable name and coloring. And that was pretty much the
+most of what I did in terms of edits. But basically this is what we have here. Now I want to show you
+is I'm going to go ahead and go back here.
+This is all set up properly. The post is all good to go. I don't have any authentication or anything.
+What I'm going to do is I'm going to execute the workflow, which is going to activate this webhook
+and it's going to start listening specifically. Oh, wait, there was an issue. We don't have that
+HTTP request set up, so we got to remove that. Let's execute the workflow as you can see, waiting
+for you to call the test URL, which is essentially what we're going to do right here. We're going to
+head back to the user interface. We're going to select any random file that we have. I have a
+traffic cone.
+I think that's funny. Ha ha. And then we had the video description, which I'm just going to say
+traffic cone that has arms or something like that. Again, this is just for example, in demonstration
+purposes. Once that all looks good, I'm going to generate video and then boom, upload was
+successful. Also really cool that this was custom coded in just a matter of like 45 seconds using
+lovable. Pretty insane considering that I don't have any prior coding experience. And then boom, as
+you can see, this automation has completed.
+It's off and it's run through what I asked her to do. So let's take a look and see kind of what happened here.
+And this is how most AI infrastructure's typically the workflow is going to go. As you can see, I upload this
+little basic file right here, which has this little guy right here, which is the output. I can go to the
+schema too and see some more detailed info. Like for example, if I wanted to go down here, I could see the
+file name. I can see the file type. I also have the webhook URL that we're using. And then I also believe
+there should be a image URL.
+I'd have to upload this to Google Drive to see it, but there should be some kind.
+I think this is it's somewhere in this schema right here.
+But essentially, one of the big things, too, we have here is the description, which, as you can see, traffic on that has arms.
+It's passing my description through this. So that kind of helps.
+Now, just to give you even more of an example, because this opens up almost anything you can think of, anything possible.
+Like imagine some AI automation, like an AI voice agent, right?
+That's a front desk receptionist or just anything like this.
+Really imagine the ability to, you know, go from this really complicated kind of ugly looking and workflow to a beautiful looking user interface that you can sell to anyone, you know, to clients, to customers, to, you know, business people, to people who don't really have a lot of time.
+Technology skills.
+This is really, really good because this really opens that barrier to entry and makes it seem like so much more usable.
+And also, you could start an entire software company potentially doing this, which is just mind blowing how easy it is to do stuff like this nowadays.
+But let's head back to our AI agent here.
+As you can see, I gave it this short little prompt here, and I said, basically, parse it.
+I'll put the info from the web book, giving me a description of what I have uploaded.
+Very, very simple.
+And I connected it to ChatGPT and just a basic output parser to kind of parse that output.
+And then, boom, it gives me this specific description of the image that I uploaded.
+A bright orange traffic cone with two wide reflected white bands.
+Certainly, the cone has a sturdy back, and it just gives me this whole detailed description of the image that I uploaded, which is pretty incredible.
+And, again, this can work over and over and over again like this as I upload more images, more descriptions, so on and so on.
+And we can eventually hook this up to the AI video generation software like Google's VO3 or even SORA2 and start generating videos using this user interface.
+That, my friends, is what an AI infrastructure is.
+And these types of infrastructures, these types of AI automations are so much more sellable on the agency end.
+And they're so much more, frankly, useful on the agency end.
+For you.
+And for the client, because they just get so much more value.
+It just makes it easier to use, easier to interface with, and just easier to prove that, hey, this is a valuable piece of software, a valuable AI workflow that your business needs.
+Right?
+And you can prove you with this much, much quicker in a much more visual and engaging way.
+Hopefully, that helps.
+We're going to make a whole entire module on how to build AI infrastructures completely from scratch.
+How to make your own software, how to make your own SaaS business, the whole nine yards.
+We'll be covering all that in the future module.
+So make sure you watch that one.
+But this is just kind of the basic intro to AI infrastructures.
+If you guys have any questions, don't be afraid to DM me personally or post it in the community, as always.
+Thank you.
+Thanks, guys.
+Thanks, guys.
+Thanks, guys.
+Thanks, guys.
+Thanks, guys.
+Thanks, guys.
+Thanks, guys.
+Thanks, guys.
+Thanks, guys.
+Thanks, guys.
+Thanks, guys.

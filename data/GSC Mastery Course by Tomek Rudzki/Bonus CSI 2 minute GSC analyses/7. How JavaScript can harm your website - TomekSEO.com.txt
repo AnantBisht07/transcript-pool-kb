@@ -1,0 +1,34 @@
+# language=en
+# probability=0.9980
+
+Now I would like to share with you a very interesting Google Search Console case.
+So as you can see in the first part of October this website lost a lot of traffic.
+So basically in the second part of October compared to the first part of October we can see
+50% drop and then when we scroll down we can see that this is more or less the time when Google
+they indexed I would say 30% of pages and then if we compare the end of November to
+the first part of October is like 15,000 versus 6,000 so like 60% indexing drop.
+So this gives us a strong clue that the traffic drop is caused by indexing drop.
+So let's go.
+So let's go to indexing pages this shows us report about indexing.
+Then we scroll by the number of affected pages and then we can see that the number of pages
+classified as alternate page with proper canonical has increased.
+So what I would recommend doing is to click on this report
+and then I would check the sample of affected pages to ensure that
+canonical tags are implemented properly because they shouldn't be a coincidence like this is the
+exact time when this website had huge traffic drop and then there was another very interesting
+report so we go back duplicate google choose different canonical than the user so here we
+can see that trend so there are more and more pages classified as duplicate so we click
+and then we want to see the sample of affected pages so let's go and click inspect for any url
+and this is very interesting because this is a product page
+and google thinks that this is a duplicate of the home page which is clearly not the case because
+the home page is totally different than the product page so there are two options here the first one is the product page.
+The first it's a google bug it happens and the second google has problems with rendering
+javascript content I blurred the name of this website but you have to know that this website
+is fully javascript so when you switch javascript off you cannot see any content and then it seems
+that google has problems with rendering javascript and cannot see any content then google thinks that
+these pages I mean the home page and the product page are the same and that's why it treats them
+as duplicate content so when we go back to any other product page let's say here
+we can see the problem is the same google thinks that any product page and the home page are
+the same so what are the next steps as the next step I would try to diagnose problems with
+javascript su to ensure that google can see javascript content it's a bit more technical
+but hey we've got the diagnosis and the next step is to fix this specific issue

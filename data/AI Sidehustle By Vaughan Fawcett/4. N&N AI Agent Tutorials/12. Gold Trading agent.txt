@@ -1,0 +1,289 @@
+# language=en
+# probability=0.9990
+
+So I've just built this gold expert agent that can give you a full trade suggestion in under a
+minute. Now I made this thing because I've been trading gold for like eight years now and I
+thought you know what if I could just put my exact strategy into a agent that would just do it for
+all for me. So first I'm going to show you you know how it actually works what it looks like
+and I'm going to show you how to build this thing from scratch. So by the end of this video you will
+have this thing ready to use and ready to give you trade suggestions whenever you want and this
+thing is absolutely amazing because it does so much analysis that would take you so long to do
+on your own and would take so much practice and so much time. So this thing is absolutely amazing
+so I'm just going to jump in and show you the demo. So the way this works is we would import
+you know a symbol we're looking at we're going to be using gold because this is trained for gold
+which would be XAUUSD and we're using telegram as the trigger so whenever you send a message
+to this bot on telegram that's going to send it to the agent. So you just put the symbol in for
+gold which is XAUUSD we send it and then what it does is it goes and
+grabs the last 100 candlesticks for the 15 minute charts for gold and I'll show you what they are in
+a second and then grabs the last 100 candlesticks the one minute chart the one hour chart and then
+the four hour chart. So if you don't know what candlesticks are we go on trading view. So
+candlesticks are basically these green and red things you can see on a trading graph so these
+represent different time frames it shows the high price and the low price within a certain time
+frame so we're grabbing these from all different time frames because essentially this gives us
+a better view of the market because we can see different structures
+forming and different patterns forming at different time points so it might look you know
+like a bullish market if you're looking at the 15 minute charts but if we look at the four hour chart
+then it might be bearish so you know looking at all the different time frames allows us to get a
+full analysis of the market but you know to go one step even further we've also added in new
+sentiment analysis so what this means is it's going to use perplexity which we haven't used
+that before and basically instead of just using you know one source of data for trading say like
+trading view or some sort of trading forum we can scan the whole internet
+for any news on gold and we can then run sentiment analysis on this and then this is going to combine
+this with the candlestick data inside our expert agent here and i'm going to give you the exact
+prompt for this which then spits out a trade position for us to enter so this thing is so
+powerful and i've tested this thing i can't exactly say you know the exact figures of how
+good it is but it's pretty good and because youtube won't allow it but you know this thing
+is definitely profitable so let's just jump in i'm going to show you how to build this thing from scratch
+so the first thing we need to add is the telegram trigger so we just press first step we're going
+to type in telegram and then we're going to do on message so this means so whenever we send a message
+on telegram just like this then it's going to trigger the agent and then i'm not going to do
+the tutorial on this on how to connect your telegram account but all you do is you go to
+telegram you go to this search bar here you type slash bot father and you can create your own
+telegram bot like this where i've just called it gold expert it's going to give you a chat it's
+going to give you a key and then that's how you connect your telegram account here so you would
+put that token in here and you would just use this same url here and then that's going to connect your
+telegram account but i've already got mine connected so we're going to leave that as it is
+then next we're going to add a http request now these are what go and grab the data and
+the website we're going to be grabbing the data from is completely free i always like to
+use free apis don't pay for anything with this system and the first one we're going to do is the
+15 minute chart so it's going to call this so we're going to rename this here we're going to
+call it 15 min and we're going to leave this method as get because it's going to go and grab
+the data and the url we're going to use so i'm going to show you the website that we're using
+for the data is called 12data so let's have a little look here so this is the website so this
+has like loads of currency pairs forex pairs stock simple like that now this is free to sign up and
+get an api key so all you need to do is go to this 12data.com make an account and then in your
+dashboard you'll see a section that says api keys you're going to copy that key i'm going to need
+it in a minute but i'm just going to give you the url so you don't need to you know go and look for
+this shirt i'm going to give you it now so the url you're going to put in here is
+this is that url so take a screenshot i'll open the box up so you can get it so it's api 12 there
+and it's just this end point and the end point meaning you know what web page is actually going
+to on 12 data it's going to be the time series so this is where we get the candlestick data
+so you're going to put that as a url and i'm going to send some query parameters now
+your query parameters are basically just what type of information we want to grab from the website so
+how many candlesticks you know what type of time frame so we're doing the 15 minute you know what
+symbol to look for so you're basically we're just querying so if you imagine queries question
+we're asking the question of what we're actually looking for so that's how i remember it so we're
+going to toggle this query parameters on i'm just going to put symbol you're going to type symbol
+like that and now we can actually execute this workflow to actually get some data pulling
+through so let's just test it first off so we go back here and now i've connected it to the same
+chart just for you know simplicity instead of making another bot so i'm just going to put xau
+usd and then we should get some data coming through now i think that's the wrong telegram
+account so let's go and switch that telegram account one second so let's switch that back
+to telegram one and then we'll execute it again and there we go we've got some data coming through
+so basically what we need is we're going to find this text here and we're going to drag this
+into this box here because that is our symbol you know the text equals our symbol because we're
+only ever going to be inputting a symbol onto telegram so we're going to drag that in here like
+that we're going to add another parameter here and this is going to be interval like this and this is
+just the time frame we're going for so we're just going to put 15 min and then we're going to add
+port size like that and we're going to go for the last 100 candlesticks now you can use as many as
+you want but for this example i'm just going to use 100 because i think that's enough considering
+we're looking at like four different time frames and then the next parameter is going to be our api
+key so i'm going to skip this bit i'm going to so i'm going to show you how to put it and that
+you know you're going to get your api key from this 12 data here so in this section i'm just
+going to put api key and then you would put your api key in here that you've got from 12 data so
+i'm going to put mine in i'm going to click out of this so you can't steal it you can put api key
+random number for now i'm going to change this afterwards so just so everyone doesn't steal it
+because i can't be bothered you know to go and refresh my api key now this is the easy bit so
+what we can do now now that we've set this one up correctly we can just duplicate this one of four
+times so we're going to duplicate so we command c and then we can just copy and paste it so we
+got four of them and now we have four of them and now all we need to change between these these
+http requests is the actual time frame so that's the only thing we need to change so we're going
+to call this one
+the and the name of them of course we also call this the one min and then we just go down to where
+the interval is and we just change this to one min and everything else stays the same
+so let's change that to one min i'm going to connect that one up one h this is going to be
+the one hour one so we'll change that to one h or one hour like that and then we change the actual
+value to one h because that's how it's represented on the website so not one hour it's put as one h
+just like that
+and then we're going to add the four hour now the four hour gives us like the bird's eye view
+of everything so this gives us you know a picture of like overall market direction whereas the you
+know the the shorter time frames actually give us a place to actually enter out if that makes sense
+so i'm going to go in and change this to 4h just like that and then i'm just going to put
+all my bi keys in and then we're going to move on to the next step and then all we're going to do
+is just connect these up just like this and now because we've got like four different data sources
+to each of these we now need to merge them into one data set because we can't read these four
+different candlesticks at once well the agent can't we need to put it into one data set that
+can just be fed into the agent so the next one we're going to add is a merge node and what we're
+going to do is we're going to change this to four because we have four inputs coming in and then
+again we're just going to connect these up so we disconnect this one i'm going to connect input one
+input three and then input four and then if you imagine a bit like the u comes after the q in the
+english language we need to add an
+aggregate so whenever we have a merge we usually want to have an aggregate afterwards this is just
+to clean the data up and put it into something that's actually readable for the agent so it's
+going to type in aggregate and it does as it says there it's going to combine them into it's going
+to combine all item data into a single list for us so we can leave that as it is connect that up
+and then we're going to add a code node now don't get scared by code node these are super simple
+and i actually use chat gpt to write the code for this so we're going to do the javascript one and
+all this does is help label the candles because you know right now we've got all the different
+candles coming in and the agent doesn't really know what time frames they are so this just puts
+all the data under one data set called all candles as you can see here so it's got you know all the
+data sets but they're all going to come through under one candle data set so that's all that's
+for just to clean the data up a little bit don't need to worry about it too much and now we need
+to actually add the part of the agent that does the new sentiment analysis so you know important
+what's important in trading is you've obviously got your technical analysis which is
+really important to do so you've got your technical analysis which is really important to do so
+in the graph so this is what you know this part is essentially doing for us but we also need our
+fundamental analysis because news does have a big impact on whatever you're looking at on gold or
+trade in the economic situation of the world will affect your trade so it's important that we
+actually factor this in now it's going to be more heavily weighted towards the candlestick data but
+say you know around about like 30 of the analysis or the final trade position will be weighted on
+the actual new sentiment analysis so we're going to add a another node now so this is going to be
+perplexity and it's going to be a messenger model and basically we don't know what perplexity is
+it's like ai google you know with live search functions so it can get the latest live data from
+the whole of the internet and compile the research for us now you are going to need an api key from
+perplexity so you just type in perplexity api key on google it's going to walk you through the steps
+super simple it's going to give you a long code and that's basically how you connect your account
+here so we press edit you put your api key in here and it's as simple as that you're connected
+so the text and we're going to leave this as
+messenger model i'm going to leave the model as sonar and then the text we're going to put in
+is this so i'm going to give you this you just take a screenshot let me just open the box for you
+so basically it just says you are a financial news crawler your task is to search the entire
+internet news outlets economic calendars market commentary analysis reports central bank
+statements financial media and retrieve the most relevant and recent news findings on xa usd which
+is gold and it's basically going to rank these so it's going to give them high impact low impact
+central analysis bullish bearish or mixed and then it's going to do a
+full analysis on it so whether it's bullish the geo geopolitical tension inflation and everything
+that you'd want a news analyst to essentially look at and then it just says give me this as
+a json output so json is just a language that our agent's going to speak so it just makes it
+easier for it to understand and this is going to be a user prompt and that is it for this one it's
+going to do all the news analysis for us um we're just going to leave that as it is now we need to
+disconnect that that shouldn't be connected there this is going to be connected to the trigger so
+we're going to add a messenger model mode so this is going to be an open ai one we're going to do
+so we type open ai and then we're going to do a messenger model so it's this note under here
+connect your open ai account you know you should know how to do this already but if you don't
+go to platform.openai you're going to go to your billing section makes you got a little bit of
+credit on there um so you go to billing overview you have to log in first so it's this here
+platform.openai and then you're going to go to api keys and then you're going to create an api key
+here with this url and then it's going to connect your account for you super simple i'm not going to
+go over it in this model and then for this now you know it's important that you understand that
+this does use credits you have to put like ten dollars or less like you know six months or
+depending on how much you use this thing but what i like to do for the model now most people say
+i'll use a you know cost efficient one like 40 latest but if i'm trading i want the smartest
+model doing the analysis so i'm going to go with gpt 5.1 which is the smartest model we could
+possibly use and then the user prompt we're going to give it this prompt so take a screenshot of
+this so it's analyzed the following news articles with sentiment towards gold and then it's got you
+know title gold rises dollar weakens third minute in rate cut so just giving it an example essentially
+of what it's looking at and then we're going to add a system prompt so add a message we're going
+to change this to system and then we're going to give it this prompt and the difference between a
+user prompt is like you know what to do with the data versus you know this is your job if you
+imagine
+the system prompt is like this is your job this is who you are this is your personality so the
+system prompt we're going to give is you are financial news sentiment analysis engine and
+then we'd give it a sentiment score system so minus one one bearish very bearish neutral
+bullish and then it does sentiment label bearish neutral bullish and then it gives a short
+explanation of why it's picked these and the rules are only focused on what's likely to affect
+the specified instrument which is gold be concise structured and consistent and again we've just
+told it to return whatever it's saying in json
+so instead of us giving it you know normal human language text back it's going to give us it in
+json which is just a language that ai agents speak which is easy for them to understand so don't get
+too confused over that so we're going to rename this new sentiment analysis and then we just need
+to connect this up to the perplexity node here now because we've merged all these together we've
+aggregated them we've cleaned the data up just so it can be read but now we have these two separate
+outputs again so we've got the candlestick data that you know goes to here and then we've got
+the new sentiment analysis here and then we've got the new sentiment analysis here and then we've got
+the new sentiment analysis here so we need to add another merge node so we're going to add
+merge and it's going to be two inputs so we're just going to leave that as it is and then this
+is going to be input one here and we'll put this over here and then this is going to be input two
+and then as i said before we're going to need to add another aggregate node this is just to
+aggregate the two data sources so we merge them together so now on one input but we still have
+these two inputs under one node so we now need to put that into one aggregate data set so we're
+going to add an aggregate node and we're going to do this as all arguments in one single list
+and now we get to the fun bit so this is the thing that took me the longest at
+the entire agent but lucky for you you're gonna get this completely free
+and I'm gonna give you the whole thing and also you know if you can't be
+bothered building this thing I'm gonna give you the full thing so you can have
+it working with the end of it but you can't be bothered with this you can get
+the full downloadable template inside my school community so I'll leave the
+link below we can jump on live calls with me and I can help you fix your
+workflows I help you build things or if you just want to have a talk then you
+can join the community below so I'll leave the link super cheap cost like
+less than the price of lunch but let's get back on with it so the next one
+we're gonna add is the AI agent node so if you type in AI agent I'm gonna do
+define below and this is going to be our trading expert now this is the fun bit
+now this is the actual brains we've got all the data sources but this is thing
+that's actually gonna output the trade position to us so we can give it a chat
+model and we're gonna go with open AI chat model I'm gonna put this as 5.1
+mini we can use chapter chapter B T 5.1 we might need to change this layer if it
+doesn't let us and I'm pretty sure that's what I used in the last build
+and I'm gonna add this to the chat model and I'm gonna add this to the
+chat and then we're gonna give it a memory as well so we're gonna give it a
+simple memory and this context window here means that it just remembers the
+last five things we've said to it and we're gonna change we might need to
+change this later we're gonna get an error here but we'll have to run the
+workflow first and then what we're also gonna do is we're gonna give it a
+calculator because this is gonna allow us to actually work out so pips are what
+we measure like the stop loss and take profit stop loss is it'll cut you out
+the trade automatically you know if it hits a certain loss or the take profit
+it's gonna hit you out the trade you know automatically again and it hits the
+profit but these are numbers so we need to be able to you know accurately
+calculate these so we don't just want to rely on an LLM like chat GPT to work the
+numbers out I'm gonna give it a solid calculator tool so let's give it a
+calculator now we need to actually program the AI agent so this is the
+prompt you're gonna use now you're so lucky then give me this completely free
+there's something ages so she'd get perfect kept coming up with errors but
+you're gonna take a screenshot of this so that is up to that point and then
+I'll show you the second half so we go from for our structure to the
+pit model with some rules so if we go from there take a screenshot and then we
+go from four to there and then the entry logic to there and then it's gonna give
+us the trade so it's pretty long but you can take a few screenshots to get
+chat GPT to extract it so there's a full thing but basically what this is
+telling the agent to do is saying you've got the market price it's gonna work out
+the price of the calculator it's got the latest time because it needs to be
+quote unquote current and then if you look at this chart it's gonna show that
+it's gonna be happy but you can also see that the price goes a little bit
+backwards so that's what's going on right now you've got the candlestick data
+coming in so the 15-minute you know the the 1 minute the 1 hour the four-hour
+charts coming in and you've also got the data from the new sentiment analysis
+so it's telling it what data is got to work with and then saying you're an
+expert into an institutional exit you trader using HTF LTF alignment which is
+my strategy and then it's telling it how to wait it so you know 50% of the way it actually goes to the 4-hour 15 minutes at 50 minutes sorry 15% to the 15 minutes 30 to the one hour and basically just tells it how to actually do the actual share
+it and then also the way i calculate my trade so it's like 10 one pip equals you know sort of 10
+pips of the trade so you'll see what i mean when the trade's outputted basically just a full prompt
+on how to calculate take profits and everything like that and you know this saves me so much time
+because this is exactly what i would do manually normally because i've been trading for like over
+eight years now so i would have been doing this all on my own this thing is an absolute lifesaver
+so that's the user prompt and now we're going to add a system prompt so system message now again
+this is kind of like overkill but this just make sure that it works properly so i'll open this up
+for you and we're just again giving it a very similar prompt to the user prompt so that's up to
+there that's that bit if you want to take a screenshot and then that's the last bit as well
+so that is now done so now we just have one more node and we'll run it because you know you might
+come into a bug i might even come into a bug here even though i built this thing so we'll just
+make sure and fix it together because troubleshooting is an important part of agent
+building because
+even if I have something completely working I'll go download it send it to someone else and somehow
+they get a bug with it so it's important that you know how to fix these things so I'm going to show
+you how to do that but the last node we're going to add is a telegram node and it's going to do
+send a text message so it's going to be this one here and then you need to get your chat id so
+when you run the workflow we can actually go back so I'll show you how to get your chat id actually
+it's not the right telegram account I think it's telegram account one so we just execute this
+workflow and see what happens so that's not going to work so let's disconnect that first execute
+and then we're going to connect this while it's running so let's connect that back up and I'm
+going to test it so let's put xau usd and we should see this thing running so it's going through it now
+and now we can actually see our chat id so this is our chat id so in the telegram trigger here
+we just click the first one and then we want to go not this one up here we want to go to where
+it says
+chat and we want to grab this number here so we just copy this number
+so let's copy that there and then we're going to paste this in at the end
+so we're going to go to this and we're going to put chat id in here like that and now we need to
+actually wait for it to get response now this will error because we've got nothing in this text
+box so we're going to drag this in a second when it actually connects up so we come into some sort
+of error here okay so as I said before in the the memory node so we need to go to the simple memory
+and we just basically need to change this so we need to change the session id because we're not
+actually collecting so basically it's looking for a variable that we're not collecting so we need to
+change this so we're going to drag something else in we're going to drag symbol because we are
+collecting symbol so we just do define below and then we're going to put the key as symbol now this
+doesn't matter you can put anything in this box essentially so let's just rerun this
+so we're going to stop it let's just run this node again so we'll execute
+and then we should get some data outputted so I'm going to pause it set because this might it takes
+like a minute to do it so I'll catch up with you in a second okay so we've got some text come out
+but you know now we've got an error in the telegram node so all we need to do we've got
+the output all we need to do is drag this into the text box like that and then we're nearly done
+press execute and now we should have a trade position on telegram so let's have a look
+and there we go as easy as that so you know that's super simple saves you so much time
+super accurate
+way more accurate than you know if you're following signals or following trades off
+Instagram or something like that this is going to be way better than all these you know dodgy
+traders so have a play around this thing let me know what you think I use this thing myself
+it's just super valuable or as I said if you want the full downloadable template instead of
+actually building this thing yourself I'll leave my school community below so let me
+know in the comments what you want me to make next and thanks for watching

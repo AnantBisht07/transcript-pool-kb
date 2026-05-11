@@ -1,0 +1,359 @@
+# language=en
+# probability=0.9990
+
+So in this video I'm going to show you guys how to automate the entire process of creating
+faceless YouTube videos by introducing AI agents in your workflow. So first I'll show you the
+reference channel we're modeling and why it's even worth your time to do this. Then we'll build out
+an actual AI agent from scratch in order to generate scripts, images, and voiceovers all
+within a few clicks. We'll then take everything in CapCut and turn it into a finished project.
+Lastly I will show you a way to generate thumbnails with AI and provide you with
+multiple prompts for these thumbnails as well as the copy of the AI agent that I'm going to be
+building in this very video so you can have the opportunity to just plug it in anywhere and use
+it on your own. Today's video is truly special and you do want to watch it all the way through
+because the technology and the techniques I'll be showing you in this video are literally taking
+the world by storm so it is literally in your interest to have these skills to get the real
+advantage in this digital era. Now before we get into the actual video let me just show you a five
+second snippet of what we're going to create.
+Alright so now you've seen the demo clip let's immediately get into step number one and I'll
+begin by actually showing you the channel we're going to be modeling here and what are the
+numbers they're doing and you know things in that nature. So the channel we're modeling is
+called Mr. Nightmare. It is sort of an OG channel in the scary stories niche basically one of the
+oldest and most successful channels from that very niche. For instance if we go to social blade
+we can see they get around 15 million views per month. Now the income is estimated to be anywhere
+from 3k to 60k but in my humble opinion their rpm is around three to four dollars so they're easily
+pulling in around 35 to 40 thousand dollars from ad revenue every single month. And if we go over
+to their actual channel we can see them posting every three days or so and each of the videos
+gets anywhere from 500k views to around a million views on average which is absolutely insane given
+how much money they're making. And then you can either just edit the rest yourself as I'll show you
+or you can simply hire someone to edit for you in order to automate this 100%. Anyway now that you
+understand the opportunity a little better let's get into the actual course. So as I mentioned in
+the intro the script image generation and voiceovers for these scary stories were completely
+automated using AI and you're currently looking at the AI agent system that has the capacity to
+power channels like Mr. Nightmare. So to build this agent I used a tool called Make which is
+essential for automating faceless YouTube videos. So let's get started. So let's get started.
+So before we start building our scary stories automation workflow I have never even shown you
+this tool on my channel before. So in case you don't have an account just yet you can sign up
+using my link down below. Once you sign up with the link you have the free plan available to you.
+It gives you a thousand operations monthly. For context it'll definitely be enough for you to test
+this tool and create a few trial videos. While the free plan is great for starting out if you want to
+actually be able to use it at scale and publishing your videos every three days or so like Mr.
+Nightmare does.
+You'll need additional capacity. For that the core plan could work just fine which starts at around
+nine dollars a month. If you really value your time though you can check out the pro plan as well which
+prioritizes scenarios executions meaning your automations will just work faster in general.
+So again make sure to grab your free trial with my link down below and let's get into the actual
+building. So since I have never shown you this video creation approach on my channel ever I
+understand how it can be overwhelming to some of you guys. So to make this process easier to follow
+you'll need to deploy this agent and just watch it work and produce the files that we need. And once you
+understand the core concept of how this works we'll basically reverse engineer our way to building
+this agent out step by step. So without wasting any more of your time I'll just click on run once
+here at the bottom and let's watch this agent perform. So basically the way it works each of
+these units here these little bubbles if you will performs a particular function. So the very first
+one is the chat gpt agent that is configured to write a scary story script. Once the script is
+done it then sends it to this router which goes ahead and turns the script that chat gpt wrote
+into an actual google doc and then places it in your google drive. What happens afterwards is
+based on that script it then goes ahead and generates prompts for the images which chat gpt
+will need in order to create the actual images for our video. Okay as you can see this takes a
+few moments and it is currently configured to generate four images so as you can see it is
+just going to repeat this process over and over again until all the images are generated.
+Once they're done they'll be placed in a dropbox folder that you connected right here. Okay now
+stay with me here once the upper side of the automation is basically done performing the
+router at the start then sends the signal to the bottom side of the automation. What happens here
+is it takes our script and turns it into a voiceover using 11 labs apis and of course once
+it generates the voiceover it puts it to this dropbox folder on our behalf. I configured it to
+be the same folder as the images so you can then download everything at once. But anyway if you
+want this automation for yourself without having to build it all out you can actually click these
+dots right here and import a blueprint of this template. And to get the blueprint of this
+automation you can simply come over to my community once you do that head over to the
+tools section right here. Basically by the time this video is out I'll create this exact post
+you're seeing right now with the blueprint file attached. So all you got to do is just
+go in the community get the blueprint that way the link will be down below and then once you
+get the automation again just a reminder you can just simply import it into make and yeah you can
+have a ready to go plug and play automation just like that. But anyway don't worry if you actually
+wanted the step-by-step tutorial here it is I just you know gave you the option to have this
+blueprint downloaded. But yeah with that said let's actually start building this out from
+scratch. I'll show you every single step I'll explain you what I'm doing how I'm doing and what
+I'm doing so let's get into it. All right so to begin with how do I break this down and reverse
+engineer this automation. To begin with the first thing you need to do is you need to go here create
+a new scenario click right here on this plus icon and then open I mean add an open AI agent just like
+this. Then what you're going to do is you're going to scroll down and as you can see it offers tons
+of options and functions. But for this case for now we need this create a completion. Then what
+you're going to do is for me it says my open AI connection. But if your account is new you're
+going to have to connect open AI's API and the way you do that is you literally go and google
+open AI API. You go over here and you're basically going to generate a new key. I can even show you
+how to do that as well. So in your account go to dashboard right here and then in the bottom
+you'll click on that and then you will just go here in the right click on create new secret key
+name it whatever I mean I just I can name it make let's say and then just click on create secret key
+and that's your key just copy that and then you'll take it over to make and just paste that
+in. Once that's done that's what you will do afterwards you will create an agent select the
+chat completion. So now for the model you're going to go ahead and choose chat gpt 4.0 latest system
+it's just what I choose now. Here we need to basically choose two roles we need to add two
+already added a message but for you it's going to look like this. So go right here and click on this
+plus icon and basically add message one and then you can go ahead and immediately add message two
+because for this to work we will need to add two messages. So let's just go over to our previous
+automation it'll be easier to just copy the prompt but as you can see prompt number one we'll just
+copy that and head over right here and just paste it right here or first we're going to select a role
+and the role here is system and basically when you choose this role is I mean it's self-explanatory
+I guess you just define
+you tell chat gpt what it is really like what's the system configuration if you will and then the
+second role we're going to add is actually going to be the user and the context we're going to give
+here as well is basically the task like what chat gpt should actually do. So here as you can
+see we're telling it you're a professional hoarder writer specializing in psychological thrillers
+and blah blah so like we basically told it what that is and what it's capable of in a sense if
+that makes sense to you guys and in message two we're telling it what to do with the knowledge
+abilities that it was given so in this case we're telling it to write a scary story based around the
+American suburbs so another thing I did here is actually added the third role or a third message
+and the role I gave it here is the assistant and basically what assistant does is it gives sort of
+a context right it assists it gives the context about the whole thing we're doing here and what I
+did here to give it some context is I went to the Mr. Nightmares channel and I just clicked on the
+most random video from their channel and I clicked here on show transcript and I basically just
+extracted you know like the first paragraph and I just clicked on the most random video from their
+channel and I put it in right here and now it understands the context it has something to work
+with just like that we can now click on save and that part of the automation is basically done
+all right so after you're done building out this first element of the automation if we go back to
+take a look the next thing we need to build out is a router and you can think of it as something
+that really just signals to AI what to do or it rather ensures that AI does certain things in the
+order that you want it to do the certain things if it's overwhelming don't worry I'm about to show
+you literally right now how it works so let's go back to the first element of the automation and
+to begin with add a router to do that click right here on the plus sign so it kind of just you know
+extends this chat GPT agent and so to get the router there's a lot of apps here that you could
+add as you can see you just type in router or it's also here available here on the right side
+in the quick access menu and so right after we edit it as you can see it says right here first
+and second so basically yeah I mean it's very obvious that the top line is gonna be executed
+first and only after the automation at the top is finished it will then the signal basically goes
+back to the router and then it starts to run and then it starts to run again and then it starts to
+start working on the second line of your automation but router on its own doesn't really need any
+configuration so once you add it it's kind of done and let's immediately move on to the next step
+which is let's just add our Google Doc at this point so I'm going to click on the plus icon and
+type in the search doc and I'm going to choose the one that says create a document because
+essentially we're gonna you know make the automation create an actual brand new Google Doc
+file so the first thing you need to do is I already have my Gmail connected but you know if
+you're a new user you won't have anything connected
+click on add or you know just click somewhere to add a Google account and sign in with your account
+it's super straightforward so just do that and once you're done right here select your actual account
+that you're gonna add so the next thing you need to do obviously is just type in the name the name
+does not matter so I'll just put in you know test scary script and the next thing you need to do is
+you need to add the content now it's kind of fancy looking so I'm not gonna go in too much detail
+explaining why it's like that so basically what I did here is I just copied and you can do the same
+you can either you know copy it straight from the blueprint that I have in my
+activity or you can just pause the video and type that in exactly and basically what it does it
+basically makes sure that the script is formatted in a certain way that's it because otherwise chat
+GPT will just spit out like unformatted text but that way it's gonna look nice and clean divided
+in paragraphs so the next thing you need to do is you need to add a folder and so the way you do
+that is very straightforward just click right here and add a folder you obviously have to go in
+advance to your Google Drive and create the actual folder so just in case you don't know that you
+just go literally to your Google Drive click on new new folder just name it whatever and then
+that's it you don't need to do anything else because you did connect your account so just you
+know make sure it's the page is refreshed and whatnot and then you're gonna see your folder
+right here so just click on that and that's it just click on save at this point and before you
+click on save and exit this out you actually want to select to show advanced settings and
+make sure that selected as no in both insert the header and insert a footer with all that said
+just click on save and the create a document part of this automation is now officially done so the
+next step here is to add an iterator so the way you do that is you go right here click on plus
+one and just type in iterator you're gonna find it right here and now you're gonna need an array or
+a function if you so you can just go back here and copy this one if you have the Blueprint if not you
+can also just pause the video and make sure you have the exact same function typed in and what it
+does is it also basically helps to break our script into paragraphs or that's exactly what it does is
+it breaks our script into paragraphs to ensure it's looking nice and organized it's really all
+it does so with that said just click on save and the iterator is done so the next step in our
+next step is to add the our
+and the model I'm going to select for this one is called GPT 4 0 1 2 5 preview so just click on that
+one and have it selected now we do need to add a message so I'll go in here and the role we're
+going to choose here is going to be the user and the text context to make it easier I'll just you
+literally just either screenshot and you know copy this over to your own automation or grab the
+blueprint from my community to make it easier for you but basically i'm going to go back here and
+just paste it like that now there is one more important thing that you need to keep in mind
+basically these numbers like each agent is going to have a number assigned to it the thing is that
+if you're going to straight up copy like if you're just watching this video you're going to type in
+the same thing you need to consider the number of the agent that you're connecting to here and
+basically in here i'm trying to connect the iterator so what i can do is i can just go in
+here and click on value and it's going to add the right bracket into the function does that make
+sense i hope it does and once you configure it just like that you can then scroll down you can
+turn on the advanced settings here at the bottom and you can just make sure that the temperature
+is set at one top p is set at one and number is set at one and everything else is disabled and
+yeah if that's the case then click on save and this part of the automation is also done so we're
+almost done building out the top line of this automation and so the two remaining things that
+we need to basically build out in our automation is the
+image
+generating element and the place for our images to be stored so let's start by adding the image
+generating gpt which is dally so to add that just in search type in image you're going to see this
+one that says generate an image so click on that then for the model here you can choose dally 3
+since it's the more advanced one that open ai offers and then as far as the prompt i'm just
+going to go back and copy our prompt that we used here now this one is basically connected to the
+previous one because as you can see in the prompt we're adding the value 35 result and this one is
+here we're going to paste our prompt we will delete this function right here and yeah to state the
+obvious similarly to the previous automation it's going to now be taken into consideration the
+results of you know number six which is this number six so i hope this by far makes sense to
+you guys now we do need to configure some advanced settings for this one so the first thing we need
+to do is we need to configure the resolution now it's a bit tricky and usually it's the other way
+around where you work with images but basically to have it generated vertically you actually need
+to select this one at the bottom and if you want a horizontal one you need to select this one at the
+bottom and if you want a horizontal image you need to select this one usually it's the other way
+around so that's why i'm really emphasizing it like that but yeah that's what you need to select
+in order to get those horizontal images now the quality obviously keep it at hd unless you want
+to have a low quality image you choose standard otherwise keep it hd keep it a vivid image file
+those settings are all right just make sure you change that from basically 1024 to 1024 to this
+one over here it's just super crucial with all that said click on save so basically what we need
+to do now to finish out the top you know layer of this automation is we need to add the dropbox
+file aka the place where all the images are going to go to so basically type in drop and select here
+upload a file and similarly to google drive you're going to have to connect your account do that once
+you do that you need to select your folder now i recommend you to actually go into your dropbox
+and create an actual folder for this experiment just to have everything organized in one place
+so i did exactly that so i'm going to click here and add a scary story folder now make sure this
+one is selected which is openai chat gpt whisper like not the map and click on save that's it
+the top layer is officially done so now let's start building out our voiceover and so right
+here what we need to do is we need to click on the plus icon and we need to search up 11 labs
+and once you search it up you need to select right here create a speech synthesis now for
+that you're going to need an 11 labs account as you can see i already have mine connected
+now to have to connect one basically you need to go to 11 labs if you don't have an account with
+11 labs as well i'm going to link it down below it is a paid tool i believe so to actually use
+its apis you're going to have to pay for it regardless so you might as well use my link
+down below once you do all that sign up for your account blah blah you're going to go to 11 labs
+and in the bottom left corner you're going to click on your profile and then you're going to go
+here to api keys so then you just click on create api key you name it whatever let's say make voice
+and click on create then go ahead and copy this key and then once you add your 11 labs to make
+simply paste this api key right here click on save i'm not going to click it because i already have
+mine connected but then that's it once you click save it's going to look exactly like it's looking
+like this so i'm going to click save and then for voice you're going to select the voice now here
+you can't really hear the voice you're selecting so i'm going to choose a random one for this
+example and so just then spend some time here scrolling through those voiceovers actually
+listen through them you know choose the one you like let's just say randomly you know for example
+i like this david voice so i'm going to go back here in the voice and just type in david and i'm
+going to choose this one and then for the voice model i recommend you to use 11 english v2 it's
+the same exact model that i used for my ai guy voiceover you know my voice is going to be a little bit
+know in the videos where i have ai voice that's the model i always use so it's the best one in
+my opinion now as for the text we actually you know we're not giving it any text but what we're
+going to do is similarly to like the top line in this automation we're going to implement the same
+concept in this case we're basically deploying the results of the automations or you know sequences
+that happened before so in this case we're deploying the results of the agent number one
+basically the very beginning where we made the script the very script that was made is going to
+be deployed to 11 labs now let me just click on result so to do that to do everything i've been
+saying so far click right here on result and make sure it's one right now for the stability you can
+play around so for example you can put in number values you can see on the right side here it gives
+you these values and that's what you can work with so for example you want stability to be at 95
+so you go in here and you put it at 95 all right you get the point i'm just going to keep it at
+default and i recommend you to actually keep things at default as well just give it a generation
+see how it turns out and then based on that you start tweaking your settings otherwise there are
+no fancy settings needed for this one really so just click on save and that part is done basically
+now all we need to do is we need to connect the dropbox we needed to upload a file to our dropbox
+so let's do exactly that i'm going to choose the same exact folder where our images are going to go
+to so basically once the automation is executed everything is going to end up in the very same
+folder so you can just grab everything at once and you know do whatever you want with it and yeah
+click on save our automation is done let's just make sure that everything is done and then we're
+going to make sure it works it runs so click on run once all right so now we can see this agent
+actually is doing the work it's currently generating an image it's going to be quite a
+time-consuming process really is going to take probably like two three minutes so i'll be right
+back once all that is done so as we can see this thing is now done running everything is green which
+means everything worked well without any mistake let's ensure that everything truly worked so if
+we go to the google drive first of all that's the folder which i told it to place the script in and
+as you can see here's our script looking like that and if we
+go back out to our dropbox these are the images that we managed to generate looking like that
+and obviously here's the 11 labs voiceover let's give it a quick listen the street lights flickered
+in the distance casting long skeletal shadows across the street so everything is now ready
+for us to go ahead and put it all together in capcom so basically before we even go into capcom
+and start editing let's figure out what's the game here how do they edit their videos to begin with
+so as we can see they just have b-roll static and there's always movements either on the screen
+or like the shots is sometimes a little bit shaky i know for a fact that is how it is in some of
+their videos so as you can see there's some kind of emotion happening all the time there's like very
+light transitions that are fading into each other right so that's kind of the vibe here very
+minimalistic editing you know little to no editing truly and yeah that's just how they do it so
+to get started let's go to capcom i'm gonna go ahead exit out and create a new project file and
+to begin with you obviously need to go ahead to your dropbox select all the elements that we
+did for this video and then go ahead and download them just like so once everything is downloaded
+just go ahead and import it into cap cut now you could place it on the timeline so i'll just do
+that and yeah begin by placing your images on the timeline now if you are making longer videos
+which you should you should make more than four images i just made four for demonstrational
+purposes so basically first of all i'm going to cut off this unnecessary voiceover since it is
+like a demo video but again you want to be making longer videos for this purpose you know their
+videos on average are what like 20 minutes 30 minutes or so and then you can just go ahead and
+go ahead and create a new one so yeah that's kind of the meta currently on youtube just making these
+20 to 30 minute videos at the very least uh but yeah i don't need that much for demonstrations so
+yeah basically at this point i want to add two effects and i personally kind of learned these
+effects after all the edits i've done and i truly believe that those two effects are gonna do amazing
+here all right so the first one is called pendulum just search up pendulum and throw it on the
+timeline just like so and extend it all right so as you can see it adds this shakiness motion right
+so let's actually play it and see how it goes so let's go ahead and go ahead and go ahead and go ahead and
+see how it looks but by default settings it looks bad like it looks awful it makes me almost feel
+sick just looking at this screen so we of course we need to fix that so select the effects and now
+on the right side just start decreasing all these values like tremendous have them barely present at
+all so around 10 maybe just below 10 and just see how it looks i can't remember top of my head
+what's a good setting it seems like it's the good maybe just make it slightly faster it's really up
+to your preference of course there is no right or wrong here it's all art if you will but that's
+kind of the vibe that's kind of the setting so once you get that done once you get that dialed
+the next effect when you're going to need is called noise now there is a bunch of them so
+i think noise 2 is the better one so we can just go ahead and drop it right here just like so so
+we can also with that set try different noise effects just to see which one is going to look
+best i think black noise is actually looking better here because this noise 2 is kind of low
+key a bit overwhelming at least in my opinion those white little dots are just not matching
+the vibe here since it is a scary story we want it to be like darker you know
+so the black noise i think here is going to be just perfect now for the next step how can we enhance
+it even more so you know in the video we were watching just now together they had those smooth
+transitions between the shots and so i might as well show you guys how to do that so you go to
+transitions and you type in mix and you drag you know the mix transition between the shots so it's
+a very clean sort of minimalistic looking transition we can take a look at it together
+so you can see the shots are sort of fading into each other another cool one very also like
+transition it's called black fade so we can drop it here also if you want to just apply a single
+transition to the whole video at once without having to actually drag them individually just
+go ahead and select one of the transitions and then simply click on apply to all here in the
+right yeah that same transition is going to be applied everywhere now as for last touch little
+element finesse in this whole thing we can add color adjustment and one of my favorite effects
+it's called vignette it's truly awesome so if i crank it up all the way you can see it as
+those dark edges and i truly love this feature so i think we can just you know increase it to around
+20 to add those dark edges you know scary vibe and whatnot and maybe decrease the brightness or it's
+called here exposure just slightly like minus eight and now it's really like dark looking
+mysterious maybe increase saturation just slightly just to bring up the colors maybe also play around
+contrast but that's really you know that's not that significant it's not that important but yeah
+that's kind of how you assemble these videos it's basically done you could add music if you want to
+use some royalty-free music that's what i personally like to do and then you can add
+music if you want to use music that's what i personally use in my videos and i suggest you
+use royalty-free music as well because that way you will never have to worry about getting a
+copyright strike if you want to check out epidemic sound and get my free trial here you can do so
+so once you are inside of epidemic sound you can go in and search something like scary and whatnot
+and just listen through some of these options i guess it sounds good enough but you know you
+really don't need to go far with this just download whatever sounds scary enough so then go throw it in
+and cap cut now one thing i definitely recommend you to do is to always bring out the volume of the
+voice over to around positive two and then you're good to go so i'm going to go ahead and add some
+and you want to decrease the volume of the music to around negative 20 i want to say maybe 25 really
+depends on the song and how loud it actually is because some songs have different volumes basically
+and then you want to cut off the beginning of the song as you just saw me do because typically you
+don't want to leave in this build up you know like some songs have build up to them so the actual
+music starts kind of later on within the song so you want to cut that off because you know you want
+to engage the viewers immediately you want to hook them in both visually and with their ears as well
+it's super important
+so that is why you want to cut this off towards the beginning and cut this off at the end as well
+and then you could add auto captions if you chose to you would go to text right here and then you
+click on i believe it'll be in advanced and then you add auto captions just click on generate i
+don't want to add them and i don't see the point so yeah then you just export your video and you
+are ready to go now in order to actually logically finish this video creation process we need a
+thumbnail and so let me actually show you real quick how you can generate a thumbnail using ai
+for free so to do that i'm going to use ideagram now it is
+like you can't pay money here but you don't need to they offer free credits and yeah it's just kind
+of enough if you're gonna post three videos a week which is a lot it's still enough because these
+credits as you can see refresh per week so truly you can use this tool for free and then below this
+video in the description i'm gonna link this exact text prompt so you can either just you know pause
+the video and type it in yourself if you want to or again just copy it from the description down
+below and yeah that's the prompt that will create a thumbnail for your video and here on the right you
+can also just go back and do that you're gonna have to go to typical settings and you can actually
+set it up for this thing by using the image design trick that's the magic trick and then in that
+tutorial i'm going to demonstrate it more what do you need to configure to make sure is the aspect
+ratio is selected as 16 by 9 magic prompt you can also turn that on so that the tool can actually
+enhance your prompt using ai and after your settings are configured just uh click on generate
+give it a few moments so it's been a few moments and the images are ready and as you can see they
+came out looking pretty cool and honestly you could use that you could literally just download
+that and adjust the settings to fit your content in your contentência or you can maybe tweak the if you're
+and use it for a thumbnail or you can maybe tweak the if you're prompt and get it right as you wish or
+gonna use the same exact prompt for every video so you could give this prompt to chat gpt and tell
+it to give you multiple variations or you can paste this prompt into chat gpt and then paste
+you know the title of the new video that you're making and be like hey you tailor this prompt to
+the title of this video that i'm making so that it's you know the thumbnail is gonna match the
+context something like that all right guys and that's all i have for today thank you for watching
+this video all the way through let me know if you like this format because the format of this video
+is not typical for my channel so do let me know in the comments if you liked it or not and in
+general remember if you want to just get a template of this automation you can simply go to my
+community to the tools section and grab it right there and you might as well check out my community
+while you add it and with all that said i'll see you in the next one the street lights flickered
+in the distance casting long skeletal shadows across the street sarah sat on her porch the
+quiet hum of the suburban night settling around her like a heavy blanket from the corner of her
+eye she noticed the silhouette of a figure standing motionless near the mailbox at the end of the
+driveway she blinked
+you

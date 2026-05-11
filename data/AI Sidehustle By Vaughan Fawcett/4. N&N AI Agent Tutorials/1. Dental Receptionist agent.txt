@@ -1,0 +1,260 @@
+# language=en
+# probability=0.9897
+
+Hi there, just wondering if I could book an appointment for a general consultation?
+Good morning, absolutely. I can help you with that. To book your general dental consultation,
+could you please provide your full name and what day and time you were hoping for?
+Yes, my name is Vaughan Fawcett and I was thinking maybe 1pm on Wednesday.
+Okay, Vaughan Fawcett, just to confirm, you're looking to book a general dental consultation
+for Wednesday at 1pm. Could you also provide me with your phone number so we can confirm the
+booking? Yeah, my phone number is 0759. Brilliant, Vaughan. So that's Vaughan Fawcett,
+phone number 078953334559, general consultation for Wednesday at 1pm. Let me just confirm that
+for you. Perfect, Vaughan. I have now booked you in for a general dental consultation on Wednesday
+at 1pm. We will see you then and if you have any questions before then, please give us a ring.
+Yeah, just one question. Where actually is it, the clinic? Because I've never been before.
+Of course, we are located in the heart of Liverpool, one shopping complex,
+at one of Kenyon Steps, Liverpool, L13DF. We're in the One Park West building opposite the Hilton
+Hotel and next to Bourget Restaurant. It's easy to park in the Liverpool One Underground car park
+and we're only about 200 metres from James Street train station. Does that help?
+Yeah, that's fine. Cheers, mate. You're very welcome, Vaughan. We look forward to seeing you
+on Wednesday. So there you have it. So this thing can be sold for thousands of dental clinics and
+in the next video, I'm actually going to sell this thing. But right now, I just wanted to show
+you how to build this thing from scratch as a complete beginner.
+Like you, you know, I was completely new to NAN, you know, just a few months ago and now I'm able
+to build things like this simply by, well, I'm not going to say by watching tutorials of other people
+because I actually didn't learn too much from that because I use a lot of language. I don't
+really know how to use, but I'd actually use ChatGPT to help me build this. But today you've
+got me, so you don't need a robot. You've got me sitting here to show you how to build this
+full thing. So let's jump in. This works in a simple way. So it has a webhook. So if you've
+been looking at NAN agents, you've probably seen a webhook. So if you've been looking at NAN agents,
+and all this is, is a URL, which basically sends data to a NAN where we can collect bits of data
+from the conversation that will happen with 11 Labs. So first off, let's go to 11 Labs and
+actually build this agent. And then once you're in the 11 Labs dashboard, you want to go to this
+conversational AI here. You want to go to agents. And if you didn't realise, that agent actually
+has the voice of me, but only from like a 10 second clip of audio. So it's kind of like a weird
+Australian version of me, but it's actually a little bit unsettling too, because it's so
+accurate in some parts. And I think, you know, that actually does sound quite a bit like me. It's
+just certain subtleties within the voice. But yeah, let's build this thing. Sorry, I'm diverging. So
+you want to go to agents, and then you want to go to create new agent, and then it would take you
+to this setup. So the prompt I've used here, and I can provide this, or you could just screenshot it
+and copy and paste it. But I just said, basically, I hope I don't get sued actually by Smileworks.
+Hopefully not. They might probably tell me to take this video down. But actually, it's a free
+shout out for them.
+Go to Smileworks, Liverpool. I'm not affiliated. I just use them as an example. But basically,
+it said, you're a friendly professional dental receptionist, blah, blah, blah. You know,
+send them as Jason, field, date, time. I should probably provide you this, because it's a little
+bit complicated. And then the most important part of this, and this is where it gets a little bit
+tricky, but I'm going to make it very simple for you. And what I actually did with this agent as
+well, is I went to Manus AI. If you haven't heard of Manus, it is the best AI tool I've ever used.
+It's a general agent, so it can just do research, everything for you. Basically, what you're going to
+do is give it the website of, you know, example you want to use, or a clinic you want to use, if it's
+an actual client. You're going to say, I want you to scrape this website of data and create a
+knowledge base for my AI agent. So this is what I did with this one. I just literally give them
+the website of the dental clinic here, and said, I want you to scrape it. It then gave me a PDF file,
+which you can upload as a knowledge base into the, into 11 Labs. And this is, it's just going to know
+everything about this. So I'm going to go ahead and do that. And I'm going to go ahead and do that.
+And now we do the tricky bit. So this is a bit that took me a lot of going back and forth
+with NEM. But basically, we need to go back to NEM. We need to, in this webhook node, I should
+probably start this fresh. I don't want to delete this. It's so beautiful. So I'll just
+start again. So we're going to go to new personal. We're going to add a webhook node. So, and this
+URL here is what we need for 11 Labs. So we need to copy this. We need to go back to 11 Labs. I'm
+probably, I probably should just start this fresh as well and show you. It won't have, well, I could
+just copy and paste it over. Let me just duplicate this. So just for the purpose of the video, I'm
+not trying to cheat, but, you know, it would take me a while to keep copying and pasting. So,
+so we go to new agents. Let's go back, agent, new agents. I'm just going to start from scratch as
+if we were doing it with you. So we're going to go blank template, create agent. I'm going to
+call this demo. And we're just going to leave that as it is. The voice, we can actually change
+the voice here, who we got, Eric. Let's have a little listen to Eric. That'll do. And then we
+are going to go back to the agent. And then the first message, you're going to say, hi, how can I
+help you? This really doesn't matter too much. And then this prompt is something we can engine it.
+I'm just going to give you this because, you know, it took me a little bit of playing with. So I'm
+just going to copy and paste this over. And all this does is basically, it gives a personality to
+when the user books an appointment, your task to understand the full request, extract these
+details, date, time, service name. If you're unclear, follow up questions, blah, blah, blah.
+So we're just going to copy and paste this in. And then it has all the services and everything
+like that. So you can give this file to chat GPT. And then it's going to create this prompt
+for you. So that's the best thing I would suggest to do. But for the purpose of this video,
+I'm just going to copy and paste this in because, you know, it's pretty self-explanatory. Put the
+data in chat GPT, ask it to build your prompt, tell them what the agent's doing. And it's going
+to give you the perfect prompt for it. So I'm just going to go to my little second one here,
+copy and paste this. And then what we need to do, the way we can see here is the data that we're
+collecting from this conversation is date, time, you know, the service, what type of it, you know,
+appointment they're actually looking to book. So this is what we need to collect in these
+parameters here. So next we need to actually add the variables that this thing's going to collect
+from the conversation. So first of all, we need to change this to post because this means that
+then using the webhook, it's going to send it to NEN. So if we go back to our NEN, we get this
+webhook, go back to NEN. I'm just going to close this one off because it's confusing me now.
+Put this URL in here and call this NEN. And this is going to call this tool to book a point
+in. And then we're going to give it a header and we're going to call this content type,
+just like that. I'm going to change this to value.
+This is just so it knows what sort of format is coming in. Don't worry about this too much.
+I don't fully understand it myself, but I know we need to do this. We don't have to, but, you know,
+it helps. And then we need to enable body parameters. So these are important. So this is how it's
+going to actually grab the data that we say in the conversation. So the date, the time, what service
+we're looking at, and it's going to give this to NEN to book in. So I'm just going to say
+this is the data to
+and we're going to press add property here. I'm going to leave this as string. We're going to call
+this user name. I'm going to change this to a dynamic variable. A dynamic variable just means
+that obviously it will change depending on who's speaking to it, because it's going to be a
+different person every time booking an appointment. And then we're going to just call this username
+again. We're going to add a new property string. We're going to call this service. I'm going to
+change that to dynamic variable.
+Service again. Add property. And this one is going to be date. Add another one for time separate.
+And then we just need to give it some test variables to actually send through to NEN. So we're going to add these tools.
+We're going to press save. And that thing should be working now. So we're going to go back to the agent.
+And now we need to pull some variables through or some queries through. So we're going to leave this as non authentication.
+We're going to leave this as immediately. And now we're going to test this. We're going to listen for test events.
+We're going to go back to NEN.
+We're going to go back to our agent. I'm going to test this agent. And before we run this test, we need to make sure this is on post.
+So this needs to match what it is inside Eleven Labs. So we're just going to test this and pull some data through so we can actually build the rest of the workflow now.
+So listen for test events.
+Hello.
+Good morning, SmileWorks Liverpool. This is Sarah speaking. How can I help you today?
+Hi, Sarah. I would like to book an appointment.
+Absolutely. I can help you with that. To book your appointment, could you please provide me with your name, the service you're interested in, and what day and time you're going to be able to book an appointment for?
+Absolutely. I can help you with that. To book your appointment, could you please provide me with your name, the service you're interested in, and what day and time you're going to be able to book an appointment for?
+Yes. My name is Vaughan Fawcett. I'm interested in the teeth whitening. And I'm thinking 1 p.m. next Wednesday.
+Okay, Vaughan. That's great. Just to confirm, you'd like to book a teeth whitening appointment for next Wednesday at 1 p.m. Is that correct?
+Yes.
+And just to clarify, by next... Okay, perfect. Check that for you. Is that next Wednesday, the 29th of May?
+It is, yes.
+Perfect, Vaughan. I've booked you in for a teeth whitening appointment on Wednesday, May 29th at 1 p.m.
+Great.
+Great. Thank you.
+Right. Okay. He can go, Sarah, with a male voice, but it'll do for now.
+So, as you can see here, it's now pulled through some data. So, we now have headers such as...
+So, we should... So, we're getting some data, which, you know, is what we need for now.
+So, here we go. We've got the service, date, username, and time, which is what we need for the agent.
+So, we can add the agent node now.
+And we don't have a user chat input.
+So, we're just going to define this below.
+I'm going to leave this as a tools agent.
+And we're going to say, you are a helpful agent.
+You are a help.
+And the prompt we're going to use, I'm just going to...
+I'm going to provide this for you below, so you don't have to write this out.
+But I'm just going to go back to my old agent and copy and paste it from here.
+And this is the prompt we're using.
+So, please create a polite confirmation message for this appointment.
+So, this is how we want to confirm that...
+So, you've actually got the data.
+And then all I did was drag these in.
+So, you'll see in a minute when we go to this, we're going to copy and paste that in here.
+And I will provide the full JSON template for this if you want.
+You want to just cheat code, but I do recommend building this on your own.
+And then these are going to need to be dragged over from here in a second.
+But then we're just going to add another option.
+And this is the system message.
+So, this is what the agent knows how to actually do.
+So, this is the prompt that I actually wrote for it.
+So, you are a helpful, reliable booking assistant.
+Your task is to create appointments in the Google Calendar using the confirmation provided in incoming JSON.
+You have direct access to the Google Calendar.
+And then we just give it the information.
+So, we're just going to have to drag these in.
+So, where it says username, we're going to go down where it says name.
+I'm going to drag that in here.
+For some reason, it's not letting me work it.
+Wait there.
+So, go to expression.
+And then we're going to drag this username in here.
+And it's picking up these already.
+So, JSON.body.
+So, I think.
+So, it's a time.
+It's not actually picked.
+So, we need to change that one.
+If it's already green for you, then you don't need to do this.
+But I'm just showing you for the purpose of the demonstration.
+So, they all look fine to me.
+These ones might need redoing because they don't seem to be working.
+So, we're just going to change that username.
+So, drag this fresh one in.
+And then we're going to change the time here.
+So, let's take that time.
+And then we're just going to test this step and see what it comes up with.
+So, chat.
+So, we haven't given it a brain yet.
+So, we now need to give it a little brain.
+So, we're going to give it a...
+I like to use OpenAI for this.
+It doesn't really matter too much.
+And then we're going to give it a memory as well.
+So, we're going to give it a window buffer memory.
+And we're going to give it a context window of 10.
+Just so it can remember, you know, someone sort of messing about in the conversation and going back and forth.
+You might get a few old ladies who want to book in.
+Might get a little bit forgetful or, you know, a bit mixed up with what they want to book in.
+So, we're going to give it...
+A nice long memory.
+So, it can remember the last 10 things you said to it.
+And then the tool we're going to give it is the calendar tool.
+So, if you haven't already connected this in NAN, then all you need to do is you add your credentials here.
+I'm already connected, but you would need to sign in here and connect that up.
+And then we're going to leave this as expression.
+We're going to let the AI define by the model.
+Sorry, the calendar we're going to actually pick.
+So, this needs to be the right calendar.
+So, for whatever company you're working with, get access to the calendar.
+Do it by list.
+So, we're going to do fix by list.
+And then you should have the list here.
+So, I'm just going to use my standard calendar.
+And then we might need to change these in a minute.
+So, we're just going to leave that as that is for now.
+And we can actually let the model define this.
+So, we'll let the model define it.
+So, it's going to work out from the data that we get from the agent, you know, what to feed to this calendar.
+So, let's test this again and see what error comes up because there's definitely going to be an error.
+So, what it is, is it's saying it's in the window buffer memory.
+So, this is because this doesn't exist.
+We're not actually giving it a session ID.
+We're not collecting an ID from the 11 Labs conversation.
+So, we can use anything as this essentially.
+So, we're going to change this to define below.
+And our key is going to be username.
+So, we're going to identify each conversation based on the person's name.
+So, we would know, for example, this is the conversation with John Doe.
+This is a conversation with Vaughan Fawcett.
+So, we're just going to drag this username.
+So, it was just here.
+Drag it in.
+And now this thing should work.
+So, let's try it again.
+We test this agent.
+And there we go.
+It's pulling through.
+So, you know, it's as simple as that.
+You know, this thing's going to book into the calendar.
+Should we just double check?
+So, let's go to the Google Calendar.
+What was the date that we actually gave it?
+I can't actually remember.
+4th of November.
+So, let's have a little look on the 4th of November.
+So, it's quite a while away.
+November the 4th.
+And here we can see.
+So, it's booked this in.
+General consultation.
+As simple as that.
+So, this is.
+So powerful.
+It's such a simple thing.
+When you actually get someone to show you like this.
+The biggest issue I came across with this was the body parameters.
+But just know that, you know, you're just collecting username, date, time, service.
+And that's all you need.
+And this thing can be sold for thousands to dental clinics.
+Because, you know, someone, a receptionist.
+Not to take away their job or anything.
+But it can help them do a better job.
+They're getting paid £2,000 a month.
+You know, £1.7k a month.
+Whatever it is.
+You can charge a clinic £5 a month.
+Or you can charge them a one-off set-up fee of, you know, a few grand to do this thing.
+So, you know, I hope you guys enjoyed.
+If you want more videos like this, comment in the comments.
+And I'll make them for you.
+So, see you guys in the next one.

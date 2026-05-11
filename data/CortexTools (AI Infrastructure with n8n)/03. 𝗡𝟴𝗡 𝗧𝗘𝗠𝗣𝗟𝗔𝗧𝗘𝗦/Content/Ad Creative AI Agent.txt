@@ -1,0 +1,53 @@
+# language=en
+# probability=1.0000
+
+Okay, quick overview on the ad creative generator that we just released inside of the school
+community. Basically what this does is you can create daily ad creatives that get delivered to
+your Gmail inbox that you can start running inside of Facebook, inside of TikTok, and it's basically
+designed not just for physical products, but you can also use this to generate stuff for services,
+which is something that I've seen a lot of people request, are things like infographics,
+advertisements with text in them, and just things of that nature, which can be very,
+very helpful. And so that's what we built this AI agent basically to do. I'm going to give you
+guys a quick overview on how this whole thing works and how you can go about actually setting
+it up yourself. Make sure to download the template in the school community, import it into N8N. This
+is what you should see. And then there's just a few set of things that you have to take care of,
+which I'll show you how to do right now. So it's going to start with a form submission. This is
+going to be our trigger. This is what's actually going to start the automation. And basically on
+this form submission, you'll hit the test workflow.
+Or just bookmark this page here. And then once it's listening for the form,
+these are the questions that you will fill out. And basically it will give the actual chat GPT
+interface, or rather the model that we'll be using. It will give it the info that it needs
+to start generating your ad creative images. Basically you fill this out, head back over to
+N8N, and then you'll move into the image generation prompt feature. Now inside of this one,
+there's going to be two main things you want to worry about. The ad creative prompt,
+which is basically the image generation prompt. And then you'll move into the image generation
+basically going to be consistent of this. This is basically where you actually write out the prompt
+you want it to use. So it says, write a prompt for creating an ad creative based on this info.
+And then we have all the info that it's going to be pulled from the form submission that we just
+did. That way, all the info kind of exports over and we get everything inside of that, which is
+very helpful. Once you have that, then you want to hook up the actual chat model you'll be using.
+In this case, we're going to be using a open router chat model with GPT for a mini. It's cheap,
+it's very fast, and it gets,
+the image generation done. And it looks really, really good at the end of it. So that's kind of
+how we set it up there. Open router is very easy to set up. You just make an account with open
+router, grab your API key, plug it into this, and it's super simple. The most complicated thing
+you'll be doing is going to be this HTTP request, where you're basically going to be importing the
+curl command for chat GPT's image generation V1 model, which if you don't know how to import a
+command or how to go about doing that, I'll show you really quick.
+First things first, open a new tab, head over to openai.com, go into API platform, and then you
+should be able to be on the API platform. You'll hit the search button, look up image generation,
+or actually just say generate image rather. And then once we have that, it might not actually be
+that way. Let's do, we need to do image, create image, sorry. So look up create image, you hit
+the create image button, which will take you over to this page, where you'll then copy this
+curl command right here. You'll hit the little command copy there, head back over to NAN, and then
+hit the import curl button right up here, paste it into here, and then it will set up all of these
+metrics for you. The only thing that you need to add is going to be your API key for open AI,
+which you'll paste into this little bearer part right here. Very, very easy to do. It should
+take you just a matter of seconds to get set up and everything. And then that is good to go with
+the HTTP request. Then you'll move into the convert to file node.
+Which basically is just taking our input data that we had from the HTTP request, which is going to
+be the actual image generation. And then it will convert it into an actual viewable image that we
+can use. And then last but not least, set up your Gmail node, and it will send you a message,
+basically sending you the actual ad creative directly to your Gmail inbox. And that's pretty
+much it. If you guys have any questions about this, let me know in the community, and I'll be
+more than happy to answer them. And hopefully this clears up how to set up this automation.

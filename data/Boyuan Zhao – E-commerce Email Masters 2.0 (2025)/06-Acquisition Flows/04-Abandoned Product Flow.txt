@@ -1,0 +1,96 @@
+# language=en
+# probability=0.9990
+
+Yo, what's up? So, Abandoned Product Series. Let's get into it.
+So the goal here is not to convert abandoned carts into dollar signs.
+It's to convert abandoned products, right? So, definitely flop that one.
+Anyways, so before you get started on this flow, make sure to be testing the viewed product metric
+before you actually jump into this, because without the viewed product metric,
+this flow is not going to trigger, right?
+Now, because of the recent Klaviyo integration update,
+the viewed product metric actually is installed by default now.
+So, don't need to worry too much about that.
+Should be a really simple installation process.
+What it looks like now is if you go into integrations, right?
+Go to Shopify view settings, and you're going to see that basically it's on-site tracking, right?
+Add viewed product. You want to make sure this is ticked.
+And also, you want to hit...
+If this is not a green tick for you, you just want to hit this button,
+and make sure to enable the Klaviyo on-site tracking, which is basically you just like...
+It's a slider that you have to check, right?
+I don't really know how to explain that.
+So, but yeah, anyways, without diving into the back end of this store specifically,
+just click that slider and you'll be good to go, right?
+So, yeah, make sure to keep all of this same checked, right?
+For data protection.
+Protection and compliance.
+Once that's done, filters-wise, again, you know, has not been in flow in the last 14 days.
+Placed order zero times, add to cart zero times, start to check out zero times, filter anyone out.
+That's already progressed past this stage in the flow.
+Remember the funnel idea that I showed you guys earlier, right?
+It's the same thing.
+So, in terms of content-wise, right?
+Email one is very much a reminder-based email, again, similar to the previous flows, right?
+It's kind of like a, we saw that you're looking for this type of vibe, right?
+So, imagine, you know, you're in a store with a friend, right?
+And you guys walked in with a very specific purpose of, I don't know, picking up some new shoes, right?
+And a shop assistant comes and just says, hey, are you guys looking for anything in particular, right?
+And then you say, oh, you know, I could actually use with a new pair of shoes.
+And this is basically the retargeting of that, right?
+So, you know, the customer has been staring at this product for a while.
+You just approach to better sell them on the product, kind of like giving them a better introduction of the product itself, right?
+Because they might not know what type of material it is, the fact that it's waterproof, right?
+Talking about the benefits of the product, unique selling points, focus on what's in it for them.
+So, one of the things that a lot of brands actually make a mistake on, and a few of the brands that we work with did this before onboarding with us, is in their
+marketing, they talk a lot about mission and a lot about the kind of like social causes that the brand champions, right?
+However, for top of funnel conversions, this is not going to work.
+People who don't understand the true benefits of your product are not going to be aligned with your mission, right?
+Or they might align with your mission, but they wouldn't choose to spend money with you, right?
+Like if it's someone that deeply cares about the environment and sustainability, there's like a million other sustainability brands out there, right?
+Right.
+Why should they care about you?
+You need to focus with the points of what is in it for them, right?
+So it might be premium materials, natural ingredients, right?
+Like what is it actually?
+Or maybe like if it's a jewelry brand or something, another celebrity wears that and that celebrity is someone that they probably look up to, right?
+That kind of stuff.
+Now, email two.
+This is where you might want to introduce some social proof and talk about the products in general, right?
+Rather than focusing on that one thing that they're looking for.
+You could again consider introducing an offer here that works fantastically well from email two onwards.
+And again, it's like the idea here is you're rather than the shop assistant approaching a customer that has been staring at something for a while, you're approaching them right as they're about to leave.
+So just imagine, you know, they looked at the product, things, you know, whatever.
+They turn their head, are about to head straight for the door, and then you just approach being like, hey, excuse me, sir, like, is there anything that you're looking for in particular, right?
+So now email three, again, from this point on, it's kind of optional at this point.
+I like to personally keep it to two emails long.
+I think three emails, you know, if you're introducing an offer, adding some urgency around the offer can work.
+But typically email four onwards is just not super relevant, right?
+And again, the way you would personalize this.
+If you want to spice it up.
+A bit is by splitting everything into different product categories.
+I would actually argue that doing it for abandoned product is going to be more powerful than abandoned cart because the volume you're able to pump abandoned view products is higher.
+So the amount of events that's triggered for viewed product is much higher than the added to cart events.
+And from a conversion rate standpoint, that actually they're actually fairly similar.
+I mean, it goes against conventional logic when you think about it.
+Because, you know, someone who's added something to cart is at least on the surface should have higher buying intent, right?
+But it's not always the case.
+So if you want to spice it up, you can split off into different branches with conditional splits, like I showed you in the abandoned checkout story.
+If you haven't watched that, make sure to watch it, right?
+You can split it off based on product or collections specifically.
+And outside of that, I'll get on to the next flow, which is quite exciting.
+Since it's a flow that I haven't really demoed before.
+I'll see you guys in the next tutorial.
+Oh, actually, I just sorry, I just realized I forgot to show you how to build it out.
+But basically, it's it's not called the abandoned product in the in the Klaviyo video.
+It's called browse abandonment.
+So if you search browse, right, you're going to see browse abandonment standard and you're going to get this flow right here.
+Again, you're probably going to want to turn smart sending off for this flow filters wise.
+It would be added to cart zero times, it would be started checkout zero times, placed order zero times, and they're missing actually one one filter, which is the has not been in flow in the last 14 days.
+It should be four filters total.
+The filter that they're actually missing, it's it's actually the added to cart filter because it's not available by default as a metric.
+So you're going to have to add that one, but I believe the other three filters are already in place.
+So, you know, just just as a thought.
+The dynamic segment is already loaded in.
+So I'm not going to show you how to build that, but just use this template right here.
+Make sure to add the filter and build out the flow.
+I will see you guys in the next one.

@@ -1,0 +1,84 @@
+# language=en
+# probability=1.0000
+
+All right. So in this video, let's round out this module. We have our tool up and running. It's
+hosted on Vercel, but if you do not want to pay for a $20 per month Vercel plan to lock down your
+app, because right now this is publicly available. I mean, it would be hard for someone to find this
+random URL, but it's still publicly available. So let's see if Claude code can build us a simple
+login page with like a user and password. All right. So let's go back to Claude code. I've got
+a fresh session here. I am in the tool. All right. So we have our app published on Vercel. It's
+working fine, but I'm on the free Vercel plan, which means that the URL is now publicly available
+to anyone who finds it. So what I want to do is create a simple sign in page.
+Like a simple user password page so that only anyone with the user name and password is able
+to access the app. All right. Let's send that off. Let's see what Claude code recommends here. And to
+be honest, I'm not really sure what it's going to, what it's going to do. Cause I I'm on a paid
+Vercel plan so I can lock mine down natively. So let's see what Claude comes up with here.
+All right. So Claude was working for about two minutes there. And now
+it's going to come up with a plan, its approach to create the login page. So we're just going to
+approve the plan. Let's have Claude start coding and let's see what it comes up with. All right.
+So we've got the to-do list. It's going to create this middleware file. It's going to create an API
+route for the login validation. We're going to have a separate login page in the URL. We're
+going to probably have to add whatever password we choose to Vercel as a
+environment variable, and then it's going to verify that the flow works end to end.
+All right. So after a couple of minutes and back and forth, we can see that the login page
+is generating over here. So Claude is spinning it up. It's now taking a screenshot to review
+its work. It looks pretty good here. All right. So Claude finished its testing. It was testing
+the user password. It's saying everything is working perfectly. So it's giving us
+instructions here to deploy this on Vercel. So what we need to do is add some environment
+variables in our project, a username, a password, and some kind of auth secret. So why don't we go
+into Vercel and see if we can find these. All right. So back in Vercel, I'm in our project.
+It said to go to settings and then environment variables. And now it told us to add a couple
+environment variables. So let's click on add environment variable.
+And again, these are effectively, you know, some of these are API keys. These are basically
+just secrets that are going to be stored on the back end. So the first one is going
+to be called auth username. So let's copy that. Let's go to the key here. Let's paste
+that in. So for the value, I'm going to put my name, Mike Futia. Let's click add another.
+Go back to Claude code. So this is saying auth password. I'm going to copy that. Let's go back
+to Vercel, paste that in. So now what's the password. Let's say it's just scale AI. Obviously
+I'm going to delete this whole thing. And then auth secret. Let me copy that. Go back to Vercel
+auth secret is going to be one, two, three, four, five. Now, before I save, let me just go back
+to Claude. All right. Looks good. So let's go back to Vercel. I'm just going to click on save.
+All right. And so you can see those three,
+are set right here. Vercel is prompting me to redeploy. So why don't we take a screenshot of
+this and send it to Claude code. Before I hit that, I'm going to say, all right, I just added
+those three environment variables to Vercel and saved them. Vercel's prompting me to redeploy,
+but I haven't done that yet. You tell me what we should do next. So let me just paste that image.
+I don't know if Claude code wants to push this to GitHub first, and then that'll automatically
+deploy it. So it's saying let's commit and push the changes to GitHub. That will trigger a new
+Vercel deployment automatically. So I think I mentioned that in a different video in this
+course, this is kind of how this tech stack works, right? So our project is saved in GitHub.
+When Claude code makes changes, it can save those changes in GitHub. And once new changes
+are saved in GitHub, those should automatically deploy or take effect inside of Vercel. So let's
+see if we go back to our project here, what should happen is Claude, once it finishes deploying to
+GitHub, it should start a new deployment here. So it's saying Vercel will automatically deploy
+from that push. All right. So let's just go back to Vercel. I'm just going to refresh and see if
+this is going to work. So I'm going to go back to Vercel. I'm going to go back to Vercel.
+So I'm going to go back to Vercel. I'm going to go back to Vercel. I'm going to go back to Vercel.
+If there's anything indicating a new deployment. All right. So right now I'm not seeing it because
+this date was from a couple of days ago. So what I'm going to do again, whenever you guys, whenever
+you're stuck, set a screenshot, go back to Claude, paste it in. All right. I'm on my Vercel project,
+but the last deployment was from several days ago. So it doesn't look like either the GitHub
+deployment went through or it's just not triggering up to Vercel. All right. So Claude caught a bug
+there in my Vercel somehow disconnected from my GitHub. Remember we had connected that earlier.
+It's telling me, Hey, your project's actually not connected, which I did not see. Right. If we go in
+the top right here, I'm not honestly sure what happened when we click on connect Git. What we
+want to do is connect it to the GitHub repository. So I'm going to click on connect there. All right.
+So it reconnected again. I'm not entirely sure what happened, but let me just send kind of a
+confirmation screenshot back.
+To Claude and say, all right, the Vercel project should now be connected to my GitHub. All right.
+So it's going to try to re-trigger it or redeploy it since we had to reconnect my GitHub. All right.
+Now, when I go back into the project, we can see it's happening live. So you see this right here,
+it says building trigger Vercel deployment after Git connect. So what this means right now
+is Claude pushed a small change to GitHub. And once that change hits GitHub, GitHub will
+automatically send it back to Vercel. All right. So now I'm going to go back to my GitHub.
+I'm going to go back to Vercel, which I was talking about before. And then we can see the
+status change right there. So you can see how the status says ready, and it was created just now.
+So this just happened two seconds ago. And we can see this is kind of my GitHub username and
+profile. So that change just happened two seconds ago. So let's see what happens when we click on
+the visit button. All right. There is our login screen.
+There's a username. Let's test this out. Here's my name, password. I don't even remember what I
+put. Was it scale AI? Sign in. Boom. There we go. It worked. We got our user and password page set
+up perfectly. Now we are logged in. Now our app is not accessible to anyone on the internet that
+has this URL. All right. So that is a good bow to put on top of this module on getting our project
+up and running.
+Vercel and adding a user and password page to it.

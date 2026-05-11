@@ -1,0 +1,336 @@
+# language=en
+# probability=0.9985
+
+For the top e-commerce brands in China, 80% of the image, videos, and posts are generally not
+from any human, but AI behind the scenes. From photo shooting, editing, graphic design, layout,
+and day-to-day operations, some of those e-commerce brands were able to cutting down
+40 people assets generation and operation team. And what is even crazier is that those software
+companies who build those automations for e-commerce companies were able to set up their
+own AI streamer and influencers with just 2% and generate more than 4 million USD monthly sales.
+So I truly believe there are a huge amount of opportunities around AI in e-commerce
+to be unlocked at a global scale. If you remember a few months ago,
+I was trying to build a virtual try-on AI pipeline, which was fairly complicated.
+But Meta just released a model called Lyft that is specifically focused on the virtual try-on
+use case. With this model, you can spin up an AI image generation pipeline in just 10 minutes.
+And not only for virtual try-on,
+there are even models for virtual off, where you can provide an image of people wearing certain
+clothes, and it will automatically strip out the clothes itself for producing high-quality product
+shots. All those different models are for you to stitch together and build automation pipeline if
+you know the use case. That's why I want to show you how can you take these models and build
+different type of image generation pipeline for real-world e-commerce use case. And I will take
+you through step-by-step the basics so that you can learn and adopt for your own use case.
+Without further ado, let's get started. One of the most powerful tools that we're going to use
+is ConfiUI.
+It allows you to download and upload different AI models you saw that interesting and stitch together
+different workflows. And it's purely open source, so you can download and run on your local machine
+if you want. But you can also build and run pipeline on cloud-based platform like RunningHub,
+RunConfi, and bunch of others. They basically allow you to build ConfiUI workflow, their hardware,
+which normally can be more powerful than your home PC. And my best practice is normally use
+RunningHub to build out and iterate the flow, and then use RunConfi to host the ConfiUI pipeline.
+And firstly, I want to cover some basic
+basics. How do you use ConfiUI to do text-to-image, image-to-image, mask, and control net, so that
+you know the principle about how things work. And then I will take you through a case study
+of how to use interesting model like Lafa, as well as build some more complicated workflow
+for AI model swap, which is actually a very popular use case. Because for some Asian companies
+who are going international, you normally need to get a foreign model in the local market
+to do product shots, which costs a lot of money. But this pipeline can enable any company
+to just take a photo themselves and swap the model and background to something that fits the local
+market. Let's firstly cover a few basics of how to use ConfiUI. The most simple one will be building
+a text-to-image pipeline. So you can double click and then search for K-Sampler. So K-Sampler is a
+specific node that you generate image in ConfiUI. And in the world of AI image generation, a
+sampler means a method or algorithm that will be used to guide AI in turning random noise into
+meaningful image. If you're not familiar with how does the AI image generation work, then you can
+use ConfiUI to do that. Basically, a starting point would be a super noisy image like this. And
+the AI model is trained to reduce noise a little bit every time and repeat this process multiple
+times to eventually get a high resolution image generated from this noise image. So back to
+ConfiUI, we will firstly load a model. So I will search for load checkpoint. And checkpoint is the
+AI image generation model. And if you're using cloud-based ConfiUI platform, there are probably
+a bunch of model loaded already. The common one I will be using is like a DreamShaper Excel,
+and I'll click on it. And then I'll click on it. And then I'll click on it. And then I'll click on
+it. And then I'll click on it. And then I'll click on it. And then I'll click on it. And then I'll click on it.
+And then I'll click on it. And then I'll click on it. And then I'll click on it. And then I'll click
+on it. And then I'll click on it. And then I'll click on it. And then I'll click on it. And then
+we also need to connect positive and negative prompt. You can drag it out and then select the
+clip. So clip is basically model that vectorizing both image and text in the same vector space,
+so that we can group text and image with similar semantic meanings together. For AI model to
+understand what does a cute cat means, it will need to understand for each image,
+what are the different factors and keywords are. And then plot all the image data on those text
+descriptions to better understand when we give a word, what are the most relevant images of this
+word look like. Each image has hundreds of thousands of different text description data
+converted into vectors. And this is exactly what this clip do. So this model has been trained with
+huge amount of text and image data so that it can guide the model to generate an image based on
+text prompt. So here we can see a cute girl, raw photo, high resolution and negative prompt to be
+happy. But we also need to connect the clip model to those prompts so that we can vectorize those
+texts. And in the end, we also need to elate an image. As we mentioned before, those text to image
+model basically will start from a very noisy image to gradually reduce noise in a higher
+resolution like this. This empty latent image is basically the starting point super noisy image.
+And denoise means it will remove noise a hundred percent. And step means how many steps it will
+take to reduce noise. And then we'll generate latent. So we need to also use VAE decode to
+turn the data into the proper image. And we will connect the VAE
+from itself. And from the image, we will save the image. So that's pretty much it.
+A very basic text to image pipeline. If you click around.
+Okay. So you can see an image has been generate here and you can increase steps here to get
+a better result as well, but it will also take longer to generate and our creative group called
+Text to Image. So this is most basic pipeline. But next we can also do image generation.
+And what I do is that I will copy the workflow above by doing control and select everything and
+shift drag in here.
+Okay.
+voting
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+way image to image generation works is basically instead of passing on empty
+and the way image to image generation works is basically
+instead of passing on the empty latent image, we're passing on existing image
+to the case sampler. So you can still keep some essence of the original image
+but do some additional generations. So the way it works is that I remove this empty latent
+image and add a load image. We can pass
+on the image that we just generated earlier and we also need to turn it from
+pixels into latent image. And we also need to change
+the noise to instead of regenerate from scratch 100%, we change
+it to be like 50%. And I can change the prompt here a little bit
+so I can say a cute happy girl and there's no negative prompt.
+And we also need to connect the same VAE to the VAE encode and let's
+try it. So now you can see that it kept some essence of
+the other image and changed the face from a sad girl to a happy girl.
+This is how you can build an image to image
+generation pipeline in ConfiUI. And next, another very important
+concept is mask. So mask allows you to communicate with AI model
+which specific part that it should make updates versus the part that it shouldn't. And I will just
+quickly copy the pipeline we generated above, paste it here. And this time
+let's say we want to update this image and I want to change just the shoes.
+What we can do is that I can add a new node called
+load image as masks. And I will upload the same image to this
+node. And I'm going to right click. There is one option called open in mask
+editor. This is where it will allow me to build some mask.
+So I'm going to mask over these shoes. And save to node.
+Then I'm going to add a new note called set latent noise
+mask. And then instead of passing on the original image to the latent
+image, add that to this latent noise mask. And then add this new latent
+to the case sampler. And the prompt here I can change to a woman wearing high heels.
+And run. So now in this generated image, I can change to a woman wearing high heels.
+you can see the rest of the image didn't really change, however the shoe has been changed from a sneaker to
+the high heel, this is how this mask became really useful, because that allows you to make updates to very specific
+parts that you're not happy with, but if you're trying to build an application, most likely you won't be drawing the mask yourself
+so quite commonly we'll be using some other AI model that can automatically detect certain items
+using text prompt to do the masks, for example, I'll search for clip segment
+so clip segment is a node that can take an image, and we can use text prompt like
+shoes, this will automatically detect and create the mask, and the first preview
+this mask is generated, and then I'll connect the mask here, and
+let's try this workflow, but before I do that, I select all the other previous nodes
+and do command B, this allows us to skip those nodes, so we don't waste the computer
+resource, and cool, you can see the clip segment automatically identifies this area
+is where the shoes are, and there are a lot of AI models you can use to automatically segment the image
+and the last part I want to cover is control net, you've probably heard about control net, but not sure what that means
+so control net is a specific type of model that has been used in image to image generation
+where it allows you to extract a specific type of essence of the original image and
+use that to generate new images, and there are different types of control nets you can use, for example this
+is called canning edge, and this is a human post where it can extract the post from the image and generate
+new ones, as well as semantic segmentation where it can extract certain segmentations
+as well as depth, so as an example, let's say we want to
+take this image to extract the human post here, and then generate a new image
+so I'll load this image first, then I'll add a new node called control net preprocessor
+and here I will search for open post, and here you can see there are a bunch of different preprocessors
+and the one we're going to use is open post, and I'm going to just preview this
+image, and you can quickly run this, so it is able to extract the post information
+from the original image successfully, but at the moment this post is just an image, to actually
+pass on this to AI model, we will need to mix this information as part of prompt
+so I will again quickly add a key sampler, the model we will be
+using is the same one that we have been using so far, and here let's say we change
+the original prompt to an angry businessman, connect clips, but as we mentioned before, the way
+we pass on this information to the key sampler is through the prompt, so we will actually add a new node
+called apply control net, and I will need to add the positive prompt
+as well as negative prompt here, and the image we add here will be the image for
+control net, and VAE can be the same VAE we use for the image generation model
+and we also need to load control net, and here I will use this flux
+union probe shaker, and the strength I change to 0.8, so strength
+basically means how rigid it will follow this image, and then we are going to pass
+on this positive prompt and negative prompt to the key sampler, and the latent image
+we can use empty latent image here, the only part is that I want to making
+sure the image size of this latent image to be the same as the image we uploaded, so I will
+also add a node called image size information, and this will extract size information
+so that I can pass on to this empty latent image, and when we can
+see this width and height only allow users to change by typing here, and
+what you can do is you can right click, and convert width to input, so we will
+change width to input, and we will also change to input, then we can start
+connecting those things together, so that's pretty much it, I can now add to
+VAE decode, the VAE will need to be the same as here, and then save
+image, so I can try to run this, okay, so I got an error here, I think the problem is
+that I probably choose the wrong control net model, I should be probably using
+this one from the stable diffusion excel, and let me run again, okay, now you can see that
+these two images are having very similar pose, if I compare them side by side
+so this is how you can use control net, and you can imagine this is very useful for our ecommerce
+specific use case, where you want to keep how the model look like before, and now since we've learned the basics
+of how to use config UI, let's do a real world practice, well in the key use case
+when I talk to friends who are doing ecommerce in China, but are going international, is that they want to have
+product shots in not Chinese, but local people, like either Western, Africa, or Southeast
+people, and if you hire a real person to do this product shot, it's going to cost a lot of money, so we will build an AI
+model that can take an original image, and transform people into different nationalities, so it can be
+useful for those ecommerce that are trying to sell products in specific local markets, so let's
+load image, I'll drag this image in, first step we're going to do is
+that we want to create a mask about which part we want to keep the same as the main product to showcase
+in this case could be the clothes itself, so that we can pass this mask information
+to just change everything else but the clothes itself, to make sure the general image doesn't
+change any details of the product, and to do that we're going to use meta segment anything
+model, it is really powerful model that can provide super accurate image segmentations, so I'm going
+to search for samloader impact, so impact is like the simplified version, versus
+pipe has a lot more advanced settings, and we're going to choose this model, and we're going to
+prefer GPU because we're running this cloud environment, and we're also going to use guanlin dino
+so what does guanlin dino allow you to do is, to pass on a text prompt about
+a specific thing that you want to segment, and it will be able to segment just that specific item
+and I normally change the threshold to 0.4, and I will also add an image resize
+so this node will allow us to turn any image users uploaded in
+to similar resolutions, so it will be easier for us to manipulate the size
+of the original image, controller image, all to be the same, and the method is going to
+keep proportion, and that's pretty much it, so I will connect sam model here
+guanlin dino model here, and the resize image here, and for the mask
+generator we can do layer mask, mask preview, this node will allow you to
+take a look of the mask generator to see if it's correct or not, so that's pretty much it
+for the mask, so you can see that this provides really specific and accurate
+it also cut hair off as well, and on the other hand, if you're trying to generate
+image for like cosmetic products, you can upload this new image and then change
+the prompt here to be product bottle, so in this case you can see this product
+is segmented, so this is the first step of mask, and next we're going to use this mask
+image to an image generation model to manipulate the face of the person, and to do that
+one problem you might have is that it might be difficult for you to generate a really good prompt to describe
+the type of person you want to generate, like for a Chinese person versus Vietnamese
+you probably need to add a lot more detail of prompt to guide the model, and there's one node that's quite useful
+called portrait master, so this is pretty much like a prompt generator, you can choose
+which type of picture it is, the gender, the age, body type weight, and facial
+expression, face shape weight, hair style, and a bunch of stuff, so you can play with
+those all different settings a little bit, it will help you generate a positive and negative prompt
+so you can add a node here to show the text, and for now I'm just going to
+disable those ones, and we can run this, pretty much just generate a really nice prompt based on the
+settings you have here, and if there's additional prompt you want to pass on, you can also just put in the prompt here
+and now since we have the prompt ready, we want to load the model and use control net to capture
+more detail from image, and generate a new image with this updated prompt for the type of
+nationality people we want to add to, so I'm going to unslide those ones, we're going to load the model
+and here I will be using a node called efficient loader, so efficient loader is a special type
+of checkpoint loader that has a bunch of features packed together, so here I will choose
+a model, and we'll use dream shaper excel lightning model first, and this loader
+has a positive and a negative prompt, and we're going to convert those to be inputs
+so that we can pass on from the prompt generated by portrait master, and finish
+for token normalization here, we're going to choose length plus means, so token normalization
+affects how the words in your prompt are balanced, the length plus means option combines
+two methods, one is length, which adjusts the token weights based on the length of words
+and mean, balance the overall strength of all tokens, so this combination kind of helps
+you ensure the longer words don't overpower shorter ones, and that the entire prompt has a
+balanced influence on the general image, and for the weight interpretation I'm going to choose
+a1111, but instead of using zips model directly, I'm also going to use
+3u v2, so 3u you can consider as a type of technology that improves
+the output quality of your model, it normally makes the image sharper with more details
+you can read the paper here to get more details, but the purpose of this one
+basically is increasing the quality of the image output, and next we want to adopt
+a few control nets to capture the essence of the image, so that the posture
+and layout of the image will be still kept the same, but we'll just change the detail of the person
+and if you remember to use control net, we'll do apply control net, firstly
+let's add a depth, so I'll connect the prompt here and load control net
+model, so here I'll use lara-depth, and we'll
+use 256, which is bigger but more higher quality model
+and we'll be using midas-depth-map, which is quite a popular model for computing relative
+depth from a single image, and the resolution here should be 1024, and
+the image here, we want to output the resized image, and just to make the UI more clean
+you can add a reroute, and here we can preview the generated depth image to making sure
+it looks correct to you, and the strength here we want to change to 0.6-ish
+because we're actually going to connect two control nets together, and this is quite a common
+technique, because if you just do one control net, sometimes it didn't capture the full detail
+but to enhance that, you can actually add another control net, and by passing on previous
+control net's prompt to the next one, and for this control net, we can add a line art, so
+I'll add realistic line art, the resolution will be 1024, and again
+we're passing on the original image, and we can preview, and the control net model, here we
+want to use a lara-canny 256, and connect image here, and again the
+strength needs to be a bit lower, because we're connecting multiple control nets together, and we can
+try this again, so you can see that we now capture both the depth as well as the line art
+we should capture a lot of details about this image, and now finally let's generate the
+first draft of the email, I will search for k-exampler, but this time we can also
+use k-exampler-efficient, so k-exampler-efficient is the type of node that has been optimized for speed
+and resource consumption, so I'll pass on the prompt here, and the model
+will be the model we load here, and we'll connect the VAE, and for the latent image we want to
+pass on the masked image, so I will add a VAE encode
+to encode image, and also set latent noise mask, but one thing
+I will change a little bit is that for the mask we actually want to invert it, because everything else can be changed
+but not the product we want to showcase, so I'm also going to add a new one called invert
+mask, and connect mask here, and we're also going to change the k-exampler a little bit
+so steps for this one you can actually keep it lower 5, might be enough because this is just a
+first draft, but we can also just keep it like 10 or 20, cfg basically means
+this value that controls how restricted AI should follow the text prompt, the
+lower it will be more creative, while higher it means it will be very prompt accurate
+in this case we want to keep somewhere 2 to 3, to keep it more creative so that
+it can fit into the original image better, for example we want to change it to dpmpp-ste
+this is the type of exemplar that generally produce higher quality results with more detail
+specific at handling some complex details and textures, for scheduler we want to change it to
+keras, which again normally leads to higher quality, in the end let's preview
+this image, sorry I forgot to connect the VAE
+this one needs to be connected here as well, great, so you can see the first version of
+the image is generated, it captured pretty much the essence of the clothes itself
+and changed the person to a different nationality, but if you look
+into details of this image, it is not that great, and this is where we're going to connect this to
+flux model, which is really good for generating high quality, high details image
+and to just test this, we can change the facial expression here to be happy
+and we can run this again, now you can see the facial expression here
+now became smiling, and next we want to pass on this initial image to flux model
+and get flux to generate more detailed version of this image, so I'll do low division
+model, and we will do flux 1, depth fp8, and we'll
+change the weight type to be E4M34N, and then I'll do the clip loader
+so this allows us to define different type of clip models for better result, and we're also
+going to load a LoRa, and here we'll use our LoRa model, which is specifically designed
+for generate portrait image with a lot of details of human face, model sampling flux
+to control the image generation dimensions and sampling behavior, and in the end I'm going to
+load the VAE, which should be the AESFT, so I'm going to connect
+them together, and then we will use anything everywhere 3, so this
+help you keep your workflow clean and nice, and reuse some of the models across
+multi-dimensional nodes, for example, I can connect this to the first one, and then
+the clip second one, and this VAE to the third one, now I add a
+clip model, but it will automatically light up here, which means it will
+take the clips that has been passed on here, and you can also do the right click, show your
+E-links, you can see this has been passing on to this clip model, so this is
+how this anything everywhere works, then I'm going to add the sampler, but instead of adding
+the default key sampler, I'm going to use a sampler custom advanced
+so this is special type of sampler, that give you a lot more control, and also have
+a bunch of optimization built in, so we will add random noise, and basic guide
+so guide is like a prompt that we're going to pass on to the model, so I will add a text prompt we have
+here to the condition, and we can also select the key sampler slot to choose the sampler
+model, as well as basic scheduler, and scheduler will be simple, 20 steps
+and denoise, because we are doing image to image, it will be 0.3, and we're going to add
+sampler here, sigmas here, and the latent image will be the image that we
+generated previously, and I will drag this latent to here, so let's see the result
+for the output, I will do decode, and preview image, and for the latent
+image, because previously the model is different, so we actually want to drag the image
+here, do the encode with this new VAE that we defined here for the flux
+model, and then pass on the latent image, now let's try this, cool, so you can see this
+new generated image, the quality looks a lot better than the previous one, a lot of facial issues
+we had before, now it's gone, but this is not end of this workflow yet, because
+if you look very detailed, you will see that some of the detail of this close
+is distorted, and if you are actually doing for proper commercial usage, you
+don't want this to be happening, so we're just going to add the last step, which is overlaying
+the product image on top of this, so I'm going to add resize image
+again, to resize this image that we generated, with the image size that we got before
+and again, I'm going to add a reroute, get image size, key proportion
+should be true, and we're going to grow mask, as well as mask blur, let's add image
+overlay node, passing on the newly generated image as the overlay image
+and the original image to be the base image, as well as mask
+and the width, I'll just change to 1024, and
+in the end, I'm going to save the image, so let's try this, cool, so
+this newly generated image, you can see all the details has been kept 100%
+we can actually add a node compare, our search for image compare, this final image
+as well as original image, so you can see this original image, and this is a
+new image, you can see the detail of the close is 100% the same
+but everything else has been updated, and we can try a few different examples
+like this one, and for this one, we can change the prompt here, maybe
+body type a little bit overweight, and let's run again, cool, so we can see
+that this also works, and this work with product shot as well, so I can upload
+this, and all you need to do is just change the portrait master here, to shot, you can change it to head and
+shoulder portrait, and this will give you the image like this, you can see the product detail has been
+kept 100%, there's something wrong about hand, but you can actually just add
+another model later to fix the hand distortion, and more examples here
+and you can change different type of nationalities, here is another example
+if you are Chinese e-commerce, where you want to sell traditional Chinese clothes to international
+customers

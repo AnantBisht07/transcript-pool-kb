@@ -1,0 +1,42 @@
+# language=en
+# probability=0.9976
+
+The next indexing problem I would like to talk about is duplicate Google
+truths in different canonical than the user. As you can see here, user declared
+canonical is page A, but Google selected different page as canonical one.
+And as a result, the main page is not indexed in Google. And the question is
+where to check for affected pages. It's the same as with other indexing problems.
+So first you need to click on indexing pages and then you select duplicate
+Google choose different canonical than the user. And again you can see a list of
+affected pages. But the question is how to deal with affected pages? What to do
+to make them indexed in Google? So first you need to review the list of affected
+pages. Basically this is the list and you need to review that and see if there are
+some important pages.
+So when you think that the page is not important then you can skip to the next
+page. But if you think that the affected page is important for your business then
+you need to compare this page to the page selected as canonical one. And if
+they are not similar then you need to review JavaScript SEO issues. I noticed
+a lot of problems like Google thought that JBL speaker is similar to iPhone
+smartphone. That was weird. I wrote an article about that and part of the
+reason is JavaScript SEO. Especially when you use a lot of JavaScript on your
+website and when you switch JavaScript off there is no content for Google to
+see. Okay this page is different. This page is totally different. Yeah in such a
+case Google may think that these pages are duplicates. Even if Google says that
+everything is fine with rendering in JavaScript it's still tricky. I have a
+separate module on fixing JavaScript SEO issues. So if you have such problems
+that they are not similar but Google still thinks that they are similar
+then you definitely need to review JavaScript SEO issues. Then the question
+is whether or not you want both pages to get indexed. I mean both page A which
+is canonical declared by you and page selected as canonical by Google. So
+depending on whether or not you want both pages to be indexed you need to
+make sure that these pages are more unique and you need to
+work on SEO for these pages. So for instance you need to make sure that both
+have internal links pointing to them. If you don't want both pages to be in
+Google's index you need to think it through if you want to change the
+canonical tag. Because probably maybe page B should be selected as canonical or
+page B should have canonical pointed to page A. So this is something that you
+need to consider. Yeah and then you go to the
+next page. So this is kind of algorithm for that. Basically two most important
+steps. If it's important for SEO because if it's important then you need to go to
+the next steps. And then if they are not similar then you need to review
+JavaScript SEO issues. It's quite important.

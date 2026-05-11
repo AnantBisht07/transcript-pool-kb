@@ -1,0 +1,67 @@
+# language=en
+# probability=0.9976
+
+Hey, welcome back to the final chapter, chapter five, the validation phase.
+And this phase is all about validating what we have done from research to plan to implementation
+to make sure that we did not miss anything out.
+So we will be using the command slash validate plan using that, right?
+So I'm going to go here and first go through the command as usually we do.
+And so under this validate plan command, the agent is tasked with validating that the implementation
+plan was correctly executed, verifying all success criteria and identifying any deviations
+or issues, right?
+Making sure that we do not, you know, miss things out, right?
+These are all really, really important.
+So you can read this entire document.
+You can see the documentation as we have talked about.
+So it's very, very straightforward.
+And last but not least, it has its own validation checklist to ensure that, you know, nothing
+is really left behind.
+So we're going to right now go back to our cursor and run this.
+But before that, I want to share that what this agent does is that, you know, it reads
+the plan, it checks your recent git commit.
+So we have already committed, you know, in the previous phase and it runs all automated,
+verifications, check codes, generates a validation report.
+So this is really, really comprehensive and you do not have to do anything besides running
+a command.
+And the command is slash validate underscore plan.
+And you just paste the link of your plan right behind it.
+So I'm going to show it to you how you can do this.
+All right.
+So I'm going to clear context and we will now ask it to validate plan.
+And we will take this plan out and put it in.
+So it's now going to run the plan and it will actually generate its own checklist and everything
+that has been implemented or not implemented.
+Perfect.
+Now we have our validation report.
+Dark mode is, you know, all implemented phase one to five automated test is done.
+Everything matches from the plan storage key.
+Rename to custom.
+Color mode key.
+Okay.
+Um, test included.
+That's great.
+No issues found.
+Perfect.
+And everything seems to be working well.
+So let's just try the, let's say sign in, make sure that it works.
+Otherwise it might be really embarrassing.
+Perfect.
+It seems like I'm able to log in and everything is working accordingly.
+Dark mode.
+And I'm just going to tell it did the status to complete everything looks good.
+All right.
+And that's it.
+We are now at the end of this context engineering one-on-one course.
+And that's just as simple as it goes.
+Um, I believe all of you get the gist of it.
+Um, if you have any questions, just direct me.
+Message me.
+If you have any questions, just let me know.
+And I look forward to seeing all of you at the next course.
+Thank you so much.
+And keep using context engineering because that's really a powerful tool.
+When I first learning from my friend and now using it, um, I frankly have never stopped using it.
+So it is a very powerful framework.
+Uh, and vibe coding will never feel the same for you.
+All right.
+See you all very soon.

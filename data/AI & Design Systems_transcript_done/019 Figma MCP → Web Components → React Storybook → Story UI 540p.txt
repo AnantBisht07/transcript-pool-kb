@@ -1,0 +1,103 @@
+# language=en
+# probability=0.9990
+
+Welcome back, everyone.
+This is kind of a continuation on yesterday's post where I demoed the official Figma MCP server.
+So just a reminder of what that was. I'll link it in this post.
+But I took a component from our Altitude Figma component library,
+copied the source link into Cursor using the Claude 7 3.7 Sonnet model,
+and provided a couple of instructions based on where I wanted the component to be created,
+and then a directory where they can reference other components so that they can understand the code stylings.
+And it pretty much nailed it, like 95% of the way there.
+This is what the outcome was. This is the banners that it created.
+This is just one of the stories that it created for all variants,
+but you can kind of click through all the different ones that it created here.
+And I mean, that was...
+I'm truly impressed by what it was capable of doing.
+Upon further inspection, there was a little bit of styling issues with it.
+There was not really issues.
+It used some explicit CSS values when it could have used some available tokens,
+so there may have been some miscommunication on the token part.
+And that could have happened on the Figma side, too.
+So there could be some debugging that would need to happen on the Figma side
+to ensure that those tokens were aligning with the tokens that were generated in the codebase.
+But...
+What I want to do is tie this together with the story UI generator that I've created.
+So it's more or less a storybook MCP that utilizes the components
+within your own component library to allow designers and product managers
+and project managers to generate their own layouts
+without having to request any development support.
+So what we normally do is we'll start a lot of these design system codebases with web components,
+and then we'll wrap them
+in the frameworks that the client are typically used to.
+For this instance, I'm going to demo it in a React version.
+So I have a pre-made prompt here that basically goes through all of the steps
+that we would manually go through when we wrap these web components in React.
+So really, I'm just saying grab the source component from the web components directory,
+reference the alert pattern because it has interactivity
+and there's composition to it.
+There's other components that are in that one.
+It's very similar.
+I'm saying register it.
+I'm saying create the basic structure of the component.
+So you want the banner index and banner story,
+and then the directory that I want it to be placed within.
+So I'm going to let this run.
+And we're doing this together, so hopefully there aren't any errors,
+and hopefully it doesn't take too long because I don't know exactly how long this is going to take.
+For this one, I'm trying the Cloud 4 sonnet, and hopefully that gets this in a good spot.
+So again, this was the banner that was created yesterday,
+and this is the React area, the React storybook.
+These are all the React-wrapped web components.
+When it's done, it should drop it in this section over here within the atoms, ideally.
+So we'll let this run through.
+Seems like it's going pretty smooth thus far.
+It's creating the export.
+And then hopefully we'll see that file being generated.
+Oh, there's the file.
+Okay, so we got main file.
+That's looking pretty spot on.
+Okay, we got a story.
+Let's see, did it drop it in here yet?
+Oh, here it is down here.
+And then, voila, we've got a working banner.
+Okay.
+So now I have this MCP right here.
+I'm going to build and then start up again.
+I think that might be necessary, but we'll see.
+So now that we have that banner here, I want to go back to my generator here,
+and I want to create a new chat.
+Since the last time I've demoed this, I've updated it a little bit to make it more conversational
+so you can kind of iterate on some of the layouts that you've created.
+So I want to say something like,
+generate a layout consisting of two rows.
+In the top row, place two columns that have a card component placed in each one,
+consisting of a heading, a subhead, and a call to action that says buy now.
+In the second row, place two banners stacked.
+So I'll submit that and then see what we come up with.
+Results may vary.
+Sometimes it doesn't give me exactly what I'm looking for on the first run-through,
+but we'll see what we get.
+So the idea of this is kind of to take you through the whole spectrum of, like,
+using the Figma MCP server to generate the actual web component file,
+what we do to wrap those web component files in React,
+and then generating a layout using that newly created component.
+And then here we are. This is actually really cool.
+So here are two card components side by side, and they both say buy now.
+This is a heading. This is a subhead.
+These are two interactive banners, banner one and banner two.
+This worked pretty flawlessly.
+I like the way this turned out.
+I want to put this in the area where people can test it,
+but I'm going to give it a couple of all run-throughs to ensure the accuracy of it.
+But just to walk you through, yesterday this was a Figma component
+that we used the official Figma MCP to put into a web component code base.
+And just now we wrapped that web component in React
+and brought it over into our React Storybook environment
+and then used our Storybook UI, Story UI generator
+to generate a fresh layout that doesn't exist
+based on that component generator and with the new component.
+So anyway, that was fun. Enjoy.
+Happy to chat about any of this. If anybody wants to DM me,
+we could walk through some of this fun stuff together.
+All right. Thank you.

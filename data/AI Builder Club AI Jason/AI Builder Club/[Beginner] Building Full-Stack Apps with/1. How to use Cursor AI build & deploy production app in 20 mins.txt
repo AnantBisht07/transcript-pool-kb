@@ -1,0 +1,1768 @@
+# language=en
+# probability=0.9985
+
+Today, I want to show you how can you use Cursor to build not just demo, but a production-ready full-stack application without any programming knowledge.
+And we're going to show you from ideate, setup, building front-end, back-end, auth, as well as deploy online.
+And if you don't know what Cursor is, it is an AI code editor that everyone is learning to use and adopt.
+This AI native code editor enables almost anyone to build whatever application that you want.
+Even an 8-year-old can build a full-on web application in just 45 minutes.
+And we've already seen people build some really high-quality production-level applications like video editor, Chrome extension, and even crypto exchange.
+And there are loads of videos about Cursor already, but most of them are just showing you how to build a simple demo instead of an actual production-ready application.
+And that's why I want to make this video to show you the full potential end-to-end.
+And the application I want to show you is Cursor.
+How can you turn any interesting AI model, like this emoji generator model, into a web application
+when people can just type in any type of prompt and generate emoji based on that?
+And everyone can see everyone else emoji.
+They can like and download image.
+And it has a full authentication flow built in as well where things are feature gated.
+And this will have the whole back-end set up where you can keep track of every single emoji generated as well as all the users you have.
+So first thing we want to do is set up the project.
+Instead of getting Cursor to create a whole web application,
+from scratch,
+we can utilize libraries like Next.js or React,
+which will make development a lot easier.
+And I will also utilize UI component libraries like ShadCN,
+where they provide loads of beautifully made UI components that it's ready to use,
+as well as Tailwind,
+which is CSS or style libraries.
+They will make the code a lot easier to read.
+And to do that,
+I will go to the ShadCN, select Next.js,
+and there is one command line that we can use to set up the Next.js project,
+which is ShadCN and Tailwind.
+So I will go back to Cursor, open the terminal,
+and do npx ShadCN at latest, initiate.
+And it will ask me whether I want to proceed. I will type in y and enter.
+And then it will ask me whether I want to set up a new Next.js project.
+I will type yes.
+And the name of the app will be EmojiMaker.
+Then it will ask me what kind of style I want to use. I will just choose New York,
+which is kind of a more condensed view.
+And then the color scheme, you can just choose whatever you want. I will just choose neutral.
+And CSS is variable for this.
+I will click yes.
+So on the left side, you can see that it created a folder with a bunch of different files.
+And while I'm doing this,
+I know it's quite confusing as we throw a bunch of different terms to you.
+But at high level, the things we mentioned so far like JavaScript and TypeScript are the programming languages,
+just like Python,
+where TypeScript is like an upgraded version of JavaScript,
+where it has extra safety features to catch mistakes in your code before you run it,
+making sure you don't accidentally break something.
+React and Next.js,
+those are the web applications
+and application frameworks that helps you build a web app faster.
+It allows you to break down a complex web application into different components.
+Next.js is variation built on top of React.js,
+where it optimizes for the web application speed.
+And things like Chassis and Tailwind,
+those are just UI components or style libraries,
+where they already have a bunch of pre-built UI components that you can just use and grab instead of building from scratch,
+as well as CSS styles that has been predefined.
+In the end, when I use npm or npx,
+those are just package-managed command line code that allow us to download those packages.
+And if you open the project folder,
+you can see this ton of different files has been created already.
+This might feel quite confusing and overwhelming,
+but this is the kind of common structure of Next.js project look like.
+So the app folder is normally where you define all the pages of your application.
+Page.tsx you can consider as your index.html or the homepage.
+And the library folder is where you can store stuff.
+It's where you can store some kind of utility functions.
+It will create a components folder as well to store all the kind of UI components
+that will be reused across different page
+and a bunch of other files that you don't need to worry about that now.
+And you can already try to run this.
+And first thing you want to do is actually just open the Next.js project folder instead of root folder,
+because otherwise Cursor can always confuse about where they should create certain files.
+And to do that, you can either close this window and open the specific subfolders,
+or you can click on the bar at top
+and do install cursor command, which is the first one.
+If you click on this, click OK.
+Type in your password.
+And then now you can do cursor emoji maker, which is a folder name here.
+And click enter.
+And now you can see that it opened the actual specific project folder.
+Now I can do npm run dev.
+So this command line is defined inside package.json where it has this dev, which is next dev.
+And this basically means that it will restart the developer server
+to try to run the web application on your local server.
+So if I click enter, you can see the Next.js project has been set up properly.
+But one thing to know for chassian is that at default,
+it won't add all the components into your project directly.
+You actually need to select and add the components that you want to use.
+So you can either do npx chassian at the latest,
+add the component name directly,
+or you can go to terminal, open new terminal,
+do npx chassian at the latest, and click enter.
+Then this will show you the list of all the components that can be added.
+And you can just move to the one that you want to use
+and use space button to choose the one that you want to select.
+I want to add the button, card, and input.
+And click enter.
+So now you can see a components folder has been automatically created.
+And inside components folder, there's a UI folder.
+It has imported all the components that we're going to use.
+So now our project has been set up properly.
+Okay, finally using cursor to start building out the web application based on your requirements.
+But before I get into this,
+I know many of you just getting started with your programming and AI development journey
+or trying to figure out what does a roadmap actually look like.
+That's why I want to introduce you to this free ebook as an introduction to JavaScript.
+Because JavaScript is a main language that you need to learn and master to build web applications,
+which is the type of application that is easiest to distribute.
+And this ebook is introduced by HubSpot, who is sponsoring this video.
+In this ebook, it will cover all the fundamentals of JavaScript
+and object-oriented programming in general, including basic syntax and concepts,
+how do you define classes, methods, and build complex logics into your application,
+as well as some more advanced tips like how to manage different types of scopes,
+and even comparison of some most important and popular frameworks.
+It'll also show you example of good code and bad code with practical code snips that you can just copy paste in.
+So if you're just getting started and want to fully utilize tools like cursor
+to build out your dream web application,
+I definitely recommend you go and learn some basic understanding of web development,
+and this is a great place to getting started.
+You can click on the link in the description below to download this ebook for free.
+Now let's get back to how can we use cursor to build out this whole web application.
+And to do that, we're going to use the cursor composer,
+which is a really powerful feature that can interact with your project folder directly
+and has context of your whole project file.
+But instead of giving direct simple instruction like how we build this web application,
+what I commonly do is,
+I will create a kind of product requirement doc
+where cursor can use as a reference about what are the key features that it needs to build.
+So I'll create a requirement folder,
+and then inside the requirement folder,
+I'll create a markdown file first called font and instructions.
+So I tend to get a cursor to try to build out part of the application progressively.
+And inside the instruction folder,
+a structure I normally follow is that I will give an overview about this project
+so it has context about what I will try to achieve.
+And then I will have very detailed feature requirements.
+And in the end, I will also include some relevant documents
+for either API endpoint that we're going to call
+or new libraries that we're going to use.
+Because quite often the model didn't have access to the latest documentation
+for different library that you're going to use.
+And in the end, I'm going to tell the model about
+how does the current file structure look like
+so that it can create files in the right place.
+And I will explain this part a bit better soon.
+So for this project, I'm going to use a model host on replicate
+called SDXL emoji.
+This model will be able to take in a prompt
+and then generate emoji style file.
+So I will come back to the project file.
+The project overview, I will just say use this guide to build a web application
+where users can give text prompt to generate emoji
+using model host on replicate.
+And then for feature requirement,
+I will tell you we will use Next.js, Chassian, Lucid,
+which icon library they're going to use,
+and Supabase, which is what we're going to use
+to build up the backend and Clark.
+Clark is the library they're going to use
+to build up the user authentication.
+And then create a form where user can put in prompt
+and clicking on button that calls the replicate model
+to generate emoji, have a nice UI animation
+where the emoji is blank or generating,
+display all the images ever generated in gray.
+When hover each emoji image,
+an icon button for download and icon button for like
+should be show up.
+Here you can see that I will basically talk about
+which library that I want it to use
+and then detailed requirements about
+what kind of feature interactions that the user will have.
+And here normally you want to be as specific as possible.
+After that, there will be relevant docs.
+So since we are using this model,
+I can go to API tab and then copy the content in the Node.js
+and create a subsection,
+how to use replicate emoji generator model,
+then pasting the documents.
+So the model knows how to call the endpoint
+as well as all the input that is necessary.
+In the end, I will fill in this section called
+current file structure.
+This is actually quite important.
+I found that cursor in general is not that great
+at understanding the file structure.
+And quite often it can create files in the wrong place
+or not really following the file structure
+that I'm following here.
+I'll take a screenshot of the file structure on the left side.
+And then I will open the chat on the right side,
+paste in the screenshot
+and ask it to help me generate the file structure.
+And I will do command enter
+so that it can read the whole code base as well.
+Then you can see that it generated this
+whole file structure for me,
+which is extremely useful.
+So I can just copy and paste in here.
+And also in the end, I will enter specific rules.
+All new components should go into the
+slash components folder and name in specific format
+and all page should go into the app folder.
+And with this context,
+cursor should be able to create files in the right place.
+So now I can start getting the cursor
+to build up the whole project.
+And while I'm doing this,
+you probably noticed that cursor can actually take in
+image as input as well,
+which means I can actually add in a Figma mockup
+into this project as a reference.
+So with this one,
+we basically have everything that we need.
+And the last step is I will create a new file
+in the project folder called .env.local.
+So this is where we're going to store all the credentials
+like replicates API key.
+And you can get replicate API key after you create account.
+If you haven't installed replicate yet,
+you will need to do this npm install replicate.
+So I will open terminal and paste it in.
+And now we can use cursor to start setting up the project.
+I will use command I
+and I will also select page.tsx.
+Then say help me build the whole emoji maker app
+based on the instruction.
+So I can add instruction markdown file
+that we created earlier as reference.
+And the UI needs to look similar to the mockup.
+So I can reference a image file as well.
+And then I can click enter.
+So you can see that it create two new components.
+One is called emoji generator,
+which has form that allow people to put in the prompt
+and call the replicated model.
+As well as emoji grid,
+which will display all the emojis ever created.
+I also create a folder called API
+and inside that called generate emoji folder
+with route.ts,
+which will call the replicated model.
+And in the end, it also show you what are the next action
+that you think you should do,
+like create backend to store and retrieving emojis,
+implement download functionality,
+more styling.
+So you can use this
+to keep prompting the model to build more and more features.
+But first of all, let's accept all.
+Okay, it looks like this arrow,
+it seems that we didn't put use client in emoji generator.
+To debug this,
+you can either give the error message here
+and click enter.
+But quite often,
+I found it's better to actually use the chat UI for this
+because cursor will automatically start creating files
+and sometimes it will mess things up.
+Versus in the chat,
+I can actually control things a little bit better.
+So in here,
+I can see the part of the arrow out is the emoji generator.
+I will go to components,
+emoji generator.tsx,
+putting the arrow file here
+and then give a prompt,
+call this arrow,
+what will be the root cause,
+sync step by step,
+and the command enter.
+It will give you very specific explanation about
+what is going on and what is the issue.
+And in the end,
+it will give you this resolution.
+So all you need to do is basically go to the
+emoji generator and at top,
+add use client.
+So use client is basically a kind of a tag set
+to indicate Next.js
+that this file has some functionality
+that need to be wrong on client side
+instead of server side.
+So the Next.js knows how to render this application
+and optimize for speed.
+And if I save this,
+okay, so now I have a new arrow,
+but it looks like the same issue.
+I just need to go to emoji grid
+and to use client.
+Okay, so now you can see this app UI looks
+very close to what I want.
+It has this place value,
+it has this place where I can put in the prompt,
+it have button where I can click it to generate emoji,
+which I assume were called replicate model.
+It has image grade,
+which will be used to display emoji.
+And if I hover those ones,
+it will show me a button to download.
+So this is awesome.
+Even though the emoji here is not displayed properly
+because I believe currently
+just put some placeholder image.
+Now let's give it a try.
+So I'll put in dog and click enter.
+So it has this nice loading state as well.
+Okay, so we got this arrow
+and we're gonna do the same thing.
+Just copy everything
+and then paste in the arrow.
+In the end I will say,
+I got this arrow
+after calling replicate
+and generating emoji.
+What could be the root cause?
+Let's think step by step.
+So I do find that this kind of chain of thought
+definitely help in terms of problem solving accuracy.
+So I almost like to add in this
+instead of getting it to solve that right away.
+And the command enter.
+Again, it will start analyzing the root cause of this arrow.
+So the main reason it arrow out is because
+we are using a special kind of image component
+from next.js.
+But at default for security reason,
+next.js only serve image from trusted sources only.
+So to resolve that,
+we actually need to go to this next.config.mjs file
+and adding replicate as one of the trusted source.
+So I can just copy this
+and paste in
+at replicate.delivery as a trusted domain
+and save this.
+Now I can go back to the local host refresher page
+and do this again.
+Okay, great.
+So you can see the image has been generated
+and displayed here.
+Though one thing is that
+the image didn't look like a emoji.
+So I wonder why.
+Okay, I notice that inside the problem
+it normally have this prefix,
+a token image of something.
+So maybe this is what is missing.
+I will go back to cursor
+and I think that part is down in the
+generate emoji root.ts.
+So all the actual external API call
+will be under this API folder.
+So currently it will be called prompt.
+Let me change this,
+add this prefix,
+a token emoji of,
+save this again
+and I refresh the page
+and put cat and generate again.
+Okay, great.
+So now it's generating actual emoji style.
+One problem I found is that
+the newly generated image
+didn't really add to the image grade.
+So I can go to cursor
+and ask to add that.
+But before I do that,
+I will just go to GitHub
+and add submit.
+Basically I'll plus
+called replicate model
+successfully.
+Commit and push.
+Then I can go to cursor
+and open the composer,
+tell it the functionality
+of generating emoji
+is working.
+However,
+the newly generated
+should be added to the image grade.
+What will be the steps?
+What will be steps to
+achieve this functionality?
+Let's think step by step.
+So firstly,
+you need to create a share state
+and then update the
+emoji generate components
+to update state
+as well as update emoji grade component
+to display the image based on state.
+And here it is using
+a state management library
+called zastand.
+So I'll just do
+what it told me to do.
+Do npm install zastand.
+Okay.
+It has been done.
+So I will accept all.
+Got this arrow again.
+I will copy the arrow
+and paste in.
+Okay.
+So it looks like I need to update
+the next config mjs file again.
+I will just copy and save.
+I will also try to
+rebuild the project as well.
+So I will do
+ctrl c
+and npm run dev.
+Okay. Got another arrow.
+And I can actually just
+copy this whole arrow message here
+and paste in.
+I got this arrow
+after running
+npm run dev.
+Help me resolve it.
+So I will paste in here.
+So it basically changes the
+required to be processed files.
+And save it again
+and then do npm run dev.
+Okay.
+So now let me try
+doc.
+Okay great.
+So the new image
+will be showing here
+and also
+added to the image grid.
+And if I add another one
+now you can see that
+all the image will be added to the
+image grid automatically.
+And next we just need to implement
+the two last feature.
+One is download image
+as well as like image.
+But again the same thing I will
+go to GitHub and add a commit.
+Display image
+grade
+populate
+I will go back to the cursor composer
+and then skip prompt.
+Now let's implement the feature for
+download image and like image.
+So clicking on the download icon button
+it should download image to load computer
+and clicking on the like icon button
+it should auto turn the button
+to field style to indicate that
+image has been liked by this user already.
+And also increment the count
+of number of likes
+which will display at the bottom.
+So I will click enter.
+It updates the emoji store file
+to increase functionality
+that counts likes.
+And inside emoji grid
+it implements download and like functionality.
+And I will click accept.
+And go back to the local host
+try to run again.
+Okay so after image generated
+if I click on the download button
+it will open this download.
+If I click save
+this image has been downloaded.
+Perfect.
+And if I click on like
+you can see that
+the like count has been updated.
+And if I unlike it
+it will reduce the number of likes.
+Perfect.
+So all the core functionality
+has been created.
+I will push this
+implemented
+like
+and download.
+And next thing we want to do
+is that we want to set up
+the user authentication.
+Which means people will need to sign up
+to use the application.
+And then I can also build
+a credit system
+or a payment system
+to actually charge the user.
+There are a few ways you can build
+the user sign in and auth flow.
+Superbase also provides
+default auth integration.
+But you still need to build out
+a lot of UI yourself.
+That's why I'm going to use Clark
+which is an outbox user management platform
+that you can integrate into a system
+very easily.
+And it supports all sorts of
+different auth methods.
+And this process is going to be
+pretty standard across
+all sorts of different web applications.
+So I'm just going to show you
+how you can do that.
+You can go to Clark
+and create an account there.
+And then it will ask you to
+create an application.
+Give it a name called
+EmojiMaker.
+And they provide all sorts of
+different sign in options
+out of the box.
+And then I can create an application.
+Then we can just follow
+the instructions here.
+Firstly, we need to install
+the Clark package.
+So I'll go back to Cursor
+and then do npm install
+clark slash next.js.
+And then I'm going to copy
+the credential and put it into
+.env.local.
+And the last part is that
+we want to create a file called
+middleware.ts.
+So middleware, you can consider
+this as a piece of code
+that will be run every time
+whenever some kind of function
+is going to be called.
+And this is commonly where
+we implement authentication.
+Because otherwise you want to
+implement authentication
+and feature gating on it.
+Every single piece of code.
+The default one they provide here
+is pretty basic.
+So I'll copy this
+and then go back to Cursor.
+On the root folder,
+I'll create a middleware.ts file.
+And again, you probably can also
+just copy paste the whole documentation
+into a markdown file
+and ask Cursor to do that.
+But consider authentication
+is a pretty standard one
+across different types
+of web applications.
+Then I will just show you
+how we can do that directly.
+So I will paste this in.
+This is a pretty standard one.
+If you don't understand it,
+you can just highlight this code
+and add chat.
+Then it will explain the code to you.
+But at a high level,
+whenever any URL or route
+meets those patterns,
+then this middleware code will be wrong.
+But at the moment,
+it didn't really gate anything.
+So I'm going to update the code
+a little bit here.
+First, I'll create a matcher
+for what are the pages
+that want to be gated
+for only signup user.
+And add a default endpoint
+to every single page.
+But you can also change this
+to gate only specific pages.
+Then I will write logic
+that if the user ID didn't exist
+and they are trying to visit
+those type of gated page,
+then I will redirect them to sign in.
+And after sign in successfully,
+I will want to take them back to homepage.
+And on the other hand,
+if the user ID exists,
+then just proceed to the next action.
+And next, I also want to create a component
+where it will show sign in button
+if they haven't sign in
+and profile component
+if they already sign in.
+So I'll go to components folder
+and create a new file
+called headers.tsx.
+It looks something like this.
+Again, you can just highlight this code
+and add chat to get cursor
+to explain this code to you.
+Last thing is,
+I will go to the layout.tsx,
+import two things,
+Clark provider,
+which is thing that can enable Clark for us,
+as well as the header component
+that we defined earlier.
+And to activate Clark
+is actually really easy.
+We just need to wrap this HTML
+under the Clark provider.
+And that's pretty much it.
+Clark will automatically handle everything else.
+The last thing we want to do
+is insert the header component here
+and save.
+So now if I try to access local host again,
+at default, it will automatically take me
+to the sign in page.
+So now,
+I can sign in to emoji maker.
+And I can sign in with Google
+or email address.
+And after I log in,
+it will take me to the actual app.
+And on top right corner,
+I have this profile icon
+where I can manage,
+count, or sign out.
+So the authentication is also working.
+Last thing we need to do
+is connect the database
+and storage to Superbase
+so that you can keep track
+of each user,
+how many credits they have,
+what kind of emoji they created,
+and for each emoji,
+how many likes have been added.
+For the backend,
+we're going to use Superbase.
+So Superbase offers complete backend
+for both mobile
+and web applications.
+It was created back in 2019
+as an open source Firebase alternative.
+Before Superbase,
+the two major ones people use
+are Firebase and AWS Amplify.
+Both work,
+but the problem is that each one of them
+will lock you in a specific vendor
+from either Google Cloud or AWS.
+That's why Superbase was built
+and got popularity very quickly.
+And they offer full stack backend
+that cover both database authentication,
+file storage,
+and even vector embeddings.
+And their database is built
+based on Postgres,
+which is one of the most advanced
+open source relational database.
+They offer frontend SDK
+to connect to all those backend service
+quite easily
+for different web
+and mobile application frameworks.
+If you haven't built any backend
+or database before,
+this might sound challenging,
+but it's actually pretty straightforward.
+To get started,
+you normally try to figure out
+what kind of data table
+you actually need to create.
+So almost think about
+you have some Excel file sheet
+to store all the necessary data
+for your application to run.
+So in our email,
+I basically need two tables.
+Most of the time,
+you will need a users or profile table
+to store all the information
+about each users.
+And for each user,
+you will need to think through
+what kind of columns of data
+that you will need
+for like user ID,
+which pricing tier they are on,
+how many credits do they left,
+and Stripe customer ID
+or Stripe subscription ID
+if you want to implement the payment.
+Regarding all the emojis that we have,
+I will need to store the ID,
+the image URL,
+the prompt that has been used
+to generate emoji,
+the number of likes,
+as well as a user ID
+of the creator.
+And for the image URL,
+we will use super base storage
+to store all the image files.
+To start setting up the backend,
+we will create a column
+of super base first.
+And after that,
+you will create a new project,
+give it a name emoji maker
+and put in password
+and click create.
+And after you create it,
+you can click on connect button
+and go to app framework.
+We will copy this credential
+into the .env.local file.
+So step we are going to take
+for this emoji maker
+is that we will firstly create
+a relevant image
+and then we will create
+a new project.
+So we will create
+a new project
+and then we will create
+a new project
+and then we will create
+a new project
+and then we will create
+a new project.
+Firstly create a relevant
+super base tables
+and buckets
+and then implement
+the backend feature
+one by one.
+One is for connect
+and create the profile tables
+from clock
+and the second is
+we want to upload image
+to the storage bucket
+so that we have
+an image URL
+that can be accessed.
+Then we will set
+and update emojis table
+whenever user generate
+new emojis
+or whenever they update
+likes button.
+So firstly let me set up
+the user table.
+There are two ways
+you can do that.
+One is you can go to
+table editor
+and click on a new table
+for you to
+give a name
+like profiles
+and then define
+all the columns
+that you need
+like the user ID
+tier
+which can be
+tier
+and for each column
+you can define
+the data type
+like for tier
+I will choose
+text
+and you can also define
+the default value
+so at default
+it will be free
+and in the specific settings
+your set is normal
+which means whether
+this field is optional
+and for me
+this field is not optional
+so I will
+uncheck that
+as well
+add credits.
+If each user
+you only want
+to be able to set
+let's say
+three credits
+then you can set up
+a credits like this
+and again
+it shouldn't be normal
+so you can create table
+using UI like this
+but what I will recommend
+is you can go to
+SQL editor
+to set up
+the table there
+so in here
+I can paste in
+the SQL code
+where it will create table
+called profiles
+with user ID
+which is primary key
+the credits
+at default will be three
+the tier
+at default will be free
+and can be both
+free and pro
+so you can set up
+table ID
+and stripe subscription ID
+in case later
+you want to set up a payment
+and the date for created
+and updated
+and I can click on
+and then it will return
+this message
+success
+no rows returned
+if you go to
+table editor now
+you can see
+a table has been created
+with user ID
+credits
+tier
+subscription
+stripe IDs
+and date
+if you want to add
+a new column
+you can just add a new column
+here as well
+and next
+we want to also create
+emoji table
+the image URL
+the prompts
+the likes count
+the creator user ID
+as well as the creator date
+and I will just click on
+okay
+so it succeed as well
+and you can see
+the emoji table
+has been created
+and the last thing
+we want to do is
+I also want to set up
+a storage
+so storage is where
+we will upload
+all the image URLs
+I will go to storage
+and click on new bucket
+and give a table
+and give a name
+emojis
+and in my application
+I actually want
+image to be public
+accessible for everyone
+that's pretty much
+a setup
+and next thing is that
+I want to prompt
+the cursor
+to set up
+back-end features
+so inside the requirements
+folder
+I create a new
+back-end instruction
+where I give a
+project overview
+the text stack
+we're going to use
+as well as a section
+called tables
+and buckets
+that we already created
+so that the cursor knows
+what does the schema
+look like
+and this is where
+you can just
+basically copy paste
+a SQL query
+that you used in
+super base here directly
+and there are
+requirements section
+where I will list out
+all the back-end functionality
+that I can think of
+so let's say
+I want to create
+a user sign in
+by our Clark
+we should get a user ID
+from Clark
+check if the user
+already exists
+in the profiles table
+if it doesn't exist
+then create a user
+in the profile table
+if the user already exists
+then proceed
+and pass on the user ID
+to the functions
+like generate emojis
+then we also want
+to upload emojis
+generated to the
+storage bucket
+and then add a row
+to the emojis table
+we want to display
+all the images
+in the image grade
+as well
+and also implement
+the line interactions
+in the end
+but super base
+is pretty popular
+so I didn't need
+to add too much things
+I was just adding
+this one as an example
+and then click save
+and now I will
+go back to layout.tsx
+and then do command i
+so I will give you
+this instruction
+of building emoji
+maker web application
+frontend based on
+.md
+now help me build
+the back-end feature
+based on the back-end
+instructions
+let's firstly set up
+the create user
+to user table
+sync through steps
+to implement this
+let's sync step by step
+and then click enter
+now you can see
+that I created
+how to handle
+the user profile
+creation and verification
+and it also created
+a component called
+user profile initializer
+which will check
+clock and see
+if the user
+already signed in
+if so then continue
+to verify the user
+and also add
+this component
+to the layout.tsx
+but here is one arrow
+that looks like
+it forgot
+to add
+the used client
+so whenever
+this type of issue
+happens
+you can either
+just ask
+in the chat
+but this one
+is pretty straightforward
+you can just
+go to the
+user profile
+initializer
+and add used client
+and this is another arrow
+that the model
+not found
+and to resolve
+this arrow
+again you can just
+copy the arrow
+into the chat
+and let AI tell you
+how to resolve this one
+but this one should be
+pretty straightforward
+we just need to install
+the super base
+so I will click on
+new terminal
+and install the package
+so this time
+I can see
+the app is
+running successfully
+and the user is
+logged in
+so let's check
+but there's no user
+actually created
+in the profile table
+and we want
+to understand why
+so to do that
+I'll go back
+to the terminal
+and you will see
+this arrow
+and look like
+it is something
+around the clock
+and again
+I will just copy
+this file in
+and then pasting
+the arrow
+I got this arrow
+help me think
+through
+what is
+the root cause
+and how
+can
+I
+resolve it
+it looks like
+we are importing
+it wrong
+so I will
+copy
+and pasting this
+and it looks fine
+and if I refresh
+the page
+you can see that
+this user has been
+created successfully
+and if I log out
+and log in again
+with a different
+email address
+and this time
+you can see
+a new user
+has been signed in
+and if I go to the table
+a new user
+will be created
+so the user authentication
+part is working
+and I will do a commit
+connect
+clock
+to super base
+user table
+and next feature
+I wanted to implement
+is upload emoji
+to emoji
+super base storage
+bucket
+next
+let's
+implement
+the second
+requirements
+based on
+the backend
+instructions
+let's think
+step by step
+and I will
+add a root file
+to this
+and enter
+so it did a few things
+it first created
+a new route
+for generate emoji
+with functionality
+download image
+upload to sub base
+get the public url
+and then add a new
+route to the
+super base
+emoji table
+and also update
+the emoji generated
+TSX component
+with this latest code
+so I will click
+accept
+and the only part
+I found
+is that
+it removed the prefix
+I added before
+so I will add it back
+the talk emoji
+of the prompt
+and click save
+and now
+if I add a new one
+and generate
+okay
+looks like
+there are some arrows
+so I will
+again
+go to terminal
+and copy paste
+the server side arrow
+into chat
+but I can see
+the arrow is the same
+as the last time
+I actually need to use
+the super base service
+row key
+so if I go to
+super base
+then this key
+will be able
+to bypass
+all the row level
+security
+and I will add this
+service row key
+here
+and if I refresh
+the page
+and try to generate
+a new emoji
+okay nothing show up
+here
+but if I go to
+super base
+you can see that
+this is one
+emoji file
+has been created
+with this file url
+and if I go to
+storage
+emojis
+you can see
+the exact
+emoji file
+upload emoji
+files
+to super base
+and now we just have
+two features left
+display all the images
+in the emoji grade
+and like interaction
+I will pretty much
+do the same thing
+help me implement
+the third
+requirements
+for display
+all images
+in emoji grade
+let's think
+step by step
+so firstly
+it creates
+a route
+to fetch
+all emoji data
+from super base
+and then it
+update emoji grade
+components
+and also update
+emoji general
+as well as
+the main page
+so let's accept it
+okay now I get
+this arrow
+which I can
+copy paste
+into the chat
+I got this arrow
+after loading
+the page
+help me
+find the
+root cause
+and how to
+resolve it
+so this is arrow
+that normally
+next.js
+for safety purpose
+will only load
+image from trusted
+url
+so what we need to do
+is basically
+go to
+the
+next.config.mjs
+and modify
+this part
+let me try again
+okay looks like
+the image
+that we created
+in the table
+didn't really
+display here
+so I will need to
+go back to
+the composer
+and ask it
+in super base
+emojis
+table
+I can see
+there
+are
+one emoji
+entity
+however
+nothing
+is shown
+on the
+UI
+let's think
+step by step
+what is the
+result
+and how can
+we resolve
+it
+so this time
+we just add
+a bit more
+console log
+for debugging
+so I will just
+accept alpha
+now
+and refresh
+this time
+it actually
+show up
+so that's great
+and we will try
+to generate
+again
+so the new image
+has been created
+and displayed
+here
+if I go to
+super base
+a new image
+also displayed
+here
+so it has
+kind of weird
+counter
+at top
+so I'm going to
+go to composer
+and tell it
+looks like
+it's working
+however
+some features
+and UI
+are tweaked
+help me fix
+things below
+one
+when hovering
+the image
+card
+it should
+show
+two icon
+buttons
+one for download
+image
+one for like
+at the
+bottom
+of the
+image
+return
+from the
+emoji table
+right align
+and third is that
+remove the
+total count
+and I will also
+add the
+back end
+and front end
+instruction
+file here
+so it has
+some additional
+context
+and accept all
+okay perfect
+so the app
+has been updated
+with prompt
+and number of
+likes
+and when I hover
+it
+the two button
+will be showing
+up
+I will commit
+this as well
+so let's
+go to the
+list
+I wanted to
+implement the
+like
+interactions
+so great
+now help me
+implement
+the last
+back end
+function
+like the
+interaction
+based on
+the back end
+instruction
+here
+so it creates
+new routes
+for the
+like
+interaction
+and update
+the emoji
+grade
+component
+to use
+this
+the only thing
+is that
+in here
+that user
+can like
+the same
+image
+multiple times
+which is not
+what we want
+so I will give
+the feedback
+one user
+can only
+like
+one emoji
+once
+after
+the emoji
+is liked
+the like
+button
+should be
+toggled
+to active
+clicking
+on active
+like
+button
+I will go to
+sub base
+and create
+new query
+and run
+so a new
+table should
+be created
+here
+and then it
+also asks me
+to create
+a new
+sub base
+function
+so I
+copy
+this
+and run
+this
+okay
+and then I
+will click
+accept
+all
+and go
+back
+to our
+web
+application
+two of
+those emojis
+it will add
+both records
+here however
+it is not displaying
+the number of
+likes properly
+so I will need
+to give
+more feedback
+I can see the
+emoji likes
+are updated
+correctly
+in super base
+however
+the emoji grid
+is not displaying
+number of
+likes properly
+the number
+disappeared
+after I click
+like
+help me fix
+this
+let's think
+step by step
+I will
+save
+this
+and
+refresh
+page
+okay I can see
+that the
+number is
+displaying
+properly
+here
+and if I
+uncheck
+that
+it didn't
+have any
+if I
+check it
+again
+now this
+time I
+will
+come back
+with more
+specific
+behavior
+so normally
+the more
+I can see
+the more
+I can see
+the more
+I can see
+this is
+why
+I prefer
+to do
+debugging
+in the
+chat UI
+instead of
+composer
+because
+if I do
+in composer
+then the
+composer
+chat history
+will be
+filled
+with
+all
+those
+debugging
+information
+versus
+in the
+chat I can just
+go back
+to the
+chat
+and
+I can
+see
+that
+the
+timeout
+is
+quite
+short
+and
+this
+will
+cause
+some
+kind
+of
+weird
+behavior
+that
+it
+failed
+to
+actually
+create
+image
+the easiest
+way to
+deploy
+the
+next.js
+app is
+using
+Vercel
+so you can
+create an
+account on
+Vercel
+just login
+via your
+github
+and then create a
+new project
+making sure
+to upload
+the latest
+code to
+github
+already
+and I will
+choose this
+emoji
+generate
+cursor
+I need to
+use cursor
+to debug
+so I got
+this arrow
+this way
+it looks like I
+haven't really
+installed
+replicate
+so I just
+install it
+add to
+package
+and then
+push
+again
+now I got
+a few more
+arrows
+the easiest
+way again
+you just
+copy paste
+everything
+and put
+into the
+cursor chat
+where it has
+context
+so I will
+remove
+this line
+to be something
+like this
+because the
+request was
+never actually
+used
+and then in the
+emoji generator
+we remove
+this import
+that is never
+used
+all right
+so I update
+everything
+based on
+instruction
+and then
+add a new
+commit
+add a fix
+and remove
+unused
+imports
+and with cursor
+every time you
+publish a new
+error you might
+wonder why the
+application works
+when running on your
+local host
+but has so many
+new errors
+when you deploy it
+that's mainly due to
+the difference between
+local and production
+environments
+Verso might use
+different Node.js
+version
+different file
+systems
+good thing is the
+process of debugging
+is pretty similar
+you can always just
+come back
+and then add an
+error code here
+into chat
+and get a cursor
+so I can either
+copy paste or just
+click on apply
+and accept everything
+and type arrows
+where Verso
+prefer us to
+define very specific
+types
+instead of any
+so now the deployment
+has been successful
+I can click on visit
+it will take me
+to this app
+so at the beginning
+since no one logged in
+I will
+log in first
+then it will take me
+into this app
+that we created
+earlier
+and it's fully functional
+user can generate
+new emojis
+or like dislike
+download images
+so this kind of
+whole end-to-end process
+of how can you build
+an actual production
+application
+deployment
+with cursor
+and as you can see
+I'm not a front-end developer
+but I was able to build
+such application
+in just less than an hour
+and there are a lot more
+tips I want to share
+as I use cursor
+more and more
+and if you want to dive
+deeper into what we have
+talked about today
+you can join my AI
+builder club community
+where I will have
+step-by-step detailed
+code breakdown
+and prompt of every
+single example
+that we mentioned
+in this video
+where you can just copy
+paste the code directly
+and share questions
+and challenges you have
+in a community of
+all the other AI
+builders
+that might already
+experience the problem
+that you are having now
+you can click on the link
+in the description below
+to join the community today
+and if there are
+any other type of cursor tips
+that you see
+can speed up this process
+even further
+please comment below
+and let me know
+I will continue sharing
+new interesting cursor tips
+about how can you build
+production applications
+for your dream app
+so please like and subscribe
+if you want to keep updated
+thank you
+and I'll see you next time

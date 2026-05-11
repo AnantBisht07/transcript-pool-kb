@@ -1,0 +1,122 @@
+# language=en
+# probability=0.9995
+
+This is to show you how to use the features when you're building inside of
+pickaxe and creating either a form style pickaxe or a chat style pickaxe. So when
+you're on your dashboard you're gonna see all of your pickaxes down here.
+You're gonna head over to create. Now typically I create form style pickaxes
+but I often have started to use the chat version. The difference is the form
+creates that kind of Madlib style or fill in the blank style GPT where they
+fill in the blanks and then it does the output. The pros to that is it's very
+easy for the user especially people that aren't very AI savvy to follow along and
+to get the results. The cons of using the form style in pickaxe is that they can't
+have that long conversation that back-and-forth that a lot of people are
+used to having with chat GPT or some of the other large language models like
+clot. When you use a form and then you try to let them kind of chat back and
+forth with it it doesn't work really well. That's why you would use the chat
+version. But for the sake of this I'm going to show you the form quickly. You
+click on it it's going to open up a new window. In this area you're going to
+type in the role and you can start with one of the clone roles so that you're
+not starting from scratch. Some of the clones that I give you already have
+roles included so always just you know you can use a standardized role or you
+can then just update it a little bit as needed. This is the area in the prompt
+frame where you're going to put in the instructions what the pickaxe can expect
+to receive from the user and this is also where you create those form style
+fields. This right here is how you use the different LLMs or large language
+models. Typically these days I am using as of the time of this recording GPT 4.0
+which is the most recent and newest version of the chat GPT large language
+model or I use Clod 3 Opus which is known to write very high quality copy
+and marketing messaging. So I usually set it to 4.0 and see how it does. I'm just
+going to open up another one just so you can kind of get a vibe on it. When you
+click on edit it's going to bring you in. This is what it looks like when it's all
+filled out. These places where you see inputs this is connected directly to a
+one of these form fields over here. So the idea is is that you tell the pickaxe
+what it's going to get and then the user information over here is kind of like
+you can update this because this is the question that the user will fill out. You
+can choose a long answer, a short answer, a multiple choice, or a checkbox. I
+typically use short answer, long answer, or multiple choice. You want it to be
+specific so that the user knows what to put in there and then also you notice
+when you click on it you can say whether it's required or not. In order to create
+these little user
+inputs you scroll down to the bottom and underneath where you choose the large
+language model you just click here on add user input and it adds that field to
+wherever your wherever your cursor is sitting at the time. The other things you
+can do are you can go into configure and you can mess around with the output
+lengths. I typically don't mess around with this token lengths or outputs and
+input lengths too much. You can click down here on creativity and you can
+tell it where you want the creativity to land. I usually go about
+1.9 or 1.0. You can talk about whether you want it to use specific words or
+avoid certain words. Typically on the avoid certain words or prohibited words I
+put that right into the instructions but you can put this in here as well. You
+can go up to learn and this is very important because oftentimes you will
+have a knowledge doc that accompanies the prompt and in the prompt
+specifically you will tell it how to refer to and how to use the information
+in the knowledge doc so that it can create really powerful outputs. And to do
+that you upload the knowledge doc here. You can also have it review a
+web page. If you clicked on this you would put in a URL. If you clicked on this
+it would allow you to upload a file. So that's a really important thing. This act
+I don't typically use very often but there are some specific kind of use
+cases in here that might be interesting. You can create a webhook with Zapier,
+different types of things. Typically for the sake of what we're working on we're
+going to be working in the prompts and then we're going to be using the learn
+to configure it. Now what happens if I delete this and then I want to
+re-add it? It's not going to put it back up at the top here where it belongs.
+It's going to put that question down at the bottom. So oftentimes I will write
+all of my instructions and then at the end when I'm done I will go and I will
+click. I will scroll down and I will add in the add user prompt. I will update
+over here and then when I'm all done the last one I always add is for
+internal use only full username and it's going to show me that I always ask for
+username and I make it required. And again that's
+because you're gonna have access to all of the responses. It's so good for like
+market research and to make sure that your clients are actually using the
+tools that you provide them. But also from time to time they may do an input
+and then get the outputs and forget to make a copy of the outputs. And if they
+refresh the page or they close the browser and then they come back to it
+their outputs are gonna be gone most likely. So from time to time they may come
+back to you. It's your responsibility to make sure that in the description you may
+want to put something like don't forget to copy outputs into your workbook. And
+you might want to start all of the description underneath the title like
+this just so people are reminded to do it.
+Then you're gonna go ahead and hit continue. A couple things over here is
+for the form I typically don't have enable chat responses turned on because
+again the API doesn't work really great when you use a form for the person then
+to have that two-way conversation that ongoing conversation. So that's one of
+the cons of using forms but typically when you're creating a GPT or a pickaxe
+like this they really want those outputs and then they can go from there they can
+bring it into another pickaxe or another GPT and keep going. You can upload your
+own icon. The round circle you can upload your own icon. You can upload your own
+icon. You have a canva template to create your own. It can be your initials. It can
+be the initials of the you know the name of your program whatever it is right. You
+can upload that here just by clicking on that X and then finding the file and uploading
+it. Keep in mind this gets kind of small so you may not want to put an entire name
+of a course or something in here but you can do whatever you want with this space.
+You want to make sure it is set to unlisted and not public because if it's public than
+anybody using pickaxe can find it. Unlisted means that you're gonna only share it with
+specific people like your clients.
+And you want to make sure that clonable is turned off. That way they can't clone the
+full copy and your instructions into their own account. And then when you're all done
+with all these you're gonna go over here and click on publish. And once you click on
+publish let me show you what's gonna happen. Click it. It publishes. You can now test it
+right in here and you can see all of the responses by scrolling down. The other thing
+you can do is you can share the link directly to a URL that's just the pickaxe. It doesn't
+look very pretty. It kind of looks like. Let me just show you what it's gonna look
+like if I copy it. It just kinda looks plain and boring but if you really want to get it
+to somebody quickly it's good enough. Here's how I like to do it. You click on deploy and
+now you get the option of adding it to a studio or embedding it. When you click on
+embed you're gonna see what it looks like and from here you can decide what type of
+embed you want. I usually use inline iframe. You can make it minimalist or boxes. When
+it has boxes it puts a box around it versus minimalist which is just like a line. You
+can do the button as a filled in solid like it is here or an outline. Some of the other
+things you can do under content is you can decide whether you want that picture, that
+icon to show up, if you want to show the title, if you want to show the description.
+Under type you can go ahead and change the text. So now you can see here. Let's see.
+What text is it using? So for labels I want to change it to a Remo and now you can see
+it's changed it. You can see that my header is in Anton and that the button is also in
+that Anton font. You can change the colors and you can
+really style it and make it your own. So it's a really fun tool to use. You can also
+see what it would look like on mobile and then when you're done you simply copy the
+embed code here. You paste it into one of those like embed or HTML or code fields inside
+of a lesson or on a web page and then you have this customized pickaxe directly in your
+own content and that way you can control access to it. Okay so that is the long and the short
+of it.
+Subtitles by the Amara.org community

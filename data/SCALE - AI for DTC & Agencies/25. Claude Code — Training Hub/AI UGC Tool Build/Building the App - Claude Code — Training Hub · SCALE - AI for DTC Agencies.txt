@@ -1,0 +1,117 @@
+# language=en
+# probability=0.9995
+
+All right. I literally ended the previous video and just started back right away because Claude
+is coding. So where we left off, we approved that plan and now Claude is building its to-do list
+and it's going to work through that plan one by one. So here is that to-do list that it created
+when I was off camera. So there's about, I don't know, a 10 step plan here. So again,
+we just let Claude go back and forth. And now at the bottom here is where we can change this
+ask permission to auto accept edits. This will allow Claude to work a little bit faster.
+I'm not going to make you sit through as it works through all of these bullets. All right. So I
+went downstairs and grabbed a cup of coffee and came back. And about 10 minutes later, Claude
+has built out the studio directly. At least it says it has.
+So what?
+What we can do here is I'm going to click on preview and I didn't ask Claude to generate
+some kind of preview in the sidebar here. I guess I'm asking it right now. I just want to take a look
+at how it's rendering inside of Claude first, right? We're not going to deploy
+on Vercel until it's in a really, really polished state. So let's just have Claude run the server,
+which it's trying to do right now, I believe. And just as an aside, like the,
+to me, one of the more annoying parts about vibe coding is the whole local host trying to get the
+app running on like our local ports. I always run into issues with this. You can see it's testing
+different ports here. Oh, all right. There we go. Actually it was not that painful. So as you
+know, if you watch the previous series, Claude is now going to take screenshots of what it
+produced, right? So we've got our app up here. We've got our image tab.
+We've got our video tab and our asset tab. All right. Awesome. So again, we're making a very
+basic UGC style creator tool in here, and it looks pretty good. So we want to actually test
+to see if these models work. Now, one thing that Claude does not have, at least I don't think so
+is my Gemini API key. So all right. The app looks great. I can see it on the local host.
+I want to test it out. So I'm going to go ahead and test it out. So I'm going to go ahead and test it out.
+I'm going to test the app. I think I need to give you my Gemini API key. So Claude is saying to add
+it to our dot ENV local. Now I'm going to be 1000% truthful with you. I have no problem sending
+my API key in a chat. Some people don't like that. So let's try to see if we can add it natively.
+Now, the problem that I see is Claude is telling us to add it to this folder, this dot ENV dot
+unless I'm just missing it. I don't really see it. So I'm going to paste that in. I don't actually
+see the ENV dot local file in the project. So we can cover trying to add our API keys
+directly to the project. All right. So Claude is saying we have to click on command shift out.
+So command shift and then period did bring up these hidden files. That's something I did not know.
+But when I try to open,
+this, I'm going to get an error. And this is why I have no problem just sending the API key
+in the chat. All right. I was able to find it, but I'm not actually able to open this file. Can I just
+send it in the chat? See, and now Claude is going to say, hey, send it in the chat and I'll add it
+for you. All right. So I pasted in my API key above and then Claude came back and said, hey,
+if you need the full end to end functionality, we still need to add all of these Vercel
+features here, but I don't want to go in Vercel.
+Yet. So I'm just saying, hey, I just want to test the functionality locally. I just want to see if
+we can create images and videos locally. So Claude's making some changes. All right. Claude
+says we are ready to test. So let's first test the image generator. Now, one thing that is not
+here is being able to upload a reference image. We did cover that in the Higgs field build. So
+I'm just going to skip that for now. And we can just do text to prompt.
+So let's do a UGC style photo of a 30 year old woman standing in her kitchen. All right. So the
+generate button highlights, which is great. We've got the aspect ratio and we've got the resolution.
+Let's click on generate. All right. We're getting a nice little loading spinner here,
+generating the image. We're not getting an error right away. So this cross your
+fingers appears to be working. And that worked. That looks pretty good, actually. So it worked on
+the first shot. We've got our image. We can't really click into it. That's one thing. Now,
+I wonder if I can download it. All right. So the download button works. I can't click into it.
+I wonder if it shows up in the assets. Now, in terms of the assets page, what it's saying down
+here is since we don't have a database, which is what we're going to do,
+with Vercel, it's not going to display that. So for local mode, we're not going to have that
+assets right now, which I think is fine. We can probably just go straight to Vercel for that.
+But the image generation did work. But when I go back, it's now not there. So let's do it again.
+A UGC style image of a 30 year old woman standing in her kitchen is what I want to test. Number one
+is I'd like to be able to just kind of click into the image and have it pop up.
+And then we need to test that video generation where we want to send it to Google VO3 to kind of
+animate the image. All right. So that looks very similar to the first one. The use in video button
+does not work. Yeah. So that is an error. All right. The image generation works. It generated
+an image in the first shot. Two things. Number one, I'm not actually able to click into the image.
+I'd like to click into the...
+image and see more details about it and also be able to send it to the video model. So let me go
+to Yapper actually and give it an example. Right. So here is an example, which I included when we
+were talking with Claude Chat. But this will help Claude with a reference. So let's go back.
+I've attached an image here to explain what I mean. The other issue is that when I when I click
+on the button in the image or below the image to generate a video, it didn't work and it actually
+kind of shut down the server because now there's nothing displaying on the server. All right. So
+let's see if Claude can fix that issue. It kind of shut down the whole app here.
+All right. So Claude made some changes. We are back. Let's do. All right. There is that dude
+in the car. Let's see. All right. I can click into it. That's pretty cool. Very, very nice.
+So I click into here and let's see if I click on create video. No, it kind of crashes the server
+again. All right. So I generated a new image and I was able to click into it and it showed
+the details. So that worked well. But when I clicked the button to generate a video again,
+it crashed the server. Also, it would be great if there's an easy way to figure out how to save
+these generations locally on the assets page, because now I have to generate these AI actors
+from scratch every single time. So let's see if Claude can figure out a way to save these assets.
+What happened is that since we told it, it's going to be an app that's hosted on Vercel and
+Vercel has its own database. So I think Claude built the app initially that way. So it's meant
+to save all of these.
+Photos and videos in Vercel, not save it in our browser, but I'm sure it can come up with a
+solution. All right. Let's see if we get this fixed once and for all. Claude came back. I've
+got a new image here. Let's see. I can click in. If I click on create video. Perfect. It takes me
+to the video page. Very cool. So we might as well test this right away since we already have our
+image here. She stirs the food in the pan.
+As the camera zooms in slowly and she smiles at the camera. So let's just do something like that.
+Again, we've got VO 3.1. I didn't put anything for audio. So who knows? It may do a dialogue as
+well. I just want to see if the API call actually works and if we can get a video generated in here.
+All right. So we ran into a little issue here where the video is just not rendering. So I sent
+a prompt off to Claude with a screenshot. It identified me. So I'm going to go ahead and do
+that. I'm going to go ahead and try to fix it. All right. So Claude says we can test again. Now
+what's cool is it did correct the assets. So it's saving our assets here. So let me see if I can
+click in from here. Go use in video. That did not work. Let me try that again. Use in video. No.
+So let me go back. All right. So the asset page is working. But when I try to select the image,
+from the asset page, so it opens, it opens it up in a new model, which is great. A new modal,
+which is great. But when I click video, it doesn't work. It just redirects to the video
+page, but it doesn't grab the reference image. All right. Let's have Claude clean that up.
+All right. So Claude was able to fix that for us. Let's now test the video again.
+She stirs the vegetables in the pan as the camera slowly zooms in on her. All right. So after
+something.
+More back and forth with Claude, which I spared you guys the back and forth and some of the errors
+that I was running into. And this is just a part of vibe coding. But you can see we now have our
+eight second video. So here is the image that we used as a reference. Here is the prompt,
+very basic prompt. And let's check out our video. You can see it's eight seconds.
+We're just going to saute these vegetables for a few minutes until they are nice and vibrant.
+All right. Really good there. So the prompt was just that she stirs the vegetables in the pan
+and the camera slowly zooms in. Google VO added that dialogue, but I thought that came out
+really nice. And now we have a really good basic version where we can create our characters
+in the image tab. We can find them in the assets tab. So these are the ones that failed.
+They're still in here. We could clean that up, but here we've got our assets.
+That's the still image. That's the video. We can open them up from this page right here.
+Very, very cool. All right. We'll stop at this video and continue in the next one.

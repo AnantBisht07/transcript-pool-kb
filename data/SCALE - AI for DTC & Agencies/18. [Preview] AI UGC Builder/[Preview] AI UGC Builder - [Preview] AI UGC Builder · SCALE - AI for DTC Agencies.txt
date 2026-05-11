@@ -1,0 +1,162 @@
+# language=en
+# probability=0.9995
+
+So if you opt for the annual plan, you get one of the best bonuses, which is this AI UGC builder.
+Now think of this as having your own ARC ads inside your own Airtable and N8N account where you can create these UGC style AI videos for a fraction of the cost of ARC ads.
+So if you don't know ARC ads and these other UGC tools charge about $10 per video.
+And what I've built is basically a custom version of this that will run inside your Airtable and inside your N8N.
+Now, again, this is exclusively available to people who opt in for the annual plan.
+And so what the rest of this video is, is a demonstration of what this tool is capable of.
+So you can decide whether it's right for you.
+Hey, what's up, everyone?
+So this is the AI UGC video creator in this video.
+This is just a walkthrough of what is possible with this tool in the videos below.
+I'll show you kind of how to do all of this step by step.
+So you can consider this the overview video of what this tool is doing.
+So at the end of the day, what we're trying to do is generate UGC style AI videos using Airtable and N8N.
+So we don't have to pay for tools like ARC ads, which charge $11 per video.
+OK, so I want to just first show you some of the videos that I've generated in here.
+And again, these are.
+They're UGC style videos.
+So here is kind of a quick VO3 type video that I'll play.
+This fixed my bloating without cutting carbs or giving up coffee.
+All right.
+So really good image quality, really good video quality, really good product fidelity in that video as well.
+So those are those quick hitting eight second type videos.
+Maybe you want a new hook.
+Right.
+So those shorter form UGC videos.
+But we also have.
+Extended mode.
+Right.
+And these are longer UGC style videos.
+So these are better for talking head where you want an extended scene.
+Right.
+These can go up to a minute long.
+Now, the quality is not quite as good as VO3 yet, but you get a longer generation.
+So here's that same AI avatar in a longer video.
+You'll notice this one's 27 seconds.
+All right.
+So I've tried probably a dozen different protein powders over the years, and most of them taste like chalk or give me.
+Stomach issues.
+This one completely different.
+Right.
+So you can see that she's reading a script.
+We have 11 labs voice integration in there, and it's a 27 second video.
+So that's going to be the main use case, but we can also generate some B roll in here as well.
+So if I go over to the B roll library, I'll just play an example here.
+All right.
+So there, you've got a nice B roll shot of those goalie.
+Gummies kind of got that background noise.
+And then we've got the hand holding the product.
+So I'll quickly walk you through the different features, but again, all of the videos below show you actually how to do this step by step.
+So the first thing that I want to point out is the actor library.
+So I am going to ship this with an existing library of about 30 actors, and you can find those actors in the actor library over here.
+Right?
+So these are kind of pre-made UGC style characters that you can put into a video.
+If you want the other thing I want to call out.
+Is the voice library.
+Okay.
+So if you click over here, you see, we have direct integration with 11 labs and I'll show you where you could select these voices.
+But from here, you can view the gender, you can view the age, and you can play the audio in line and air table just by hitting these play.
+Just trust yourself, then you will know how to live.
+All right.
+So here you can see all of the voices we have with 11 labs.
+And again, you can preview them in here.
+All right.
+Now let's talk quickly through the different features.
+So the first thing.
+That I want to show you is how you can create your own actor.
+So again, we have the actor library, which will have these pre-generated actors, but of course you can create your own, but you might give your actor a name.
+So I might say Sophia wellness, and then you can describe your actor, what they look like, maybe the scene or the setting where they are.
+Now there's this parent actor option down here, which means you can create a variation of an existing actor.
+So if you want to take an actor, you've.
+Created and put them in a new setting or a new scene.
+You can do that here.
+I'm not going to do that.
+I'm going to make this a brand new actor, but you have the option to do that here.
+And then another optional feature here is you can have them holding a product.
+Like I showed you in that goalie video.
+So if that is the case, you can upload the product here, but for these purposes, I'm just going to create the actor from scratch with no product.
+So I'm going to click on create, and now you'll notice when I hop into my actor library, and this is sorted by alphabetical.
+Order, if I scroll down, I think it was Sophia, so you can see, we have a placeholder here for Sophia.
+So what's going on right now is this is getting generated in the back end through an eight N with nano banana.
+And when that automation finishes running, we will have our new AI actor right here inside of air table.
+All right, we can see that image come in and now we have our brand new actor.
+So this is Sophia.
+Well, this, and I can use her in any UGC style video, whether it's that short eight second clip or the longer talking head variation.
+So this is how you create your actors.
+And again, if I wanted to, I could choose Sophia from the parent actor in the create actor page.
+So now I have her selected.
+And if I wanted to put her in a different scene or maybe a different look or wearing a different outfit, or maybe she's in a car, I could add that prompt up here.
+And then.
+I'm going to give Sophia a name like Sophia car, for example, and what it's going to do is create a new variation of Sophia.
+So again, that's what the parent option there.
+And again, we can also generate actors and create variations of actors holding a product.
+And all you have to do there is upload your product to this field.
+But again, all of that is below in the other videos.
+All right, quickly, let me show you how to actually make the UGC video.
+So it's this page over here, UGC generator.
+Now, again, I explained.
+There's.
+Two modes here.
+There's the quick mode, which is those eight second generation and the extended mode, which is those talking heads, 62nd videos.
+If your script is long enough for that.
+So the first thing you do is select your mode for this quick demo.
+I'm going to select quick, then you select your actor, right?
+So which actor do you want reading your script?
+So let me select Evelyn skincare over here.
+Then we need a dialogue.
+Okay.
+So what is our actor actually going to say in the video?
+So I'm going to paste.
+A quick dialogue in here.
+Remember, this is only a eight second max clip, and then there's an optional field here for any action.
+So if you want to describe any gestures or expressions, you can paste it in this box over here.
+So I'm going to click create.
+And then for this, I'm going to go into my UGC library.
+And here is that record that I created, that video that I just submitted.
+We can see that it's running, right?
+So this is the Evelyn video right here.
+So when these finish generating, you can just click into the record.
+Like this, and you can play the video in line in air table like this.
+So while that one is running, I just want to show you the other option for the UGC generator, which I talked about, which is the extended mode.
+Now you'll notice right now, there's no voice.
+You can't select a voice, but when you select extended mode, then you'll get that voice drop down.
+So with extended mode, same idea, you select an actor, you select a voice.
+And again, you can preview the voices in the voice library.
+Okay.
+You give a dialogue.
+Now, remember these videos can go on much longer and you optionally describe the action.
+And so it's the same general workflow.
+When you hit create, it's going to show up in your UGC library.
+Again, full demos are below this video and we can see that video just finish up.
+So you can see this is now tagged as success.
+So again, I can click into this card and we've got Evelyn here, our character or actor.
+So when I click into the video again, we can play this directly inside of air table.
+I wasn't going to say anything until I was sure, but this actually works two weeks in and I can already see a difference.
+All right.
+That's a really good generation there from VO three.
+So that's how you quickly generate your UGC videos and find them in the UGC library.
+All right.
+Last quick preview that I want to show you is the B roll generator.
+So you can generate B roll here and you can do this either for an actor who may or may not be holding a product, or you can just do it for the product.
+It's self.
+So if I wanted to try to do this for an actor here, let's say I selected Ava and since I have an actor selected, I'm not going to select a product, but I'm going to give it a quick prompt here.
+Let's see if it can show a woman opening a refrigerator in a modern kitchen.
+Okay.
+So I'm going to click on create.
+And again, your B roll videos will live in this B roll library.
+And so that's that video over here.
+We can see that it's running, but as I showed you from earlier, we can click into these cards here and we can play these videos in line like this.
+Okay.
+Okay.
+So that's an example of a product to B roll.
+All right.
+So that B roll finished rolling up.
+Now let me open this.
+Now I should note the image that I used of the actor is she is outside and the prompt, I put her in a modern kitchen.
+So that's probably going to be an issue, but let's see what happens.
+So let's play the video.
+All right.
+So.

@@ -1,0 +1,599 @@
+# language=en
+# probability=1.0000
+
+All right, we are going to talk about the second way to edit a podcast and that is via
+multicam editing. I'm gonna go here.
+Thomas Frank. So this is a podcast that I did in the very, very beginning and I thought it would
+be more interesting to edit a podcast like this because, well, one, you have to ignore the fact
+that it doesn't look the best. Like his angle is decent. Like this was in transition between
+offices. It looks terrible. This wide angle, the lighting is awful, but that's not what is
+important for this edit. Look at all these angles. It is multiple different clips because the GH5 at
+the time had a record limit and it like basically split the clips. I think the Sarah angle I had to
+get up and restart a few times. I think the Sarah angle I had to get up and restart a few times.
+So there's a ton of tutorials on YouTube, how to do multicam with a very clean setup of one,
+you know, Sarah angle, one Thomas angle and one wide angle, and then two audio tracks for your
+podcast. There actually, you know, I looked it up. There actually isn't a lot with two audio
+tracks for multicam. So we'll get into that. But I figured, hey, I think more problems are
+going to pop up with this kind of setup.
+Which is more helpful for you. And so I'll kind of show you how I navigate this. And obviously the
+easy way to do multicam is like I just said, having one continuous clip for each person's
+angle, one continuous clip for wide. And then you basically like select, whoops, you select all
+those clips, right to click, and then create new multicam clip from the selected clips and boom,
+bada bing, you're in business. But I imagine we're going to be encountering,
+uh, some potential issues here, which is more interesting for this use use case.
+Let me turn on key caster so you guys can see the keystrokes that I'm going to be hitting.
+There you go.
+All right. First step of multicam editing is you're going to select all the clips and audio that you need.
+And I think you'll find that DaVinci Resolve is actually pretty magical when it comes to lining up clips.
+Now, I don't know what's going to happen.
+With the fact that I have a ton of different clips that aren't perfectly in line, right?
+I think some of these clips I started and stopped, so hopefully it'll detect the gaps, but I'm going to click on audio.
+I'm going to hold down command and then select Sarah Thomas and wide.
+So command audio, Sarah Thomas wide that puts all of the clips right here.
+And I'm going to select the top one. Command A.
+Why is key caster not?
+Command A. There you go.
+So this selects all of your clips and the audio.
+We're going to right click and then create new multicam clip using selected clips.
+So I'm going to delete this.
+We'll just say multicam frame rate is 23, nine, seven, six angle sync.
+So this is going to sync based on sound.
+This is key.
+Actually.
+Make sure all of.
+Your.
+Clips.
+The hard time to go to bed.
+As you can tell, all of the actual video clips have scratch audio exchange, but it's not just.
+So even though the audio isn't good, it's enough to sync it up with a good audio.
+That's here for three million.
+So I'm like, OK, so if you don't know the frame rate that you recorded in, hopefully you followed all the steps on,
+you know, the settings for FX 30 or FX three.
+If you follow those instructions, it'll be four K.
+29, nine, seven, AKA 30 frames per second.
+But I recorded this goodness six years ago, seven years ago.
+So I have no idea what it is.
+Let's see.
+OK, so 1080 and then 23, nine, seven.
+So that is going to be what we're going to set the multicam settings to angle sync based on the sound.
+Just keep that to sequential.
+This will change the angle name based on the clip, but I'm guessing we're going to have to move the clips around.
+So that might get confusing.
+So I'm just going to keep it.
+At.
+Sequential.
+If you have a very straightforward multicam where there's only three clips, one or two audios, you can change that to clip name.
+Split, detect clips from the same camera.
+Don't know if that's going to work.
+I do not want the clips move to their own multicam.
+Then use source audio channels, create and let's see what happens.
+All right.
+That just took one or two minutes.
+Let's see what we got here.
+Oh, interesting.
+It put it in its own multicam.
+Look at all these angles.
+So we got a unique angle for each camera clip.
+So it did not recognize that, you know, all the Sarah clips were from the same camera, but that's fine.
+So we are going to right click this and say open in timeline and then we'll see what it did.
+Oh, interesting.
+Okay.
+It's interesting how it's stacked all of these.
+So these are our two good audio clips.
+These are from the microphones and then all the other audio that you see are from the individual video tracks.
+So it looks like it did line it up.
+Let's just test it out real quick and then we'll clean this up and see, this is why I'm glad I chose this because this looks kind of intimidating.
+And sometimes you're going to have a messy podcast, right?
+With like multiple clips.
+If you don't, this will be extremely easy.
+And then you'll just have three clips stacked on top of each other.
+And then the multicam editing that we'll get into in a minute will be exactly the same.
+But we like a mess.
+Let's clean up the video tracks and then we'll do this audio.
+As you can see, this is a feature of the GH5 where it just splits it up into different clips.
+So we can just go ahead and drag all of these videos next to each other.
+Make sure this is turned on.
+If you have to do this, this is snapping.
+So the clips aren't going to move that much and it'll be very easy to just move them on down.
+See how it's kind of snapping.
+It's going to snap into the timeline.
+Snap.
+Okie dokie.
+And then we're going to disable that video track.
+We're going to clean up my angles.
+This is all of the wide angle.
+Fantastic.
+I want to make sure to not move it.
+If you have a very clean multicam sequence after doing the steps that I just showed you,
+go ahead and skip to this timestamp when we actually start multicam editing.
+Unless you want to watch me clean this up and see the problems that come up because it might help you.
+Ok.
+So this is the one P101 clips for me.
+And then the P105.
+That is Thomas.
+Thomas.
+So let's go ahead and line up Thomas here.
+Oops.
+Okay.
+So we have Thomas.
+Gosh, we have so many video tracks now.
+And then we're going to line up my angle.
+I'm just going to put the playhead at the end of that clip.
+Yeah.
+See, my angle was the one that I had to keep starting and stopping.
+I'll tell you what.
+The gear that we have nowadays is just so much better than just, you know, seven years ago.
+The fact that most modern day cameras now do not have a camera record lock.
+You can just record for an hour at a time is, oof, what a blessing.
+There used to be a, like, 29 minute record limit on a lot of cameras.
+And it made things difficult, especially if you're shooting long form stuff like weddings.
+Yeah.
+Like, wow.
+Things are easier now.
+Okay.
+That didn't take too long to clean up.
+Now we're going to move up the good audio.
+Okay.
+Oh, I think in that editing I accidentally deleted one of the audios.
+So watch out for that.
+Fortunately, each of our audio angles, even though they were recorded separately, they were recorded at the same time.
+So I just have to line this up exactly with that angle.
+Okay.
+Should be good to go.
+So a reminder, we're still in the multicam timeline.
+So I'm going to go ahead and solo the two good audios.
+And let's just make sure that everything is lined up.
+Be building networks.
+Okay.
+Wide is good.
+Solid two years before that where I find that sweet Broadway that you type into.
+Oh, can you?
+Oh, we move this time.
+I'll audition.
+Interesting.
+My clips are lined up towards the end, but not this first clip, which thankfully is only one clip.
+So we can fix that.
+And moving viruses from computer.
+Okay.
+If I sell now, I could just have to put it.
+Oh, recording.
+Okay.
+So the wide angle is perfectly aligned with the audio.
+Thomas's angle is perfectly aligned with the audio, which is great compulsion to it actually got all of those.
+Right.
+Even with the gaps.
+So that's great.
+The only thing that is off is this one clip of me in the beginning.
+So that.
+I mean, actually, that's actually pretty impressive.
+That resolve got all of these clips, all the audio aligned.
+It's just one clip that is off and we can manually line that up.
+I'm actually not too worried about that.
+But that's also why I just want to emphasize when you start recording your podcast, either in real life or remote, make sure both you and your guests do a singular clap.
+This is going to make it much easier to sync up the audio and post.
+However, if you have a camera that starts and stops.
+Like I did, you know, you're gonna have to do that per clip, which is annoying.
+But if you follow my gear guide religiously, you're not going to have to do that.
+But the thing with content is you're going to encounter something like this.
+That's annoying.
+Nothing is ever perfect.
+Okay.
+So what is happening on the wide?
+So.
+I'm just going to say I sit down in my chair here.
+So I put a marker.
+We're going to go back to my single shot and get our.
+Okay.
+So sitting down here.
+Okay.
+So it's actually very close.
+So I wonder if I made the mistake because look how close they are.
+I might have made the mistake when dragging the clip.
+I might have moved it.
+So the multicam might have done it correctly.
+Okay.
+So now we're in the general vicinity.
+Now we're going to look at these waveforms here.
+Very similar.
+We're just going to line up the waveforms.
+Okay.
+So.
+Okay.
+This is a good.
+And then I'm going to make sure the snapping is turned off because we really want some
+granular movement here.
+Boom.
+And look, this waveform is aligned.
+These waveforms are aligned.
+These here are aligned.
+And we should be fixed.
+So let's try this again.
+Kind of solo the good audio.
+Okay.
+And now we're lined up.
+Good.
+Another problem.
+Averted.
+Okay.
+So we cleaned up the footage in the multicam sequence.
+This is going to make editing in multicam much easier.
+So before we actually get editing, I want to do some basic adjustments to these angles.
+This wide angle is just, it's like so bad.
+Wow.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+attributes and we're just going to select the video attributes and as you can tell the rest
+the clips have the same crop okay now we want to brighten all of the clips because as you can tell
+it's very dark it's very grainy I'm just like roasting Sarah in the past but we want to fix
+that so we're going to select all of the clips I'm going to change it to a new clip color
+we'll just say apricot okay then we're going to go into the color tab and we want to basically
+just see all these clips that are apricot so we're going to go here we're going to organize
+them by clip color apricot and all those clips pop up in the color tab I'm going to select all
+the clips command a and we're going to put them in a group add into a new group and we're going
+to say wide angle perfect and now we can apply a grade to all of the wide angle clips we're going
+to go down here group post clip by selecting post clip the color grade that you do on one clip will
+be applied to the entire group so as you can tell if I increase the shadows here it's going to
+increase the shadows and all of the clips in that group super helpful right this is why I love
+DaVinci Resolve and the color tab and groups I will never be going back and forth between the
+back into Premiere and using adjustment layers we're just going to raise the shadows to brighten
+it up a bit raise the highlights a little bit increase the saturation a little bit this wide
+angle is pretty bad so we're not going to use it a lot but this is better than that again if all
+of this was one clip all you would have to do is select the one clip go into the color tab
+and then add that one singular clip
+into its own group into the wide angle group and then as you cut it if you want to apply a grade
+across all of those clips it would stay in the same group change it to lime and then we're going
+to get all of the lime clips make sure to unselect the apricot and then we're going to
+select all and then put this into a new group and this will be Sarah
+perfect and then we're actually going to bring the brightness down a little bit
+make it a little bit more blue to match the other angle a little bit more all righty and
+what we want to do here is oh this is such a good example actually first of all when you're
+filming so much junk on the table right minimize that put that on the floor what are you even
+doing again this was a time where video podcast was not the main thing and see I hate this when
+you have a little bit of the other person's uh facing the shot like this it looks so ugly
+sometimes you can do this really well where it's intentional but the camera needs to be
+more behind the guest not shooting kind of straight on like this with the host so we're just going to
+zoom in so zoom in here we're going to put me I'm actually you could do two things here you could
+put me in the third right so let's turn on our framing let's see where the center is so here's
+the center zoom in a little bit put me in the third rule of thirds I like that for podcast when
+it makes sense but for this angle it doesn't make sense because I don't want to see Thomas's
+podcast microphone stand so we're just going to put me in the center center me so you have two
+options when lining up uh when lining up people if you do it right you're gonna put the host and
+the guest in their close-up in the third your shot can be split up into thirds one third another
+third one two three the right or left depending on what angle they're looking at you always want
+to have the space
+in the direction that the eyes are going if I put me in this third it the frame is suffocating
+because I'm I'm not looking at the space so this would be the correct angle but I don't
+like that I'm seeing this and so that's when I'm gonna Center myself
+so I'm centered I have a little bit of head room we get rid of the mic stand we still have the
+water bottles which I don't like but I like this much better than that you kidding me much better
+Command C copy and paste
+and now oh but see I moved all right so that's something that you got to watch out for
+okay so that angle is perfect I moved here
+if you're a podcast editor this is why they pay you the big bucks you pay attention to the details
+right
+all right feel good about that angle let's move on to Thomas's angle which is the best
+angle we honestly don't have a lot to do color correction wise he's fine we're not going to
+change anything let's play around to see if we can put him in the third and see how it looks
+man that microphone in the shot oof oof
+let's see what it looks like to Center him
+yeah I hate that this is here but having him centered I think
+looks better than the other shot we get less of the microphone
+we get him centered which is good so we're going to copy and paste those settings
+holy smokes y'all let's actually get to editing eh what you say so
+here let's see where did they put the multi-cam okay multi-cam we're going to drag it to the master
+so this is the
+multicam sequence that resolve has for us and as you can tell now after organizing all of the clips
+on their respective tracks deleting the unused tracks now it actually looks like a normal
+multicam sequence so we are in business go to your timeline settings and say display stacked
+timelines so we can kind of bounce back and forth the multicam timeline and then also the timeline
+that we're going to create where we're going to put the multicam sequence into so command n for
+new timeline because our cameras were recording in 1920 by 1080 that's going to be the timeline
+that we're going to set up so this is going to be our main timeline you're going to take the
+multicam timeline and drag it drag it here okay to make your life easier with audio if you have
+only one audio track only
+12
+12
+one good audio track all you have to do is right click this and say switch multi-cam clip angle
+and since say your good audio is on angle four beautiful you can just say angle four
+it'll set this audio to angle four and then as you're switching up here
+multi-cam and then you're going to select this video icon and selecting this video icon means
+when you press each of the video tracks it's only going to change the video it will not change the
+audio so we'll just change it to thomas here so as you can tell it made a cut to thomas's
+but the audio is still our good audio down here so if you only have one audio track
+you can do that easy peasy but we have two audio tracks so to save you a headache this is what we're
+going to do we're going to go over here
+and we're actually going to clean up the start of this multi-cam sequence
+i'm going to press x to make the cut delete i'm going to scoot up all of these tracks
+and then we're going to copy the audio
+i'm going to paste it here and now we just have our audio on the main track here
+so this is going to be perfectly lined up with the multi-cam sequence
+now we don't even have to worry about the multi-track audio
+i'm going to go back to the multi-cam settings let's just start on the wide angle here
+wide angle and then let's just do two by two so i'm actually going to just disable
+this audio but we're going to keep it there for reference let's see if the audio was fixed
+isotope it's still coming out of one side but now this is a normal audio track so the
+stereo settings will be good it won't be stuck in mono so clip attributes change to stereo
+put embedded channel one on both the left and right audio tracks and we should be good to go
+now let's test it out full oh you know i got my hands on the ball yeah
+so now as you can tell over here we have audio coming
+out of both our left and right headphones fail perfect all right and we're ready to get cutting
+and now this is where the multicam magic gets going you can just press play and then switch
+angles as we're watching so first what i'm going to do is gonna i'm gonna find the start of this
+podcast yeah i'm trying to figure out we'll see when everything's in here and we're gonna save
+the wide cool okay i'll save the white cool hey guys what is that my name is sarah dg rhymes with
+pg all right q for ripple cut hey guys what is that my name is sarah dg rhymes with pg welcome
+to another episode of the creative exchange okay oh yeah my podcast used to be called the
+creative exchange not that creative life i forgot about that not just the creative exchange and as
+we're going along i'm gonna go ahead and change the angles live yeah it's also an episode of the
+college info geek podcast oh my gosh we're trying something a little weird this week most epic
+podcast collab ever that's true they did say that infinity war was the most ambitious crossover
+event history um did they know about this they did not know about this i'm so excited i know we
+had plans in the works before infinity war was the most ambitious crossover event in history
+actually i've been planning this since 2007 before i started or i started in 2011 when you
+start youtubing was 2014 reels okay i've had my channel since 2006 i've deleted basically every
+video since then i have so much unlisted stuff though i don't know if you know pat flynn from
+smart guys i was on his podcast and he really wanted to post one of my old videos so i sent
+him this really old video of my brother and i doing ninja fighting and it's in the show
+that's such a good reminder and so as you can see i'm editing the podcast it's adding the cuts as
+we're watching and i'm kind of keeping my eye down here at the waveforms to indicate okay
+we need to change to my angle once i start talking here but sometimes it's not perfect
+you can always just slide it back to kind of perfect that cut i'm doing ninja fighting
+that's such a good reminder that you have to start somewhere you do you know you truly do
+so for the people at the creative exchange who might not know you what do you do on youtube i
+guess the easiest way to say it is i help students be better students and i also just help people be
+more productive in general productivity hacks i've come across your videos so many times without
+actually knowing that you're the same person really and then and then i think you know by
+the fourth or fifth one um oh it's the same dude subscribe um but it helps so much because i can
+so many ways that you can hack your life yeah um and me i don't have schedules
+who are like me yeah maybe we're some productivity hacking can do so before we get into it i think
+we should we should try to sell the crossover episode that's kind of the gist of multicam
+editing it makes the act of changing angles really easy you have to do some upfront work
+to kind of make the angles look the way you want to look them but once you start editing
+as you can tell this is much easier it's much quicker than the manual way that i showed
+you in the previous module but there's a time and place for both of these you have to choose
+what is right for you and as you can tell even after a few of these cuts i've kind of learned
+that okay i need to click the angle like two seconds before the actual cut in order uh for
+it to apply the correct cut so i'll do it a little bit more so you kind of just get the the hang of
+it here but we're gonna keep uh he keeps referencing the wide angle so i'm gonna turn this to the wide
+angle conversation split into two parts uh i'm just gonna go ahead and call it we're gonna put
+on your podcast since you had me intro myself first and then part two will be on my podcast
+which you can find over at collegeinfogeek.com slash cast that's right or cigpodcast.com i always
+forget my little short url uh if you have found part two i guess i'm gonna have to cut this in
+i'll do that part afterwards because yeah nobody's gonna hear this part on my feed
+okay so i need to cut cut out that part because he's talking to his podcast now
+and then part two will be on my podcast which you can find over at collegeinfogeek.com slash
+cast okay so cut and this is the cool thing about you know moving your multicam
+another timeline you can cut it just like a normal clip so i don't want
+any of that footage so let's see where's the end point
+i do show my podcast links and whatever your show notes show notes
+that's show notes maybe timestamps do you do that for your podcast okay we do because um
+people kept asking for them yeah i don't know but some people you know they see the title they
+come in like why are you talking about that's the downfall of a podcast that's so long you know but
+my first question is i'm just like podcast that's so long you know but my first all right
+so we'll cut here my first question so we are cutting this entire part i'm pressing delete
+because that's ripple delete in my keyboard shortcuts we'll change this to my close-up
+okay my first cast.com slash i'm actually gonna make this shorter slash cast
+slash cast my first question okay
+my first question is i'm just like this way of the fences here i'm a college dropout and there's
+a lot of things that yeah i'm sorry podcasting in 2017 was so much more innocent huh was not
+good at it back then i went to college and there's so many things that i just think are
+so wrong about the education system but i when i was in it i was super passionate about it and i
+was a good student in high school you know i got a really good act score i was i graduated in my
+oh we stopped for audio so let's cut that
+this is so real oh man really good act score i t score i'm actually glad i picked this now
+so we're going to do a cut there i graduated because we want it to be fluid i'm going to cut
+to the wide here really good act score i graduated in my top 10 beautiful you don't even know that
+we're going to do a cut there i graduated in my top 10 beautiful you don't even know that we're
+going to do a cut there i graduated in my top 10 beautiful you don't even know that we're paused for
+paused for
+a sound issue you know i was a good student but once i got to college
+what's your biggest pain point with the traditional
+point with the traditional education okay yeah okay uh my educational background is a little
+less computer sciencey than you but still pretty computer-based um i went to iowa state university
+and i majored in mis so that's management information systems basement of a huge
+corporation with all like the matrix computer screens around me that's what i thought would
+be interesting to do and i did it and i hated it you actually need some light well so yeah i thought
+it was interesting from a conceptual standpoint but as i got into college and did several job jobs
+i started to realize i want a job where i can be active as well like i want to be a cubicle monkey
+so i started kind of narrowing my focus toward networking because i figured networking would be
+building networks um and i've since learned its own discipline but what i ended up doing in my
+internship was cubicle monkey work really yep i think my job was basically just to change
+firewall settings and i had to write up a document every single time it was pretty bad you got to get
+open word write exactly what you're going to do send it through three different levels of approval
+and then do it so it was pretty bad that was the entire job and that taught me number one i already
+knew i didn't want to be a cubicle monkey but number two it actually taught me that i'm not
+built for maintenance work i'm built for creative work i would imagine that you are the same uh do you
+after college well that was my internship after my sophomore year so luckily i did not have to go
+into the real world and get a full full-time job full-time for three months but that was interesting
+like you don't know what you want to do until you go out and do some things that you don't like
+100 that was one of the biggest that's why internships are so important for jobs in the
+field that you're studying because when i was um doing electrical engineering i got a job at a
+local electronics shop and i was doing what excited me and that was like fixing guitar amps and pianos
+and stuff like that um i hated it and i was like i started building guitar pedals and stuff and i'm
+like i don't care what's inside i just i have i've always had a love for technology but i learned that
+i hate like the intricate little transistor things like i don't care but i wouldn't know that unless i
+got that real world experience super quickly so you just want to use technology okay talk about it
+so you just want to use technology experience super quickly so you just want to use technology
+yes okay because that's yeah that's what kind of vibe i get from you when i watch your channel
+like you know a lot about tech like you built a giant gaming computer with all this stuff with
+the help of austin evans thank you that is true yeah yeah he would be a person yeah but i've
+learned so much from the youtube tech community specifically um so it's been really cool to
+kind of just jump into that full force um but yeah what was the most i don't know annoying
+thing about school for you but you loved it
+right well it's interesting because i got that internship and it kind of coincided with my blog
+sort of i don't know blowing up is the word but becoming a thing that i thought i could turn into
+it was my point i hate doing this and i'm very glad that i kept the journal during this time
+because now as an entrepreneur sometimes when it gets hard you start to think grass is greener
+it would be so much easier if i went back and just had a full-time job where i don't have to
+think about work i was thinking about that so i go back and i read my journal entries and it just
+full-time job i don't have to think about work i was thinking about that so i go back and i read
+my journal entries and it just says like i feel like i'm in prison and i don't want to like put
+out there like anybody working a full-time job as a you know corporate slave or something
+one of those people but for me it felt like that and it's interesting when you look back on things
+you don't remember all like the bad or boring parts kind of kind of look through rose tinted
+glasses and you start thinking that actually and it's interesting when you look back on things you
+don't remember all like the bad or boring parts you kind of look through rose tinted glasses
+reminder when you're editing a podcast you can watch it at 1.5 times speed or two times speed
+and how you do that i mentioned this in the previous module
+but i move the shortcuts of jkl normally jkl uh pressing l moves your video forward
+k stops it j rewinds it and so when you press l twice
+it speeds it up and this is a very easy way to shuttle uh you know back and forth between video
+and i basically remapped jkl to sdf so all of my keyboard shortcuts are on the left side of my
+keyboard so it's much easier to just keep my right hand on my mouse my left hand on my keyboard for
+all my shortcuts and i will link out a full tutorial of my keyboard shortcuts if you want to
+go really deep in that space so as you can see i've got a bunch of shortcuts i've got some right here
+so i'll give you a couple of them and then i'll show you how i came up with some of that if you're
+deep into them. But basically all you need to know is F, double F to watch it at, you know,
+two times speed. And then you can press D to stop or space bar to stop and play your timeline.
+And then three is to zoom out. Four is to zoom in. And you will need to download my keyboard
+shortcuts in order for this to take effect. If not, you can just use the default keyboard
+shortcuts with resolve. It'll just look different on your computer. What I don't like about it is
+it doesn't adapt to the changing pace of how the world works fast enough. Okay. So I cleared my
+throat here. Let's see. Do I say anything meaningful? A lot of time interest. And it
+often does not emphasize real world. Yeah. I said something there. So I'm just going to lower this
+part because I cleared my throat. We don't need, we don't need that. You'll still hear it a little
+bit in his mic, but it won't be emphasized. That was the thing for me. I think in general,
+I'm not somebody who's like, who hates traditional education, like maybe Gary V does.
+I think it works for a lot of people. What I don't like about it is it doesn't adapt to the
+changing pace. So you kind of hear it in his mic there, but you barely do. And when I apply voice
+isolation in post, it'll probably get rid of most of that, which will be great. So as you can
+tell, changing angles via multicam actually saves you a lot of time then manually. Okay.
+Hitting cut, um, disabling the video track, you know, and doing all the stuff that we did for
+I will say doing it manually for a remote podcast, like Gary's, if you're doing it over zoom,
+I find is much more easier to do, especially since you're going to be cropping the different
+video angles. You're going to be combining them into a, you know, one shot for the wide. You're
+going to be stitching together that wide shot. You don't have a wide like you have, um, you know,
+just with a in real life podcast. So I would definitely recommend, Hey, if you're doing in
+real life podcast, definitely go multicam remote, definitely do it manual. Once you get comfortable
+then you can maybe start looking at these AI programs, uh, whether it's autopod or I believe
+the resolve one is called auto cut. These are good at detecting when to, uh, switch the angle.
+So it'll manually do this part for you, the switching of the angles, but you still have to
+go through and watch through and kind of tweak it just like how we've been doing it with multicam.
+It's definitely not perfect. I would never recommend the auto cutting for cutting a roll.
+If it's more of a YouTube,
+style video, but it does a good job with just changing the angles for a podcast. Now,
+this means that you still have to go in and do the actual cuts. You know, if there's something
+where Thomas in the beginning of this was saying, Oh, we'll cut this out. Cause this will just be
+for my podcast. You still need to go in and make those cuts, um, after the fact, but do a manually
+and then do one multi-track, see how you're doing. Are you comfortable? Are you getting,
+uh, you know, an export, a product at the very end,
+that is actually good. And then maybe explore the AI, um, you know, those AI programs, but this
+will get you a hundred percent there. And hopefully showing you some of the issues that pop up does
+help you with some of the, the problems that will pop up. But if you do a lot of the work
+in pre-production and in production, if you do all the steps that, you know, I've told you in
+previous modules or your videographer does those steps, you're going to have a much easier time
+in post. I guarantee you that.
+So, uh, I'll go over the same audio settings. I went over in the previous module. Uh, so we're
+going to do the same exact thing that we did for Gary's podcast here for, um, the Thomas podcast.
+So go over to the audio tab and our good audio is audio track two and three. Why is this not?
+There we go. Audio track two. So we're going to go voice isolation. There is like a slight hum.
+So I'm going to, let's do like 30 for voice isolation, dialogue leveler. The volume is
+a decent, so we'll keep it at just two for the output game. Toggle the background reduction off
+because the voice isolation is already doing that.
+30 dialogue leveler. So now we have both of these settings turned on for both Thomas's audio
+and my audio. All right. And let's just pretend this is our finished podcast.
+Let's listen to the audio. Let's listen to this part where I clear my throat so we can listen to
+the final audio through school because I didn't want to be the college blogger who dropped out
+of college. The audio sounds so good. Resolves voice isolation is just a godsend. Holy crap.
+I used to send out my audio to other audio editing platforms. And now the fact that we have
+all of this in resolve is just so great.
+So that was the thing for me. What I don't like about it is it doesn't adapt to the changing pace
+of how the world. Yeah, that sounds fantastic. I will turn off the voice isolation in comparison.
+So here we go. Voice isolation on. Said no experience. Oh, as seniors. You're going to,
+I think no matter if you're in college, let's turn it off. Voice isolation off.
+Said no experience. Oh, as seniors. You're going to, I think,
+no matter if you're in college. Oh, what a difference. It got rid of all of that background
+noise, but also it takes away the reverb. You know, I was recording this in my office. It didn't have
+a lot of furniture in at the time. And so it, it really just makes your audio sound so much better.
+It got rid of all that reverb too. Wow. So good. So do not skip that audio step, no matter where
+you're filming, even if you're in a perfect studio, just adding a little bit of that voice isolation
+and that dialogue leveler.
+Helps you level out between the points of the audio where you're talking really loud or you're
+talking really soft. It helps even that out. And that, that just sounds so good. So our final step
+is we're going to go in here and export it. Like it's a finished podcast. We're going to press O
+to basically mark the out there. We're going to go over to the export tab,
+select H265 master and decide where you want to export it. So we'll just say the desktop Thomas
+Frank pods.
+Export resolution should be timeline resolution. Frame rate should just be timeline frame rate
+encoding profile, main 10. This is going to do just like a decent middle of the road export.
+If you need the file size to be smaller, but maybe the export won't be as high as quality.
+You can do main, but main 10 I have found is, is perfect for this use case. So add to render queue
+and you start your export and you can upload it to YouTube and you got your podcast.
+If you're just starting, add a link to it in the description of this video.
+All right. So our final test is here. We're going to go in here and add a new audio source.
+So you can see here, you can see the audio source.
+Yeah.
+And if you want to add a new audio source here, you can add a new audio source.
+So that's the same thing.
+I'm going to go into this.
+I'm going to go into my new audio source here.
+And I'm going to say, Oh,
+Hey.
+Hi,
+Hello.
+Hello.
+Hello,
+Hello.
+Hello.
+Hello.
+Hey.
+Hey.
+Hey,
+Hey.
+Hey.
+Hey.
+Hey.
+Hey.
+Hey.
+Hey.
+Hey.
+Hey.
+Hey.
+Hey.

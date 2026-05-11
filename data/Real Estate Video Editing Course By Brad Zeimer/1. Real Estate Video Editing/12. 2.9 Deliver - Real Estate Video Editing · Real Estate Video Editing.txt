@@ -1,0 +1,57 @@
+# language=en
+# probability=0.9990
+
+and now that we've finished going through all of the other modules we end with delivery this
+one's pretty straightforward it's where you export your video you've got a lot of really
+cool features with this because this is davinci resolve but at the end of the day it's exporting
+your video right so it's the same kind of stuff that you're going to see in just about any editor
+we're going to do some really simple stuff in here going from the top to the bottom on the left
+here we're controlling all of our settings we've got some render settings presets at the very top
+i don't particularly use a lot of them i just kind of go through and just like choose what i'm
+going to do but you'll see at the top you can name your file you can choose where it's going
+to be at and then right here this is what's really interesting you can do a single clip
+or you can do individual clips now this is really great if you're going to bring it into a different
+software say you want to bring it into final cut and you want to keep all of the cuts the exact
+same and you just want to cut it up into the individual clips individual clips lets you do
+that or say you were just color grading right a lot of people use davinci just for color grading
+so they bring all of their clips in they color grade all the clips and they put it out in the
+editor and then they export it into some sort of editing software to be able to edit on that
+it's a great workflow especially because you can click this and export out individual clips
+individual clips is if you wanted to bring all of your footage in and just color grade in davinci
+and then bring it out to a different uh and then bring it out to a different editor uh this would
+export if you had 20 clips in your timeline it would export 20 individual clips out with all of
+the changes that you made to the color and all you know all that stuff it's it's a really cool
+feature if that's your workflow
+davinci useful for a lot of different people but that's what that one does and then you've
+got your video audio and file settings for when you're exporting stuff you format right you can
+choose your mp4 choose your codec your h.264 you go to your resolution you can either choose
+what your resolution is here or you can just stick with the timeline resolution you can use
+vertical resolution there's a checkbox that's grayed out right now because we're doing timeline
+resolution you can choose your frame rate or if you're going to stick with your timeline frame
+rate all the stuff that you would typically have on any exporting for any sort of
+video editing software so i'm not going to go in depth with it but got a list of all of your clips
+will be right here we only have one clip in this timeline so it's only showing one clip right now
+it'll also show whether or not it's color graded so this is a good place to be able to check to
+make sure that you've got everything it'll highlight that here at the bottom we also have
+our timeline we have our in and out points so if we look at this and we see that our in and out
+points aren't set properly we can actually make an adjustment here and then what we can do is we
+can go ahead and add to render queue and then what you'll notice is that if you're going to
+add a timeline to your render queue it adds it to your render queue over here now what's very
+interesting is if i go in and i change something about this timeline say i go in and i turn off
+the video and i go in and then now i add another job to the render queue in other programs premiere
+i believe works like this if you did that the first one would have the video and the second
+one would not have the video however because these are both being rendered at the same time
+on the same timeline and they're both referencing the same timeline that change is going to be
+generated on both of those renders so keep that in mind when you're trying to do stuff if you're
+trying to render out just the text or just the audio for some reason if you were doing something
+like that just know that your timeline as it is when you hit render is how these are going
+to render so just keep that in mind when you do that and then also when you hit render right now
+it's just going to render one but if i select both of them it'll render all
+and it'll do all of those jobs at the same time so just keep that in mind when you're doing that
+so you can have an idea of what exactly is going on so that's pretty much it with the delivery
+page there's really not a whole lot to it just click around and figure out what the settings
+are that you want and everything we'll talk about that stuff later but that is the entire
+product of davinci resolve looking through all of the different modules all of it within
+one screen within one page you don't have to jump around to different applications
+it's all right there we love using davinci resolve and now i'm really excited to be
+able to move on to the next section where we actually start getting ready to edit

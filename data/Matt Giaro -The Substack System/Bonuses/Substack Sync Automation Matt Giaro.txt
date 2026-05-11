@@ -1,0 +1,242 @@
+# language=en
+# probability=1.0000
+
+Okay, great.
+So in this video, I'm going to show you how to import your sub-sub subscribers
+into your autoresponder.
+And now you might be thinking, okay, like, why is this important?
+The reason is that sub-sub is an autoresponder already.
+So why should I have another autoresponder to simply send emails?
+This is basically one of the main confusions that I see when it comes to basically building
+a profitable email list.
+My stand on how to use emails is to use emails as emails and not just using emails as a way
+to send blog posts.
+But that's how Substack is basically configured.
+So it's configured so that when people subscribe to your Substack, they should see your notes
+and they should also get emails about your blog posts or perhaps your videos and your
+podcasts.
+And, and, and, and, you know, like all the other types of posts that you can create on
+Substack, but it's not that much an email marketing platform.
+And as you can see on Substack, you can create a welcome sequence.
+So a welcome sequence is basically a series of specific emails that will start to help
+you build a relationship with your subscribers, right?
+And if you actually do this also the way I teach, it will also help you build a relationship
+and it will help you generate a passive income and sell a few of your products on the back
+end.
+This is crucial.
+So by the time of this recording, Substack only allows you to send out one welcome email.
+That's not a welcome sequence.
+And that's not enough, which means that you're leaving the people who join your list to
+randomness.
+So let's assume that you send out your weekly blog post, and this is how I would recommend
+you get started.
+You simply start with sending one blog post so that you don't overwhelm yourself.
+You send out your weekly post, let's say on Sunday.
+And what if someone subscribed on Monday?
+They're going to get their welcome even on Monday, and then they'll have to wait the
+whole week to actually hear back from you, right?
+And that's not a good way to start building a relationship, especially when you have a
+small audience.
+The way you succeed at this is by sending out one blog post.
+The way you succeed at this is by sending out one blog post.
+The key to this game is having frequent touch points with your audience.
+Substack doesn't allow you to do that.
+The second is that Substack doesn't integrate with third-party softwares, right?
+Which means that if, let's say, you...
+Let's assume that you sell your course on Teachable or on Podia or on Thinkific or
+whatever other platform.
+There is like no way that you can integrate people who buy your course to your Substack.
+This makes sense.
+Another problem is, who do you think is going to be the most likely to read your emails?
+The answer is your clients.
+There is no API that you can add.
+Sure, you can try to add an opt-in form on your WordPress page, or perhaps adding a lesson
+with and integrating the Substack form.
+But yeah, it's, I think, a stupid workaround.
+And then what?
+Since you can't really configure the welcome sequences, they're going to get another new
+email, hey, welcome, thank you for subscribing to my newsletter.
+Like, it just doesn't make sense.
+Also, the third problem is that you can't really send specific emails, let's say, to
+clients or segments of your list, simply because you have no tags, you have no automations.
+And all this makes it really a weak autoresponder.
+Not to mention that I have a lot of Substack emails that go into my Gmail promo tab.
+Now, one might argue, well,
+this might be the same thing at the beginning when you're just getting started with sending
+emails.
+And I'm going to say, yes, that's true, but you just have to go through that period at
+the beginning.
+You actually want to build up your domain credibility from the beginning.
+And what domain credibility is, it's basically simply the domain that you're going to use
+to send your emails.
+In my example, it's metagiro.com, where I'm using this every day to,
+you know, deliver my emails.
+It starts building up kind of a reputation with Gmail, with Yahoo, with all these email service
+providers.
+So that's something that would also recommend you start straight from the beginning and not
+wait until you have thousands and thousands of people where you're then going to struggle with
+deliverability problems.
+So it's better to struggle with them when your list is small, simply building this up so that
+when you have a huge, so when you have thousands of people on your list, you know that your emails
+are going.
+To get more or less delivered.
+And another part of it here is that it also makes it confusing.
+So if I'm subscribing to someone on Substack, I expect to get in his emails, but I'm only going to get his
+blog posts and then not its emails.
+I just think it's confusing.
+It confuses me as a creator and it confuses also people who subscribe.
+So as an example, let's assume that I have my autoresponder for all the different reasons that I mentioned
+earlier.
+And then.
+I'm I want to get more names on my list, but the problem is that since I don't have this kind of automation in place
+where it can automatically copy my Substack subscribers onto my email list, then how should I actually end my call to
+actions in Substack, right?
+Is should I tell them to sign up to my email list?
+But if they're already subscribers, then they might don't really get it.
+They think that they are on the list, right?
+It just doesn't make sense.
+It really doesn't make sense at all.
+This is why you're willing to build an automation that is very easy and very simple to simply pull your Substack subscribers onto your
+autoresponder.
+And if they want to unsubscribe, that's totally fine.
+Let them unsubscribe.
+Like, I don't have any issues with that, but at least I want to, to get those who are interested, not getting confused and getting the most out of my
+content as possible.
+Here's the issue.
+Substack doesn't have an API.
+If you don't know what an API is, you don't know what it is.
+It's basically a fancy acronym that allows software to communicate.
+That's all there is to it.
+So Substack doesn't have that, which means that we have to find a workaround and a workaround that I found is goes like this.
+So we're going to use an automation tool, but first let me just help you grasp and understand how this is going to actually work.
+First of all, what we are going to do is we are going to.
+Get a notification from Substack that says, Hey, you've got a new email subscriber.
+So new Substack email notification.
+This by default is already triggered and already turned on, but in case it's not, let me just show you exactly how to make sure that this is actually working.
+First of all, what we are going to do, we're going to head over to our dashboard.
+Let's just head over to this and head over to settings.
+And then you simply can search for notifications inside the notifications.
+What you want is you simply want to trigger and have this on, right?
+So you want the new subscriber notification turned on.
+Okay.
+So let me just add this straight right here so that we don't get confused and that we have all the steps laid out.
+So.
+We want a new Substack email notification when someone joins our newsletter.
+So then what we are going to do is we're going to add an automation tool that is basically going to watch our email inbox every time we are getting this email notification.
+Okay.
+And then what we're going to do is we're going to let this automation basically transition that into our autoresponder.
+So this robot is going to watch for the emails, for the Substack notification emails, and then it's going to copy new subscriber to your autoresponder and subscribe it to, let's say, a specific welcome tag or a welcome sequence, right?
+So this is then basically up to you how you set up your autoresponder.
+So this is basically how the workflow works.
+Now, here is how I am doing things.
+First of all, what I do is I add a specific step.
+So I add a specific step right here so that it actually doesn't end up costing you more money than it actually should because there's a tiny cost to that, right?
+So each time basically you receive an email, you don't want the robot to watch for that.
+So I've added kind of an intermediate step where it actually adds a tag to the email, right?
+Which means I'm going to show this to you.
+And just a few is that we get a new Substack email notification.
+And then what it does, it actually adds a tag to the specific email if it matches basically the Substack new notification pattern.
+So the way you do this is pretty easy.
+And I'm using Gmail and I would recommend using Gmail too, at least for this specific use case.
+So let's say if you don't want to use Gmail, then I would at least perhaps set up your Substack account with a Gmail account.
+So that you can actually run this automation, right?
+And then simply use that Gmail account for your, for Substack.
+So here's how to basically do it.
+Every time you're going to get a new subscriber, what you can do is, as you can see, I have new free subscribers to blah, blah, blah.
+So every time, so you can then set up a filter in Gmail that goes like this.
+What do you want to do is you want to simply look at the new, the new free subscriber pattern.
+So you actually want to make sure that first of all, it comes from the right email and in the subject includes new free subscriber.
+And then you can actually start creating a filter.
+And when you're going to create the filter, what you can do, you can simply create and apply a new enable.
+In my case, I've simply applied enable new Substack sub.
+So we're going to click on choose label.
+Create the label and then simply click on create filter.
+So that way you can also then use it perhaps with you subscribing to yourself or using another email just to simply test this.
+And then automatically, every time you get a new subscriber, it actually gets tagged with that specific tag.
+So now, instead of simply watching, watch for, let's say the, the whole mailbox.
+We simply tell the robot to watch for the new email in, let's say, new subscript, new Substack subscriber, subscriber tag, and that's it.
+So this will at least filter out all the other emails.
+So that's what we're going to do.
+So what quote unquote robot service are you going to use that I like to use Zapier.
+It's not the cheapest out there.
+I'm using it for a lot of different things to automate things.
+And I also think it's the easiest thing to get started.
+You could also use make or make.com, but honestly, I just found this way too confusing.
+It has few bucks here and there, and I just don't like it.
+So I'm going to show you how I do this in Zapier to do this in Zapier.
+It's pretty simple.
+I just, we have a pretty simple workflow right here.
+So all it actually does, like you can actually forget about the two other steps because this.
+This is based on my tracking system.
+So that, that, that I share inside lead fingerprinting.
+So this is basically just two steps more for if you have your own personalized tracking system, which is actually beyond the scope, the scope of this course, but basically it goes like this.
+So first of all, you're simply going to watch for a new labeled email.
+And in this case, in my case, it's like the new Substack subscriber.
+And then simply I add my auto restore.
+Okay.
+And I simply choose the action of adding a subscriber to a group.
+So as an example, as you can see, it's pretty simple in terms of the setup.
+I simply linked my Gmail account, right?
+And I chose the event, new labeled email.
+I linked my accounts and then I configured the action.
+And then basically I configured, okay, what is the kind of the label that I wanted to look for?
+It's Substack, new Substack sub, and then that's it.
+And then what it does, it basically adds a subscriber to a group.
+So then what you're going to have right here, I've simply had to blur because it's a, it's an email that I can share with you, but basically you simply want to add your, the group to which you want to add that specific person to.
+So this is basically a group in MailerLite or a tag in MailerLite.
+So I don't know why they call it group, but it's basically a tag.
+Every other autoresponder names this a tag, but on MailerLite, it's a group.
+Okay.
+So just pair with me right here.
+And then basically in terms of the emails, what you can do, you can simply use the plus button right here and simply select raw payload headers reply to.
+This will automatically give you the email of the new subscribers.
+You hit continue and that's it.
+Then it will automatically do this for you.
+Then all you have to do.
+Is to simply click on publish and that's it.
+It's really not more complicated than that.
+And as you can see, that's a less than five minutes set up and then set it and forget it.
+So just to show you how to create this automation from scratch, again, Zapier changes their interface a lot.
+So don't be intimidated in case this changes.
+So basically inside your Zapier account, all you need to do is create and click a new Zap, right?
+Then you're set up.
+Simply like you could use the autopilot co-pilot, but it doesn't really make sense right here.
+Then you simply search for Gmail, right?
+You click right here, you choose a trigger event.
+So as you can see, my, my account is already linked, but if it's not, you simply have to link it, go through that, you know, authorization process pretty easily.
+You have just a few clicks.
+Then what you're going to do is simply going to choose new labeled email and then continue.
+And then here you're going to see all your labels.
+So in my case, it's going to be sub stack new sub.
+So simply going to choose that.
+I continue, it will find an email, right?
+And then once this is done, and then basically once this is done, you simply choose your autoresponder.
+So if it's kids, then simply search for, I think it's still on the old, on the, under the old name convert kid.
+If it's, let's say active campaign, if it's active campaign, you search for active campaign.
+If it's mail alive, you search for mail alive.
+If it's B.
+Hive, then you search for B.
+Hive and so on and so forth.
+Right.
+And then the process is always more like the same.
+You choose an action event.
+This is going to be add subscriber to, to your list.
+So in terms of convert kit, that's a little bit stupid right here because you have to create a form first, right?
+Before you can add it, then you simply create kind of a dummy form and add the subscriber to that form in mail.
+Light.
+It's different in main or light.
+I can straight, you know, simply create a new.
+A new subscriber, which actually makes more sense, but just show you how to do this in mayor lights, male light.
+You already have this right here.
+Action event.
+It's simply add subscriber, right?
+You can add subscriber to a group and then continue.
+I simply choose subscriber group.
+I click on plus right here and I actually can demo this because it will actually show you a real email of a subscriber.
+So I don't want to buy any privacy here, but you simply choose the, the same function that we had.
+That I talked previously, which was like reply to raw header or something like that.
+Anyways, you will see the email.
+You simply add it right here.
+You test it, you publish it and you're done.
+It really doesn't have to be more complicated than that.
+Only two steps and you're good to go.

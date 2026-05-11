@@ -1,0 +1,174 @@
+# language=en
+# probability=0.9990
+
+all right hey guys let's talk about the first method of email capture which is going to be
+pop-ups let's dive right into it so pop-ups is the most important method of email capture
+simply because it's completely passive and also it takes existing web traffic and turns them into
+leads so how do you actually go about setting up an effective one well in terms of step-by-steps
+i mean there's only really five steps right you want to go into clayview and log in go into sign
+up forms create a new form choose the template that you like i like to keep mobile and desktop
+separate i'll show you exactly how to do that in a second i also have a personal preference for
+pop-outs over fly outs but you know you can i've seen both work fairly well right and then you want
+to be setting the behaviors based on whether it's a desktop form or a mobile form with desktop i
+generally like to use exit intent or some sort of time slash scroll delay right whereas mobile i
+don't really like to use the exit intent because on mobile it's very hard to detect that and i
+prefer just to use either a time delay or scroll delay
+you
+once that's already configured then you know just load up your designs and i'll also show you how
+to create split tests as well in a second so let's dive into it right so once you're logged in to your
+clayview you want to hit sign up forms if you already had sign up forms created in the past
+then there's going to be a list of sign up forms showing here but because this is a completely fresh
+account actually i deleted all of the demo ones i've created in the past but anyways either case
+you're going to be brought to a screen like this right when it comes to
+uh email collection if you are actually wanting to collect phone numbers as well make sure you do
+the multi-step process right you don't want to ask for sms right away it doesn't really convert very
+well on average it's kind of like between 0.5 up to three percent max right and generally speaking
+no matter what the offer is instead you want to lead with emails and if you do want to collect sms
+then you want to keep that as a as a step two in the process right so you can see that multi these like
+multi-step templates however for the purposes of this demo i'm only going to focus on email
+collection so let's dive right into it so we'll call this like uh email school desktop demo right
+you want to select the list that you're joining make sure it's the welcome list right so whatever
+welcome series you have make sure it's the same list and it's the right one that's being connected
+so once you do this you're going to be into the uh you're going to be sent to the form editor so
+let's configure the behaviors first right you want to hit loading delay on the display timings
+because this is a desktop form then we want to select exiting the page right and you want to
+select desktop only and make sure don't show to existing playview profiles is ticked the only
+time when you actually want to check this one is for example if it's a pop-up form to collect more
+information about specific contacts so for example people who are already on your list
+but you're i don't know like a fashion brand or something right and you sell
+men and women's clothing and you want to identify the this visitor is a man or a woman so you can
+tailor the content to them then you could have a pop-up form with the fields you know are you
+interested in men's or the women's section right and people can submit that and it'll be tied to
+their emails straight away so once that's done right in terms of the behaviors that's
+all you really need to configure all you need to do now is just load up the
+the content that you want to have in terms of imagery you know changing the copy whatever
+whatever right and then making sure you also configure the thank you page which is the success
+here right and the thing about the thank you page is you want to include whatever discount code if
+there is one right in here in order for them to not need to click out of the website and go into
+their emails to find out what the actual offer is for example this will make the buying journey a
+little bit smoother reduce the total number of clicks to order and check out right overall include
+increasing conversion rates so uh i if it's like a i don't know welcome code 10 or something i'll
+just be like use code welcome 10 right if it was uh sorry welcome 20 because earlier it was a 20
+discount right or if it's like a lead magnet or something along those lines just tell them hey
+look check your inbox we just send you an email with the gift inside whatever whatever right now
+if you're looking for a way to get a discount on your website or if you're looking for a way to get
+a discount on your website or if you want to collect sms also not a problem just hit uh the
+plus step sign here and then you want to hit sms and then you want to make sure they are placed in
+the right list and you want to hit add step after that right so once that's done you're basically
+good to go on the uh on the desktop one the reason why i like to keep desktop and mobile separate
+is because for example this form if i put the targeting behaviors to both if you preview it
+as you can see it gets rid of the imagery right so if you're looking for a way to get a discount on
+the website or if you're looking for a way to get a discount on the website or if you're looking for
+you know a clavier can't really fit uh sorry on mobile it doesn't really make sense to fit
+a horizontal form right whereas on desktop it does because of the aspect ratios
+so let's let me show you how to create a mobile one and which templates i kind of like to use for
+mobile so you want to hit create a uh pop-up form right collect emails again and you want to be
+looking for forms that are similar to this one or uh similar to kind of something like this or
+this right which is more of a square format the other way is you want to get more rectangular
+forms but vertically so to cover and be more optimized for the mobile screen so for the sake
+of this uh demonstration i'll use the bouquet one right so we're just going to call this emails
+demo mobile right i'm going to pick the right list and we're going to hit create form so once
+you're here again same thing right you want to hit mobile only loading this
+play let's say we put like a you know eight second timer on here i like to be in the ranges
+of six to twelve seconds when it comes to the loading times right mobile you want to hit this
+is on uh don't show it to existing clavier users that's perfectly fine right so you load up the
+design and again make sure to configure the discount code or anything like that in the
+success page now let me show you guys actually how to run a split test right so first of all when it
+comes to split testing it's actually relatively easy you just want to hit create a b test and again
+remember from the last module oh sorry i just kicked the camera remember from the last module
+i said that offer was the most important thing and then it was framing of it so copy and then
+lastly it was design right so so for your store i need you to find what the winning offer is
+uh just to give you some ideas it could be percentage discounts it could be dollar discounts
+it could be free product giveaways it could be free shipping or some sort of lead magnet right
+you could play with it play around with it you can even do buy one get one free bundling whatever
+whatever generally speaking it's just whatever makes sense for you right and how you would go
+about doing this is if you're doing like a free shipping buses uh versus 20 off right you would
+just do that and then you would name this one as 20 off for example and then the other one is free
+shipping or something like the variations you want to hit create test right and now you're in the
+20 off variant so you want to make sure to change the copy to something like uh you know get uh
+something along those lines and then once that's done you want to make sure to click in the cta
+button and please make sure you're connecting this to a different list compared to your ab
+test right because when you're testing for offers the welcome series that you send needs to
+contain the offer that was mentioned on the pop-up right so you need to actually have
+two separate welcome series connected to two different lists when you're split testing
+offers however when you're split testing copy when you're split testing designs right you
+don't actually need to do that because um you know it's just design and copy you can connect
+it to the same list because it's called the offer it's going to be the same so let's say
+uh you know we're testing free shipping on this list then we would create a different welcome list
+let's call it newsletter just for the sake of this demo right and then once that's connected
+to that you need to create the welcome series about around the 20 off um to the newsletter list
+so once that's done you want to make sure again you know the the success page is customized and
+then you can go ahead and continue to test settings make sure obviously this is done
+as well i like to use uh automatic waiting um just because it's kind of easier and when it comes to
+sample sizes you i'd like to ideally give each pop-up form around 2500 views before making any
+concrete decisions uh based on you know whichever one's performing better essentially so 2500 views
+and when i say 2500 reviews i mean 2500 views each now let's talk about some best practices
+if you want to collect sms make sure to choose the two-step pop-ups this will like this is
+probably going to 3 to 4x your conversion rates right
+it's one of the biggest mistakes i see brands doing is they collect emails and sms on the same
+pop-up it's gonna for sure it's gonna help you now if you're collecting sms make sure to set a one to
+two minute delay on your welcome series first email in case someone puts in chooses to put
+put their sms in as well um and generally speaking as a good rule of thumb the less fields collected
+the higher the conversion rate so for example a lot of brands choose to do like hey sign up to get 10
+give us your first name and email address right however that will drastically affect
+your conversion rate on in a negative way yes you'll be able to have more personalization
+variables with that specific contact however you would rather like miss the ability to call
+them by their first names in the email and just collect way more emails than the vice versa right
+so those are basically the three best practices that i've accumulated there are a couple more but
+those are the three main ones
+now there are others right like if you're running a 10 off offer you can expect a rough
+around like a 4.5 kind of like seven percent conversion rate on average
+depending on how price sensitive your target demo is so for example if you're targeting a target
+demo with less purchasing power they might really really care about that percentage discount whereas
+if you're targeting a demo that is kind of more abundant in their spending then they might
+just click off by accident and not really care anyways right so that's one of the things that
+affects conversion rate of the actual offer another thing is you want to make sure to make
+it clear how people can leave the pop-up in case they don't want to sign up right generally this is
+just like um you would click on the gray area of the pop-up or you would create click the little x
+sign on the top right hand side this will drastically reduce your website balances right
+because i've seen brands touch up just significantly uh look for five you might click more or less or
+the pop-up for the whole screen and like there's little one exit exit button at the top and nowhere
+else they can click to exit that actually increases site bounces so don't do that
+next is you want to include the discount code on the thank you screen as i mentioned earlier so
+we'll skip that for now and make sure to not show pop-ups to people who have already signed up which
+i also got so let's go over a few examples right so as you can see this is like a percentage
+discount offer uh on the right i believe it was a jewelry brand right and then on the left is a
+dollar amount off so the really interesting uh thing here is getting the 10 to 25 percent right
+it's kind of like a mystery discount with a dynamic timer very interesting way of doing it
+now what i believe actually happens is the spinning wheel always lands on the same thing
+which is i i can't remember what it is but i'm guessing it would be
+the 20 right 20 discount that is so yeah you know don't quote me on that but it's a very
+clever way of doing it because i know on the back end their average order value is around
+i believe like 100 to 120 dollars this screenshot was taken a while ago so don't quote me on this
+but when it comes to the one on the right you know 25 off is fairly significant um it's a very
+good kind of like uh offer i can say
+right and obviously audi is a huge brand so it's definitely working right and 25 the perceived
+value of this offer is extremely high especially to a pretty young crowd which is their target demo
+so this is more on the discount side let's look at a couple more examples right in terms of free
+products so you can see there's hue on the bottom and then also there's snow so the cool thing is
+with giving away free products one
+common trait i've noticed with everything is they always state the word free and also follow it up
+by the actual dollar value people are getting so for example with snow you know get your free
+whitening wand 29 of that right and then same thing here with free banana
+bag when you spend 40 right and then once they're on the actual page they'll realize
+okay a bag of banana powder is x amount so it's really important that you show the
+value of the product that you're giving away for free and also uh make it clear if there's any like
+shipping fees or anything along those lines right so it's a very clean way of capturing emails
+especially if the perceived value of your products is very high so for example the whitening wand
+right as you can see it's like oh this one makes my teeth whiter the perceived value of this one
+is pretty high and then a whole bag of protein like a powder sorry a lot of people going to the
+site will probably just want to uh get their teeth whitened if they're going to get their teeth whitened
+like one bag anyway so the perceived value of an additional bag is actually extremely high as well
+lastly let's take a look at the giveaway example right so as you can see on the left is a brand
+that's giving away five hundred dollars in gift card to the store right which again you know the
+perceived value is extremely high and the same thing is when a one month supply and also they
+make it clear that it's daily chances right so that means someone wins every
+single day and again on the left you know the commonality here is you you demonstrate that
+winners are selected regularly so people actually win that's that's basically the messaging here
+right and you need to make sure the giveaway is very attractive so that's it in terms of the
+examples we've run through some of the giveaway ones some free product ones and some discount ones
+the only thing i haven't run through is the free uh pdfs and things along those lines because those
+only really affect very very specifically
+niches for example like weight loss or um basically more more so like transformation based
+niches right the other ones it doesn't really apply to too much too which is why i haven't
+included any examples either ways i hope you guys enjoyed and i will see you guys in the next one

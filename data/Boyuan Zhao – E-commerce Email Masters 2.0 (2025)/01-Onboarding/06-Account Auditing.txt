@@ -1,0 +1,150 @@
+# language=en
+# probability=0.9985
+
+Hey guys, so today I'm going to show you exactly how to audit accounts and the purpose behind
+auditing and why you need to know how to do this, right? So auditing is a foundational skill to an
+email marketer because it's a way to systematically root out all of the inefficiencies within your
+email marketing systems or if you know you're serving clients within their email marketing
+systems. Basically I'm going to show you how to systematically find out where the opportunities
+lie and what are the action steps you guys can take for example to address those concerns. So
+the system of auditing I've created basically is split into three categories, flows, campaigns,
+and general nodes and in each of those I'm going to cover the good, the bad, and the missing, right?
+So let's talk about flows. So part one of flows is you first of all want to go to the dashboard of
+your Klaviyo account and go to the performance tab and look at the last 30-day performance range,
+right? And generally,
+speaking, you're looking for any kind of like outliers, anything that doesn't seem right and
+this can be determined by looking at the revenue numbers for each of the flows, right? So Klaviyo
+does this thing where it sorts it out in ascending order from the highest revenue generating flows
+down to the lowest revenue producing flows and there are generally certain patterns in this
+order, right? So for example, most accounts you're going to see the welcome series being number one,
+or some sort of abandoned checkout being number one. Those kind of fight for the number one spots
+generally speaking and then it should be like the abandoned products, the abandoned carts,
+customer thank you slash upsell flows, abandoned site, customer win back and so forth, and lastly
+with like sunset unengaged and things along those lines, right? So this is not a definitive list
+obviously so if you don't see the flows that you guys have on there or the accounts that you're
+auditing have on there don't worry too much but this is the kind of order that you want to look
+right? So the thing that you
+want to look for specifically is for example outliers like your welcome series being I don't
+know like number six, like the sixth flow in your series, right? In which case it means either you're
+not capturing enough emails or somehow you know you just something up in this stage,
+right? So that's what I mean by looking at like the general order of your revenue producing flows,
+right? And once you gauge where the
+order is it's time to look at you know what's missing and also what's bad, right? So for
+example you've identified that your abandoned checkout is not firing properly then you might
+want to look into the analytics section, right? So the types of red flags to look for once you
+dive into flows on an individual level is to look for flows that are overly complicated and by overly
+complicated I mean like you know longer than four emails and also have a ton of conditional splits,
+because what's most likely happening in these types of flows is somehow the logic
+is not really making sense in which case it's either you know putting people down the wrong path
+or alternatively some path are just not getting enough attention. Those are actually not worth to
+have anyways because they're more redundancies right? So in this case once you see overly
+complicated flows you actually want to look at
+what are the highest revenue producing ones out there in terms of the emails within these flows,
+look at what the lowest performing ones are and then kind of reverse engineer the logic behind
+the conditional splits and see if there are any mistakes right i pay special attention to flows
+are underperforming right so for example if you see like we had this issue with a client literally
+about a week ago where the added to cart metric was not firing properly and the reason was was
+because it wasn't installed properly since uh they kind of like updated the theme of the site so the
+metric actually got removed right so by looking at certain flows are underperforming we're able
+to root out the underlying issue and maybe a filter is too tight you need to get rid of some
+of the filters maybe it's filtering out too many people filtering out too few people right when
+you're sending a lot and then the conversion rates drop these are all reasons for low a drop
+in performance and you can do that by looking at the various uh filters and things along those
+lines and logic behind each of the flows so now as
+this course grows i will do live demos of me auditing accounts because it's actually very hard
+to kind of like go over all of the nuances in slides so if you want your accounts or the
+accounts that you've handled audited by me just let me know and i'll make sure to get it done for
+you and upload it for everyone to get an easter of what i mean now let's talk about campaigns right
+so first of all you want to be checking on what segments that like the account is sending to on
+average to get understanding of what the thing is that the account is sending to and then kind of
+what the ranges and the revenues and the CTRs and the open rates are. So for example, what I mean
+by this is, if you see an account that is sending, you know, to their last 90 day engaged five
+campaigns in a row, from those campaigns, you're going to be able to gauge what the kind of like
+averages and what the range between the low end of open rates, the high end of open rates,
+click through rates, revenue and things along those lines. The idea, if I get an understanding
+of this is to establish a benchmark, right? So for example, if you can see that out of the last
+10 campaigns, they were all sent to very similar segments. And on average, you know, eight of the
+campaigns did between one to $2,000 in revenue. And that was just like these two standout campaigns
+that did like 8k in revenue. And you might be thinking, okay, why is that? Look into the content
+behind that, look into the angles, things along those lines to reverse engineer why that performs
+so well, right?
+So the next thing is you want to check how many active profiles are on the account. And you can
+do this by just clicking on the profile tab. And then you want to compare this and find out what
+the ratio between active profiles are compared to the list that they normally target. So for
+example, if you see campaigns are going to sending to around 50,000 recipients, even though they have
+like 300,000 active profiles, you know that the ratio between this is a bit skewed. So if you
+read this cow and
+Right.
+New.
+Goal here is to build your list up more, but also.
+Brother.
+wash my eyes.
+liebe?
+yes.
+Yeah.
+Yeah.
+driving more traffic to the site and you should be focusing on top of funnel growth, right? Because
+when it comes to email marketing, it's going to be the thing that adds, let's say, another extra
+30%, 50% of revenue on the high side to your monthly numbers. However, it's not the thing
+that's going to 10x your store, right? So for example, if you're a store that's doing 10k per
+month in revenue, your focus as a founder or as an agency, it should be to, you know, grow them to
+doing 100,000 a month, right? And email is not going to be the catalyst that enables you to do
+that. Things like ads, influencers, those are the things that's going to drive that, which is why
+you should tailor your campaign frequency, for example, to where you are at currently in your
+e-commerce journey, right? So another thing is if you see things like open rates consistently being
+below 15%, then you probably have a deliverability issue of some sorts, right? And that could be
+solved majority of the time.
+However, if you have more severe issues, just look at the deliverability modules later on in the
+program, and I'll show you exactly how to handle those scenarios. So let's talk about the general
+section, right? This is where you want to have a benchmark of how everything is going holistically
+with email systems in general. But you also want to look at things like what's the customer slash
+active profile ratio. So what I mean by this is create a segment code that is defined as
+purchased equals at least once over all time. And that's going to show you exactly how many profiles
+customers you've had across all time. And then you compare that with the active profile ratio.
+You know, if that discrepancy is a bit too high, you might need to consider cleaning out some of
+your active profiles, or engaging your customers in a more kind of like active way or something
+along those lines. List growth rates is absolutely huge, right? So growing your list is really,
+really important. So to identify that list, you're going to have to do a lot of work. You're going to
+identify this, you can create growth reports with specific lists. And then you can find out what the
+speed at which you're growing those lists are. And you can look at things like, you know, is it in
+proportion to the rate of ad spend increase, for example, right? You can also look at things such
+as other designs following best practices, are the dynamic segments effective in the flows, things
+along those lines, right? Are there variety in the segments that you're sending to? What's the rate
+of email captures?
+captures with your pop ups, or with ads, things along those lines, right? So the general note is
+basically like a brain dump of all of the findings that you have within the accounts that
+don't quite fall under either campaigns or flows. So to give you guys some examples of conclusions,
+you could draw overall at like a higher level, right? So for example, if you were to looking at
+the looking at the customer slash active profiles ratio, right, you will be able to see what
+percentage of emails that you have captured.
+If you were to actually convert into customers, right? And the thing is, with these kinds of more high
+level metrics, higher doesn't always mean better. So what I mean by this is, you want to actually
+keep between 15 to 30% conversion rate, anything that is too high, you're actually it just means
+that you're not collecting enough emails, right? You're not turning web traffic into emails
+effectively enough. If it's too low, that means the traffic that you're driving to your site, it's
+either that the intent is really low, or your emails need some serious work. So what I mean by
+this is you want to look at the ratio between how many people are customers of yours who have bought
+from you and spent money with you, versus the total number of emails that you captured, right?
+And that's, you know, one of the conclusions you can make. Another example of this is, a few weeks
+ago, I saw a account where surface level, the metrics look really, really good. And I'm talking
+like, you know,
+30% open,
+rates, 2.5% CTRs. However, the problem was that designs did not follow best practice, right? And I
+just knew that they could have done so much better than that. And because I understood design
+principles, when it comes to email marketing, I just knew that, you know, we could probably bump
+that click through rate by around 50%. If we just implemented those basic principles, right. And
+also, another thing was, I realized that around 45% of the active profiles,
+of the active profiles,
+were customers already, right? That means they weren't capturing emails effectively enough. And
+when I looked at the pop up statistics, they were indeed only capturing around 3% of their web views
+into emails, right? So that means they didn't have, they had extreme intent in the list that
+they had, which is probably another contributing factor to why the metrics were so good in terms
+of having a 2.5% CTR, even though the conversion principles were not in place.
+So after implementing best practices, they're actually probably going to be able to drive
+around 50% extra clicks per campaign that they send out. So these are the types of conclusions
+that you're really trying to make at a higher level when it comes to auditing accounts. And
+that's how you're going to be able to exploit the most opportunities within the store.
+So that's it when it comes to account auditing. As I said earlier, if you want me to audit accounts
+that you manage or of your brand, just simply drop me a message and I'll be happy to set that up
+and get that live for everyone to see.
+I'll see you guys in the next one.

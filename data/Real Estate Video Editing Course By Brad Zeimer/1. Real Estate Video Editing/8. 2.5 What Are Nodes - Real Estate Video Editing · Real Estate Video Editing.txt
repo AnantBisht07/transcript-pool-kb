@@ -1,0 +1,42 @@
+# language=en
+# probability=0.9995
+
+So before we move any further in DaVinci Resolve, I want to talk about the concept of nodes because
+so much of this program from here on out talks and uses nodes in different ways and I know that
+if you are moving to DaVinci for the first time, this will probably be the most confusing thing
+that you come across if you're switching from Premiere or Final Cut. Now nodes are primarily
+used in the Fusion page and the Color page. These are two places where these get used very frequently.
+For me, the best way to think about these nodes are, you know, I come from a sound design background.
+I like live sound, live audio, so I like to think about it as if I'm setting up a sound system
+and you've got all of these effects that you want to put on someone's voice, right? So you've got
+your mixer and then from the mixer you have to plug it into like maybe a reverb channel and then
+maybe you have to plug it in from there to a delay channel and then you have to plug it in
+to the next thing all to bring it back into the mixer before you send it out into the whole stadium.
+Now the order in which you're going to do this is you're going to have to plug it in from the
+mixer. The order in which you run those wires, if you go into delay and then reverb or if you go
+into reverb and then delay, is going to give you a slightly different sound. Maybe you want to have
+an echo that constantly feeds back to you over and over and over again or maybe, you know,
+okay, I'm getting a little too much into audio, but the important thing that you want to know is
+the order in which you wire things is how nodes work. Nodes allow you to take that effect and
+wire it in different ways. You want to start here and then you want to go to this effect and then
+you want to go over to this effect and then you want to go in this effect.
+Then you want to loop back in the original thing. That's what nodes are for. It allows you the
+flexibility to do things non-destructively. That's the basis of nodes. Now when I say
+non-destructively, I mean that your original footage stays the exact same and so if you want
+to recover stuff from your original footage later on in your node tree, you can. You can bring back
+that even after you've made all these other changes. So if you want to, you know, make
+everything really dark but you want your highlights to be really bright, you can go back and grab
+the original highlights and put it back into your image later on. It's really flexible and it's
+really cool the ways that you can go through all of this different stuff. Now that's color grading
+example. It's also infusion. There's two primary differences between the nodes infusion and the
+color page. In the color page, it's really simple. Just about every single node behaves the exact
+same way. If you click on one node, you have access to all of the same tools and then you
+just get to choose which tool you want to use on it or adjust or do whatever. But you have to
+have access to all of them. So you're just a lot of times repeating the same node and then just
+using a different tool because you decided that's how you want to do it in what order. But the nodes
+infusion are a little bit different. Every single node behaves differently. It's a different effect.
+It's a different tool that only gives you access to that one tool. So for these, you have to be a
+little bit more picky on what tool you're grabbing and I don't want to go into the depths of it right
+yet. We're about to jump into some more information about this, but this is just how nodes work. I just
+wanted to take a little bit of time to talk about that before we jump into the next stuff because
+if you don't get this kind of concept, the nodes can be really confusing.

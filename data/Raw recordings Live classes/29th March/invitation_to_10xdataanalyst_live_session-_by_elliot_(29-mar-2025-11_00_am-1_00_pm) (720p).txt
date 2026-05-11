@@ -1,0 +1,1798 @@
+# language=en
+# probability=0.3635
+
+you
+so
+hello again everyone
+hello everyone and welcome
+in how's everyone doing
+i'll be your teacher for the next few weeks
+doing good how are you
+so
+hello everyone we're going to be working on tableau today by the way
+so
+so
+all right so i'm gonna be posting
+the slides in the chat right now
+anyone have anything good for breakfast
+good for lunch
+good for dinner
+we're in different time zones
+just gonna do a quick intro
+as people come in
+it's afternoon here
+so I'm in the UK
+and I just had
+a kale
+chickpea
+and sweet potato
+salad
+with
+tahini sauce
+which was nice
+okay
+that was good
+how's tahini sauce
+by the way
+it's a weird one
+at first
+because I used to see it
+being made
+to make like
+plant-based chocolate
+and stuff
+but it's
+it's something
+you get used to
+it's quite
+thick and dry
+yeah
+but yeah
+it's literally just
+blended sesame
+but it's a cool
+it's a cool addition
+to like a lot of dishes
+it works
+it definitely works
+okay
+that's good to know
+I don't know
+if I've had it
+well I've probably had it
+at like a restaurant
+but
+I probably didn't even know
+it was happening
+yeah
+okay
+I'm going to wait for a few more people to come in
+only 20 people here so far
+expecting a few more
+I know some people here are newer
+some people are not
+what are some people looking forward to looking to have low for
+is it for getting a job
+is it for getting a promotion in your current job
+nice if we shared
+you can share in the chat or out loud
+sorry I think it'll be quicker just sharing
+my name is Johnson
+I'm
+I'm a
+I leave
+in Swindon
+somewhere in the United Kingdom
+or in England
+so
+I'm
+going on this program
+just to
+sort of
+get on the next step
+sorry for the noise
+in the background guys
+just my
+little boy
+yeah
+so
+it's just to get on to
+you know
+I would say
+the next step of my career really
+I work as a technical support
+analyst at the minute
+and
+I'm
+I don't see him again
+in much places
+with that
+and I just want to get on to the next level
+and why I'm
+embarking on this
+journey
+so yeah
+I'm looking forward to it really
+great thanks for the intro
+no worries
+and also Maria
+I've been looking for the name of that
+T&E thing
+I had it a long time ago
+this has been two years
+now that I've been thinking
+what is the name
+thanks for pointing that out
+it's really great
+I'm guessing you like it then
+how did you eat it
+I did
+so I had it with
+it was just like
+you know
+small bites
+like
+I had potatoes
+it was more of like
+a brunch sort of thing
+but then
+the sauce was just
+around there
+and I described it then
+just as you just described it
+I couldn't think of the name
+for over two years now
+which was in France
+oh wow
+yeah
+you're welcome
+lovely thank you
+great
+all right to give myself
+a quick introduction
+my name is Elliot
+I have 10 years experience
+in data science
+and you know
+data analytics
+I currently work
+doing a lot of freelance
+on Fiverr
+as well as teaching
+for companies
+like Fiverr
+for companies
+like this
+and yeah
+just that quick intro
+I think we're gonna get started
+seven minutes in
+again
+the
+PowerPoint
+is in the chat
+I'll post it again
+for people who just got here
+so
+this course
+we're gonna work on
+mastering Tableau
+it is
+one of the cornerstone
+of modern business
+intelligence
+and
+it's not the only one
+of course
+there are other ones
+that are very important as well
+Tableau is great
+for quick visualizations
+for data analysts
+and you can go to our friend
+Google Trends
+just to see that
+if you go over and see
+and look up Tableau
+you can see its popularity
+over time
+you look at past five years
+Google Trends
+it aggregates all the people
+who search for tools
+it's really helpful
+for staying on top of
+what people are using in the industry
+that with a combination
+of looking at job descriptions
+and seeing what they ask for
+is gonna be a really good tool
+does anyone know
+what the other
+visualization tool
+that's really popular
+for data analysts is called?
+Power BI
+yep Power BI
+yeah
+so
+the tech not the
+what they're used for
+is very similar
+the only difference is that
+oh one button to do something like filter
+is here versus there
+right so once you know Tableau
+you can pick up Power BI very easily
+as you can see Power BI
+has gotten slightly more popular recently
+but
+both are used heavily
+and you can switch between either one
+jobs usually you just wanna know
+that you have one of these two skills
+all right so this is always a good thing
+to keep an eye on
+as things change over time
+such as R and Python
+R used to be
+very powerful
+or
+you know in general
+but Python's really
+past it
+and so
+longer time spans as well
+you can see Python's really come up
+as a very popular language
+and that's why this course teaches Python
+which is good
+a lot of this is a little bit skewed
+because the word R could be
+searched on accident right you kind of have to adjust for that but um more job listings
+about python which is what we're teaching you we'll teach you python later on anyway that quick
+vision that quick intro to tableau another thing to know is that each tool has its place tableau
+is great for visualization it's not great for data cleaning or which is making our data in a
+certain way that's good for analysis because we get our dirty our data might be dirty i mean it
+usually is dirty and i have to clean it not like it has dirt on it but it's in a format that's very
+inconsistent or not ready for to make graphs with um and so that's what tableau is good for it's
+good for the good for visualization not data cleaning not data modeling so you have to know
+what your tools are good for you can do those things in tableau but it's like using a hammer
+to eat you know eat some yogurt sure you can like do it but it's going to be awkward it's
+not going to be awkward it's not going to be awkward it's not going to be awkward it's not
+what it's meant for so we're going to dive into tableau which again is for data visualizations
+so to do that we're going to be using a raw data set which i have put i will put in a second
+into the chat
+because the best learning is getting practice right the technical term is active learning
+versus passive active when you start doing
+something you learn better than just watching a lecture yap watch them talk all right so
+a quick preview of our data this is what it'll look like
+okay and we'll go over it more in a second just a quick preview
+so let's get the information visualized and see what is more pleasing and helping us identify the
+trends so what's more
+appealing this raw data right here that's in our data set that laptops are 1.25 million
+very expensive laptops um smartphones or this might be the total revenue yeah it looks like
+this is electronic store annual sales okay so annual sales 1.25 million smartphones 2.8 million
+or seeing that same information in this bar chart what do you think is more pleasing to look at and
+what's easier to identify and what's more pleasing to look at and what's easier to identify and what's
+easier to identify trends and patterns the raw data or this bar graph
+we answer the data
+obviously right yeah and what makes it easier why do we like it better
+i think it's just the like image format that you can straight away see sometimes numbers
+can be quite intimidating as well true yep a lot of people are traumatized from high school
+and hate numbers right uh it's actually their polls to prove that it's not just uh you know
+speculation and so those people often like data visualizations and you know to convince people
+of something we need their attention and so giving them something that's less intimidating
+is going to grab their attention so that we can make whatever point we want to make also
+comparisons right it might take a second to think through okay 1.25 million what's which one's less
+than or greater than right here versus here our eyes are really good at seeing which line's higher
+especially with a little grid behind it right so we can make comparisons and that happens with a
+lot of things in data visualizations you know we could do something like this but to communicate it
+a graph is just going to be significantly better we can all see patterns faster
+so that's really the use case for using data visualizations
+so with business intelligence which
+you can see here
+tablo helps us with it helps us process
+business information helps us analyze it helps us make data-driven decisions which is what we
+want to do which is why companies hire us it uses various tools and technologies such as tablo
+which we're going over today it helps see patterns and trends invisible to the naked eye
+so you know as data analysts
+and scientists we want to help make informed decisions based on data rather than intuition
+you know that's what companies are going towards that's what the world's going towards since it
+works better for example amazon uses bi to optimize its supply chain by analyzing past
+sales data weather forecasts and even social media trends they can predict demand and ensure they have
+the right product and stock at the right time other examples include things like in health glare
+in healthcare the cleveland clinic
+optimizes er staffing the right amount of staff the right amount of time in finance jp morgan chase
+takes fraud in real time in manufacturing rolls royce predicts aircraft engine maintenance
+so they know when their aircrafts need to be repaired in education georgia state university
+improves student retention and transportation uber optimizes ride sharing price and driver
+allocation so there's some real world allocation
+uh examples
+so it helps uh we got a question andres yeah do you want to talk uh i just wanted to share one
+thing that at my workplace i use tablo to visualize workload for faculty and it was really intuitive
+and it did help my program director to make some good decisions great thank you for sharing that
+yeah so you know can help companies do that you know and it can you know automate a lot of the data
+processing you'll see that you can have a an updating report it's a little more advanced but
+it has that capability it transforms complex data into easy to understand visual formats
+and it helps for better collaboration and data sharing we can share insights across
+departments and teams you can see I like Pokemon cards as I searched it in Google
+Trends but you'll see that with today's class with power bi and tableau you know
+there are other tools as well that some companies use like quick view click
+sense click sense okay and they do exist however there's a reason why if the
+Google Trends you know it's gonna be like 1% of the use if you look at job
+listings they'll be very sparse very few will have that looker is getting a
+little bit more popular but you know it's still you know it gets about 16 as
+much searches as as these two so looker is one maybe in the future maybe in 5-10
+years we'll catch up but you know these other ones you said click sense I've
+never heard of that one there's always an
+obvious one it's a new company trying to innovate and and do this I like every
+class I teach I hear a new one this one maybe looks I was a quick that's how you
+say this one okay I've never even met someone who used it at a job I've never
+heard an employer say it I've just seen some of those oh yeah it's an
+alternative as you can see it's it's a it's like one percent of the search
+But, you know, just getting to know it exists.
+And by learning Tableau, you do learn a little bit of each.
+Tableau and Power BI are the two big ones.
+All right.
+So it was founded in 2003 by a computer scientist at Stanford.
+The initial goal was to make database and spreadsheet information easily understandable to non-technical users.
+It went public in 2013, and now it's been acquired by Salesforce.
+It's good to know because there have been some changes, too, after it's been acquired by Salesforce.
+Not all of them are for the positive.
+Salesforce kind of seems to have put it on the back burner, and it seems to be a little more buggy over the past six years.
+But, yeah, good to know.
+So why Tableau?
+It has a user-friendly interface with drag-and-drop functionality, intuitive design for non-technical users.
+I love it because something like Power BI.
+It has a free trial, but, like, you need a business email.
+And to get a business email, you have to have, like, a business pretty much unless, like, it's actually really hard to make a business email without a business.
+I've tried because I know people who want to do Power BI.
+And Tableau has a free version.
+It doesn't have this, like, free trial with an email, which makes also more companies use it, and so it's easier to get started.
+It also has powerful visualization capabilities.
+You know, it can do a lot of charts, which you'll see.
+It can do live connection and automatic data updates, and it integrates with pretty much everything you could possibly want, databases, cloud services, et cetera.
+So now it's time to get started.
+There are some system requirements.
+These are very low.
+Your computer probably reaches them.
+But, you know, just to know, you need Windows 10 or later, Mac OS 10.15 or later.
+A little bit of RAM.
+2.2 gigabytes of RAM.
+I think all computers now sell at least four.
+But 8 Plus is recommended.
+And a little bit of free disk space.
+They're going to head over to the website, which I'll give the link.
+And they keep changing this just to make it real easy.
+And you're going to go.
+And you're going to go to download Tableau.
+Desktop, public edition.
+So you see it's hidden right here.
+Super annoying.
+And this is part of the thing about them being bought by Salesforce, just making everything a little bit harder.
+So I put the link to the downloads page.
+So you're going to have to also register right here.
+So you're going to fill out your name.
+And you can just, you know, say personal use.
+Or student.
+And then once you do that, you're going to press download the app.
+We have some directions right here.
+Put in your information.
+And press download the app.
+Have people been able to do this?
+And once you do that, it'll say thank you for downloading Tableau desktop public edition.
+This is important because this is a free one.
+Tableau.
+Tableau.
+Tableau.
+Tableau.
+Tableau has paid versions.
+And they have pretty much the same thing.
+But they're not free.
+So, you know, you want to get the free one so you can work along with us.
+Sure, here's the PowerPoint with the directions in it.
+Some people are asking for it privately.
+Just know I'm saying that.
+And if it doesn't begin downloading, you can press.
+Whichever operating system you have.
+Either Windows or Mac.
+If you have Intel or Apple Silicon.
+And the way to know is if you go up to about this Mac.
+I'll tell you.
+I have an M1 Pro.
+Any M is Apple Silicon.
+If you don't see an M, if you see like, I don't know, Intel i7, something like this.
+That is Mac Intel.
+That was what used to be used.
+As of like 2020 to 2021.
+Mac switched.
+So, they had to make two different versions for each one.
+It should automatically.
+No, but you can try again.
+If it doesn't automatically begin.
+You'll know if it automatically begins if it's in your downloads folder.
+Hopefully, if I go to my downloads.
+And sort by newest.
+It will be there.
+Are we able to get to this step?
+Yeah.
+So, if we're going to press this one.
+I actually had to press it again.
+It didn't automatically work.
+Sometimes it does.
+Just to set expectations.
+Things in the data world don't always work perfectly.
+Usually do, but.
+once that's downloaded you're gonna go over and you have to actually to load it which is in our
+slides you're gonna run the installer so you're gonna locate the downloaded file typically in
+the downloads folder double click it to run the installer and it's gonna say oh do you want to
+install this you press next do you accept less the license yes where do you want to install it
+do you want to install in your applications folder yes etc and you press install so for me
+it looks like this I already have installed I'll just show you a little bit what it would
+look like doing it it'll look a little bit different on Windows continue continue and
+if you already have it you know you don't need to do this of course and then just keep on pressing
+agree continue
+let me know when people have done those steps also once you do that you want to launch tableau public
+and you should see something
+like this right here
+you see something like this now you're not going to see exactly like this these are the files I
+have saved you don't have any files saved if you're just installing it but something like
+this left bar right here
+and a bunch of how-tos on the right let me know when people have that or if they need more time I
+mean probably a little more time but for now let me know if you've done that
+all right I'm a little fast good to know always like that feedback
+so you fill this out right here on this page I'll post it again
+never be afraid to tell me I'm going too fast you won't hurt my feelings
+and you're gonna fill in first name last name Etc you roll personal or student and press download
+um
+yeah so you won't be able to do this on your phone this is Tableau desktop
+and you're gonna have to you know we really recommend you do this for this class as I said
+You know, practicing is extremely important in data.
+You know, it's very tempting in data and coding to just watch.
+I know early in my career, I did that too much.
+Instead of, you know, you should bias towards getting your hands dirty with it.
+Yep.
+So someone sent me a picture of this.
+It should look, if you're new, it'll look like this, right?
+Because as I said, for me, let's have low.
+These are just files that I've saved before.
+It's like most recent, do you want to load again?
+Kind of like when you load Microsoft, it'll say Microsoft Word.
+These are other files.
+All right, and then you press download the app right here.
+Once you fill this out on this link.
+I got to this link by, as directions have this main page.
+It's now hidden under the create, download Tableau desktop public edition.
+And then once you press that, it'll come here and it should download, which you should see.
+If not, you're going to find your right edition.
+Great.
+It looks like 80% or so people have done it based on the directions.
+People have sent me.
+All right.
+Anyone getting stuck at a particular place they want help with.
+I'll give another few minutes.
+I'll split my screens for a second, pull this out, and then press, and then it'll go here.
+All right, is everyone ready to move on?
+Yeah?
+Yeah?
+No one else still working?
+I just really don't want to leave anyone behind for downloading it, because you'd be in big trouble if you didn't get it downloaded, for sure.
+Remember, we also have recorded versions of the session if you get a little bit behind, and you just want to go back and look what to do.
+All right, sounds like people are ready to move on.
+Okay, so in Tableau, we have this page at the beginning, the Connect page, and that's where we connect our data.
+All right, it makes sense.
+And let's see a little more about this Connect page for a second.
+All right, some people's internet is a little bit slow.
+So I'll keep on trying to do it.
+I'll just be going over the Connect page a little bit.
+Remember, you can catch up with the recording afterwards as well.
+All right, so when you launch Tableau Desktop, you get to the Connect view.
+By the way, the Tableau website has really good documentation on how to do things in Tableau.
+All right?
+So if you're going to do something in Tableau, you're going to want to do something in Tableau.
+All right, so if you're going to do something in Tableau, you're going to want to do something in Tableau.
+So if you ever Google things on how to do it, you want to choose the Tableau documentation links, which is help.tableau.com.
+All right, I can put this in the chat too.
+You don't have to follow along with this.
+You can just look at my screen.
+All right, so.
+All right, here's the one.
+All right, so this is a breakdown of this view.
+This one's really helpful.
+By the way, someone said, I tried to review the recording session for the induction.
+I think it meant introduction, but could not.
+It says present, but there was no option to view the recording.
+I hope I'm not the same for this session.
+Yes, this one will be recording, and we'll be troubleshooting if anyone has any problems.
+Okay, so this is our start page, the connect page, and in the top left, we have this tableau icon.
+It helps you toggle between the start page, this connect page, and your workspace, which is where you do all the things, which we can see if we press that.
+It's going to go to our worksheet.
+If we press it from the worksheet, bam, we're back in the connect page to connect to more data.
+So that's the first part.
+And over here, we have how we want to connect it, so you have to choose the right file type.
+So if it's a PDF or a Microsoft Excel file, we have to choose whichever one and then connect it.
+That's the connect pane.
+All right, and we connect all our data.
+And then up here or down here, number three.
+That is called accelerators.
+See the selection of accelerators in the sample workbooks that come with Tableau Desktop prior to 2023.2.
+These were sample workbooks.
+So don't use these many times in reality, but these are some practice workbooks for when you're getting started.
+They're not really too relevant to us, so you can pretty much ignore it.
+But if you want to get some practice with it, you can do it.
+Four is the workbooks you've already created.
+In order of what order.
+So the more recent ones will be at the top.
+Makes it a little bit easier to load data sets and worksheets.
+And five is discover, which gives you additional resources like tutorials.
+So for us, we really only have to worry about one, two, and four.
+This is how you get here and go away from the connect page, the start page.
+Connect is where you press to connect your data.
+And open is right here.
+These are all the workbooks.
+A save file in Tableau is called a workbook, which has your data and your charts together.
+So that's all that's going on here.
+So we're going to go in to Tableau.
+Going to close these down.
+And we're going to actually start loading in our data.
+It's a good idea to clean up any extra.
+It's a good idea to clean up any tabbed anywhere, just to make it cleaner.
+So are we ready?
+Are we at this page, everyone?
+Ready to proceed?
+Yep.
+Great.
+So right now, let's go in and download our data.
+I've linked it in the chat.
+I'll link it again.
+And we're going to do that.
+And the way we're going to do that is from Google Sheets right here.
+You see it's in the drive and it's a sheet.
+So what we're going to do is we're going to press this download button right here.
+I'm going to press it.
+I'm going to do something like this, and then it goes.
+And it's downloaded.
+It's called Day One Startup Data.
+And it's downloaded.
+It's called Day One Startup Data.
+And it's OK if it takes a little bit of time.
+Elliot, can I ask a question?
+Yeah, go for it.
+So the data set you were talking about, does that have to be in a specific format,
+or it could be in any kind of set?
+Or does it have to be in a specific sort of a format?
+That's a good question.
+It can be in any format.
+Basically, it's possible there's one that I've never heard of that wouldn't work on.
+But with Tableau, we have the ability to load in all of the major data types.
+OK.
+And that's what we're going to specify right here.
+A CSV is a text file, but the two main ones for data analysis are text files in Excel.
+We see some JSONs sometimes, some databases as well, and it can do all those.
+That makes sense.
+Yeah.
+So the other thing is within Excel, does it need to be in a specific way,
+or to analyze it based on what you have already there?
+And so it does have to be in a data frame format like this.
+Right.
+There's a bunch of random cells.
+It's going to force it into a data frame, which wouldn't work very well.
+So it needs to be in a form like this, with data.
+Uh-huh.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+For good results with column headers, and then results below it.
+All right, okay.
+All right, so once we've downloaded that,
+we're going to get some experience loading in our first Tableau dataset for most of us.
+And so we're going to go and press text file right here.
+This is really important.
+If we press a different format, which is not our format,
+it could not work.
+So we're going to press text file.
+When we press that, we'll see Explorer of, you know, where that data is.
+We want to go to probably our downloads folder, just wherever we download it to.
+Most computers default to putting it in your downloads folder.
+So I go to my downloads folder for me, and I see day one startup data.
+That's great.
+It will have some of them grayed out.
+Those are formats.
+It can't load.
+You see right here, it'll default to this, which is all text files.
+Text files are files that end in one of these following four extensions.
+So we have this star stands for all.
+So, you know, a set of title, like day one startup data, right?
+It could be anything.
+.txt, a title .csv, something .tab,
+or .ts.
+So I say that because it's important to think, okay, what are text files?
+Well, it's files ending in these four extensions.
+So we can load these.
+So it's a CSV.
+On the other hand, Excel, which we're not doing, has these four, these three extensions.
+I think, uh, XLSX is the modern one.
+XLS was an older one.
+I don't know when they stopped doing XLS and moved up.
+And then XLSM as well.
+So XLS was till 2007, but it can still load it.
+So anyhow, we just do that text file, pick our data set, and press open.
+Let me know when people have done that.
+And when we do, we'll see a page like this.
+So then you can see here.
+All right.
+So let's go back to your .g, and I'll be back and show you the looks.
+So don't forget to do that.
+And then I'll talk about this again.
+And if you don't see it, I'll do a little bit.
+I'll do it again in 30 seconds.
+Hi, sorry.
+Um, could you just go back a minute please?
+Because, um, where you, um, selected the actual file?
+I'm not sure what to do after that.
+You just press open right there.
+Does that make sense?
+Press open right here.
+Do we see a page like this now?
+Or do people still need a little more time or have any more questions?
+I don't see those connectors.
+What do you see on the page relatable?
+Relate the tables.
+Relate tables and add base tables on my screen.
+All right.
+So, by the way, this is the current files in my folder.
+So, you won't see the same thing here.
+But you should see something like this in the bottom right showing ID 12345678910, name with over hex, Unimatix, et cetera.
+Do you see that part?
+I can see that part on the bottom.
+But on the top, what you see there, I don't see those pictorial reports.
+Presentation.
+Yeah.
+This one.
+Yeah.
+That's okay.
+That's totally cool.
+Yep.
+Good question.
+The thing you want to look at is the bottom right.
+The bottom right is a preview of the data frame that we're about to load in.
+So, I can go back to that startup page.
+Now, if you've already loaded up a data set like I have, you shouldn't do this twice.
+But I can do it to show people.
+You go to text file right here.
+And press on our data set and press open.
+I see someone is not able to download Tableau.
+You just got to be patient and rerun it and come back to today's class.
+Unfortunately, we can't hold everyone up if one person can't do it.
+But we definitely need you to catch up.
+Unfortunately.
+Unfortunately.
+That will almost never happen.
+But, yeah, if your internet is, like, slow, it will be able to work.
+All right.
+So, I'm going to get back into our next page.
+So, the next page is called the data source page.
+So, let's see what it does.
+So, it's really nice that Tableau has this page, these pages, where they show you what each part of the page does.
+It makes it a lot easier.
+So, here is our data source page.
+You know, it can look differently for each person.
+But it should have a few of these general things in common.
+So, first, there's A, which is the left pane right here.
+So, this is the left pane part.
+This part right here.
+This is called a pane.
+That's on the left.
+So, it's left pane.
+It displays the connected data source and other details about your data.
+So, let's go over.
+For me, it has the connection, which is the data file we had.
+And it shows the files that I have in my downloads folder, which is where I got this from.
+I think their documentation is a little bit outdated.
+It doesn't default to this exactly.
+But still very helpful.
+Then we have B, which is called the canvas, the logical layer.
+So, this.
+It creates relationships between tables.
+So, for us, we only have one table.
+But sometimes in the world of data analysis, we want to take multiple tables and join them in some way.
+And so, that's what we can do here.
+It'll be something like doing this.
+Right?
+But don't worry.
+We're not doing that yet.
+Just showing you what this canvas is for.
+That is B up here.
+Right?
+Then we have C, which is another canvas, the physical layer as well.
+So, if you double-click in the table, this is where you can add and join tables.
+Again, we're not doing this until later.
+But I'm just showing you what it can do.
+And then in the bottom right, there's D, which is down here.
+This is the preview.
+And this is the part we really want to have the same for everyone.
+Because it's previewing the data that we've loaded in.
+All right?
+And then that's D.
+And then E is...
+By the way, it also displays the first 1,000 rows.
+So, maybe not all the rows if we have 2,000, 3,000 rows.
+But just the first 1,000.
+Next, we have the metadata grid.
+It displays the field in your data sources as rows.
+So, that is this section right here.
+The metadata grid.
+Where we see, you know, our first column is ID.
+Right?
+And then it has the data type, which we'll go over in a second.
+And then we have the name column.
+Then we have the industry, et cetera.
+So, that's all of our column names right here.
+So, we're going to get some practice.
+But first, let's go over a little bit more some of these ideas.
+Is anyone here familiar with data types?
+Great.
+So, data types is basically, you know,
+it represents the type of data we have.
+And we have this in data for many reasons.
+One of the big ones is safety.
+If we didn't have data types and data was all, you know,
+theoretically the same type.
+And let's say we had a bunch of numbers.
+Right?
+And someone in a form gave us like a word, like, you know, book.
+And we want to multiply.
+We want to multiply all those by five.
+Well, we have our numbers, we want to multiply by five.
+How are we going to multiply book by five?
+So, it will give us an error.
+Right?
+And it can prompt us, hey, you know, you have to put in a number.
+So, that's one reason why we have data types.
+Another reason behind the scenes is that it's efficient from memory.
+If things are in data types, because then it doesn't have to guess what type of data is,
+like a number or a text.
+Other reasons include something like some data might be something like a geographic type.
+And that can be different.
+It should be interpreted differently than something like a number.
+Well, so, the major data types are a text, which will have the icon ABC, and a number.
+These are the two main data types.
+By the way, these are not just true in Tableau.
+This is true across all data.
+This is true across Excel.
+This is true across Python.
+This is true across R.
+This is true across Power BI.
+This is true for SQL, that there are data types.
+In Excel, you can get away with it.
+You don't really notice it.
+But if you look closely in Excel, you will see there are data types.
+So, on a data set like this, if you actually look closely, one thing we can multiply a number times five.
+Equals this times five, but we can't do that with, you know, this high school graduation.
+We can't multiply it by five.
+It'll say error and value.
+And if we even create formulas, you'll see that you put quotation marks around strings.
+Strings is another word for text data.
+So, with this, Tableau, when we load things in to make things easier, it's going to guess what data types we have.
+But sometimes we have to change them.
+It's rare, but sometimes we do.
+So, if we see here, that hashtag represents this is a number data type, which makes sense.
+These are all numbers.
+Here we have a, there are different words for it.
+The text, which are strings.
+The values, sometimes it's called a character data type, right here with the ABC, we have numbers, and then we actually have this other data type called geographic values.
+This is used in maps.
+So, these are locations.
+So, we have TN, short for Tennessee, PA, short for Pennsylvania, and then we have cities, metro areas, and so you see with these two, with the globe, it's a geographic area.
+But for the map, it's a geographic area.
+But for the map, it's a geographic area.
+But for the map, it's a geographic area.
+But for metro areas, it doesn't recognize that, and it makes it a text.
+So, we won't be able to use this for maps.
+That's what's going to be the result.
+And we can actually change it by clicking and choosing a different option.
+So, we can choose a geographic role to make a map here.
+We also have numbers for the rest.
+Sometimes it's called numeric.
+All right, Mohan, do you have a question?
+Do we have any limitation on the length of the data types on tab view?
+The length of the data types.
+I mean, length of the string or number.
+So, can you limit?
+Yeah, so your only limitation is your computer's memory.
+Okay, so, for example, if I have to read only certain characters, certain limitation, right?
+Was that possible on tab view?
+Yep, there's...
+There's no limitation.
+Okay.
+Yep, good question.
+Yeah, because in some things, there are...
+Actually, like, technically, like, things do start...
+On the Tableau docs, they say six billion rows.
+But, I don't know.
+Oh, my goodness.
+Yeah, six billion tuples.
+It's really...
+It's really never going to happen.
+They're going to hit, like, six columns and a billion rows.
+Something like that.
+So, yeah, basically, you know, the big limiter is your computer.
+I've never heard of anyone running into that.
+And I've never run into myself with Tableau.
+So, whatever the prompt you give on your source, you will exactly see the same data on your tab view, right?
+I mean, whatever the data you have from your source, so you have the exact on tab view.
+So, there is nothing like, you know, you can filter the data.
+Filter, and when I say in terms of length.
+I don't understand what you mean by filter.
+We can filter our data, but Tableau can handle pretty much any data size.
+For example, if you see the name over there on the first row,
+over HX, right?
+I just need only over out of it, but I don't need HX.
+Yeah, yeah.
+So, you can do that sort of data cleaning.
+And again, Tableau's not the best at data cleaning.
+Okay.
+It can do that, but it's best for visualization.
+So, you often want to clean before putting it into Tableau.
+Got you.
+And they give it, like, a hammer.
+You know, you can eat your soup with a hammer.
+Technically, you could, you know, use the back part.
+But...
+Not the best tool for the job.
+You already told that in the beginning.
+Yeah, I got you.
+Yep.
+All right.
+I will repeat myself, by the way.
+All right.
+So, that's the idea of data types.
+You also have to think about this idea of dimensions and measures,
+which it's similar to data types.
+You'll see, when we get in there, and you have our column names,
+they'll look either blue or green.
+And this is the idea of dimensions and measures.
+So, measures are numbers, okay?
+And, you know, as it's called a measure, right?
+Like, you know, measure your height.
+And dimensions, on the other hand,
+are groups.
+So, you can think of it as categories as well.
+And this is really important to think of,
+because to make certain graphs,
+you have to have a certain amount of measures and dimensions.
+Right?
+For example, you know, a scatter plot,
+you need two measures.
+And Tableau will prompt you that you need a certain amount of measures
+and dimensions.
+You'll be able to see which one's which based on the colors.
+So, more details on this, exactly.
+So, Tableau represents day differently in the view,
+depending on whether the field is discrete or continuous.
+These are mathematical terms.
+So, here are what they mean.
+Continuous means forming an unbroken whole without interruption.
+These fields are colored green.
+When a continuous field is put on the row or column shelf,
+an axis is created in the view.
+On the other hand, discrete means
+individually separated.
+These fields are colored blue.
+When a discrete field is put on the row or column shelf,
+a header is created on the view.
+So, can anyone think of any examples
+of continuous versus discrete?
+It's a bit of a weird concept.
+Because both are numbers.
+It's a bit weird.
+And if you have an optimizer,
+you can use it to set it based on your view.
+And you can tell
+by, say, the number.
+So if I have a number.
+Or if you have a number.
+I can just say that there's a layer.
+So I can say that here,
+like, these micro粒 data,
+and then I'll use my nebula in the timeline.
+And again,
+I'll just use a little bit of what I'm doing here.
+So if I have a number,
+I'll start by adding this body.
+And then I can add a color that's associated with this.
+So the color of this body,
+I'm going to call it the color of this body.
+And I'm going to add this color.
+And that is the color that's associated with this body.
+76 or 76.2 but it can be these fractional numbers other numbers include weight as well as distance
+you know you can be 5.423 feet away from me right and so based on this it will be colored
+differently continuous is green and the street is blue right so sorry can i just ask uh continuous
+um what does that mean is that is that in a specific pattern or say for example in this
+sheet we are looking at id one two three four five is that continuous that's continuous right
+so that is discrete because it doesn't have fractional numbers oh fractional oh it has to
+be fractional all right okay yep and we'll see over here if you look closely it is blue which
+number
+so basically anything anything fractional is blue and anything not fractional is green
+yep pretty much yep so a visual cue when the field is a measure
+is that the instance of a field in the view often called a pill you'll see this in a second
+if we go to worksheet it's even prompting us go to worksheet
+i recommend everyone go to sheet one if we hover over we'll see that some of them are green
+and some of them are blue right so green here right this one's a number but it's blue
+that's because it was only whole numbers it was discrete versus the greens are continuous for
+numbers all right we do have globes right here these are actually numbers as well
+and there are the measures
+so they're called pills by context so we also have
+aggregation such as getting the average of a column which will also be green
+so here are examples of continuous and discrete fields used in our view
+so by the way the view is this section right here in our worksheet
+we're going to go ahead and go ahead and go ahead and go ahead and go ahead and go ahead and go ahead
+and go ahead and go ahead and go ahead and go ahead and go ahead and go ahead and go ahead and go ahead
+and the example on the left because the quantity field is continuous
+it creates a horizontal axis along the bottom of the view the green field and axis help you see
+that it's continuous field and on the right quantity is discrete it creates a horizontal
+header instead of an axis the blue field and horizontal header help you help you to see it's
+discrete and you'll also see that tableau chose this a bar chart versus a a line graph
+when you start putting things on these pills on your view you'll see it chooses a graph type for
+you a lot of that is based on if it's a green or blue a measure for green and a category for blue
+and the categories we call dimensions all right so let's get started here first off but if we get
+started let's go over this page
+which is the worksheet page so again from here we press sheet one this is because when we create a
+worksheet it first off it just defaults to having one worksheet which is called sheet one
+i'm going to press it we'll see this view down below we can go back to our data source by
+pressing data source as well or go back to the connect page by pressing that logo
+so
+are people able to get to the worksheet in tableau
+so in tableau
+from the worksheet what we do is we take our pills and we drag them to one of these three
+well one two three four five these five sections all right so we call these shelves up here
+our rows and columns and then we have other options over here as well
+yep yeah i'm sorry please how did you get to this page like this
+i'm sorry please i'm sorry i'm sorry i'm sorry i'm sorry i don't know how to get to this page
+so you press sheet one down at the bottom and i'll go there
+sheet one okay thank you
+all right so you can put things in the various places the various shelves and it'll present a graph in the view
+on the left we have all of our columns with the data types and if they're measures or dimensions
+So, if I want to see something like, what is the 2014 profit by, let's go back.
+It's often helpful to look back at our data source page to see.
+So, let's say by industry.
+Remember, these are, this is startup data.
+Let's say the name is Overhex.
+It's in the software industry.
+The description is the startup provides a web-based CRM, et cetera, et cetera.
+You're founded.
+So, maybe we want to think by industry.
+What profit do they make in 2014?
+So, let's go.
+What we do to get there is we take the pill.
+We click on it, and we drag it up to the column shelf.
+And once you have it over the column shelf, you'll see a little triangle.
+That means when I drop it, it'll enter.
+It'll end up in the columns.
+So, I go here, and I drop it.
+And bam, I have a bar chart just like that.
+So, I'll show it again.
+All right.
+So, you take this pill, the industry pill.
+You drag it to columns.
+You let go.
+And then we're going to take 2014 profit, drag it to rows, and let go.
+And it'll create this graph.
+Are we able to do that?
+Sorry, mine didn't create a bar chart.
+It just showed the figures.
+Yeah, same with mine.
+And I think both pills are discrete, whereas your row is showing up as continuous.
+Yeah, same with mine, too.
+Oh, okay.
+That is kind of strange.
+Let's see.
+So, you can change it to be continuous if you click on the hashtag and go to number decimal instead of number whole right here.
+That will make it continuous.
+And once you do that, you can change it.
+Drag it there.
+Let me know if that helps.
+So, again, just press on the data type and change it from.
+It sounds like it's checked on whole number.
+So, number whole.
+And just press number decimal.
+Mine is coming.
+Every of the numbers are coming as strings for me.
+I mean, strings.
+Wow.
+Okay.
+Yeah.
+So, Tableau tries its best to guess.
+It's kind of crazy.
+It's guessing that.
+So, if you press the hashtag right here, and if it says strings, you can change it to decimal whole by pressing.
+It doesn't change it for myself.
+Sorry.
+Number decimal.
+Sorry, what?
+That hasn't changed anything.
+It still remains as discrete.
+Yes.
+I mean.
+It's not changing anything.
+No.
+Oh.
+Okay.
+So, let's try going back to this data source page and changing it from here.
+So, if we're doing 2014 profit, go to here and choose number decimal instead of number whole.
+Then come back here.
+And bring that profit up.
+Rose.
+No changes.
+Not changing?
+Nope.
+Okay.
+Is it, when you look at 2014 profit, is it green?
+No.
+It's coming up as blue.
+Everything comes up as blue.
+Everything.
+Yeah.
+The only things that do not is the growth percentage, employees, latitude.
+Okay.
+And if you press on here on the data source?
+Yeah.
+Even when I do it there.
+However, I haven't managed to drag it.
+So, if you go to the sheet.
+Okay.
+um and if you drag it into like yeah this can you see it's demarcated so you've got the tables
+like you can drag them between like if you um upwards into the blue
+where it says description id and the other pills description id okay yeah then it changed
+it will change to blue okay do you have the did you download tableau today to have a new version
+yeah i downloaded it today it says tableau desktop public edition if you're a data source here
+all right just say day one startup data.csv right here with nothing else
+yes but it's um yeah i've managed to um work around it but you just have to
+drag it into the green area
+yours is already in the area but yeah okay yeah just like she said um yours your yours are already
+organized um the right way so the ones we downloaded today have all the profit expenses
+revenue on the blue side so i think we have to manually drop them to the green side yeah
+okay
+for not for me i mean i i i've downloaded it today it's all green for me okay
+so what what could be the potential reason for these differences it could be
+could it be due to the system or
+well so tableau tries to guess data types when it comes in
+right the fact that it's guessing different on different computers
+yeah for that um but if i need i could use the different versions of tableau
+and i could use the different operating systems how would you like to use them
+that's not even what we're saying i'm not saying that they're to use the different operating
+systems but i think that's the the reason that i've used all of them was because they were
+so much better than any other one they're a little bit easier to get to i guess
+right right so they're a little bit more easy to use um and i would say i think they're a little
+bit less invasive in comparison to tableau yeah i'd say that's kind of crazy maybe they have a
+I'm not I'm one maybe that's a different version and it's just making different
+differences okay I seem to be okay however my the view option I mean the view screen
+is not showing any bar charts it just has the writing on the x-axis and then it says 25 nulls
+I'm not actually getting any visualizations yeah yeah I'm having the same issue I can see
+the different um industry sectors but I'm not seeing actual bar um chart and bars okay
+that's really strange um
+we'll figure that out so for now let's do visualization one from the slides
+we're gonna do industry in the column shelf in
+2015 growth percentage in the row shelf and let me know if that's working for people if you're
+still getting an error if it's saying nulls that means it has missing values which is pretty crazy
+because there are no missing values here we all downloaded the same this is working correctly
+except for the 2014 profit because we have to drag down from another uh dimension to another
+so I think that's where the problem is coming in so you're seeing it as null
+yeah same this one um 2015 growth has worked fine yeah yes same for me okay
+well so maybe we should delete the data set and re-download it I don't know if that's
+going to work or something let's see how it does with the other examples
+so for now
+is everyone able to get this first example visualization one
+revenue growth by industry in 2015 percent
+good
+all right so the next thing we want to do is we want to name our sheet if we name our
+sheet it'll name our graph up here this is basically a reflection this title of this name right here
+so let's name it revenue growth
+by industry so you just double click it to be able to change the text by industry
+in 2015 percent and then press enter we'll see the the chart name change up here
+all right so these guys on the front end of this chart on this one and next slide
+really are we able to scroll back very quickly off to multiple below aren't we
+double click to switch to this class contenr
+if so you can see our this particular group um we have a sexy slowenda bool
+...
+...
+F1
+F1
+F1
+F1
+F2
+...
+F2
+F3
+F3
+...
+We have to create a new worksheet, which we have to press this new worksheet button right here.
+If I leave my mouse over it, it's going to say new worksheet.
+We have other options we'll go over later, like new dashboard and new story.
+Just to show you what these mean.
+We really want to press this first one that says new worksheet.
+I press it, and it'll default to the name sheet two.
+And we'll see a new view, and everything's blank.
+In here, we're going to do revenue versus profit.
+So we can do 2015 with revenue and profit.
+And when we do that, we get something like this.
+Are people able to see this right here?
+A scatter plot like this with 2015 profit right here.
+And 2015 revenue with the 2015 revenue and 2015 profit.
+And the columns and row shelves.
+Are we getting anything weird again?
+Yeah, I'm good.
+Hold on.
+Mine is not showing.
+Yeah, the same problem.
+Some pews are on the wrong side.
+I think those of us complaining, I think we're experiencing the same thing when we download it.
+The system.
+The tableau automatically puts the pews on the wrong side.
+So, yeah.
+Yeah, I've got distinct count.
+So it seems like the actual data may be different.
+But where yours says like 2015 profit and revenue,
+mine says distinct count of 2015 revenue.
+On the axis.
+Yeah.
+That is a lot to add.
+So that's something, but I think the question is really the conversation,
+and you talked about that with your clients.
+And the other point of, I don't know if it's Desry.
+You're talking about when you're talking about your employees,
+people that are losing their jobs.
+Yeah.
+When you're talking about you're losing your job.
+And they're not just not paying for things.
+You're saying, you're just sitting there.
+I'm sorry.
+When you say, I'm sorry, I'm just talking about this.
+No.
+I'm sorry.
+I'm sorry.
+When I say, I'm sorry, I'm just not paying for these jobs.
+I'm sorry.
+I'm sorry.
+I'm sorry.
+I'm sorry.
+I'm sorry.
+I'm sorry.
+all right is everyone else able to get it done besides people having that problem
+this time x-axis is different from yours the number is like you you got like two digit number
+but i'm getting same like the y-axis number but i'm using same data and same like see the
+spills are in same like for columns i'm using some oh sorry for our revenue and for those i'm
+using profit 2015 okay so could you put a screenshot of it in the chat yeah i think we
+have that enabled one second if you look at screenshots of if there's any weird answers in
+the chat
+that'd be really helpful
+okay
+yeah so looks like you're you're good
+yeah so looks like you're you're good
+what was the question
+it's just you see like how your x-axis is
+showing
+oh number and all to do a different number gotcha yeah that's fine don't worry about that oh okay
+okay tableau does a lot of guessing it actually rarely does this where it guesses different things
+for different computers but um it is doing that and you know it's either in billions or in millions
+both are great
+this is the first class i've ever taught on tableau where it gets like very different
+answers for the same data that's crazy all right so if it does
+the cntd um don't worry about that sorry can i just check please um the way your column
+and rows the figures they're highlighted in green what why is that because um on my one
+the column the revenues in blue and the row the profit figures in green
+okay for for this person um so this is it thought these were were text so you're going to go ahead
+and change those to to decimal numbers so you would go in either
+you would go in either
+you would go in either
+to here um and change it and click number decimal
+so it still says though on the side it still says abc
+so abc means it thinks it's a character type thinks it's a text
+so if you change it it will say something else right here so if i change this
+you know i mean it looks the same but if i change the string it's gonna say abc versus here it says
+a hashtag
+and by the way you have an extra id column here so you want to remove that
+so just right click it and then go to remove
+and if you still have an issue share it another screenshot in the chat
+that would be great
+so elliot how does the uh how does tablu recognize these different
+uh um sort of formats in different machines uh you know like x-axis issues which you're having
+i mean i i am having the same thing you know i'm having i'm having both accesses in millions not
+not in billions as you have so how does tablo decide what it needs to show uh or can we actually
+change that yeah so just tablo to try to make it as easy as possible it guesses it's not just like
+a pure guess right it's an inference it's based on all the data it has it's based on the data it has
+has.
+And it's almost always correct.
+Sometimes it's not.
+And when it's not correct, we can override the default
+by either going to that data source page, which
+is why we check when we load our data types
+and pressing on it and choosing the correct one.
+Or you can also do it in the table
+where you can change it right here to the correct type.
+No, I'm talking about the visualization of the graph.
+Oh, even for the graph.
+Same thing.
+Yeah, yeah, yeah.
+Yeah, same thing.
+It's its best guess, right?
+And we can edit it, which we'll get into soon.
+But for now, we're going to do day one.
+All right, any other people getting any problems?
+Again, post in the chat, and I can problem
+solve it for you.
+Post, like, a screen shot.
+Sounds like we're good.
+All right, so the next step, you'll
+notice that it says sum around the data.
+And we can double click.
+And then, I'll show a sum, and then parentheses,
+and then square brackets our column name.
+What this is doing is it's summing or adding up
+all the values from these two, which we don't want.
+So we want to go up to analysis and press aggregate measures.
+And when we do that, it's going to know
+all the values that we want to sum.
+And it'll tell you that we've got a number in here.
+It's going to give us an example of the number.
+And it's going to say, hey, you know what?
+longer aggregate them as some we're going to get this scatter plot
+and it should look like this so before i was automatically aggregating them
+i thought that's what we wanted it's not so we press that again
+right and after we do that it's unchecked here
+and we see in the columns and rows just the column names know some around it
+we see a scatter plot
+and we see the number of people who are able to get this graph
+we could see some people who are able to get this graph
+people able to get this graph
+Changing it to aggregate is the same as if I'm doing from column.
+It is also applicable for rows, right?
+That is what's happening.
+I don't have to do it individually for each curve.
+Yep, correct.
+Sorry, how did we do that?
+So once we have the pills here, we went to analysis and press aggregate measures because
+they were already aggregated, we're un-aggregating them.
+By the way, the depiction of the...
+Yeah.
+The color of the image, because I don't know if you can tell.
+You can tell the color of the image.
+It's not a very important thing to remember.
+It's just a little bit of a change.
+For the person getting this, this is really weird.
+I would start over.
+I would start a new workbook.
+So I go file, new.
+And I would load the data again.
+double check it um maybe i'll give you the file again
+i think also with with that individual um if they were to change the pill because i think it's
+showing up as um number so hashtag if you change it to string then it yeah it seems to work
+which is weird so they may still get this cntd but at least the actual sheet won't look like this
+um so on where the pills are you know it's down as a number but if you change it to abc then you
+get the like you don't get this zero zero access like in a photo yeah i'm going to tell you
+um
+the data set type should be uh a continuous um value right so it was actually in string before
+so i changed from abc to um continuous then moves down from the upper pin to the lower pin
+give me a second
+so the thing is you know we can't just do a random data type right because to even get a
+scatter plot you'll even see if you're here it needs two to four measures in zero or more
+dimensions a string is going to be a dimension so we can't even get this if it's a string
+right it has to be a number um and the when it says null that means a missing value
+and so
+So that's why I would load it again.
+Yep.
+And once we get here, you're just going to go to aggregate measures.
+And press that, and you'll get what I have.
+I'll just press aggregate measures.
+For me, it'll go back to this.
+I toggle it again.
+And it's back here.
+And it'll go back to this.
+Does everyone else have this graph?
+Seems like 80% of us have it, 20% of us.
+Having some small issues.
+And we're going to call it revenue versus profit scatterplot.
+Because this is a scatterplot.
+Sorry to drag you back.
+Sure.
+I just opened a new canvas.
+Then I redownloaded it just now.
+Then OK.
+Pwned it.
+Imported it to the tableau.
+Well, it's still showing the same way.
+But I will try to reorganize and see if I'm going to get something reasonable.
+It's still showing ABC for what are supposed to be continuous.
+But I would work on it and see what comes of it.
+OK.
+Yeah.
+Maybe I'll give you my version of the file.
+Maybe it's loading in a weird form.
+It's so weird that tableau would guess string on a number.
+I haven't seen that behavior myself.
+So I'll load the CSV in the chat.
+And you can download it from there.
+Maybe that'll help.
+All right.
+Is everyone else good to go?
+All right.
+So then we have we're going to go on to visualization three.
+We'll be doing three more this class.
+For now, you want to save our data.
+Just.
+Just for safety and tableau does crash.
+Sometimes I've ever since it got bought by Salesforce.
+It crashes a little bit more anyway.
+So we go to file and save.
+And then you're going to choose a place to save it locally.
+And for me, I'll call it day one tableau.
+You can call it something else if you would like.
+And then press save.
+You'll see there are two ways actually to save it.
+We can save it locally with file save.
+And then there's also save to tableau public that saves it online.
+You're going to have to sign in and or create an account with tableau to do that.
+And then it'll be saved on their website so anyone can view it.
+Which can be good for sharing with people, but your stuff's also not as private on the trade-offs.
+I prefer to do it locally, but it's good to know it's an option because sometimes you want to share, save it with tableau public.
+So let's go ahead and save.
+So again, file and save.
+Next, we have visualization three.
+So we'll go to a new worksheet right here.
+We see it defaults to sheet three.
+We're going to follow directions.
+We're going to drag company name to the row shelf.
+So that's name to rows.
+Drag 2015 revenue to the column shelf.
+Those are our first two directions.
+All right.
+And then after that, we're actually going to sort it.
+We're going to sort it in descending order.
+So descending is high to low.
+You can think of it like descending down the stairs versus ascending is the opposite.
+It's from low to high.
+You think about you ascend up the stairs, right?
+So descending high to low, which if we look up here, we have our two sorting options.
+Descending from high to low, right?
+The biggest part of the top and then ascending from lowest to highest right here.
+So we're going to press descending, and it'll get the following.
+So again, it's right here.
+So we're going to press descending, and it'll get the following.
+So again, it's right here.
+So again, it's right here.
+So we're going to press descending, and it'll get the following.
+Remember, also, this is the first day.
+It will get a bit easier over time.
+So be easy on yourself if things aren't working.
+Or if things don't work, you can do something else.
+Or if things don't make sense.
+So we're going to press descending, and it'll get the following.
+Quick check-in from 1 to 10.
+How much is all this making sense?
+Could we give that answer in the chat so I could get a pulse for the class?
+I'm really sorry to the few people who are getting these really weird errors.
+I've taught this class three times.
+I've never seen it before.
+those. All right. You guys can share them
+to everyone as well. All right. So we have four
+10 out of 10s and eight out of 10. Remember, everyone's
+coming in with different experience. There's no, don't be afraid to tell me two out of 10.
+This makes no sense.
+Another 10 out of 10.
+Great.
+Thanks for sharing. All right. So now we have it
+sorted. It is making sense.
+It's frustrating with the null values. Those are totally weird.
+We'll get that figured out.
+And we also have one-on-one sessions if you ever feel really left behind or
+maybe for that null value. I mean, that one's crazy.
+Anyway, so the
+fourth direction is
+right-click on the company name pill and select
+filter. So we're going to right-click. And the first section
+will say filter.
+The next direction is in the filter dialog. That's
+the pop-up. Select top and enter 10
+for the number of values. So that'll give us the top 10 here
+instead of, you know, we have about 20
+right here. So we'll actually, we can
+scroll down and we have all of them, every single one. So that's
+actually not just 20, right? It's literally, well, we see the
+first, we see a thousand rows. It says in data source, how many
+columns? Fields is another word for columns. So 20 columns and a
+thousand rows. So if we ask for the sum of revenue by names and
+each company has a unique name, this is a thousand. So usually
+we want to filter here.
+Filtering is just getting some of the whole, right? So if we
+have a thousand and we filtered a 10, that's what it is. And so I
+right-click and press filter. You see this dialog for how to
+filter. We can have many options to filter, but we're going to do
+top. Then we press by field. And by default, it is top 10,
+which is what we wanted.
+And then which column is it by? It's by the 2015 revenue. That's
+good. By the sum of it, which right here, we see the sum of
+revenue. And then we're going to press okay. Once we see we've
+clicked the correct sections and we see this.
+Okay. So in this part, we're going to type in our single column,
+which we're going to add a window icon, which I think you'll
+remember this is not a window icon. But you can see where the
+window icon is. So we're going to add a window icon to it. We're
+going to add in a couple of columns here. And then we're going
+to enter the column, and we're going to click on that. And then
+we're going to go back to the table, which is the column that
+we just added. And we're going to enter the column, which is a
+table.
+Sorry, what?
+Does apply and okay have the same future?
+Like, it's going to...
+When you just show the other window, right, there is an apply.
+When I show the window, there's a what?
+There is an apply, which is grayed out now, but it was before highlighted.
+So we can also apply or we can also click okay, right?
+Both remain the same.
+Yeah, so if I change this, let's say top 15,
+and I press apply, the difference is going to be it applies it,
+but I still have the dialog up.
+If I change it again, I can either press apply to keep the dialog up
+or I can press okay, which will also change it,
+but now the dialog goes away.
+Gotcha.
+Okay, so that...
+is the top 10 companies by revenue.
+Any questions on that?
+We're going to name the sheet that as well,
+top 10 companies by revenue.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+nu
+Feizzle
+Google
+Google
+OY
+press create calculated field remember fields run away from column so we're creating a calculated
+column a new column with different calculations and up top is the name of the column we don't
+want it to be calculation one we want it to be company h so we're gonna type that in again you
+right click and press calculated fields to get this dialog to create a new field also known as
+column this is going to be a field that shows company age how old the company is so we're
+going to formula we're going to 2015 minus and then square brackets
+year
+and then close it with square brackets when we do that it should come up orange
+that shows it recognizes this as a column you'll see that column name right here as well
+it should also say this calculation is valid if i do something weird like equals plus minus
+which doesn't know it'll say this calculation contains an error it'll
+try to tell you what's going on it can be confusing is what it means exactly right
+so here it's at syntax error maybe you're missing an identifier it's not quite what's happening but
+we just put two operations together so anyhow this is what you should see switch to right
+and then once you do that you're going to press ok to create that column that calculated field
+are we able to do that
+let's
+can you show us how again how we have to create this calculator field
+so in the data pane like this the data pane right here
+all this section
+yeah so somewhere in here you have to right click and press create calculated field
+and that'll bring up this pop-up
+So I go create calculated field, I call it just as it says here, company age.
+And then down here, I do 2015 minus year found it, you'll even see this pop up right here.
+It's trying to autofill, and I can press it. And it autofills the name in the closing square bracket.
+And after that, you press OK. And you'll see it pops up right here as an option.
+Company age, it is a green hashtag, it's a measure. And if you look really closely, right here.
+Did you mean to write 2025 minus year found it?
+Mm hmm.
+To calculate the company age?
+Yes.
+You used 2015. I thought we might want to correct that.
+One second.
+Did I not do?
+Yeah, it's 2015 minus year found it.
+Sorry, what was what was the comment?
+Yeah, if logically, if you want to find out the age of the company, it should be the present year minus the year found it or it doesn't matter.
+We're just analyze or just for analogy.
+This is just for practice.
+You are sorry, sorry, thank you.
+Or just following in in reality.
+Yeah, no, that's a really good intuition.
+Because you're absolutely right.
+Yep.
+It's good to have those thoughts, you know, because in the real world, we want to know and think through if things are working logically.
+So great point.
+We'll keep it for 2015 for now.
+Press.
+Okay, if you look closely, you'll see an equal sign.
+It's very small right here.
+Because this is a new creation.
+We created column, the equal sign means that we created this, this column.
+Right now that we have it done, drag company age to the column shelf.
+Just a reminder, the directions are right here.
+So I'm following.
+So if you get lost, just, you know, follow these.
+So we drag company age to the column shelf.
+Now we're going to drag 2015 growth percentage to the row shelf.
+That's going to create an equal sign.
+So what we got is number two and number three, the
+above.
+But we still know those things.
+But when you go into these Excel templates, and that allows you to see that power, right?
+Now you have a list of all theetin key.
+Which is what you see.
+And so state, right?
+Right.
+Power.
+Post.
+Entity.
+You have something here.
+I should use this right now.
+You have a lot there.
+uh of the data is that part of the original data or we just created it based on
+the data we have how we we created based on the data we had
+we have yeah so the the data source has the uh origin date of the company
+it does not it has if we look here to edit right it has the year it was founded and by
+minusing 2015 if we assume it's the year 2015 by if we subtract the year founded from 2015
+we'll get the company age as of that 2015 year
+so we're creating this if we look back at data source on the preview we'll see there is no
+you're founded or so there's no company age we just have the year founded
+so this is some data cleaning that we're
+going to be doing in the next couple of days we're going to be doing some data cleaning
+doing in tableau practicing a little bit of data cleaning
+prepping our data for visualization
+so we can actually change how this mark is displayed right here we can do something like a
+star right it asks us to change it to a circle which
+it's already an open circle but let's make it a closed circle so if you just press shape and go
+this dark circle right here it'll change the mark of this scatter plot we could also do a star if we
+wanted or any of these or even create more shapes we could do we do a bug right we have all these
+options but we're doing that we're going to do a bug right we have all these options but we're doing that
+the dark circle
+then we're going to
+we're also going to de-aggregate it so it's no longer just the sum
+of all these so we're going to go up here to aggregate measures and press on that
+and now we see the full scatter plot instead of just the the sum of each
+each dimension are we able to get this far
+yes
+great
+and so if we hover over these we'll see this thing pops up it's called a tooltip
+it describes the data that is on each point right so this point
+right here is 2015 growth percent 7.76 and the company age is five years
+so explains that but sometimes we want more information
+as well and so we take the name of the company
+drag it to detail
+and then if we do that right it'll show up right here
+and you'll see this little detail icon right next to it
+now when we hover over a point we'll see the company name with it we see that this is
+metallectronics we'll see that this one is hot electrics etc
+so that's the mark section
+that means that the material will be
+not only hot electrical but also hot and this is something that we can see
+so so as you can see here is the number that is considered in the
+plus key the number of the individual plus key and the number of the intercom here are all the
+the 1, 2, 3, 4, 5, 7, 8, is there something I could do
+to at least make the visuals, you know, more, you know?
+Similar to mine?
+So are you getting the same graph, just a different y-axis?
+No, I'm getting the same thing.
+But, you know, at times with the additional continuous 0.5,
+you might want to appreciate the visuals better.
+So I was just thinking, is there supposed to be something
+I could mess around with to, you know, give me search?
+There is.
+So you can change the axes, right?
+And so, by the way, you don't have to do this right now if you don't want to.
+We'll be doing this in later classes.
+But what you do is you do, you right-click in this section
+to edit axes and things like the tick marks, the range.
+So range is how high and low.
+So you can go tick marks is, you know, what we're talking about.
+So it's doing it automatically right now.
+But we can set it to a certain interval.
+Like here, mine goes to 1.
+We can do 0.25.
+And it'll also have what the origin is, where it starts.
+So it starts 0.
+We could start it at 2 if we wanted to.
+And so we can override the defaults by doing this if we want.
+Does that make sense?
+Yeah, it does.
+Thank you.
+Yep.
+I'll keep mine automatic.
+And we'll be going more over that in future lessons.
+So don't worry about that if you don't want to.
+All right.
+So now let's go to our next section, dragging industry to the color mark section.
+You'll notice with marks, it'll gray out the section.
+It's over.
+That's when it's over.
+Versus on these other sections, it has this little triangle, this orange triangle.
+Let's go over colors and drop it there.
+And it can give this pop-up saying us the field being added may contain as many as 25 members.
+And the recommended maximum for this shelf is 20.
+Do you want to add it to?
+It's asking us if we want to add it to, you know, not at all.
+Or to less.
+We're going to add to all.
+You can see it does that because there are a lot of colors.
+And it's going to make a really big key right here.
+But we're fine with that.
+Also, it said, you know, max is 20.
+And we're at 25.
+So we're not just, like, you know, blasting through it.
+We just have a little more than the recommended max.
+You can imagine if we had, you know, like 200 colors.
+It would be really hard to see what maps to what.
+All right.
+Are we good at this part?
+I don't see the legions on the right-hand side.
+Yeah, that one in my screen.
+Is that any kind of setting to do?
+Yep.
+So I can remove it right now really fast.
+And then do legends, color legends.
+Okay.
+It'll pop up.
+Legends, color legends.
+So when we had the industry to the colors, what should we pick?
+Hot or low?
+Which of the?
+At all.
+Oh, thank you.
+In our next section, we're going to add a trend line by right-clicking on the chart.
+Going down to trend lines and pressing show trend lines.
+So I'll press on that, and so it's going to show different trend lines by industry.
+So we see right here, this dark orange is having the best trend line.
+Let me see for others.
+Okay.
+All right.
+All right.
+So we're going to add a trend line by industry, and then we're going to add a trend line by industry.
+You know, there are different trends, right?
+This looks like software.
+So software is doing better.
+Actually, the older company is.
+Interesting.
+All right.
+And then we're going to name this revenue growth.
+Okay.
+So we're going to do the average revenue growth.
+So I'm going to go with the average revenue growth for this.
+It's going to be average revenue growth.
+Okay.
+And I'm going to put in here that we think we're going to kind of одна.
+Yeah.
+Yeah.
+So like I said, I don't know.
+I'm going to put in profit margin.
+I don't know.
+That's the other one that I'm going to put in.
+Let's see if we ever get that right.
+Yeah.
+Yeah.
+That's great.
+That's the first one.
+I don't know if it's going to do it all the way through.
+I'm going to put it in.
+So we're going to put it in the middle there.
+Oh, I see.
+So I put it in the middle.
+we're going to go on the last one after this for the last five minutes class
+might not finish we can pick it up next class again right now make sure to save
+tableau can crash so you want to save it
+as you can see you can make a lot of graphs very fast it's one of the great
+parts of tableau what's the trend lines what's the how do you make that so you right click
+on the view and go to trend lines and show trend lines and just press that
+if you don't have time to do something like name the graph don't worry about it
+we're all going different speeds
+you can make it faster if you don't have time to do something like name the graph
+you can always add it back later the big part is being able to go through these steps
+now let's go to the last section revenue distribution by state
+so we're going to drag state to the column shelf
+then we're going to drag 2015 revenue to that
+that row shelf 2015 revenue
+and now we're going to use show me for the first time
+which show me does is given our data
+it's going to change it to different graphs so you can't change it to any graph from
+any bit of data like imagine if you had two numbers and you asked hey
+imagine if you had two numbers and you asked hey
+make a map out of this well that's not enough information right so it's based on the dimensions
+and measures given it's going to be able to make certain graphs as well as also the geographic
+data types so for the map ones we need geographic ones which makes sense and the required ones you'll
+see in the bottom so if i want a as it's called text table i should have one or more dimension
+one or more measure for a heat map i should have one or more dimension one or two measures etc
+so for us we're going to select
+we're going to look at the map options
+okay so we can do this one right here
+there's another map option as well right here
+we can do this one right here
+we can do this one right here
+we can see
+but we can do either one right so symbol map or maps as we see it needs one or more geo
+right that's geographic with that you see this globe right here
+and then it needs zero more dimensions and zero to two measures so i'm gonna go back
+for a second
+by the way there's a back button in tableau very helpful
+you can make a mistake it's right here
+and i'll show you again
+so we're going to this one
+and actually if we go to this one
+you'll notice there's it automatically makes different pills for us
+so it made state
+with the detail just because of the detail icon
+it made color for the sum we can make this bigger actually
+of 2015 revenue to see it clearly
+and so actually we don't even have to drag the 2015
+revenue to color because we chose this one
+and automatically put it in for us so here we can see
+the revenue of companies by state so we can see the revenue of companies by state
+that's simply and we have all these options to look over it
+right so if we go on this one right here this is called panning
+you can look over different sections we can even go to europe or asia if we want
+not really relevant for our graph but we have the choice
+and we can zoom in and we can zoom out
+and that's our graph
+are we able to get that graph from show me
+i don't get any figures coming out but my um
+role came up as size automatically came up as size as
+opposed to color but i still have the cntd
+instead of some okay so it sounds like for you
+uh and by the way like you know problems really great if you screenshot it
+and put on the chat so i can see what you see it doesn't have a
+globe next to date it sounds like it's interpreting it like a abc like a
+a text column
+uh i mean it does have a globe next to it but yeah okay
+all right so we can problem solve that tomorrow for today
+unfortunately class is over
+yeah but we will solve that next time
+if you save this sheet as
+sorry what uh what are we going to share save uh this sheet as like what what is the name we can
+so you can save it as day one tableau if you'd like
+not the i'm asking about the sheet oh this individual sheet not the workbook okay
+yeah so we call it you know the name right here which is revenue distribution
+distribution by state
+okay
+god revenue
+distribution
+by states
+all right i'm glad you like the session
+all right thank you for sharing yours unfortunately today is up but we will go
+over this tomorrow
+and i'll solve
+as many people as i can
+yes right here this unknown right here this means it didn't recognize the
+states
+so
+i'm curious if people with the weird problems are on intel mac
+i have an intel mac version
+because that's the older version maybe they're just not maintaining it as well
+i'm using the windows
+okay
+which uh sorry what's your name
+sorry to connect me or lagoo key
+uh oligarchy okay
+oh yeah so we'll go over this uh tomorrow it just didn't recognize states for you
+even though it's a globe
+there's actually a way to fix it
+all right well thank you everyone for coming in thank you for
+sharing in the chat and working through the challenges i'll see everyone tomorrow
+thank you
+thank you bye
+you

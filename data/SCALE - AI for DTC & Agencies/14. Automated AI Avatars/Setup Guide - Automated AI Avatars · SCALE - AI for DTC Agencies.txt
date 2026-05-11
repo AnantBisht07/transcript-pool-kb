@@ -1,0 +1,389 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I'm going to show you how you can get this system set up inside of your accounts.
+So I am looking at the walkthrough video lesson right now.
+Let's handle Airtable first.
+Okay, so under resources here, Airtable, it says copy base to your Airtable account.
+So make sure you're signed into your Airtable.
+Obviously, click on this link.
+It's going to invite you to a read-only version.
+You're not going to be able to edit this or change this.
+What you want to do is come to the top left, click that arrow, click the three dots, and then click on duplicate base.
+Now you want to rename this.
+So I'll just call this scale demo.
+Turn off duplicate comments.
+You can leave on duplicate records.
+If you want to put this in a different workspace in Airtable, you can do it here with this change button.
+I'm going to click on duplicate base.
+And now this is going to create a copy of the base that you can now edit inside of.
+Your account.
+So click on open base and now you have this version running inside of your Airtable.
+So we'll come back to Airtable, but let's hop into any end.
+So there is a download file.
+It says, see the attached file below, go all the way down to the bottom.
+So there are actually two here right now in school.
+I could not find a way to delete a file, which is super annoying.
+So do not use this one.
+Use the one at the top.
+So.
+This is a Jason file that you're going to click on this link.
+It's going to open up a download window, click on download.
+So this file will be downloaded to your desktop.
+So make sure you download.
+All right.
+So once that file is downloaded, let's hop into an eight N now I'm inside my account here.
+And what we want to do is come and import that file.
+So click on, create new workflow at the top.
+And then to import my template, just come up to the top.
+Click on these sweet dots, click on import from file.
+And then I want you to go find that Jason file that you just downloaded on your computer.
+And when you click into it, you'll see it upload like this.
+So now the workflow is inside of your NNN account.
+And there's probably some red X's that we're going to fix in just a second.
+So there are several nodes.
+You need to update to link them to your accounts.
+Why don't we start with air table?
+Because there's the most air table nodes.
+So for every.
+Single air table node, you're going to need to update it into your air table account and your air table database.
+So just a heads up, if you have not set up your air table credentials and your air table account, there are guides in here on how to do this inside of the classroom inside of the setup guides.
+So you will definitely need air table.
+If you have not set that up yet, but going back into an eight N what you need to do for each air table node, right?
+You want to open.
+It up and first you want to make sure it's connected to your air table credential, which you can do in this drop town up here.
+And then next you want to search for your base.
+Now I did link mine by the IDs here, and you don't have to do that.
+What you can do is switch this to from list, and then you want to search for the name of the air table base that you just duplicated.
+So if I search for AI avatar, Instagram scale demo is the one I just made.
+So you want to select the one you just made now for the.
+Table.
+You can change this again to list.
+And for this table, what you want is the content pillar table.
+All right.
+So that one is done.
+All right.
+For the second air table node, same idea.
+You need to put your air table credential and you can change this to list here, select the air table base that you created in the dropdown.
+And then for the table setting, you can change that to from list as well.
+And then in the dropdown setting here, you want to select avatar settings.
+So.
+It should look like this.
+All right.
+So I'm going to go through these other ones a little bit quicker.
+It's the same idea.
+So for the third one, update your credential in the table for this one is going to be the avatar settings table.
+Then for the fourth air table record, the table again, in the dropdown, when you do the list, this one is going to be for the production log and you can see it in the title of course.
+And then in the fifth air table, one that save, Hey Jen video ID, the table for this is also production log.
+Then for the sixth.
+Air.
+Table node, save raw video URL.
+Same idea.
+The table here is also production log.
+Same one for the seventh one, the save create Omate ID.
+Again, this is the production log.
+And if you want to kind of follow along, you can see in here inside the table where there's are being mapped to for the eighth air table node, the update complete, same thing.
+The table for this one is production log.
+And then again, same one for the final air table node mark posted for the table.
+In the dropdown, you're going to select production log.
+So those are the air table nodes.
+All right, let's next go to the Claude node here and you can see it's this generate script and caption.
+So you're going to need to configure your Claude API key.
+If you have not, again, in the classroom in setup guides, I added one here on how to create your Claude API key and connect it into your N a N, but going back into this node.
+So obviously you do need to select your.
+Your Claude credential, but importantly, what you're going to need to change here is this system message.
+So let me open this up.
+And as I mentioned in the walkthrough video, you definitely need to change this part up top, which is kind of a description of the avatar or the character you are creating.
+So you can see my example here and I left it in here just so you could see what I was using.
+It's obviously a very brief kind of three sentence description of what our avatar.
+Represents.
+So in my example, I was doing kind of like a biblical shepherd example.
+So you can see my description here.
+You need to replace this with whatever description you're going to use for your avatar.
+The second thing that I want to call out here, and this is totally up to you is the length of the script, which therefore affects the length of the video.
+So right now it is set to try to hit like a 90 second.
+Hey Jen video.
+And for that, it's roughly 200 to 20, 200 to.
+220 words.
+So if you want it shorter, you got to adjust the word count.
+If you want a longer, you've got to adjust the word count.
+You can pop this into an LLM.
+If you're trying to estimate how many words you need to get for X amount of seconds, but that's the only thing I'll point out here, everything else you can leave the same.
+All right, next let's talk about agent.
+So you do need a paid API plan with Hey Jen to run this every single day.
+Now, Hey Jen has, I'm going to be honest.
+Somewhat confusing pricing because they separate the API pricing from a regular account pricing.
+Let's start with the API.
+I am using their pro $99 per month API plan, which gets you 100 minutes of video.
+So if you're doing a one and a half minute video every single day, someone do the math for me.
+I think that's 45 minutes, right?
+So plenty of room, plenty of credits to achieve that.
+So.
+That is required to run the API now where Hey Jen gets confusing.
+And I literally just got off the chat with them is the API is a separate pricing, right?
+They also have regular pricing.
+So this is how it works.
+If you want to use the free plan to create your AI avatars, which we talked about in the previous video, you can, but there is a limitation.
+You can only create up to three different avatars.
+So remember we talked about in the video up top, how I created like six different versions of my AI shepherd character.
+If you want to use the free regular plan, you can do that, but you're going to be limited to three of those generations or three of those variations.
+If you want unlimited scenes, right?
+Unlimited variations of your character.
+You do need the creator plan, which is $29 per month.
+That's Hey Jen pricing.
+Not much that I can do about it.
+All right.
+Now that we know the pricing for Hey Jen, let's update the node inside of NNN.
+So it's this node here.
+Hey Jen generate video.
+So when I click into this node, the first thing that you're going to want to do is set up your credentials.
+So you can see, I have this set up here as a header off.
+Okay.
+So what you need to do in your dropdown is select create.
+No.
+New credential.
+And then you want to give your credential a name.
+So I'm just going to call mine.
+Hey, Jen too.
+Then in this name field right here, what you want to type in and look at my screen right here is X dash API dash key with that type case.
+So capital X, capital a capital K.
+And then in the value field, you need to paste in your Hey Jen API key.
+So once you're all signed up into Hey.
+Jen, go back into, Hey Jen, click on your name and the bottom left, click on settings, click on usage and billing, click on Hey Jen API.
+And again, you need to make sure you're on an API plan and then you can see API token down here.
+You're going to see some button.
+It might be different than mine because I've already generated my key.
+It might say generate, it might say create, it's going to say something that allows you to generate your Hey Jen API key.
+I already have mine.
+So once your API key pops up, you want to copy it to your clipboard, come back into NNN and paste your API key right here.
+Then once you've pasted in your API key, click on save, you'll get a green success notification in NNN.
+I'm going to exit out of this one.
+And so once you've connected your Hey Jen account, you should be able to select it, or it should be already selected here in the header off.
+Like mine looks on my screen right now.
+Now, as I mentioned in the first video.
+I'll reiterate it here.
+So I'm still in the Hey Jen node in NNN.
+What you do want to do is scroll down here to this box, which is the JSON body box and open up the expression with an arrow.
+And you'll see there's a voice ID field in here between these two quotes.
+You need to replace that voice ID with the voice ID of your character.
+So back in my Hey Jen account, I'm going to go to avatars.
+And all of these avatars.
+Of mine have the exact same voice.
+So what I need to do is click into one of them and just copy the voice ID.
+All right.
+So what I'm going to do is come into one of them.
+I'm going to click into it.
+And then we can see the voice over here.
+I don't want to click the play button.
+I want to click just the button right next to it.
+So we can see the voice name over here.
+Now on the right-hand side, there is these three buttons here.
+I want to open that up like that.
+Click on, get voice ID.
+It's going to copy it to a clipboard.
+And what you can do is come into the NNN node.
+And remove my voice ID and paste in your voice ID like that.
+Make sure when you click out of NNN that you're saving this along the way.
+So now you've updated the Hey Jen node with your API key and your voice ID for your character.
+Now, another quick Hey Jen update that you need to make is in this HTTP poll Hey Jen status.
+And you just need to put your credential in here.
+So if you double click this open.
+Same idea.
+It's in the header off field.
+Since you've already created your Hey Jen credential, it should just be here for you in the dropdown, depending on what you named it.
+So just make sure you change that credential over to yours.
+All right, now, as I mentioned in the main video, at this point, let's pause, right?
+Because you have an automated system that is creating these videos with Hey Jen and storing them in Airtable, right?
+So I'm talking about this node right here.
+Up until this node, right?
+Because this is the Hey Jen node, which is going to pull in the final video and then save it to Airtable.
+So if I go back, actually, let me go back to my Airtable, the one where I was running my tests.
+So you can see this raw video URL is the actual Hey Jen video.
+You know what we've forgotten?
+So you can see that's the Hey Jen output.
+And it's writing those to Airtable, which is great.
+Now, if you want to stop at this point, meaning you don't want to pay for any more tools, that's totally fine.
+You have a full system here that's automating these videos.
+And so, as I mentioned in the main video, if you do want to stop at this point, you can just deactivate the rest of these nodes just by highlighting them like this.
+You can right click on deactivate and then I can deactivate the last four, right?
+So if you save that, your automation is going to stop at Airtable and you don't have to worry about doing the next two steps, which are auto captions and auto posting, right?
+Those two steps are completely up to you.
+But let's continue for the folks who do want to fully automate this step by step.
+All right, let's first talk about Create-O-Mate, which is a tool that will automatically apply captions to your videos.
+Do you want to pay $54 per month for that convenience?
+That's up to you.
+If you do, let me walk you through how to do it.
+So obviously you need a Create-O-Mate plan.
+Now, let me go back to get started.
+So once you are signed up to a plan, you just need to make a template and then import my job.
+I'm going to import my template.
+So come into templates here, click on new, click on start from scratch.
+You can select nine by 16 vertical, select create template.
+And now I'm going to go to this word document, which I hope I'm going to remember to leave below this video.
+What I'm going to do is select this little JSON code snippet.
+Okay, so I'm not selecting the title, but I'm selecting everything below it, right?
+So I'm going to copy this to my clipboard, right?
+I'm going to go back to Create-O-Mate.
+I'm going to click in the top right on this source editor.
+That's going to open up a new panel on the left and you're going to delete everything that's in here.
+So highlight everything, delete it, paste in my template.
+Okay.
+Don't worry.
+This is what it's supposed to look like.
+So now you have my template, which by the way, it looks like this.
+All right.
+So the captions that I created for my template looks exactly what you see on my screen.
+Right now, it is the white box background.
+We've got the black text and it's going to look exactly like that.
+So if I just play this for a second here on mute, you'll see how it looks.
+And I tried to match one of the videos from that viral month video.
+So if you're going to use my captions, it's going to look exactly like this.
+Now, if you know your way around Create-O-Mate and you want to tweak the template, you can try to do that.
+If you are not a Create-O-Mate user.
+If you're not a Create-O-Mate expert, I would warn you, you're going to probably mess it up.
+I'll leave that up to you, but now you have my template in your account.
+So up here, you can rename this.
+So avatar template, I'm going to call mine scale.
+And now what we need to do is get the template ID into an 8N.
+And the way that we can do that is in the top right where it says use template, you're going to see a little pop-up and I want you to click on API integration.
+And let me just zoom in a little bit.
+What you want here.
+Is this template ID.
+So what you want to do is copy this template ID to your clipboard, and we're going to go back into an 8N and we're going to go to the Create-O-Mate render node.
+Don't worry.
+We'll add your credentials after this, but double click and open this up.
+And I want you to scroll down to this Jason box right here.
+Click on the arrow to open that up and where it says template ID.
+You can see my template ID in there.
+You can delete that and paste yours in.
+All right.
+So now we've got your template ID in there.
+Now let's just set up your credential.
+So you have a Create-O-Mate account.
+So it's very similar to what you did with HeyGen.
+So you can see we're using this header off here.
+So in your dropdown, you want to click on create new credential.
+I'm going to name mine Create-O-Mate 2.0.
+Now in the name field, you want to type authorization with a capital A, and then in the value field, we need to type in bearer.
+And then your API key.
+So if you actually go to expression, it's going to allow you to see the text.
+So the first thing you want to type in the value field is the word bearer, B-E-A-R-E-R space, and then your API key.
+So let me show you where to find your API.
+So back in Create-O-Mate, let's just X out of here.
+Let's go back.
+And then in the top right with these three dots, click on project settings.
+And then you'll see this API key in the popup here where it says click to reveal.
+I'm not going.
+Reveal my key right now, but if you click on that, it's going to give you your API key, which you can copy and paste to your clipboard.
+Then come back into N8n and type your API key in here, right?
+So your API key is going to go after the word bearer with a capital B.
+So it should look something like this.
+And when you do just click on save, you're going to get the green light that your connection is successful, and then you can X out.
+I'm not going to save mine here because I already have it.
+And so now you're Create-O-Mate.
+Credential should be selected here as the header off.
+And again, you already added your template ID.
+So that is the Create-O-Mate step.
+So now if we take a step back, if you want to end your automation here, what you have is not only a HeyGen video, but now you have that HeyGen video that's automatically applying the captions.
+And again, if you want to stop here, you can, if you want to keep going and auto post this to social media, we can keep going again, totally up to you.
+But the tool that we're going to use.
+To auto post to social media is called the Blowtato.
+So this is kind of a social media scheduling tool.
+And they have a $29 per month plan, which should be sufficient to get you started because it gives you API access, right?
+It gives you access to the social media API.
+They also have a direct node in NNN, which I'll talk about.
+So first let's go to NNN.
+And I probably should have mentioned this at the top.
+Although I mentioned it in the first video is that this node.
+Is going to look, I don't know, grayed out, or you might have an error on it because it's probably not installed on your NNN instance.
+So there's some nodes in NNN not to get too complicated where it's called a community node.
+And so you need to actively download the node first before you can use it.
+So if I just search for a random scraping node here, and I showed this in the first video, like scraping dog.
+So this is a community node and you can tell because it's, it's prompting.
+Me to install the node.
+Now, if I install this, it should only take a second.
+All right.
+So you can see package installed and now I can use this node as I would any other NNN node.
+Right?
+And again, the reason I'm mentioning this is because that's exactly what the bloatato node is, which is this purple node on my screen.
+But since you again, likely don't have it installed, it might be grayed out.
+It might prompt you to install it.
+You're going to have to do some kind of action to actually install the node to your account.
+Just a heads up there.
+All right.
+But let's go back to bloatato.
+Once you are signed up for your account, what you want to do is go to settings.
+And this is where you have to connect bloatato to your social accounts for this avatar, right?
+So the example that I used was Instagram, and you can see, I've got a connected account here for Instagram, for this character.
+Now, the way that you connect bloatato to your social accounts, which you can see on my screen is you just click on these, log in
+with buttons, and it's going to log you in to those specific accounts automatically.
+So if you're doing short form social, the big ones, obviously are Instagram, potentially YouTube shorts, Tik TOK, and maybe even Facebook.
+Although with certain platforms, I know with, with Tik TOK, they warn you on here that you should probably warm up your account manually before auto posting.
+I'll leave that up to you, but you do need to connect your social accounts for this avatar into bloatato.
+All right, so once you've done that, let's go back to N8N and you installed the bloatato node, which is this one right here.
+So let me double click into here.
+All right, so here is the bloatato node and what you're going to need to do here is create your credential.
+So in this dropdown here, you can click on create new credential, give it a name.
+For this one, all you need is your API key.
+So if you go back to your bloatato account and you click on API up here, you want to click on this copy API key.
+It's going to copy it to your clipboard.
+And then same idea.
+You can just paste in your API key like that.
+Click on save.
+You should see a green connection, successful message inside of N8N, like all of the other ones.
+And now you should be able to choose your bloatato credential from the dropdown.
+All right, next let's talk about the platform.
+So again, I connected Instagram, right?
+And so for the platform dropdown, I have Instagram selected.
+And since my Instagram account is selected,
+I can select,
+that Instagram account from the dropdown, right?
+In the account field dropdown, here is the account I selected.
+Now you can leave the text in media URL, those expressions you can leave alone.
+Now again, specifically for Instagram in the dropdown for the options here,
+there is a media type field and I selected real for this one.
+And so now it is set up for Instagram.
+Now let's say you want to duplicate this for TikTok as well, right?
+So you can click into the node itself.
+You're going to copy it.
+So on my Mac, I'm doing command C and you can see it copies of my clipboard.
+I'm going to click away, then command V to paste it, right?
+So you can see it's duplicating it.
+So if I open this up, what I can do on the platform is change the platform.
+Now, I don't have this set up with any other platform, but for example,
+you could select TikTok.
+And now if you have a TikTok account connected to your account,
+it should show up here in the dropdown.
+You can leave the text and media URL.
+Exactly.
+As is now, there's several more options here for TikTok.
+If you're doing a slideshow, which we're not, you can post it as a draft and all of these other options,
+which I'll leave up to you.
+But once that is set up and you can probably rename this to post to TikTok or something more descriptive.
+All you need to do is in the air table update complete node,
+put your mouse in that circle and just drag a line into that node like that.
+And then at the end of the TikTok node in the circle,
+drag your mouse to the beginning of the last air table node.
+So now it's going to work for both Instagram and TikTok.
+So if you have any questions on that, just let me know inside the community,
+but I'm going to delete this because I'm not using it.
+All right.
+So let's test this out because again, this is set to run on a trigger,
+but presumably you're going to want to test this out manually yourself.
+So now I am back in my actual workflow that I,
+I built with this specific air table database.
+Now, obviously as mentioned, you need to have your content pillars filled in.
+You need to have your avatar settings filled in and everything else.
+We've discussed up until this point in the setup guide.
+So what you can do in an and make sure you are saved
+and that you've published your workflow by the way is just click on execute workflow.
+So you can see it's just going to run the whole workflow.
+I'm not going to wait this out because hey,
+Jen is going to take a little bit.
+Just a heads up some of my hey,
+Jen videos were taking like 12 minutes.
+So if this loops around a whole bunch that makes sense,
+but that's how you test this out and to end,
+you know, it might take 15 minutes between hey,
+Jen and creato mate,
+but if you have any issues again tag me inside the community.

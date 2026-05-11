@@ -1,0 +1,194 @@
+# language=en
+# probability=0.9912
+
+Hi everyone, welcome back to today's chapter, building your first and own project. This is
+probably the most exciting chapter and step out of all these six videos that you'll watch.
+So stay tuned, tune in, it's going to be really exciting. All right, so we're all new to Cloud
+Code and Cursor. Now we want to build our first project, whether it be our own personal website,
+to an app, to a workflow that we've been thinking about for the very longest time,
+it's finally possible. Now, first of all, I want to get it out of the way,
+which is vibe coding is not Livable or Figma make, right? Figma make or Livable is almost
+just like a front where you put on top and you can just generate websites. Whereas vibe coding
+allows you to do a lot of things, right? From building your own websites, which is what Figma
+make Livable does, those are the basic stuff, to creating your own workflows,
+to creating your own research subagents, writing subagents. It's really sort of as long as you
+can master Cloud Code and Cursor, you're just able to do a lot of things, right? Beyond just
+creating website. But of course, building your first project, today I'm going to build
+a simple website for myself, a landing page, just to show everyone sort of getting your hands on
+to Cursor and Cloud Code. So let's get started. Now, first of all, what is a,
+a directory, right? So we're going to dive into Cursor, but directory, it's basically the same
+thing as a folder, right? Developers like to call it directory, but it's really just a folder. So
+now we're going to create a directory slash folder onto Cursor. Now, before that, you also need to
+know that there are multiple types of apps you can create through vibe coding, as I mentioned,
+anything from just a simple HTML script to a landing page, to sort of things with AI features,
+database, and you know, you can put in database at the back end as well. Everything is possible
+with vibe coding, right? So now let's dive into a directory, which is a folder. So I am going to go
+to Cursor and here I can open a project. As you can see, I have multiple projects, but for now,
+I'm going to open a project and I'm going to have a new folder. I am going to call it Felix
+Wiki landing page. Okay. I'm going to create this.
+And this is my main directory. So as you can see, this is Cursor as we have went through before.
+Right now there is, you know, not really a lot of like files here because there's, you know,
+we haven't started anything yet. So as you can see, it's pretty much empty. Now, as we talk
+about in the previous chapter, you can use command J and you can trigger the terminal. And as I
+mentioned, you want to always try to use cloud code within Cursor. Else you could also use
+Cursor's own in-house chat here. And that's completely fine. But I personally, you know,
+prefer the cloud code within Cursor. So I'm just going to, you know, activate my cloud here.
+Okay. My cloud code is now ready. Okay, perfect. So once you get your cloud ready,
+I am going to start sort of the first step, which is creating a markdown file
+with the project that I want to create. Now, what is a markdown file? It is a very simple,
+useful document, like a Word doc, where you can put your natural language, which is English.
+And the terminal slash AI or Cursor can read your instructions, right?
+So I'm going to show you what a terminal looks like, what a markdown file looks like. Okay. So
+I have already generated a prompt on cloud code that helps me build my first personal website.
+Right? So as you can see,
+my prompt is that, hey, you're a problem engineering expert. I want to create something
+like this design. So can you generate a prompt for me? So it generated a very long prompt for
+me. So without looking, I trust cloud code. So I'm just going to copy and paste everything here.
+Okay. And I am going to command C and I'm going to come back to that just in a bit. Okay. So just
+a few things to note here.
+Is that, you know, I tell it, look, before writing any code, come up with a comprehensive
+plan and put it in a markdown file called plan.md. And I'll talk a little bit about why this is so
+important in just a bit, but you always, always don't want to execute first. You always want to
+ask it to make a plan before executing. So you can at least read the plan, right? This is super
+important because it helps you to save tokens, context. It's basically context engineering. I'll do a
+totally separate course on that in just a bit for you guys. But a key to note here is that always
+ask it to write a plan for you. Now let's go back to cursor and I'm going to put it down here.
+As you can see, it pasted a lot of things and I am going to just click enter.
+Okay. So now what it's doing is that it's actually reading,
+you know, it's actually reading sort of what I just pasted inside, right? So as you can see,
+it's starting.
+It's research on Felix Lee. So I'm just going to allow it to proceed,
+proceed, proceed, proceed, proceed. So it's starting to actually, you know, look into
+different things where I'm, you know, the research about me, you know, what are some
+of the details? In fact, this is in very much aligned with my prompt, right? So it started
+with research Felix Lee, right? And I give two references. I said, you know, a website inspired
+by Nelson and Felix Dornan, right?
+So it's fetching all the information.
+So meanwhile, we can go back to Figma and you can see, right, at the end of the day,
+what it should generate for me is a plan.md as it has, you know, already stated, right? So it
+should come out something like that. Now, so we're at the first step, which is research and plan,
+right? So this could be things like, Hey, I want to build,
+you know, the growth analyzer tool, right? So I'm going to say, Hey, research, what are the
+best tools out there? You know, come up with like a complete plan that could help me differentiate
+myself. And then you, the tools out in the market, you know, how would you plan it, right?
+Generally the plan first in my perfect. So now it has finished the plan.md and I'm going to read it,
+right? So I'm going to click on approve. Yes.
+So it's now creating the plan.md on to cursor where I can now view the plan.md just on and the
+plan to actually implement this entire project, right? So let's take a look into this.
+So as you can see, it has, you know, give me everything I needed stats, sources, please review.
+Okay.
+So I'm just going to
+click on this thing. This is called open preview. Basically it makes all these words into just
+better looking words, right? Okay. Yep. So it sounds about right. You know, I'm not going to
+look into much details. It even has sort of the basic wire frames, the design rationale,
+everything. This is so, so, so detailed, right? I love it. So what I'm going to do next is that I
+am going to pull back up.
+My terminal. Okay. So what I like to do is I usually clear my context
+and just because, you know, you should always save context and then you go towards, uh, implement.
+So I'm just going to say implement and I'm going to say copy path, which is back to this plan and
+show it to me on local.
+Okay. So now what it's doing is that it's going to read the plan, right? It's going to read the
+plan and it's going to build it. It's going to start building it. And then it's going to show
+me on the local host. As you can see, step number two is once you research and plan step two is
+implementing.
+It. And then finally you want to test and validate it, right? So that means, you know, it's running
+the app on local host and you should always run a regression test. We'll talk about that before
+you call me the GitHub, which is the next chapter. So as you can see, it has already created,
+you know, assets classes for me, CSS, you know, JS files, uh, HTML as well with every single thing.
+That I need. And that is exactly according to our plan. So I can't wait to just see the final output.
+And of course we're going to iterate the design once the final output is out so we can get to see,
+you know, what it is entirely like, uh, in this perfect. So now it's in its final sort of prompt.
+Um, it's asking me, Hey, I want to run it on a local server.
+And show you the website. Do you want to proceed? I said, yes, let's proceed.
+So it's kickstarting the local server.
+Perfect. So not everything it's ready. It has given me the entire outline. Tell me what they've built.
+You know, every single thing from the CSS to the SVG file to the sample templates as well.
+Um, and I can open up.
+My local host so I can come on, click this and it opens up and directly on to the browser here.
+Let me just try that again. It's now on the browser.
+So I just got to come on J to hide my thing here.
+Okay.
+So it looks really, really beautiful.
+You have about here, connect LinkedIn, Twitter, book a session on ADP list.
+Well, that directly goes to my ADP list, so it actually knows a lot of things about me Twitter as well.
+So, yeah, that's me.
+So this is really, really amazing.
+As you can see, that's just beautiful preview.
+Um, and I can continue to iterate on this, so this is a very, very simple website.
+Now let's just say I want to do something a little bit more complicated, right?
+So.
+Before.
+before I actually go into testing and validating,
+I now have a sort of sample UI design on Figma
+that I wanted to kind of copy, right?
+You know, just for reference.
+Let's say you design something on Figma
+and you want to have it look similar.
+So what I would do is that I usually just copy the PNG.
+And by the way, you can actually use Figma MCP,
+but we won't be going that on this chapter itself.
+It will be an entirely new course
+into AI-first designer school.
+But for now, to keep it simple,
+I am just going to copy this
+and I'm going to go here and I am going to paste it.
+And I say, okay, great.
+Okay, so what I'm going to tell it is that this is great.
+Now I want to...
+I want you to add a toggle mode button
+where I can see it like a Wikipedia page,
+like what I've designed.
+Read.
+And what I'm going to do is going to...
+Oops, my face here.
+Okay, what I'm going to do is to copy path here.
+I'm going to paste the path here.
+Yep, as you can see, it's already pasted here.
+And...
+Yep, yep.
+It's pasted here.
+Read.
+Image.
+I'm going to implement it based on my current suggestions.
+And it should theoretically have a toggle mode button
+and be able to see it in this particular format
+that we're talking about.
+Okay.
+Perfect.
+So now it has done the Wikipedia style toggle mode design iteration.
+So it's telling me what's new, what has changed,
+some of the design details as well, so I can view it.
+So once I click on this, it is showing here.
+And I can see the wiki button already activated right here.
+So I'm going to click on it.
+Wow.
+Or it's actually surprisingly good.
+It's very, very good.
+Oh, this is great.
+So as you can see, everything is here.
+I can book a session myself, find on ADP List, LinkedIn,
+contact, just a lot of things happening here in a wiki page.
+So this is amazing.
+Now, as you can see, it has a little bit of a issue here where the wiki is at the bottom.
+So this is amazing. Now, as you can see, it has a little bit of a issue here where the wiki is at the bottom.
+So this is amazing. Now, as you can see, it has a little bit of a issue here where the wiki is at the bottom.
+So what I'm going to tell it is that the wiki should only appear when it's on the lonely.
+It is.
+So I'm telling it to make some iterations so that it does not show the wiki at the bottom here.
+So I'm telling it to make some iterations so that it does not show the wiki at the bottom here.
+and it's only showing if I were to click on wiki.
+Perfect. Okay. So it's telling me that it has fixed the issue with the container.
+And now it's default only portfolio mode is available.
+And then I can toggle to wiki and I can see the fix. So let's take a look.
+All right. So if I were to scroll down, yep, it is fixed.
+And if I were to click on wiki, this is perfect.
+Perfect. Okay. So there you have it, right?
+You build your first website and now the next chapter is about how do you save
+this on the internet, right? How do you save this on the internet?
+How do you update it on the internet? How do you get it live? Right?
+Because everything is now it's just happening on your local folder.
+So in the next chapter,
+we will be going through testing and validation.
+And then we will be diving into GitHub repository code.
+And what is GitHub next chapter,
+you will learn more about it and it's going to be exciting. Thank you.

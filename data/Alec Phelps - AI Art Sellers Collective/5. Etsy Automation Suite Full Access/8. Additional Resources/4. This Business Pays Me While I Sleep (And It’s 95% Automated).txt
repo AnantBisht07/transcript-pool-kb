@@ -1,0 +1,133 @@
+# language=en
+# probability=1.0000
+
+I'm about to tell you the best new business that can bring in a steady six figures while only
+working a couple hours a week. A ton of people are jumping on this right now, but very few ever scale
+because they don't have the right tools to play the game. By the end of this video, you'll know
+all about this new business and how to beat these other entrepreneurs by using tools that have never
+been available until 2025. My name is Alec, and I've done almost three grand in sales on Etsy in
+just the last 30 days. But what's really interesting is that these sales aren't physical
+products like this. Instead, they're digital file downloads that sell while I sleep. I list it once,
+and since Etsy auto delivers the art files, it can sell infinitely many times without me even
+having to lift a finger. My Etsy shop sells printable wall art exclusively. So digital
+files of beautiful, breathtaking artwork that shoppers can purchase from anywhere around the
+world, then download themselves and frame. Take this shop as an example. A digital shop like mine
+called Lexington Prints. They do this exact same thing, and as you can see from this listing,
+for $3.85, we get this digital image available for us to download on our computer. And the special
+nuance is that the seller provides the same image, but in five different ratios. You can see that
+here in Lexington Prints description. They include five JPEG files, and if we scroll down,
+we get one in two by three, one in three by four, plus three other sizes, all for $3.85.
+Take a look at what it actually looks like if we purchase this listing. We simply get five files
+of the exact same thing. So we get five files of the exact same thing, and we get five files of the
+exact same art design, just in five different ratios. And that's that. As the buyer, we could
+pick out our favorite frame at home, then send the right size file to a local print shop or an
+online service like Shutterfly. And at that point, we'd have a physical art print in our hands,
+ready to hang and frame in our home. Now let's put ourselves in Lexington Prints shoes for a
+second. They just need to somehow create an art design like we see here, which actually takes
+about 30 seconds using an AI image generation tool like Midjourney. And then they just need
+upscale the art into those five different ratios, plus insert the art into 10 mock-ups to create
+high-quality Etsy listing images like this. Then their one-time work is done, and this digital
+artwork can just sell and sell completely in the background. But there's just one problem.
+Lexington Prints, one of the most profitable shops in the space, with their 44,000 sales and
+estimated $132,000 in revenue, has almost 1,000 of these art listings. And the absolute titan in
+digital art space, North Prince,
+with their 444,000 sales and estimated $1.3 million in revenue, has almost 1,500 different
+art designs uploaded in their shop. With five crop files for each, plus 10 mock-ups, that means we
+need to make over 22,000 files and images to get to that level. That might sound impossible,
+but in just the first six months of my shop, I got to 700 listings. And by month nine, I was at
+over 1,000. By having such a large number of products,
+I had a little army of listings marching across Etsy, spreading my shop's reach far and wide,
+and it's what finally allowed my shop to hit $3,000 a month like this. And what's crazy is I only
+worked around four hours a week to get these numbers. You're about to learn exactly how I did
+this, and how you can be just as productive as 10 sellers using just one simple script and a
+software app that I built from scratch specifically for this purpose. But before we get into the
+automation, let's go over what we'll be automating. To get these five JPEGs for our
+10 mock-up images, almost every other wall art seller on Etsy does this the hard way,
+where they load up their AI art in Photoshop, crop it into two by three, upscale it to a higher
+quality printing size, and then save it as a JPEG, and then rinse and repeat for all the other
+four aspect ratios. Then they go into their mock-ups one by one, paste in their artwork,
+click export, then open up the next one, and go on and on for all 10 mock-ups. And finally,
+create a new draft listing through Etsy, wait for all the images and
+files to upload, then rearrange them so they're in the right order for a listing,
+spend a while coming up with titles from scratch, hoping it has the right keywords and search
+engine optimization, typing in 13 tags, and finally hitting publish and getting that first
+listing out for sale in their shop. Now, on a serious note, getting your first listing out
+there is no small feat. In the AI Art Sellers Collective, that is the most important step of
+the journey. But let's go back to Lexington Prince. They have 44,000 sales in their shop
+and 944 listings. To do that process, we just went over 944 times, might take hundreds or even
+thousands of hours of time. And that's not even giving you a second to do the fun part of this
+business, where you get to create and curate breathtaking art. But what's crazy is that with
+those 944 listings, they've sold 44,000 digital prints, meaning that for every listing they post,
+they sell 46 prints, which equals out to around $140 per listing they post. Suddenly, it almost
+makes that work seem worth it. But it still would be a heck of a lot easier if we could skip it.
+Back when I started my shop, when Lexington Prince only had 15,000 sales and around 500
+listings in their shop, I was thinking this exact same thing, but I knew I was going to
+do something about it. I come from a background of programming and coding. And after doing a
+few listings manually and sucking up hours and hours of my free time, I dug a little deeper
+and realized that I could build my own custom application that could integrate with
+Photoshop and Etsy to do 99% of the work completely on autopilot. So that is when I
+started building my two automation tools, Tempest and Downpour. Tempest is a Photoshop script that
+creates those five files we attach to the listing and those 10 image mockups completely
+automatically. I can load 10, hundreds, or even thousands of designs into a folder and run the
+script with Photoshop to crop each of them into those five ratios.
+Upscale them automatically and place that art into the 10 mockups. That means you could get to a
+Lexington level of listings with just one click of a button, running the script overnight to come
+back to everything cropped, upscaled, and mocked up by automation. And the script can even do video
+mockups too. Now today, this script has probably saved me days and days of time where I've been
+able to live my life and enjoy some creative freedom rather than be hyper fixated on cropping
+and upscaling and Photoshop all day.
+But,
+despite the power of Tempest, it actually wasn't enough because I still had to get all these puzzle
+pieces onto Etsy so my little army of listings could start making sales. Plus, there was still
+even another step. I need a keyword pack title and 13 tags for each of my hundreds of listings.
+So after I ran all my art through the Tempest script, I knew I needed a way to drop all of
+those files into some sort of uploader that was smart enough to sort through all the files and
+group them into listings. So with hundreds of hours of work,
+my experience programming for million and even billion dollar companies, and a bit of perseverance,
+I built a fully integrated Etsy upload platform that I call Downpour. After I run the Tempest
+script in Photoshop with my hundreds and hundreds of results, I would click back a
+folder and just drag and drop that one big parent folder into Downpour. As it processed,
+it would sort through every single folder, file, and image and group them together exactly how they
+were processed from Tempest. So it was smart enough to turn this massive soup of output back
+into perfectly formed Etsy listings, then begin immediately uploading in the background. So this
+completely solved my Etsy problem. I now had a way to go from all my cropped files and mockups
+directly to Etsy in just one move. But there was still one thing missing. The title and set of 13
+keyword tags that each Etsy listing needs. So originally, I would create a Google sheet and
+use ChatGBT to help write these for me.
+That method worked well, but copying and pasting from ChatGBT to Google Sheets became a huge pain.
+And I'd try to screenshot 30 of my art designs at a time, give them the ChatGBT and hope it gave me
+the right titles for all 30. But sometimes it would only give me back 29, so I'd have to play
+whack-a-mole and search for the missing spot in the sheet, go back, do it all again, and it was
+just a bit of a pain. But as of April 2025, I've added something completely new. Now after you drag
+down the list, you can simply click this button to auto-generate AI titles and tags for each
+listing. Right inside of Downpour. No copying and pasting, no CSVs, just another completely
+passive background process. This feature actually integrates with the ChatGBT vision model and
+analyzes each art design one at a time, so every title and tag set matches perfectly with the
+listing it's working on. And this particular AI model used in Downpour has been specifically
+designed to work with Etsy keywords and SEO, so it always knows the best ways to write titles and
+tags for listings that actually sell. And with that, I had yet another automation that I could
+simply set up, hit go, and walk away. And after I'd get back from enjoying all that extra free
+time that I bought back, all my listings would be setting up on Etsy, completely set up with 10
+mock-ups, a polished title, five cropped and upscaled files, and the 13 tags for as many
+listings as I wanted. So quite literally, I had just
+automated 95% of my Etsy business, and the only task left was to just rock with mid-journey and
+design and curate beautiful wall art with AI, which is actually my favorite part of the whole process.
+Building these tools allowed me to focus on being creative and skip the burnout that most sellers
+in the space are currently facing, even today. So if you were given access to these tools,
+do you think you could make this work? For months, I kept these automation tools to myself,
+scaling my shop and refining the tools so they became better and better.
+But today, I've created the AI Art Sellers Collective, and I'm on a mission to help tens
+of thousands of sellers start real businesses on Etsy and buy back their precious time along the
+way. So right now, if you join the AI Art Sellers Collective, you can get unlimited access to these
+exact automation tools for yourself. The membership is pretty expensive, so no worries if
+it's not for you. But if you're serious about becoming an entrepreneur and starting a digital
+products business on Etsy, I promise this will save you hundreds of hours of time and headache.
+And hey, if you're just starting out and you still need to open your shop and post your first
+listings, then check out the new free AI Art Sellers Collective. A free community where I
+share the skills, tactics, and strategies for how to start a shop and win on Etsy.
+There's best-selling prompts available for you to check out, templates for automating mid-journey,
+and even 10 free mock-ups so you can start your shop with an edge. I'm in there every day making
+posts and answering questions, so I encourage you to check it out. And once you start making
+posts, then the full AI Art Sellers Collective will be waiting for you.
+But regardless, wherever your journey takes you, just know that I'm rooting for you. Check out the
+link in the description to get access to the communities, and I will see you in the next one.

@@ -1,0 +1,187 @@
+# language=en
+# probability=0.9966
+
+as nvidia ceo jensen huang said at ces 2025 will be the year of agent it became more importantly
+than ever to have deep understanding about what agent actually is and how to build effective agent
+existence so i want to start this crash course about ai agents and we're not going to rely on
+any frameworks i know many of you started by using lanchan korea auto gen but for most time those
+framework is only good for quick prototyping when we actually want something for production usage
+they often create extra layers of abstraction that can obscure the underlying prompts and response
+and making those systems much harder to debug and optimize and they also have a tendency to
+make the system a lot more complicated than it has to be and most importantly it kind of stops you
+from understanding how does agent actually works behind the scenes that's the one motivation why i
+started this i want to give you the confidence to understand how does it actually work and how can
+you build something from scratch without relying on any of those frameworks and first part of
+i want to cover is three things one is what kind of agentic workflow we have seen people building
+for the past 12 months and then i want to dive the most basic and important concept which is
+tool calling how does it actually work and how can you build a tool calling agent as a starting
+point as well as how can you actually deploy the agent as api so that you can use in other
+workflows so first part the agent workflow this is probably the first part that we want to clarify
+quite often when we talk about agents we often think about fully autonomous agents
+like auto gpt or agent gpt which was really really popular beginning of 2024 but very
+quickly people realize that this type of agent system is only good for certain scenarios in most
+of scenario you actually don't need to build this type fully autonomous agent you still have
+certain type of workflow and sop you wanted to follow and this is probably the first thing you
+should look at when you try to build agentic system which is looking at the workflow you
+try to replicate how dynamic and predictable the workflow is if it's very difficult or
+if it's impossible to predict what exactly steps will be then those autonomous agents is great
+but if you can actually map out very clear workflow and some of the workflow might be very linear
+then you don't need to build a fully autonomous agents you can build a agentic workflow instead
+and i don't want to take credit for those workflow categorizations entropic has a brilliant article
+about how to build effective agents where they also categorize all the agent system into two
+categories one is workflows another is fully autonomous agents and then they break down into
+different type of workflows that people see so i definitely highly recommend you go check out this
+article and here i will give you summary as well as taking you through some concrete example of
+when how to use this type of workflow first and most direct one is prompt training so if
+the process to complete certain tasks are fairly linear then you can actually build a very specific
+and linear process by connecting different large range model calls together so if you try to build
+written block you might break that down into different steps one is generate the outline
+and then feed the result of the outline into next large learning model call to write a title and a
+hook and after that all those information feeds to the third large learning model call and write
+actual main content and the basic rag we normally say is also type of prompt training as well where
+a user can ask a question and before we send to a larger model call we just do the step of search
+for knowledge and then send the knowledge information to the larger learning model
+additional context to generate answer so if your task can be easily and cleanly decomposed into
+fixed subtasks then you can use prompt training to achieve the result and here's one quick code
+example so you can give a topic ai agents and firstly you prompt a large learning model to
+generate outline and then you pass on to the second larger model call where it has both a
+topic and defined outline to write engaging hook and titles and in the end you give both topics
+outline and hook and title to the third
+learning model call to generate the final blog posts and if we print out result you can see that
+it will firstly generate the outline and then based on outline it generates the title and hook
+and in the end a block is written based on all those information provided so this is the most
+basic one which is prompt training second type of more complex workflow is routing so what the
+routing will do is that you will use large learning model to classify let's say you try to build a
+system to research about a company and you can use a larger learning model to classify what
+type of company it is if it's b2b and consumer and recruiting each one of them you can define a
+list of different data sources to look at by using large learning model to classify the inputs and
+direct to a very specific path this allows you to optimize for a very specific work and also
+continue scale your system so if your task is complex and can be break down into different
+categories then using routing can allow you to optimize for specific category of task operations
+and similarly you can also use parallelization
+the difference between parallelization and routing is that routing will just direct system to take on a
+specific path right where parallelization is good for use case where your task can be break down
+into some independent steps if you're building a system for vc to speed up screening process
+or company based on company's financial report there might be different aspects you want to
+evaluate like its cash flow this product mode and its competitors and in the end you want to
+merge all those results together and there's no dependencies between the
+analysis of each of those steps so by using parallelization in this case you can optimize
+for speed and often sometimes better results as well and the last common workflow that i want to
+mention is this evaluator optimizer loop which you can consider as a critic process so think about
+example where you want to get a ai that can write an email based on the company research you have
+one large learning model called to write an email send a result to another large learning model which
+will do the evaluation and decide if the result is good or not if it's not meeting all the criteria
+back to the first logical call with the feedback and this has been a pretty common agent flow but
+one thing i observed is that for this type of critic flow it only works if there are very
+clear and measurable criterials which means if we take a email writing example if the prompt for
+the critical engineering model is just critical and review the email often it didn't really drive
+for the better results you actually want to introduce various clear criteria like each
+email should has less than 100 words it has to mention the company website
+and has to propose a time to meet then it became really clear for the second large learning model
+to decide if the email has passed all the criteria or not and give very clear feedback back so those
+are some of common agent workflow and you can combine different type of workflow together to
+build quite complicated business process to replicate quite complicated business process
+with very deterministic behavior and then your question might be why the waste unit agent well
+there are scenarios that is extremely difficult or even impossible to predict exact steps to take one
+step at a time and the answer to that question would be research so when you do online research
+the path to research something is extremely dynamic you normally decide where to go next
+based on information you collect so far and this is where agent comes in you can almost consider
+agent a special typo where you will give large language model full decision about when to move
+to the next step and for each large language model call it will decide what's the best next
+action to take then we can run program and function to actually execute this action and give
+the response back to the large language model call for you to decide if you want to move to the next step
+it can consider tasks as complete or not and let's take this example if you give agent a task to
+find relevant ci's head of sales email address firstly this task will be sent to a large language
+model this large language model will have context about what type of actions it can take and based
+on that decide the best next action so in this case you might decide firstly let's do a google
+search to figure out who is the random sales head of sales so it will basically return a text string
+like this and in autonomous agent system we'll basically take this text output and use that to
+function that actually exists like google search and take the response from google search function
+which probably a list of random urls back to the large language model and based on that it will
+try to predict the best next action which in this case is scraping this website and again we will
+call another function that we do have is script website get the website content might include
+information about who the head of sales are and based on the information it will again predict
+the next step which is calling enrichment service like apollo to get the phone number of this person
+and this function will return the phone number and in the end larger model decide with all those
+information it can complete task and output this response which is random says head of sales is rush
+and his phone number is this so this is type of fully autonomous agents and as i mentioned before
+you can actually consider this fully autonomous agent as a special type of workflow because you
+can actually insert for the autonomous agent as a step in the workflow you will have to handle this
+to make all those possible the key components here is tool calling or function calling this
+ability for large language model to predict the best next action and output this type of schema
+about what function call and what will be the inputs and the major part of agentic system is
+that the agent will generate those inputs based on the context it has and to better demonstrate
+how the tool call works and how can you build a basic tool calling agent from scratch i will take
+you through the example so we'll first import a few different libraries and then you will put your
+api key here and we'll define the larger model we're going to use and here is gpt4 mini and we'll
+create a client so client is basically openai sdk they allow you to call the gpt4 model and firstly
+let's get familiar with how to call large language models if you're already pretty familiar with that
+you can skip this part but i want to cover the basics a little bit fundamentally all large
+language model does is try to predict the next words the initial use case gpt serve is that
+if you give gpt a incomplete sentence like this
+rose
+is red and sky is it will be able to help you finish the sentence like in here it predicts sky
+is blue but also it tries to predict a few other words because in this case it saw you try to write
+a point so this is fundamentally what large language model does no matter whether it's the
+latest o3 model or the old model they all work the same which is try to predict the best next
+words but what's really cool is that later open i did this experiment if we train the larger
+language model with certain message structure like a conversation log then should be able to almost
+a chat conversation between user and ai and that's exactly what i did with chat gpt they
+introduced those instructor model and they all look something like this so the message instead
+of a sentence like this it will be array of json with with conversation log firstly it might have
+a system message where the row is developers and content is a ur helpful system and then there's a
+user message rose is red and sky is and with this one you're busy predicting next words to be a json
+the role is assistant and the content is a response from the AI.
+And this is how ChatGPT actually works.
+So users send a message, AI generate a response,
+then the response AI generated basically append it to the conversation history.
+And when users send a new message, it will be appended again
+so that the agent can generate the next conversation.
+And this is also how agent has the context about what has been discussed before.
+And obviously, as we know, this enabled ChatGPT type of consumer product
+and OpenAI just took off.
+But the next evolution is that instead of giving large-language model
+predict just plain text response,
+what if we can get large-language model to predict certain type of JSON format?
+If you don't know JSON, it is one of the most popular data format
+to communicate and pass on information
+where each JSON can have multiple keys and each key will have a value.
+And if large-language model can produce those structured data like this,
+then it can do many interesting things
+like let large-language model to read a customer feedback
+and then it can do many interesting things like read a customer feedback
+and then it can do many interesting things like read a customer feedback.
+And then extract what's the sentiment of this user feedback,
+which product area it is talking about.
+Is there any feature request mentioning the user feedback?
+And because this is structured data,
+you can get a summary across hundreds of thousands of different user feedbacks.
+And this is a quick example.
+So we still have this message where the system problem changed
+to you extract email address into JSON data
+and the user might send an email that they receive.
+Feeling stuck, send a message to this.
+Then you can actually define the response format to be a very specific,
+specific JSON schema and this JSON schema.
+You can give a name and a specific data you wanted to extract.
+Like in this case could be the email address that appear in the inputs
+as well as a category of email.
+And you can define what kind of information are required or not.
+And what this will do is that agent will look at this conversation history
+and also understand like this is data structure it need to follow.
+Then it will output specific data structure like this to extract email
+and also classify this email.
+And again, just to restate what this really do is nothing
+magical, we basically just give more and more of those kind of text to larger
+than your model and ask them to predict the next words.
+Except now it has more context and model is fine-tuned to output JSON like this.
+And this is what we call structured output feature from open AI.
+This is extremely useful feature.
+You can imagine this can also work with multimodal model where you might have
+a bunch of image that you want to pre-process to extract metadata, image descriptions.
+And then the response format can be the image description, tag, objects, types.
+And it'll be able to extract those information out.
+And because the response is actually generated as a prediction based on the context
+that you give it, the description you give is actually extremely important
+because this guy larger than your model about how to extract this data.
+So by this point, you can probably imagine.

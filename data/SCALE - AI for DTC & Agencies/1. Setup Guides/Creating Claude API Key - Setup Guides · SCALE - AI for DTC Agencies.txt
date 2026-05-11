@@ -1,0 +1,22 @@
+# language=en
+# probability=1.0000
+
+Hey here's how to quickly set up an API key and credential for Claude. So where you need to be
+logged in now obviously you need a Claude or Anthropic account. I'm on platform.claude.com
+backslash dashboard and the first thing you want to do is enable billing. So you want to go down
+to settings over here and then you want to go to billing and you need to set up a credit card. You
+need to buy some initial credits so buy you know 25 bucks or 50 bucks and then it's it's generally
+a good idea to enable auto reload. That way your automations won't fail because you've run out of
+credits right. Claude will automatically top you off with more credits. So that's step number one
+is to set up billing and I would recommend that you do that. So you want to go to settings over
+here. I would recommend enabling auto reload. Next what you want to do is go down to API keys
+here and you just want to click on create new key. So you can give your API key a name like this.
+You can click add. Now you're going to get a key like this. Don't worry I'm going to delete this
+key right after this video. So this is your API key. As they tell you you will not be able to
+view this again. So if you want to keep a record of it somewhere do that. Now we need to take this
+and go into N8n to set up our Claude credential. So inside your main N8n dashboard you can click on
+credentials here and then at the top click on create credential and you'll get a drop down
+of accounts. So you want to search for or select anthropic. Click continue. Then you want to paste
+in your API key. Give it a name and then click on save and there you go. So you can see that
+your API key has connected successfully. So now anytime we're using an
+automation inside of N8n that requires you to connect your Claude account you can now do that.

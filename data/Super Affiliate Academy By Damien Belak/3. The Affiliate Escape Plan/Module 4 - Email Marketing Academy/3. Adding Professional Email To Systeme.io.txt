@@ -1,0 +1,114 @@
+# language=en
+# probability=0.9985
+
+all right so in this lesson i'm going to show you how to connect your professional domain and your
+professional email address to system.io so that all your website have your domain name and that
+your email address you're sending from is your professional one so make sure to go down to
+domains right so here you can see and this is the free one that you get right this is the this is
+my girlfriend's one and this is my one so if you want to add a domain i'm going to add this one
+right here all right so laptopincome.com this is the one i'm going to add so make sure to copy it
+all right so copy it just like this click on add domain paste it inside there and click on save
+all right www so domain must begin with www so add www.laptopincome.com all right so your domain
+name now click on save and guys if you have problems connecting your domain or if something
+wasn't clear in this video just click on this
+button and it'll say add domain so if you have problems connecting your domain or if something
+read this article to set a custom domain and as you can see you're gonna have an
+entire article step by step on how to connect your domain without mistakes
+well first watch this video this is super easy to do so click on save right
+and that's not all obviously so adding custom domain okay let me wait for this
+but that's not all it's not that easy we need to do a couple of things in our DNS
+manager alright so what so I just closed that and let me refresh the page
+and as you can see this is ready to use this is ready to use but this that the
+one that I added just now is pending validation so what you have to do now
+let me close this window so we have to do now is show instructions right so
+these are the instructions so this is your domain your CNAME and your DNS
+configuration so now what you need to do is head over to GoDaddy alright let me
+go back now you want to click on these little three dots up here you can see
+and now click on manage DNS
+alright don't worry this is super easy to do and I'll scroll down and here you
+can see a couple of DNS records here your name servers and your forwarding
+so scroll up alright so this is your domain so scroll up and now what you
+want to do is add www alright let's see if this is already here so alright this
+is already here so as you can see www so all you have to do is click on edit
+right so if you have www.cname.com
+already just like I have right so you can see let me close this so you can see
+these are your this is your type so this is your CNAME alright so as you can see
+the CNAME so if you already have www in your name if you already have this make
+sure to click on edit and now all you have to do is change the value alright
+this is the value so copy it and paste it inside here alright so now click on
+save so that's it updating your DNS record and now there's one more thing
+that we need to do is another CNAME so now click on add so choose type CNAME
+now go back to system IO and you can see that this is the value now you're
+not going to copy all of it you're going to copy just the text without the dot
+before the domain alright so copy this you can pause it and you can zoom it in so I'm just
+copying everything before the domain right before the dot before the full
+stop so copy it this is the name okay and now this is the value and you want
+to copy all of it keep this at default and click on add record alright now
+there's one more thing that you need to do and that is to check if the records
+were saved or not so if you want to check if the records were saved or not so if you want to check if the records were saved or not so
+the server so open a new tab and type dnschecker.org so now you're now you
+want to type your domain okay so www mine is laptop incomer.com and now
+click on CNAME and now click on search and now you should see all green
+checkmarks on the right side on here alright so these are all different IP
+locations and it seems that all of these locations have the green check
+mark so that means that the check was successful so let's go back to system
+IO let's close this let's refresh the page and it's still pending validation
+sometimes it takes one hour sometimes it takes 24 hours so once you have this
+pending validation it's now time to wait now I promise you guys that it's gonna
+get approved soon it takes some time to upload to the server so don't worry guys
+if you have followed all the steps then your
+domain is gonna get approved in a couple of hours now once again once
+again click on show show instructions and if you need help setting this up if
+you found anything that you didn't understand just click on read this
+article okay as you can see when you scroll down using the list below click
+on the register and follow the instructions so click on GoDaddy and
+these are your GoDaddy DNS settings right so follow
+this guide if you found it hard to understand or something wasn't clear so
+as you can see this is your DNS configuration and once again add a
+CNAME with the WWW we have done this right as you can see then then the
+second value in the name all right now clicked on add record so we have done
+that now the second step was to copy everything before the domain name and the
+second step was to add the entire value all right as you can see and add record
+and now we need to do one more thing and that is to add forwarding so head back
+over to GoDaddy I actually forgot about this head back to GoDaddy scroll down
+and you can see scroll forwarding and domain so click on add forwarding click
+on HTTPS and type in your URL so www.laptopincomer.com and now choose the first option
+permanent all right so laptop.com all right and click on save I actually forgot about this one
+because it's in the it's in the guide as well so as you can see right here so add a forwarding rule
+so now we'll head over to DNS checker once again you can check this once again and click on search
+and once again all of these have
+been added so now we'll head over to DNS checker once again you can check this once again
+and click on search and once again all of these have been added so now we'll head over to DNS checker
+green check marks so it looks like that my domain has been uploaded to the server
+and it just takes a couple of hours or a couple of minutes to you know to connect with system IO
+so it's still pending validation so guys make sure to wait this out for a couple of hours
+if it takes longer than 24 hours then just contact customer support now we need to do one more thing
+and that is to add our mailing settings all right so click on mailing settings
+so this is to add your professional domain email address so as you can see
+mine are verified so as you can see down here set up domain authentication to
+improve your email deliverability so click on setup and here you want to add
+your domain name so mine is www.laptop.com click on continue all right so
+this one is without the www so just your domain
+dot com click on continue and now once again these are some more DNS configurations that you
+have to add to your GoDaddy DNS manager so this is this is super easy so all you have to do
+is add a CNAME record for the this name and this value so let's do that real quick let's scroll up
+so click on add CNAME all right I'm going to do this slowly go back to system IO copy the
+name and then go back to system IO copy the name and then go back to system IO copy the
+name the first one go back to GoDaddy paste the name inside here right make
+sure there's no spacing okay go back to system IO then copy the value all right
+paste it inside here all right make sure this once again there's a space so
+make sure to delete delete that if there is for you and click on add record click
+on yes so updating okay then another one so once again
+add a CNAME record now the second one all right so paste it inside there go back copy the value
+paste it inside the value all right there it is and click on add record click on save
+and one more time this is all super basic click on add CNAME go back to system IO copy the name
+just like this
+go back to your GoDaddy paste it inside here go back to system IO copy the value
+and once again paste it inside the value section and click on add record click on save
+so now all of these five DNS values or records have been added to the DNS manager all right so
+two for the domain name and three for the email address so now you can close this and you can see
+that it's still there and you can see that it's still there and you can see that it's still there
+still pending all right so this is going to get verified in a couple of a couple of hours I
+believe if it takes longer than 24 hours make sure to contact customer support so by now you
+should have your professional domain and your professional email address connected with system IO
+now it's time to wait to get approved

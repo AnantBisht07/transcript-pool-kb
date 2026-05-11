@@ -1,0 +1,179 @@
+# language=en
+
+All right, so in this trainer, we're going to talk about setting up markets and also making sure we set up shipping as well.
+Markets is going to allow us to sell to different markets.
+I've actually had it happen in the past where when I created a new account, I didn't set up markets and I was selling to a completely different country with my Facebook ads.
+And I was wondering why was no one buying is because I didn't have markets turned on.
+So make sure you have every market that you want to sell to turn on.
+And the best way to check that is to just go right here under the markets tab.
+And then you can see here the only market I'm able to sell to right now is the United States.
+I obviously eventually would want to sell to Canada, United Kingdom, Germany, Australia, New Zealand.
+So to do that, we could just hit this button here that says create an international market.
+And then you could just hit this drop down.
+And these are all the countries that are included.
+And these all look good to me.
+So we're just going to hit save.
+And if you don't see a country or region in your market for some reason, just double check.
+You may not be able to sell it due to your location.
+That can happen.
+But in most cases, you should be able to sell to just about everywhere.
+And then they're going to always use the local currency of that region as well.
+So it's just super easy for them.
+So we hit this icon back here.
+You should be able to have two markets, an international market and a United States market.
+They will be separated.
+It might look a little different for you.
+Maybe if you live in the United Kingdom, it might say your local market.
+And then the U.S. might be grouped in with international.
+Just make sure you have these major countries.
+We really only sell to the United States, Canada, United Kingdom, Australia, and then a few countries throughout Europe like Italy, Germany, France.
+Some people sell to the Netherlands, Switzerland, Sweden as well.
+Those are all good markets as well if you have a pretty good problem solving product.
+So that's pretty much all you need to do there.
+You're set up and good to go.
+Next thing is breaking down shipping.
+So because we're going to be paired up with a private supplier, they'll be the ones taking care of shipping and sourcing for us.
+What I'm about to show you is actually just a cosmetic feature.
+To help us make some more money.
+This actually doesn't really change how shipping is processed through the customer's portal.
+This is just to allow us to make more money.
+So if we go down here and we go to shipping and deliver.
+You can see here we have something called shipping rates.
+All this stuff is only really applicable to the consumers and the users rather that use Shopify and create labels and shipping labels through Shopify directly.
+We don't do that.
+We have a third party private supplier that manages that for us.
+So if we go down here and we go to shipping and deliver.
+So for us, we're going to set up shipping and we're going to be charging for shipping.
+But that's actually not because we are doing the shipping ourselves.
+Our supplier will do that.
+This is just so we can increase our average order value.
+This is so we can also put on a perceived value with our product that we're selling.
+So we hit this icon here that says general shipping rates.
+We hit this here.
+You're going to have your fulfillment location, which is your local address.
+I'm just using a mock address for this, this tutorial.
+And it's going to have all these different templated shipping rates.
+There's going to be one for the United States and there's going to be some for the international.
+We're actually going to delete all these.
+And again, this is not going to really change how people buy from your website.
+Besides when they go to checkout, they'll be prompted to spend a little bit extra more money on shipping.
+But it won't actually change whether the product gets shipped or not to your customer.
+So we have the domestic and international.
+And there's two things that I like to do.
+I'll either if I'm selling certain items, I'll either just use a flat rate, which is.
+Just here, you just make sure you hit flat rate.
+Then I'll do custom shipping rate and I'll just do standard shipping.
+And for some, sometimes I'll just make it free.
+So now when someone purchased something on my website for 39 99 and they go to checkout, they won't be prompted at the end with a, an additional cost to pay for shipping.
+But why would I do that when I can charge the customer shipping and shipping is normally a perceived thing that is expected when purchasing on a website.
+So to give you a more clear of an example here, if I go to one of my brands that I used to drop ship for hello.
+Let's say I wanted to buy this, this toothbrush for 39 99.
+Um, actually I can't buy it because I forgot.
+Um, I forgot.
+I marked this as sold out.
+So let's go to a, another random, uh, store.
+Let's go to rise.com.
+Okay.
+This rise is not working rise superfoods.com.
+I'm pretty sure.
+They, they charge for shipping.
+Um, oh, they do free shipping.
+Nevermind.
+This is a bad store to, to let's do she vitality.
+Pretty sure they charge for shipping.
+Let's go shop now.
+And I don't think they charge for shipping.
+Let's see.
+Dang.
+Isn't it?
+Is people, people not trying to, I'm just picking, um, get unlucky and just off the top of my head, not remembering who charges for shipping, who does.
+So if we put in a dress here,
+let's just do, let's just do just put in a random zip code in Florida.
+See if that populate.
+So, okay, boom, here's an example.
+So they charge $6 for shipping and they have all this shipping information with a shipping policy and stuff like that.
+That's what we want to do.
+We want to charge for shipping as well to increase the amount of money someone spends on our website.
+So I will almost never, ever offer free shipping.
+Why would I, when people expect to pay for shipping anyway?
+So what I would do.
+Instead is I would do something called weighted or you can do, um, pricing or shipping incentives.
+So if I want someone to spend a certain amount of money on my website, I can say, Hey, if you spend 49 99 or more, you can get free shipping.
+But if you don't spend that amount, you spend less than that.
+It's going to cost you for shipping.
+So the way to do that is simple.
+We're just going to have two shipping rates per region.
+The first one will be, we're going to custom.
+We're going to call this standard.
+We're going to call it a standard shipping.
+And we're going to add a conditional pricing.
+And this is where we're going to set a rate.
+So if the item is anywhere between, you know, $0 to let's say 39 99, it's going to cost them.
+In most cases, I like to charge 5 99 for shipping.
+That's a healthy amount.
+You can play around for 99, but I've always done 5 99 for shipping.
+You can see here, this brand here, who has been running forever charges $6.
+So it's generally the rule of thumb.
+So I'm going to.
+So anybody, if you, someone goes on your website and they spend anywhere between zero and 39 99, it's going to cost them.
+It's going to cost them 5 99 for shipping at the end.
+And it done here.
+We're going to have to add another shipping rate though.
+What about the people that spend more than that?
+They were not going to charge them.
+So we have to create a specific shipping rate that says it's free shipping for them.
+So then I would call this free shipping at a conditional price.
+We're not going to add a price here because it's going to be free and we just going to, we're going to pick off.
+We're going to make.
+So we're going to make sure it's based off a price, by the way.
+We're going to make sure we pick off from where we just left.
+So with 39 99.
+So now this is going to be 40 bucks and up.
+So if you spend between $0 and 39 99, it's going to cost you $6 for shipping.
+But if you spend $4 and up shipping is free and we just do the exact same thing in the other region.
+So we do custom free shipping.
+Now, obviously this is contingent on the product that you're drop shipping.
+You might be drop shipping a product.
+That is going to have different price range.
+So I'm teaching this now, but just write this down and save this as a note later down the line because you need to first find your product.
+And it has to make sense with your bundles and offers.
+What I was doing with Helloven was I priced it in a way where it's like incentivized to get my 599 offer.
+As you can see here, it says free shipping, free shipping, but it doesn't say free shipping here.
+So if you spend between zero and 39 99, you'd have to spend $6 on shipping.
+So to avoid that.
+$6 shipping.
+I incentivize people to get spend 59 99 or more.
+And that way they can get free shipping.
+And they're also getting an additional toothbrush for 50% off in an ebook.
+We'll talk all about alphas in another training here, but that is kind of the pricing technique we like to do here.
+So we just do the same thing again.
+So this will be free shipping based on price, not weight.
+Make sure it's price.
+And we'll just say anybody that spends 40 bucks.
+Or more.
+We'll get free shipping.
+And then we're going to go custom standard rate.
+Um, and then we're just your standard shipping.
+And then we're going to say, I like to charge a little bit more, uh, in, in, uh, international.
+Cause the UK in the UK, the Euro is a stronger dollar than the U S a U S dollar.
+So I like to do 6 99.
+Additional based on order price.
+I'm going to say anyone.
+That's it guys.
+So that's shipping.
+Don't get caught up with all this stuff.
+Um, one other thing for your shipping, we'll have separate trainings on this as different fulfillment centers.
+Um, but that, that will come down the line when we talk about different suppliers and setting up the supplier accounts and whatnot.
+But as far as that goes, shipping and delivery and markets, you're good to go.
+Um, obviously you can always just come back in here and then quickly just change this.
+Put all of your vehicle up and let your sites check in and take your requirements.
+That's pretty, pretty straightforward there.
+So, so maybe some Salesforce fees.
+That's a value I would like to be to check the full automaticvie.
+So.
+I posted this video to, you know, and then connected them to that tendon that will get you tops up on the site after we complete the Patty.
+And the free Honda costs our
+rates.
+Ducks out.
+Yeah.
+Okay.

@@ -1,0 +1,142 @@
+# language=en
+# probability=0.9995
+
+Hey guys and welcome back. In this lesson I'm going to cover conversion tracking.
+Now this is by far one of the most important steps that you need to take
+because if you do not set this up correctly you will not know how much
+conversions, how much ROI you have in your stats on
+PropellerAds. So whether you're going to be using
+Zaydu, Adstera, Max Bounty, Crack Revenue, it doesn't matter.
+You need to set up conversion tracking, right? So
+what is conversion tracking? Well first of all
+every time you get a conversion inside your CPA network it's going to get
+transferred over to PropellerAds, okay? Every time you get a conversion
+it's going to get transferred over to PropellerAds.
+So this way you're going to see your conversions, click-through rate, your ROI,
+basically all of the information that you need to scale and
+optimize the campaign. So first of all what you need to do is
+open your PropellerAds account and you want to click on the tracking tab right
+here. So click on tracking and now you can see a couple of settings. So you can
+see that step number one select a tracker or a CPA network. Now we are not
+going to be using a tracker because that is just way too complicated and
+over-the-head and we are going to directly connect the CPA network with
+PropellerAds, okay?
+So as you can see you can select your tracker and you can directly click on
+Zadu right here, okay? You can click on Zadu and connect them this way or you
+can do it manually, okay? So let's get let's head over to tracking and let me
+show you how to do this with Zadu. So this is very easy all you have to do is
+click on this Zadu is a CPA network, alright? And for example volume is a
+tracker, alright? So click on Zadu
+okay and now you want to copy this link and as you can see step to copy this
+s2s postback URL and paste the relevant field in your Zadu account. So open up
+Zadu, okay? Open it up sign in and now you want to click on postback and now
+you want to give this postback a name, alright? So click on post back, post backs
+on the post back settings page and enter Zadu, okay? And now all you have to do all
+that
+to do is just paste the link that you have copied inside here now since propeller ads is directly
+working with zedu all you have to do is just select it and copy the link but for example if
+you're going to use max bounties network or at steraz cpa network you can see that there is no
+option for that okay there is no option for that so you're going to have to manually do it so let
+me show you how to do this manually so click on other tracker or cpa network you want to copy this
+s2s postback and paste it to the relevant field in your tracker so let's use for example let's use
+at sterra right so this is another great cpa network i recommend this make sure to sign up as
+well and let's use at sterra cpa network for this instance so once again click on cpa affiliates
+click on global postback
+and now you want to enter the postback url inside here all right the one you copied from
+propeller ads so once again copy this s2s postback and paste it in the postback url field inside at
+sterra but we need to change the macros right so if you if you select zedu from this list it's
+going to do it automatically but if it's not on the list like at sterra you're going to have to
+do it manually all right so we need to manually change the tracker so if you select zedu from
+your postback app and click on any other name you want so let's go ahead and do it manually
+all right so so let's go ahead and let's do it manually again click on identifiers and then
+next thing you need to do is do a podcasthin claro this is here
+which is called the must promise right so i'll do a postback marketing macro
+alright so here it is let's show you the steps so i gave it these tests so this is a
+just started
+hashtag s2s click id is the same thing as visitor id this is the macro for conversion transfer and
+payout is for you know transferring the actual conversion um payout so if your offer is going
+to be paying you let's just say one dollar it's going to transfer one dollar inside your propeller
+ads account so this is all you have to do once again visitor id equals hashtag s2s and payout
+equals hashtag hashtag payout so as you can see every single network has their own macros
+let's take for instance um let's say zedu right zedu uses ymid for visitor id and atstera uses
+hashtag hashtag s2s for visitor id then for payout zedu uses amount and atstera uses hashtag
+hashtag payout so as you can see every single network has their own tracking
+parameters every single network and most of the times you're going to find it in their you know
+in their help forum you're going to click on how to set up s2s tracking you're going to open this
+up and you're going to see the macros right here now i've prepared a document for you this is like
+a super simple process step one step two with images so even if you're having trouble connecting
+your tracking links after watching this video then click the first button below so i want you
+guys to click the button below this video
+and save this document to your desktop so this is for future reference and just follow the steps
+right so as you can see these are my links by by the way don't copy my links so this is my link
+use an example so one one more time copy propeller ads all right so this is the link i
+copied paste it inside zedu and replace conversion tracking macros all right that's what i did here
+and as you can see i gave i i'm giving you guys the macros so we just replace visitor id with
+ymid and payout equals
+ml and the same thing with uh atsterra this is another network that i'm going to give you guys
+so copy the link once again just copy the link from propeller ads paste it inside atsterra and
+change the macros that is all that you have to do now you can save them all right make sure to
+save them and save them here as well click on save whether you're going to be using zedu or
+atsterra it doesn't matter and now we can test a conversion all right so you can click on test
+let me delete this and now you want to enter the target url used in the campaign you want to test
+so let's do that real quick to see if we are getting um if the test goes through all right
+so i'm going to enter the target url in the campaign you want to test so here you want to
+enter your affiliate url so i'm going to go to zedu i'm going to go to let's just say smart surveys
+and let me test let's just test this one real quick i'm going to scroll down
+okay let's check out let's where is it propeller ads we're going to be using propeller ads
+i'm going to copy this link okay i'm going to go back to tracking i'm going to paste it inside here
+and now you need to replace the click id okay
+so just replace this with sub id and source id equals
+let's see
+this one right here
+okay so var equals zone id and y mid equals sub id i'm just going to add this one needs to be
+there like 100 but the var you can be like zone id so let's check this out create test banner
+you're going to click on test banner for conversion and as you can see this is the
+offer so as you can see when you scroll up this is the actual landing page
+and this is the page that opened and as you can see these are my
+um this is my unique affiliate id let me check that real quick so 5147134 so i'm going to go
+back to zedu where is this right here let me scroll down on zedu let's check if it matches
+five one four seven one three four five one four seven one three four okay all right so i can
+confirm
+that the conversion tracking works correctly and this is the link that i would use
+once setting up the campaign so also guys make sure to do this test this out if the actual
+link to the offer opens to double check if your link is set up correctly now one more time i'm
+going to i'm going to say this one more time just copy the link your affiliate url paste it inside
+your tracking tab you want to change the click id with sub id this is what you're going to do
+for conversion transfer and now you want to change the source id you can click on this button and you
+can add the zone id all right so zone id is unique id of the ad zone where the ad is placed
+right so you copy this and replace it with source id so the source id and the zone id is the same
+thing so just replace it all right and now you want to click on create this banner test banner
+if the page opens up then congrats you have set up
+everything correctly now bear in mind this page is going to only open if the offer supports your
+country so you can see i can search for slovakia and um this is where i'm at currently so slovakia
+is supported by this offer so this this page is going to open up but for example if slovakia
+wasn't on this list then i would probably just see a blank page or i would get redirected
+all right so just a quick tip for you if you are seeing a blank page when you
+click on test conversion right when you click on the banner that means that probably if you did
+everything that i showed you in this video make sure to double check if it's supported
+like with your country right so i'm currently in slovakia this offer works with slovakia so
+the offer opens up when i click on test banner if you see a blank page chances are that the offer
+doesn't work with your country all right so don't worry about that it's completely fine so let me
+show you this offer for example let's go with offers
+let's go with this ad block so this ad block offer does not support slovakia all right so you have
+to target these countries germany great britain italy and so on so if i copy this link i'm going
+to enter my click id value so i'm going to go back to propeller ads okay i'm going to enter my
+click id value so the click id value on propeller ads is dollar sign sub id so i'm going to go back
+to that's dara i'm going to click on add and this is the ready link so i can test this link when i
+click on copy
+and go back to tracking i'm going to paste this link from atsterra right so this is an affiliate
+offer some type of ad block um extension this is the affiliate link make sure to add sub id from
+propeller ads click on add and click on copy go back to propeller ads and now we can test this
+out so as you can see this offer does not support traffic from slovakia and i believe that if i
+let me just close this yeah i believe that if i click on test banner and click on it
+appears as you can see blank page that is because the offer does not allow slovak traffic all right
+so i'm in slovakia that's why i see a blank page but if you were to open the page from let's just
+say australia or austria whatever this is or germany then it would you know open up so
+make sure to double check if the offer works with your country or your current location if
+does not you will see a blank page so thank you for watching this lesson i hope it's clear for you
+now guys make sure to set this up step by step just like i did in this video make sure to set
+up your s2s tracking if you're going to be using zadu super easy click on it copy this link paste
+it inside your zadu account click on save and then all you have to do is just test the conversion
+to double check all right to confirm that you have set up your link correctly
+thank you for watching this lesson i'll see you in the next one

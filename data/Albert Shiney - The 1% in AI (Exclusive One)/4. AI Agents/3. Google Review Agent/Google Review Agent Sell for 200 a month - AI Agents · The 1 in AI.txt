@@ -1,0 +1,279 @@
+# language=en
+# probability=0.8643
+
+He's also built an AI agent that prints Google reviews and you can work with all kinds of
+different clients. All they need to qualify is just they need to have a Google My Business,
+like all of these gems for example. Because all of these gems that already have Google reviews,
+they probably want more. In this review agent you can sell upwards of 200 or 300 dollars a month
+and the flow is very simple. You can see we receive it. Hey Albert, we love working on your
+car. Very curious what you thought of the car clean. Did it live up to your expectations?
+Yeah, I loved it. Then it says that's fantastic to hear. We are thrilled that you loved your
+appointment. The feedback means a lot to us. If you have a moment, can you please share your
+experience by leaving a Google review? It helps us out. Here's the link. Click on this link. It's
+going to take you to the Google review page like that and then they can leave a review. Already
+this is very valuable and you can sell this for a couple of hundred bucks a month. But here is
+where you start creating more sales for your customers. Hey Albert, since you liked our last
+detail and you want to give it 20% off, this is something you'll be interested in.
+Yeah, can I book again for Monday? The AI will again determine if the response is positive or
+negative. So you can book an appointment here. If I click it, it takes it to the appointment booking
+page. It works. When a customer has finished whatever service the client is offering. This
+could be anything from visiting a restaurant and having dinner. It could be car cleaning for car
+detailing. Or do you want to book again for Monday? Yeah, can I book again for Monday? The AI will
+again determine if the response is positive or negative. You can book an appointment here. If I
+quote, Tranett...
+Then our
+respond with yes they send a Google review.
+I can also do that online or actually send them on an openudo website through a different kind of service or xml against them.
+Or it can just literally just be signing up should gym and working out once what then will happen is that an ear agent will reach out to them on sms, and it will just ask them if the service was good because you only want people to leave a review that actually really liked the service. If they respond with Yes they sent a google review. We don't want anyone to leave a review, but we're 찾ing out in the medias there just to submit a good review that we would like the services to you and actually be concerned. If
+mudik is really valuable buying a report just radio not so stupid emotions it is actually important for when we see a product, and this profile vision should be very important because if they're collecting the things you have not seen or not reading the video but everything elseб
+If they respond with no, we save the response.
+So we can get the feedback back to the owner.
+And of course, this will literally just print, print Google reviews.
+Plus it will enhance the experience for the customer.
+The customer is going to feel like, oh, they really gave a shit about me, which means they're
+going to return back and buy more.
+And what you can even add, which makes this even better, is if they like the service,
+you can wait, let's say, seven days.
+And after seven days, you reach out to them again, for example, let's say we are working
+with a restaurant.
+You say.
+Hey, how are you?
+Hey, man, you get 20% off because you visited last week, off your dinner.
+If you show up at, let's say, 5 p.m., which is a bit earlier than the busiest hours, because
+then what's going to happen is that you're going to force them to buy more.
+If you do this to every single customer that visits the restaurant, you will make a lot
+of sales for this company.
+And this is just another prime example of how AI agents can be used to do things that
+otherwise would require a human to do, calling everyone, asking them to leave a review.
+Now, AI agents can literally just do this on autopilot, and I'm going to show you how
+to set all of this up, and I'm going to show you how to set all of this up inside of Go
+High Level in literally like 20 minutes.
+If you're already a part of the 1%, this is our paid community, and you can get free
+unlimited high level accounts just so you don't go and buy high level yourself.
+Awesome.
+Let's go inside of the high level account.
+And what we need to do is that we just need to set up an automation that basically looks
+like this.
+This is also the power of just planning out what we actually want to happen.
+So I go inside of automation.
+And I just click create workflow and start from scratch.
+I give it a title.
+I call it review agent.
+And for now, let's wait with the trigger.
+The trigger will depend on what kind of customer that you're working with.
+They might have a software where they track customers.
+It might pick up names and phone numbers in person on a piece of paper, and you should
+integrate this review agent with whatever system they currently have.
+But this will trigger after the service is finished.
+So we can add a wait step.
+Let's say one hour after the service.
+This is finished.
+And then we add a and then we add a text message.
+We could call this, hey, contact first name, like, hey, Albert.
+Now now let's set this up for a car detailing company.
+So we just say we loved here.
+We love working on your car.
+Yeah.
+Yeah.
+The idea here is to make it sound as personalized as possible.
+What many do is that they make a really formal message.
+Could you please leave us a review, blah, blah, blah.
+That's not what you want.
+You want to send the text message as something that seems really legit and something that
+seems like personalized and written to them.
+We love working on your car.
+Very curious what you thought of the car thing.
+Did it live up to your expectations?
+Yes.
+And you just click save action.
+So an hour after the appointment is finished, they receive this text message.
+And now we want to add a couple of follow ups.
+So you want people to respond.
+So you add a wait step right here and you call it contact reply.
+Contact reply to the SMS that we just sent and you give it a timeout.
+Like let's say they don't respond within two hours.
+Okay.
+Then we send them a follow up like this.
+And here what we can do is that we can literally just copy this right here, copy all actions
+from here and I can do the same thing again because what this will do is that it will
+just create more follow ups.
+So we send out the initial text message.
+After two hours, we send another text message.
+Now we can add the timeout, let's say one day.
+So the day after we had another follow up message and that's going to be it.
+So in this last one right here.
+And that's and that's going to be it.
+So after we're going to send one text message initially and then two follow ups, one after
+two hours and one after one day.
+In the in the in the second follow up, we can just write something like did you see
+my message?
+Well.
+Okay.
+Okay.
+Okay.
+Okay.
+You can do something a bit edgy, which could be like something where we really that bad.
+Just kidding.
+But curious what you think.
+This this is just, again, going to get a bit that response which we want.
+Awesome.
+Now we have the initial message going out and we had the follow up set up.
+I want to have a field where we can see.
+save the response that we get back from the user and to do that i just go back from my
+from my automation right here and i click settings and i go inside of custom fields
+and here we're going to add two new fields the first field we're going to add is going to be
+customer it's going to be we can call it review response just to make sure that it's only for the
+review part we just add it to let's say general info and i click save oh we call it review response
+we add it to you're added to like general info and we just click save and we add another field
+still single line click next and here we call it
+review feedback and i just click save again click general info and i click save
+so
+you
+save the message that they've sent now we save the response from the user and what we then want
+to do is that we want to use some ai to find the intent of the message for that we will use gpt
+powered by open ai i click this we just use the model gpt4 that's fine and for the action we just
+call it custom and then we give it some instructions we say analyze this response from the user
+are they happy with the appointment only respond with yes if they are happy only respond with no
+if they are not happy
+like this i click save action
+because now this is going to give us an output and then we also want to give the response this is
+the user's
+response. And then we insert the field that we just saved, which is the user, which is
+the review response right here. And then we can add some additional instructions, only
+respond, only respond, only respond with either yes or no. Then we also want to go inside
+of advanced options, we want to set the temperature to something that's low, like 0.2 is fine.
+If you set a higher temperature, it will get more random responses. And then sometimes
+it might not only say yes or no, it might say yes or no.
+Yes, and then a reason, and we don't want to include that. So I just take save action
+and I click save. And now we want to add an if-else statement, because we want to get
+the intent. We have this as context. We choose the GPT. We choose the GPT right here and
+the response that we have. And then we say contains yes, like this. Because that's the
+intent, because then what happens is that we get the intent by the AI right here. It's
+either going to respond with yes or no. And if it responds with yes, it's going to go
+down this path. And if it responds with no, it's going to go down this path.
+Also, now we want to generate a personalized response to this message and then send the
+Google review request. To do that, we just click this plus right here. We call it GPT
+again. And then we write, this user was happy with their appointment. Create a friendly.
+Response. And get them. This user was happy with the appointment. Create a friendly response
+and get them to send. And send them a link to leave a Google review. Example response.
+That is awesome to hear.
+Especially.
+Happy that you thought the price was fair. Would you mind leaving a Google review here?
+This really helps our business and we appreciate it a lot. What you then do is that you just
+go to the Google My Business page of the business that you want, that you are setting
+this up for. You copy the URL.
+And you can see if someone goes to this page. It just opens up this Google review page right
+here where they can just click Review and paste the link into the SMS. And then you
+write, create a response to this message. We include the response as well. Response.
+Review response right here. Include the link. Include the Google Review link used in the
+example. So that's all I want to do in this video. I hope you liked the video. Please
+like and subscribe to the channel. Don't forget to leave a comment. Also, if you have
+questions or comments, leave them in the comments section under the video as well. Or you can also
+the example like this and then you can write something like response like this so that the
+ai know that it's only going to respond with the actual response you click save just like that
+and then we want to send the sms we just do that by creating a new sms step using the custom fields
+using the gbt and then using the gbt2 right this is the one we just added and the response on that
+click save action cool so now we have the flow ready where when they respond to the
+service is good we find the intent we go down this path right here
+with the yes we ask them to leave a google review
+with a custom message and we then send them to the review page awesome
+exactly like that we also want we also want to save the feedback
+if
+they give a bad response so if they go down this path of the bad response they didn't like the
+appointment we then update the field update contact field just like this we give it the review
+feedback give it the review feedback and then we save the response of the user
+so the then we save the review response as feedback just like this awesome this
+is the base version of the review agent it cannot do this we can also add this so it
+reaches out after seven days and provides additional offers we can do that by creating
+a wait step at the end of the successful one where it already sends a google review you click wait
+and let's say we wait seven days so a week after this depends on your service right
+if we have a car detailing company which is what we're setting up for now
+then
+it might make sense to wait more than seven days it might make sense to wait let's say
+two months if that is that's how long the usual cycle is where the customers are returning
+so we can do it after 60 days we click save
+and then we can add another sms step where we just say hey
+contact first name since you since you liked our last
+detail we want to give you 20 off if you get it
+since you liked our last detail we want to give you 20 off this is something you would be
+interested in like this save the integration save it like this we want to wait for a response again
+so we click wait
+wait for a reply reply to there's a quick tip if you don't know which sms it is you just write like
+something like sms let's call it free just like this and if i then write in here the wait step
+come to replied sms free save action just like this
+we are now waiting for a reply on sms free
+and we then have the you can then have the timeout
+i'm just actually not have that so we now wait for a reply and after the reply then we add
+another gbt step and we just write we just write is this user interested in another car detailing
+appointment only respond with either yes or no here
+is their response and here we can just insert the message body this will be the newest response from
+them and we just set right again respond only with either yes or no like this advanced options we
+still set the temperatures like 0.2 and we click save action and here again we have the if else if
+gbt4
+is this is probably going to be gpt free for you by the way but it just says gbt4 for
+me because i already added another one and deleted it but uh is if gbt four contains yes
+this
+we sms and we just say you can book an appointment
+yeah and you can send whatever link that they can book online
+it needs to be what letters so what art they're going to say do that's it
+an appointment at so for example if we are working with this company right here i can go to their
+website this and memberships memberships and feeds let's actually take another example this is a real
+client of mine if i wanted to help him out when setting this up for him they can just click book
+now you can take the detailing book mobile service like this and i'll just insert the link where they
+can book an appointment cool and if no we just don't answer perfect that is the flow the google
+review agent that reaches out after every single appointment is done and then books people in again
+after after x amount of days depending on the service that we are selling it to
+and if they and if they have a negative response we still save that feedback and still provide value
+to our client setting this up so it triggers when a client has finished their appointment there's
+a bit of different ways that you can do it and if you want to set it up if you want to set it
+up for the client inside of high level what you can do is that you can go inside of calendar
+and you can create a new calendar
+you can create a new calendar like this and we just choose the
+the standard event calendar like this we just call it car detailing calendar car detailing
+elbert's car detailing calendar something like this meeting duration you can set the availability
+to what hours that they are active we just click confirm and here you actually get a link
+that you can paste to the lead as well where they can actually book a time when they have booked
+the time it will show inside of the calendars tab right here so you have a calendar tab in the left
+hand side
+and here they can see your your appointments so when you have set up a calendar inside of
+high level they actually have a pretty cool feature where inside of automation
+inside of the agent you just created you can have the calendar
+you can have a trigger that's called appointment
+customer booked appointment for example so when a customer books books an appointment like this
+you can add a wait step that is called
+appointment time and you can see after the appointment you can say like let's say it's
+one hour after the appointment like this after the appointment is finished then you of course don't
+need this wait step right here you can keep it or you can remove it if you want to after one hour
+one hour after the appointment we'll wait and then we will send this text message
+that is if you want to set it up that is if you want to set it up for the client as well if they
+already have something in place then we can say that's the one hour and then we can go ahead and
+that's that's not a problem you just need to connect it to this workflow so it actually
+triggers when the appointment is finished but this is how to set it up inside of high level if you
+want to if you're also setting that up for them cool that is how you set up a review agent and
+again you can sell this to basically any industry that's a local business that's on google my
+business because what you will see because what you will see is that the companies that really
+perform well they get a lot of clients through google my business those are the ones with a lot
+of reviews so what you can do as an outreach strategy you can literally just reach out to
+some of these people have that have less reviews like this 39 reviews and just say and just tell
+them man hey you have not that many reviews you have five stars only which is great but you're
+getting out competed by all of these other people in google my business that has way more reviews
+than you and you'll be very surprised when you find out that 90 of local businesses don't even
+ask for reviews which would literally be a game changer for their business where this becomes
+really difficult to do is to set up a review agent and you can do that by using google my business
+where this becomes really difficult to do is to set up a review agent and you can do that by using
+google my business where this becomes really difficult to do is to set up a review agent and
+you go from just setting one-on-one agents to like an entire agent infrastructure because one
+agent could just be this review agent right you might be able to sell that for a couple of
+hundred bucks a month but when you all of a sudden add review agents and you add a website widget
+and you add follow-up right that's also what we added right here ai follow-up and you might even
+an ad you might even host the crm for them you might create the appointment system for them
+what happens is that they what happens is that they depend on you now you create ai and you add
+it everywhere that you can in ways that otherwise wouldn't be possible like it wouldn't be possible
+hiring some person to just reach out every after every appointment and just leave a review but
+it becomes very easy when you can just get ai to do it i need to think like this and everything
+you do if you can create a whole package of ai agents that you can sell to customers that's
+where your services starts to become really really valuable and that is also exactly what we teach
+inside of the one percent and if you are a part of the one percent then i'll leave this snapshot
+to you i'll leave this snapshot to you i'll push it so you're already existing sub account so you
+have this automatically that's all for this video guys let me know if you enjoyed it
+let me know if you're going to be installing it for your appliance you're welcome guys peace

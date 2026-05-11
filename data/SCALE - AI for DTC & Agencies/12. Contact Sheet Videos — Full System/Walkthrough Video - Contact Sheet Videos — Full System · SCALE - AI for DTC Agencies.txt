@@ -1,0 +1,224 @@
+# language=en
+# probability=0.9995
+
+Hey guys so in this course I'm going to walk you through contact sheet prompting to generate a
+video that looks like this. I'm going to play this in a second and instead of doing this manually we
+can automate 90% of this with an 8n. So what you're looking at on my screen is the first
+screen of this quick video so you can see the model that's an AI generated image you can see
+the groons gummy which is AI generated with the model really good product consistency there
+with nano banana. So first let me just play you this quick clip.
+All right so really good video there. So this use case is good for generating a bunch of different
+hooks or a quick product ad with a model holding your product.
+And you can see kind of the movement and whooshing of the video that keeps the
+viewers attention on that video. Let me play it one more time.
+All right I think that came out actually really really good. So in this video in this course I'm
+going to walk you through step by step how I did this with an 8n with Airtable and a couple of
+other tools. So let's go at a high level first and kind of talk a little bit about what we're going to do.
+So I'm going to talk through what we're actually building. Of course there will be separate videos
+on actually setting up the 8n and setting up the Airtable. But let's take a couple of steps back
+and take a look at what we're building here. So you're going to provide some details through an
+Airtable form and this form is going to kick off this automation. So what you're going to provide is
+just a project name like what's the name of this project and then you definitely want to provide a
+character image.
+If that's your use case and a product image and then optionally if you're kind of in the fashion
+niche and you want to provide an image of an outfit or a piece of clothing you can do that
+as well. And you can see that inside of my Airtable here when I ran this Groons example.
+I've got a project name so this is the image that I uploaded. So this is a real life image that I
+grabbed. I did not do an apparel image. And here is the product image. Right.
+So in my form I submitted this as the product image and this as the character image. And then
+what's going to happen along this automation is it's going to generate first a core image
+prompt. Right. And here's our core image here. So this is AI. Right. That's NanoBanana taking
+our model and then taking our product and now she's holding the product. Right. And this is
+all automated. Right. So an AI agent is going to write this prompt. Okay. Now once you approve that
+prompt and I'll show you how to do this it's going to generate that core image. Now once you're
+happy with that core image what's going to happen next is it's going to generate this contact sheet.
+And so this contact sheet is basically our model with the product in different poses in different
+angles. And we're going to use this to help generate our video scene by scene. And once
+you approve that contact sheet in Airtable we can move into the scenes tab. And now what this is
+doing is it's taking the start frame and the end frame. And what this is doing is it's extracting
+that contact sheet to get the start frame and end frame for each part of that contact sheet. Right.
+So this is the first image and then this is the end image. And then we're taking that end image
+as the first image and then using this next image as the end frame. Right. So we're going from
+one image to the next using each
+one as the start and end until we get to this final scene. Now this is all automated inside of
+N8N. Now immediately after these frames are generated what we're going to do is pass this
+into a video model. And you can see this video column here. So the video model is going to take
+that start frame. It's going to take the end frame and create a quick video. So let me just show you
+an example here. So this is a five second video. Again it's going to take the beginning frame
+and kind of do some kind of
+transition or animation and hopefully end with that end frame. And you can see the
+end frame is over here. So we're going to do this video process for all of these start and
+end frames. Right. All of these scenes. And then what we're going to do is take these videos and
+kind of mash them together. Speed it up a little bit. Use a tool to put kind of different angles
+on it. And then toss it into CapCut to create the final video. And all of this is running through
+this N8N automation.
+Over here which basically has one, two, three, four different steps. Right. And these four steps
+are all triggered along the Airtable interface. So don't worry we'll talk about setting up the
+Airtable and N8N later. Now before we continue I want to give a shout out to Willy Falloon here.
+So I first saw this on Twitter and he published this guide on contact sheet
+prompting. Now he did this entirely manually but the technique and some of the prompts,
+I definitely borrowed from him and we're actually going to use his tool at the end as well to kind of
+stitch this together. So definitely shout out to Willy here. All right. So let's start by filling
+out the form together now. So you want to begin by giving it a project name. So for this example
+we're going to use the road lip balm by Haley Bieber. So let's give it that project name. Then
+you're going to want assuming you want to have a character in this video you want to upload an image
+of a person whether it's a real person that you own the rights to that image or it's an AI generated
+version of a character. Right. So if I go into my Higgs field here you can see I've generated
+a couple of images here that I would want to use. So I kind of like the one all the way on
+the right. So I'll just save this image to my desktop here and then I'll come back into Airtable
+and upload that image in this field right here. All right. So you can see my character is now
+uploaded. I've got my project name. All right. So again I mentioned the next field is definitely
+a product image. So if you're an apparel brand you can definitely upload an article of clothing
+that you want your model to wear. In this example it doesn't really matter. So I'm going to leave
+that blank. And then the final field we need here is a product image. So what image do you
+want your model to be displaying. So I found this road lip balm on their website. So again
+I'm just going to download this and then upload it into Airtable. All right. So you can see that
+product come in. So let's upload this file. All right. So this is our project. Let's review it.
+Before we submit. So again we've got our project name. We've got the image of our character
+and we've got the image of the lip balm. Now I'm going to come in here and hit create.
+And when I submit that job what's going to happen is it's going to trigger
+an 8n to start that first workflow. So you can see it's running right now.
+And what it's going to do is generate a prompt for nano banana to create an image of our model
+holding that product right. So that's running in the background. And when that's done what's going
+to come into Airtable is the prompt itself. So we can see that come in right now. Let's make this
+a little bit bigger. So you can see we've got our product name which is the lip balm. We've got
+the character image the product image the prompt itself. We can approve the prompt from here. And
+now we have the status which is saying hey your prompt is ready for review. And so again n8n and
+our A.I. agent on the back end let me show you what that looks like. So I'm going to go ahead and
+me just zoom in a little bit is actually taking this image and then this image and then based on
+that it's going to generate a prompt for again where the model is going to hold that product so
+you can come in here and kind of see the result where it's saying she holds the soft bubble gum
+pink road peptide tube okay now the cool thing about this is you can come in here and edit this
+prompt if you want this field is completely editable if you want to make changes to this
+prompt go ahead and do it i'm going to leave it as is and when you're happy with the prompt which
+again is going to create a separate image of her holding the product you can come in here and just
+click on approve prompt now what that is going to do is trigger the next part of our automation and
+so you can see that one is running right now so when we come into n8n we can see what this part
+of the automation is doing it's going to generate the core image right so again it's taking what we
+submitted with the product
+and the model and it's going to use nano banana to combine that into a core image of her holding
+the product and now going back to air table in our approve prompt page you can see that entry has
+now gone away because we approved it right so this has a filter where it's only going to show
+ones that need your approval and so when this n8n automation finishes up which it just did
+we can go back into this new page which is approve core image and so we can click into this
+image and we can see that we have a new page and we can go back into this new page and we can
+look at that so that's all nano banana it's taking that reference image it's taking the
+reference product it's using our prompt and now we've got a really nice base image of her holding
+that lip balm all right so we have our core image here now the next step is it's going to generate
+the contact sheet now again the contact sheet is something like this where it's a three by what is
+this three by two we've got six images here of the model holding the product at different angles
+right so when we come back to air table when we approve this core image it's going to kick off
+the next automation to generate the actual contact sheet so i can come in here i can click on that
+check box now i can go back so you can see that disappear because now it's approved
+and hopefully when i go back into n8n and i go into the executions all right so i can see now
+that third workflow is kicked off right so that's right now and i can go back into the next automation
+running now and again what this workflow is is it's going to generate the contact sheet so it's
+going to take our core image of the model with the product and then generate that three by two
+contact sheet all right so we can see that contact sheet coming in right now pretty quick
+there with file ai and nano banana all right so at this stage again we've got our project name
+here's the core image that we used and now when i open this up we've got our contact sheet which
+for a one shot is really going to be a three by two contact sheet so we're going to be able to
+show you that it's a really good image really good okay so we're going to be able to see it
+really good right so here she is she's got the lip balm she's putting on her lips she's holding
+it out she's got a side view we've got a close-up we've got her holding it like that really good
+stuff here okay so this is the final contact sheet and so i'm happy with this by the way i'll
+show you after this if you want to rerun something right if you're not happy with the prompt or
+you're not happy with the core image we can kind of go back into the data uncheck the box and and
+rerun it again but for the purposes of time let's say we run another one again if we want to run a
+notepad image right and we also want to run another one in the same way so that we have a
+if we've got the ال and we need to start running another one in the same way as well right
+just say you know this contact sheet looks pretty good to me so we're going to keep going all right
+so this is kind of the last approval step so when i approve this contact sheet it's going to run a
+longer automation here and an 8n that's kind of going to extract each one of these frames with
+nano banana one by one and then use each kind of set as i talked about earlier as a beginning
+image and an end image in our ai video model so we're doing that all in one run so it's going to
+take a little bit longer so you can see this run is longer right so we're extracting the frame here
+and then we're generating multiple videos with those frames so just know when you run this step
+it's going to take uh definitely longer than it has been taking so let me click on approve
+contact sheet and that should disappear from air table all right so when we check in on
+any of these frames we're going to see that the image is going to be longer than it has been
+so when we check in on any of these frames we're going to see that the image is going to be longer
+and we can see that's running in the background so let's pause while that runs all right that
+actually finished up much quicker than i thought so again we're using cling video through file ai
+to create five different videos using the start and end frame so if we come back into air table
+and i'm in all projects and you can see now there's a video
+column here and if you open these up you can see let me just play it
+so again it's taking that start frame and it's kind of animating the video based on our prompts
+now just a quick heads up the way that these are getting stored in air table is kind of in reverse
+order just a heads up right if we look at our contact sheet we can see the first image is of
+her holding it up to her lip but she's not like really zoomed in in that video at least the way
+that it comes into my air table is actually the last video so it's piping in in kind of reverse
+order just to make sure that it's not like the way that it comes into my air table
+just to make sure that it's not like the way that it comes into my air table just to make sure that
+a fair heads up there but we do have our five videos and we can play these and again they're
+kind of animating her and this is all based on the prompt that we'll talk about but these videos look
+pretty good so that's in the interface view it's probably actually easier to view this output in
+the actual data table of air table right so we've got our projects table and then we've got our
+scenes table so if you go into scenes it actually is much easier to kind of view this side by side
+and it does generate a lot of data so if you go into scenes it actually is much easier to kind of
+view this side by side and it does generate a lot of data so if you go into scenes it actually is much easier to kind of
+in order over here so definitely use the scenes table right so let's focus on the road one so
+this is the start frame that we used and then this is the end frame and again this is coming
+from that contact sheet now when i play that video there she is holding the lipstick
+and the last scene is her of her kind of looking forward so this is in the proper order again it's
+probably easier to view it in this scenes section or the scene part of the table so
+all right so we have our five videos now we need to actually kind of put this together
+into a final video so this is the manual part of the automation so what you want to do is open up
+these videos that are in air table and you can download them to your desktop like this so let me
+just download these i would probably rename these in the correct order that you want so you don't
+get confused but let me download these to my computer and then we'll come back all right
+so i've got the five videos saved to my desktop but how do we stitch it together in a way that does
+that kind of like curvy motion so coming back to our buddy willie here where we got kind of this
+this concept from he actually created a tool to stitch these together so i will try to leave a
+link below this inside the community but it's this kind of easy peasy tool if you click this
+app right here this allows you to upload those five videos and kind of stitch them together so
+let me show you how that works all right so i'm uploading my five videos right here and you can
+see why we want to rename them because even though i selected them in order it did not come
+in order so the first one is correct but this is the second one and i'll just say it's a little
+wonky trying to drag and drop all right so i have the first one the second one let's do the third
+one the the ui on this is is not perfect but it's a free tool so let me try to drag that one all
+right i think i finally got it just to be
+aware it's it's a little wonky trying to drag these but again make sure they're in order
+so i have a one oh two oh three oh four and oh five now i'm going to finalize and stitch
+and i'll show you the output all right so you can see that finish up over here now it does shorten
+the video i'm actually not sure how it's doing that because we had five five second clips and
+you can see it shortened it to seven seconds at the bottom now there are some different settings
+down here that i'm going to show you how to do that so i'm going to go ahead and i'm going to
+make sure that i'm not going to lie i'm keeping this on default you can see he's got a whole bunch
+of settings here if you want to play around with those have at it i'm going to keep it exactly as
+it so you can preview your video like this so you can see how it's kind of doing the cool camera
+angles and the models kind of shifting around i mean honestly that was one pass that we did this
+from beginning to end i think that looks really really good but again if you want to play with
+those settings have at it you can do it in the drop down at the top which is right here and then
+over here i'm leaving it as is so next what i do is just download that so now this is going to be
+the final video and i'm just going to show you what i did in cap cut to bring in a little bit
+of music as well all right so listen i'm not a video editor by any stretch but i've got this
+inside of cap cut all right i'm just going to drag it onto the canvas over here and for the
+ratio i'm going to put mine at 16 by 9 now listen you can just play this as is you can speed it up
+a little bit if you want
+but i did want to try to add some music to this clip so here's how i came to the music that i had
+in my grooms video so we got music totally up to you i just want to show you what i did so in willie's
+video or excuse me in willie's blog post he embedded a couple of videos although the first
+one's not working right so if i play this
+right he's got some music go now i wanted to create similar music so i thought why not use
+ai to do it so here's what i did i downloaded this from willie's blog so downloaded that video
+then i went into gemini i uploaded the video and i said please analyze the sound in this video i
+want to recreate a similar sound in suno ai please give me a prompt for suno ai and i'll
+explain what that is in a second so gemini kind of analyzes it and then gives me three different
+prompts okay so i went with this one now suno ai if you're not familiar with suno ai it's a
+don't know is an ai music tool right you give it a prompt and it generates these sounds now i have
+a free account i don't pay for this but what i did is i took this prompt i went into suno ai in
+my free account and i didn't tweak it or anything i'm not a music person at all i posted the song
+description i clicked on create i think twice and it gave me i don't know a lot of options some
+wanted me to upgrade i'm honestly not sure how this works
+so i think i took one of the first ones so we can play some of these
+right i mean that's pretty much spot on and then from here again entirely for free you can come in
+and download the mp3 file all right so once i had that mp3 file i went back into cap cut and
+then i imported it right so now i've got my mp3 file again i am a horrible video editor if you can
+even call me that so you can see that i've got my mp3 file and i've got my mp3 file and i've got my
+mp3 file you guys are probably much more skilled in that so i came to the end of that file i
+clipped it all right so now we've got our seven second generation we've got the music clip in
+there let's play the final video all right pretty good all right so that's the overview
+that's the run through uh inside of school below this i'm going to show you setting up an 8n
+setting up
+air table setting up fal ai but i hope you enjoyed this one

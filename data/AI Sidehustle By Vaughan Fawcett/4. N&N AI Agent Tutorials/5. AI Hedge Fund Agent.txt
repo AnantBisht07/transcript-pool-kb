@@ -1,0 +1,417 @@
+# language=en
+# probability=0.9976
+
+today i have got the best ai agent i've ever built i'm going to show you exactly how to build this
+thing from scratch with no experience or if you just want to you know cheat your way to success
+and you can't be bothered building this i'll leave the link to my school community below where you
+can get the full downloadable json file which you can literally just download and plug and play this
+thing but for everyone wants to stick around and know how to build this thing you're going to see
+exactly how i built this from the beginning till the end and i'm going to warn you now get your
+coffee because this thing is hefty you're only going to want to run this thing like once or twice
+a day because it uses so much data and so many tokens tokens being the amount of information you
+get from chat gbt's api which is just like basically how we connect it to nan but sit back
+relax and let's test this thing out so first off i'm going to give you a quick demo of how this
+thing works and then i'm going to show you how to build it so i'm going to let this thing run in
+the background because it does take around two to three minutes to run in total but basically how
+it works it works from a telegram trigger so
+first of all all you do on telegram is you go to telegram slash botfather so if you go to the top
+here just close these off and but if you literally search in the search bar at top of telegram
+botfather slash it's going to open up the botfather chat where you can create your own
+telegram bot i'm not going to go over it in this because the video will be too long and it's super
+simple it's just going to run you through some steps you're literally going to name the bot
+you're going to get an api key from it and then you can get going with this thing but
+i built this telegram bot here and it's going to give us
+the full analysis so we're going to execute the workflow here and then we're going to go to telegram
+and what we're going to do is we can import any symbol that we want so for example you're looking
+at tesla stock we're looking at apple stock looking at video stock we can just literally
+put the stock symbol in and bear in mind don't type in tesla or apple you have to put the ticker
+like this so for tesla it's t-s-l-a but we're going to go with apple so let's go with a-a-p-l
+send and then we should see this thing running here so let's have a little look so what do we do here
+what it's doing here is first of all this first node what this does is it goes to polygon now
+polygon is it's like a market data so it gives you as it says here it's stock market data api it's
+free to make you know everything in this workflow is free pretty much apart from it uses a few open
+ai credits other than that you know it's fine it's not going to cost you much at all um but if
+we just go to polygon for some reason it won't load i think it's because it's using so much data
+in the background so i'll show you that in a minute when i'm setting it all up so i'm going to
+show you that in a minute when i'm setting it all up but basically this one what this does it goes
+and grabs market data from polygon the second one goes and grabs um company information from the
+tickers same from polygon a ticker is just like the you put the symbol in that's the ticker the
+ticker tells you like the price of the company and then this one grabs financial statements
+again from polygon and then there's one separate api and this is just for news articles so what
+this one does is it grabs any news articles for the last 24 hours again this is a completely
+free api i don't i don't want you paying for any of this stuff so let's go ahead and go ahead and
+these set the open ai one then all this node does here is this just merges these four pieces of data
+into one and then this runs it through our market intelligence hub which basically just puts it into
+one data set which this little code node here basically just formats the data so that these
+hedge fund manager agents which are going to go over now can actually read this data so
+what we've done is we've programmed the trading strategy of steven cohan cohen so you say it
+it was like one of the best hedge fund managers in the world we've got charlie
+munger and obviously warren buffett they work together and then we've got the bill ackman one
+and we've got ray dalio these are all like the best hedge fund managers in the world
+and these all have the personality of that person and they use the trading strategy and the trading
+style of that person as well now this is definitely overkill this uses so much information
+that i had to put these weight nodes in here and just so it doesn't like max out the limit of open
+ai but honestly this thing is so cool and yeah i hope you guys enjoy it you could just run this
+one of these agents but for some reason just to be fancy he's trying to be cool
+i went for five then what it does then again because you've got multiple data sets all we
+need to do is merge that back into one so you merge it into one this code just formats it for
+the risk management so then we have a further agent this one just basically gives us like a
+risk assessment on the trade tells us whether it's safe or not to enter and because telegram has a
+usage limit we actually have to split the message up into four parts so it gives us first off a
+then it goes into part one part two and part three so yeah as you can see it's still running
+in the background it's only going onto the c comb once you can see how big this thing and how much
+data it's actually processing so i think the answers are pretty cool so i'll show you an
+example answer while we're waiting so this is from a run i did yesterday and i have actually
+fixed this since because it's in reverse order the summaries come last but it'll say hedge fund
+analysis tesla investment committee five legendary investors analysis state complete it then goes on
+here and it gives you the sort of analysis from each agent and what that what their take is on it
+essentially so you can see charlie munger and warren buffett took the same sort of seventh risk
+rating on it and ray dalio selective allocate medium risk advocates three to six percent
+allocation so this is super cool this is i've done so much work i've actually been pulling my
+hair out for the last two days building all that information and i'm happy to share this with you
+in the next video so thanks for watching and i'll see you guys in the next video bye bye
+this thing for you guys so i really hope you enjoy it um and have some fun with this thing as i said
+don't run it too much because you know it uses a lot of data so it's still running so you know
+we're just going to get straight into the build instead of waiting for this but you know you
+obviously will see that it's complete because you'll receive a telegram message so we're just
+going to start this from scratch so the first thing we need to do is a telegram trigger and
+now this can be any trigger that you want and to be honest it would make more sense to have a web
+hook trigger a web hook trigger is where we can just build we can use something like you know
+claude code or lovable to build a simple landing page front end for so when you type a message on
+that front end you could say it's a lovable build me a chat interface when i give the the symbol in
+for the trade i want you to respond and then this would trigger the web hook but we're using telegram
+just for simplicity because i did come into a few errors with the web hook version so i'm just
+going to do on message as the trigger and then you all you need to do here is put your telegram
+credentials in so you're going to press this edit here you're going to put your api
+key in here and then obviously just going to put the same base url which is api.telegram.org
+then that's all set up and make sure you've got this as trigger on message we'll leave that as it
+is the next one we need to add four http requests now for three of these they are all the same we
+use polygon so we can copy and paste these but we're going to change a few things in them but
+to get the polygon api you just need to go to polygon.io create api key and then you're going
+to create an account if you don't have one already and then you're just going to get this
+api key and we're going to use this in a second so you've got your api key from polygon so next
+we're going to add the http request so it gives a http request we're going to do it as get and
+then we're going to put the url in for polygon and you know feel free to copy and paste this it
+isn't a template inside my school community port you just want to screenshot this and put this in
+this is exactly what we're going to put in here so we've just got this url which is the url for
+polygon and then json message so what this is doing this field is grabbing the message that
+we're grabbing and then this is just a date range which is telling you you know what date this just
+gives it a unique identifier essentially as you can see down here it's giving you with the filled
+in sort of data below so ticker so this would say apple or tesla whatever you put in and then we've
+got the date range so it's just a one day date range and then we need to grab some query parameters
+so query parameters you know i don't want to over complicate this because everyone on youtube is
+like talks in this technical slang but query parameters are just essentially what it's
+looking for and what it's grabbing from that website and for this all we're grabbing is the
+api key because this url already tells this part of the agent what to get from polygon so it's
+saying you know go and look at the ticker symbol that's what you want to grab so the only thing we
+would normally if it didn't say that then we would put you know ticker in here and then we
+put you know we drag the json here for apple into here but we don't need to do that the url already
+does that so all we need to add here is api key so you're going to put api key and then you're
+going to put your api key in here which you're going to grab from polygon which we have at the
+bottom here you should probably blur this out but this is your api key here i'm not going to show you
+my api key so you know i made that mistake before and everyone run it up but you from your polygon
+dashboard you'll be able to see your api key there say like frost booth next to it put that
+in there and then that's all you need to do i'm going to rename this one daily market data
+then we're just going to back out of that one and we can just copy and paste this three times now so
+let's just paste this three times and then we can just go in this one and this one is going to be
+called company fundamentals and then we can get rid of all this json here we don't need it except
+this where it says message text we're going to leave that and we might need to change this and
+actually import the actual message when we test this workflow but we're going to copy this bit
+and then we're going to delete it um it's important that we copy that because we need it for this bit
+here so i'm going to add one more query parameter we want to go and find the ticket so we're going
+to put ticker and then we're going to put this bit and then we're going to delete it and then we're
+going to put this json.message.text in here and then we need to also make sure that the response
+is formatted as json so we can change this this is just a bit of overkill but it's just to make
+sure all the data runs correctly through the workflow and let's go back to the market data
+one and just make sure we have formatted this so go to this add option at the bottom response
+then we're going to go to json and the reason we're doing this is you know don't let this run
+over your head and be too technical this is just so that all the same type of data is coming through
+the workflow because if we're sending this to the workflow we're going to have to do a little bit
+of text at one point html at one point json at another point and this is going to get confused
+it's going to break somewhere along the line so you just need to make sure that all the data is
+nice and neat essentially so let's connect this one up then we're going to go to the next one
+and this one is going to be called company financials and this time we're going to change
+this we're going to get rid of that and we're going to paste this url so feel free it's just
+the same url as the other ones but instead at the end it says financials because we want it
+to grab the financial data this time and then again we need to add one more query where it says
+ticker and then we're going to put the value json and then we're going to copy and paste this value
+in which is just json.message.txt and you're probably thinking you know how did i know how
+to put this in this this will come up automatically in this section when we do a test run which we'll
+do in a second and we can fix this we can literally just drag this over but i knew how to
+put this here not because i'm a genius but because i've already built this workflow so that's i know
+it's here essentially um but then we just one last step we need to go to response and then
+we're going to go down to change this from to json and then we've got just one more for this section
+so we're going to grab news so we're going to grab any news articles from the last 24 hours
+and this is going to help us get a market sentiment and sentiment meaning you know what's
+the vibe right now what's going on with this symbol or with this stock or with this currency
+pair so we're going to do one more http request we're going to do get and this time we're going
+to go to this website it's called
+newsapi.org and as you can see it is completely free again i want you to only use things that are
+free the only thing that's not free and it's like micro pennies is when we're making api calls to
+open ai at the other part of the agent that's for the actual agent bit but for any news got
+articles anything like that i want it all to be free so i'm going to create an account with
+these guys going to get your api key and then we're going to use that in a second and then
+the url you're going to use for this one so let's just rename it is newsapi.org
+b2 slash everything feel free to pause this copy and paste this i'm going to change this to news
+and sentiment and then we're going to need to send some query parameters so query as again
+as i said just to keep it simple i don't want this going over your head because never someone
+mentioned parameters and query sounds too technical but query is just what we want to actually grab
+from that website what we're actually looking for from that website if you can imagine it's what
+we're querying what question are we asking essentially that's the best way i could probably
+explain it in simple terms but the first thing we're going to do is we're going to go ahead and
+do is we're going to put api but this time it has a capital k it's just the way that this specific
+website spells it and then we're going to put the value in so from the news api website that you
+just signed up to i'm going to copy and paste this api key in here and so i'm just going to put
+your api key and then we're going to add another parameter which is going to be q which can be
+query and then you're just going to copy and paste this in which is the message so this is the message
+we sent on telegram and then we just got this extra bit just for a little bit of clarification
+if anything
+you know it's definitely overkill i think the message is enough and then the last one this is
+just to tell it you know when we need the documents from so we want the documents from the last 24
+hours so we're going to put from as the name and then you're going to copy and paste this value so
+pause again take a screenshot if you want it's just basically saying take the the any news
+documents from today and it's going to format it in year month date now i'm not going to test this
+because you know it's already running i know it works um but we need to delete this connection
+and make sure that it's connected here
+so i'm
+quickly going to put my actual api keys in um so we can test it together just to make sure because
+we want to test each section to make sure it's working so we can pick up any errors before it
+happens essentially and also just so you can see how big and how much data this thing is actually
+taking this thing is still going and i want to make it clear to you guys that you know you're
+not going to get an answer from a hedge fund in seconds so don't expect it from this ai agent in
+seconds because it is really analyzing so much data to make sure it's giving you a highly highly
+researched portfolio decision back to you so we're going to put this in here and then we're going to
+execute this let's try this out um and that's because we've got an error that's because this
+is the wrong telegram account so we're going to put this as the right telegram account so we're
+going to open telegram i'm just going to test this trigger here and we can see it's triggered
+but we have one error so i know what the error was i just typed my api key in wrong so let's just
+try it one more time there's some sort of error here so we had an error inside the company
+fundamentals so this url was wrong i just missed the s off the end so just replace that so that
+is the correct url and just took my api key in which i'm going to put back in a second so that's
+working i'm going to execute this one that's working so we're going to go back and then we're
+going to do the last one which is the news api let's go and press execute step and they are all
+working so that's perfect now we can move on to the next bit so now we need to add a merge though
+because obviously we've got four different sets of data coming through here so we need to put this
+into one data set and then next we're just going to add a merge node so we're going to press merge
+and we're going to merge four outputs
+on because there's four different dates always coming in and press four and then we're just
+going to connect these all up to this thing like this so it's going to be one and by the way guys
+you know if you are a wiz with nam which you know i consider myself pretty good at this thing but
+there's always you know ways i can improve please drop in the comments if there's a better way to
+build this if you think you can build this more efficiently please let me know i'm always open
+to feedback but this is the way i i managed to do it managed to get this thing running
+um so yeah and then we're going to add another node called aggregate so we're just going to
+all items into a single data list connect that i'm going to rename this market intelligence hub
+then we're going to add our first little code node here so don't be getting scared because it's code
+these actually are so useful inside now everyone's scared of code and nam but this is actually one
+of the most powerful nodes because you can just get chat gpt to write the code anyways it's not
+even scary and this fixes so many things it eliminates the need for so many other nodes
+when you just get this little node code node and then all the code that we're just going to put in
+here and i use chat gpt to write this it basically
+just formats the data so that it can be read by the agents easily because right now we've got like
+probably like i don't know each of these probably has like seven different or ten different news
+articles and then this has like five different news reports five different financial reports
+so we've got all these pieces of data we just need to put it into a nice neat way that the
+agents can actually read properly so again um i'll just click into this code node feel free
+to screenshot this so i'll go from this line to this line and then go from 50 and then that's the
+end of it so feel free to screenshot that again if you just want this pre-built template it will be
+in my school community and i'll be doing weekly live course showing you how to build things like
+this cool things things are actually useful there's so many people i'm not going to shout
+on aims they hurt that makes stuff over complicated for no reason literally just
+trying to get people confused so you know hopefully i try and be simple with these
+things this is not a simple build but i'm trying to explain it as simply as i can for you guys
+because i'm just like you you know even a few months ago i was struggling to build these things
+and now i can build these things pretty easily and a little tip for you claude claude is really
+good at laying these out for you step by step but i'm going off topic so let's jump back in to now
+just so we don't overload these agents which we're going to add in a second we are going to
+add the agents next but we need to add weight nodes so we need to add weight and we're going
+to copy and paste this five times because we have five different agents this thing has finally
+complete by the way it took about five minutes probably more um but as you can see it's working
+so i'm not selling you something it doesn't work
+we're going to add this first one as so there's five agents we only need four weights because one
+of them is going to start immediately so the first one's going to be 15 seconds and we're
+going to delete this connection here and then we're going to copy and paste control v control
+c this one's going to be 25 seconds it's going to be like 10 seconds between them 25.00 and then
+we're going to copy and paste this one's going to be 35 and then we're going to have one more which
+is going to be 45. and the only reason why we're doing this is not to over complicate things it's
+just because we are dealing with so much data this is an actual
+hedge fund data process inside n8n all in one go in a few minutes so we need to give it a break
+otherwise you're just going to hit the token limit for open ai and this can break everything so we
+just need to add some waiting time just we don't hit that limit all at once so i'm going to connect
+this here and now we get to the fun bit we're actually going to add our agents in so the first
+agent doesn't need to be connected to this weight thing but we're going to add the stephen cohen
+agent so stephen cohen is like he's this guy stephen
+cohen so he's a hedge fund manager he's also the owner of the new york mets i believe this guy he
+has got a little insider trading thing i didn't actually see that but i mean are we really looking
+to the ethics it's just a just a bot just an ai trading bot so the next node we're going to add
+is ai then we go to ai agent i'm going to do define below and i've already wrote these prompts
+for you so you don't need to so i'll put these in a google doc for you actually yeah i'll put these
+instead of you screenshotting i'll even put actually you know what i'm going to do for you
+i'm going to put you the code node ones in for you as well so i'll put them below this video
+but for now i'm just going to open this up for you so you can see so this is the user message
+and this is coming up red because they haven't actually got any data yet and then we're going
+to add a system prompt as well which is going to be the actual personality for this thing and you
+might be thinking you know this seems kind of vague i've tested this out with huge long prompts
+with in detailed explanation of steve cohen's trading strategy and it's just too much information
+this actually is using llms which use an open ai so it has access to his strategy already and
+go and use chat gbt to figure out what his strategy is so we don't need to specify it all
+inside the agent as long as we tell it who it is it knows how to act essentially so we're going to
+have the system prompt so this is what you are steve cohen focusing on multi-strategy investing
+with emphasis on information edge rapid execution for skating risk management thinking like a trader
+who combines deep research with opportunity opportunistic timing and advanced risk
+management and then that is it so we've got the first one we've got the second one we've got the
+largest risk management strategy we've got the largest risk management strategy we've got the largest risk
+risk management strategy we've got the largest risk management strategy we've got the largest risk
+just going to connect this one directly to the code node so this one can go i'm going to put this
+over here so i know that's a little bit confusing probably should have moved these down and then we
+are going to give this a chat model so what i found actually works best for this one just because
+if we go any higher than 4.1 mini it's just using too much of a context window too many tokens so
+we're just going to leave it as 4.1 mini i'd only recommend running this thing once a day honestly
+it's so much information we're then going to give it a simple memory so it's going to go simple
+context window with five it's fine and then we're going to add the next agent so we're going to go
+plus agent ai agent i'm going to define below this one's going to be our charlie munger agent so this
+is the user prompt we're using again i'll leave this in the google dot below the video and because
+i'm a nice guy i'm going to switch this to expression and let's just make sure we did
+actually put the other one as expression as well yep so that one's expression and then we're going
+to rename this agent as well steve cohen which i forgot then we're going to rename this one
+tracer
+charlie munger and again we're going to have to give this a chat model so we're just going to go
+with open ai we're going to go with the 4.1 mini again simple memory i wish there was a neater way
+to do and we will need to fix this memory id and later on when we do run the workflow so we can
+just drag basically anything so we can drag the json text so what telegram drags through we can
+just drag into here as the key doesn't really matter you know you can drag anything into this
+box pretty much as long as it's the same information that's running through the agent
+so i'm going to do this we're going to connect it to the first weight node here so that's
+connect this up and then we're going to clean this up a little bit because this is looking
+pretty messy for a workflow i know everyone likes to put more neat i'm going to add another agent
+this one's going to be the warren buffett agent it's going to define below again well actually
+before we do that we need to go back to charlie munger and we need to add a system prompt so
+i'm going to add system message we're going to get rid of this helpful assistant i'm going to
+tell it that you are charlie munger applying multi-disciplinary mental models contrary analysis
+investment decisions
+be skeptical so that's charlie munger and then we're going to get warren buffett so let's rename
+this one warren buffett and then again don't worry about these i'll leave these in the google doc for
+you and we'll just give you a quick look at what it looks like i'm warren buffett investment agent
+your task you're warren buffett and analyzing investment opportunities focusing on margin of
+safety long-term growth prospects intrinsic value versus current price etc etc basically just
+his trading strategy program this sort of prompt then we need to add a system message so you are
+going to use the oracle of omaha focus on long-term value investing with the emphasis on business
+quality competitive modes intrinsic value calculations and this was actually one of the
+first books i ever read on trading was security analysis which warren buffett reckons i do not
+recommend it's about this thick and it's wrote in language from like the 1920s i tried reading
+this when i was like 13. didn't really take too much in from it but you know at least it's like i
+could say that i read it so let's click out this one and everyone's going to think i'm an absolute
+now my sister sold my ps3 yeah one day i come home from school and she said if you don't move
+out my room i'm going to sell it and she did um so fair play i read books from then on but let's
+give this thing a brain so again we're going to use the chat gbt 40 mini 4.1 mini sorry give it
+a memory simple memory and this is just a pretty repetitive task at this point we're just adding
+all the agents so now we're going to add another hedge fund manager this one is going to be the
+bill ackman and then we do define below put bill ackman's prompt in here make sure it's on
+expression you are bill ackman his role is philosophy this is in markdown by the way you
+can just get chat gbt to write it in markdown it's just a way of writing instructions a little bit
+easier for an ai to understand then again i'm going to add the system prompt system message
+and this is just where we give it its personality so we're going to go you are bill ackman focus
+on activists invest in high conviction positions catalyst driven let's give it a brain give it a
+memory simple memory and also because we are connecting our open ai account to this to use
+the agent so we go to settings you will
+you will need to go to settings you will need to go to settings you will need to go to settings
+you need to have your open ai api key to do this so in order to use chat gbt you have to have your
+credentials your account here so all you need to do that is you press edit here you're going to put
+your api in here you can get this at platform.openai is it yeah so it's platform.openai.com
+so it's not loading for some reason i think because we've got so many tabs open right now
+and i'm recording but you can get your api key you just go to the settings search api key get
+your api key and you can connect your account but i'm assuming if you're building this thing
+you've probably got a little bit of it so
+experience your account's probably connected so i'm not going to go into that super simple to do
+you just drop your api key in and you're connected but i just thought i'd mention that make sure
+you've got some credit on your open ai account as well i think i've got like ten dollars on there
+but that's been enough to test this thing multiple times i still it's only used a couple
+you know pennies i think probably like 10 20p to test this thing yeah but i just wanted to mention
+this thing you know make sure you've got some credit on your account that's the url you're
+going to use and then obviously your own api key but make sure you've got like you know ten dollars
+on it it's not going to use ten dollars but that's you know what i've had on my account for
+months and that's been well enough to test you know 10 20 30 different agents and i've still got
+like nine pounds 60 on it so it's only used a couple pence so yeah that's the bill like my
+agent let's connect it to the third one and then we've got one more agent which is the ray dalio
+agent defined below i'm going to call this ray dalio so it just again just goes over his role
+as forcibly his investment strategy i'm going to add the system message and the system message
+every time just basically gives it its personality so your ray dalio focuses on macro analysis
+systematic investing risk priority approaches and that's it so for the
+agents we are oh oh he's over here so yeah we're just going to give him a brain i'm not i'm just
+going to skip this bit because you've seen me do it four times we're going to give it a brain and
+a memory and now we have all our agents now what we need to do is again we need to grab one of
+these merge nodes and merge all this data back together going to add merge we're going to go
+with we have five inputs so we're going to back and where is it going oh it's over here and then
+we're just going to connect these up one by one so and again as i've said this is complete overkill
+you don't need to do this many agents you could even do this with just one agent and you're going
+to get an amazing answer still so they are all connected now to the merge node and then we're
+going to add another code node now this is just to format the data properly now we could add another
+aggregate but the code node works a lot better so i'll leave this in the google doc this basically
+just formats the data correctly for the risk assessment agent which comes next so we're going
+to add another agent this time it's going to be call it risk management and then we're just going
+to define below and this is the prompt we're going to use for risk management so you are the
+you receive investment recommendations from five legendary investors please sympathize the analysis
+so final portfolio decision blah blah blah gives you all the data stop loss profit targets risk
+management required this is what actually formats this data and gives you a portfolio or trade
+position to place we're then just going to give it a system message again and this just give it
+gives it its personality so you are chief risk officer and portfolio manager sympathizing input
+we're then going to add a chat model again so let's add a chat model i'm going to give it a
+chat model and then we're going to add a chat model and then we're going to add a chat model
+and then we're going to add a chat model and then we need to format data one more time so
+we need to add another code node and all this code node does is it breaks down the text because
+next what we're going to do is send this back to telegram but as i said telegram has like a
+4 000 character limit and don't worry we are nearly finished here um so all this is basically
+doing is saying send it in four parts you can send it summary then part one then part two then
+part three so that's all this node does so we could even rename this telegram message splitter
+so let's go to this we're going to go to telegram i'm going to go to send a text message to this one
+here and we're going to rename this one summary and then you will need to get your chat id so
+once we test this thing once you run it you'll have a chat id here and your chat id you can get
+from inside your telegram chart and then the text here would just be the text that comes through
+there so we're going to execute in a minute and test this thing and i will troubleshoot with you
+because you know bear in mind we will come across some issues when setting up so that's going to be
+a little bit more complicated but i'm going to just go ahead and paste this and call this part one
+part two part three and then we're just going to connect it up to this code node in order so
+somewhere you want to be at the top and then i'm going to add part two and part three and this
+thing is complete so now let's test it and troubleshoot this thing so let's execute workflow
+we're going to come across an error which is the telegram error so we're just going to disconnect
+this for now here and let's try it again we have an error so please resolve let's find out where
+the error is coming from
+so it's coming from these nodes here so let's disconnect these for now we connect this code
+node i'm going to try it again okay so now we're going to test it on telegram so let's try it with
+a symbol t s l a i'm going to send this thing's running i'm going to give it a minute and then
+while this is actually running so once this is starting running we're going to connect these
+back up so that we're going to have some data pull through to them but for some reason i found
+okay so we're going to fix this error so i did mention before we would come into the memory error
+so all this is essentially is we need a unique identifier so a unique identifier is
+one piece of information pulled through to the agent that unifies it with the memory so it could
+be like a piece of data like text like someone's name so it goes name name so we've got the same
+name in the agent the same name in the memory here so we're going to go i'm going to drag some data
+so we're going to execute this previous one we're going to do define below and we're going to use a
+key from the agent so let's see what this agent corrects like if we want to use it as a well quelle
+agent pulled in and so i've just run it again because the data wasn't pulling through so we
+can see now so we're just going to grab a piece of data from here so let's go to json and we're
+going to use this symbol here so we can use json slash symbol and so i'm just going to drag this
+in here and i'm just going to just for the purpose of copy and pasting it it's going to copy and
+paste this like that i'm going to delete it out of here go back to the memory and this is just so
+we've got some piece of information that's the same as in the memory and then we can just do
+this for all of these as well so this will fix this issue it's going to put symbol again so this
+doesn't exist so we're going to do define below the symbol we're going to do this for all the
+agents this is the complete build and once you know these have gone green we can connect these
+back up like this and then the only thing we're going to drag in from this is the data that's
+going to come through to this code node i'm not going to leave you waiting because this takes
+minutes to run but basically in this section it's going to say summary in json it's going to say
+part one part two part three so all we would
+need to do here is we'd go into these we'd obviously put the chat id that drag through
+from here so we'd go to telegram find the chat id numbers that come up in your chat and it will
+also have summary part one part two so i'm just going to drag summary into the summary here and
+then we're going to drag you know part one into part one into the text here and i'm going to do
+that for all these and then i promise you this thing will work but i'm not going to let you wait
+all this time for this to go through all these um but for example let's just see if it's dragged
+as simple as that you know i'm going to cut the video there because you know you're going all day
+but the only issues you're going to come across are the key in the memory not being the same and
+then obviously you need to make sure your chat id here is the same as your chat id for your trigger
+and make sure you drag from the code node summary into summary part one into part one part two into
+part three a part two and then part three and this thing will work so i hope you guys enjoyed
+this video and it's been a long one because this is a complex build but you know no one else on
+youtube has done this sort of build so i hope you guys enjoyed and see you guys in the next video.
+see you guys in the next one

@@ -1,0 +1,174 @@
+# language=en
+# probability=0.9990
+
+So what you're looking at right here are data transformation nodes.
+These types of nodes, and specifically the ones I have on the screen right now,
+are some of the most popular and commonly found nodes that you'll see in different workflows,
+especially ones that you try to build yourself.
+We're going to go through each of these nodes and show you guys kind of how they work,
+and you would use them, and just kind of the function of them and what they're supposed to do
+in the first place.
+If you have any questions about these, and trust me, all these can get a little complicated.
+Don't be afraid to DM me personally or post that in the community,
+but let's start with the very far left one right here, which is called a code node.
+This one says code in JavaScript. You could do code in Python, too,
+but basically this is a node that lets you insert custom code inside of your workflow,
+so you could do things that maybe otherwise you wouldn't be able,
+to do with the existing nodes that you might have at your disposal.
+Now, as you can see, there's a couple of things that we can do here.
+We have the mode that it runs in, which can be either once for all items,
+or run once for each item, which can vary depending on the type of workflow you're building, obviously.
+Then we have the actual coding language, which in this case, we can choose from two coding languages.
+We have JavaScript and Python.
+And then down here, we have the actual part where you're going to be writing the code.
+I'll expand this.
+So you can see it a little bit easier.
+And then one of the cool things about these nodes is that if you don't know how to code,
+because there are probably any of you watching this video who are saying to yourself,
+well, I don't know how to code.
+That's the reason I'm using it in the first place, right?
+Lucky for you, they have this tool called Ask AI,
+where you basically can have artificial intelligence write the code for you,
+which is pretty beneficial,
+especially if you're somebody who doesn't have a whole lot of code experience in the first place.
+This can be super helpful.
+Also, one of the other ways you can do this is by using something like ChatGPT, for example,
+or some other large language model or something like that, basically.
+But that's pretty much it for the code step.
+These, I haven't seen them used too, too often or sometimes used.
+If you really like true use case, I can think of these are basically if there's something that the NAN workflow can't do,
+that there is no need for.
+You need some really complicated, specific thing to be done.
+You write basically your inject some custom code into it by using this node right here.
+All right.
+Next up is going to be this guy, which is edit fields.
+We'll click into this one to show you what that looks like.
+This can get really, really useful if you're taking in a bunch of text info
+and you basically want to have that text info have like meaning or labels,
+you know, attached to that text info.
+That's kind of essentially what edit fields can do.
+If I take a look at this mode right here, we have manual mapping where we control what's being mapped to what.
+So let's say, you know, I have an input that sends in email information.
+I can control by clicking on that little box that I just clicked on right there.
+And then I can type in email and then the value will be email.
+And essentially what that will do is it will convert.
+You know, we let's say we have a form that says email,
+and then that will convert that email into an email string that you can use as JSON in the later part of your workflow.
+If that sounds confusing, don't you?
+I'll try to simplify it a little bit more for you guys.
+You guys can understand this a little better.
+But really, the best way to think about this one is to really just think of it as a labeling node, right?
+That it basically can take info that doesn't have labels or doesn't have information attached to it.
+And it can essentially put information.
+And labels and basically make it much easier to understand in the greater context of the workflow and potentially change kind of what it is, right?
+There's a couple of different options here.
+We have, you know, the string, which is typically anything text related.
+You have the number label, which is obviously anything with numbers, Boolean array, object and binary data, depending on what you're working with.
+One of the other things you can do, too, is you can add multiple fields that you can add names to.
+And you can change that name to anything you can think of.
+And then the value can be whatever the value you'd like it to be.
+That's basically it for edit fields.
+Next up here, we have date and time.
+This is just one example, by the way, of a bunch of different...
+Let's add a trigger really quick so we can actually get to that.
+This is just one example, date and time, of a bunch of different things that we can choose from.
+So, as you can see, we have add to a date.
+We have format a date.
+Get current date.
+Extract part of a date.
+A bunch of different options in terms of the date that we can make edits to inside of our workflow,
+where basically we can either add to a date, subtract from it, or format the date in a different way,
+depending on if that's what we need to do for the automation.
+This one, truthfully, I haven't really ever seen this in any workflow, but it does have its place.
+And I'm sure many of you out there who are building AI automations will find some useful way to interpret this and include this into your workflow.
+Now, next up, we have our filter.
+Now, this one I have seen used quite a bit in many different AI automations.
+And as the name pretty much tells us, this basically filters, right?
+It filters out info based on this little if, is, or is equal to statement that we can write out here for this.
+So, really, really easy example here is let's say we have a list of emails, right?
+We have a list of emails from our customers.
+And some of them have decided to opt out of our newsletter.
+So, they don't want to receive any more emails or any more marketing material from us as a business.
+We could say something like if opt is, and this does have to match whatever it is your input says.
+So, if, for example, you know, you have a list of confirmed emails, people that do still want to receive emails from you,
+and a list of people who don't want to receive those emails anymore.
+If the word that it's using is like, let's say, they are, not canceled necessarily, but we'll just say opt out, right?
+It needs to say that in the input in value.
+Those two specific fields need to match in order for this to work properly.
+Otherwise, it'll throw an error.
+So, let's say if it is an opt out, right?
+If opt out is equal, or rather, here, let's actually, sorry.
+So, sometimes it'll be a JSON, right?
+So, I'll throw a little dollar sign on there and write some fake JSON.
+JSON, the email address.
+If JSON email address is equal to opt out, then what it'll do is it'll filter that into removing that email from our customer list,
+thereby filtering to only people who actually want to receive our emails in the first place.
+This is just a really basic and not really kind of a clunky example,
+but it does give you an idea of how these filtered notes work
+and kind of how you can use them.
+In the greater context of your AI workflows.
+That's pretty much it, though, for filter.
+Now, next up, we have split out.
+Now, inside of the split out node, you can do a couple of different things here.
+But, once again, as the name suggests, this is for using any type of part of your workflow.
+If you want to split information in multiple different paths,
+so that way the info isn't just flowing through one centralized channel like it would normally in a regular workflow.
+As you can see here, you can pick.
+What types you want to split out.
+So typically you could throw like edit fields before this or some kind of input information to have info that you can pull from.
+And then it will actually pick those fields to split those fields into various different paths that you can do things with.
+And then also down here include you can include other fields if you choose to do that.
+But most people typically don't really mess with that too much.
+Very, very simple note here.
+Nothing too complicated, really.
+To note about that one.
+Now, next up, we have limit.
+Now, limit is interesting because this one can be very useful if you have a certain number of things coming through a AI automation that you just don't want to overwhelm yourself with.
+So I actually did a video on this recently where I had basically a workflow that was looking through my inbox, my email inbox.
+And it was looking at everything.
+I was looking at every single email and giving me a detailed report on what those emails said and how they worked.
+And it ended up I didn't put a limit on that automation.
+And it ended up like analyzing I think like 4,000 emails or something crazy like that.
+And you obviously don't want that, especially in a real-world working scenario where you have like an AI automation that you're working with a business.
+You don't want that.
+So I would highly recommend definitely including these inside of different automations.
+Where you're processing a ton of info or you have a ton of things that are going through the automation just to control the amount of stuff that your automation has to process.
+It makes it more efficient, faster, and it just makes it a better AI automation in general.
+Highly, highly recommend you use these limit nodes as they're very helpful in doing exactly that.
+All right.
+Now, next up here, this one, this is merge.
+This one, out of every single data transformation node we've covered, is merge.
+This is the one that I've seen the most used in almost every automation that I've built if there are multiple input sources.
+That's what you can kind of see right here, right?
+Input 1, input 2.
+And just to give you an example of kind of how that would look, you would basically just kind of connect it by dragging those connection lines like you would any other node.
+So pretty intuitive there, pretty easy to set up.
+But let's take a look inside this one.
+As the filter, not filter.
+As the actual node says.
+You're basically going to merge whatever.
+But let's go ahead and take a look inside of here.
+As the actual title says, it merges, right?
+So it'll take however many number of inputs you want it to take up to 10.
+Basically, it'll take those inputs and merge them into one centralized flow.
+Instead of having, like, you know, a bunch of different inputs running simultaneously, like, congruently next to each other.
+This will take everything.
+And combine it together.
+This specific one is really, really useful if you're doing something like, I don't know, let's say you're trying to take an image and a video and use those for context to create some kind of AI video generation or AI content or something like that.
+This is where you can kind of merge those two things together and then put it into an AI model and then have that AI model create things based off those two inputs.
+Since they're now merged together in that info.
+And that info and data is combined into the workflow, which can be super helpful.
+And then last but not least, we have convert to file.
+This one is really useful if you're taking info or data that is in one state and you want to convert it to a different state.
+Best example I can give you for this is the one that I have currently here, which is base 64 string to an actual downloadable file.
+This is really useful.
+If you're using AI image generation.
+Considering that most of the AI image generators out there inside of N8n are going to give you what's called a base 64 version of the image that you need to convert to an actual PNG, JPEG, WEB.P file that you can actually use and download.
+And that's essentially what these types of or this type of node is used for.
+You have the input field.
+You have the type of output field.
+And then you can have obviously a bunch of different options to what kind of file you want to convert to.
+And that's not just, you know, stringed file, right?
+You can do CSV, HTML, JSON, and a bunch of others.
+But that is pretty much it for data transformation nodes.
+If you guys have questions about these, don't be afraid to drop them in the community and make sure to obviously DM me personally as well if you have any other questions.

@@ -1,0 +1,55 @@
+# language=en
+# probability=0.9990
+
+Okay, let's dive into a couple of examples of real life custom instructions that have been built.
+And that way you can kind of see it in action. Now for this first example, I want to show you
+this is for one of my groups of GPTs called AI Your Summit. This specific custom GPT helps the
+host of the summit or the bundle create a title or generate a list of titles. So I want to show
+you exactly how this looks in real time. So you just went through the deep dive where you saw all
+the sections, I want to show you what you put into all of the sections. So you can see right here,
+first and foremost, the rules, right? And you can see here that I've customized this. So if somebody
+does try to break the rules, I've just put in the URL of my sales page here. So the rules are
+something that you just want to copy and paste from the lesson before this one. And the only
+thing you're going to need to do is update the URL, then you can see I have my exact instructions.
+And we go into that first section that details and information. This is where you're going to
+share with the custom GPT a little bit about
+the rules and the rules and the rules and the rules and the rules and the rules and the rules and
+who it is, and what types of information they're going to get. So they start to be able to form
+like the impression of what they're going to do. So you can see here, number one is I've told it
+that they are a professional copywriter and titles GPT to help hosts of virtual summits and bundles,
+you can go more in depth if you want to, but really, this is the baseline. I've also told
+it for your information, what a virtual summit is and what a bundle is so that it has the frame
+of reference. Really, this section is all about frame of reference for the
+custom GPT so that when it moves forward into the step-by-step tasks, it really can perform
+and output exactly what we're expecting. So then I say that what the host is going to get them or
+what the user of this custom GPT is going to give them. They're going to get ideal target audience,
+theme and topic, titles that they're considering, and what the host is thinking about. In this case,
+the host is the same as the user of the GPT. So from time to time, you'll tell the GPT
+for the user or for the host or for the client or for the student.
+OK, it's up to you. You can test to see which output works better. Again, after you create your
+first run of it and you go through it and you test it, you may see places where some fine tuning,
+turning those dials to make it work a little bit better is going to be relevant. So after I give
+it the instructions, this is where I'm going to give it the step-by-step tasks. Now, there's one
+thing I want you to know is that in this particular custom GPT, I do not have any uploaded knowledge
+documents. So I did not reference any in here. Now we get into those step-by-step tasks and we're
+going to talk about some of them. So the first job is to number one, create a list of 30 creative
+summit or bundle titles based on the information that they gave you in the ideal target audience.
+In addition to using the words they like, any synonyms in your titles. OK, so basically using
+this information output, 30 creative titles. Number two, the titles you come up with should be no more
+than six words. Number three, ten of the options should have alliteration. Number four, you should
+either use the same words or synonyms
+original title. So up here, remember, I told it that they're going to get a title that they may
+be considering. So I'm referencing in the steps, all of the information that the GPT is going to
+get from the end user. And now I'm telling it how I want them to use it. And then number five,
+after you've created the list, ask the host, which options they'd prefer. And if they'd like
+more of the same, that way, again, you're letting the user know that they can continue the
+conversation. I have the disallowed actions and I have the consequences. In this case,
+I don't have that section that says tone. And I don't have the section about like disallowed words
+because I want to give it a little bit more freedom. So you can decide what sections you
+want to include. I would always make sure you include disallowed actions and consequences,
+but some of the other sections you may decide you don't want to use, or you may decide to test the
+custom GPT without those sections. Okay. I'm just going to close that. I'm going to make sure I
+update. There is a lesson that shows you how to fill all this in. This is the builder inside of
+chat GPT, but for now, I just wanted to walk you through this particular custom.
+Let me know if you have any questions and then go on to the next one that I'm going to show you now.
+Thank you so much for tuning in. I'll see you in the next one.

@@ -1,0 +1,140 @@
+# language=en
+# probability=0.9946
+
+Hi everyone, welcome back and today's topic is about cloud code sub-agents. My
+name is Felix and I'm the co-founder and CEO at ADP List, also the lead vibe
+coding instructor at AI First Design School. So today's chapter is all about
+cloud code sub-agent. It's a new powerful tool that acts like a team of smart
+robot helpers that basically your main primary agent can act as your manager to
+liaise with all the smart robots. So I think this is probably one of the most
+helpful things that cloud has launched in 2025 and it's one of the most useful
+skills that everyone should know about. So I broke this down into two different
+chapters. Chapter one, the overview of sub-agents, what are they, how you should
+use them and why you should use them. Chapter two is
+your sub-agent team and I will be demoing how to build a design reviewer
+panel by using sub-agents. So let's get to it. So basically cloud code new sub-agents
+are like, as I mentioned, a team of very smart robot that your main robot can
+call it and help with different jobs. So this is how it works. A user would prompt
+into the primary agent and in this case cloud code because sub-agents are a
+feature of cloud code.
+And what the primary agent does is that it actually helps to delegate the task to
+different sub-agents based on what these sub-agents are actually known to perform.
+So for example, I have a task of design review and perhaps I would have three
+different sub-agents. One would be the accessibility expert sub-agent, the next
+one will be a UX researcher sub-agent and then the third one would be sort of a UI
+polisher sub-agent.
+So each sub-agent is a specialist robot that is really good at one thing,
+as I mentioned, like very specific thing, reading files, searching web, fixing the code,
+so on and so forth. So they have their own context window, notebook rules, we'll come
+to that later on, so that they don't actually get mixed up with one another. And what you get out
+of it is that when the primary agent actually delegates to sub-agents, what you get is a way more
+accurate result by the end of it when the sub-agent gives the results back to you as the user.
+Now what the main agent does here is like a manager. This is like a manager that talks to you,
+decides what needs to be done and then sends the clear task to each and every one of it.
+So this is a workflow of how it looks like. So you can ask a question,
+or give it a task, the primary agent will decide which sub-agent it should delegate. And once
+And mind you, this is really amazing
+because sub-agents does not work linearly, right?
+So I'll give you an example.
+So this is linearly, right?
+So you have step one, step two, and then step three.
+So this is actually really, really slow
+because you would have one waiting for another
+and so on and so forth.
+And you just basically,
+you'd be waiting for a very long time
+and it passed on context, right?
+So it's eating up a lot of space.
+Now, what Cloud Code sub-agent solves
+is that it actually works parallelly.
+So that means you could have sub-agents
+for visual polisher, UX review, accessibility review.
+All of these would be working in parallel
+the moment you execute it
+and the moment the primary agent delegates it, right?
+And once it's done, the sub-agents are finished.
+They report back to the main agent.
+And this main agent will basically compound
+into one general output for you.
+And into all answers, into a very clean and clear response
+and comes back to you.
+And so this is probably the most powerful thing
+because what it does is that every sub-agent is specialized.
+It is tasked to do one thing and one thing only.
+And it gives you highly, highly accurate and defined results
+and then giving back to the primary agent
+that further refines it, right?
+So each sub-agent actually consists of three things.
+To make it work so perfectly.
+One is a two-set.
+It has access to specific two-sets.
+It doesn't just mix up with 10, you know, 20 different two-sets.
+It has its own specific two-sets, right?
+To be able to execute.
+Second, it has its own system prompt.
+That means, and you will see to that in chapter two,
+but each sub-agent will basically have its own system prompt
+that allows and gives it its own ability, right?
+It's like an ability card in that sense.
+And last but not least, it has its own context window.
+So that means that it is not,
+eating up the main context window that you're using
+or the context window of the other sub-agents.
+It uses its own context window
+and hence giving way more accurate results.
+So why is this so powerful, right?
+This is because you can run as many sub-agents
+at the same time with very big, very hard problems
+and it can get solved faster
+because it's working all in parallel.
+It's almost like many kids doing different parts
+of a group project.
+Right?
+And if you were to take this context window down,
+it'd be sort of a diagram like this
+where the main chat on cloud code,
+you give it a task, it pass it to the primary agent
+and it delegates to the sub-agents.
+So the context window basically is how much tokens get used
+and how much token you put in and it gives out, right?
+So the input tokens are the things that you type into AI
+and the output token is what the AI types back to you.
+So it has every LLM,
+every LLM would have limited context window.
+So imagine if you just give it to the primary agent,
+you would probably mix out the entire context window.
+But if you delegate this to the sub-agents,
+now each sub-agent is able to have more efficient outputs
+and inputs, right?
+And because each helper is so focused
+and has his own tools,
+the whole AI system stays more organized and less confused
+even with very complex tasks, right?
+So this will be able to help you, you know,
+generate way more higher quality outputs.
+So just to give you a final example
+before we go to the demo in chapter two,
+is if you look at the current workflow
+is that there's a primary agent
+and it just kind of go on its own with two, one,
+two, two, two, three, you know, and anything else, right?
+So it basically mixes out this window.
+Let's say if you were to use sub-agents,
+what it does is that the primary agent delegates to it,
+the specific sub-agents, right?
+And then that they use their own specific tools, right?
+For it and context.
+So in this case, you would definitely 100%
+get way better results,
+be able to solve things much faster
+and have very specialized AI helping you to build the tasks.
+So in chapter two,
+I'm going to teach you how you can do that.
+And we'll be using, you know,
+this example of a design review panel, right?
+I'm going to create a sub-agents of, you know,
+design reviewer to help me design my,
+to help me review my design before I submit it to my manager.
+All right.
+So hopefully this is clear for everyone
+and I will see you all in the next chapter.

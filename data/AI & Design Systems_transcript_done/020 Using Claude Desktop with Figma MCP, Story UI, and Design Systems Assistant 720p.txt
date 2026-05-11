@@ -1,0 +1,97 @@
+# language=en
+# probability=0.9961
+
+Hello, and welcome to another edition of TJ Plays with some AI stuff.
+In this video, I want to show you some cool stuff using Cloud Desktop and its MCP functionality.
+So over here, I have Story UI. I talk about it a lot.
+It has a local MCP that runs, that helps index components and documentation and things like that,
+so it can pass to the AI for the AI to make educated decisions on how the components should be compiled and composed.
+So over here, I have Cloud Desktop, which has the ability to hook to local MCPs.
+So what I did was I extended the MCP in Storybook, and I hooked it up to Cloud Desktop and all of its cool features.
+So now, you'll see I have Story UI in here, and I have all these amazing functionality,
+all these cool things that I'm able to do inside Story UI when I'm leveraging that piece in this interface.
+But now I have all of the features.
+I have all of the features that come with Cloud, which is awesome.
+So I'll just start real simple by saying, create me two buttons with Story UI.
+So this is going to tap into, so it's saying, hey, I'm going to go ahead and create these two buttons for you using Story UI.
+If I open up this little thought process, you can see it creates a prompt for me.
+And there's not really a whole lot to this. It's kind of basic.
+And then here, it lets me know that it did it.
+It did a quick one, so it's going to show me what it did.
+And you'll see over here, it created it.
+And there it is, two buttons.
+And this is using the Ant design system, so it's pretty versatile.
+And then it stacked them.
+And then I can do this.
+I can say, please add a disabled button to the primary and secondary button pair story.
+So now, I'm asking it to update a story that it already created.
+So if I go over here, let's see what it's doing.
+And so this is saying, add a third button that is disabled.
+Go over here.
+There it is.
+It just added it.
+Isn't that cool?
+So that's that.
+I think that's all right.
+But so, and then I can also say, all right, thank you very much for that.
+Can you please delete this story?
+And then it'll say.
+All right, boom.
+And then there it is.
+It's gone.
+So that's a lot of functionality already.
+That's pretty cool.
+Now I'm going to show you some other cool stuff.
+So one thing I was thinking of building into story UI was an image upload feature, but now I kind of don't have to.
+So I'm on dribble.
+Oh, this one was good.
+I'm going to take this one.
+I'm just going to take this little screenshot like that.
+I'm going to go over here and say, replicate this card component using story UI.
+Pop that in there.
+Can you see it?
+Screenshot this.
+And I'm going to say, replicate this card component design using story UI.
+And then there's the upload.
+So, uh, let's take a look at this.
+So there's some data points in here.
+There's a little icon loader graphic thing.
+There's a progress bar.
+And then let's see what it's saying in here.
+So create a performance and a performance analytics card component.
+And then it's getting pretty detailed with this prop based on what it's gathering from the screenshot that I had sent it.
+This is something that story UI use chat interface can't do at the moment.
+So I think that's a pretty neat feature of this.
+And then we go over here.
+Sometimes if it's got a lot of little details, it takes a little while to load.
+And then that's a little different.
+It's got a little loader in there though, but it's pretty close.
+I could probably do a little better.
+Um, I'm sure I could refine it and keep going with it, but let's move on.
+Let's try a different one.
+So I wanted to show some navigation things that it, that it could do.
+Uh, this one, that one, that one's moving this one.
+All right, let's take this.
+So let's just grab this little navigation piece, go over here, pop it in and say, please generate this menu component with story UI.
+So it tells you, it's going to go ahead and create it.
+And then it's going to come up with a detailed prompt.
+And this is better than I can do because like most of the prompts that I do are just natural text and they're not nearly as descriptive enough.
+And since Claude already knows how these things should be, actually the story UI knows.
+So there's a lot of information in there about how these prompts should be put together.
+And what's the most descriptive way to cobble these together in order to generate the best possible scenario.
+Uh, this one might be a little bit on the complex side due to the amount of elements in it, but okay.
+It says it created it.
+It gives you a little rundown of exactly what it did.
+Okay.
+I thought that's pretty cool.
+And here it is.
+And then that, look at that.
+Isn't that cool?
+So now you can just go throughout the web or whatever, just take screenshots of things that you like on other websites.
+If you like the mega menu, screenshot it, drop it in Claude, generate it.
+If you don't like it, iterate over it.
+If you don't like it at all, delete it and you can do it all from within Claude desktop.
+So, uh, I'm working out like one.
+I have a few kinks with it right now, and once I can get it in a completely stable version, then I will merge it with the main branch and then I'll post another post when that's ready to start playing with.
+But anyway, hope you enjoyed this demo.
+I'll see y'all next time.

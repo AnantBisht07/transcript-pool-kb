@@ -1,0 +1,120 @@
+# language=en
+# probability=0.9990
+
+One of the solutions that you can use is to bulk data export into Google BigQuery.
+So yeah, Google announced this new and powerful way to access your Google Search Console data.
+So Google Search Console will be sending the data to Google BigQuery every day, and then
+you can analyze the data either in Power BI or using programming languages like Python,
+like SQL, or even in Excel.
+Then the fact that you store the data in BigQuery will allow you to visualize the data in some
+external tools like in local studio or Tableau or other tools.
+So it's very powerful and yeah, we will discuss it in the next steps.
+Yeah.
+So now let me explain that.
+A bit deeper.
+So now I would like to convince you why you should start exporting to Google BigQuery
+like now, basically without any hesitation.
+Let's talk about the following scenario.
+So you had a traffic drop and then you want to check which pages lost traffic.
+And then your reaction is to, okay, let's set up exporting to BigQuery.
+That's too, that's too late.
+The problem is that exporting to BigQuery.
+It's not retroactive.
+That means that if you start exporting to BigQuery now, then after one day, you will have one
+day of data.
+Then you don't have anything prior this date.
+And then after one week, you've got seven days of data.
+And then after a year, you have one year of data.
+So the takeaway is clear.
+The sooner you start exporting to BigQuery.
+Yeah.
+The sooner you get the data and yeah, storing the data is really powerful because this way
+you can compare the previous period to let's say to previous core update to previous month
+or even year over year analysis.
+I know now you are thinking, okay, but it's too much work.
+No, no.
+It will take just 10 minutes for a total beginner and the technical knowledge is not required.
+You just need to follow.
+The tutorial created by Googlers.
+So I will put the link so you can just click the link to go through the tutorial.
+And as I mentioned, it's just 10 minutes of your time.
+But before we go any further, let's talk about some advantages of exporting Google
+search console data to BigQuery.
+First of all, it enables you to do some advanced analysis that aren't achievable in other tools.
+Then another possibility is to have some easier integration with third party data.
+So just a couple of ideas, Google analytics, data from server logs, Google ads or data
+about sales or just any other business related data.
+You may think that you already use Google data studio.
+Now it's called Looker studio.
+And then you can ask.
+Yeah.
+But the fact that it's now supported on BigQuery makes it any better.
+So now we can compare Google data studio versus BigQuery.
+Yeah.
+There is a huge table.
+So now that's me move my face to the top.
+Yeah.
+So with Google search console connector, you cannot perform advanced analysis.
+Yeah.
+But with BigQuery provides some limitless possibilities for data analysis.
+I always mention the sky is the limit with BigQuery analyzers.
+It's basically, it's really powerful.
+I know the pain when you wait for the data for ages, maybe not for ages, but you get
+the idea, like you need to wait like one, two minutes just for a quick report to be
+shown.
+And then you want to enable another filter and another waiting time.
+Yeah, it's, yeah.
+So Google's BigQuery bypassing that limit, bypassing, so with BigQuery, everything is
+done on the cloud, so you don't need to wait that long.
+Yeah, and Google Search Console connector in Google Data Studio is limited to by the
+number of rows.
+However, exporting to BigQuery bypasses that limit.
+So it's especially important for huge websites because here, when it
+comes to sampling, not all the data is being shown to the website owners and SEOs.
+So yeah, exporting to BigQuery bypasses that limit.
+Google Search Console stores the data just for 16 months.
+With Google BigQuery, you can store the data forever.
+Yeah.
+And when we go into Google Search Console connector, we can see some, just some
+basic fields, such as the number of impressions, the table related to
+impressions.
+Has just 11 fields.
+However, with Google BigQuery, it's 39.
+So yeah, Google really thought it through on how to make the connection and what
+data can be shown.
+And with BigQuery, it's a huge improvement.
+There is so much data you can store in BigQuery.
+But the thing is that you don't need to resign from Google Data Studio.
+My proposal is to combine Google Data Studio, now it's Looker Studio, with Google BigQuery.
+So you can store the data in BigQuery as a data layer, a visualization tool, such as Google Data Studio,
+to let you visualize the data.
+Now it's time for a bonus.
+So I will show you how to use ChatGPT to generate BigQuery queries.
+So here is a sample prompt.
+For site impression.
+You don't need to copy that because I will add that to the course.
+So you can just click and go to the Notion page.
+But just for you to understand how it works.
+So the first you tell ChatGPT about what you want to achieve and what fields are related to the table.
+Then after all, you tell ChatGPT what you want to achieve, what data it would like to analyze.
+So as an example.
+Countries with the highest number of clicks.
+Yeah, again, don't copy that because I will paste the link to the Notion.
+So you just copy and paste.
+And then ChatGPT gave me desired answer.
+So this is something that I can copy and put that into Google BigQuery.
+And then I get some interesting results just in a matter of seconds.
+Another sample prompt for URL impressions.
+Yeah, so here the table looks a bit different.
+But again, you don't need to copy that because I paste the link to Notion.
+Another example with list of URLs that lost traffic.
+Yeah, so you just tell ChatGPT, hey, I want to see URLs that in the last 14 days had some traffic drops.
+And again, you can check that.
+The output from ChatGPT.
+Yeah, so you just tell ChatGPT, hey, I want to see URLs that in the last 14 days had some traffic drops.
+And again, you don't need to copy that because I paste the link to Notion.
+And again, you don't need to copy that because I paste the link to Notion.
+And again, you don't need to copy that because I paste the link to Notion.
+And that works.
+So basically, you can copy these comments.
+But also for this course, I prepared some useful SQL commands so you just can paste into Google BigQuery.

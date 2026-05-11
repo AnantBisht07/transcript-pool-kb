@@ -1,0 +1,119 @@
+# language=en
+# probability=0.9990
+
+All right, so I'm going to be breaking down to the best workflow to create the most high
+quality and realistic AI videos or AI OGC or anything that requires you having consistent
+characters or just having the most realistic motion in a generated video that looks the
+most realistic, right?
+So in this workflow, we're going to be using basically the same exact workflow as we used
+in the previous way to create unique sword videos.
+So essentially just the video idea you have into Gemini, then into cloud or the video
+idea you have directly into cloud with your start frame, right?
+And then from there, what you want to do is you want to take the start frame you generated
+with Nana Banana, put it into Sora, and then also attach the prompt that you got from cloud
+as well.
+And then that will generate you a start frame video using Sora.
+So just to preface, Sora 2 now lets you attach start frames as input images with realistic
+people.
+In the past, you couldn't upload images with realistic people, but now it allows you to
+do this.
+So this actually allows you to get much more unique shots and create things that you weren't
+able to create before, like I'll be showing you today.
+And the only issue with the Sora 2 start frame right now is that when you do generate
+videos with realistic people, they do tend to stylize it so that people know it's fake
+because they want to avoid things that are like fraud and impersonation.
+So they will stylize it a bit and have it look a bit cartoonish.
+So to remove that cartoon look, what we do is we take that cartoon look and we're going to
+run it through that stylized video, we run it through a Sora 2 watermark remover, and
+then we input that start video back again with our regular start frame we got from Nana
+Banana into Cleaning Motion Control.
+And then Cleaning Motion Control will essentially just transition the motion from the Sora video
+directly into our Cleaning Motion Control video that has the high quality image and
+will not be stylized.
+So that's kind of a summary of the workflow.
+And then optionally, you can also use Resemble AI Audio Enhancer.
+So you enhance the image.
+And then you can also use Resemble AI Audio Enhancer to enhance the image.
+And before using Resemble AI Audio Enhancer, if your audio does have that static Sora voice,
+I really recommend Adobe Podcast Enhance.
+So you use Adobe Podcast Enhance, and then after you can run it through Resemble AI Audio
+Enhance if you feel like there's issues.
+If not, you can just go directly to Resemble AI Audio Enhance.
+I have a previous module about that already.
+You can look into this and train your own voice on different things in the same environment
+and allow it to voice change the Sora voice into your own high quality voice.
+So that's kind of a brief summary of the workflow.
+I'll be showing you exactly what I mean now.
+Okay, so basically you just upload your start frame into Sora.
+This was my start frame, the start frame of the monk in the mountains.
+And then I got my detailed prompt I received from Claude using the same Sora prompting
+workflow we used from before.
+And then you just attach your start frame, plus your Sora to detailed prompts of whatever
+you want.
+And then it will animate that start frame.
+Same thing like VO3, same things in the past, just that now Sora allows us to do this within
+Sora and Sora does have more realistic movement.
+However, if you watch the video, you can notice that the video looks very stylish and it doesn't
+look like a good quality video.
+You cannot use this video.
+My friend, your power is not in what you achieve, but in how you breathe through the storm.
+Stay still.
+Let the world rush by.
+You are enough.
+Exactly.
+As you can see there, it looks very, very cartoonish.
+It looks, you know, the quality is really low.
+And.
+Essentially, what we're going to do to fix this is that we're going to run this through a Sora 2
+watermark remover first, and then we're going to download the video and then put it into cling
+motion control and attach our start frame again and then run it through that.
+So I'll break down exactly that now.
+Yeah.
+So to get your link, you just go over here and you press share and then copy link.
+I've already copied this link.
+So I'm just going to run you through exactly how to download it without the watermark.
+So to download Sora videos without the watermark, there's many different online sites that have
+various different options.
+Just make sure when you're looking for a Sora 2 watermark remover site, you're not looking for the ones that make you manually like drag any of the blur things on the watermark.
+You want to make sure it's the ones that just make you input a link directly in and then instantly it'll give you a video without a watermark.
+These are just calling something from the API.
+I'm not sure what exactly it's doing, but usually the website that do it like this.
+Allow you to get the watermark directly.
+So do you use this site?
+Remove Sora watermark dot online.
+So you just go over here, download your video, and then now we're going to head to cling motion control and I'll show you exactly how to do that.
+So once you're in clean motion control, you just attach back the same exact start for me use for Sora.
+And then you also attach the original story video that generated the one without the watermark.
+And then once the video uploads, you can just press generate and will generate your video.
+But before pressing generate, always remember to always generate videos in standard quality.
+Do not use professional quality with clean motion control because it does actually make the videos look to enhance and cartoonish and it won't look realistic anymore.
+So just press generate.
+I actually already generated this video.
+So I want to show you how it looks.
+It looks like, but first I'm going to show you the original story video so you can have an idea of what I mean when I say it improves the quality and realism.
+Okay.
+So here is the original story video.
+I'm going to play you this before playing the new video.
+My friend, your power is not in what you achieve, but in how you breathe through the storm, stay still, let the world rush by.
+You are enough.
+Exactly.
+There you go.
+That's the.
+Original story video and here is the new story video.
+My friend, your power is not in what you achieve, but in how you breathe through the storm.
+Stay still.
+Let the world rush by.
+You are enough.
+Exactly.
+Perfect.
+So that's just one example of how you can use this.
+There is many different examples and many different ways to use the store to, to clean motion control funnel.
+This works a lot.
+If you want to just get realistic.
+Movements and realistic wording and realistic talking from your characters, um, as cause models like VO three and clean 2.6, they don't really allow you to have that realistic cadence and natural expression that Sora has.
+Sora has a much more human feel to it when it generates its characters.
+So that's why I like using Sora as the base video and then using a start image with cling motion control to get your final product to video once a year, you can actually head over to Adobe podcast and hands to enhance the audio.
+And your video.
+And then from there, you can also put that audio back into app.
+I'll resemble it.
+Dot AI to get your own custom voice that you might want to replace the store voice with.

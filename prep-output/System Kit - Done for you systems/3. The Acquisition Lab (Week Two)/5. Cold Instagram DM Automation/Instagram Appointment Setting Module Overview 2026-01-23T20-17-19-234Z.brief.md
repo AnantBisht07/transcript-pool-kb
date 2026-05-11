@@ -1,0 +1,11 @@
+# Instagram Appointment Setting Module Overview 2026-01-23T20-17-19-234Z
+
+**Source**: `C:\transcript-pool-kb\data\System Kit - Done for you systems\3. The Acquisition Lab (Week Two)\5. Cold Instagram DM Automation\Instagram Appointment Setting Module Overview 2026-01-23T20-17-19-234Z.txt`
+**Status**: READY
+**Word count**: 3,820
+**Estimated chunks**: 22
+
+## Stripped content preview
+
+So if you're looking to book appointments through Instagram in 2025, this is by far the best module we have right now. It is going to teach you everything you need to know about appointment setting for Instagram and how to use the software that we have in the community. So, yeah, as you can see on the left, it's taken me hours and hours to create these individual modules. And all I ask in return, just the one thing is you please watch these videos in order. So you understand everything clearly. I don't need to be confused. So don't skip to the shiny videos. Just watch it in order. It's only going to take 30 minutes and just take notes if you can. So as you can see on the left, we're going to cover some exciting videos, including how to set up the software, what it is, why it's better. I'm going to be walking you through each and every section of the software. I'm going to be explaining how you can get high quality leads in your niche, right? The highest quality leads, not just like rubbish ones. These are going to be leads that haven't
+[...]

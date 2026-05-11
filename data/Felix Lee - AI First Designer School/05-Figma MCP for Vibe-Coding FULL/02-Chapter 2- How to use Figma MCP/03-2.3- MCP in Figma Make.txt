@@ -1,0 +1,246 @@
+# language=en
+# probability=0.9980
+
+Hi, welcome back to chapter 2.3. Today, we'll be talking about Figma Make and using Figma MCP,
+connecting Figma Make back to Cloud Code. Now, this is a very unusual, unique, and special
+combination. Because if you look at it from the outside, Figma Make and Cloud Code is quite
+frankly the same. But if you're following the online chatters and discussions, you realize that
+Figma Make is a lot less comprehensive as compared to what you can do on Cloud Code and Cursor. And
+by now, you probably already know that, right? So, for example, on Cloud Code and Cursor, you can be
+building workflows and even production-ready mobile apps. Well, on Figma Make, you can only make
+very simple websites that are, frankly,
+quite singular-facing, right? So, like, maybe simple prototypes, features, or just a simple
+portfolio. You can't really go very, very deep on it. And it's also very expensive because you've
+got to pay a price to use Figma Make and a lot of other things on top of it as compared to using
+Cloud Code or Cursor directly, and you just pay really the foundational price of building that.
+But with that said, I would, you know, today, we're going to be talking about Figma Make and
+we're going to demo something quite exciting, which is how do you use Figma Make and Cloud Code
+together on Cursor, right? So, first of all, you know, one of the big use cases for Figma Make to
+MCP and to Cloud Code or Cursor, it's really combining AI-generated design and AI-generated
+code on Figma Make back into your, you know, your Cloud Code and Cursor workflow. And one of
+the things that I've found is that you can actually integrate that back into the production
+app while using Cloud Code. Now, just imagine that you work in a company where everything is on
+GitHub and localhost and everything of sorts, and someone, one of your designers just use Figma
+Make, right? Now, it is now possible to integrate whatever that was built on Figma Make by using
+Figma MCP. So, you can actually integrate that back into the production app while using Cloud Code.
+And this is one of the powers of the MCP, which is you can really just prototype anywhere and
+design anywhere on Figma, and you can put it back onto production. This is very fast to help people
+who are really non-technical at all. They don't even know Cloud Code or Cursor, and you can just
+help them put it back to the production. So, with that said, today, the demo is really about
+injecting a Figma Make feature that we're going to build.
+here into an existing production app, right? So, today, in the case of that, we're going to
+prototype a simple feature on our portfolio, and we're going to add it into the existing code base
+using Cloud Code, right? So, what I'm going to build today is, as you all might have followed
+using the different chapters and causes in AI School, you know, we have built a simple demo
+portfolio.
+You know, amazing. We've got different modes, stuck mode, so on and so forth. And what we will be doing here,
+we've even got an AI chat, right? And what we'll be doing here is that we will want to add a new
+feature called Work With Me Calculator, right? Basically, this Work With Me Calculator is a
+feature to calculate how much does it cost to work with me before enquiring, right? So, we want to
+build this simple feature first on Figma Make. And then what we're going to do is that we're going to
+code to integrate this Figma make feature back into this main website right so because Figma
+make does you know simple simple things very fast and good so we're going to try it and we're going
+to see how we can integrate that back into our cloud code right so this is one of the most perfect
+use case now I'm using cloud AI to give me the prompt so what I'm going to do is I'm going to
+copy this prompt and I'm going to go back to Figma with my already ready Figma make page I'm
+going to put it in and I am going to just log it in here and it's now starting to build that feature
+perfect now Figma make has gave us a pretty good head start when it comes to this calculator
+feature of working with me so let's test it out
+before we go
+and go to cloud code right so we're looking at different things number of pages as you can see
+there is a quick estimate budget here and as you go it you know really just reduces or increases
+the budget right so if I were to do that then backend server increases maybe I just do all
+these things and I can adjust right
+it so it even has all these very very accurate details where you might want to include if you are
+a freelancer business owner or just a designer looking to be hired right and this could even
+represent your salary range and so you know it's good to be transparent and last but not least
+of course how it can contact you so now that we have accomplished all these things right
+we just put in it list
+generate new designs for our landing page.
+So I'm going to submit it.
+This is perfect.
+Look at that.
+It's incredibly beautiful.
+There's a book a call, follow on Twitter, so on and so forth.
+Now that we have this, the question is then,
+how do we actually go back and add it into this page
+where our portfolio has already been designed?
+So with that said, we're going to go to Cursor.
+And first of all, we have this entire code base.
+We don't know where to start,
+but we just know that there is a feature we want to integrate from Figma Make.
+And so what we're doing is that we're going to first run through
+our context engineering prompts.
+If you have not seen this, please go and read up on the chapter
+and your research code base plus saying,
+I have a prototype feature on Figma Make,
+and I want you to integrate it into,
+into the portfolio website seamlessly using Figma NCP.
+And this is the Figma Make project file.
+So what I'm going to do is I'm going to go back to Figma
+and I will take this.
+I will actually share link.
+I'll just copy the link here and I will put it to Cursor
+and let it run right now.
+Perfect.
+So now it has already read both code bases.
+One, the Figma Make code base,
+and the second one would be the portfolio code base.
+So two very, very different yet distinct, you know, code bases.
+And now Cloud Code has kind of read both complete context and everything.
+And it has made a research plan for us.
+Step one, step two, step three, step four, and everything.
+So it even listed out the challenges
+and put its research on a research document here.
+So what we're going to do is we're going to copy this research.
+We're going to clear context, of course,
+and we're going to create a plan using this research, right?
+And as we talk about in previous chapters is that
+when you want to implement something this big,
+it's always best to first research, create a plan,
+and then implement it.
+And with this method, of course, you don't run out of,
+you know, context window as you're coding with Cloud Code or Cursor, right?
+So we're seeing a lot of things happening right now,
+but it's really the main idea of it is getting the code base
+and design from Figma Make
+and then putting it into an existing production code base on Cursor, right?
+So if we look at that right now, this is really where we're at,
+you know, which is make a prototype feature that's done.
+And we're now adding it into the existing code base of the pod.
+So it's going to ask us a few questions, of course,
+when it's making its plan, we're going to say,
+there's a new section on the page, super base.
+Of course, we really have super base integrated.
+And if you have not seen how we can do that,
+please look at the vibe coding for designers chapter,
+I mean, courses on AI school.
+We're going to keep effects.
+And then we're going to keep the, maybe,
+maybe like a inline estimate going to submit perfect now has everything
+that we want into the plan.
+So it has now shared the plan with us right here.
+We're going to copy path, but first of all,
+let's review the plan of integrating using this Figma MCP.
+Um, yes, phase one, everything that we need all inside here is free,
+which is super.
+Base back end connection and many more things, right?
+So what we're going to do here is we're going to come back and say,
+um, for context efficiency purpose,
+what face should be implemented together for standalone advice and put
+inside the plan.
+So let's see what it says, right?
+Because we always want to make sure,
+we want to make sure that we have the most efficient,
+um, context engineering practices and to produce the highest quality output.
+So now cloud code has tell us to implement it in two sections to,
+in order for the best outcome and highest quality,
+um, you know,
+I'll come for the plan.
+So you have section a session a,
+which is including the most heavy session session phases one,
+two and five.
+And then we can go with session,
+and B,
+which is phases three and four,
+right?
+So now what we're going to do is we're going to clear context,
+right?
+We're going to clear context and we're going to say,
+start with session a first.
+So let's clear it and we have to plan here.
+So let's copy path and we will say implement plan.
+So only session a,
+and it's going to begin to build the heavy pieces of session a,
+before we move on.
+Um, verify it and then go to session B.
+Now it seems like cloud code has implemented everything from session a to
+session B.
+And now all I'm asking is can you open it on localhost for me to test?
+And we're now going to see the moment of truth on how Figma MCP to Figma
+make actually connects back to your original code base via cloud code,
+right? Let's take a look.
+All right,
+you have connect everything here.
+Perfect.
+Wow.
+There is a work with me session and it is beautifully integrate in just one
+part.
+I'm going to see,
+let's see landing page.
+All right.
+All right.
+So it,
+it is not implementing the same exact design,
+but the idea is there.
+Um,
+overall everything is just kind of really,
+um,
+you know,
+putting all together.
+Well,
+this is beautiful actually just sits very,
+very nicely here.
+And then we can just put our names,
+feelings project,
+uh,
+generate new designs and let's see,
+oops,
+something went wrong.
+And now what we're going to do is that if you face something like that,
+going to take a screenshot,
+go back to cursor and we're going to say,
+and we're going to tell it that the last part is not,
+uh,
+working with a screenshot.
+And so it's going to tell me my assumption is that it's probably not connected
+to super base yet and it will.
+So let's see how that runs.
+So as you can see,
+it is asking if I've created the super base yet.
+So I say use the super base already in this,
+uh,
+project,
+right?
+So because previously in the Wiki landing page,
+we did actually already create a super base.
+So now it is going to use that,
+the same exact super base that we have connected and it should begin working
+after that.
+So the area that we're seeing,
+it's just saying that something is wrong.
+It's unable to save the contact details.
+That's really important if you're looking for projects.
+All right,
+so now it has connected to our super base and in case you have not watched the
+other tutorials,
+super base is where we saw our backend easily integrated with MCP as well,
+or even just with APIs,
+right?
+And now we're going to go back and it says that it should,
+be able to work now because he has connected back to the database.
+So we're going to go here and we're going to try to submit it.
+Oh,
+wow.
+Perfect.
+Everything is done.
+And if you want,
+you can add a link to book a call.
+As you can see,
+it books a call with me on ADP list profile.
+This is like straightforward view my work.
+And then there is a full on Twitter and it goes directly to my ex.
+So this is incredible.
+And it just perfectly,
+integrates everything from Figma make to our instinct code base.
+So now we're going to say this and deploy it on production.
+Ooh,
+this is just purely incredible.
+And that's it.
+I don't think there's much else to see besides producing it on production.
+So thank you all for coming into chapter 2.3 and in a few following
+chapters,
+it's going to be relatively more chill because you really understand the full
+flow.
+So thank you for watching.
+See you at the next one.

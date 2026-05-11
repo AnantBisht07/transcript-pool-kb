@@ -1,0 +1,109 @@
+# language=en
+# probability=0.9922
+
+in this example we're going to start off we're going to recreate the goalie video using sora 2
+so we found this ad on the ad library uh we saw the ad was performing decent and we took a year
+we just downloaded the ad and you yeah so once you have your ad that you got from the ad library or
+whatever place you got it from you want to just download it and then to set up the gemini udc
+construction you basically want to put this here breaks down udc videos you want to make a
+custom gem and then you want to name it then you want to put the description as breaks down
+udc videos for the instructions just copy and paste this full thing put it in here
+and then for the knowledge file you want to just upload the file that i also gave you
+the sora 2 prompting guide file
+and after the first post you want to create a post
+or post a video like this and then when you have both of those together
+just add it to your knowledge
+all right perfect and now that you have both of the tools added you can just save your udcd
+constructor agent
+This thing created, so you can honestly, you can now start a chat, make sure
+you're using Gemini three pro for the best results, and then now you can
+also just upload the video that we thought, or the video that you have.
+And then you can just send it, deconstruct this, you can send that.
+All right.
+So we deconstructed the full video and it gave us the full sort of two
+prompts, but now that we have this prompt, we're not going to use this
+prompt here, we want to put this prompt into Claude to further refine the output.
+Since Claude is the best AI for creating high quality prompts,
+don't want to rely on Gemini.
+Gemini is just the best AI to actually analyze videos.
+So this is going to pass through two different AIs to get the best output.
+So you just want to copy it and then go through your Claude project that has the
+instructions that you want, as well as its role, and you can just write your
+role is to create high quality store two prompts.
+And then you can just enter refine this prompts, and this will kind of just
+tie it in the prompts and improve it.
+And yeah.
+Okay.
+So perfect.
+So now that Claude is done refining your prompts, and this is basically the final
+prompt you want to use in Sora too, to recreate that video, you can also further
+upload your own product image now, and then tell, um, Claude to recreate this
+prompts that using your own products and change the dialogue.
+Yeah.
+And the way that it's done is you want to make sure that the content that you're
+using is going to suit your product, but for this example, we'll just stick with
+Goldie, but you get to just simply upload your own photo and then tell Claude to
+make it for your own product that you have.
+So what we're going to do is we're going to just copy the part that Claude refined,
+and we're going to go into Sora two and put this before heading to Sora two, you
+want to make sure you get a starting frame that you plan to be using.
+writing frame, as well as adding the prompt for it to understand your product.
+So once you attach your reference photo, as well as with your prompts,
+you can select between a few different things here. You have Sora 2 Pro, Sora 2,
+Fortress Landscape, 1510. So Sora 2 Pro gives a little bit of a better quality, but using my
+workflow, you can just stick with Sora 2 and then use the Sora 2 upscaler, and it'll actually
+enhance the quality to make it look more realistic without you having to sacrifice
+and spend more credits on Sora 2 Pro. So I'll show you after this how you can actually enhance
+it for a cheaper price using Higgs field. And you want to set your duration to 15 for this.
+If you want a 15 or 10 second long video, you can also use storyboard, and storyboard can give you
+a longer video as well. And I'll go over how you can actually adjust your prompt to fit for a 25
+second storyboard video. In this example, we're just going to be sending the prompt straight up
+just with the portrait and 1510.
+All right, so while that's going, I'm going to show you exactly how you can break
+this prompt into a 25 second storyboard video. That way you can get a full 25 second video
+of your product. So what I'm going to do is I'm going to just simply prompt cloths.
+I've already had the base prompt ready. We can just do a follow prompt saying,
+adjust this prompt that break it up into five second parts for a full 20,
+five second long video.
+Arc the plot is done, and it basically broke our prompt we had before. And now it broke it up into
+a sword to 25 second storyboard video. All right, so this is totally how sword to storyboard looks
+like. Sword to storyboard, you can basically pick between the range of 10, 15 and 25. And your videos
+can be 25 long videos max. But you can also extend the length of your video. So if you want to
+extend it by just attaching back your reference photo, and then just making another 25 second
+video and then stitching it together. That's a cool little way to get longer than 25 seconds.
+But essentially, you just want to take what story gave a year and just input each one and
+then change the time for each one to five seconds each. So for this one, we have shot one,
+the greeting, right? We put this right here. And then we just make this five seconds,
+right? And I've seen two.
+We just take the same thing over here.
+Go back to story, put it, and then we put for another five seconds.
+And then the same process over and over until we are at 25 seconds.
+Okay, so now that you have all that, you just
+make sure to adjust each one to be five seconds each.
+This will ensure that your video stays 25 seconds long, because if it's longer, you will get an
+error. So make sure everything's five. Here we go. And then keep it portrait. And then always
+make sure to attach your product image. So you get the best results. If you don't attach your
+product image, it won't know where your product is. So attach your starting frame with your
+product image.
+And then just send it.
+All right, so the 15 second long video was done generated, and I'm going to show you how it came
+out.
+Hey guys, I wanted to tell you a little bit about the goalie nutrition, zero sugar pre post and
+probiotics. These gummies have all of everything that I just said the prebiotics, the probiotics
+and the postbiotics. If you need help with your digestive health, your immune support and your
+balanced gut. These are the deal and everyone keeps talking.
+Hey guys,
+There you go. So that's the 15 second long video. And yeah, the audio kind of cut out because as I
+said, it's only a 15 second long video. So if our audio is, if our dialogue is longer than the
+length of the video, then the audio will cut out. That's why I recommend 25 second long videos. If
+your dialogue is extensive.
+All right, so our 25 second long videos are done generating and I'm going to show you how they came
+out. These are much longer videos. You're 10 seconds longer than the previous one. So.
+Okay. So you guys know I'm always trying the wellness things.
+are all over my feet and this one i keep seeing i'm here to tell you it's actually worth it these
+are the goalie apple cider vinegar gummies they're little red gummies but they do the big sour shot
+thing without tasting like you're drinking straight vinegar each gummy is made with real
+unfiltered apple cider vinegar plus b vitamins they're gluten-free vegan non-gmo basically all
+the check marks i look for i take two a day and notice less bloating better digestion and it
+totally curves okay so you guys know there you go so that's exactly how you generate sore to
+videos 15 second videos and 25 second on videos for your product

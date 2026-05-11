@@ -1,0 +1,87 @@
+# language=en
+# probability=0.9990
+
+Hey, real quick in this video, let's show you how to set up your API key for 11Labs
+and then create your credential for it inside of N8n.
+So as you're probably aware, 11Labs is the leading AI voice platform.
+And not only that, but as of this recording, right around the new year,
+they're going to get into the AI video space and the AI image space as an aggregator,
+which is off topic here.
+But the point is 11Labs is a huge player.
+And if you want to integrate voice into your automations,
+you're going to want an account and an API key
+because we will be using 11Labs in some of our N8n automation.
+So the first thing you want to do is sign up if you do not have an account yet.
+I already do, so let me log in.
+All right.
+So you can see I am logged in here and this is what your 11Labs account looks like.
+We'll have a whole separate course on 11Labs,
+but for now we're only interested in grabbing our API key.
+So what you want to do in the bottom left corner right here,
+you'll see this developers tab.
+You want to click on that tab.
+And then the second tab on this page, you can see API keys right here.
+So you can see I have a bunch of API keys and you can generate a new key
+just by hitting.
+On this create key button.
+Now, first you want to give your key a name.
+So I'll just call mine scale AI.
+Now, unlike I think any other API key provider, 11Labs have these restrictions.
+Now for the purposes of simplicity, we don't want to auto toggle on every
+single feature that we want access to.
+So what I'm going to do is click on this restrict key and turn it off.
+Now that is going to give you a warning that if your key gets leaked, then people
+will have access.
+To the features, but that's true of any other API key.
+I don't know why 11Labs makes a huge deal of that, but we want to turn that off.
+And then you want to click on create key.
+Now, when you do that, you will get your API key.
+Okay.
+And it's going to warn you, make sure to copy it before closing this dialogue
+as it will not be displayed again.
+Don't worry.
+I'm going to delete this key because it's on my screen, but for now I'm going
+to keep this up on my page.
+So step one, we've got our API key.
+Now we want to do is connect this to N8N so we can have access to our 11Labs
+account inside of N8N.
+So in N8N, I'm in a new workflow and what I'm going to do here is first, I'm
+going to do a manual trigger on this first step.
+So I'm just going to click manual trigger.
+We're not going to use it.
+I'm going to click the plus button and I'm going to search for an HTTP request
+node.
+All right.
+So I'll drag that onto the.
+Canvas and all I'm doing here is setting up a credential.
+So what I want to do is under authentication in this dropdown, I'm going to select
+predefined credential type because N8N has already kind of set this up for us,
+at least in a little bit.
+So under credential type, I'm going to select dropdown and I want to find 11Labs
+API, which is right over here.
+So I'm going to select that.
+And now under 11Labs API, I already have mine connected.
+So mine is showing in this dropdown.
+If you do not have your.
+Selected, what you want to do is click on this dropdown.
+And what you want is to create a new credential.
+So I'm going to click on that and you can give it a name here.
+So I'm going to just name mine 11Labs scale.
+And here you can see is where you can paste in that API key.
+Now you can also switch this to an expression so you can actually see it.
+But when I go back to 11Labs, here's my API key.
+I'm going to copy this to the clipboard.
+I'm going to go back into N8N and I'm going to paste that right in there.
+Okay.
+So that's my key.
+I'm going to click on.
+Save, and now you can see that turn green, right?
+So the connection has tested successfully.
+I'm going to X out of there.
+And now in N8N, when we're building workflows that need to access the 11Labs API, I can select predefined credential type.
+I can select 11Labs API for the credential type.
+And now you'll notice under the 11Labs API field, I have two keys because I do have two keys and this is the one that I just created.
+Right?
+So that.
+11Labs scale is this API key.
+So now this API key is connected to my N8N as a new credential.

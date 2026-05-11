@@ -1,0 +1,181 @@
+# language=en
+# probability=0.9995
+
+take a quick look at this video right here
+this is completely made with artificial intelligence more specifically made with
+this automation that i built inside of nadn right here and these types of videos that we've seen
+with this kind of butter spreading look to it and people have done it with not just butter but with
+other types of materials like diamonds or lava these kinds of videos are going exceptionally
+viral right now on things like tick tock and instagram reels and in this video i'm going to
+show you really quickly how you can build this automation for yourself how to set it up and how
+to make videos like this pretty much on autopilot for a faster better way of doing this to create
+content consistently and go viral on social media and build up your page with asmr ai videos like
+how to build this simple automation right here where you can start doing it for yourself now
+first things first if you guys aren't already inside of the school community i'd highly
+recommend joining it we have a ton of different automations that you can see right here but this
+new automation right here we have a full guide that will be posted inside the community that
+i'm going to be referring back to quite a bit in this video so if you want to skip some steps here
+and just start building this automation completely with a template just by downloading it inside of
+the school community and then having it for your use literally join my school community with that
+link down in the description and then you can basically just download the template file inside
+of here and you'll pretty much be ready to go now the first thing we're going to do here is i'm going
+to start with the step one for this automation which is going to be over here on this form
+submission trigger so in order to actually add this to your n8 instance you'll hit the plus
+button this is if you're building from scratch if you already have the template file you don't
+have to worry about doing this part you'll look up the triggers which will basically be
+uh you know you can type in trigger or anything like that but for this one we're going to be
+looking for a form
+trigger which should be an n8n form right here as you can see right there another way you can do
+this or another way you can add this rather is by adding another trigger right and then these
+are your options you can add right here and then in this instance we did a on form submission which
+is this little guy right there we added that right there and then i named it material questions and
+then basically inside of here i made a few different changes just to make sure that this
+would actually work first thing here is i actually gave the form a title which is ai
+asmr
+butterspread this is what's going really viral right now so that's the focus of this this works
+for any kind of video that you can make so you can change the thesis or the premise of this
+and you can make it be anything right you can do those ai yeti videos or you could do the ai
+fruit cutting slicing videos or the glass fruit you can do pretty much anything you can think of
+with this kind of setup here then i added a quick little description here for just kind
+of what you want to make and then the first thing i did is add a form element i clicked
+this button right here and then inside of that little field i typed in
+this which is the spreadable material that's going to be the field name which is going to be the
+question basically and then you have the element type it's going to be text and then for the
+placeholder this is just something i wrote here but let's show you how this works so once you have
+that spreadable material filled out there and then all this other stuff filled out you'll hit the
+test step button and you can unpin the data if you want there i'll just go to the test url so that
+i can show you guys how this works let's pull that up form trigger isn't listening yet so let's
+test that step we'll unpin the data really quickly here listening for the test form submission over
+refresh this page and boom as you can see this is our field right we the ai asmr butter spread
+fill out what you want to make and then basically i just fill out the spreadable material which in
+this case is going to be the butter and i have a few examples like slime crystals lava
+let's just say for this example it's going to be a lava you would type in lava there
+hit the submit button which will then record our response which will flow inside of our
+nadn workflow and as you can see lava is outputted over here on the output side
+now once that is all good
+and set up next step here is going to be clicking out of that and you're pretty much done with
+having that form set up here next we're going to create our prompt generator which is literally
+just using a very simple open ai chat gpt model i just look for open ai right drag that into there
+and then i want to basically do the message a model text action which is going to be that one
+right there and then that'll kind of create another one here on top of it just to show you
+how that looks should look something like this this one's the completed one obviously but message
+to a model i really don't know what to do with that so i'm just going to go ahead and do that
+rename this one to prompt creator just you guys kind of have that understanding and then inside
+of here what you want to do is you want to connect your open ai account with your credentials with
+your api credentials this is super simple to do you simply go to openai.com and then inside of
+there you're going to create your api key where you'll then create a new credential you'll enter
+in your api key as well as any of the other details here if you'd like to do so you really
+only need to worry about entering your api key save it and then you'll have that api account
+whenever you want to create a new automation very helpful once you set up once you don't really
+have to do it again it's really really easy next up here we're going to be messaging the model
+which probably should be the default you don't have to worry about changing that and then we're
+going to have to choose the model that we want to go with now for this one i went ahead and went
+with gpt 4.1 just because it's very fast efficient inside of the api i've seen that this model works
+in my opinion probably the best it's pretty efficient and it works really well with most
+of the other stuff that we're looking at inside of here now the next thing here that you're really
+going to want to make sure you get right is that you're going to want to make sure that you're going
+to want to make sure that you're going to want to make sure that you're going to use the prompt which
+is basically in this little section right down here i'll expand this you can see it a little bit more
+we basically have a prompt inside of the school community that you just simply select like this
+copy it with command c and then paste it inside of here and then that is your prompt right here
+now as you can see this part right here there's three little green json text bubbles here
+that's actually what that's doing if you're building this from scratch we basically took
+this spreadable material which came from that previous form submission
+and we dragged
+it inside of here and placed it inside of these little parts inside of the prompt
+so that way we could get that exact material to import inside of this expression and so that kind
+of basically helps us by creating that specific format and giving us the specific material that
+it's going to spread out now as far as making any other changes here the only thing yes left you
+have to do is simplify the output and then output content is json you want to toggle those both on
+if they aren't already and then you should get an output that looks something like this one as you
+can see right here and it kind of gives us a whole breakdown i can test this step here and then
+unpin and test override data and it should take a few seconds here to kind of process that prompt
+run it through chat gbt executing node and boom there's our new prompt that will feed to google
+vo3 or basically will give us the lava exemption instead of what we had originally which i believe
+is just butter so that kind of goes right there you can pin that data so you don't have to keep
+testing these steps that way you don't have to keep going over and over again and then that's pretty
+easy and then you can just go ahead and just copy and paste that data into your google video
+generator part next up here we're going to have the google vo3 video generation part where we're
+basically going to be looking at this url right here which once again will have that copy and
+pasteable inside of the school community where you can simply copy and paste that inside of your
+url and then you can start filling out all this data this part's really easy guys you're going to
+basically for the authorization you're going to go general credential type then for the generic off
+type you're going to go with the header off and then inside of the header off you're going to want
+youree to find the account in this feed as a
+d and that's where this discuss tool is going to open up so i'm sure you're seeing it after this
+review
+you have that api key head back over to nadn and then inside of nadn you'll basically just paste
+that api key inside of this header off when you hit that little pencil button or the create new
+credential button and then basically that's all you have to do oh for a quick one here to set up
+fal make sure to when you type in that api key make sure to type in the letters k like kyle e
+like 11 and y like your so k e y key like you would turn in a door i had some people that were
+confused in the last video that's why i spelled it out phonetically like that so k e w dash and then
+paste your api key that way it'll actually format correctly and then you can name it anything i just
+name it fal and then that is kind of how i basically get my header off all set up right there
+once that's all set up next thing you have to do is head down here and toggle on the send body
+portion and whoops that kind of deleted right there now basically you're just going to copy
+and paste this exact json right here and then once you copy and paste that you'll hit this test set
+button
+and then just like that it'll pull out our request inside of fa fal.ai and it'll start
+generating our video for us which will bring us to the next step once again if you need to make
+sure to just copy and paste this inside of the school community we'll have it inside of
+the module and it's just going to be a lot easier next step here is going to be wait to create and
+this part is basically just going to make sure that this fully executes so that way we don't
+have any problems at the end of this i have it set to about five minutes here you can change
+that to like two minutes or three minutes five minutes is safe just depending on how
+fast the actual api is going to move three minutes is probably good just for speed and
+safety wise but again you can set this to whatever your personal preferences and then at the very end
+here we have the extract video oh also speaking of which for the video generation thing this is
+the url that you copy and paste in there i don't know if i was specific about that just want to
+show you guys and then for this one we're also going to be copy and pasting this url
+inside of here with this json which is going to come from previous node
+which is going to actually be if i look right here this is going to be this request id which is a json
+that we're basically just putting inside right there um if that makes sense hopefully again if
+you have the template this will already be there for you so be much much easier once again make
+sure that you change the method here to get the last method on this http request was post
+so make sure you have this one as get and then again set up generic credential type header off
+and then make sure to do your proper off and all that good stuff and then you don't have to make
+any changes to this as long as you have this little guy written at the end in the proper json
+you'll be chilling wouldn't worry too much about that also if you guys are wondering where i'm
+getting these urls i'm getting them from the fal documentation which we have linked right here
+inside of the school community again there's tons of documentation on all this stuff so if you're
+you know curious about creating videos or you know any of the specific things you want to look
+up right vo3 right you might have to type it out actually correctly here google vo3 and all
+that good stuff uh cling right there's all kinds of different basically guides and
+ways that you can import these curl commands that we're using and there's links for all that
+inside of the school community and basically once that's all good you'll test this step which will
+then pull our final video id which will come up actually as this which in this case was a url up
+here which comes out as this video which sounds looks and sounds like this spreading the butter
+and that's pretty much it you can basically do that with just about anything and again all you
+have to do in order if you want to change the material or if you want to change anything you
+want to change the material you want to change the material you want to change the material
+and you can change it to instead of lava you can be diamonds or soap or you know satisfying materials
+just anything that your imagination can come up with also one thing is i don't know if i touched
+on it too well when you're on fal you do need to make an account on here very very easy to make an
+account you can sign up with github or with google it's super simple super quick make sure
+to fund your account on negative 390 right now because i've been doing some generations
+you're going to get a little bit of money to start to play around with it might
+not be enough for this model google vo3 is kind of expensive per video just to kind of give you
+guys that preference or that preface so make sure you guys fund it with at least like 10 or 20 bucks
+just to kind of play around with so that way you have enough to actually kind of get some of
+your first outputs and everything but that's pretty much it after this if you guys want to
+have a more kind of fluid system of getting these videos you can even hook this up to something like
+let's say google drive for instance and inside of that you can upload a file connect your credentials
+upload these videos directly into google drive you can send yourself emails you could send yourself
+discord messages right you can send about just anything you can get real creative with this
+at the end of it and kind of come up with all these kind of fancy ways of doing that
+hopefully this was helpful let me know in the comments if you guys have any questions once
+again if you want to just download this automation completely for yourself and not have to worry about
+building this thing from scratch and if you just don't really want to follow this whole video i'd
+highly recommend simply just joining the school community once again it is going to be linked down
+to the link in the description below and if you have any questions feel free to reach out to me
+and i'll be happy to answer any of your questions and i'll be happy to answer any of your questions
+and i'll be happy to answer any of your questions and i'll be happy to answer any of your questions
+so i'd recommend joining now while the price is still low as eventually this will be a premium
+price group everything you can imagine and templates right tutorials agency blueprints
+and anything else in between and i think it's really beneficial and we're trying to make one
+of the best automation communities out there that is the most valuable and most helpful
+and i think you guys will see that when you guys join so can't wait to see you guys in the
+next video if you're already inside of there and if you're already inside of there welcome in and
+hopefully this video was enlightening and if you guys have questions leave them in the community
+or down in the comments section

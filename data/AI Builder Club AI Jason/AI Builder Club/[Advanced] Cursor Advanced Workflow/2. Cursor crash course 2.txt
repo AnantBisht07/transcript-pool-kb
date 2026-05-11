@@ -1,0 +1,232 @@
+# language=en
+# probability=0.9985
+
+And the example application I want to show you how to build today
+is a really interesting AI analytics platform called GummiSearch.
+It basically utilizes what the large learning model is really, really good at,
+which is reading through thousands of unstructured Reddit posts
+and summarize, extract key information,
+like what kind of pain points people are struggling with
+and what kind of opportunities might be for solutions that people are asking for.
+And I learned about this app from one of the Greg's video
+where he showcased how he used GummiSearch to find startup ideas,
+which I highly recommend.
+And what got me really interested in to use this as example
+is because getting large learning model reading through huge amount unstructured data
+and extract insights can be utilized for many other data source apart from just Reddit.
+Like you can probably build application for Twitter, Facebook group,
+Discord, or even private data source that you might got somewhere else.
+So today I will showcase how can you use Cursor to rebuild such social media analytics platform
+where it can research thousands of posts and summarize and extract key information
+for people to find opportunities with a full backend setup,
+as well as integration.
+With large learning model monitoring platform so you can optimize cost.
+So let's get started.
+So to get started, instead of jumping into Cursor directly,
+asking to build something out, we need to do some planning.
+The first thing is we want to scope out a little bit about what kind of core functionality we want to ship.
+My process is to spit out a core scope the application has to have to be useful.
+Then I'll do some quick research, maybe talk to ChaiGBT to understand
+what kind of like package that I can use for core functionalities.
+And in the end, I will get a cloud or
+O1 model to design the project structure folder so that I can plan ahead based on all the requirements I have.
+And then write out the detailed requirements.
+So in our specific case, I will create a new GitHub repo called Reddit analytics platform.
+Then I will start creating a instructions.md file.
+And normally I will start with a file structure that looks something like this.
+I will give a project overview and then start spitting out the core functionalities, including
+documentations or packages that we're going to use and a current file structure so that I can ask O1 model to
+plan a little bit.
+So in your case, you can probably follow very similar structure, especially if you're building a web application.
+For project overview, I'll just give a brief description that you are building a Reddit application platform where users
+can get analytics of different subreddits, where they can go and see the top contents as well as the category of posts.
+And you will be using Next.js 14, ChaiCN, Tailwind, Lucid Icon.
+And in terms of tech stack, so Next.js is just one type of framework that we are using similar to React.
+And ChaiCN is a UI framework.
+It's a UI component library.
+And Tailwind is a CSS library where it will make the code more easier to understand.
+And Lucid is an icon library that we can use.
+But if you want to use other component library, you can just change it here.
+And then I'm going to start flashing out the core functionality.
+This is probably the most important part.
+I basically want to think through what are the core functionality that this app has to have.
+In my case, if I use Gummy Search as the reference, we need a page to actually view all the subreddits that are available.
+And user can create a new subreddit.
+If they need.
+And then we also need a part to view all the details for specific subreddit.
+And from my experience, the most useful part of Gummy Search is the theme where I can see the top content as well as category about which posts where people talk about solution requests, which posts they talk about pain and anger.
+And something we can even do more than Gummy Search is that sometimes I have very specific type of post that I want to find.
+So I want to enable people maybe add a new category as well.
+So in my case, I will have a few different functionality.
+One is the ability to see the list of available subreddits and add a new subreddit and you need to display a subreddit page.
+And we also need to fetch the post data in the top posts tab as well as using OpenAI to analyze the post data into different category themes.
+In the end, a bonus point to add new theme category.
+And what I will need to do after I basically just need to spit out all the detail interaction that I can think of.
+If this is your first time writing a detailed product doc, it probably takes some time, but it will be worth it.
+So in my case, I will write down the details that a user can see a list of available subreddits that already created, displayed in cards, common ones like Ollama and OpenAI.
+And users can click on add a Reddit button, which should open a model for user to paste in Reddit URL and add.
+And after user adding a Reddit, a new card should be added.
+And in subreddit page, clicking on each subreddit should go to Reddit page with two tabs as well as other details that you can pause the video and type out later.
+And after this core functionality, next thing we want to do is to find a subreddit.
+To find the libraries and packages that we're going to use to build out some functionalities.
+So there are two types of documents I will need to include.
+One is the code example for how do we get Reddit data.
+So there are a few ways I can go.
+The easiest way is that you can go and ask ChatGPT, especially for functionality like this one, where Reddit is not a new thing.
+It should already have training data about how to implement things for Reddit.
+So I can just go and ask, I'm building a web app using Next.js for fetching Reddit post data.
+What is the best package to use?
+Then you can say, give me an answer.
+Where SnowRap seemed to be one of the best packages to use.
+And then I can go to npmjs.com to search for that specific package.
+So npm is like the package manager, which we're going to use to install those packages later.
+So in here, it gives us some examples and also links to the detailed documentation, which we can take a look to get more details.
+And one thing I would normally do is I would start using Cursor to give it documentation and try to spit out some proof concept of this functionality that we want.
+So I will just copy this one.
+Go back to Cursor.
+Open the Cursor Composer.
+And then I will add mention doc, where I can click on add new doc, pasting the link here.
+So it will add in the documentation of the SnowRap.
+I will confirm.
+And then here I will give a specific instruction.
+Help me build a simple TypeScript file of fetching recent Reddit post data from past 24 hours on the Ulama, including title, content, score, number of comments, and date using SnowRap.
+So you can see it start creating example script.
+So I can accept all.
+And the first thing is I will.
+I need to get the Reddit API credentials.
+So you can keep asking it about, like, how do you get Reddit API credentials?
+But you will basically go to Reddit.com slash preference slash apps.
+And then you can click on create another app and give a name.
+So in our case, I will call it post categorizer.
+And I want to choose script description.
+We can put an app that analyze Reddit posts and about your I.
+We can keep empty read our URL.
+I will just keep localhost 3000 and click on.
+I'm not a robot and create app.
+And now you will get a credential here.
+So I'm just going to temporarily replace a credential and the user agent.
+You can just put whatever client ID will be the text here and the secret ID will be this one.
+And here it asks for the refresh token as well.
+But I remember SnowRap offer a few different ways to OWASP.
+I just want to make an easy one, which using the username and password.
+So I'm going to copy this one and replace the refresh token to be username and password where I can put in my username.
+Password in next as I want to install NPM.
+So I'll copy the command line in terminal and then do TS no fast Reddit post TS.
+Okay, cool.
+So you can see that it does return actual post data back.
+So this code example is actually working.
+And then I can just copy paste this thing as a code example.
+And again, just taking away another layers of potential arrows from this process by doing some research early on.
+So what I'll do is I will copy this code example in and go back to the
+instruction MD and put example here says documentation of how to use SnowRap to fetch Reddit post data.
+So code example and paste that scene.
+And I will also get description that we will use SnowRap as a library to fetch Reddit data.
+And I will basically do the same thing as documentation for how to use OpenAI structure output to categorize the Reddit post as well.
+So I'll go to OpenAI documents, copy the link in, go back to cursor, add a new one and
+add doc and new one, paste in OpenAI structure output, confirm.
+And here I would say instruction help me write a simple TypeScript to categorize the Reddit post.
+It should have output post category analysis where it has Boolean value.
+Boolean basically is like true and false value for each category below.
+Solution request, ping and anger, advice request and money talk.
+So I will click enter.
+So it create a simple script for me and I can just come here and temporarily replace the API key here.
+I do notice code here is actually.
+I'm not using the structure output.
+So I'm going to actually give a very specific example that I get from the documents.
+And this is kind of another reason why I think this type of in advance planning research is necessary.
+So I would just go back to cursor and then say, I want you to use the OpenAI structured output function.
+Use example above as reference to refactor code.
+And if I come back now, you can see that it use the structure output now, even though the model is
+wrong.
+So I will change this to be for all meaning.
+But I will also just do some quick updates because I don't really like the structure.
+I wanted to put a description to the actual result data type here instead.
+So I can just choose this part of code so I can just go back to cursor composer.
+And I want you to set a description of each category to result model itself instead of part of prompt.
+So later it will be more flexible if categories change.
+Okay, now it should be all good.
+So I will open terminal NPM.
+Install OpenAI.
+And then do tsnode.categorizePost.ts.
+Okay, I got this arrow.
+Okay, it looks like it didn't add the beta here.
+So I'm going to paste in the beta according to the documentations.
+Okay, another problem I found earlier was that TypeScript have very strict return type.
+And previously the return type was defined as the type we defined earlier.
+But the actual thing we return here is string.
+So I just remove that and we can run again.
+Cool.
+Now you can see it returned this results properly.
+So this is also an example.
+We can.
+Include into the instruction.
+So our add documentation for OpenAI structure output code example.
+And I can also include the example output and example response.
+And atop our update using OpenAI structure output functions.
+So this pretty much the crux of the initial draft.
+The last thing I want to do is I want to include the current file structure.
+To do that, I will first need to set up the project.
+So to set up a project, I can go to chassain.
+They have pretty good.
+Command line.
+I will paste in npx chassain at the latest initial.
+And it will ask me whether I want to create a new Next.js project first.
+I will click Y and then give a name Reddit analytics.
+And I will choose a New York style natural.
+Yes.
+Then all the project has been created properly.
+So you can see a project folder has been created.
+What I want to do is that I actually want to first create a folder inside this project folder called instructions and move this instruction empty under.
+That folder.
+And now I do cursor Reddit analytics.
+So this will open cursor in that specific folder.
+If you don't have this cursor command line yet, you can command shift P and then select this shell command install cursor command.
+Otherwise, you can always just open that specific folder from here.
+But now I'm going to this specific project folder and then open the instruction that we created earlier.
+So let's firstly install a few different packages that we know we're going to need.
+So npm install snowwrap OpenAI ends up.
+And next thing is our.
+Create a new file called EMV local, where I will add all the credentials in and also do MPX chassis in at latest app.
+So at default, the components from chassis won't be automatically added in.
+So I'm going to manually select the ones that we know we're going to need, like batch card input label sheet table tabs and enter.
+Then you can see the components has been added.
+Then I will need to add the current file structure in.
+So we'll firstly do brew install.
+Trees.
+So this is a library that going to get a snapshot of the current file structure.
+So if you just do tree, it will return the whole file structure, which is not exactly what we need.
+Instead, I will do tree dash L, which means we would go just two layer down, which should be enough.
+And then dash I, which means ignore.
+So we don't want to include no module file.
+So now it will give me a clean file structure here.
+And our copy this in Reddit analytics and then paste this file in to indicate what does existing project folder look like.
+So now what do we have here is a pretty decent starting point of the product requirement dot.
+But that's not it.
+To actually get a cursor produce really good result with less and less arrow.
+I actually want to give the initial PRD to O1 model or cloud to design what does a final project structure should look like?
+What kind of dependencies there will be and write out the final PRD to fill in all the details.
+I personally found O1 is really good at writing and filling those detailed docs.
+What I would normally do is copy the existing.
+Product requirement doc paste in here and then at the bottom and above is a project I want to build.
+How should I structure my project file?
+Try to create as few files as possible because I found when you have less files, cursor tend to have less arrows and click enter.
+So you can see the O1 model start syncing through a few different steps and then spit out a project structure file based on the requirements.
+And after that, I will give the second step.
+Help me adding details to the original PRD that give clear alignment to developers.
+Who will implement this project?
+So don't create actual code, just a PRD, including file structure in the doc and all documents provided with both example code and response.
+Those are important context and click enter again.
+O1 model will start syncing through a few different steps and spit out a very detailed instructions of how this project should be created as well as updated product structures and code examples.
+And in the end, it will give a very detailed breakdown of all the different components.
+Okay, great.
+So this is really decent.
+Product requirement doc.
+The only downside is you can't just copy paste in because it's not in Markdown format.
+So normally what I would do is I go to cloud, paste this in and then say, help me convert this to Markdown.
+And then cloud will bring that down into specific Markdown files that I can copy paste in.
+Once it's finished, I would just copy this and paste into instruction.md and save.
+Okay, so this file should give cursor quite a good amount of alignment.
+So now I think we are pretty much ready.
+To start getting cursor working on it.
+So only last thing we want to create a dot env dot local file and putting the credential of Reddit and OpenAI here.
+And now let's get cursor to start.

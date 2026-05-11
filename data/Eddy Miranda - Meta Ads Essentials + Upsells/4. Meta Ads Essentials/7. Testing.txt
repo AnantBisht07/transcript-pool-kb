@@ -1,0 +1,188 @@
+# language=en
+# probability=0.9995
+
+Hey, what's up guys? So welcome to this video. Now that you guys know on how to be able to
+structure your campaigns and basically have a game plan and going into your ads manager,
+we are going to start building out the testing aspect of the STS framework. And the thing
+is the way that we're testing this, like it kind of like what we did in the structure
+video, right? We're discussing that. We're going to have one campaign and then one ad set for every
+ad. Now there's a couple of reasons on why we do this, right? One, like what we said, we want to be
+able to make sure that we test out our creatives effectively, right? When we decide that we're
+going to go based off of what every other guru says and, you know, dump all of these creatives
+into one bucket.
+Um, you just don't know what's going to work, right? And yes, some things could work. Some
+things cannot. People say, if it's not spending, turn it off. You know, at the end of the day,
+what's ending up happening, right? Is that we're being told to do this. And then we're wondering,
+like, okay, why is this like sucking? Why is like this one ad getting all of the spend and,
+um, all the other ads are not getting any spend. And why did 90% of my budget go to this one ad,
+right?
+Because we have to train meta the right way in order to read, um, our creatives at the end of
+the day. So when we implement the testing aspect of this STS framework, we are trying to prove out
+what creatives work the best, right? And at the end of the day, creatives is at the core
+of this entire thing. Creatives is the whole aspect of how things are going to be driven.
+And if anybody tells you it's based off,
+of targeting and all that stuff, it is absolutely wrong. So when we test, we just want to justify
+what creatives are actually going to work, right? And this is a method that I've been using
+for years. Uh, I will continue to use it, especially when it comes to testing.
+Now, in the old ways of when we, uh, when I used to test this in a bunch of different, um,
+companies and clients and things like that, um, we were using, um, ad set,
+budget optimization, right? So we had the budget on the ad set level. And, um, there were a couple
+of little issues with that, right? Like one of the things is, is that we would have to like
+manually raise up and down the budget depending on what was winning. So we would turn off two to
+three ads. We would add the rest of the budget to the other ad sets, and then we would have to
+equally spread it. And it just became a little bit of a, you know, too much manual work, right? So
+what we end up doing is that we now have the budget on the campaign level. So our campaign
+budget optimization, and there's this new little feature inside of meta that's called ad set
+spending limit. So what we do is like, we're still utilizing the CBO, right? And it's still
+letting meta do its things, but we're putting these guardrails in place that allows us to test
+these creatives equally.
+And when we start shutting off specific ad sets, the ad automatically adjusts into the ones that
+are running and will actually add the budget to those ad sets, right? So this is, this is a more
+automatic way of us being able to, um, test this framework. Now, you know, in a later video, once
+we start adding creatives, you're going to start seeing like, okay, like now we could start adding
+like, you know, um, you know, mess with budget or anything like that. We can keep the same budget,
+add these new creators, see how they work and get them the same. So like we could continuously be
+cycling in these creatives much more effectively before we start scaling. So I'm going to be
+diving into the ads manager real quick inside of a dummy account and show you on how I set up,
+um, this framework. All right. All right, guys. So we are inside a brand new ad account. Now,
+how we're going to build this is that again,
+we're not going to be doing a top of funnel, middle funnel, bottom of funnel. We are going
+to go straight for the conversion. Um, so basically what we'll do here is that we're going to hit
+create here. And again, you may be either doing lead. You may be doing sales for me. I just do
+sales. Um, it just, um, because that's what we have. We have low tickets. We do webinars going
+based off sales. Um, we do, um, you know, everything that we can, we try to go in sales
+because at the end of the day,
+we want to make money. So we want to make sure that people have the intent in order to come in.
+Right. So we set this up again, we're going to take the naming convention that we had in the
+structure, right? So whatever your, your campaign acronym is, um, if it's a purchase or if it's a
+lead, um, what you're doing inside this campaign, your name, your dates, especially your dates.
+So, you know, when, when you guys have launched things, right. Um, so again,
+we're going to be campaign budget. And like what I said in the previous video,
+it's your budget off of what's going to be your daily spend. Right. So if you're going to be
+spending, um, you know, $3,000 a month, um, you divide that by 30 days, that's a hundred bucks.
+Right. Um, if you're going to be spending $1,500 a month and you divide that by 30 days,
+that's going to be $50 a day. Right. So let's say like, we're just going to do a hundred dollars,
+but you can do the same thing with 50. Um, you know, it just depends on how you are going to
+be spreading out those creatives.
+You also have to take into account how many creatives I'm going to be launching right now.
+Am I going to be launching, uh, three creatives and we're going to be launching five. Am I going
+to be launching six? Right. So let's say we're going to be launching five at $50 budget. Each
+ad set's going to take $10. Right. But let's say we're launching five creatives at a hundred
+dollars budget. We're going to be saying that each creative or each ad set's going to have
+$20. Right. So again, split it up. It also, it's also very dependent on the price of your product.
+As well. If it's a $17 product, you know, like kind of like what I currently have right now at
+the moment, um, then I've done $50, um, and $10 per ad set. I launched five ad sets of five
+different creatives and they started converting on the first day. Right. So you have to really
+methodically understand like how you're going to be splitting up this budget, uh, when it comes
+down to it. Right. So let's say we have $50, you know, we have a $17 product. Let's say like the
+day that I launched it for, for my low ticket, we have a S a $17 product. I have, uh, I wanted
+to start off with $50, which is what I did. And then I have five creatives, right? So now I'm
+going to put $50 here. Um, and then that's all we do here. Then we're going to go into the ad set
+level. We're going to set up our, our goal. We're going to go to website. We're going to,
+you know, go to our pixel. We're going to go to, um, purchase on this particular one.
+Again, this pixel is not live. It's just here for demo demo purposes. And then we're going to go
+here into ad set spending limits, right? So here on the daily minimum, we're going to do $10. Right.
+So, um, now what we end up doing is that we ended up going to next up. Now, again,
+this is very crucial because now this is going to let meta know that we're going to be spending
+equally across all the ad sets right now, basically.
+Every ad set is going to be at least spending $10. Now this fluctuates a little bit. And even
+with ABOs, it does the exact same thing, but basically what we're going to be doing is that
+we're going to be spending just a little bit, um, a little bit over or a little bit under,
+but the minimum is 10. Okay. Now we're going to set up the audiences. All right. Um, you have
+a video on how to be able to set up your audiences and everything like that. So we're going to select
+whatever audience we built and add it here again, um, broad targeting, right?
+Um, and then we are, um, not going to touch our placements right now on the ad level. Um, you know,
+again, like, I don't know if I'm able to, yeah, I should be able to, right. Um, you know, add in
+your URL, add in your creative right now with the creative is that when we add the creative,
+I'm just going to select whatever image here. Um, there are a couple of things that you do want to
+highlight your promotions, make sure that's off site links. Make sure that that's off. Um, unless
+if you have multiple pages, you have a homepage, you have another product, whatever the case may
+be. Otherwise don't, don't turn it off. Right. And we noticed in order for me to make sure it's
+turned off, I turned off the source URL, but I didn't have a source URL anyways, in the beginning.
+So I'm just going to grab whatever creative here. And then when I set up the images, I'm going to
+set up, make sure that they're all within the original aspect ratio.
+You can come in here and replace it. Now I've been, been seeing a little, little bug. I would
+actually do this after the fact I wouldn't be changing vertical placements or anything like
+that until after I load the creative. And then we're going to do, um, three different versions
+of copy minimum, right. And three different versions of headline.
+Right. So minimum of three versions of copy. And I just put like, you know,
+three versions of headlines. And then the call to action is like a learn more for me. Everything's
+learned more unless if it's something very specific, which is like a shop now for like
+e-comm stores or, or anything like that. Right. But usually for what we're doing,
+it is a learn more because they're going to go to a landing page and learn more about it.
+Now, as far as the enhancements is concerned, I turn off a few things, right? One of the things
+I turn off is this animation thing. I leave on enhanced CTAs. Um, I decide whether or not to
+turn on or off music, um, depending on how I feel that day. Now here, here's something kind
+of tricky that Meta's doing right on text improvements. I like to have this on, but
+what ends up happening is that.
+Now, now Meta is doing this whole AI thing. So if it's actually not letting you check this off,
+like how it is in this account and my other account, I could check it off, but if it's
+not letting you check it off, turn this off because what's going to end up happening is
+going to start putting different phrases in different places and AI, like you don't want
+the AI to be having that much control over your copy. Right. Because now it's going to throw
+more variations in there. So in this instance, I actually turn it off.
+If it does, if it lets you uncheck it, then turn, turn off the check and leave on text improvement.
+But if it doesn't let you uncheck it, then turn off text improvements, right? I do add overlay
+because it does this little overlay, but you know, using the text options, whenever it's like
+a five, six and putting that on top, you know, so, so for the most part, I leave some of this stuff
+on, there are other settings are not being shown on here that I would turn off as well. Like site
+links, shop links, um,
+products, things like that, all that stuff gets turned off because, um, you don't want people
+jumping into different products. Only if you're an e-com store, would you turn something like that
+on? But other than that, I don't turn that on. I leave it the way it is, especially when we're
+doing direct response. Right now, again, you're going to see your primary Texas here, everything
+like that. And you're going to see everything done. Now, once we've built out the first one,
+everything's said and done. We have our audience, right? We have a creative, right? We have a
+site. Everything's right. We have our naming convention in there. Then we'll go in here and
+duplicate the next one. We'll go here and then we'll change this to creative, you know,
+because we we're naming a creative one, creative two, creative three, right? So usually when I do
+my naming convention is M a E this is broad. This is creative one E M and then the date,
+and then when we go into number two,
+this is going to be creative number two. And then on the ad level is basically going to be
+almost the exact same thing, except I'm just removing broad. Right? So this, this is creative
+too. All right. So then I go in here, I delete the creative and then I add a new creative,
+leaving the copy and everything like that. Again, you may have to remove this again because it's
+going to actually turn on these site links. You do not want them to be on. And then I'll get this
+creative, add them here, make sure the ratio's good. Next, next, next, right? The, the enhancement
+should have stayed the same. And then we'll go into the next one. We'll duplicate this,
+go creative. Number three, remove the word copy. Make sure this is creative. Number three,
+delete,
+go in here, add another image. Again, make sure that you delete this
+next, next, next, right? And then I continue to do that for creative four and five, right?
+So now with the budget of $50 and each one of these meet being at a minimum ad spend budget
+of $10, we can, we are allowed to have five creatives at $10 each. Now, one thing I want you
+guys to be aware of, right? Is that if you go and have $50 in here and you say, okay, we're going to
+have five creatives, but I decided to add a six creative. I'm like, oh, I changed my mind. I want
+to add a six creative. You're going to have to do one or two things because what ends up happening
+is that since these ad sets are set up at minimum budget, you are going to be running into the issue
+that if you add a six creative at $10, you are going to get an error. So what does the error look
+like? Well, I'm going to show you real quick what the error looks like,
+right? So we have 50, let's say, I'm just going to put this at 20.
+Right. You are going to start getting an error. I'm kind of hoping it shows up here, but you will
+get an error, basically saying that you have.
+Seeded the minimum ad set budget, right? So for instance, I'm going to turn this on and off. I'm
+going to put this at 20. Now I'm going to turn this off and on. I want to see if it actually
+comes out because it should, especially when, uh, we're doing this right.
+That's right. It's actually not coming up, but you will get like a red error coming around on this
+side. You also get an error here saying that you.
+Have exceeded the minimum budget, the day or the minimum daily budget, basically. And all that's
+saying is that you have $50, but you're trying to run $60 more than what the campaign is allowing
+you to run per day. So when you add a six creative, let's say you have five, you have each
+one at $10 each. What you want to make sure is one or two things. Either you bring down the minimum
+ad spend, uh, limit, right? So we have six at $50. Then maybe.
+You're going to want to do $12 each or you add $60 to the campaign level, right? So either,
+or it works, but that's going to get you rid of that error, um, moving forward. Right? So when
+you do that, you want to make sure that you are within that allowance of the campaign budget,
+right? So if I'm launching, you know, a $200 campaign and I have 10 of them at 10 ad sets at
+20, the moment I add.
+Another ad set, it's going to give me that error. So I just want you guys to be aware of that,
+but this is how we actually run our STS framework on the testing side of things.
+Um, and this is how we actually build out the campaign. So I hope that it was useful for you
+to be able to launch out your testing campaigns. Um, and again, this is for a small budget. If you
+want to do a larger budget, like what I said, $200, then you can be a little bit more aggressive
+with more creatives, more ad sets, or bigger ad spend, uh, spending limits.
+Either, or it's very versatile in the way that you actually set this up. At the end of the day,
+we want to make sure that each ad set spends and that we know each creative is actually performing
+and getting results. And if they're not performing, then we know that those are
+duds and we want to be able to turn them off. All right guys. So that is it for this video.
+I hope you guys enjoyed it. Um, and I'll see you guys on until the next one.

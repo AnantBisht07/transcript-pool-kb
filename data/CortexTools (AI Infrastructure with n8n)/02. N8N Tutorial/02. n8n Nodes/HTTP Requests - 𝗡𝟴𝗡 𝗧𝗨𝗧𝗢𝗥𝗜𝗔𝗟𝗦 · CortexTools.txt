@@ -1,0 +1,127 @@
+# language=en
+# probability=0.9976
+
+Alright, HTTP request nodes. These are some of the most complicated things to set up inside of N8n.
+And if you want to build an automation that's actually useful, you're going to be using these quite a bit.
+Almost, I would say, every single AI automation I have ever built has included an HTTP request of some kind in it, in some kind of fashion.
+And it's just been one of the main ways that we've done this. And they're very, very useful.
+And that's why I really highly recommend paying close attention to this video.
+I'm going to try to cover this in as much depth as possible.
+That way, you guys feel confident with these that you could set them up inside of your own AI automations with little to no issues or problems that you might have.
+So, without further ado, let's talk about HTTP request nodes.
+Now, first things first, this is what you're going to see. It's this little purple icon right here.
+And then you see this little get thing down here. We'll explain what that means in just a moment here.
+I'm going to open up this HTTP request node. And this is what it's going to look like on the inside here.
+Now, this might look complicated, and it kind of is. But I'm going to break it down in very simple ways you guys can understand.
+Very top here says method. Now, your method, this is going to be essentially what the HTTP request node does.
+And there's a couple of different options that you can choose from, as you can see here.
+We have the delete option. We have the get option, head options, patch, post, or put.
+I'm going to tell you guys right now that I have only ever used get or post in most of my AI automations.
+I have never really used any of these other settings here. I just haven't needed to. There's really been no point.
+So, either get or post are the two.
+So, either get or post are the two.
+The two ones I use the most often.
+The two differences there, get is basically where you are reaching out to an API connection with some kind of application or something like that.
+And you're essentially telling the API source, hey, I want to do this. I want to do that.
+I want to create something, right, so on and so forth.
+That is when you would use the get.
+And then the post, the post method is when you are essentially,
+reaching out to that same API source and essentially having that info or whatever it is that you created come through to the HTTP request.
+So, you can see what you created or what you reached out for in the first place.
+That's going to be what the post method is for.
+Super simple, super basic, nothing really needing, don't really need to complicate that much further.
+All right, next part of the HTTP request node.
+Is the URL.
+Now, this part is really important because this doesn't work without a proper URL that you can connect to.
+There's a couple of different ways that you can do this.
+And what I'm going to do actually is I'm going to go show you some of our other AI automations that we've built.
+And I'm going to show you an example of how an HTTP request node actually is supposed to look when it's finished.
+This is a quick little example here.
+Where it is basically a UGC video creator using Google's VO3 nano banana and lovable.
+And essentially, these have, we have a couple of different HTTP requests here that we've set up here.
+I'm going to show you the very first one here, which is going to be used to create an AI generated image, which is this one right here.
+I've labeled it create image, but normally it would be called an HTTP request.
+As you can see here, I have this set to post.
+So, that way it's actually creating the image.
+And then for the URL here, I have this URL.
+Now, you're probably thinking to yourself, well, where did you find that URL?
+I simply found that URL by going to file.ai, which is, again, this, it's going to depend on which API you're using.
+For this specific case, I'm using a nano banana API source where I can use nano banana to essentially make, you know, images and generate images.
+This can be done.
+This is going to be different for whatever API key you're using or whatever API source you're using.
+This just specific example is for fal.ai, which is this website right here.
+Now, let me show you guys how to actually get that URL in the first place.
+First thing you're going to want to do is figure out what API you're reaching out to in the first place.
+We'll hit the explore button here.
+And then we'll scroll down a little bit here.
+And what I want to find is this one right here, nano banana, because that's the one we're using.
+As you can see there by what it says.
+Now, I'm going to click on nano banana here, which should pull up the API.
+And as you can see, there's these little tabs right here.
+I'm going to go to this, which is called the documentation or the API documentation, where we can basically start pulling some of the info we need to set this up properly.
+Now, inside of NADN, one of the easiest ways to immediately set all this up right the first time so you don't have to really make a bunch of changes.
+Or anything is by copying what's called the C URL or and which will basically import every setting that you could possibly need to set up this node properly.
+You'll have to switch it, though, with this little switcher thing right here.
+Many of the documentations out there for API sources will have some kind of switcher and you'll switch it over to HTTP request or C URL.
+Once you switch over to that, you're going to go ahead and do this.
+Submit.
+A request, which is usually if you're submitting to an API to create something that's typically where you're going for it.
+You're going to submit the request here.
+You're going to hit this little copy button up here.
+Sometimes, though, you may need to copy parts of this and leave other parts out.
+Just so you guys have some understanding.
+They're kind of like this.
+You'll hit and see or copy.
+Copy this or hit command C.
+Head back over to your NADN.
+And then up in the top right here, you can see this import curl button.
+You can click on this and then just paste your curl and inside of here and then hit the import button and it will automatically set up this HTTP request with this URL with the proper authentication.
+And then the only thing you need to set up is your credentials, which are really, really easy to do.
+We made a whole video and we're going to make a probably another future video to go even more in depth on that.
+But that's kind of how you basically can import these HTTP request setups.
+Really, really easily.
+And pretty much all that's left to do once you do that is go down here and set up things like the JSON body to pull info from previous nodes that you're probably sending info to this HTTP request in the first place.
+That's pretty much all you have to do.
+Make sure for your authentication you choose between either predefined credentials or generic credentials.
+I usually go with generic credentials and I do header auth.
+Just because.
+Because that's what I have most of my authorization set up for.
+And it's one of the easiest to set up.
+You just hit this little pencil button right here.
+Type in the word authorization.
+Enter in and then your API key, which usually you're going to get your API key from these platforms.
+I believe I can find it here in a relatively short amount of time.
+I should be able to just go to the dashboard and then go to manage.
+And then as you can see, API keys.
+And then there I can copy my API key and paste it.
+Into the value part after I've typed in the word bear.
+And that's pretty much it to set up authorization and credentials.
+It's pretty easy to do.
+And for these parts down here, you can send headers.
+I don't really usually do this on most of my HTTP requests.
+And there's obviously sending the JSON body, which can be written as a bunch of different things.
+In this case, I wrote this to pull info from a previous image generation prompt that's using an AI agent to make an image.
+Where it takes that prompt, feeds it to this HTTP request, and uses that prompt to create an image based on whatever the presets were inside of that AI agent, which you can see right here.
+That AI agent flows into that HTTP request and then essentially gives me that final output that I'm looking for.
+And honestly, guys, I know that might seem kind of quick, but that's pretty much it.
+HTTP requests are incredibly useful.
+You can create things with them.
+I'll actually scroll down here just to show you one more thing.
+You can actually get the video status or any status of something that you're building.
+So let's say you're doing some kind of AI generation thing.
+You can do the get method here, and you can just see, like, where is it in the progress of it being built.
+That can be another helpful use case for them.
+And then, of course, there's actually pulling that final link out there where we're basically just pulling that link out using just a slightly different URL here.
+Which you can find in the documentation.
+I'll show you real, real quick here where you can find that URL if you don't want to do the import crawl thing like I did earlier.
+This is what you can do.
+Let's say we want to create an image.
+We can just copy this right here and paste that into this URL part right here.
+And then just to show you, too, there's different types of things, right?
+So we want to submit a request.
+Let's say we want to fetch and see where the status of that request is.
+We can copy this URL right here and then replace that with our request ID.
+And then same thing for getting the result.
+We can copy this URL, replace it with our request ID into the URL part right there.
+Hopefully that helps.
+If you guys have any questions, DM me personally or post them in the community.

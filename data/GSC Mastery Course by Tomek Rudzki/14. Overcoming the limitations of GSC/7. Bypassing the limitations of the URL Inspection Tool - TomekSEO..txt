@@ -1,0 +1,42 @@
+# language=en
+# probability=0.9956
+
+In this video, we will discuss how to bypass the limitations of the URL inspection tool.
+The URL inspection tool can tell you when the page was visited by Google the last time.
+But the problem happens when you want to check a bigger list of the URLs.
+So in the traditional approach, you would grab a list of the URLs and then check them
+one by one in the URL inspection tool.
+However, there are three problems with this approach.
+The first, the URL inspection tool will block you after checking more or less 100 URLs.
+There is no specific limit, but this is based on my experience.
+And of course, it's time consuming and boring.
+But there is a much better solution.
+You can use the URL inspection API.
+If you don't know progress.
+I mean, then you can use it by screaming frog.
+So you just connect screaming frog to your Google search console.
+However, there is a limit of 2000 URLs per property per day.
+So this is a good solution, but of course not perfect for bigger websites.
+And another solution is to use server logs.
+Contain information.
+About.
+All the visitors coming to your website, including Google bot.
+So it contains such information as IP address.
+So this is this part date of the visit, which page was visited and what user agent was used
+to visit your page.
+If you don't know how to interpret server logs, which fields are, which you can use
+chat GPT.
+So here I asked chat GPT.
+With a sample log field, and then it explained me each of the fields.
+Then I can easily understand what's there in the server logs.
+Of course, there are many tools to analyze server logs.
+One of them is screaming frog log analyzer.
+And this is a kind of a summary of the ways to check Google bot last crawl.
+So the first Google cache has very low accuracy.
+It's of course easy to use.
+Then you can choose the best method based on accuracy and whether or not you expect
+this method to be easy or not.
+I have a personal preference to work with server logs, but most of the people try to
+avoid messing with server logs.
+They prefer other methods.
+It's totally up to you.

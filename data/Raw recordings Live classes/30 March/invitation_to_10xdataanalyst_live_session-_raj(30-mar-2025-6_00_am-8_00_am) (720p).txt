@@ -1,0 +1,1587 @@
+# language=en
+# probability=0.3838
+
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+you
+Thank you.
+Thank you.
+Thank you.
+Thank you.
+Let's wait for some time for others to join and then we can get started.
+Let's wait for some time for others to join and then we can get started.
+So I'll inform the team that it's not available.
+Hey Cameron, welcome in.
+Hi Vibha, welcome in.
+Let's just get started.
+Let's just get started.
+everyone a few minutes and then we can get started hey anthony welcome in hi subashini
+yes so someone from one to 10 x team has responded that you can you know email support
+after it one to 10 x if you don't find your ppt is there if you're facing any issue
+related to lms just reach out to them via email
+you
+you
+yes we will come in
+you
+all right so let's get started everyone
+um so welcome everyone to our second that second w session yesterday was day one uh
+i am raj our instructor for today i am a data science professional with experience in building
+large scale data science solutions and i will be sharing some of the software updates
+and the data science that we're using in this session so if you'd like to get started
+scale personalization system with over seven years of experience.
+Before we start with today's session, I would love to hear about in a chat in the
+chart, like how you felt about the yesterday's session, did you find it
+helpful, any particular challenges or highlights you want to share, please
+feel free to put it in the chat.
+What are you able to install W made your first visualization, export the data.
+All right.
+We could, some people are saying, good.
+How about others in the class?
+Are you guys able to follow, are you facing any challenges?
+We'll figure it out then in the chart.
+Okay.
+So we're going to go ahead and start the session.
+So, uh, so Bosney says good language.
+She was a diverse code.
+Pass me, see a hundred percent we bus is equal to follow properly.
+Anthony is saying need some help.
+I'm showing me my map option and not working.
+Okay.
+We'll you go with that?
+Can you guys saying all good yesterday?
+Thanks.
+I'm visualization five.
+I didn't get the states on the map.
+All right. So we'll start with that today, so that everyone can build up map and then
+we'll start the second session conferences. I miss 20 minutes yesterday, just worked out,
+just download free version, but it didn't ask me my name and details. All right. But
+as long as you have it, like you're good. So Washington is a bit more practice on different
+scenarios needed to understand different functionalities. So like I would recommend this to everyone
+in the class, you know, just go to caggle.com slash data sets. So if you go here, you will
+find a lot of interesting data sets, which you can, you know, build your visualization
+on. For example, these are some trending data sets, games and students, Korean dramas,
+data sets, just download any of these and, you know, like whatever you find interesting
+and you'll start building some dashboards, like analyze this data and, you know, you
+start building some visualizations in W. And I think that's a good start. Also, I
+did not share yesterday that this W public, if you're signed in or not signed in, you
+can just look at the visualizations built by community. So whenever you save your visualization
+dashboards, worksheets in W online, so let's say you build some interesting visualization,
+you can always save it on local or the W public. That is something I'll show you today. How
+to save it. And it comes here. So if you see this dashboard, right, you can just take
+a look how they're built it. So explore what community is built and try to, you know, like
+build a similar one, like once you get comfortable with tableau. So that's my recommendation
+that will get you more familiar with tableau. And today's session will also help you getting
+familiar with the tableau environment. And once you're familiar with the environment,
+you should be able to basically build these kinds of visualization, which you see on the
+screen.
+Like very easily. So that's me saying only one thing I missed that how to take one trendline
+and if you have time, please show it again. Sure, I'll try to cover that. But like, you
+can always refer the recording. And if I have time today, I'll definitely go over it, go
+over it again. Awesome. So thanks for sharing. We'll get started with the visualization five,
+which was your homework yesterday. So I hope some of you have attempted it. So if you're
+interested, you can go to the helpful screen in the chat box. So the question is, are you
+ready to start? So some of you are, but I think it's a good start. So, let's see if
+I can get started. So someone's mentioned that you're facing some issue with the map.
+And they mentioned that you're not able to see the States. So let's see this right,
+how to get started. I hope you have this connect screen open. And we had uploaded the
+startup data yesterday. So, I will just, I'll not be the step again using Microsoft Excel.
+So I'll just click on the, this icon W icon and add this distinct saved already. So yesterday,
+I didn't show you that, but you can just click on the icon and you can see it. So now,
+I'm going to show you that the start up data is already done. So the first thing that I'm doing
+So yesterday I didn't show you how to save it.
+So there are two options.
+Either you can go to file and click on save.
+So when you do this save, it saves your basically dashboard or worksheet locally on your computer.
+But if you want to save to Tableau Public, so this will go into your profile, which you have created online.
+And it will ask you some information like this.
+So Tableau Public sign in.
+You have to enter your details here.
+And it will basically, it's taking some time for me to load, but it will ask you for the, so it will send the data to Tableau server and your workbook will be saved there.
+So I had already signed in.
+So it had sent this visualization in Tableau Public.
+And you can go there and, you know, browse your, whatever you've built on Tableau Online and others will be able to view as well.
+So you can either make it public, private based on how you want to share it with the others.
+So.
+So I'm going to say it's 99 plus, plus, I'm not sure what this means.
+Can you please expand on that?
+All right.
+So let's get started with the fifth one.
+So we have, uh, what we have to do is like drag straight to the column shelf and we'll drag straight to the column shelf.
+Let me address one question here in the.
+Can you please drop the link to the Excel worksheet again?
+Are you referring to data will, or like, uh, what do you need?
+The data set.
+Do you need a link to the data, the data set that started data set you worked with yesterday?
+All right.
+Yeah, sure.
+I'll, I'll put it in here since you don't have access to, uh,
+PPD in the LMS.
+So this is the link.
+I'm sharing it again here.
+So you can download it from here and going back to the visualization five.
+So, uh, we have added columns to the state and now we have to drag to 2015 revenue because you're working with this revenue thing yesterday.
+So let's drag the 2015 revenue.
+So let's drag the 2015 revenue to the rules.
+And this comes up and click on, show me in the top right corner and select the field map option.
+Right.
+So, uh, let's look at this.
+Okay.
+Yeah.
+So if you click on, show me, you will see all these maps.
+And if I click here, right.
+On the map, you will see something like this.
+So it can everyone confirm.
+Are you able to get this far?
+Are you guys following along today?
+All right.
+So, but like I said, yes, Sebastian, he says, yes.
+Western says yes.
+Okay.
+And, uh, if you're able to come this far, you must be seeing that, you know, we are not able to see any states mark with the, uh, but there's some data, right?
+So that is something missing, but do you see something strange on the screen?
+Like, uh, I see the map, but I don't.
+See, like it's, it's getting populated.
+So if you see right on this screen, I see it something like 46 unknown.
+So do you also see that on, on your screen on the tablet, uh, desktop software?
+All right.
+Can you guys click on that 46 unknown, and you will see something like this special values for state.
+There are 46 values that have unknown geographic locations.
+What do you want to do?
+I did location filter data or show data.
+Default position.
+So let's just click on edit location and it says unrecognized, unrecognized, unrecognized, because it says your country region is India, but I'm trying to map United States state.
+So let's select that and see if that helps.
+So I have selected United States and let's click on.
+Okay.
+And you will see all the states now populated.
+So are you able to follow until here?
+This is.
+This is what we wanted to achieve with this exercise.
+All right.
+Calico says yes.
+How about everyone else in the class?
+Awesome.
+Right.
+What is now drag 2015 revenue to the color mark to create a heat map effect.
+Okay.
+So 2015 revenue to the color mark.
+We do see some color effect.
+I'm just trying to do some boldness here.
+Let me start here.
+All right.
+Yeah.
+Okay.
+So that's all from yesterday's class.
+I'm going to start with the today's session.
+That was a really good example.
+Which is supply chain optimization project.
+Check out the next slides.
+And we're looking at a case study with global tech solutions, leveraging BI in the industry.
+It doesn't take very long to get them in there.
+And some of you had mentioned yesterday, right?
+Like someone asked a question yesterday.
+study that will we be given instructions in a real time like in a real setting when you're
+working for some stakeholder so we're going to cover something similar to that but i'll be
+helping you on that but you will have some a similar case study when you're working in a company
+as a data analyst business analyst so let's get started so yeah before that i would like to cover
+some basically start page elements on this guide getting started tutorial and maybe we missed
+something yesterday so i'm also sharing the link here in the chat so if you see this right this is
+when you when you open that tab you desktop it shows us multiple things so one is this connect
+which is basically we can connect to all these connect your data via all these files systems
+if you want to connect data
+via server then these are the options and then there's accelerators which you don't use basically
+some accelerators basically some sample workbooks that comes with tableau desktop you will not be
+never you'll never be using that so mostly we'll be using this icon connect basically to connect
+to a data set and then you have discover where you can you know access some resources given by
+tableau and then they run their ads for their enterprise products so what what will be looking
+at this
+you
+, i can connect and if you want to connect to a server but these are the options you'll be using
+and you can all you'll be also looking at the workbooks you save here in the open thing so you
+can just try to click on it and you know enter your worksheet from here so that's something i
+wanted to cover and show you and this is how your worksheet looks like and
+then drag and drop we covered yesterday this is just a quick recap of what we did yesterday
+so do you know how to drag and drop to column shells row shell we were,
+we applied a filter yesterday as well we were able to drop our dimension measures
+in the marks mr multi- presuply chart as a All right
+ceolange receipt after dropping in color you can use any other map i just wanted to show these geographical locations with ashany that's why i used a Ümer but if
+but you can use pre-match anything you like.
+So then you're gonna always refine your view
+and explore your data geographically.
+That's something we just saw.
+You can explore data geographically.
+You can drill down into details.
+That's high level about W
+and we covered all of these yesterday.
+Now, today we are gonna cover one case study,
+which is supply chain optimization project.
+And we know how to connect to data.
+We can open recent workbooks on the open pane.
+We also saw how to explore public gallery for inspiration,
+which is basically this W public.
+You can come to this link.
+I'm gonna share this link in the chat.
+So you can explore.
+Once you're signed in,
+you should be able to see everyone's work for inspiration.
+So Varshini is asking,
+can I use another show map option?
+Is it okay?
+Yeah, you can use that.
+That's all right.
+And going back to our case study for today.
+So yeah, so basically you can,
+we also went over how to save your workbooks locally
+and how to save it to tableau online.
+So that's something we covered.
+And let's look at this company's background.
+Right? Global tech solution.
+So introducing global tech solution,
+like they're a multinational electronics manufacturer
+with production facilities in Asia
+and distribution centers across North America and Europe.
+And they've experienced rapid growth
+over the past five years.
+So whenever a company experiences a rapid growth, right?
+It often leads to supply chain complexities
+and in global operations.
+So like,
+think of your like own experience with global brands, right?
+Let's say Nike, right?
+Like, and they experiment,
+whenever they experienced the global growth,
+they might have, you know,
+run into the supply chain complexities.
+So we have to think about how my,
+how company might handle these supply chain challenges
+differently across various regions.
+So that's what we are going to look at with, you know,
+this case study today,
+and I hope it makes sense.
+So these are some challenges we're going to discuss.
+We're going to look at the three main challenges
+in supply chain issues,
+which global tech solution faces.
+So first one is inventory mismanagement.
+So popular items, right?
+It gets frequently stocked out
+and slow movers are overstocked.
+So that's one challenge.
+Another challenge is supplier inconsistencies
+with like basically due to varying quality
+and delivery times.
+And it could be also due to shipping delays.
+So inconsistent delivery times
+and leading to customer dissatisfaction.
+So we will, you know, like, you know, like, you know, like,
+discover how a tool like Tableau
+can uncover root causes of these issues.
+So for example,
+a delayed shipment might correlate with specific supplier.
+For example, in shipping delays,
+it could be due to specific supplier
+or a particular warehouse,
+which may be understocked
+because of inaccurate demand forecasting.
+So we'll see how Tableau or a tool like Tableau
+can help uncover these kinds of issues.
+Then today's data set is this global tech solution data set.
+I'm going to share this link with you in the chat,
+but let me open this first and see how data set looks like.
+So this is how your data set will look like.
+And I'm going to first copy this link,
+share it in the chat.
+So yeah, so we have four data set in the Google drive.
+And let's download them one by one first.
+So if you just click on this three dots
+and click on download,
+it will download the data set.
+Then again, click on three dots,
+click on download.
+Then again, click on three dots, download.
+You have to download all these four data sets.
+So let's make sure we are able to download these data sets.
+I'm going to wait for all of you to, you know,
+like download this because we're going to work
+with these data sets today.
+And
+let me know in the chat when you're done.
+And if you're facing any issues with the link,
+please let me know.
+And then we'll obviously go over like what these data sets
+are about, but let's make sure we are all are able
+to download these data sets.
+Let's give each other a few minutes to download.
+Once you're done, please ping in the chat.
+Okay, Sebastian, he says done.
+Done.
+I hope everyone is following along.
+How about everyone else?
+All right.
+Thank you.
+Bye.
+Bye.
+All right, so I'll move on.
+And maybe I'll talk about these data sets.
+Meanwhile, you can download these data sets from the Google Drive link.
+So we have like four data sets here, as you can see on the screen inventory data, sales
+data, shipping data and suppliers data.
+So first one is related to inventory mismanagement.
+So basically, how this data set will help is right, it will show stock level across
+the regions, example, current inventory counts, reorder points, and I would want you to you
+know, like explore this data on your own time, open this data set, you know, it's the format
+of these files are dot CSV.
+So yesterday, we worked with Excel access file, which Excel access extension, which
+is used by Microsoft Excel.
+Today, we are going to use dot CSV, which is comma separation.
+I'm going to walk you through how the file will look like.
+But let's just go with the data sets first.
+So inventory data is all about showing stock levels across regions, identifies fast moving
+versus slow moving products to pinpoint potential overstock or stock out scenarios.
+So we can use it we can use this data set inventory data basically to see if let's
+say if high demand high demand smartphone are running out faster in North America while
+piling up in Europe.
+So those kinds of you know, analysis we can do with this data set alone.
+Then if you look at suppliers data, if you look at suppliers data, it will contain vendor
+details including lead times, delivery, reliability and quality ratings, which would help us compare
+supplier performance side by side to see who is late or delivering subpar quality.
+And we can determine if simple if supplier a has, you know, two data sets.
+Then we have two day delay, which can cause you know, like delays in the production schedules.
+Then we have shipping delay data, which is order dispatch and delivery details.
+So this will help us you know, track dispatch and arrival dates, enabling analysis of average
+shipping times, bottlenecks and delays.
+For example, shipping consistently, you know, like, for a certain country, and we'll see
+that pattern and you know, can plan alternate routes if there is a delay in the production
+schedule.
+For shipping.
+All right, I see some messages in the chat.
+So Cameron says, I can't click on anything, I need to get the files, it doesn't allow
+me to click.
+Okay, Cameron, can you expand like, are you on the Google Drive link?
+And you should be able to click on these three dots.
+Most of us are able to click on it.
+I would recommend going to the link again, and you know, just click on Yeah, awesome.
+So yeah, coming back.
+So and then there is like, we can also, if you look, we want to look at the sales data,
+which can can tell us like, you know, overall business, right, revenue and sales trend.
+So we can correlate them with the inventory or shipping issues.
+And it can also reveal lost sale opportunities when items are stopped or delayed in the sales
+data.
+So for example, if there's a spike in demand for a particular, let's say smartphone or
+laptop model, but shipping is delayed, we can quantify the lost revenue in via this
+data sales data.
+So and also like once, whenever we have these kinds of multiple data for one company, we
+can always, you know, blend them together to get a 360 degree review view of what is
+causing stock outs, delays or cost overruns, maybe, you know, like, join them together
+to see what is happening from, you know, like from inventory to sales.
+And we can join these data sets on product IDs, or maybe, you know, supplier IDs to track
+how a single product journey from supplier to warehouse to customer impacts revenue and
+satisfaction.
+So this is what we want to understand why are these data sets.
+And that's what you know, like supply chain optimization is all about.
+Okay.
+And ultimately, the goal of this exercise is, you know, to pinpoint specific solutions
+to the stakeholders, like, you know, adjusting order levels or switching to more reliable
+suppliers based on our findings, which we will see today.
+So I hope everyone is able to download the data set.
+And the Tamil says, Can you send the link again?
+Sure.
+So I'll give you an address.
+Yeah, there's the link to the data set.
+Now, let's inspect these data sets.
+Okay.
+If you have downloaded these data sets, you should be able to see one minute Yeah, so
+I have basically downloaded this in.
+So I, I basically downloaded this inside a folder.
+So, for most of you.
+Okay.
+For most of you, it might be in inside downloads, directory, or maybe wherever you saved it.
+But just for some organization, I have downloaded inside it, let's say data folder.
+And let's see how all of these file looks like.
+So if I let's just inspect supplier.csv.csv, I am going to open the CSV using TextEdit.
+Let's see, does the key.
+Oh, yeah, I'm good.
+Okay.
+Great.
+Oh yeah.
+Great.
+Yeah.
+Oh, I'm open.
+Oh yeah, done it.
+Yeah.
+Yeah.
+So this is how your data looks like for supplier data.csv and view, here, okay, so this file
+And if you can see it's all comma separated and yesterday, if you have seen that, uh,
+you know, startup data yesterday, yeah.
+So this is how your supply data or CSV looks like.
+It is comma separated.
+As you can see, all the columns are comma separated in comma separate.
+This is the extension, which we are going to work today dot CSV.
+Yesterday we worked with dot Excel X six, which is an extension for Microsoft Excel.
+Today we're going to work with dot CSV.
+And if you upload this kind of file in the Excel X six, it basically converts them into
+columns and behind the scenes, it uses some other form of encoding, but yeah, today I'm
+going to work with this one.
+So we have inspected this one of the files, which is supplied at data dot CSV.
+Now let's go back to our data sets.
+I see a message in the chart.
+Alberta says we can download from PowerPoint later, right?
+Yes.
+We can download from the PowerPoint later.
+Yep.
+But, uh, I'm gonna like, um, give you some, like, show you how to work with tableau using
+this data set.
+So if you want to follow along in the session, please download it right away so that you
+can also follow along because you will need the data to be able to do the exercises today.
+All right.
+So, uh, I hope everyone is able to download and, uh, yeah, now let's, uh, basically
+we have window work.
+Yeah.
+We have the, uh, all the extensions like Excel, Excel, CSV, which I've worked with so far.
+And let's go back to the tablet software.
+I'm going to click here and today we're going to work with a new worksheet.
+So this is a new, new case study.
+So I'm not going to use the same one, which we were working with yesterday.
+So let's click on file.
+If you see and click on new, is everyone able to click that?
+And once you do that.
+A new top will open and take some time to open.
+So be patient.
+Yeah.
+So for me, it is opened here.
+I'll do a remove this.
+Okay.
+Is everyone able to open a new worksheet like this?
+Yes.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Can you please confirm in the chart?
+All right.
+I see only one.
+Yes.
+How about everyone else?
+Okay.
+I see a few yes, this I'm going to move forward.
+Okay.
+Let's try to connect this data set, which we just downloaded.
+And, uh, I'll again, click on the, uh, this, this thing, which is the icon of
+the W and today yesterday, if you remember, we clicked on this Microsoft Excel,
+but today the format of the file has changed today, we have CSV files.
+And if you click on CSV is basically a text file.
+So we click on the text file.
+And once you do that, it will try to locate your file, wherever you have saved
+and just click on supply data or CSV, which we just inspected.
+And let's try to upload that.
+So once I click on open, I'll see something like this.
+So are you able to get here?
+And in that folder, uh,
+there were other files as well.
+So basically tablet, what the W does is, you know, it will automatically list
+all the files under that folder.
+So I have only loaded supply data or CSV, but it is showing you, if you see my
+connections, I've only made this connection, but these are also made
+available by W because it lists all the files in the directory.
+So whichever directory you are in, you will see all the files from there.
+So that's why I created a separate folder where I had, you know,
+downloaded all the files, because if I just down.
+Like if I had read, you know, just opened it from the download folder, it would have W
+must have listed all the files.
+So I wanted to avoid that clutter.
+So just like did some reorganizing to make things better.
+So is everyone able to follow until here?
+I see a lot of yeses.
+Okay.
+Uh, happy says I've not been able to install tablet on my system.
+It kept on generating errors.
+Okay.
+Happy.
+I think we shared one link yesterday, Calendly link.
+You can book a support session to help you out with that.
+Uh, today I'm going to just focus on these exercises, just for just, you know, like,
+see what we are doing today and maybe use tablet online if the, um, uh, offline
+version is not working, I'm not sure.
+Like the steps will be the same almost, but you'll have to
+upload your data sets on the system.
+So see if you can use tablet online or maybe, you know, book a support session
+later to help you with the download.
+All right.
+So.
+Like we did yesterday.
+Uh, Hey, one minute.
+How do I remove this set?
+In love movie.
+A minute.
+Let me see if I can remove this.
+All right.
+Okay. All right. It doesn't matter. So, um, if you see it listed all the fields, which
+are date, supplier name, product category, product name, and we have on-time delivery
+rate. Uh, so if you see all that, all these things are in blue, which we had discussed
+yesterday were dimensions. And then we have, you know, like in green, which are measures,
+which is on-time delivery rate, defect rate, cost per unit. So these are all the fields
+and which are listed here. And this is how it example data looks like. So this date is
+in this format. These are supplier names, allied electronics, innovative supplies, tech
+card. And these are the products, laptops, smart home devices, variables. These are the
+products. This is the LXPS. And we have some online on-time delivery rate, defect rate
+and cost per unit. So that's all about data. Yeah. Now moving on, let's
+go to the next slide. Yeah. So, uh, first, uh, so today we're just going to work with
+one of the data sets we looked at today. So we are at four data sets, but I'm, I'm going
+to focus on, you know, supply data set and, you know, build some visualization using
+it. So we'll start, you know, by examining, uh, our suppliers at a higher level, uh,
+at a higher level to see their overall on-time delivery rates. And this can help us, you
+know, quickly spot top performers and, you know, potential red flags. So let's get started
+with that. And I would need your inputs, you know, like how we can do that. So let's get
+started. So I right now I'm in the data source. I would, uh, request all of you to click on
+the sheet. Is everyone able to get here?
+Let's see.
+I'm not able to connect CSV file. Okay. I'm strongly saying please, which data are we
+working with now? We are working with supplier data. So you have to only import the supplier
+data and that's, we can expand on what is the error you're facing. So I hope you connected
+with, uh, please remember guys, if you, if you click on Microsoft, excellent importance
+CSV file.
+Yeah.
+will face an error i see a dot csv is a text file so just click on text file and click on
+supply data or csv and just open that we are going to work with supply data today so we just need
+that i'm going to go back in and it should look like this and in connection it should show supply
+data text file is everyone able to follow until here how about rush me and armstrong rashmi is
+done
+all right so i see pss so i'm going to move forward uh let's click on sheet one and uh today
+uh what armstrong says my screen is looking different okay uh how is it looking different
+can you share expand on that we'll come back to that uh maybe just spend one minute one more
+bit
+and let's fix this
+allow me a minute guys
+so
+which icons are not able to see armstrong
+the connect icons maybe just you know like uh close the table and uh
+so don't worry about it
+we'll start it again
+please use mouse highlighter so we can see where you click
+okay are you not able to see my uh mouse icon right now i'm not clicking anywhere as of now
+okay armstrong is able to work with it
+all right let's move forward
+so uh
+um
+So, uh, we have, uh, this, uh, basically we want to look at, uh, our overall on, on-time
+delivery rates.
+So let's move supplier.
+So we see all these columns, right?
+Which are in blue are dimensions and the green ones are the measures and we can move supplier
+to the columns.
+This is what we want to investigate and the, uh, on-time delivery rates, which is in measures
+and we can move it to call Rochelle like we did yesterday.
+So are you able to follow until here?
+All right.
+Yeah.
+And we can also, uh, name sheet one as, you know, like, it depends on how you want to
+name it.
+But, um.
+I'm going to call it supplier on time.
+Delivery rate.
+Okay.
+I see a lot of people are able to follow until here.
+So I'm going to move forward and, uh, this is, uh, like, uh,
+So this is, uh, we have some, uh, some of, you know, like, uh, on-time delivery rate
+by default, but let's say we want to look at, you know, average on-time delivery rates,
+uh, because that would make more sense in this case.
+So I'm going to go to click or right click on the, some this, if you click on this pill
+green pill, click right, click on that and go to measure.
+So by default, it's always some, I just want to look at the average on-time delivery rates,
+because in this case, if I have to.
+compare different suppliers, I would want to look at the average. So let's look at the
+average and this is how it will look like. So is everyone able to follow until here?
+So there's a Anthony says I can't see a supplier on the tables list. Okay. Anthony, if you
+click on this, come back inside, click on data source. And if you see connections, right
+in connection, you would see supplier data. What are you seeing there? Yes, so Washington
+he says suppliers name is suppliers. Oh, okay. I think he's asking what to call him. Okay.
+Yeah, supplier name, you have to drag to the column shelf.
+So if you see on the left side, there is supplier name column, which is dimension,
+you have to just drag it to the columns. Let me know if you face an issue. All right, so
+we have average on time delivery rate for all the suppliers.
+So this is a light electronics. It's only 96% at 1.96 96% average time on time delivery
+rate. Then we have global components, then we have innovative supplies, and prime parts
+and tech core. So Anthony saying my say inventory data. So I think you did not import the right
+data set. So we had four data sets. We had we wanted to only upload the suppliers data
+dot CSV.
+So if you
+see all these data sets, I think you have loaded this one, Anthony, we have to upload
+supplier data dot CSV to the public. So maybe remove that and you know, like this import
+the supplier data dot CSV and start again.
+Yeah, so Sebastian is asking how to change average delivery rate to percentage. So we'll
+we'll cover that today. And but just make sure that all of us are able to follow until
+here.
+Okay.
+So now we see, you know, like each suppliers, average on time delivery rate, and you know,
+like, most of the bars are above point nine, basically between 95% 200%. Which indicates,
+you know, consistent timeliness, well, like, you know, anything lower, much lower delivery
+rate.
+And then you can see all of these, I think almost every supplier and each provider.
+be a concern so there is no concern everything is between 95 to 100 so yeah like if you see
+anything like you know lower than 90 like that could be a concern but here everything looks good
+so far so yeah uh that's something we can interpret using this visualization moving forward
+uh what else we can you know like think uh certain let's say uh we
+encounter some suppliers which have you know lower on-time delivery rates
+like what are some other factors it could be it could be right so for example it could be distance
+like distance for the delivery resource constraints or process efficiencies so which would
+be you know prompt us to look at uh further investigation maybe using this data set or other
+data sets we have access to
+so that's something you can always infer when you have an insight like that now uh let's uh
+drag the supplier name to the color mark so we covered marks yesterday like color there is a
+color mark size mark label detail tooltip but we're going to cover like most of them again
+today so that it may start making sense how we can make a use of them so let's say if you want
+to you know see uh these bars by color coded with the supplier names so we can you know just
+drag this supplier name and put it in the color so you will see you know these are color coded
+by the supplier names right how many of you are able to follow until here
+all right so
+everyone is able to follow all right
+if you have any doubts please drop in the chat
+now we are color coded by supplier name right now let's take on average time average on time
+delivery and let's put it on the uh by size so we have on time delivery rate by default it when we
+added to the row shelf then we right clicked on it and you know change the measure to average
+now i wanted to you know add this on time delivery rate by size so we have on time delivery rate by
+size and let's see what comes up. Right? So I, you need, this is color. This is size.
+I want this by size by default. It's color sum. So I need to change it again to average
+and let's see what happens. Right? So how many of you are able to follow until here?
+What I did was I took the it and dropped it into the size.
+All right. Yes.
+Nice.
+Yeah. So when we did this by, you know, size, it is not giving any extra, you know, like,
+like the,
+any value. So let's try something else. We can also, you know, do also add
+supplier name to the label. So we see there is a label here, right? So
+let's try adding the label here. Okay, so we see labels are added here
+now. So this is what happened when you added here. But we already have
+labels here, right? So this is again redundant for us, it is not giving
+any extra value. But I'm just trying to, you know, like, walk you
+through all the marks which are present here. So that's what we want
+to, you know, like, understand in this worksheet, step by step. Let's
+see, there's any issues. Yeah, there's nothing different, Rashmi, but
+just wanted to showcase how these marks work, and like when you can use
+them. But right now, it's redundant in both the cases. So I'm going to
+move it back.
+And this one as well. So what we are trying to do is, you know, like, go
+over these five marks, color, size, label, detail, tooltip, and basically
+and see what they do. So that's what I'm trying to show you guys. And
+also, if you see, right, show me button here. If you just click on
+that, you will see some legend here, right? Supplier name, Eli
+Electronics is coded by blue, local components by orange. Again,
+it's redundant for us, because we can see that from here. So you can
+always, you know, right click on this and hide this if this is one
+minute. And you can whenever you make a mistake, you can just click on
+this and you know, go back to click on this. You can always hide this
+card if it's of no use. For me, it's like right now it's of no use. So
+I'll just hide this, but you can always bring it back. So is everyone
+able to see the
+legend on the tableau screen? It was on the right side. If it's if the
+show me is open, you will not be able to see you have to click on show
+me.
+Yeah, my sheriff is asking how to bring it back. I'll show you guys how
+to bring it back.
+So how to bring it back, this right click on your chart, go to
+legends. Color legends supplier means this is how you can bring it
+back. Again, I'll just remove it. So Washington is asking, is it like
+hiding a particular supplier bar graph? No, we are not hiding anything.
+Because if you see the x axis, right, it's already evident which which
+one is which one. So like, it doesn't make sense to have a legend here.
+So you can see it. But you can always keep it whatever you prefer. But
+like, it's just not adding any value to my dashboard or like visualization.
+So I'll just remove it. All right, I hope everyone is able to follow until
+here and understand how we can use these marks. Then let's say we have
+already.
+Already covered how to turn legends on and off by right clicking on the card,
+you can always click on the legends, bring it back. And you know, from here
+also, you can remove it. So you can turn it on and off these. Now we'll
+cover formatting, right? So let's say I bring this, I'll bring this back
+here, which is basically average on time delivery, which is here. And what we'll
+do is we'll see how we can format these.
+Access. We haven't covered that so far. So let's see how we can format this
+rate. So if you right click on the average on time delivery rate, there's a
+format button. And just click on that. And it will open a screen like this. It
+says format average on time delivery rate. How many of you are able to follow
+this?
+Okay.
+Yeah. So what I'm trying to cover is, uh, like how to format these access. So this is our
+Y axis, which is our X axis. So I had, you know, click right, clicked on the Y
+axis and click on format. And it, and if you see the heading, it says format
+average on time delivery rate. So I can only format this thing from here. And it is
+showing me two tabs. One is access and one is pain. So this is access and this is
+pain.
+So for access,
+this and pain, this, right. So I hope everyone is able to come until here. And
+what we can do is, you know, uh, maybe try a bunch of the options present here.
+Let's say I want to see the alignment, right. And it's automatic, but let's say I'll do
+this. What happens here?
+Things happening.
+Okay.
+Okay.
+Let's try something else. So maybe you want to increase the font. Right. Let's service
+make this 20.
+Okay.
+So it should change the average value.
+So let's see, let's see.
+Ah.
+Okay.
+So it should change the average value.
+on time delivery rate. I think I got it what is happening. So let's first get this into
+the label. And let's make this average. So how do you make it average? Like here? Yeah.
+So I had made a mistake here, we need to I cannot see format. Okay, I'll do it. I'll
+do this again, guys. Sorry about that. So let me remove this. So is everyone able to
+follow until here? Armstrong says I cannot see. Okay, awesome. So let's bring back on
+time delivery rate to the label. So I'll drag this and put it in the label. And it's this
+some right since you're working with average, I'm going to change this to
+average.
+Average format. Right click on this pill green pill. It is a format button. Sorry, not we
+have to first changes to average. So click on major and then click on average. So let's
+do this first. Are you able to come until here? So what we did is we drag on time delivery
+rate to label and just change that to average. That's all we did. I hope everyone is able
+to follow until here. All right. So if you see something like this, now what we have
+to do is format. See how we can format this axis. Let's click on format from here. So
+we have to right click on the marks pane. And you know, click on format. And here we'll
+see now what we can do. Right. So right now it's automatic. You can either do this, you
+can either do this, you can either do this. Or you can either click on the right click.
+horizontally and maybe reduce size also so i'd increase the size so you can see all
+this is all the all the customization you can do so let me know if you can do this
+and there are like lot of options you can try and this is this one this is for the pin now
+you see like all the changes are happening in the pane likewise you can do on the axis as well
+this is so when you do the changes here so for example this i increase this to 15 let's say
+this would the changes will happen on the access side so you can try these options change colors
+all these things but you know just but but all the changes that are happening only for the average
+on-time delivery rate so make sure you have it here so that you can making changes on the average
+on-time delivery rate how is everyone feeling about this like are you able to
+follow until here sorry about the confusion earlier all right
+so i see few s's i think everyone is able to follow all right so armstrong is saying he
+doesn't see average okay let's do it again uh i'm gonna move it back and i'm strong you have
+to
+take this on-time delivery rate and drop it to the label
+and you should see some right so are you able to see some
+can you please confirm in the chart
+no okay so what do you see when you drag online delivery rate to the label
+are you seeing something in the marks tab
+okay what are you seeing in the marks tab
+okay what are you seeing in the marks tab
+edit that's strange
+i would like uh i'll go over this step again maybe you can also try again
+bring on time delivery rate to the label and right click on this and when you go to measures
+you have to click on average that's all you have to do and you should be able to see that so you can
+see that if not we'll follow up like we can follow up later in the una segment if my buy
+is not working for you but this is how it should work it's working for everyone else
+so i don't see any issue here it can definitely help later on
+all right uh let's move forward so i want to remind everyone that you know like this this
+is day two of tableau and we have already gone over a lot of things in tableau and we are halfway
+through but this can feel a bit overwhelming so please hang in there and yeah like yeah i see some
+message in the chat yeah armstrong says okay now yeah so this can feel a bit overwhelming because
+a lot of uh it's just day two so please hang in there and uh we'll be having more and more of
+practice
+so all of this you know what we are doing right now will feel natural to you and we have already
+done a lot of this stuff yeah so congratulations in that and now let's say you know let's click on
+the uh average mark here and you know let's see uh how we can change any of these different marks
+you know just by clicking on them so let's say uh this this thing right if you if you if you're
+on this mark right next to average you can change it to color right and you can change it to size
+you can change it to label and you can change it to detail you can change it to tooltip this is just
+for the demonstration purpose like this is how you can uh change if you want to you know like
+change the mark type i'm just going to go back just wanted to show you like how you can you know
+change that so is anyone able to try this
+okay please confirm in the chat
+so whale is asking do we create a relational table in tableau
+like we do in power bi yeah so uh this is relational data yeah
+and we have created this table using uh the csv today yesterday we did using uh excel access
+as aspect to enable us to try the actual algorithm you know we knew to use it
+so let's try this out
+what you're seeing right the supplier name and average on-time delivery rate this is our tool
+tip but by default it is showing supplier name and average on-time delivery rate what if i wanted
+to show some also right here so by default is showing average let me change this to some okay
+and right now it says tool tip so this is only going to come in tool tip so let's do this and
+when i hover over you know i'll give this again so now i can see supplier name average on-time
+delivery rate and on-time delivery rate which is basically the sum of on-time delivery rate so
+how many of you are able to try this basically when you want to show multiple things really
+multiple measures together on the tool tip or hover tip you can do this
+so let me know if you're able to try this out
+all right i see a couple of s's
+all right
+all right i see a couple of s's
+so if you hover on this you will see the tool tip has multiple options now
+so when i had average it was redundant because you know i'm creating a chart for this only but
+if you want to show additional information you can always add more like this using a tool tip
+tamil says can you show again sure so uh tamil we had something like this
+earlier average on-time delivery rate and what we did was selected selected the
+seventh grade grade ring on average when you aside you Driver's
+get on all these bars right which is green enabled it was
+thank you
+words not available cat people please repeat please because after two and it okay sure i'll go a little slow so again once you're here on average click on it and click on the tool tip and what you can do is instead of average so yeah this is two perché todas las cosas beneficias con las destas electrónicas y pueden lograr todas estas cartas cuando se enfrentan a varias libras sobre todas estas bardes cuando se enfrentan a varias libras sobre todas estas barras sobre todas estasagesas.
+the the pop-up you are seeing is the tooltip which is showing supplier name and average on-time
+delivery rate which was there by default because we created a chart for these two things only
+and let's say if you want to you make use of tooltip we can always change this measure right
+click on this and go to measure and let's say i want to show some as well i can click on some
+and when you again go and hover on this bar now you will see three things supplier name average
+on-time delivery rate and on-time delivery rate which is a sum of on-time delivery rate
+so i hope everyone is able to follow until here
+how about tamil masharraf is it clear now
+all right
+so what we did was changing change this tooltip from average to sum and now it shows sum as well
+if you hover over it and yeah so we can also you know put the uh let's say defect rate also to the
+pop-up how we can do that just drag it here and change this to tooltip and it will come here as
+well so these are only measures we had right so we can also put the defect rate also to the pop-up
+defect rate on delivery rate brought on time delivery rate here be showing average in the y
+axis and i've added for tooltip you know sum of on-time delivery rate and defect rate so are you
+able to do this awesome let me know guys if i want to repeat you want me to repeat arms functions
+now all right
+so let's do it again uh i'm gonna move this back so um like we like we can see right in our table
+section we had a few things like dimensions and measures we dragged on delivery rate before and
+added added in the tooltip when we were seeing three things supplier name average on-time
+delivery rate and on-time delivery rate now what i've done is there's a defect rate column as well
+which is a measure so i'm going to put drag it again to the marks
+and by default it shows some that's that's what i'm interested in but i want to show it in the
+tooltip so i'll click on this thing by default it is showing me detail but i want to bring it in the
+tooltip so just click on the tooltip click here and click on the tooltip now when you hover again
+on this now you see four things and and in addition to previously we have added defect rate
+so you can see the defect rate also here which is the sum of some across all some across the supplier
+so i hope everyone is able to follow until here
+any doubts so far
+all right
+uh now uh what we can do is you know like let's change this back to
+uh label instead of sum so let's say label okay this is defect and let's say this is
+again it is showing us labels if i change this to label this will show the labels here
+so that's something you can also try and yeah and let's remove the defect thing now
+i'm gonna move this back and let's change this to average again like like we're doing earlier
+this is average now so we are showing average here which are labels
+so everyone is able to follow until here
+so let's just remove this because as you can see here they're all different now if you click here
+your label you can see that they're all there are labels in this particular case which are labels
+and it is saying that they are anyway based guards so if you navigate you come back to
+whatever we just said in that case this guy is manually responsible for them directly so i'm going to hide
+you so your label is crash so so that's how you change your allies to by default
+here like that you would like to label equals a definition first you're very much affected
+works well so i'm a لlaughs paper max j
+All right.
+So
+now, let's right click on this, and maybe click on Edit access.
+And let's see what comes up.
+Right.
+All right.
+So it says general tick marks.
+And you come to custom Okay, let's close this for now.
+And we come back to this, how to work with the access thing, I just wanted to show you
+how to convert this into percentages.
+So let me see how we can do that.
+Yeah.
+So
+you just click on
+format.
+And what we want to do is bring this to percentage.
+So if you this is point, or this is numbers, yeah.
+So right click on again, I'm going to repeat this, right click on right click here on average
+on time delivery rate, and click on format.
+And there are two options.
+Axis and pain.
+If you are working with pain earlier, you will be by default, be on the pain, pain tab.
+But go go to access because we want to change this to percentages now.
+And you will see something like this scale text numbers alignment.
+So I'm going to click on numbers and click on number standard, or maybe custom.
+What we need is a percentage.
+So I'm going to click on percentage, and I need zero decimal places.
+So I'm going to do this.
+So after that, and just close this, and it shows percentage now.
+Is everyone able to follow until here?
+So what we just see right how to convert these number two percentages.
+And I see a question in the chat.
+If you make two fields as labels, how can we differentiate which one is what?
+So I don't understand this like two fields as labels.
+Like are you saying in marks?
+Yeah.
+Yeah.
+All right, let's do that and maybe see if we change supplier to label.
+So when you do two features, labels, all the labels will come on the back.
+So I'm going to go back my share of is asking repeat change to percentage, please.
+Sure.
+Sure.
+Let's go back.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Okay.
+Okay.
+Yeah.
+I can, I can not go back until there, but I'll just again to be right.
+So right click on this, y-axis and click on format and you will see two tabs here.
+Basically we are formatting average on-time delivery rate.
+So you will see two tabs by default.
+If you were working with paint tab earlier, you will be bring back to paint tab or access
+tab.
+Just click on the access tab.
+And you know, there's a, a scale option go to numbers.
+to numbers and you will be on the automatic by default which you were seeing earlier but
+we want to bring this to percentage so let's click on percentage and reduce the decimal
+places which would be two by default bring it to zero so you can use this or either enter
+so then you will see percentage i hope everyone is able to follow until here
+all right
+all right so why the percentage is reflecting not on the labels all right yeah we will do that also
+i can only edit access
+yeah so this is the access we wanted to edit armstrong i don't understand your question
+oh okay if you right click on this you should
+did you write
+click on the y axis. And is there a format option? You don't see format option. All right,
+that's really weird. Should not happen. I hope you are clicking not clicking here, you
+should click here on the left side. And then the format some format should appear. Maybe
+you can share a screenshot of your screen Armstrong. We can take a look. Yeah, there
+was mentioned that if you're using an online version, format option is not available. So
+I would request everyone who is following along, use the software. These exercises meant
+for the software, there's slight changes when you use public W public online, I'm not familiar
+with those changes. So I would request anyone to use the software because you will be using
+this software.
+And the enterprise also, it will be slightly there will slightly more options. But these
+are like this covers everything. Yeah, so actually, we'll cover that also, you can always
+do. There are ticks, something similar to ticks, you can always fix that later on. We'll
+cover that in the class today. All right, so I hope everyone is able to follow until
+here.
+And let's see what else we can try here, right? Let's say what is this alignment rate
+normal up? Okay, so if you if you want to change the alignment of these axes, you can
+play around with the alignment. And I'm going to keep it normal. So this works for me. So
+that's something you can also try. And let me know if you're able to try this. I see
+something in the chat.
+Armstrong, can you confirm are you using tableau? Like online or you have to download the software?
+So we've had mentioned that there is no format in the tablet public online. You have downloaded
+it. Can you share a screenshot of your screen you're seeing, like when you right click?
+How about everyone else? Is everyone else able to follow? Like are they seeing this format thing in the software? Are you also facing similar challenges?
+All right.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+So now let's go back to pain and see if we change the numbers here, right? And, basically, there
+is again alignment, let's see what happens here, it already went over to this red light,
+red lamp.
+Let's limit it to greater than, right? I I see, it has maybe modulated, you know, for
+people.
+Or I don't see anything, I don't.
+over this but let's do this we can always you know align the labels like this in the
+pane and i can i'll just do this but you can always play around with these options and yeah
+and if you click on number right and percentage can bring in the percentage here as well
+and this is something also you can do but i would like to keep the two decimal places
+here because i don't want to lose on lose any information so yeah are you able to follow
+until here what we did was you know went to pain and so mandeep is saying i'm also having
+online version yeah i would recommend mandeep to download the uh public software and what
+we're going to do is we're going to talk with that
+subashini has shared a screenshot is there a question subashini
+so she has mentioned that my pain looks slightly different from yours okay
+i see grand totals in my opinion as well totals
+so in pain what i've done is like went to numbers click on percentage and you know like just keep
+the two decimal places because i don't want to use this information so yeah that's all we did
+how many of you are able to follow until here my sheriff is saying can can get on x-axis sorry can't
+get on y-axis
+so are you talking about format mosharraf
+okay got it
+so how are you feeling about the info so far right uh can you please share your thoughts
+my sheriff says percentage okay
+now so when you when you right click on uh this thing
+right it will only show you an option to format average on time delivery whatever you do in this
+pin will only reflect here either the axis or the pin so i don't understand like what what do you
+mean by x-axis there if you followed the steps right click here and you know like just click on
+format and you can only format the axis or pin for the average on time delivery rate we have not done
+anything related to supplier so far so you should not see anything related to x axis
+i hope that explains
+yeah so uh this is a question for everyone how what do you think about this graph so far what
+are some conclusions we can draw from this graph i would want to know that
+thoughts in the chart. I'll expand this so that you can see what it looking like. It's
+sorted. So you can always sort this using this. All right, from here ascending, this
+is ascending, this is descending. Yes, I want to understand from you guys like what do you
+think about this graph? Like, are there any conclusion you can draw from this graph? So
+Subashini says gives a clear vision of delivery rate for different suppliers. Yeah, that makes
+sense. We can know proper delivery time of each supplier Tamil says, right?
+Not getting percentage on y axis, even on the left, it shows average on time. Okay, I'll
+repeat it step again, Musharraf. So I'll close this. And I'm going to right click on this
+pin, I hope you right clicked on this thing. Green, right now it's label average on time
+delivery rate, right click on this, click on for click on format. And you can click on
+access.
+And when you click on access, you will go to numbers, go to percentage, make it zero. And for
+pain, you can go to this totals, this totals and you know, click on numbers, percentage and key
+two decimal places because there are some information which you don't want to lose here. So
+that's how we did. And if you're not able to do this, let's have a scheduled follow up session
+with the support team, which can help you with that. But I think these are the steps.
+And everyone is able to follow. So I'm going to move forward from here. But please try it again,
+let me know in the chat if you're not able to get it. Maybe we can take it in the q&a segment later.
+So yeah, like, thank you for sharing your conclusions in the chat. So what we can also see,
+right, like light electronics lead slightly with the highest on time delivery rate, which is around
+96.4%.
+While prime parts, which is around 95.3%. And difference among these suppliers are quite small,
+which suggests a generally strong and consistent delivery performance across the board. And given
+this narrow range, you know, you might need additional metrics like defect rate cost per unit
+to identify any clear best supplier overall. So yeah, so on time performance basically doesn't very
+much.
+That's the another conclusion we can say. And like, it's basically this graph indicates like,
+on time delivery is excellent for all the suppliers, it's all above 95%.
+So like, yeah, but no large performance gaps in any specific metric here.
+So with that, we have completed our first visualization. And I'm gonna move on to our
+next visualization, which is basically we're going to look at supplier on time delivery by product.
+But I would not spend time, again, doing all these steps, in whenever you want to, like, do
+some other kind of thing, what I would recommend is right click on this. And you know, there's a
+duplicate option, just click on duplicate, and we'll duplicate the worksheet. So I want all of
+you to try this and let me know in the chat. Yeah, so so Varshini says all suppliers are
+working hard to keep up with the delivery time. That's also a good insight. So yeah, that's also a
+good insight. Yeah, so so Varshini says all suppliers are working hard to keep up with the delivery time. That's also a good insight.
+Yeah, so Varshini says all suppliers are working hard to keep up with the delivery time. That's also a good insight.
+So happy says but having the bugs equally distributed with different percentage is confusing.
+Okay, so it's not confusing. This is our data is and we are trying to visualize that. So that's
+why we added labels here also, right, like this 96% 95.89. And if I remove the decimal places,
+then it would make you know, like, okay, which one is you know, like, that's why I did not
+remove the two decimal places.
+in these labels. Otherwise, it'd all be 95% and would not know like which one is better.
+So I hope that answers your question. Happy.
+So is everyone able to duplicate the worksheet? Please let me know in the chat.
+Okay, let me repeat that again. What you have to do is right click on the worksheet
+you were working with, right click there and click on duplicate. That's all you have to do.
+And once you click on duplicate, it will create a duplicate worksheet, which we are going to work
+with now. Yes, if you assess rationally, can you confirm if you're able to do it now? What about
+others in the class? Happy, I'm not sure, but you should be able to duplicate in online as well.
+Just try this, that option is coming.
+All right, Rashmi says done. And so Washington is asking, how did you change the label to
+percentage? All right. So so Washington, click on this green pill, click on format,
+go to the pain since the labels are on the pain side, we have to make changes in the pain. And you
+know, click on this numbers in the total, and click on percentage and keep until two decimal places.
+That's all we did.
+I hope that's clear.
+All right, so let's do this. Let's move the product name to the rows.
+So what we want to look at is, you know, supplier on time delivery by product.
+So I'm going to move product name to the rows and see what happens.
+So are you able to see something like this?
+And I'm gonna, one minute, I'm going to remove, decrease the,
+wait, wait a second.
+So I'm going to go to format and reduce the text size for this because it's not coming properly
+here. So maybe format it again. And average on time delivery, I'll make it six. So that's visible.
+I'm going to click on there.
+And get back to you.
+So I'm going to go to the five.
+So that's there.
+I'm going to make it six, and you get the format, and then I'm going to go to the material,
+and I'll say format point six.
+Now this is fine.
+So this is, this is fine.
+This is very, very good.
+It's not, this is very good.
+I'm going to put that one in the final.
+as well. And you can always edit the title as well. Yeah. So let's move the product name
+to the roast shelf and you'll see something like this. So this is a basically average
+on-time delivery rate, and we can always edit this. I want to reduce the text size
+of this. I'm just trying to figure out how to do that. Maybe reduce from here. It would
+change. No access. Yeah. I think it will be from here. Yeah. Let's make it six. Yeah.
+So this is on-time delivery rate, and you will see a graph like this. So is everyone
+able to follow until here? Yes. So what we are trying to see is, you know, supply supplier
+on-time delivery by product. So I'm going to edit this and let's say supplier on time.
+Delivery by product. Yeah. So is everyone able to follow until here? Any doubts? I can
+repeat the steps if you want.
+Yeah. So he says, yes, need to learn how to format. Okay. So in this one, right, I
+had increased the size of the title. So when I duplicated and, you know, like when I, when
+I was plotting this, when I added product name here, the size of this thing was, you
+know, uh, like out of bounds. So I had to decrease it back. So that it is visible here.
+That's what we are. That's what they're it's there on.
+When I, when we want to look at a visualized visualization like this, I wanted the title
+to be visible. And this, uh, this, we know that it is suppliers so that we already know.
+So what we have to do is right. Click on this format and in the axis, you can just
+reduce the size to six. That's something I recommend. If you want to, if you want to
+make the, uh, title of the Y axis visible in this kind of graphs, we are just reducing
+the size.
+So I hope that's clear now. Any other questions in the chart? So everyone is saying, please
+repeat. Sure. Let me do this again. All right. So I'm going to remove this completely. And
+so Sebastian is asking, does it apply to all of this? As long as you're working on a visualization
+where something is not visible, you can always make these changes. So, uh, right now we had
+this visualization.
+I hope everyone is able to follow until here and let's do this. Let's click on format
+and go to access here. And, you know, first let's reduce the size to six, five. Everyone
+is able to follow until here. Right now, what we did was right. Clicked on this and
+duplicated this, and you can always, you know, change it here and, you know, increase it
+the size. I'm just doing it for the sake of another visualization we're working with. So that
+just to like reduce the number of steps for you. Now, what we have to do is we have to look
+at supplier on-time delivery by products. So in that case, we have these fields, product
+category, name, supplier name. So product name is irrelevant. Drag it to the row shelf.
+So your graph will come something like this. And now we see average on-time delivery rate is
+visible. And this is the Y axis.
+These are all the different suppliers. So I hope it's clear now, and everyone is able to
+follow. Please put in the chart, if you're able to follow until here, and then we'll start
+making sense of this graph, why we are doing this. Why did not we move a product name to
+columns? Why did we move product name to rows? I think those questions, something that comes
+to my mind. And I have also, you are also wondering whether we should put product name to
+rows.
+And I think there's a lot of questions about that. But I think that those columns, we're
+going to look into that now. Okay. I see a couple of Ys. So I'm going to move forward.
+Yeah. So, you know, like if you look at this rate, this is, you know, all the products,
+Apple, Amazon fire, HD, Apple watch, this is equal.galaxywatch, Lenovo tab, MacBook
+the supplier information by product and these are their on-time delivery rates so i'm going to edit
+the title again and i would recommend saving this thing so that you can always come back and refer
+this this is supplier on-time delivery by product so uh basically if you see this right what it
+tells us you know how each supplier does for each of the product so we now have product level
+information of their on-time delivery rates average on-time delivery rates and it tells us
+like on product level how each of the supplier is doing and what we can see right no single supplier
+is best at every product and instead some suppliers do better for certain products for example uh
+let's say for amazon fire hd right which supplier is doing better this one right
+you know how each supplier does for each of the product and instead some suppliers do better
+which is client parts and for Apple watch, which one is better.
+It's this one, which is electronics.
+So no one, no single supplier is best at every product.
+And some suppliers do better for certain product.
+That's what something we can infer from this and majority of the
+bars you see here are above 90%.
+So, and many are, you know, like clustered, it's all above, all
+of these are above 90%.
+I don't see anything less than 90% so far.
+So that's another insight we can draw from this.
+And I see a message in the chart.
+I can only reduce the font size to it.
+Yeah.
+You can click on that and enter six.
+Yeah.
+So by default, it shows from eight, but you can enter six there.
+Just click on that box mushroom and should be able to add six.
+All right.
+So, yeah.
+So these are small variations.
+But we in supply.
+Yes.
+Which again suggests, you know, we should dig deeper.
+Maybe, you know, look at, uh, cost per unit, defect rates, or maybe shipping
+regions to determine the ideal supplier for each product category.
+So this was, you know, a product as rules, right?
+Product names as rules.
+Maybe we could put the product as columns, but in this, in this version of the
+visualization, we see each product in its own row with suppliers side by side and, and, you know,
+I see another message in the chart.
+How do you bring the percentage into the boxes?
+All right.
+So this comes automatically.
+And if it's not coming, did you, but did you add labels in the first visualization?
+I'll come back to that.
+And I had not done any, anything extra, but it should come automatically.
+I'll come back to the dance from, let me complete this first.
+So, uh, you see each product, you know?
+Like each product in its own row in this visualization, when I added the product
+name to the rules and basically suppliers side by side.
+So we can do a comparison on the product level.
+And it's useful when your primary focus to compare how different suppliers perform for
+a particular product, right?
+Let's say for iPhone 15, which supplier is the fastest.
+If you want to answer questions like that, go for this one and let's see what happens
+when I move the product name to this.
+Columns.
+So I'll just move it from here and this is how it looks like, but this is like, but
+different, right?
+Uh, but this is not product as columns, right?
+And if you see each, each supplier group, each supplier is grouped together.
+So this is all for light electronics for all the products, right?
+And it's, and this could be useful if your primary focus to evaluate each supplier's
+overall performance across all products.
+Right.
+This was, that was on the product level, and this is each supplier's performance across
+all products, like in one, uh, in one visualization.
+So basically, uh, if you want to answer, how does elite electronics do on each product?
+I would go with the columns one, and it basically depends on what are the questions you're
+trying to answer.
+And in a real setting, you have to discuss this with your customers, stakeholders, or
+consumer of this dashboard.
+Like, what do they want to see?
+Are they.
+Are they interested in on the, uh, how does like electronics do on each product or did
+want to look at the product level information based on that you will take that decision.
+So in other words, basically, you know, choose the view that answers your question best.
+And like go for the robust, if your answer is more product centric, like you want to
+compare suppliers per product, go for the column ones, where you work.
+You want, if you're more supplier centric, you want to compare products per supplier.
+So basically talk to your business stakeholders, customers, what do they want to look at?
+And what does that think of interest here?
+So I hope everyone is able to follow until here.
+Please let me know in the chat.
+Are you able to see product in rows and columns are able to see all these visualizations are simple.
+I see a couple of your assists.
+How about others in the class?
+I'll write lots of uses, so yeah, one thing I want to highlight here, um, that, you know,
+when you're, when you V when you view on-time delivery rates by supplier and product, the
+key business, uh, outcome we are trying to highlight is, you know, which supplier performs
+best for the product.
+So you can optimize your supply chain and purchase.
+Okay.
+Decisions like whether one supplier is consistently, you know, top tier across all
+products, or if certain suppliers excel at specific products.
+So this can help you, you know, allocate orders strategically and reduce risk.
+This is like, this is, this is the reason we did all this exercise, right?
+That this is the reason we need this, uh, dashboard basically, you know, to have some
+business outcome, but this is how it will help us, you know, allocate orders strategically
+and reduce risk.
+And we can also look at, you know, are there any outliers?
+Right?
+Like do a few suppliers underperform on certain products and we can suggest areas for
+improvement by just looking at these dashboards.
+So, yeah.
+So this gives us a sense of, you know, why we are analyzing these numbers in the first
+place.
+And, you know, you want to match the right product with the right supplier to maintain
+the high performance.
+So any questions so far?
+I'm not.
+Able to change the labels to percentages, tried the steps till it appears as decimal
+points.
+Okay.
+So which labels are you talking about?
+Uh, other ones inside and inside the paint.
+So washing.
+This is the pain like these numbers.
+Are you asking?
+All right.
+So if you remember, we had clicked on in the first.
+Visualization in the format and we did change the numbers here in the axis where it
+changes this via access number two percentages to zero decimal places.
+Likewise, if you click on pain, it will reflect the changes here.
+So if you go to the pain and click on the numbers, either here or totals, click on the
+numbers percentage and bring it to go decimal places because we don't want to lose the
+information, which is here.
+So that we can compare all these bars.
+So I would keep your decimal places, click on percentage and the percentage should reflect.
+And when you basically, uh, duplicate this here, it will automatically come up or you can just
+directly do from here, like here, click on format and go to pain number percentage, decimal places.
+So you can do either way.
+I hope that helps.
+And let me know if you see any errors.
+So, yeah, uh, moving on.
+Uh, so yeah, let's look at some particular product here and see if we can, uh, derive
+some, any other insight.
+So
+let's say for iPhone,
+iPhone 15, right.
+Uh,
+Elijah electronics is.
+96% average on delivery rate compared to others.
+And we also see one of them, uh, we, you know, with 88% so there is, we, I mentioned by looking
+at just this, that all are above 90%, but there is one, you know, like for iPhone 15, which
+is 88% as well.
+So like for, uh, uh, basically let's say, uh, we want to, let's say for context, like, uh, for
+this, why are we doing these exercises?
+You know, let's say.
+Uh, Walmart is a massive retailer, right.
+And they want to, they might want to, you know, like, uh, what supply chain efficiency is basically paramount for them.
+And they are known for their sophisticated logistics, which keeps their prices low and shelf stock.
+So this kind of performance is right.
+Is a prime example of, you know, like how on time delivery and careful supplier and on like product matching is basically useful for a business.
+Big.
+Business outcome in the real world.
+So this is why this is really important.
+Matching the product with the, uh, right.
+Supplier.
+So that's a real example I'm sharing with you.
+And let's look at one more thing, which I want to, uh, cover was access.
+So if I click here and let's see, yeah, if you click here, right.
+Right.
+Click.
+Here.
+Do you see an edit access option?
+No.
+All right.
+How can we get the reduction?
+Let's try here.
+Let's take a look at it.
+Yeah.
+So.
+Click here.
+the this axis you see 0% 50% 100% can you right-click on this and see if edit
+X is coming you'll see screen like this can you please confirm if you're able to
+see something like this
+all right see a few SS yeah you have to right-click on this side and you can always do the similar
+thing in the first graph as well so you have to click here if you want to edit the axis
+but I'm interested here because I want to play around with this and show you like how
+you can make
+you like how you can make
+you like how you can make
+you like how you can make you
+you like how you can make you
+you like how you can make you use of this so click on edit axis and click on custom
+maybe right just use the option like custom and you'll see two options fixed start and
+fixed end and since we saw right that you know like most of the average on delivery
+rates were between 90% to 100% but we saw one for iPhone 15 it was around 88% so I'm
+going to do this you know like point
+start and 15% too let's say 100% so someone was asking that they were seeing on the access
+more than 100% or a hundred 10% so this is how you can fix that and now right now
+I'm doing point 8821 and you will see the axis have changed on my here so are you able
+to do this
+you really have to prematurely contact theYA enormously whyiku deficient need to take
+everything outside then and do this again animals such as you need to prevent the Neil's
+This was general.
+And now if you do the same thing for fixed, let's do this a 0.88 and let's say our point
+tech interval is basically adding the text on the Y axis.
+Let's keep it 0.01.
+So you will see these picks, right?
+That's what it does.
+It takes basically an interval of take interval of 0.01, and you will see the axis formatted
+like this.
+So these are some improvements you can always do in your graph.
+Is everyone able to follow until here?
+Please confirm in the chart.
+I can repeat it again.
+So I hope you understand why I took 0.88.
+So someone is asking to repeat, let's do it again.
+So you basically right-click on this, click on edit access.
+And in general, when you do custom, basically, basically you can fix your start and end.
+So someone was mentioning earlier that they were seeing under 10% on Y axis, how can we
+get it to a hundred percent?
+This is how you do it.
+And since our range of our on-time delivery rates are between 88% to a hundred percent,
+that's why I did a four.
+Okay.
+So this is a perfect start from 0.88 to one, because below that is something which is not
+relevant for me based on this data.
+So that's what I've done in general and to enable these tech marks and having, and, you
+know, customize these intervals.
+I'm starting the origin from 0.88, but this is 0.88 and using a tick interval of 0.01.
+So this brings up basically a way of doing minor improvements in graph.
+So whenever someone is looking at it, they can start making sense of it by looking at
+these access.
+What does it mean?
+All that.
+All right.
+So I hope it's clear now.
+And can you please confirm, are you able to follow, so this is how you can edit access.
+You can do similar kind of stuff here as well.
+It taxes and, you know, like just do 0.0 maybe and see if something changes.
+All right.
+So I see one.
+Yes.
+How about others in the class?
+Okay.
+Couple of business.
+All right.
+So let's move forward so we can keep like, you know, making improvements in this graph.
+So hopefully that's going to be a good example if we can do a quick recap of that.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+All right.
+All right.
+All right.
+All right.
+All right.
+graph and maybe you know let's as a stakeholder i might not be interested in you know like all
+the products so you can think about if you want to truncate few products how will you do that
+we have covered this already so keep making these improvements and you know like get to something
+and you can build on build these visualizations i would recommend work with some data set build
+visualizations like this and you know like finally you can so building dashboards is pretty easy
+you have to just combine these worksheets like together in one dashboard we'll cover that later
+but that's very easy so this is the hardest part where you have to work on the visualization
+and start making sense of it so uh yeah so a stakeholder might not be worried about you know
+all these products so you can you know like limit the products for the visualization maybe or
+dashboard so yeah uh that's that's it for today and i am
+okay
+for uh like questions today and any follow-up questions from the last class i hope you enjoyed
+the class so feel free to drop in your questions in the chat maybe we'll use this time to let
+cover some questions how i how i can increase the width of this bar chart so by width you do
+mean subashini like do you want to increase this let's say you can just drag this and
+just increase this is the width and you can also drag this yeah we already covered how you can
+increase your font and everything i think this is what you meant right
+yeah awesome any other questions anyone right from the last session today's session or anything
+ready to tab you thank you sami thank you alberta
+yeah so we covered almost all the basics and uh if you have any further doubts or want to discuss specific challenges we have a calendly link set up where you can you know book a slot for yourself if you are facing or struggling with some of these things i'm sharing that link here i am not able to increase width with the above screenshot shared okay
+so you can just do this if it's working for me subashini
+we try it again
+oh yeah rashmi is asking is there a time when can you please show one line trend
+sure so i'm gonna go back to my
+day one and maybe just show quickly show that train line
+let's see if i have access to that
+yeah so uh we added a trend line on this if you remember yesterday
+so there's a question for armstrong how can i get the data to show inside bar chart
+okay were you able to follow steps uh like was it extremely boring or should i just start again
+Like we are seeing that, but let me just cover this trend line quickly and we'll get back
+to your question.
+So we covered this last time and how to add a trend line.
+So if you just do this, let me remove this and we'll be, if you click on show trend lines
+right now, it says it shows only one.
+So this is how you can add trend line and, uh, Rashmi, what, uh, what is the error you
+are facing in this for adding a trend line?
+Oh yeah.
+So let me add a trend line here.
+So when you right click on this and maybe, uh, click on trend lines, scribe trend model,
+not trend model.
+Let me just add a trend line.
+Okay.
+So let me just add a trend line.
+So let me just add a trend line.
+So let me just try to get this again and percentage.
+Let's remove this first and let's try to add a trend line again.
+So let's ask show trend lines.
+So it's showing me one for default, but there is, if you right click on the, uh, uh, this
+trend line, let me go back to the slides from yesterday.
+Is this the one?
+Uh, yeah.
+So if you click on the, uh,
+trend lines, right, like, uh, since I'm not able to bring that back right now, I would
+recommend there's an option, which you have to uncheck, which says allow a trend line,
+but color here, it was showing the trend lines for all these industries.
+What do you have to uncheck one option?
+When you click edit trend lines, it says allow a trend line per color, which only shows you
+one overall best fit line for the entire scatterplot.
+So that's an option you should be able to see within the edit trend lines.
+And let me know if you are able to check that.
+Thank you, Margaret.
+I'm sure it says how to go back to previous worksheet we did yesterday.
+So you'll, you have to save those worksheets and let's say you, uh, if you have saved
+it already, it will appear here and you can just click on this and it'll open that open
+that in a new tab, um, sheriff, or either you can download the workbook and upload it
+anywhere.
+So I'm some mentioned, please kindly share the slides with us.
+Those should be available in the LMS.
+And I think, uh, one to the next team will take care of that.
+And if you don't get the slides, please feel free to email to that support email, which
+you mentioned at the beginning of the class, Margaret said, I need two screens in order
+to practice all the sessions learned.
+You don't need two screens.
+Yeah.
+If you have like, it's always good.
+Any other questions from the class to be related to any of the sessions in general question,
+any doubts when I stop sharing my screen, how are you feeling about the today's session?
+I know it's a bit overwhelming.
+We went through a lot of stuff, but remember it's just day two of W.
+Okay.
+So once you practice, you'll get familiar with all these things.
+Yeah.
+You need a lot of practice and I would recommend go to cattle.com data sets and, you know,
+take inspiration from W community.
+Uh, there are a lot of interesting visualizations they have built and, you know, just try to
+pick up from there.
+So the sheriff says, I didn't save yesterday's worksheet.
+Yeah.
+Okay.
+I have to save it.
+Uh, I forgot to cover how to save it yesterday, but yeah, let's save it, save it separately.
+And like, once you're working on a new one, always click on file, click on the new and
+save it in the local.
+Yeah.
+Thank you.
+Sammy.
+The recording of the classes should be available, uh, Monday, um, like write an email to team
+monitoring support.
+I can see the recording in my LMS should be available, but if you don't see it in your
+LMS, just, um, email to a team one to 10 next day, I'll take care of it.
+I'm strong says my speed, my challenges, my screen look different from yours.
+All right.
+So are you using, uh, using established software, right?
+So are you sure you downloaded, did not download the enterprise version, which is a trial version.
+I'm strong.
+You have to download it from the, uh, cloud.
+Uh, create, click on the create.
+And the second option download from there, please use that.
+If you're using the enterprise version, it might look different from what I'm using.
+Use this email support at that one to 10 next, if you're facing any issues, uh, you will
+get the PPD in the LMS.
+If you don't see it, just write an email to support at very one 10 X, and we'll take
+your queries from there.
+Okay.
+Tumble says no recordings.
+I think it should be available soon.
+Yeah.
+Best write an email.
+If you don't receive it.
+That's me says I had work in my academic, but I've gone depth in the sessions with
+times a lot, which gave me brief information.
+I said, when you found it helpful, rush me, uh, happy says I have downloaded, but get
+an error during the installation.
+So again, I'm sharing this, uh, talent dealing again.
+So if you're struggling with downloading, uh, you can download it.
+Uh, you can download it.
+Uh, you can download it.
+If you're not seeing what, uh, is expected, then please book a doubt session using this
+calendar link, and someone should be able to help you out with that.
+Any other questions?
+Anyone
+All right.
+Uh, I hope everyone found the session helpful and please feel free to provide feedback in
+in the LMS for this session,
+so that we can improve our future sessions.
+Mandeep is saying this link is not working
+probably with the windows.
+Are you talking about the Calendly link, Mandeep?
+Okay, which tabular link you're talking about?
+Thanks, Rashmi.
+Okay, I'll share that link again.
+Yep, this is the one.
+And use this download tabular.
+You have to fill a form like we discussed yesterday,
+and you should be able to download.
+All right, that's it right from my side.
+Thank you everyone for joining.
+Have a great day ahead.
+Thank you.

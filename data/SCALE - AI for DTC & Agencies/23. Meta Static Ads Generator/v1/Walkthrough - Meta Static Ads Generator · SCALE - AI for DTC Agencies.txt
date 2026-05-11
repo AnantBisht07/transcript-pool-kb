@@ -1,0 +1,211 @@
+# language=en
+# probability=1.0000
+
+Hey guys and welcome to this overview of the Static Ads Generator.
+So I ran through multiple iterations of this, spent about 10 hours going back and forth
+and I landed on what I'm going to call a version 1 of this tool.
+Potentially we can build it out even further with a version 2, but I wanted to ship version 1.
+So at a high level, I'm going to explain what this does and then how to use it.
+So at a high level, what it does is it takes a reference ad.
+Now arguably this could be one of your own ads that you want to iterate.
+Most likely it's going to be a competitor ad.
+So again, I'll take a competitor ad. Again, I'll show you how to actually use this.
+So I've got my competitor ad and it is this coffee ad.
+And by the way, I found this in Creative OS.
+So we want to put our brand, not just our product,
+by the way, but our brand colors and importantly,
+the messaging that's going to target our audience on this type of ad.
+All right. So I have my winning ad.
+Next, I'm going to use an image of my product, right?
+Which comes in our brand assets.
+And for this, as you can see, I've got the grooms gummies here.
+So I'm going to select that.
+And again, I'll walk you through how to set this up.
+All right.
+So that's step one.
+Reference ad.
+Product ad.
+Step two is the kind of campaign brief.
+Now, I'm going to talk about these profiles in just a second later on.
+But what this is doing, if I click this,
+is what the AI has effectively done is it's created 10 different brand profiles
+or rather customer profiles, customer avatars, however you want to call it.
+Again, I'll explain this in a second.
+For right now, this loads with 10 profiles.
+Meaning, when we generate the static ads with the messaging,
+it's going to try to hit each one of these customer avatars.
+Now, you can deselect if you only want it to target one profile or two.
+You can manage these individual like this.
+I'm just going to select all of them.
+So that's 10.
+I'm going to click import.
+Now, you can see when I scroll down, it says I have 10 profiles selected.
+And these are the 10 that the AI has selected.
+AI generated for grooms.
+If you want to remove them, you can remove them.
+Now, what I'm going to do next, I'm going to leave the offer or CTA blank.
+I'm going to go to output volume.
+Okay.
+So now think about it.
+I've loaded in 10 different avatars or 10 different profiles, right?
+So now I can enter the number of ads that I want.
+Truthfully, it probably makes sense to make this a, you know,
+a derivative of the number of profiles that you created.
+So I have 10 profiles.
+It might make sense to do 10 ads or 20 ads or 30 ads, right?
+So then it's one or two or three ads per profile.
+It doesn't matter.
+But that's just kind of a clean number.
+So I'm going to put in 20 ads that I want.
+Then you can do an aspect ratio.
+Okay.
+We've got three options here.
+Now I'm going to click on preview plan and it's going to tell you the distribution.
+So this is what I was kind of talking about before, right?
+So we've got.
+We've got 20 ads sampled across two profiles.
+So two ads per profile.
+So I'm going to click on preview plan and you can see it's going to plan 20 ads across
+10 different profiles.
+And again, we can preview these right here and these are on the back end.
+Again, I'll talk about that later on.
+I'm going to click on generate ads and now it's going to start generating the ads.
+Now, to be clear, what we're using is the foul AI API.
+With nano banana pro.
+So in my testing, and I mentioned this in the setup video below, it took about a minute per image.
+So this is not instant if it's hanging like this for a minute per ad, that's by design.
+So you got to give it a little bit of time.
+So let me just pause this.
+All right.
+So that took about a minute for the first one to come in.
+So you can see that image come in, right?
+So this is our new ad and what it's doing is, I mean, it's doing a pretty good job of making.
+Mirror mirroring the original ad.
+So not only is it kind of the design of the ad, but it's giving us kind of contextually aware copy, right?
+The smartest way to get their greens picky eater approved, packed with superfoods boost energy supports immunity.
+We've got the servings down here.
+We even have the logo down there as well.
+So you can see how it's mirroring the concept, but it's doing it in our tone of voice.
+Right?
+And so we.
+You can see the second ad is coming in.
+So again, you're going to get variations.
+This is basically a variation generator, right?
+So you find the concepts and the AI is going to create the variations so you can test quickly.
+Now, this is how the tool works at a functional level.
+Let me talk more about setting up different brands and configuring the brands.
+So I think the easiest way to explain this is if I just add a new brand.
+Or a new client.
+So this is named client right now.
+If you want in your replet, you can easily rename that to brand.
+So we have the dropdown here.
+Now yours may be preloaded with this was, which is just kind of a placeholder.
+So I can click into this.
+You can see it's going to change.
+Now I don't really need this dummy brand in here, so I can click on delete.
+It's going to give you a warning.
+And now that brand or that client is deleting, but let's do one from scratch.
+Okay, so let's do new client.
+I'm going to do Jones Road Beauty, right?
+So whether it's a client or whether it's a brand now, it's going to take you to this brand setup and I would recommend taking the time to actually set this up, right?
+So I'm going to do Jones Road Beauty.
+Now, let me pull a description off the internet real quick.
+All right, so I pulled in a description from Google, right?
+So this is just a couple of sentences defined.
+What your brand is now, what you can attempt to do.
+And I say attempt because right now, nano banana pro is not perfect with fonts.
+It's going to try as hard as it can, but I would recommend putting in your main font, right?
+So let me go grab the Jones Road font.
+All right, so I'm going to put in the font of the brand.
+And now what you want to do is put in the brand colors.
+And again, you want to do this.
+Because the AI is going to try to use your brand colors in the ad.
+So you want to fill in the primary color, the secondary color.
+And if you have a third accent color, put that in as well.
+This is just a color picker.
+So you can either do it this way by clicking on the color or you can enter the hex code like this.
+So again, let me get the Jones Road data.
+All right, so I'm pasting in the colors right now.
+And you'll notice when I paste that last one in, it's going to automatically save.
+So I've got the black.
+I've got that little, I don't know what that is, off-white in the pink.
+Okay, so now you've got your brand name, brand description, and the font.
+Now, you can also upload logos, a dark logo and a light logo.
+All right, so I just uploaded the dark logo and you can see it appear over here.
+All right, so that's the first part of the brand kit.
+Now, let's talk about those profiles that I mentioned when we were generating our first ad.
+So you can see right now there's nothing in here because I haven't put anything in here about my brand.
+So here's how I would advise doing this.
+I would paste in either information you already have.
+Think about like a brand Bible or a deep research report about the company, their products, and most importantly, the target audience.
+Who buys the products?
+What's their customer language?
+What are their pain points?
+Why do they buy?
+Why do they not buy?
+Right?
+That kind of thing.
+So I have a deep research report pulled up over here.
+All right, so here's this Jones Road Beauty research plan that I had Gemini put together.
+So let me just go and copy these contents, go back into our tool.
+I'm just going to paste this in just like that.
+So what Gemini is going to do, our Gemini on the back end here, is take in all of this context about our brand.
+And our target audience and generate these 10 customer profiles.
+So I'm going to click on that button.
+Give it a minute because again, our Gemini needs to ingest all of this information and then spit out 10 customer profiles.
+All right, so you can see Gemini come back here.
+Okay, and what's awesome about these profiles right here is it's specific to the brand.
+It's specific to the product.
+Right?
+So it's talking about her skin has become extremely dry, crepey, and sensitive due to hormonal changes.
+And her old makeup products accentuate wrinkles and dryness.
+All right, so this is where those profiles come from that I demoed earlier.
+Now you can come in here if you want and you can delete a profile like that.
+If you want, you can come in here and add your own profile.
+So we've got the persona name, which is this.
+We've got their name.
+We've got their main pain point.
+What's the angle that you want to go after?
+And what is kind of the main emotion you want them to feel in that ad?
+So you can definitely come in here and you can edit profiles.
+You can add new profiles and you can delete profiles.
+All right, so that is the brand kit.
+Now we also have brand assets.
+And what you want to really upload here are your product photos, maybe some packaging shots.
+Basically whatever from your brand that you want to appear in your ads, right?
+So most likely that are your own products.
+So I can click on upload brand assets and I can pull in a new product here.
+You can categorize this if you want.
+Product image, save categories.
+All right, so now I've got my first product in here and I'll go back to the campaign builder in a second, right?
+So now I've got my first product.
+Now, one other thing I want to talk about is the templates.
+So templates is where you can upload your favorite Facebook ads or your reference ads.
+Again, whether it's a competitor ad or even potentially one of your own ads.
+So same idea here.
+You click on upload as template.
+And when you go to grab a file, you'll be prompted to name the file or name the ad if you want to.
+All right, so now I have a reference ad or a template ad in here.
+Okay, so that is this template section.
+All right, so now what I can do is I can come back.
+To kind of the home page here.
+So now remember, I'm under Jones Road now.
+Earlier, I was under Groons.
+So we can easily switch back and forth.
+So now what you can do, as I showed earlier at the beginning of the video, is now when you go into your templates, there is that Vi Body Care ad that I had uploaded as a template.
+And for the products, if I go into brand assets, there is that pencil.
+And for the campaign brief.
+And when you click into profiles here, it's going to show you the profiles.
+That you had created.
+This is showing a cached version of the older Groons profiles.
+Just FYI.
+But this will show the new ones that you created here.
+So that's how you access the profiles.
+And again, you just click on import.
+And it's going to import it like that.
+So that is how you are able to use the tool.
+In the video below this, we talk about how you can configure this and set this up inside of your Replit.
+And as I mentioned at the end of that video.
+If you are trying to make any changes or improvements or tweaks.
+Please try using the Replit agent to chat with it.
+And it should be able to make most changes you are trying to make.

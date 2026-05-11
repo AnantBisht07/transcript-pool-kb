@@ -1,0 +1,32 @@
+# language=en
+# probability=0.9990
+
+In this video we will discuss how to bypass the limit of 1000 URLs in the
+index coverage. So when we go to Google Search Console in this case the number
+of not indexed pages is over 4000 and then when we scroll down we can see that
+over 2000 URLs are pages with redirect. Then when we scroll down we can see that
+it's limited to 1000 URL. So what we can do. There are three possible solutions
+the first is to split Sitemaps into various categories. As you can see
+kinsta.com has sitemap for posts separate sitemap for pages and for any
+other types of pages. For WordPress you can use Yoast SEO. This website is not
+using Yoast SEO but you will be OK if you Will post a site name where You will be able to
+able to click here and then select a specific sitemap. You will be able to
+examine the indexing of each of the sitemaps separately. It's very very
+useful and commonly it allows you to bypass this limitation. And the second
+solution is to use multiple Google Search Console properties. So as an
+example you can use separate property for your English version, for Spanish
+version, Polish, Russian. You can use separate property for your blog post,
+product pages, the sky is the limit. And this method is even more powerful than
+the previous one because it's not only used for indexing but for other reports
+as well, such as information about your traffic. So a very powerful and useful
+solution. I was discussing this topic in the best practices for managing Google
+Search Console properties lesson, but just to
+remind you.
+you the worst scenario is when you have just one Google Search Console property
+and one sitemap. The best approach is to create multiple Google Search Console
+properties plus multiple sitemaps. At least in my opinion the best option for
+you to diagnose SEO issues easier and bypass Google Search Console limitations
+such as 1000 URLs. Basically using ziptidev you can check a list of URLs. So
+ziptide can start a crawl to discover your URLs, ziptide can visit your
+sitemaps or basically check the list that you pasted. Very useful and
+obviously it bypasses the limit of 1000 URLs.

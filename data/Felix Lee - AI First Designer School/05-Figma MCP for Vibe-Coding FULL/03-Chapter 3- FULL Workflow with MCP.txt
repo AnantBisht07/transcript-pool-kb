@@ -1,0 +1,161 @@
+# language=en
+# probability=0.9971
+
+Hi, welcome to Chapter 3, one of the most exciting chapters in the entire Figma MCP course.
+And this is because this will relate to a lot of us who have great ideas.
+We want to put it out as a working shipping prototype as soon as possible.
+But we don't want to design, right?
+We just want to have flowcharts, have design inspiration,
+and churn out an MVP or a feature and a prototype as soon as possible.
+So this is combining everything we've learned from the previous chapter
+into the entire workflow of the product building workflow using Figma MCP to plot code.
+Now, let's get into it.
+So here's a typical designer workflow where someone like me,
+we get inspired by a project or by a design online,
+or we just have an idea that we want to show to our manager,
+our friends, our colleagues, or our network, right?
+And the first thing we want to do,
+is to build a simple workflow or flowchart, right?
+And that is using FigJam.
+And second, we also want to have design inspiration.
+So instead of designing the wireframes, the hi-fi, high-fidelity prototypes and UI,
+you want to be using design inspiration.
+And this could be from websites like, you know, Ninja Lab or like Godly,
+many more that can help you to really find design inspiration.
+And the reason for that is because if you were to design it yourself,
+it's probably going to take like a week or two to perfect every single detail.
+But if you're using existing design, you know,
+you could really just quickly churn out prototypes to show people and to validate
+your idea as soon as possible.
+And so one of the things about design is all about validation experimentation, right?
+So speed, speed is really the most important thing here.
+Now, I have this idea that has been here for a long time.
+I've been here for the longest time, which is what if we can revamp the ADP list member onboarding flow, right?
+The current onboarding flow is really just asking your information,
+the basic industry expertise and so on.
+But what if we can go deeper?
+What if we can remove that, but really make the onboarding flow feels personal
+and really understand you instead of just trying to get some surface level information from you?
+And so recently, I actually started to look into some onboardings like betterup.com as well as betterhelp, right?
+It's a therapy and coaching platform, both of these, right?
+And it really asks you questions like, you know, how old are you?
+Like, what is, you know, the different things that you want to do, like specific challenges,
+matching with the right people.
+And at the end of the onboarding, it matches you to different coaches as well as therapies, right?
+And then it states the price.
+So I think this is a really perfect onboarding because by the end of it,
+the results feel extremely personal, you know, design exactly for you.
+So what I did was that I went to my cloud terminal and I said,
+help me understand the flow here by pasting this, which is the link of my onboarding inspirations.
+And the questions are so I can create an onboarding for ADP list
+to match the new members to suitable mentors.
+Give me the questions that I should be asking into a prompt.
+And so I can prompt a flowchart on FigJam.
+So it reads everything and it gives me this entire Figma flowchart prompt.
+So there's two ways that I can do it.
+One, I can copy and paste this into the AI diagram generator on FigJam,
+or it can use the Figma MCP to generate it for me.
+Now, if we go back here, you know, as you can see,
+we already have a flowchart.
+We already have accomplished, frankly, these two things, right?
+So you have an idea.
+You want to first create a flowchart and take in design inspiration.
+So what I'm doing here is I'm going to say,
+generate the diagram on FigJam for me using Figma MCP.
+So now it's going to take all of this, whatever is learned,
+and generate out the flowchart for me on FigJam.
+All right, now, perfect.
+It has now given me the flowchart directly on FigJam.
+And as you can see, I have already claimed it, right?
+So this is what the flowchart looks like.
+Member to mentor onboarding flow.
+So starting welcome screen, what areas do you want mentorship in,
+primary goal, career stage, so on and so forth.
+Now, so with all of this being done,
+what I'm going to do is let's go to cursor, right?
+So we're going to go to cursor and we want to begin building this out.
+So let's create a new project and say,
+onboarding underscore new, we're going to create this as usual.
+We're going to remove the chat first and we will be using plot code.
+Okay, perfect.
+So we want to take this flowchart.
+So we're going to copy this right now.
+We are going to say copy link and say, I want to generate a prototype using this.
+So try and the design should be inspired by and then now we're going to take this.
+This better ups using Figma MCP.
+So this, what I just typed here is that basically by using the MCP,
+we will be first generate generating a prototype using this flowchart here.
+This is the FigJam board.
+And then the design.
+The UI of it should be inspired by this design that I've collected here.
+So as you can see, I've not touched a single thing on Figma design.
+What I'm doing is simply a flowchart and then as well as a design inspiration file.
+So all of this, it's really just done directly by, you know, the Figma MCP right now.
+All right.
+So it's saying that the product has opened in my browser.
+We want to create a prototype.
+We will view it in just a bit and everything that he has implemented from FigJam and the Figma inspiration.
+Right.
+So remember, we have not touched a single line of code or design anything at all.
+Right.
+And this is the quickest way to use Figma MCP design inspiration flowchart all the way to a working prototype.
+So it tells us everything that it is better up inspired with, you know, fonts, card-based design.
+So, and.
+So forth.
+So let's get past it.
+Okay.
+So once we're here, it says ADP list.
+You can log in as well.
+A lot of things.
+So let's get started.
+All right.
+So first page looking good.
+Primary goal, as you can see, it has the progress bar as well.
+So primary goal would be career transitioning.
+I am, you know, mid career.
+What describes my role best?
+I am between roles.
+Have you worked with a mentor before?
+No.
+I'm super ready to get started.
+All right.
+And what is your preferred mentoring style will be casual conversations, structured accountability.
+Check in, go, go on.
+And then we have like same industry, senior level, no preference, right?
+What specific, okay.
+I am transitioning from a designer to a startup founder.
+I am also moving from Singapore to the same.
+I am also moving to San Francisco.
+So let's talk about it here.
+All right.
+So we will need our names.
+So it's very, very comprehensive.
+So Singapore time zone will be Pacific time.
+Preferred language, English video call will be the right format.
+All right.
+I can just log in.
+So it's going to create a password.
+Okay.
+Good.
+Uh, now it's.
+Finding the perfect mentors for me.
+It even has all the animations, right?
+So, wow, this is perfect.
+So I can just click top match with Sarah.
+Oh my God.
+Look at that.
+And you're all set.
+So, wow.
+I am actually quite blown away with this prototype because it really consists of everything.
+And we have not even touched a single, uh, line of code or design.
+So.
+So in the next sort of few hours, uh, outside of this tutorial, I might just make this into a reality.
+So stay tuned.
+Um, but this is all for this chapter where what we're really doing is, you know, taking inspiration, um, great inspiration and, uh, build out, beating up a great flow chart using Figma MCP and making it into a working shippable prototype as soon, uh, as we can.
+And all of these, what you have just seen, uh, was done.
+Uh, was done.
+Was done just within 30 minutes, right?
+How crazy that is.
+All right.
+In the next chapter, we will be going through design systems with Figma MCP, and I look forward to see you at chapter four.
+Thank you.

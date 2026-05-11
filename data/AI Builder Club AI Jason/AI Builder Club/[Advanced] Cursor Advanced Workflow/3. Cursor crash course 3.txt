@@ -1,0 +1,67 @@
+# language=en
+# probability=0.9990
+
+I will do command i open cursor composer so let's give instruction let's build a reddit analytics
+platform based on instruction let's firstly build 1.1 view available subreddits enter so you can see
+that it will create files in all the right place you know click accept and we can try to run this
+by doing npm run dev okay great so you can see that the home page already created listing out
+all the subreddits available next let's build 1.2 adding new subreddits so you're creating new
+components under the components called add subreddits model and it also asks me to add in
+those new components i believe i already added oh but it looks like i didn't add the dialog okay so
+i'm going to do npx chassis and latest add dialog now if i go back to localhost 3000 i can see this
+new button called add subreddit if i click on that you can see the ui is a bit broken but
+we can see that it's not adding subreddits anymore so i'm going to add subreddits to this
+we're going to come back to ui later firstly we just want to making sure everything works so the
+functionality of adding subreddits seem to be there and next we're just going to move on to
+the subreddit detail page navigation let's build the next part of subreddit detail page navigation
+so it will basically create pages and files based on the predefined structure so if i go back to
+localhost and click on the specific reddit page you can see it navigate to that specific site page
+then
+i will ask it to move to the second part adding the tabs great now let's build next part
+so you can see the beauty of predefined the product requirement doc like this is that you
+basically break tasks down into small steps that the cursor can take very well and i will accept
+all so if i go back to the app and click on this it will open the two tabs here as well and again
+i'm going to ignore the ui and just finish the functionalities so i'm going to give instruction now
+great let's build fashion red post 3.1 data retrieval so this should create a few different
+files and i'll just click accept all and refresh the page here you'll see there are looks like
+this some arrows in terms of the modules so i'm going to paste the arrow into the cursor and help
+me resolve this arrow so we might need to install these two libraries or just go to the add terminal
+install and i'll except all now i can see so i'm going to now open the windows cloud app settings
+all now i can actually display the posts great now let's build 3.2 okay after this looks like
+no content is displayed so i'm going to go back i can see loading posts show up briefly on ui but
+later it disappear and no posts are displayed on the interface help me think through the
+root cause let's think step by step so first they try to add some additional logins or accept this
+it looks like it says no post found which would be weird my guess is maybe the api is set up
+incorrectly so i can go to libraries redis.ts and give feedback it says no post found because this
+because reddit.ts is not set up properly okay so it looks like the problem is that the client side
+versus server side where the redis.ts file was executed on the server side but the server redis
+tabs component is client-side component
+so the solution here is that to get the data flow from server-side api to the client-side
+components given this observation here the potential root cause the client-side component
+might not be able to make a server-side api call directly so the solution here is a creating new
+api route to fetch posts so now all the posts has been updated properly and what i will do is i
+will quickly come here and then submit a commit setup project and fetch reddit posts commit so
+i will come back here and i'm going to go to the server-side component and i'm going to go to the
+client-side component so the solution here is that to get the data flow from server-side api to the
+client-side component so i will quickly come back to the cursor composer and also in this is
+fetching reddit post now next based on instruction let's build the 4.1 post categorization
+i will accept all and go back to this page fresh okay so it looks like here is arrow i'm going to
+copy this arrow and add to composer help me identify root cause and resolve this issue
+let's think step by step and accept all okay and next is i wanted to display categories as well
+so i'll say next let's implement this 4.2 display
+categories okay so it looks like this one issue that there's no actual categorization is displayed
+so i'm going to go back to cursor and then give instruction back if categorize post endpoint
+actually working okay if we go back to the reddit.ts you can see again the endpoint here
+of openai is not exactly what we have in the instruction so i will need to be more specific
+i'll go back to the instruction copy paste the code example i'll accept all first and then add
+reddit.ts paste the file in the categorize post function is not implemented correctly
+it has to be based on documentation we provided in this instruction file please refactor the code
+so accept all and i want to change this model to be full mini and i still observe a few kind of
+weird part for some reason it just keep ignoring some specific part like beta so i just need to
+manually uh copy paste over those things and okay cool so you can see that the category has been
+show up properly for the first time so i'm going to go back to the reddit.ts and then i'm going to
+add a command for each post if i go to sims i can click on each card and the relevant post will be
+displayed here great so i'm going to add a commit again uh categorize posts ready so you can see the
+core functionality is implemented here i can see the top post i can also go to sims page filter
+out posts with specific categories but for anyone who is launching large model based application
+you all got a new

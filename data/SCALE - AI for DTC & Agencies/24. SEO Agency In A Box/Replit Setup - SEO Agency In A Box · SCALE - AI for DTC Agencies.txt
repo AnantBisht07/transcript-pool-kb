@@ -1,0 +1,32 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I'm going to walk you through how to get the SEO tool installed inside of your
+Replit. So I'm on the walkthrough lesson. There will be a video above this, by the way.
+And the first thing you want to do is go down to the resources and download the zip file. So if
+you click on this link, you want to click on download, and it's going to download seowriter.zip
+somewhere on your computer. Now, after that is downloaded, go into your Replit account,
+click on import code or design, then click on zip file. Now you want to choose the zip file with
+this button. So click on this button and then go find the zip file that was downloaded to your
+computer. So I'm going to double click on that. Now you want to give your tool a name here. So
+I'm just going to call this SEO writer, keep it on private, and then click import from zip. So we're
+going to give Replit a second here to import this, and then we're going to initialize the project
+So that's already done. Click on view app. It's going to open it up in a new tab there. All
+right. So what we're going to do is go back into school and we're going to copy this prompt here
+to paste into Replit. So where it says Replit prompt for setup. I'm going to copy this to my
+clipboard, come back to Replit, and then paste that in. And this should get Replit to initialize
+the app. So let's just give it a minute here. All right. So you can see it says,
+all build steps completed successfully. Now let me set up the workflow and start the server.
+And now what it's going to do is ask you for your API keys. And just to reiterate,
+file API is if you want AI images in this SEO writer. If you're going to turn that option off,
+you don't really need your file API key. Again, that's just for AI images. Fire crawl is what is
+actually scraping the pages that are ranking in Google. So it's actually going into those pages.
+You can see here, there are, you could use, you could use Google search and you can sandbox free
+hose. Google search is what's actually analyzing those pages. This is really what's analyzing the
+competition. The SERH API is what's actually running the Google search. And then we're using
+Gemiini to analyze that. And then we're using anthropoc to actually create the content. So
+that's what you need to do is paste in all of these different API keys. So let me do that off
+camera. All right, so now that it's fully set up, you should be able to test it again, follow the
+video above this one, or the walk through video, where I show you actually had to use this. Again,
+Again, if you're running to any issues, just make sure to use the chat and to replit.
+It should be able to help you troubleshoot any issue that you're running into.

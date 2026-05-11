@@ -1,0 +1,74 @@
+# language=en
+# probability=0.9990
+
+Screaming Frog is the most popular SEO crawler. It provides you lots of SEO insights,
+but after integrating it with Google Search Console, it will be much more powerful
+and it provides you a lot of useful insights. So how to integrate Google Search Console with
+Screaming Frog? So you need to click on configuration and then API access,
+Google Search Console. Then we go to search analytics. Here we select the date range.
+The default is 30 days. Then we go to the URL inspection tab and we click enable URL inspection.
+So this way we will also get data about indexing. Okay. So now we can go back to
+account information and now we need to connect to our account. So we sign up with Google
+. Okay.
+So I get the confirmation like, yes, it's me just now. Okay.
+So then you will get the information that Screaming Frog wants to view Google Search
+Console data. I trust Screaming Frog. Okay. So we will get the information that
+you may confer.
+close this window then you can open screaming frog okay and then we select the the property
+we want to check so i select growly io so then i selected the the property that i would like to
+check growly io then i clicked okay then i click mode okay spider then growly io okay start and
+then let's see what data we can get from integrating with google search console we wait a bit
+so here we see two progress bars first scroll and second
+getting data from the google search console api so we wait a bit wait a bit wait a bit wait a bit
+okay our analysis is ready so here we can see some additional columns in google search console
+so clicks impressions click-through rate this is from google search console api
+this is something that screaming frog downloaded from google search console
+so
+so
+we have many other columns position average position
+information if the page is indexed or not
+then the reason for the page not being indexed and here most of the pages are indexed
+but when we scroll down we will see for instance
+not here yeah okay like here crawled currently not indexed
+so yeah this page is scrolled currently not indexed and then we can see some other columns
+so yeah this page is scrolled currently not indexed and then we can see some other columns
+so yeah this page is scrolled currently not indexed and then we can see some other columns
+last crawl days since last crawl user declared canonical google selected canonical lots of
+useful information and also mobile usability uh yeah
+last crawl days since last crawl user declared canonical google selected canonical lots of useful information and also mobile usability uh yeah
+last crawl days since last crawl user declared canonical google selected canonical lots of useful information and also mobile usability uh yeah
+last crawl days since last crawl user declared canonical google selected canonical lots of useful information and also mobile usability uh yeah
+last crawl days since last crawl user declared canonical google selected canonical lots of useful information and also mobile usability uh yeah
+last crawl days since last crawl user declared canonical google selected canonical lots of useful information and also mobile usability uh yeah
+So here, when we go to the top, okay.
+And then we, let's say we sort by in links.
+So here we can see that there are lots of pages that get massive number of links,
+but they basically get zero clicks.
+So it's mostly about category pages.
+Yeah.
+So as you can see here, category inspiration category, starting
+up category for geeks interviews, all of these pages get the zero click.
+So this is a clear indication for us that we need to improve.
+So now we can follow two approaches.
+First, we improve these pages and second, we alter our internal linking strategy.
+So this way, those pages won't get that massive number of links.
+So yeah, you can choose one of these two.
+So that's the one we're gonna go through here.
+This is a really simple way to integrate Google search console with Screaming Frog,
+but if you use any other SEO crawler, it should be very easy to integrate it with GSC.
+As a homework, try to integrate Google search console with your favorite SEO crawler,
+and just play with this report to see if there are some interesting patterns
+like pages with the most in links get zero traffic.
+Pages that are only really focused on the page.
+Pages that are not focused on the page.
+Pages that are only focused on the page.
+are not indexed in Google, still get a lot of clicks.
+You can find lots of useful patterns here.
+You can even improve the data
+by integrating with other tools.
+So you can, let's say you can add Google Analytics,
+PageSpeed Insights.
+You can also integrate with Majestic SEO, Ahrefs or Moz.
+So yeah, the sky is the limit.
+Now, just integrate Google Search Console
+with your favorite crawler and see you in the next lesson.

@@ -1,0 +1,236 @@
+# language=en
+# probability=0.9976
+
+So, welcome to module two of the prompt engineering course.
+Now, this section is going to be a little bit of a recap,
+but we're also going to go into a few different methods of prompting as well.
+So, why do prompts matter?
+Prompts matter because these are the key to unlocking the infinite intelligence from AI.
+For example, LLMs can't feel, they don't have emotions,
+you know, they can't understand meaning, but they do recognize patterns.
+And when we consistently prompt in the right way,
+we're going to create patterns that they recognize.
+And therefore, this allows us to, you know, start getting consistent answers
+rather than prompts that just feel completely random.
+So, you know, when you teach some pattern, you're actually teaching them how to think.
+And we can reuse the same patterns for ads, for emails, for copywriting,
+because, you know, essentially we want one model, one chart that can do all the work for us.
+And instead of, you know, switching between things,
+and we don't have a repeatable pattern to create consistent results.
+As we talked about in the last session,
+the most effective and my favorite way to prompt is Roland Bessona.
+You are an expert psychologist.
+You are an expert ads copywriter.
+You are an expert in social media management.
+And this allows it to adopt this role.
+And therefore, it can draw from the huge base of knowledge
+and accept this role and then answer as if it is that person,
+which is one of the most valuable tools we can do with AI.
+Because at the end of the day, it's our employee, it's our teacher, it's our coach.
+So when we ask it to adopt the role,
+this allows it to put that hat on and answer it as if it is that person.
+And this allows us to get much better answers out of this thing
+rather than just saying, you know, I don't know, I don't know.
+Rather than it just, you know, sort of accumulating random knowledge based on a prompt.
+So, you know, for example, because if we just say write a post,
+AI is just going to guess the style.
+It has no context, doesn't know what it's about.
+It's just going to give you some, you know, random generic answer.
+Whereas if you say you are a UK ad strategist,
+it instantly changes voice, its knowledge.
+It knows which information to draw from.
+And therefore, you get a much better structured response out of it.
+Now, as we talked about in the last section as well,
+the few shot and style transfer type of prompt
+is what we call LLMs to essentially learn through imitation,
+which is what they're very good at,
+because at the end of the day, they are prediction models.
+So we can do this by giving examples of competitors
+or giving examples of the sort of vibe
+or, you know, the particular sort of language or style
+that we're actually looking at.
+So we can give examples of things
+and then it can use this as the base
+to then go off and create more versions with different examples
+of that same thing that we've given it,
+which just immediately gives it context
+rather than just starting from scratch, trying to guess what you want.
+So if you have some sort of relevant topic to work off
+and create variations of that,
+you'll get a much better response out of it as well.
+And then we have the step-by-step reasoning chain of thought.
+Now, ChatGPT, if I show you here,
+does have the ability now to think longer.
+And in previous models, O1 had a chain of thought reasoning.
+So if we go to the models here,
+we can go to this thinks for longer, better answers.
+And in this, it's going to allow it to really go over
+and do its own chain of reasoning, sort of justify its answers,
+rather than, you know, for example,
+we select ChatGPT 5 and we just let it run.
+Sometimes you can just skip the thinking
+and it comes up with an answer that isn't very coherent.
+So sometimes we want to have a little play around
+with this thinking section here,
+and it's going to give us a much better answer out of it.
+And we can explicitly do this by saying,
+think about this step-by-step,
+but only show the final answer,
+and then we can give it a question.
+So it's going to do this silent chain of reasoning
+in the background,
+and it's going to give you a much better
+and more accurate result out of it.
+Another thing which sounds, you know, quite simple,
+and you don't have to use
+the exact symbols,
+but I will often put something in,
+say it's a transcript,
+and like, I want you to make a description
+out of this transcript,
+put the transcript in explanation mark
+or quotation marks, sorry.
+And this allows it to not get mixed up,
+and it knows where the questions end in
+and where the transcript begins,
+because this is important with AI as well,
+because at the end of the day,
+if you just give it a big piece of text
+and you've not formatted it and put, you know,
+this is the quote in quotation marks,
+and this is the question,
+then it can get confused sometimes.
+So try and keep it as neat as you can
+with your prompt, and we call these delimiters,
+and this just helps it to understand
+which part of the question,
+which part of the prompt is actually reading.
+Now, this section is a little bit more sort of complicated,
+and I will go into this in later sections,
+but this is actually JSON formatting.
+So JSON formatting is what we use for AI agents.
+So if you were prompting, say, chat GPT,
+or Claude, or Gemini,
+you wouldn't necessarily use this type of prompting,
+but when we get to the agent section,
+which is probably what you're in this community for,
+then we would use JSON prompting.
+Now, if you imagine in simple forms,
+JSON prompting is just a language
+that an AI can understand a lot better
+because instead of a huge chunk of text
+that AI has to then break up
+and figure out which bits to use,
+JSON states exactly which section to use.
+For example, if we were making an advertisement,
+then it would say, you know, subject,
+and then it would have the subject's details,
+then it might have the color of clothing,
+then the color of clothing details,
+and it would have this in neat sections like this,
+where it says title, captions, hashtags,
+and it would list the data,
+for each of them sections.
+So it's just a more organized way for an AI
+to understand the way to structure it.
+So again, we did talk about this in the last section,
+but just to sort of recap on it,
+this is self critique.
+Now, this is important
+because we can often get mistakes from AI.
+It hallucinates a lot, it makes things up.
+So often we want to actually challenge the AI and say,
+yeah, but why did you do this?
+I want you to critique yourself,
+find areas where you can improve.
+And this allows it to compete with itself
+and actually gives you a much better answer.
+And I will often do this.
+I'll say, yeah, but why?
+Have you chose that?
+Or give me a critique of this
+or give me an improved version of it
+based on what you've already given me.
+And this challenges AI to build on what it's already built.
+So you've already got the context,
+it's giving you an answer,
+but then it allows you to improve it even further
+by asking it to critique itself.
+For example, write three email subject lines,
+promoting a free AI webinar
+before you show me the final version,
+critique each one for clarity,
+then rewrite them based on your own feedback.
+Now this is like creating
+a little mini feedback loop circle inside your chart,
+which is just going to allow it to learn a lot faster.
+So a little summary of the pattern.
+So we've got the rolling persona.
+We've got the few shot style, which mimics examples.
+We've got the step-by-step, which improves logic.
+We've got the delimiters.
+So this is how to keep it clean.
+The quotation marks, you know,
+keep things sectioned in points where you know,
+where it knows how directly,
+where's the point to that section,
+or it's, you know, it's separated from a huge chunk of text.
+We've got the formatting, which is the JSON.
+This is more for the AI agents.
+And then we've got the critique, you know,
+or the reflection where we actually get AI
+to do this little mini feedback loop inside the chart
+and actually critique itself.
+Now, you know, the best way to look at this
+is you can combine these together,
+like Lego, role, style, format,
+and create an expert level prompt.
+And you know, the best way you can actually see
+the results from this thing
+and see what I'm actually talking about works
+is start with a role prompt, you know,
+get the generic output, then add a role onto it.
+So you're going to get more relevant.
+So it's going to act as if it is that person.
+Then once you've got the prompt with the role,
+you can then add examples.
+And then you can figure out whether it's on brand.
+You can then add a step-by-step.
+So you can say, I want you to think through this,
+do your chain of analysis on this.
+You're then going to get a much logical,
+more sensical answer out of it.
+Then you can add format.
+If you want to take it even further,
+or if you're using it for an AI agent,
+you can add it.
+You can say, I want you to rewrite this in JSON format.
+And it's going to give you a prompt
+that you can then give to an AI model
+that can be edited in every single bit.
+And you're going to get a super consistent result out of it
+because with a JSON prompt,
+this allows us to take
+this messy, huge chunk of text,
+which essentially is going to give us a different answer
+each time we change certain words.
+But with JSON, it breaks this chunk,
+this huge text down into specific parts
+where we can just edit a single variable at a time.
+So this allows us to create reproducible results
+with a JSON prompt.
+So a few key takeaways from this lesson is
+give the AI role, show it examples,
+let it plan before answering.
+Keep data and tasks separate.
+And you can do this with quotation marks
+or whatever you want.
+Control the output format,
+how you want it to actually look
+and how it actually outputs the answer to you
+and ask it to self-check itself.
+Prompting isn't some magic word.
+It's about structured thinking.
+It's allowing a AI model
+to actually do this structured thinking for us.
+So I'll see you guys in the next module.

@@ -1,0 +1,167 @@
+# language=en
+# probability=0.9976
+
+Welcome to this entire full course on Figma MCP workflow,
+dual-cloud code, and Cursor 101.
+This is the most highly demanded course
+that we're building here at AI First Design School.
+Now, this is going to be quite the course
+because it is the very first time
+that designers will be able to produce designs
+exactly from their Figma file.
+And MCPs just help to make that a thousand times easier.
+So in this course,
+we'll be going through five different modules.
+The last one, of course, being a written guide
+for you to take home and just read it by yourself.
+But from chapter one to four,
+it will be entirely video recorded.
+And in today's chapter one,
+we'll be talking about the introduction to MCP.
+What is MCP?
+And how do you set up and install
+your Figma MCP on Cursor and Cloud Code?
+In chapter two, we'll be diving into the use cases
+and building our first project using the Figma MCP.
+So this will be building using Figma MCP.
+And the chapter three, we will be going through
+the use cases of Figma MCP to Cloud Code workflow.
+So it will be really using the entire workflow
+to build our first, you know, shippable project.
+And last but not least, on chapter four,
+we'll be talking about MCP design systems.
+How do you build design systems using Figma MCP?
+So this is going to be highly valuable for all designers.
+So let's dive in.
+Introduction to MCP and how to set up your Figma MCP.
+So first of all, what is even an MCP, right?
+I think that's a big question that a lot of people have.
+Now, MCP is what we call the Model Context Protocol.
+It's actually,
+you know, it's not just an MCP created by Entropic.
+It's also the guys who, you know, built Cloud Code and Cloud AI.
+So think of MCP like this universal translator
+that helps an AI talk to other apps and tools in a safe and organized way.
+Now, you can think of it like API,
+but API is really just about transferring of data
+and transferring of sort of, you know, data sets, tools and workflows.
+But MCP is really agentic where, you know, it is more than just
+data and workflows.
+It is instructions.
+It is how to do something and everything else, right?
+So we'll dive a little bit deeper into that later.
+And to kind of give you an example.
+So this is, of course, the MCP, but it works in between coding agents
+and the apps that actually have MCPs, right?
+So companies like Canva would have MCP, Notion would have MCP,
+you know, just many companies, even like
+Midlify, Intercom, all of these companies has MCPs, right?
+So what it really does is that it works with coding agent in our case.
+And MCP is in sort of the translator between the apps and the agents.
+So in this case, Figma MCP would be the one that we're using.
+And MCP is really a set of rules and languages that teaches the agent
+how to request for data, how to run tools and actions from that particular app
+and return it to a standard format back to the coding agent, right?
+So with Figma,
+with the MCP server in the middle, in this case, Figma MCP,
+we are able to connect to the functions at Figma Design, Figma Make,
+Dev Mode, FigJam, in which we'll go through in chapter two.
+So MCP is really a way to get all this data, all these contacts
+from the particular app and then feed it back to where you want to feed it.
+In this case, it would be Cloud Code and Cursor.
+Now, don't worry if you're still a little bit confused because it will all become
+really
+clear as soon as we start the demo.
+OK, so there are two types of Figma MCP that you should be aware of.
+One is what we call the Remote MCP and the other one, the Desktop MCP.
+Now, let's start with Remote MCP.
+What is Remote MCP?
+So Remote MCP is when you usually give your AI tool,
+you know, a Figma file or frame URL and it just reads from the cloud, right?
+As the name suggests, remote means it is sitting on the cloud.
+So you don't have to host it anywhere, not on your desktop,
+not on any sort of Mac mini or anything of sorts.
+Figma is hosting that for you.
+And then there is another one called the Desktop MCP.
+So Desktop MCP is directly installed into your local computer.
+And this is where it reads file a little bit more accurately into the details.
+You can click into the frame.
+You know, this usually works best on desktop app, not on websites,
+not on Figma website as well.
+So your AI tool can say, oh, OK,
+exactly the selection, because it actually reads,
+you know, whatever that is happening on your desktop, right?
+So this is the difference.
+As you can see, Figma MCP Server, Remote MCP Server,
+it is hosted locally, available on desktop app.
+For remote, it is remotely by Figma.
+It is both on web browser and on Figma desktop app, right?
+So for remote, you can actually, you should,
+you can actually only use it with Internet access, for desktop
+it offline as well now for the sake of of course everyone and you know with remote mcp server it's
+of course uh dual function it's it's amazing you can use it on web browser and desktop app
+so in this course we will be diving more into using remote mcp but don't worry about it i'll
+also be teaching you how to set up both the desktop and the remote mcp server so now let's
+dive in because mcp is not just something that happens magically you don't just use
+cloud code and then Figma you know right now the big problem that everyone is facing is that
+you have to take a screenshot and you put it on to uh cloud code or cursor to tell it you know to do
+it manually now with mcp you don't have to do that all you have to do is just to copy paste a link
+directly from your Figma file and it is able to read all the components it is even able to create
+components that work with mcp but it's not just for the remote mcp server it's for the web server
+right? So that's just how amazing MCP is. But for it to, of course, be performing this function,
+you need to install it. You need to give it permission, right? So now let's start with
+remote, right? Let's start with installing remote. Okay, so for installing remote,
+you have two versions, one cloud code, second cursor. I'm going to walk you through step by
+step. So as you can see, I took some screenshots here and these are screenshots directly from the
+Figma documentation. I'm just here to make it really, really simple and digestible for you.
+So what you have to do is just go to a terminal. So command space if you're on Mac and you just
+type cloud, just make sure you do that. You can also do it on your cursor, no worries about it.
+So I have already installed it before, but if I want to just show it to you again, so
+this is the command that you should be running on your terminal.
+And you should just run it here. And it will now start calling the MCP fetching from the server,
+and it will now begin installing. All right, it is said that it has already configured. So
+how you can check is just simply slash MCP, and it will show you the MCPs that you're already
+using. So Figma, you know, you can authenticate, you can enable it, you can enable it, you can
+re-enable again, so on and so forth. Now, the reason why it's disabled is because I've not
+started using this, at least for now, just because, you know, I turn on and off sometimes.
+And the reason for that is because whenever you turn on MCPs, it does take up context window.
+So you want to, you know, only turn on when you're using it. So in this case, because we're
+demoing things soon, so I'll just enable it and go back, right? So once you actually can use this
+feature, it will tell you to log in and allow access. So this, that's what you want to do.
+Okay, now let's go to remote on cursor. So all you have to do is just to click on this
+dip link. So I'm gonna just click on this.
+And once you click on this, it actually comes to this particular page under tools and MCPs, which
+is in the cursor setting. So right now we are already in cursor. And you can see, you know, you can install,
+everything and just click on install. Perfect. Okay, it has everything that you need.
+It is already turned on. So this is just how simple it is to install your Figma MCP. It will
+ask you for permission. Since I've already done it before, you know, I don't have to set it up
+again. But this is just as simple as it is to set up the Figma MCP. Once you give it permission,
+it should be able to read all your Figma files. All right, now let's go.
+Let's go to desktop for cloud code and desktop MCP for cursor as well. So let's just try to add this in to our terminal.
+And I might have already added this as well. You can see it is now added to my desktop.
+So it has added the desktop MCP. So if you want to check, you can always check it here.
+Slash MCP. Yep, so it is actually already all here. You can even view the tools as well. Right, so if you
+kind of have that MCP, as you can see, just many, many different prompts that you can use.
+Right, so that's for setting up on cloud code. This is cloud code. If we were to look at
+desktop for cursor, it's relatively similar. So this is the code that you want to use.
+So go to cursor settings under tools and MCP. Yep, you can just add it here. Okay,
+it is actually already added. If you want, you can just do the same as well. Perfect. So now it is in
+stock and I have to just connect. Open that. Allow access. Open cursor.
+Perfect. Everything is now enabled on my Figma MCP locally as well as remotely.
+So if you go back here, everything, instructions will be sent. And don't worry,
+it will just all be inside the course itself. So once you enable
+your MCP on Figma, it is relatively quick to start using. Right, so let's say I have a landing
+page here. This is the ADP-less landing page. I want to use it. So as you can see, you know,
+you don't really see any MCP stuff here. So what you need to do is that you need a dev mode for
+your Figma. So all you have to do is just click on dev mode. And you should be able to see this,
+what we call MCP at the right side.
+You know, it's enabled or you can disable it. And you can enable it as well again.
+And you can copy this example prompt. And there you have it. Right. Everything is installed. It's
+really, really super fast. If anything happens, you can, of course, ask plot code or cursor to
+just debug for you. It is relatively quick as well. Make sure that you, you know, what you
+want to really make sure is that, you know, you have already enabled it on your plot terminal.
+As well as on your cursor. So you want to double check that everything is enabled before we start
+the next chapter. Right. So it's connected. Figma desktop, Figma. These are both connected and
+enabled. And we will be using it for our next chapter to go through how we are going to create
+this entire page just from the Figma MCP. And of course, we will also be using FigJam in the next chapter.
+To show you how you can use Figma MCP with FigJam as well. See you in the next one.

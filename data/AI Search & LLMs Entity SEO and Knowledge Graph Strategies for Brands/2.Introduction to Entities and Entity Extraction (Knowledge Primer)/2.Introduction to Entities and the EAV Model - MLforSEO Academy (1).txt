@@ -1,0 +1,71 @@
+# language=en
+# probability=0.9995
+
+So now let's talk a little bit about what actually are entities and how they are different from
+keywords. That's a discussion that often comes up in the SEO space. And I think it's quite important
+to make that distinction. Entities are distinct and well-defined concepts, and they can be things
+like people, places, things, or ideas. For each entity, you will have the entity itself, for
+instance, Barack Obama, and the entity type, which will be the person. It could also be the Louvre,
+and we know that is a place, or a smartphone, and that is a thing. It could also be classified as a
+product, depending on the type of ontology that is used to train the model. Let's contrast entities
+against how SEOs traditionally consider keywords. Traditionally, we would analyze a keyword just
+for its text properties. And if we were to take the keyword cone, that could mean three different
+things, depending on the context in which this keyword has been used and the surrounding text
+related to it. So if we were to take the keyword cone, that could mean three different things,
+keywords represent specific phrases or specific words that hold some value from an SEO perspective,
+while entities reflect things that exist in the real world. Sometimes these two things can
+overlap in the context of keyword research, but not always. From the context of a user typing a
+search query into a search engine like Google, the query is comprised of keywords of varying
+importance to SEO professionals, some of which might also be entities, but not all of them.
+Let's look at some examples in order to visualize this a little bit better. Let's take two queries,
+for example. The first one would be shop online, Nike, Jordan, Air Force One. We know as SEOs that
+someone typing this query is most likely going to have a transactional intent, which is indicated
+by the keyword shop. They indicate that they want to make this purchase online, which means that
+they also have navigational intent as well. It's a branded search, which also signifies their
+navigational intent, and they also have a specific product mention. These are the different factors
+that are of importance to SEOs and how we would analyze the keywords from a query. And if we were
+to look at that from an entity standpoint, the entities that we can identify are Nike, which is
+an organization, Air Force One, which is a product, and Michael Jordan, a person. This will be the
+different categorization of how you can consider keywords versus entities in the context of search
+queries.
+And when we are referring to something like beginner guide to SEO research, again, we do have
+some importance from an SEO standpoint of the level of complexity that the user has indicated
+that they're comfortable with, what kind of content type they're looking for, what is the
+topic of the content type, and what is the subtopic of the content they want to find.
+And if we were to take that from an entity standpoint, we have beginner SEO research and
+guide as entities. But since these are quite niche, most of the algorithms that we're using are
+pre-trained, like Google's Natural Language API, are going to classify these as other, as they're
+not extremely prominent in their training datasets. So they are recognized as entities, but not as
+prominent for the general audience. Another thing that's very important to mention is that each
+entity type has attributes, and each attribute will have different variables related to it.
+And that's how entities are typically defined in a knowledge base. Entity attributes are
+characteristics or properties of entities. If you think of the dog as an entity, some of its
+properties might be the fur color, which is an attribute of that entity. It could also be the
+breed, which is another attribute of a different type. Each of the attributes will have entity
+variables, which represent the specific values of those attributes. So if you take, again, the dog
+as an entity, and if you take the breed as the attribute, it will have different variables like
+Labrador, and then the dog as an entity. So if you take, again, the dog as an entity, and if you
+or a husky, for instance. This understanding of entity, entity attributes, and entity variables
+is very important whenever you're doing projects that relate to information gain, that relate to
+expanding the knowledge that is available for a certain industry or niche, whenever you're
+analyzing your competitors' content, whenever you're working in programmatic SEO projects as
+well. So let me show you an example of how for one entity influencer, we can actually map out the
+attributes that they might have and the different variables of how these attributes might manifest
+in the real world. And we can also consider whether this would be a suitable candidate to use
+for building out programmatic SEO keywords, building out landing pages, and so on.
+So you can have influencers in London, and we can use that because it's a finite type of
+variable. And you can also have influencers that are singles or influencers that are married,
+with kids. We can also combine multi-variable combinations for these keywords and do
+something like influencers that are married, with kids, that operate in the beauty niche.
+And that way we can get an even more niche and tailored targeting for our landing pages.
+If you are interested in learning more about entities, the EAV model that we just discussed,
+and how that can be used in different SEO projects, including programmatic SEO,
+definitely check out the...
+Semantic ML-enabled keyword research course, and specifically the lesson on the EAV model,
+where we go through in quite a lot of detail, some of the things we mentioned,
+and also expand on how this can be incorporated into your semantic keyword research process.
+If you are a beginner, which I assume most of you are, out-of-the-box pre-trained models like
+Google Cloud, NLP API, or Amazon Comprehend often provide a faster and easier path to
+entity extraction project completion than what you're used to. So if you're a beginner,
+you would have, if you were to go into custom training.
+Thank you so much for watching this lesson, and I'll see you in the next one.

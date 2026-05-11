@@ -1,0 +1,62 @@
+# language=en
+# probability=0.9971
+
+A knowledge graph organizes information so that the entities, the people, places, concepts,
+things, are connected to each other through relationships. Each piece of knowledge is
+represented as a node, which is an entity, and each connection between them is called an edge,
+which represents the relationship itself. Here is a concrete example. Let's talk about the movie
+Tenet. So Tenet is a node representing the movie. Christopher Nolan is another node representing the
+director. The relationship between them is directed by. Robert Pattinson is another node
+representing the actor. The relationship is stars, and London is a location node connected through
+filmed-in, born-in relationships. These connections create a web of structured information that
+machines can understand and traverse. You can really think of knowledge graphs as maps of
+relationships, and it works similarly as your brain does when it connects ideas and concepts
+during a conversation.
+Why does this matter for your brain in the age of LLMs? So point one, LLMs need structured data
+because it helps them understanding and citing content more confidently. So when your brain's
+information is in a knowledge graph format, the AI systems can comprehend who you are, what you do,
+why you're relevant. Second, clear entity relationships eliminate ambiguity across all
+the platform. So a supposedly Jane Smith is CEO, author, someone mentioned in an article,
+knowledge graph, help me.
+So the idea is to make these connections explicit. Third, connected knowledge demonstrate expertise and builds authority.
+So the more comprehensive and interconnected your knowledge graph, the more authority you appear to the AI systems.
+And fourth, knowledge graph power reach results, the panels, the AI overviews and the AI mode responses.
+And in general, they help AI systems address the more complex queries, right? So what we call
+query found out research, where an AI explores the multiple connected entities to answer,
+more complex and sophisticated questions.
+Before we build anything, let's understand the technology stack that makes knowledge graphs
+work on the web. There are three key technologies. We have the schema.org launched in 2011 by Google
+Microsoft, Yahoo, to provide a standard vocabulary. It defines entity types and the properties for each
+type all major search engines use this schema.org. JSON-LD is JSON for link in data or link data
+released in 2014.
+This is the web friendly format.
+format that embeds RDF in JSON format.
+It uses the JSON syntax that developers understand, and it
+also enables embedding HTML.
+It can be embedded in HTML and converts to RDF automatically.
+So this is what you will actually go implementing on your site.
+Then we have the RDF is the foundation standard created by the
+consortium of the 3W in 1999.
+It's a framework for describing the relationships using subject
+predicate object triples as a universal data model, similar to what
+we saw before with the Tenet movie.
+Here is the fundamental problem that these technologies go to solve.
+Search engines and LLMs can read HTML text, in fact, but they struggle
+to understand the relationships.
+So if you write Jim Smith is the CEO in text, again, is Jim Smith, who is Jim
+Smith, is the author of the article embedding, the CEO, just a person.
+The text alone won't make this.
+Here, the solution can be JSON LDN structured data because it explicitly
+declared that Jim Smith is type person with job title CEO, who works
+for organization Acme Corp, our beloved fictional Acme Corp.
+So now the relationship is in fact, machine readable and unambiguous.
+This structured data approach impacts three key areas.
+Search engines use schema.org to build the panels and the reach results.
+LLMs can traverse the reach results.
+The relationships.
+Indicated in the JSON LD to find the authoritative citation sources, knowledge
+graph, like Wikidata, DPP, they use RDF to connect the billions of
+entities that they contain globally.
+So when your brand's data is in these same formats, you're speaking in the
+language that all these systems understand.
+Now let's get practical.

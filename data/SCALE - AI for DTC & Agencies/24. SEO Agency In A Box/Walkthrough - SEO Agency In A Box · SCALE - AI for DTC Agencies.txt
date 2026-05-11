@@ -1,0 +1,337 @@
+# language=en
+# probability=0.9990
+
+Hey, so in this video, I'm going to walk you through an SEO agency in a box that I created
+from scratch using Claude Coat. So this tool allows you to generate SEO optimized content
+just by selecting your brand, entering a topic with some related keywords, and then just clicking
+a button. Now, what this is going to do is this is not just AI slop. This is going to go out.
+It's going to scrape Google for the top ranking results. It's going to pull in those results,
+send them to Firecrawl. Firecrawl is going to scrape all of the top results,
+give that information to Gemini, and then Gemini is going to come up with a research plan. So it
+just finished up the research part. So this is an in-depth research plan on that specific keyword
+based on the articles that are actually already ranking in Google. Next, we're going to take this
+topic and we're going to send some prompts over to Nano Banana to automatically create some images
+and graphics that you can use in your post. So you can see it's finished up generating those
+images. So if I go into the images tab here, I can see the images that it's generated for us that we
+can include in our content. So if I go into the images tab here, I can see the images that it's
+generated for us that we can include in our content. All right, that's really, really good
+there from Nano Banana. Here's another one right here. Pretty crazy. All right, now what it's doing
+is it's actually writing the content. But again, it's not hallucinating like any other AI writer
+because what it's doing is it's taking in the brand guidelines that I created on the back end
+here. So this is an example using AG1. And not only does it have all of this information about
+my brand, what we do, our unique value proposition, the target audience. I've also fed it
+different writing samples that it can now reference when it's creating content. So it's on brand,
+it's on our writing style. And again, it's based on the content that's actually ranking in Google
+right now. All right, so you can see that the writing step has finished up. So now if I go into
+my content, I have a full piece of SEO content. How to wake up early without feeling tired,
+the high performers biological startup sequence. And so again, we've got our content here. It's
+perfectly formatted. It's including internal links to the AG1 website, header twos, header threes.
+It's putting our images in there naturally. Look how comprehensive this content is.
+And I need to reiterate once again, this is based on our brand guidelines, our tone of voice,
+and the content already ranking on Google. All right, so it's fully finished up. If I go into
+the SEO tab, we've got our meta title, our meta description, and we've got our slug. If we go back
+into the images, you can see it's generated the thumbnail for us. So beat sleep inertia,
+the 15 minute biological reset. And then not only that, if you want to repurpose this content.
+So what you can do next, if you want, is that we've got two integrations here, a LinkedIn and
+a YouTube tab. So what this will do is it will take that article and it will generate a LinkedIn
+or Twitter post for you. Again, based on your specific brand guidelines that you put in this
+repurpose tab. So what I have here is a LinkedIn writing sample. This one I grabbed from Dan go,
+one of his Twitter threads. So I saved that as kind of my LinkedIn writing style. And so now
+what this tool is going to do, it's going to take the research that it did based on Google. It's
+going to take my LinkedIn writing style template.
+And
+now it's going to generate a brand new LinkedIn post for me in my tone of voice based on the
+research all inside this tool. And not only that, this allows you to batch content. So multiple
+topics and multiple keywords at once. And it allows you to optimize existing content. So if
+you have content on your site already, that's not optimized for SEO. You put in the URL, you
+put in the keyword, it's going to do the research. It's going to do the analysis and it's going to
+rewrite it for you from scratch. So in this video, I'm going to walk you through how this tool works.
+And below the video, you can access all of the prompts that I used inside of
+Claude code to build this from scratch. Now, if you'd rather shortcut that, not build it all on
+your own, this tool will be available to all members inside my private community scale AI,
+which is a collection of custom tools, custom workflows, custom AI agents for agencies and DTC
+brands. So again, if you want the full template to just import this right into your Replit account
+without having to build anything, make sure to check out the link below. Hey guys. So this is the
+SEO agency in a box, right? This is the SEO AI content platform. And in this video, I'm going to
+show you how you can use it. So the main idea here is that this tool will go out. It'll take
+a keyword that you give it. It will research Google for the top results. It will use fire crawl
+to actually scrape those results to pull in all of the research. And then it will generate a new
+piece of content that is SEO.
+For your brand. So before we kind of get started, let me just show you an example of an output here.
+So I am in my content. I just ran a job here and you can see when I click into this, it gives us
+an overview of the topic that I searched for, which was how to wake up early. And then along
+the bottom here, you'll see all of these tabs, right? So we've got the research tab. So this
+is what fire crawl and the SERP API pulled in. This is researching all of the top.
+Performing content on Google to give you all of the research. Now in the next tab is the finished
+content, right? So this is the article that was generated based on your keyword and based on the
+research that it performed, right? So how to wake up early, the science-backed transition guide for
+night owl. So again, this is fully SEO optimized. We've got some images in here, which I'll talk
+about in a second, but this is a complete piece of content that you can send to an editor or
+even post directly on your site. Then we've got some, some SEO settings in here, right? The SEO
+metadata. So it's going to give you a title. It's going to give you a description, and it's even
+going to give you a slug for your SEO metadata. So the images tab will, if you choose, it will
+generate an AI image for the thumbnail. It'll even show you the prompts that it used and it will
+generate in blog images as well. So this is an option. You don't have to select AI images, but the
+option is there.
+If you want to have.
+AI generate some graphics for your posts. Now we'll talk about LinkedIn and Twitter and YouTube
+in a second. These are kind of secondary features. If you want to take this research in this content
+and repurpose it, for example, into a LinkedIn post or repurpose it, for example, into a YouTube
+script. So at a high level, that's what this is doing for creating brand new content. Now,
+there also is a feature, which I'll get into in a little bit that will take existing content,
+that you have on your site and rewrite it, right? Re-optimize it based on what's currently ranking inside of Google.
+But to get started using this tool, what you want to do is actually go to the brands section, and this is where you can add different brands.
+So let me try to delete this and start from scratch. So the idea here is if you're running this for your own brand, then create a brand for yourself.
+If you are an agency running multiple brands, this is where this really shines.
+Because you can set up all of these different settings per brand. So what you want to do is click on create brand.
+Let's do AG1 as an example. So I'm going to click on create brand. Then it takes us to the basics section.
+So what this is going to do is give you the option to select how long you want your articles to be, right?
+So if you know you want all of your articles to be a certain length, we have this option.
+But it auto defaults to let the AI decide based on the search results, which I do recommend.
+So I'd probably leave that option on. Then in the brand tab, you can put in some information about the actual brand.
+Now you want to take the time to fill in these fields here. So what we do, unique value prop, target audience.
+So I had Gemini come up with some information here about AG1.
+And then there's an option here for the brand mention.
+So when it's creating the content, you know, how much do you want the AI to mention your brand?
+So I have this set at subtle. Then there's two more.
+So we have a couple of fields down here. Like what specific products or services does the brand offer?
+So you can see I'm mentioning AG1, the core product, and then a couple of other products down here.
+Now these are all optional fields, by the way.
+And then we've got a social proof box here, right?
+So what kind of reviews, what kind of social proof?
+Do you have any endorsements?
+Right, AG1 has a ton of endorsements and partnerships.
+And so I'm mentioning that right here.
+So let me just click on save changes.
+Then in the next tab, you can set the tone of voice that you want to make the brand mention.
+for the brand that will help guide the writing style of the AI. And so what you can do is paste
+in some writing samples, right? So I'm on the AG1 blog right now. So I might just take this
+as an example here, just for the purposes of this video. And you can click on add sample
+and you can give it a title if you want. So I might say blog host example, and then just paste
+in the text just like that. Click on add sample. Now you can add multiple samples here if you want
+for the purposes of this video. I'm just going to add that one sample. You also have the option here
+of trying to get the AI to not mention certain words. It is AI. It might not always obey, but
+we have a banned words and phrases option down here. So I'm going to click on save changes. Then
+we've got a linking tab here. So this is internal linking. The AI will try to internal link
+to other relevant pages on your site. So again, if I go back to AG1 and I get the homepage link,
+I'm going to paste it right in here. So you can enter the domain or the sitemap URL. I'm going
+to click on connect and it's going to try to find the sitemap to get the best results. If you have
+your sitemap URL, I would paste that in instead. All right, but you can see it was able to do that
+with just the homepage URL. It crawled 487 pages. Now you're going to get an option here on how many
+internal links per article do you want the AI to try to put in. I'm going to leave mine on balance
+and I like to save changes as I go along. So that's how you add your domain to get the AI to
+include internal links. Then we have the images tab, and this is using the foul API with nano
+banana pro. And this allows you to select the quality of your images. So you can play around
+with this. I'm going to leave mine at one K and then nano banana also allows you to select the
+sections of your images. Now for a blog, you probably don't want vertical, right? You want
+horizontal. I'm going to leave mine on three, two. So that's how you select your image setting.
+Then in the advanced section, this allows you to do a couple of things. Number one, how many
+competitors do you want the AI to research in the search result, right? So for every keyword, there
+are different competitors that appear at the top of Google. So this allows you to set that setting,
+right? Do you only want to look at the top two to three rankings? Do you want to look at the top
+five to seven or the top seven to 10? Then here you can set your meta settings for the title, the
+SEO title and the SEO description. I'd probably just leave those alone. And then we have options
+here. Do you want to include a table of contents in your content? And do you want to include an FAQ
+at the end of your articles? So you can select those options down here. Again, hit save changes.
+And then finally, the last brand setting is this repurpose. This is totally optional by the way,
+the research that was done and repurpose that, for example, into a LinkedIn post or into a YouTube
+transcript, you have the option of doing that here. So what this setting does, it allows you to
+paste in a writing sample from LinkedIn or X and paste in a YouTube script sample as well. So for
+this example, I'm going to take a tweet thread from a big fitness influencer on Twitter, Dan Go,
+just to show you an example here. So I'm going to paste,
+that as a template and paste it into the LinkedIn example and then click on save changes. Okay. So
+that's how you set up your brand. All right, now let's talk about actually creating content. So
+I'm going to click on the create content tab. And now what this allows you to do is select a brand
+from the dropdown. So I have AG1 here. I'm going to select that. We have an option here for single
+article versus batch content. I'm going to stick with single article for now, and now we can enter
+in the image settings. So there's an I, I, I, I, I image, I, I image,aa, image,aa. You can enter
+images here, but you can also do how to wake up early and then below that topic, you can enter
+multiple keywords. All right, so you can see I've entered two related keywords here, but you can
+enter multiple keywords in the box. Then you get to the images settings, and this is totally up to
+you. Do you want AI to generate AI images for your content? So there's two settings here for the
+choose your image quality and image dimensions as well in the blog post writer.
+And then finally, there's an option here where if you turn this on,
+it's going to do everything at once.
+It's going to do the research.
+It's going to do the scraping.
+It's going to do the writing.
+It's going to create the images all in one go, or if you leave it off, it's
+just going to prepare the job for you that you can review before you send it off.
+So I'll leave it off for right now and click on create job.
+And so now you can see it's going to take me to my content
+and the status here is idle.
+And so right now, this is just basically a saved job that has not been run at all.
+But if you wanted to generate it from here, you can just click on the play
+button and what it's going to do is start generating that process.
+And so if I click into the job, you can see what's going on behind the
+scenes as this is actually generating.
+So you can see now this is searching the SERPs it's going out.
+It's searching Google.
+It's bringing in these URLs.
+Okay.
+Using the SERP API.
+And then it's using fire.
+Crawl to take those URLs and actually read all of the content in there.
+And then once we have all of that content pulled in, it's going to use the Gemini
+API to output all of the research.
+So there's a lot of things going on behind the scenes here.
+Again, the SERP API is actually running the search on Google fire.
+Crawl is taking the Google result links in scraping each of the pages.
+And then Gemini is taking the output from fire crawl to come up with the research.
+You can see the research step.
+Is done.
+And now I can click into the research.
+So this is Gemini generating a report based on SERP API and fire crawl.
+And you can see first, it's going to give us the intent, right?
+What's the user intent behind someone searching for that, right?
+Users want to understand the why behind morning grogginess and how
+to fix it at a biological level.
+High performers are looking for systems or rules to replace willpower with habits.
+And you can see it's picking up on the, without feeling tired angle, which is the.
+Second.
+Keyword that I put in.
+So users aren't just looking to change their clock.
+They're looking to change their metabolic and cognitive state upon rising, right?
+So that's the intent behind the search.
+And then it's telling us the implicit user needs.
+That it's going to take a look at the top ranking competitors.
+If it's their content type, the core strategy of their content and any key missing elements.
+And then it's going to give us our strategic positioning, right?
+So what angle should we take?
+What's the gap that the competitors are not covering that we can cover in our content.
+So you can see there's a massive opportunity to create high performance, biological system that simplifies nutrition and sleep and it was single insurance policy for the day after that.
+It's going to generate the content brief.
+So we've got different title options, the headline structures, key content requirements, and then writing guidelines down here.
+And then we have a final insight, right?
+To outrank these competitors, the article must provide a holistic system.
+Don't just give tips, give a protocol.
+Okay.
+So you can review all of the research down here.
+Now you can.
+See, it's finished at the in-blog images.
+So if I click over to images, you can see the three graphics that it created again, AI images.
+If it's not your cup of tea, you can just turn this off, but if it is, and you want to use this in your content can look at some of the examples that it is generating here.
+So if we open this one up, right, the evening wind down system, no food, no work, no screens snooze button, right?
+So this one's actually pretty good.
+I'd probably put this in a post.
+All right.
+So now it's currently writing the post.
+I actually think it just finished up.
+So we're using.
+Claude to write the content.
+Claude is generally the best model for creating content.
+So if I go into the content tab, here we go.
+How to wake up early without feeling tired, the high performance system.
+And if we scroll down, we can see a fully SEO optimized post here.
+That's based on the research.
+It's based on the content that's already ranking on Google.
+And you can see if we scroll down here, this is a pretty in-depth piece of content.
+And then it's offering us this framework that the research was suggesting.
+The three to Oh one rule, right?
+And so this is the graphic we looked at before.
+Also, you can see it is trying to internal link.
+So these are internal links.
+If we open this up.
+So this is linking to another piece of content on the age one site.
+And there's a few internal links scattered throughout the article.
+So this is the piece of content.
+Again, this is probably a first draft that you would want to edit for publishing on your site, but that is the content now in the SEO tab.
+Again, this is just a meta title, a meta description, and a slug.
+And if we.
+Go back to images, we can see the thumbnail that it was generated here where the main theme here is that 75% of your ability to wake up early is actually in your control.
+And so now when I go back to my content, I can see here is the finished article.
+Here is the brand.
+Here is the keywords.
+I can come back into it.
+The content piece is right over here.
+So that's the workflow for generating a single piece of content, but this also allows you to batch create content.
+So if I go back to the create content.
+Tab in the dropdown for brand, I'm going to select age one again, and now I'm going to go to batch.
+And so what happens is you're going to first enter your first topic.
+So let me do healthy morning routine.
+And you can see when you enter that topic, this table is going to appear below.
+Now, let me enter another topic, how to improve gut health, right?
+And so the way this works now is you can enter your keywords over here and you can enter multiple keywords.
+All right.
+So now I'm targeting two different topics, each covering their each topic.
+Each targeting their own keywords.
+And it's the same exact process as before.
+Now to speed this up, I'm going to turn images off.
+And now I'm going to show you the option where you can just generate the jobs right away without having to review it first.
+So I'm just going to toggle that on.
+We're going after two different articles here.
+I'm going to click on generate, and you can see the first one is now running while the second one is waiting to run.
+So while those are running, let me show you some of the other features.
+All right.
+Let's talk about the repurposing option.
+So if you're a user and you want to do something on your own, you can do that.
+So if you're a user and you want to do something on your own, you can do that.
+So let's go back to the completed job, which is how to wake up early.
+You can see there's a LinkedIn tab over here.
+This also works for X.
+Now, remember I paste it in that Dan go Twitter thread as an example.
+So in the LinkedIn tab, I'm just going to click on generate.
+So what it's going to do is take the research and the article from how to wake up early and hopefully generate a thread, a Twitter thread in the style.
+Of that Dan go post.
+All right.
+So you can see it generated this LinkedIn post it to get the year wrong, but that's okay.
+So here is our LinkedIn in Twitter post.
+And if we look at the content on here, it does match pretty well with the example that I gave from Dan go.
+And you can see, we have a long LinkedIn style post based on again, the research that the tool did for that keyword.
+And so that's how you're able to repurpose content in the tool, same idea with YouTube, which I did not set.
+But you can go into your brand settings, put in a YouTube script format as well.
+And it will also generate a YouTube script.
+Now just checking back on the batch job that we did.
+Remember healthy morning routine was the first one in that batch.
+It says that it's done.
+So if we go into the research, same thing, here's the research and here is the content, right?
+So that's how you batch generate content in one job.
+All right.
+So that's for generating new content, but what this tool also does, it allows you.
+To optimize and rewrite existing content on your site that maybe is not ranking, right?
+So this is a really good feature.
+So what I'm going to do is I am in the optimize content tab over here.
+So I'm going to take this blog post from the AG one blog about omega-3 fatty acids.
+Just copy the link, go back into our tool, click on new optimization in the dropdown for the brand.
+I'm going to select AG one.
+I'm going to paste in the blog post URL.
+And for the keyword, I'm going to enter what are omega.
+Three fatty acids.
+And then same idea here.
+If you turn this off, it will just queue up the job for you to do later, but I'm going to automatically turn this on.
+So it's going to analyze right away.
+So I'm going to click on create and analyze.
+And what this is going to do is first, it's going to just scrape in your original piece of content.
+Then it's going to take the keyword that you put in and then do that same type of research.
+So you can see here a competitive analysis for the top ranking pages for the keyword.
+What are omega-3 fatty acids?
+So this is going to do the competitor research for you on what common topics are covered, any content gaps.
+It's pulling in the people also ask in the related searches.
+And after that, you're going to get your analysis, right?
+So this is effectively an SEO content audit.
+That's going to take your page and compare it against the top ranking articles and give you a full analysis on the content depth, the keyword optimization, the structure and formatting, the readability and engagement, and a prioritized list of keywords.
+So this is going to do the competitor research for you on what common topics are covered, any content gaps.
+So this is going to do the competitor research for you on what common topics are covered, any content gaps.
+Let's get started here.
+All right, now in what content do you make theização yeah, in what onze and google search but what they wrote that it's going to applies to, that's what it r政府 me.
+You're gonna make the results for you today.
+You're going to come up here.
+You're going to create the file of action items to improve your SEO out from here.
+If you want you can have the tool generate the rewrite based on this analysis, right?
+So I can come up here.
+I can click on generate, rewrite.
+then you click on start rewrite and now you can see it's rewriting the content which will end up
+in this tab over here all right and so now the rewrite is done so it's taken your original piece
+of content it's scraped google for the top ranking pieces and now it's generated a completely new
+optimized piece of content that you can put on your site now if you remember the custom
+instructions that i gave it before i hit rewrite is that i wanted the intro to stay the same right
+and so you can see here omega-3 fatty acids are the best argument for why a low-fat diet isn't
+necessarily healthier here's why if i go back to my original and scroll down you can see that's the
+exact same sentence so now we've got that rewrite done and i can go back to my content and you can
+see now it's separated at the top so i've got my articles tab right so that's original content that
+we created from scratch and in the optimize tab this is the content that's been rewritten now
+again if you want access to this in
+higher seo agency in a box tool it's available to all the members inside my scale ai community so be
+sure to check out the link below if you want to take a stab at creating this entirely from scratch
+in cloud code like i did i have all of the prompts that i use so you can opt in to get
+this for free as well below

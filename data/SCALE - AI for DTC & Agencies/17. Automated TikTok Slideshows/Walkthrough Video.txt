@@ -1,0 +1,407 @@
+# language=en
+# probability=0.9971
+
+Hey, in this video, I'm going to show you how we can create automated TikTok slideshows like
+this account in the personal finance niche with 32,000 followers. And look at this slideshow.
+It's got 540,000 views. And then here's another account that's actually run by the software
+company Cluele. So they're spinning up these TikTok slideshow accounts. You can see this
+one got 63,000 views. And so what's happening here is this is just a bunch of still images.
+We've got a hook that's a text overlay on the first image. And then it's about five to seven
+slides in each slideshow with different types of tips or pieces of advice. And they can perform
+really well. So going back to this personal finance account, we've got almost 3 million
+views.
+These two have 500,000 views. This one has 1.3 million. This one has 280,000 views. And you can
+see with this account how simple it is, right? So the hook is mistakes I made while saving my
+first 100K. And then if you go through the slideshow again, it's just a list of different
+tips and ideas. And so in this video, I want to show you how we can automate this entire process
+with N8N and Airtable. So we can create a system that's generating these TikTok slideshows on
+autopilot every single day and publishing them to TikTok.
+So let's go to my dummy account, which I've actually been testing with an AI avatar, but I'm
+also publishing the slideshows here. You can see I'm trying to replicate that finance account. And
+so this one was fully automated with N8N, Airtable, and NanoBanana. And so again, this is
+a really good strategy if you're trying to grow a TikTok page. Maybe you're promoting a software or
+an e-commerce brand. And being able to automate this allows you to really scale the content
+production for a page like this. So in this video, I'm going to walk you through the Airtable setup
+as well as the N8N setup. But if you want to see more of this, I'm going to show you how you can
+do it. If you want to fast track your learning and your implementation, make sure to check out
+my premium community, Scale AI. So this is an AI and automation training community for TikTok
+brands, DTC brands, creative agencies, ad agencies, and anyone else looking to use AI and
+automation to scale their brand. We have a classroom with complete AI automation systems,
+just like this one, as well as full courses on different AI tools. And if you ever get stuck,
+you get direct access to me for tech support. So we just launched a
+we almost have a hundred members in here. So if you're interested, make sure to check out the link
+below the video. All right. So the first thing that we need to do is create our automation.
+Again, the idea is this is going to run every single day, potentially multiple times per day,
+but before we can turn on the automation, we actually need to create the types of slideshows
+that we want to put out on TikTok. So our first page inside of Airtable is this create automation
+page. And I'll kind of walk you through this step-by-step. And in this example,
+what I'm going to try to do is recreate the aesthetic of this type of slideshow to see if
+we can kind of recreate it. All right. So it'll make more sense when we get through all of these
+fields. And then once our automation is created, we'll have the ability to kind of preview it and
+take a look at what's the prompts look like, what some of the images look like. And once we're
+happy with the settings of our automation, we can flip it on or turn it to active.
+And then at that point, it will start running automatically based on your schedule and posting
+it to TikTok. All right. So let's get going. And again, we're going to try to recreate the
+aesthetic of this TikTok page here. So the first thing we want to do is just give our automation
+a name. This is more for internal purposes. So for this, maybe we're going to do corporate
+hacks and that's kind of what this page is all about. The next thing we want to do is give this
+a niche. Okay. So what is the actual niche of the TikTok page that we're trying to do? So I'm going
+to do corporate career tips for young professionals. And this will be fed into the AI when it's
+generating ideas for the slides. All right. The next field is really important. You probably want
+to spend some time on this because this is going to decide the type of content that the AI is
+going to be putting out every single day. So let me just give you an example of what I would do
+for this page. And we'll spend a little time here again, because the AI is going to be using this
+as the topic and what's actually going on the slide. So I'm going to say create slide shows
+about corporate career hacks, workplace habits, and professional tips that make you look more
+put together, organized, or senior than you actually are. Topics include productivity habits,
+communication tricks, organization systems, things that make coworkers respect you more,
+habits that made a difference in your career, hook style. So you want to include examples of
+the type of hooks that you want, right? Corporate hacks,
+that made my coworkers think I'm way more put together than I actually am. Corporate habits
+that helped me stand out without saying much. Things I wish someone told me sooner because
+they could have saved me years. And then I'm going to give the target audience, okay? Women
+in their 20s and 30s navigating corporate jobs. So take some time to fill this out. Give it
+examples. If you have specific examples of the types of posts and the titles of posts that you
+wanted to create, fill it in in here because, again, it's going to be a lot of fun. And then
+again, this will be fed into our AI. All right, the next field is almost equally important and
+that's the format of the content. So how to write the content, which would be the tone, the style,
+the slide structure, okay? So for this example, I'm going to say a casual, relatable tone like
+you're sharing secrets with a friend, lowercase text. Hook is one to two short, punchy sentences.
+Each slide has a numbered title. Number one, block your calendar. And two to three sentences
+include specific, actionable advice. Tone is confident, but not preachy. Like this changed
+everything for me. Generate five to eight slides per slideshow. So this is where you can give it
+a little guidance on how long your slideshows want to be. And what is the overall tone and
+style? Because this is going to be fed, again, into our AI agent, which is going to prompt
+nano banana, which is how these slides are getting generated. All right, next, you want to give it
+the image style. And don't worry, we'll be able to upload reference images for you. So if you're
+later on, if you want, but here you want to describe the overall aesthetic of the types of
+images, right? If we go through this page over here and look at the types of images, right? It's
+a computer at a desk. This is inside of an office, in an office, at a desk, at a computer,
+at a laptop. So the aesthetic and the types of images here are clearly corporate office style
+images. And so I'm saying professional office aesthetic, warm, natural, and professional.
+So define what looks understandably our image style is. And what this is is this, the
+layout that we're going to use is going to show the
+fashion area, right? Let's have a, let's say I have being in your place right now. And let's say
+in my current state of physical activity. St grosse, I'm gonna put in the local office in quite a jog, the headdress aisle for me will add a point design, right And this willrina inform so anything I can do as a Tôi nghĩ上有办法,
+right so it's an image of her holding up a glass of wine in slightly different settings in slightly
+different images but it's a consistent cover image and when we go back to this cat money budget it's
+the same idea we've got this character or this avatar who's taking a photo of herself looking
+in her mirror and she's inside her apartment dressed in jeans with kind of the skyline in
+the background now not every slideshow account is like this but these two are and so what this
+field gives you the option is to upload a cover reference image that the ai will try to use as a
+reference image in every single cover so what i did over here is i grabbed the corporate kayla
+account cover image and i downloaded it to my computer so what i can do is upload that image
+as the reference image for the cover and then upload that right into air table and now nano
+banana will use her as the reference image when creating our cover images all right so this next
+field is going to be the reference image for the cover image so what i'm going to do is upload
+this field is the same idea here right so this is for reference images throughout the slideshow
+so again if you want to include specific examples of the types of slides that you want to see in
+your automation you can upload them here so for example these two images here are from the
+kayla account so i'm going to upload these two as an example but you should upload i would say
+at least five to seven images to give the ai a good idea of the types of
+kind of aesthetic you want to see in your slideshow images so back into air table i'm
+going to upload those two so again what's going to happen in our automation is we're going to feed
+these two images as reference images to nano banana when it's making the images for the
+specific slide so between the image style prompt that i'm giving it right here and these two
+reference images hopefully it will do a good job of creating images for our slides around this
+office aesthetic all right so we do have scheduling built into this automation which is
+pretty cool so we're using blo tato here so what you can do here is choose which days you want to
+post right so if you want to post every single day you can choose the days in this option over here
+so let me just for this choose every single day and then we have a couple of time options that i
+built in here so i kind of did every three hours here so let's say we want to post at 12 and three
+o'clock every single day this allows you to control your calendar here all right so we have
+a couple of different ways to control this so what we're going to do is we're going to click create
+and what's going to happen when i click create is we're going to be able to kind of review the
+outputs here before we turn this on right so if i hit create it's not going to just schedule it
+automatically we have a chance to review a couple of different steps so let me show you that in the
+next step so i'm going to go ahead and click on create and now in the next page this is where you
+can review your automation so this first one is again is that personal finance one i was trying to
+replicate and here is the new one that i created here which is the corporate hacks and on this page
+change your narrative prompt or format prompt and your image style. If you ever want to tweak your
+prompts, you can also set your schedule here and turn the automation on, which I'll talk about in
+a second. But it's on the next page where we can first review the text of the slideshow. So if I
+go into slideshows, what I can see in my pending column is the one that I just created. So what
+this is, is basically a preview of what you can expect once you turn this automation on in terms
+of the text at this point. So when I click into this and go down to slides, I can kind of preview
+the text of the slides here. And I can also edit this if I want as well. So I can see for this very
+first slideshow, the title that it's giving me is corporate habits that made my coworkers think
+I'm way more senior than I actually am. And then again, I'm able to preview the title for this
+first slide, which is show up to meetings with a notebook. And then here's the body text right
+here. And I can preview the title for this first slide, which is show up to meetings with a
+review. We can see it made eight slides for this. And what I'm previewing here again is the title
+and the body text. Now, the purpose of this is not necessarily for this one slideshow, but really the
+overall automation. In other words, does the titles and the body text make sense to the types
+of content that you're trying to create? So for example, let's say the body text, maybe I think
+these are just a little bit too long, right? Because this text is going to be auto-generated
+over an image. And to me, this is a little bit too much text. So that's the purpose of this step.
+You want to review kind of the output. So I could go back to my automations and edit this, right? So
+in the format prompt, I could come here and edit this, right? It says two to three sentences. I
+could say, and two sentences max explaining the tip, right? So I can make an edit there
+and I could go back and click on run now. And what this should do is recreate that
+slideshow that I can review it as a new draft. And you can see that a new slideshow has now come
+in. So the second one is based on the edits that I made. So again, if I come back in here and open
+up these slides, we can see that one is two sentences. This one is two sentences. This one
+is two sentences, right? So it's obeying the prompt there. Okay. So that is the purpose of
+that step is you want to review the text output, right? And again, if you're not happy, you can
+come back into the prompt. And for both the narrative prompt and the
+format prompt, you can make edits. Once you've made your edits, click on run now, go back into
+slideshows, and it's going to generate another one that says pending review. Now, once you're happy
+with the text, it's time to start rendering the images. So I'm going to come into this one,
+the second one that's pending review. And also, by the way, on older ones that you reviewed that
+you did not like, I just added the ability. You can come in here and you can click on this delete
+record and it will delete it from your pending review just like that. But let's look at the
+next one now that we're happy with the text output. Now we want to see what the images will
+look like based on these eight slides. So what I can do in the status is come into pending review
+and change that to approved. Now, once I click on approve, what that's going to do is send that
+over to nano banana and you can see it's rendering right now. Those images will come out in the output
+gallery when it's done. So again, what we're doing is we're sending this all as a prompt to nano
+to create all of these slides with the cover image in the cover title, every single slide,
+every image, all of the text, all with nano banana. All right. So we can see that nano banana finished
+up in the background and now our slideshow has changed to ready. So what this means is that we
+can review these images now by clicking into the card like this. So here we've got corporate hacks
+that made my coworkers think I'm way more senior than I actually am. Now in this record in Airtable,
+number one, what we can see is the cover image and you can see it did a
+beautiful job of bringing in our reference image. So again, here is the reference image we gave nano
+banana based off of this account. And look at our first slide, our cover slide, perfect job right there.
+It did a really good job with the text corporate hacks that made my coworkers think I'm way more senior
+than I actually am. So that's the preview of the cover slide. And then again, within this Airtable
+record, you can see we have our slides here one by one. So we can open up each of these. We can review
+the title text, the body text, and the actual slide. So we can open this one up. So here's slide number one,
+block your calendar strategically and did it again, a really good job with the text. And in terms of the images,
+it's using kind of these the office aesthetic here for this one to put three images on the slide. And we can go
+through each of these slides if we want just to review what the aesthetic looks like. So number two is the 24 hour
+email rule, draft emotional emails, but wait 24 hours before sending you'll sound so much more composed.
+And senior leaders literally never send reactive messages. Again, we've got this time, we've got six images in the
+slideshow. So I'm not sure if that's in my prompter, Matt, but it's something we can review. And then here is the third
+slide. And again, something's going on with the grid images. But here is where you can review all of the slides. Again,
+what we're looking for is the overall visual aesthetic doesn't match what you're trying to accomplish. And if not, again,
+what you can do is go back to the automation tab. And this is where you can edit your
+image style. So then I can come back into automations. And now for my image style, what I'm going to try to add here as part of my
+prompt is single image only no collages, no grids, no split frames. So again, right now we have not turned our
+automation on, we're at the stage, we're still reviewing it and kind of perfecting the look and feel before we turn it to
+active. Now with that new image prompt, I can go back to my slideshow here. And so if I want to regenerate this slide, I can go back and
+to my slideshow here. And so if I want to regenerate this slide, I can go back and
+those images again from the interface view i'm going to click back into the record and for status
+i'm just going to change it from ready to approved and what that should do is re-trigger the n8n
+automation to regenerate those images and you can see the status has already changed to rending so
+hopefully we'll come back and we'll have some new images to check out all right so we can see that
+has regenerated the status is back at ready and now if we go into these slides what we can see
+hopefully is we have single images no more grid images right so we still have the same title and
+we still have the same text but now we've regenerated the image based on the updated
+prompt that we made to the automation so you can see how you're able to change all of this
+directly through air table now once you're happy with your setup here in terms of the types of
+images that are coming through and the types of slides in terms of the text that's being generated
+it's time to activate
+you
+the actual automation right and so what that will do is turn on the automation and it will start
+generating these slideshows and publishing them to tick tock automatically so the way that we do
+that is we we go back to the automation tab and you can see we have a status column here and when
+i do this drop down and i turn this to active it will activate your automation so i'm going to
+check that on to active and what this is going to do again is schedule this to active and then
+i'm going to check that on to active and what this is going to do again is schedule this
+out to publish to tick tock with music so i think this is a good time to hop into n8n and just do
+an overview of the actual automation inside of there all right so let's hop into n8n and look at
+what's going on behind the scenes and i have pulled up one of the runs here that actually published
+to tick tock i think it was last night so let's talk about the top half of this automation which
+is the schedule trigger and what's going on behind the scenes is that i have pulled up one of the
+what this is doing is it's eventually generating the text for the slides so it's starting with a
+schedule trigger so what this is doing is it's checking every hour this this is running every
+hour and what it's going to do is check air table to see what automations are active okay so
+again remember inside of air table right now i have two automations that are set to active now
+if i'm going to do this i'm going to do this i'm going to do this i'm going to do this i'm going to
+do this i'm going to do this i'm going to do this i'm going to do this i'm going to do this i'm going to do this
+if you're not ready to publish these of course you could set this to draft or even paused
+and it will skip those over it won't pull them in but last night when this ran i had this personal
+finance niche automation set to active and so that's what this air table is doing right so again
+on the schedule this is going to trigger every hour and then air table is going to look okay
+which automations are active and you can see it pulled in the personal finance one here all right
+now the next node is a code node and that's going to trigger every hour and then the next node is going to
+here and we're filtering by the schedule now remember just because an automation is active
+doesn't mean we need to publish it every hour right because we have these post times we only
+want to publish at six o'clock and nine o'clock not every single hour so what this code node is
+doing is it's basically checking the current day and time against each automations hosting schedule
+and it's filtering out any automations that do not match the current time now in this example
+it did match the current time which was i think nine o'clock and so you can see it pushed this
+automation through now on the bottom part right here this webhook node this is kind of the manual
+process where you can generate the slides manually now you'll remember earlier on in the
+video when i was reviewing the slideshows i was reviewing the text and i wanted to make the text
+shorter right so i came in here and i changed the narrative prompt and then i clicked that run now
+button remember when i did that so what that run now button does is it's going to be able to
+generate the slides manually so what that does is it generates this webhook down here and then that
+gets the manual automations in other words the records where this button was just checked and
+so that's the manual way that you can fire off this automation and so i have a merge node here
+that's just combining the automations that are on a schedule with any automations that you're
+running manually all right next we have a code node and as you can see this is building the
+prompt for cloud which we're going to use in the next node and so this creates the cloud prompt
+on you can see the niche that you enter the narrative prompt that you enter and the format
+prompts and so you can see that's going into the user prompt over here the niche the narrative and
+the format prompts are helping to generate the user prompt for claude and then it's also building
+the system prompt which you can see over here so casual lowercase text style so again we're pulling
+that in from the format prompt so this code node is taking that information from airtable and it's
+going to build out the system in the next node and then it's going to create the system prompt
+in the user prompt which we're then going to feed into a cloud node in the next node here so if i
+open up this cloud node for the user prompt you can see we're just pulling in from the code node
+here and then same idea for the system prompt here we're pulling it from the code node as well so
+that code node is really doing the heavy lifting in terms of writing our prompt then we're just
+passing those variables into the cloud node here then after the cloud node we have another code
+node over here we have the script that we're using to print the code and then once we load
+that we're going to click the next button it's going to hit this and then we're going to open
+up something called the cloud node and we handle those and our code node it's going to be
+going to have a function called portal and that's going to parse the response it's going to handle
+those markdown code blocks and it's going to return structured data like the hook and then
+the slides and then for each slide we've got the title and the body so you can see how nicely this
+is formatted from the code node then after that we just have an if node which is checking for an
+error and if there's an error we'll write it to air table if no error we're going to go to airtable
+and create that slideshow so if i go back into air table we can see this is the actual slideshow here the
+I wish someone told me at 25.
+And then if I go into the actual Airtable database
+here in the slideshow table,
+it's this column, this third one right here.
+So it's filling in all of this information
+inside of Airtable.
+Now we've got another code node
+and these are all written by ChatGPT and Claude,
+by the way.
+So it's gonna loop through the slides array
+from the previous AI response
+and it's gonna output the individual items
+like the slide number, the title text, and the body text.
+So you can see we've got seven items here,
+which are the seven slides that are gonna be generated.
+Then we've got another Airtable node.
+So what we're doing is passing in the data
+from the code node into Airtable.
+So we've got the slide number, the slideshow,
+the title text, and the body text.
+And so we've now got all seven slides inside of Airtable.
+Then we've got another Airtable node here,
+which is updating the last run.
+So this is sending a timestamp inside of Airtable.
+We have a last run field here.
+And so what this does is it prevents double posting
+within the Airtable.
+And then we have an if path.
+And so what this is checking for
+is if our status is set to active here.
+And if the automation is set to active,
+it's gonna go to this Airtable node,
+which is gonna update the status as approved.
+And if it's approved,
+it's gonna continue on through the rest of the automation,
+which is actually going to create those images
+and post them to TikTok.
+Now, when you come into your slideshow
+and you have changed this to approved,
+or when it's approved through the top
+of the N8n workflow over here,
+it triggers the bottom half of our automation.
+And so this webhook is looking for the status of Airtable
+when it's approved.
+And when that kicks off, we have an Airtable node
+that's just gonna pull in the record ID
+of that specific slideshow.
+And then you remember when I was doing this manually,
+the next node here is we're just changing the status
+to rendering.
+So again, during this manual process,
+you know that it's rendering.
+So that's what this step is here.
+Now, each slideshow record has a collection of slides, right?
+So each one of these are slideshows.
+And then when we go down here,
+you can see we have these linked records.
+So these are the slides that are attached to each slideshow.
+Now, to pull that out in Airtable,
+what we have here is a code node
+that's gonna help build that filter.
+So this code node is creating a filter
+that we're gonna use in this next Airtable record
+to get the slides.
+So you can see we're filtering by a formula here
+that was created by the code node.
+So you'll see all the way at the bottom,
+we're using this filter.
+So now we're able to pull in that linked record,
+which has the actual seven slides.
+And now that we have those slides,
+we're gonna use a code node.
+We're gonna use another code node,
+and this is gonna build one job per image to send a file.
+So we've got eight items here.
+We've got seven for the slides
+and one for the cover image.
+And now we're sending that to file AI with an HTTP request.
+So in file AI, we're using nano banana pro,
+and you can see we've got our URL up here.
+We've got our JSON body down here,
+again, coming from the code node.
+And you can see on the output side with these URLs,
+these are the actual images of the slides
+that file AI is generating.
+So if I open one of these up in a new,
+you can see this is the slide for one of the slideshows
+fully generated with nano banana pro inside of file AI.
+So that's what this node is doing over here.
+Now, the next node is an if node,
+and it's checking if the image is a hook image or not,
+because in Airtable,
+we have a specific field for the hook image,
+which you can see on the true branch,
+we have this one item.
+So this is the hook image here.
+And again, if I open this up,
+we can see this is the hook image,
+this is the server image.
+I'm 28, and these are the money mistakes
+I finally stopped making.
+And then on the false branch,
+these are just all of the slides, right?
+The non-hook slides.
+And so for both of those paths,
+we're just updating the images into Airtable.
+We're merging those as done.
+Then we've got another Airtable node,
+which is just updating the status to ready.
+We have an if node to check that the status
+is set to active.
+And then what this code node is doing
+is it's collecting all of the image URLs
+for the slideshow.
+You can see over here,
+because we need to pass this in to BloTato
+in the next step to publish to TikTok.
+So here is our BloTato node.
+And again, BloTato is a service
+that allows you to publish automatically
+to different social networks.
+And so you can see the way
+that we have this configured here.
+And again, this is coming from the code node here
+for our text.
+This is the caption, which is pulling from this field.
+And then we have our media URLs,
+which are all of these images over here.
+And you can see the expression that we're using.
+We're joining all of the URLs
+so that BloTato publishes these images one by one
+as a slideshow.
+Then you can see the title field
+is coming from this title over here.
+And then for a couple of settings down here,
+I do have is AI generated.
+And then importantly,
+this is a really nice setting inside of BloTato
+is that we have music automatically added to here,
+because you'll notice,
+on most slideshows they are published with music and so what this does is automatically put music
+on your slideshow so if we come into one of these slideshows that published on my account and let me
+just play this so you can see blo tato is automatically applying some music honestly i'm
+not sure how they decide which music to put on there but i do think it's a nice touch and then
+finally we're going back to air table to update the status as published so you can see in my air
+table in the slideshow page these have all been published and you can also view them in the output
+gallery one by one and you can see these are tagged as published as well so i know that was a
+bit of a longer video i know it seemed pretty involved again if you want access to that complete
+workflow the n8n template the air table base and direct support from me make sure to check out my
+premium community scale
+ai so this is ai and automation for tiktok shops for e-commerce brands and creative agencies who
+are learning how to implement and use ai in their business

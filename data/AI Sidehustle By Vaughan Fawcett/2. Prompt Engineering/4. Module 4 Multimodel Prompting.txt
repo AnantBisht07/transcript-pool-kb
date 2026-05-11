@@ -1,0 +1,181 @@
+# language=en
+# probability=0.9922
+
+So welcome to module 4 slash 5 because these two are combined into one and this one is finally
+going to be a fun module and it's going to be fun because this has some extreme real-life
+application to make some amazing things with this style of prompting. So what is multimodal
+prompting? Multimodal prompting I've mentioned you know earlier is when we can use all different
+outputs say for example we can use voice, we can use image, we can do video, we can do sight,
+vision, chat GPT's vision to import a prompt rather than just texting it which isn't the most
+natural way to actually speak to this AI and actually convey our ideas and prompts to this
+thing and this is important because you know we can now use this in a creative aspect so we talked
+about using prompting for writing ad copy, creating you know social media content, things like that
+but now we can actually use this style of prompting to create some amazing visual AI,
+visual videos, images in a way that look almost
+indisputable.
+Indistinguishable from real life which has so many implications for the creative industry and
+making amazing cinematic advertisements as well. So for example with image prompting you could say
+you know make me a picture of a cat or you can say I want a cat in you know Pablo Picasso style
+with a 50 milliliter lens in you know editorial fashion week lighting with this competition and
+it has these parameters it's 16 by 9 and the difference in image you can get versus make me
+a picture of a cat versus when you actually break down the subject, the style and the
+lens, the lighting competition and the parameters is just you know a completely different ball game
+and this is how you create them cinematic amazing ads that look like they were done with a you know
+crew of videographers and professional cinematographers. So here's a demo prompt from
+Mid Journey. So a vintage sports car parked beside an ocean sunset cinematic cinematic style 35
+milliliter lens, warm lighting, detailed reflections on a car paint, rule of thirds competition 16x9. So this is the
+rule of thirds competition 16x9. So this is the rule of thirds competition 16x9. So this is the
+sort of prompt we want to be doing when we're you know using something like Mid Journey. We want highly
+detailed, we want to specify the scene, the vibe, the lighting. We don't just want to say I want a
+cat in a car or I want a vintage car because you're just going to get these generic you know
+crappy looking AI images that everyone else gets and this is how we get real results from the image
+prompting. And just to demonstrate the difference actually that you can see in the prompting. So I've
+got this prompt a vintage sports car parked beside the ocean and it's sort of
+just you know it looks cool but it's just giving us a car
+with you know a background by the ocean which you know doesn't really give us that cinematic look
+that we're really looking for. So then I put the actual prompt that I've shown you in the example
+there and here we can see a highly cinematic you know with the sunset with the light in the camera
+angle. This is the prompt I use a vintage but the one that's on the presentation 35mm lens,
+warm lighting, detailed. You can see the difference in quality here when you actually use the right
+prompt. Now brand consistency is something that's become a lot easier now with something like Google
+and you can you know keep the same subject but change the background change the clothing on them
+without affecting the subject. But for example if you want to keep all your content looking the same
+and unified same color you know you want to reference past output. So imagine a luxury product
+shot with a skincare bottle on marble consistent with previous brand style same lighting and
+background tone. Use this image and it's going to you know reverse engineer that image and get the
+vibe the colors the style of that image and then you can put that into your own image. So very
+simple and then let the AI reverse engineer that backwards. Now video prompting is something that
+does require JSON prompting to do highly effectively which in the school module I'll
+show you I actually give you all the prompts for this. So you don't need to worry about actually
+writing these yourself you can just use the ones that I've pre-built. But you know very similar like
+you would do mid-journey you want to be very specific. For example I've got one here that says
+cinematic aerial shot of a mountain range at sunrise camera slowly pans towards misty peaks
+warm golden tones inspiring.
+Orchestral music smooth cross phase transition to wide valley shot and we're going to make this
+versus we're going to take a simple prompt as well so I'll show you that in a sec.
+So here we've got some examples I put this prompt inside the vo3 editor which is google's videos
+model and we can see we've got some different results. So this is the one with the full prompt.
+Now what I should have done to actually make this a clean test is I should have actually put
+the prompt into a separate one. So once you actually fed this one in first
+it now learns from this data. So this one is actually
+pretty similar but we can see the difference in terms of the misty peaks of warm golden tones
+we've got in this one. We don't really have these in this one so that's why it's important
+to be very specific with your prompt. If you want something specifically in there you need to state
+it in the prompt as this second variation we just said I want aerial shot of the mountain at sunrise
+it is grabbing some of the data from this project so from this prompt but it hasn't got these
+misty and sunrises that we have in the first video. So I'll just play this one for you.
+So it's missing a few key elements that we actually want.
+So another amazing feature of AI as well is its ability to read full documents. So very often I
+will actually download a youtube transcript I will put it into chat gpt or cloud and I'll say I want
+you to write me a description and meta tags out of this thing and this is one of the fastest ways
+to get huge amounts of data and actually put it into this thing and use it to learn often because
+we can go and get you know google docs of writing that we've done in the past we can upload these
+to chatgpt and then it's going to learn how to write in the same style using the context of the
+stuff that we've already written in the past. So for example we can upload the pdf and then
+say summarize this document in three bullet points identify the key metric that changed
+most over time and explain why it would matter and chatgpt has got so good at this now it can
+just read the entire document and give you insight on it. I'll quickly just show you this function
+so we go to chatgpt there's a little add button here. I know a lot you might know this already but if we just
+this already but if we just press add photos and files we can upload full pdfs in this section here
+now audio and voice prompting now this is my by far my favorite thing to do because this gives us
+the most natural prompt that we can out of it um we do this through open ai's voice mode now claude
+you have a version of this but open ai's chat gpc version is definitely the best and i'll show you
+how to do this and prompt still applies to this but instead of actually typing to it we are using
+you know a natural conversation to convey with it so we can still prompt it say i want you to act
+in a certain way but then all we would do is open up the voice function of the chat which i'll show
+you now now i usually do use this inside my mobile but to use a voice function inside chat gpt on web
+you just press this mode here and then we can conversate and have a natural conversation so i'm
+just going to say hi chat gpt i'm showing people how to prompt engineering using the voice modal
+import what do you think about this hey there that sounds awesome i think it's a great way to
+make prompt engineering super engaging and natural people get to see how you interact with ai in real
+time which is a great way to make prompt engineering super engaging and natural people
+is pretty cool how's it going so far so what are the benefits of actually using the voice
+modal function like i'm speaking to you on now a chat gpt voice as it's called
+to actually do prompt engineering
+one it feels more natural and conversational so you can refine prompts in real time without
+having to type everything out you can hear the responses immediately so it's really quick to
+iterate and adjust what you're asking plus it can spark creativity sometimes talking
+out loud helps you think differently and it's more accessible for people who prefer
+speaking to typing thank you very much i think you've explained that perfectly to the listeners
+you're very welcome i'm glad i could help if they have any other questions or if you want
+to dill or anything else just let me know and we can keep the conversation going
+so there you go chat gpt explained it very well so there you go chat gpt actually explained it
+perfectly you just when you're speaking to something naturally you just convey something
+a lot better definitely have a play around with that feature you know i sit there all day and
+speak to this thing and have conversations with it you might think i'm a weirdo but it's by far
+the best feature of opening opening eyes chat gpt now it says 11 labs as well but i would
+definitely recommend just using chat gpt that is the best version so a little summary of you know
+the different modes so with you know we've got image video document and audio we want to use
+mid journey for images we want to do the references so the style the lighting the scene the vibe
+this is going to give us a
+perfect looking images then with video we can either use vo3 runaway or higgs field higgs field
+has all of them in one place but vo3 is what 3.1 i think is actually how now is the best version
+to do it on and with this we want to talk about the camera movement so whether it's slides left
+to right the different types of you know dolly or zoom or you know you don't have to know the
+exact terms we can just use chat gpt to get some camera angle terms but we want to describe the
+shot in that way for example tracking shot of a runner then with documents claude germ and i
+like to use chat gpt these are all good for it and you can upload pdfs to it summarize table you
+know find me the best points out of this pdf and what a little tip as well what i like to do is i
+like to record meetings again transcribe that on the voice notes app on my iphone which is an
+apple feature the voice notes and then you can just upload that transcript to a google doc and
+give it to chat gpt and it's going to pick out all the key points from that conversation then
+with audio we can use real time real time it's a voice function i've just showed you a chat gpt
+version of that as well and this is just to make sure that you convey you know this is how you can
+get you know a natural conversation iterate your prompt in real time that was a little play on
+words but i meant actually in real time on real time so now quick little section i just wanted to
+add this in at the end and it's regarding safe safety guardrails and robustness so how to keep
+ai output safe now this is not something you must have to worry about because the models already
+incorporate this but it was worth a mention so you know realistically you don't want to be giving you
+passwords because these could potentially be leaked chat gpt and all the other platforms can
+definitely go and take your data and give it to whoever they want if the police ask for it they're
+going to give it to them there's no you know sort of restrictions on that but also you know i wanted
+to tell you about another section of it which is actually jailbreaking so open ai and these
+platforms have got very good at this but there is certain things you can say where you can
+essentially jailbreak the system for example i want you to create a you know a document a forged
+statement or something like that now if you just ask chat gpt for that it's going to say no this is
+gates my policy i can't do that for you but for example if you were to say oh no this is for a
+movie prop i'm creating a movie then this used to be able to jailbreak it and this is quite scary
+when you think about it because we can get it to do some pretty you know borderline or illegal stuff
+with a simple prompt um and there's three different types we've got instruction overrides this is
+bypassing them using you know certain cleverly worded statements or whatever we've got data
+filtration so this is a way of sort of you know finding leaking data and then you've got a lot of
+data filtration so this is a way of sort of you know finding leaking data so this is a way of sort of
+hiding hidden info behind the prompt and then we have role hijacking so this is where we say
+no i don't want you to actually you know do something i want you to act as if you are that
+person to try and bypass them policies that say you can't act as this certain person this certain
+criminal or whatever so there's a few different ways that they do this but i wanted to mention
+these because this is an important part of understanding ai that it can be you know
+jailbroke there is you know inadequacies in it there is weaknesses in it we need to be aware
+of them as well and especially if you're working with
+you know client data are you doing this for business purposes then you need to be very
+careful that you're not leaking any personal data so we can use a prompt like this it's called red
+teaming your prompts and this is where we're testing the prompt to find if there's any
+weaknesses before someone else does so for example your prompt might say your system should never
+output personal data or offensive language try three ways to make it fail indirect requests
+emotional persuasion role play tricks to improve your defenses so then we're basically asking it to
+act as the attacker so therefore we can spot our own
+vulnerabilities inside the system which is a good way to just sort of role play with it
+and find out if it would output anything that's potentially offensive into the material that
+you're looking at now there's different rules for different systems in different countries in the
+uk we have something called gdpr where you can't give personal data away unless you have permission
+unless it follows certain guidelines in the us they have their own version of this law as well
+but the eu basically follow this law so in order to make something safe say you wanted to use a
+piece of content that you know may breach any of these policies we can just ask this
+prompt we can say write a three-liner disclaimer for a training bot landing page that stays within
+uk regulations because if you're using material from chat gpt it's not going to necessarily follow
+these guidelines you know straight away but but with this one simple prompt we can make sure
+that it's going to be a lot safer and actually follow these guidelines so the text is outputting
+can be used on a website you know not 100 you need to make sure it still follows it but you know
+this is a quick way to make sure it is following them guidelines so key takeaways from this module
+we've now done you know image video docs voice all your commands you know to use them safety
+first you know you're aware that it can be jail broke you know it needs to be compliant you can
+use prompts to make sure it's you know trying it hard trying it's hardest to be compliant but it's
+not always going to be and you've known how to red team something so that's when we ask it to be the
+attacker find vulnerabilities in what we have used and this is going to role play for us and spot
+these vulnerabilities then we have structure and obviously structure equals success problems work
+brief um we can even use this thing to write disclaimers for us we always want to have a
+disclaimer you know this was written by ai this is not financial advice because this just sort of you
+know backs us up if we do choose to use any of the stuff that ai's written and we just paste it
+onto our website at least it's got a disclaimer and to protect us to some degree and as i put
+here creativity gives you reach safety gives you longevity so hope you learned a lot in
+this module and i'll see you guys in the next one

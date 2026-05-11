@@ -1,0 +1,171 @@
+# language=zh
+# probability=0.9688
+
+好了,我們剛才做到一個情況
+就是我們Git add
+我們做完一些東西Git add,Git commit,Git push
+這個我們經常用的
+另外有一個情況都頗常用的
+就是可能我本身用這部電腦做program
+我就可能用第二部電腦都同時做program
+如果你在第二部電腦做
+我就要怎樣呢
+我其實如果在第二部電腦做
+而我那部電腦的source code
+是和我最新Git hub的source code不同
+我就可以走一個command叫Git pull
+Git pull就是pull一些東西下來
+一樣,我做完之後
+我就Git add,Git commit,Git push上去
+好嗎?OK
+Git pull就是pull一些東西下來
+剛才我們在一個folder上push了一些東西
+我現在模擬
+我現在做一個模擬
+我做一個新的folder叫testup
+空的,模擬
+當作是第二部電腦
+那我當作是第二部電腦
+我如果本身已經有一個這樣的repo
+那我怎樣拿一些東西下來呢
+我就可以走這一堆的code
+好嗎?OK
+走這一堆的code
+那我就先出去
+那這堆code都是走一次而已
+因為你例如在第二部電腦setup
+都是setup一次
+然後下一次就走回git pull
+那我現在就做了
+我進入這個folder test10
+那我就initial了repressory
+然後add我們的origin
+我們那條link是這個
+那就是這一條link
+但是是10來的
+add完之後
+我們就走這個git fetch
+然後git check out
+好了
+然後最後呢
+現在就看看testup
+是不是已經有了我的東西了
+我們是最新
+如果我打開pages
+about
+它就已經拿了下來
+可以嗎?拿了下來
+好了
+當我現在就在
+我們這個folder改了一些
+我們這個folder改了一些東西
+我們可以怎樣
+我們可以git add點
+git commit-m
+接著是version3changes
+git pushorigin名
+行不行?
+那現在這一堆
+剛剛我們在這個folder做的改變呢
+又push了下來的
+行不行?
+version3
+對
+那就是我們現在
+如果又回到
+我們第二個folder
+我們呢
+我們回到剛才我們
+就是最起初的folder
+那我們回到這個folder
+可不可以直接在這個folder做事呢
+其實是不好的
+為什麼呢
+因為我們在另一部電腦
+update了那些code到repressory
+所以這個folder我們要怎樣呢
+就是如果我們知道
+我們現在換了電腦做
+那我們呢
+就要怎樣
+我們走就是這個git pull
+OK
+pull回一些新的update
+pull
+那pull回一些新的update呢
+git pull
+它就說
+要選擇什麼branch
+那我們
+就git pull
+origin
+main
+對
+就specific
+那現在我們pull下來呢
+就怎樣呢
+看看
+我們在這個first stage這裡
+那現在這個pages呢
+about呢
+都應該是
+最新那個來的
+第三這個
+可不可以
+所以呢
+這一句呢
+就應該先是對的
+git pull origin main
+因為可能
+我第一次做呢
+還要specific個branch
+因為我有時就這樣git pull就已經ok了
+可不可以
+那這個就是我們最常用的
+即是呢
+其實你最常就是這三條而已
+就是這樣
+做一些新的
+save了它
+就git add
+git commit
+git push
+就是這樣了
+可不可以
+然後在你
+第二部機裡
+就是git pull
+pull回一些下來
+可不可以
+那這個用法呢
+其實也可以直接用在那個server裡
+即是我可能
+在我部機裡
+做testing的
+寫曲的
+在我部機裡
+寫好了
+就將它push下去
+我們的github裡
+在那個server裡
+在那個app裡
+就pull
+在github裡pull回一些下來
+然後呢
+就
+就可以了
+因為一pull了下來
+就是拿了最新的code了
+可不可以
+那這個就是github最basic的用法
+那之後還有很多東西可以玩的
+它又可以玩
+不同的branch那些
+那其實那些
+就有一點點是
+看你公司怎樣用的
+對
+怎樣用
+那如果你一個人去做這個
+就是最順利
+最常用的用法了

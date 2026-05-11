@@ -1,0 +1,811 @@
+# language=en
+# probability=0.9810
+
+cool uh hey everyone good morning good afternoon and good evening to all of you joining us from
+different parts of the world uh i'm sandeep baskaran a product designer at colorbox and i'm
+thrilled to be your host for this session uh thank you so much for being here with us today before we
+dive into the session i would like to ask each of you to take a moment to introduce yourself in the
+chat section and if you got any questions related to the session like please uh post it in the q&a
+tab next to the chat session like a chat tab and probably i'll be taking the questions from the q&a
+um uh tab mostly and now without further ado uh let's get this uh show started and i'm delighted
+to hand over the virtual stage to our incredible speaker today uh kritika the floor the floor is
+all yours thank you sandeep thanks for that awesome intro hi everyone and welcome to today's
+session about ai and us
+x research i'm kritika oberoi the founder and ceo of loop panel quick context loop panel is a user
+research analysis and repository product we help folks go from user interviews to insights five
+times faster and centralize all your research data in one place now before i jump into today's
+session i'm just going to let this quick comic sit out there for a second and let you all read
+right so i can see a bunch of laughs coming out as reactions and that's because unless you have
+been living under a rock for the past many months you would have noticed that there have been some
+big technological shifts in ai um in the recent past a lot of us are still clearly trying to
+figure out what these changes mean for us like how does this affect my work how does it affect
+my life and today we'll be tackling a lot of those questions we will talk about ai and ux research
+we'll start with just laying a quick foundation and a refresher what has changed with ai what's
+new here just to make sure we're all on the same page we'll then talk a little bit about how we
+feel about ai and how it reflects and how history repeats itself we'll talk about ai's capabilities
+what it's good at not so good at and finally we'll talk a little bit about how we feel about
+ai and how history repeats itself and how history repeats itself and how history repeats itself
+we'll talk about okay given big technological shifts how do we adapt and make sure that we're
+staying on the right side of the curve here so we'll get started with a quick refresher just
+keeping everyone on the same page what has changed with ai i mean for many years now we've all been
+using ai every time you ask alexa or siri hey what's the weather like that's ai every time
+netflix has given you a movie you're going to ask alexa or siri hey what's the weather like
+recommendation that was ai so what is new what has shifted here the hype comes from a new kid
+on the block generative ai which is a subset of ai that has now become really good at generating
+new and original content so typical example chat gpt you can ask it to write your college essay
+write an email to your boss summarize an article you don't have the time to read
+but obviously the implications of generative ai go far beyond this so we're seeing some really
+creative stuff we're seeing um companies like mid journey creating visualizations and illustrations
+based on a command in seconds we're seeing companies like wizards say i'm actually gonna
+automate or semi-automate the prototype creation process we can generate prototypes on command in
+seconds you're seeing figma say i'm actually going to automate the prototype creation process
+say we'll start automating coding i know what your prototype is can we automatically generate the
+code so you can launch this app that much faster those are some pretty big shifts in how we've been
+working um and using ai so far so i wanted to take a minute before we jump into applications
+how to keep up all those kinds of things just to understand how everyone in the room with us today
+actually feels about ai so this says ai and ux
+research but if you're a designer if you're a product person whoever you are we're going to
+launch a poll and i just want to hear what you think so take a minute add in your thoughts
+does it feel good does it feel not so good it makes it both i'm not sure yet
+all answers are open and of course you can use chatter add in your thoughts as well okay so
+we're getting a lot of threes you should be able to do the poll on the screen by the way so please
+feel free to also just click the button um on the screen sandeep feel free to jump in if there's
+instructions there but we're seeing a lot of three so skeptical and hopeful
+we'll give everyone a couple seconds to add in vote buttons aren't working sandeep do we have any
+help with that um i think they can uh they can make them like uh pull their votes like others
+could do like uh
+okay so we just we can use a chat for now put in your numbers
+that's a quick way to make it work for now okay four we're not sure um
+three two two okay cool we're seeing a bunch of mixed results here
+okay so we're seeing a mix of like hopeful skeptical a little bit of both
+so we're seeing a lot of different people who are hopeful and some who are also skeptical
+so sandeep are we able to close the poll as well and see if anyone voted on that directly
+um yeah okay yeah okay so this is great so we have some votes in here as well so we have a bunch
+of people who are hopeful some who are also skeptical this is actually a very open-minded
+audience compared to most that i've spoken with um we see a lot of people excited about ai and
+these are some people who are really hopeful about the uncertainty and we're really excited
+about how they're going to respond to this change and now i'm going to pull out and going back to
+our slides really quick here um i've been asking these questions over and over to folks over the
+last many months because i'm curious to understand what they're thinking how they're responding to
+this change and often when i ask these kinds of questions we end up much more on the skeptical
+side than the audience we have today so you folks are actually ahead of the curve already
+we see a lot of people who are like is it even that good
+Obviously, as a researcher, to me, that means I need to dig deeper.
+I need to speak to more people and I need to understand where this is coming from.
+So obviously, I had a lot of conversations.
+And this is my affinity map.
+So it's a screenshot of the Loop Panel product, which automatically makes an affinity map
+based on my themes and tags.
+And as you can see, one theme came up over and over.
+So it's part of the audience feels that way here today as well, but a lot less than usual.
+A lot of people are actually super skeptical about AI right now.
+Is it even that accurate?
+Is it helpful?
+Will it pick up the nuances in my work?
+And it turns out, as I learned more about how we've responded to these things in the
+past, that's pretty typical.
+We've been through many technological revolutions before, industrial age, computer age, internet
+age.
+AI is just the latest kid on the block.
+And every single time we go through one of these.
+We feel the same way.
+Obviously I had to ask Chad GPT to confirm.
+And what you'll see is actually how we react to technological change.
+We start with this place of resistance.
+This thing doesn't feel so good.
+What is it?
+Is it going to take away my job?
+Is it, you know, is my data going to get leaked?
+And these are all very valid, relevant questions.
+Okay.
+But at some point, a subset of us, it seems like much of the audience today, we'll call
+them early adopters.
+These are people who are more hopeful about new technology and they're excited to try
+it out and see how it works.
+So it's people like Bill Gates and Steve Jobs in the computer era, like playing around
+with computers in their garage.
+These are the people who figure out actually this technology is super useful.
+Here are all the ways it can make our lives better.
+And as they uncover this, we start to move into a space where all of us start having
+personal computers in our homes, iPhones in our pockets.
+Of course, with that sort of adoption happening, we also have a phase of adaptation.
+A phase where we say, okay, how do we learn to use this technology?
+And how can we make it better serve us?
+Bringing this back to where we started.
+How do we learn to use this technology?
+And how can we make it better serve us?
+I think it's going back home for a lot of the folks in the audience today who come from
+a UX product background, the very field that we work in human-computer interaction came
+when we tried to start making computers usable for all people.
+The original hobbyist using computers was super nerdy and could figure out how the
+technicals work.
+But as soon as you started having normal people use computers, they realized, hm, this is
+not so good.
+Got to make this work.
+more usable. We need to start thinking about the experience of the software.
+And so a lot of us in the room today actually have a technological revolution to thank for our jobs.
+Okay, so we've been through this rigmarole before. What can we learn from it?
+Number one, every time we've gone through technological change in the past,
+we haven't been able to stop it, no matter how we feel.
+We've often started out feeling not so good about it, but then eventually adopted it,
+like with computers or the internet. And when we do that, it has fundamentally changed how we work
+and how we live. So let's take a minute with that one. This thing that's happening is likely
+inevitable, and it's going to fundamentally change how we work. What that means is that today,
+in this session, we have an opportunity to educate ourselves, to prepare ourselves for this change,
+to arm ourselves with information and the ability to stay on the right side of this curve.
+And of course, we start that by talking about what AI can and cannot do. What is it good and not so
+good at? So I want to open this one up to everyone again in the room here today. A lot of folks,
+I'm sure, especially you,
+especially based on how hopeful all of you are about AI, have already spent some time exploring
+it in ChatGPT, any other form. I'm curious to hear from all of you, when have you used AI
+and actually been like, oh, this is horrible. This is not at all what I wanted. And it's really
+failed. So put in your examples in the chat. Just curious to see how everyone has explored
+this new technology.
+Okay. Creating a good research discussion guide, not so good. Okay. Solving math problems. Wow.
+I wish I had this when I was in high school. I guess it's not that good at it. Drawing hands.
+That's an interesting one. Hallucinating API calls that don't exist. So it does have some
+limitations. Writing cover letters for me. That's a smart one. Also, it's a good use case. You can
+figure out how to do it well. Okay. So that's it. Thank you so much. I'll see you in the next
+one.
+Okay. So there's a lot of issues here. Making me believe it's a robot.
+Okay. We're getting like responses faster than I can even read them now. Coding solutions is not
+always the most efficient. Fair. That makes sense. Finding factual data like business names. Yes.
+Short form content. It's pretty bad at consistency.
+Okay. It lacks empathy in user research. That's a
+really bad thing. It lacks empathy in user research. That's a really bad thing. It lacks
+empathy in user research. That's a really bad thing. It lacks empathy in user research. That's a
+really good one. I love it, but it gets very wordy. Understanding nuances.
+It's not funny. That's also a really good one. All very true.
+Okay. So I'm going to pause. You folks keep adding these thoughts in.
+But I think what all of you are sharing right now are very real examples of where AI doesn't
+do a really good job. If I boil all those things up to the highest level, it's not funny. It's
+doesn't pick up all the nuances. It doesn't have a lot of empathy. I can boil it down to one
+takeaway. Today, AI is not smarter than a person. It cannot reason. So it's not going to be able
+to think through things completely. It cannot take over your job. So it cannot do all research analysis for you.
+It cannot automate completely. And I think it's important to acknowledge this fact.
+Because there is fear around some of these things. Like, is this thing going to take away my job?
+For a lot of our jobs at the moment, that's not possible. Also, to manage expectations. Sometimes
+when we interact with AI, we expect it to do exactly what we want. But it's not quite there yet.
+There are some technical reasons for that. There are some technical reasons for that. There are some technical reasons for that. There are some technical reasons for that. There are some technical reasons for that. There are some technical reasons for that.
+There are some technical reasons for that. There are some technical reasons for that. There are some technical reasons for that. There are some technical reasons for this.
+So not talking through all of them about, like, why it's not funny. That's a separate one.
+But there are some serious technical limitations that do affect in our day-to-day jobs around
+UX, for example, a product. Like, where are the limitations that it comes in with.
+A couple of big ones. AI cannot hold a lot of context. What that means is that even if you
+tell it, you know, the context of your business, it'll often lose that information over time. And it'll forget it.
+it's kind of like working with dory from finding nemo
+right it just has really bad short-term memory it can't help it at the moment
+it also doesn't know everything about our work so dory here is not in every single meeting
+that you've had about this project it doesn't see analytics data it um doesn't know about a
+failed experiment you did three years ago and what you learned from it
+what this means is that your lens in your context about what you know about the business the mission
+the values the goals is also really important in interpreting what ai can do and lastly i think
+some people mention this in chat it can get facts wrong it can make mistakes sometimes
+and so
+what does this mean does this mean that ai is just terrible it's completely useless it can't give me
+you know can't write any of my cover letters well what is like why is this even it's all just hype
+not quite already we're seeing and this is early on in the journey mind you we're seeing that
+ai is already creating huge productivity gains across industries for people and i see this not
+just because hey energy wrote an article about it and so it must be true at loop panel we have
+actually integrated ai into research workflows and it has led to some phenomenal results
+so this is a quote from a researcher who used to have a bunch of transcripts of her work
+her interviews she had notes from a designer
+and then she would have a mirror board so she would go through her transcripts try to find okay where's the right
+verbatims what does this mean make my own notes pull the notes from the designer
+cluster it on all on a mirror board to find her answers
+that process would take her five days it took her the entire week
+to distill her interviews into an answer once she started using loop panel and our ai enhanced
+workflows where ai could act like an assistant for her she could do that work in a single day
+and that's pretty easy the last two weeks that she was doing this learning local sampling
+she could have been in a different room with her students she could have been saying to theme
+are you going to do this and really slow things down I don't think this picture shows that
+but as you can see she's been strengthening her skills and she's been going down the lived
+world and she's even stopped by others many times so I'm kind of like she doesn't want to be on
+the same page when she's struggling with these kind of exercises and she says I want to do it
+so I don't want to be a Times Square моя
+you should say i want to do this I want to do this that's pretty crazy
+and if you manage ai's limitations well you can make yourself five to 10 times more productive that seems like something to pay attention to again opening this up for everyone because I'm sure the hopeful folks out here have actually done a lot of this experimentation
+where have you seen that it's actually made you like way more productive or even if not productive
+what a creative ways what it's helped you maybe come up with better ideas um do a better job in
+your day-to-day work so feel free to add your thoughts again in chat i think we're getting
+some really good responses so i'm excited ux copywriting that's a good one i use it like
+google to find answers brainstorming interview questions so maybe it's gone i think someone
+earlier had mentioned it's bad at like generating my final interview guide but maybe it can give me
+starting questions or help me refreeze so that i can um ask the questions in a better way
+visual concepts job hunting protocol and plan for ux research
+help me write letters and emails in a more professional tone who proof my work
+okay these are some amazing
+ones
+it'll help me with desk research removing bias from questions planning travel schedules
+thesis content ideas right so these are some really awesome ones it looks like a lot of
+folks are using chat gpt for competitor analysis i'm actually curious to see how that works so
+feel free to add in data there i use it for general design layouts that are on trend
+yeah so we've seen a lot of ways that people
+are using ai already and it sounds like mostly chat gpt at this point a lot of text based things
+help me write something better expand a persona stories maybe rewrite something in a more
+professional way so i'm finding that people are already finding a lot of these like discovering a
+lot of the value here so a lot of early adopters in this conversation and this session today
+us in this conversation and this session today to help make this real for a lot of folks that
+maybe are early in the exploration or haven't figured out exactly how it can add value in
+research we'll walk through an example but in this example instead of talking about ai as ai
+we're gonna call it dory dory from finding nemo who's our research assistant
+the reason i'm doing this is because when we say ai i feel like it comes with a set of
+preconceived notions we come with expectations on what does this mean how does this work
+what should it be able to do so now that we know some of the strengths and the weaknesses of ai
+what if we reframe it it is not a researcher it is a research assistant and it has bad memory so
+it's dory
+so what can dory do well for me
+as a research assistant so bringing this back to the research use case in specific
+dory is really good at time consuming manual tasks where she doesn't need a hundred percent
+of context to do the thing well one classic example here that a lot of you may already be
+familiar with is transcription like dory doesn't need to know everything about my business
+doesn't
+need to be in every meeting to write a transcript out well yes dory might make some mistakes mostly
+like names of companies and things like that but if i can easily identify and correct those that's
+okay and so what we've done with transcription already is we've said okay i could spend three
+hours watching a video and typing out the transcript or and today at this point we're
+already at this level with you know our products is i can ask dory to create this transcript for
+me in five minutes and it'll be over next week or six weeks once i'm done with my first transcript
+90% accurate. That's pretty incredible. But obviously, transcription is a use case that
+we may have already experienced. So let's try to push the envelope a little bit here.
+Let's say Tori's done all of this transcribing for me, create research assistant.
+But somehow at the end of that, I'm still stuck with a lot of data. I have like pages and pages
+of transcription to review. So I'm going through these. Even if I have had like five calls, I have
+like 100 pages of transcription. And I'm reading each one. I'm like, OK, where did they answer this
+question? They're talking in a really roundabout way. What was the point here? Where is the
+verbatim that I needed for this? And I'm going back and I'm manually reviewing these transcripts,
+finding the key parts, trying to copy them over into my Excel spreadsheet or my Miro board where
+I'm trying to find the key parts. And I'm going back and I'm manually reviewing these transcripts,
+basically creating a database. I'm saying, OK, I asked this question and here's how everyone I
+spoke to answered it. Right. Very manual, very time consuming work. So what if I asked Tori for
+help here? I was like, oh, I don't want to read through like, oh, I'm a researcher. That involves,
+of course, talking to users. So I think my role really begin. OK. Person's talking in a very.
+What if I give Tori this transcript?
+And I give her my research questions. And I say, hey, can you find the parts of the call where my
+research questions were answered or my interview questions were answered? And by the way,
+transcripts are really hard to read. So do you think you could summarize these into neat little
+bullet points that I can skim easily? Turns out Tori can do an incredible job at that.
+At the top in the black text, you'll see like,
+the actual summaries that AI is able to generate here and bucket them under the relevant questions.
+So my question is, tell me about yourself. Tell me the intro about this person. And there's a quick
+summary here in three sentences. Interviewee is a user researcher. The role involves answering
+questions for their org. These are the four things they do. All of a sudden, I have all the
+information I need organized the way that I need it.
+I can ask Tori to go back and do this for every single call in my study and then organize the data
+so I can focus on seeing the patterns. And guess what? Tori can do that too. Hey, you asked this
+question. Tell me about yourself to three participants. Two of them were designers based
+on Tori's notes, and one was a researcher. This is how a customer that I mentioned went from,
+you know, I don't know, I don't know, I don't know, I don't know, I don't know, I don't know,
+I don't know. It takes me five days to review all my data, to distill it into notes, to cluster it
+on Miro. I can get that answer within a single day. This is not a far-flung reality. This is not
+a future state. This is what we're already doing for folks with the power of AI for the research
+use case. Obviously, we want to keep the limitations we went through in mind. So even as we're
+doing this, we're saying, okay, Tori, I'm going to do this. I'm going to do this. I'm going to do this.
+Tori doesn't remember a lot of context, so we're giving her short amounts of text
+and context with it to summarize. Tori doesn't know everything about our business, so we still
+want to make this data actually editable, make these notes editable by a person who's reading
+them and noticing something different. Or maybe you can tag them and say, this insight is actually
+relevant to another team in my org, and Tori would never know that. And obviously, we still know the
+data, but Tori can make mistakes. So all of my data needs to be traceable. This summary in three
+sentences at the top came from the transcript text underneath. So I can read through that and
+double-check. If I need to jump to that exact part of the video, I can hit the play button,
+and it'll jump me to the exact part of the call which Tori summarized for me.
+The reason I share this is to say that if you actually apply AI to a real
+user problem, in this case, a user research problem, or a workflow, responsibly, while taking
+these limitations into account, you are actually able to create magic with this new technology.
+These are quotes from people I had never spoken to before they tried Loop Panel, so they had no
+reason to be nice to me. And as you can see from their reactions, you can create magic with AI
+already. You saved me a
+massive amount of time and stress. This thing is awesome. It picks up even the nuances in the
+ed tech world. It is very, very, very good. If I was my manager, I would use my credit card already.
+That's pretty powerful stuff.
+And this, of course, is just the start. As all of you have shared in the chat, this is one use case.
+There are thousands. Help me generate
+interview questions. Help me spark new ideas or create prototypes. Again, with the lens of
+as a research assistant, as something helping me get my work done, not maybe giving me the exact
+final, you know, taking into account my business considerations, all of those things. That's still
+where you come in. But it can be a really powerful research assistant to help get you there.
+Okay, so we have talked about
+use cases where AI can really powerfully adapt our work and bring a lot of value to research and specific.
+But as new technology comes in, thinking back to our chat GPT summary of what's coming, we need to go through a phase of adaption and skill development as well.
+So again, just wanted to get a temperature sense from the room today.
+How prepared do all of you feel for this AI revolution?
+And Sandeep, if you can put the poll up, that would be great.
+So we can have people respond directly there if possible.
+If the poll isn't working for you.
+Yeah.
+Yeah, go ahead, Sandeep.
+Yeah, I have published it.
+I think people can vote.
+Yeah, they started voting.
+Yeah, awesome.
+In case you're finding it difficult to vote on the poll directly,
+just use the chat.
+A bunch of folks already are.
+So there are some people who are super prepared for this.
+I'm really excited to hear how they're doing that.
+And there's a bunch of us who understand it,
+but I'm not really sure yet how it applies to my work.
+So feel free to keep adding in your responses.
+If anyone has already got this, like they're super prepared,
+they know how to use AI,
+I'd love to hear your thoughts on how you got there
+and what makes you feel super prepared as well.
+Okay, so we're seeing a bunch of folks who get it,
+but not sure how it applies, lots of one and two.
+How can I control it?
+So many applications beyond design.
+Yes, there are huge applications,
+especially in healthcare, that are coming up right now.
+I understand it, but not well enough.
+A lot of people are in that space.
+We need another answer.
+Somewhat prepared.
+Okay, that's helpful.
+Okay, that's helpful.
+Okay.
+Kayla, tell me more about what somewhat helpful feels like.
+That's also helpful.
+I should have feedback for my poll for next time.
+I've integrated Dory into many aspects of our work
+by just figuring out how to best use it.
+Super interesting.
+Somewhat prepared.
+How much can we rely on AI for UX?
+So that sounds like we're not really sure yet
+where this falls, right?
+I'll answer that question.
+More fully in the Q&A, if we get time.
+But yeah, those are some great answers.
+I have conversations with friends who studied machine learning
+or worked with companies like DeepMind.
+That's a great way to upskill.
+I need help creating prompts to get the most use out of it.
+So somewhat prepared so that people are already exploring prompting.
+And how do you upskill on prompts?
+It makes me worried that it might take my place as a UX designer.
+It makes me worried that it might take my place as a UX designer.
+So going back a couple of steps here, by the way,
+it cannot automate your job at the moment.
+So even if you use some of the best tools out there today,
+it is not a place where it can take into account user flows,
+where it can take into account exact business context.
+It'll give you a good place to start
+and it can help you automate a lot of the rote work,
+but it's not thinking or reasoning today.
+We should just explore an experiment.
+OK, cool.
+Lots of tools and plugins.
+Super exciting, but also overwhelming.
+Lots to try out.
+Nice.
+Just chat GPT generated UI mockup ideas.
+So there's a tool called Wizard that's working on that.
+It automatically, like you put in a prompt,
+it'll give you a bunch of screens.
+OK.
+This has been really, really good.
+We're going to close the poll now.
+Sandeep, awesome.
+So we have a bunch of people who are super prepared.
+Again, kudos.
+Lots of early adopters in the audience today.
+I'd love to catch up afterwards and just see
+how you folks are exploring it and those kinds of things.
+But we do have a big majority that's like, I get it,
+but I don't really know how this applies to my work.
+Or, you know, somewhat prepared.
+Like I understand parts of it, but I'm working on others.
+And so this section of our conversation is going to be focused on how to keep upskilling you.
+So a couple of pieces for getting you started.
+We're going to start thinking about it just in terms of frameworks.
+So what are the right ways to think about bringing AI into our work,
+and where you want to stay on the curve as we're adapting to this new technology.
+And then once we've gone through two quick slides, I'm going to come back and talk to you about the next feature.
+So let's get started.
+OK.
+frameworks, we'll walk through an exact example of how to use some of these things and resources
+at the end. So stick around at the end for some really good resources on how to think about this
+as well. All right. So quick recap on one framework to keep in mind as we're going through this
+process. So this is for a lot of folks who are like, I kind of get it, but I'm still trying to
+figure out how it applies. So we'll do a quick exercise here, but we'll just go through the
+framework first. I borrowed this one from Marty Neumann, by the way, it's called the robot curve.
+So basically breaks up work into four different segments, creative, skilled,
+rote, and robotic. So creative work, writing poems, those kinds of things, skilled work,
+actuarial science, UX design, UX research. But obviously all those jobs also have subsets. So
+we'll, we'll break it down for them. Just to make this all very clear, we'll take one example.
+Let's take the example of customer support reps. Okay. When customer support was originally
+introduced as a sort of job and a sort of industry, it was likely mostly very skilled work.
+Think about it. You're like answering questions for people who are probably already pretty mad at
+you if they're calling your support team. So you have to have empathy. You have to know how to
+manage emotions. You also need to know everything about your product and your company. So you need to
+provide the right information at the right time. That takes a lot of skill.
+Over the years, somebody realized that actually we can templatize this stuff.
+If the customer asks for A, say this. If the customer talks about B, say this.
+And now that we've made templates, we've actually made this rote work.
+And now a lot more people around the world are able to do it with a high level of,
+you know, efficiency and do it well. Okay. Fast forward a couple more years,
+somebody realized actually we can replace a lot of this with robots. We can have people call in
+and you know what, when you ask for your flight status, we'll automatically give you that
+information. When you ask for a schedule change, this is where we give, you know,
+we route you to a different route. And only a subset of those conversations now
+actually require that skilled work because for many of them, we can have,
+a robot answer like the vast majority of what's going on.
+Now, obviously what this means for all of us out here is AI is going to go more and more and start,
+you know, taking over what is rote and robotic.
+So we want to stay far away from that work as much as we can and towards the creative and skilled side.
+So as you're working in your day to day, start trying to identify which are the parts of my job that I'm doing that
+actually are not super high value and feel like they could be starting to get automated now.
+Again, just opening this up to everyone.
+When you think about your work as a designer, a researcher, a product person, whatever your job is,
+what are some parts that you recognize already that you're like, I would like to offshore this to Dory, the AI?
+And what are some parts where you're like, oh, this is super high value and I do not think AI would be able to do a good job with it?
+So put in your responses in chat.
+Analyzing sessions.
+Okay.
+That's a good one.
+So that's more.
+So Shalini, where would you put that in this hierarchy of types of work?
+Offshore.
+Okay.
+Rote work.
+Transcript cleaning.
+Yes.
+Audit process.
+Analysis.
+Give it to AI.
+Lots of people don't want to do the analysis.
+Writing.
+Summarizing NPS feedback.
+Yes.
+These are some really good ones.
+Note taking during meetings.
+Yeah.
+And that's kind of what we showed with Loop Panel earlier is that you can actually use AI to automate a lot of that note taking.
+Creating themes.
+Sentiment analysis.
+Empathy and not sounding fake.
+Jane, is that, I'm assuming that's something you'd say is like creative and something you'd want to keep.
+Quant calculation.
+Give it to AI.
+That's a good one.
+Yeah.
+Awesome.
+Okay.
+Those are some really good ones.
+I use behavioral analysis for people who chat with me.
+Interesting.
+Okay.
+So it looks like a lot of folks have thought through some of this already.
+I think Shalini had mentioned like some parts or someone had mentioned like transcribing, making notes, recruiting users, organizing.
+That's all stuff we can probably offshore.
+Right.
+That's probably stuff we can say, hey, Dory, do you want to help me with this?
+For designers that may look like, I need to create a button.
+I need a standard button.
+Do I want to go and like spend the 15, 20 minutes like making it from scratch?
+Or can I just tell AI?
+Maybe it's like, I need illustrations to put into my app.
+Maybe it's creating the overall, like I created a hand-drawn wireframe.
+Can I actually have that automatically?
+Or can I directly be made into prototypes on my screen?
+Those are all things that AI is already helping with.
+But there are parts of our work that we should own, protect, grow, build the muscle.
+Thinking, creative communication work, running an interview thoughtfully.
+That's actually, that's skillful.
+When do you ask a follow-up question?
+How do you make someone feel comfortable?
+How do you make sure you're getting the right data?
+How do you, how do you know when to ask?
+How do you make sure to talk to that person for a long time?
+That's the first part the first part that we're talking about is versus no matter where you're working.
+Also region, I will.
+Again, business, I will point out this region is one of the COMMON neighborhoods.
+Especially if you're in a project.
+If you have an agency working places, you can access this place.
+If you have a business diversity and you realise where you're moving and whisk in some things,
+this definitely is a potential area.
+But at the same time, no one can say this is a unique position here.
+It's a product that you're not going to make one yourself.
+You're going to know what to say and watch.
+I'm going to make a better customer feel.
+actually communicate that to the right person at the right time and evangelize those findings so
+that we're having an impact. That's stuff that AI cannot do. Same thing with design. Thinking
+through the user flow. Thinking about, you know, what is the actual need we're solving with this
+prototype? It's not about just a bunch of screens. It's actually a person going to be using this.
+Those are things that you don't want to offshore and you cannot offshore today.
+And so remember, as you're doing your work on a day-to-day every day this week or
+onto the future, start thinking about these things.
+We'll do one other quick framework, and I think we're running short of time, so we'll try to go
+quickly with this one. So this is an excerpt from Jacob Nielsen's article where he's talked about
+UX needs a sense of urgency with AI or about AI. And the reason he says it is he's been through
+the internet era.
+And what he realized there is that demand for people who knew how to design in this internet
+world exponentially grew overnight. And we had very few people who were skilled with how to work
+with it. So while you're staying on the creative side of, you know, your work, you also want to
+get practiced with designing AI products and features or researching AI products and features.
+Let's do a quick exercise to see what that actually means.
+We'll go through this one quickly.
+For a minute, we're just going to pretend everyone here works at LoopPanel, just to make this
+a little realistic. So welcome to the team, all of you.
+And let's say we're actually dealing with a real user problem.
+Our problem statement is that, OK, like researchers are using a product that, you know,
+getting the insights very quickly, but over time, the insights are piling up.
+And now when we need to go back to their calls and figure out what do we know about
+English?
+Maybe this is an ed tech company, they're struggling to find the data points, right?
+This is a classic, we would today do classic research with this classic design, we might
+come up with a solution, we may say, hey, let's create a search bar and actually just
+allow people to look for the data that they want about English teachers.
+And when they do this, they'll get a bunch of different data points, kind of like your NPS
+survey, right?
+You'll get a bunch of data points and now you have to sift through them.
+And you need to find what is the takeaway here?
+What is the answer?
+So given everything we know about Dory, the research assistant, what do you think AI could do
+here differently?
+Like, how could we leverage AI strengths to build a better solution?
+How might we integrate it?
+So open question to everyone, put your answers in the chat, word cloud categories, right?
+Categorize the data points.
+Find keywords, awesome, find themes, cluster them into more intricate themes, right?
+So basically what we're saying is, can we actually have AI do a lot more of the getting me to
+the answer work over here, right?
+So instead of just giving me all this data, AI is actually really good at summarizing stuff.
+So can we use its strengths to say, don't just give me these data points, tell me what the
+takeaway is.
+English teachers care a lot about creative development, and they find it hard to make
+Shakespeare interesting to their students, okay?
+But again, let's put this lens on, we're trying to practice our UX research and design
+skills for an AI feature.
+We've got this answer, but we know some limitations that Dory has as well.
+Does anyone remember what some of the biggest limitations for Dory the AI are?
+What is it bad at?
+Again, feel free to put your answers in the chat, context, yes, yes, long content, okay?
+Verification, yeah, short-term memory, very good, folks, you've been paying attention.
+Citing sources, yes, so now when we're designing or we're researching for AI, we need to take
+those things into account.
+We need to say, Dory might give me this answer, but frankly, it might be wrong, so why don't
+we find a way?
+What is the right way to actually support that process?
+How do we make it easier for people to trust this?
+We can give the data points that back up this insight, the same way we do with research
+results.
+We say, here's my takeaway, here are the quotes from the customer, so that my end
+user can actually double-check Dory's work and make sure it's correct.
+A lot of people mention context.
+Dory doesn't know everything about my business.
+Can we make her summary editable so that people can actually add their own insights to the
+process?
+Can we add insights into it as well?
+Can we allow them to add in more data?
+Obviously, a simplistic example, but the idea is like, hey, when you're doing your work
+on a day-to-day, can we put ourselves in more situations where we are actually exploring
+these kinds of AI-specific solutions and managing AI's limitations so we're building that muscle?
+Because in the next five years, almost every product is going to have AI built into it,
+and the more experience we have with using and designing and researching around it, the
+easier, frankly, it will be to be hired.
+Okay.
+And that brings us to the end of today's session with a bunch of resources I wanted to just
+share with you folks just as a starting point.
+Every week, I would recommend, if you're not doing it already, take an hour, do some of
+these things, read, watch videos, explore these products.
+And by the way, this technology is evolving so fast, what's possible?
+Today was not possible six months ago.
+So go back to those products every once in a while and see what's new.
+I'm going to paste the links for a lot of these resources in the chat so you have the
+raw links as well.
+Read about what Jacob Nielsen, Marty Neuma is saying.
+This talk by Iona is actually really good.
+It talks about the future of UX design and AI.
+And then explore some of these products.
+So Loop Panel for Research, Wizard for Design, Mid Journey, all of these things.
+And keep exploring and seeing what's happening there.
+This is just the beginning, folks.
+This is the beginning of a technological revolution.
+So we're all excited for what's to come.
+But it also means we all need to stay ahead of the curve and stay on top of what's changing
+every day.
+Thank you, folks.
+It was wonderful meeting all of you today.
+We're going to open up for questions.
+And I'm sure all of you are networking as well.
+So I just wanted to open up here as well and say I'd love to meet you on LinkedIn,
+if not today, more deeply.
+So feel free to add me there as well as you're adding each other.
+Let's connect.
+Let's talk.
+I want to talk to especially a lot of those early adopters who are super prepared for
+what's coming.
+I want to hear how you're doing it.
+And if you're on the learning curve, add me.
+Let's talk.
+Let's see how we can help you get up to speed.
+Awesome.
+Thank you, folks.
+I'm so glad to hear the session's helpful.
+Great.
+Thank you so much, Kritika.
+And I think we got a couple of questions here in the Q&A section.
+I'll bring it to the stage.
+Yeah.
+Yeah.
+Go for it.
+Yeah.
+has asked, what are your favorite AI tools?
+And how do you use them in your workflow?
+Yeah.
+This is a really good one.
+I think a lot of people also give really good answers in the chat.
+So everyone feel free to contribute to this because as someone said, so many tools are
+in your workflow.
+And I think it's a really good one.
+I think a lot of people also give really good answers in the chat.
+So everyone feel free to contribute to this because as someone said, so many tools are
+in your workflow.
+And I think a lot of people also give really good answers in the chat.
+So everyone feel free to contribute to this because as someone said, so many tools, so
+many options.
+You want to crowdsource as much as we can here as well.
+Obviously, a little biased, but my favorite tool for research is LoopPanel because it
+does a really good job with making my data, distilling it down to key points that I care
+about, keeping it all traceable, and helping me get to those insights really quickly.
+For design, I'm going to say, I'm going to say, I'm going to say, I'm going to say,
+I'm going to say, I'm going to say, I'm going to say, I'm going to say, I'm going to say,
+I'm going to say, I'm going to say, I'm going to say, I'm going to say, I'm going to say,
+I'm going to say, I'm going to say, I'm going to say, I'm going to say, I'm going to
+say, I'm going to say, I'm going to say, logical.
+Ctrl.
+I think it would fit the Chinese text.
+So right here we go.
+I just go to track and I go again, email or you can you can go to cat or sort of just
+email or on the line or right here in the top green.
+But anyways, its.
+Lists.
+doing some exciting work with prototypes uh figma of course is constantly releasing new things
+slowly through this year so keep an eye out as those are coming out those are some of my um
+personal favorites chat gpt of course so sometimes when i'm writing content i've been exploring this
+um what i'll do is i'll like go to chat gpt and ask it to like i still need to come up with the
+structure of my article of the topic that i want to talk about but i'll ask it to answer like okay
+what is generative ai if that's what i'm writing about so give me an intro so i'll be able to pull
+from there and then i can edit on top of that um another good one is copy.ai if you do more
+writing kind of work um but i'll open it up as well for everyone um in the chat in case anyone
+has specifics that they like um yeah awesome um cool i think we have another question yeah
+yeah so yeah uh the next question is like what are the examples of ai being used to enhance the
+user experience
+process yeah so there's a couple here um number one like i said with research analysis you're
+seeing a bunch of things where we're able to use ai to distill transcripts into notes into
+summaries there are many ways people are doing this um there are some ways that i think are
+more useful than others so one easy thing that you obviously can do is you can say okay take my
+transcript of my quality to chat gpt give me a summary and it does give you a reasonable summary
+that you can use to enhance the research process so that's a couple here um number one like i said
+bring some pennies in your overload with the battery information and make it better and also
+bear it in thing so it'sTypeGate command so if you want to generate an emotional not dynamic
+transmission it's also we have aITT commentsOh we robustly recommend getting economic
+insights new resource and training tools to you use to maybe share with a stakeholder's like a
+daily update here's what i know uh but with tools like loop panel it goes deeper to the point of
+actually being able to get to your insight and your answer so it'll break down your transcript and
+your recording into here's where the user answered different questions here are quick summaries to
+where the data comes from and allows you to very quickly
+across calls and see patterns and insights.
+We're also seeing a bunch of things coming in
+with better analysis for unmod research.
+So some things that Mies is doing here that again,
+some of it seems to be under the hood,
+but there should be a lot of exciting things
+coming in there as well.
+Yeah, so ChatGPT, LoopPanel, Mies,
+those are some ones to keep your eye on.
+Great, and then the next question is,
+are the results from AI validated
+and how do we know it is usable?
+Okay, that's a good question.
+Actually, I'm kind of curious,
+Rozzy, if you're there, when you say validated or usable,
+can you define what you mean?
+Do you mean like trust and like,
+is it like accurate or do you mean something else there?
+Probably, I think we can take
+the authenticity of the content.
+Probably.
+I think she has to respond.
+I asked ChatGPT about Google Map Triplog.
+Okay, so I'm just gonna make a couple of assumptions
+about what Rozzy's trying to ask here
+and try to answer them.
+When you say like, is the result from AI valid?
+Is it usable?
+I'm gonna assume that means like accurate.
+Like I said, Dory, the AI is not always accurate.
+It's a research assistant.
+Sometimes it makes mistakes.
+So that's where you wanna try to use tools that,
+are able to help you trace back where the answer came from.
+So ChatGPT is really good at summarization,
+but sometimes is not great at tying back
+to your original source data.
+You can ask it to do that.
+Sometimes it'll mix stuff up.
+So just be careful, but yeah.
+So to make sure that the data is valid and accurate,
+rely on tools that allow you to do that check,
+that allow you to say, here's the summary,
+here's exactly what the user said and where it came from.
+If that verification step does not exist, that's good.
+If it doesn't exist, take the results with a pinch of salt,
+because they could be,
+it is possible that they are inaccurate.
+So just keep that sort of boundary in mind for yourself.
+Yep, so let's go to the next question, yeah.
+So will the future be generative AI
+that will curate personalization?
+So again, just assuming this question is all about like,
+okay, can, will generative AI help us personalize
+more in the future in apps and things like that?
+It is possible.
+Likely we're, I'm just thinking through this question
+as we're in the moment.
+So likely where it'll be most useful is like,
+let's say you have like a prototype of,
+this is a screen that I'll show
+if a person comes in with a use case,
+and you can ask AI to, okay, create five versions of this
+for these different use cases instead, right?
+And so it's able to very quickly give you the designs
+and the code to help you build that personalization in very quickly.
+AI is already being used for personalization,
+like not necessarily generative AI,
+but when you think about like what Netflix is doing,
+where it's giving you different suggestions
+and what it's giving your sibling or your parent,
+that is already happening.
+So that is also already a big part of personalization,
+but that's not necessarily generative AI.
+Does that answer the question here, Karan?
+Feel free to follow up in the chat.
+Yep, the next question, yeah.
+In the interest of time, we'll take this as the last question.
+Sure.
+Yeah, research done by AI
+doesn't have the empathetic touch that humans do.
+So is AI really a potential medium?
+Yeah, that's a really good question.
+AI is not human.
+We covered this today when you said like,
+it doesn't do everything that you do as a person.
+And so again, think about it as a helper
+and as assistant in your work.
+You should be the lens of that empathy,
+and you should be the lens that says, okay, like, when,
+when I see these three things,
+this insight then becomes valuable to my business in X way,
+or this is why I think we should care about it.
+That is where the human comes in.
+The AI comes in with the transcription, the making notes,
+the organizing your data.
+A lot of the stuff where human emotions,
+contacts are not necessarily required.
+So Anushka, you are still that human empathetic touch,
+even as you use AI for a lot of the other things
+your workflow uh great yeah so we'll take one last question this has been the question like with
+uh everyone's mind like with the uptrend in the ai so if you take over more mundane parts of our
+work uh what aspects of the ux work would you recommend we focus on to stay relevant
+yeah so going back to the slide on you know hey you want to stay so the robotic curve that we
+talked about with martin humer with robotic work um rote work skilled work and creative work you
+want to stay as high up on the skilled and creative side as possible so again if you are a designer
+um in this case i think uh elias you are have ai create the base framework or the wireframes for
+you of like a design help have it like generate the design of a button very quickly but when it
+comes to actually thinking through how is the user going to click from a to b
+where might they you know face usability issues what are they actually trying to achieve and how
+do i make that the easiest thing possible you do want to be the person thinking about that
+um while using ai to again help you iterate faster hey can you generate five other versions
+of this can i what if we tried this like can you help me experiment with this that's where you want
+ai but you are really thinking about um you know what what does the user actually need how does
+that connect to my business value and really what do you think about that and then you can
+be thinking through the deeper critical parts uh critical thinking parts of this
+yeah awesome yep uh thank you so much everyone and thank you so much kritika for doing this and
+as a designer and also as a knowledge worker there is a lot to a lot of insights to process
+for me as an individual uh thank you so much i'm glad yeah i'm glad to be here and thank you
+everyone for being so engaged in this session i'm so glad to hear a lot of people found it helpful
+we can always continue the conversation so add me on linkedin we can keep chatting but
+thanks for having me here today sandeep and thank you all for participating

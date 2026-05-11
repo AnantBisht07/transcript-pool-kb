@@ -1,0 +1,39 @@
+# language=en
+# probability=0.9995
+
+all right you guys we have a new update from google ads and how to create conversion actions so
+there's a new interface here so in this video i'm going to walk you through how to set up conversion
+tracking for every conversion action that we have so let's go ahead and get started
+all right so we're going to do form submissions first so what conversions do you want to measure
+we're going to do on a website that's where our form lives right so we're going to click
+the check box and then we're going to click add url right here this is where you're going to put
+your client's domain name and it's just going to be the domain name by itself not with any
+like forward slash and then the actual url it's just going to be www.clientname.com for example
+okay so i put my client's url there so i'm gonna hit scan it's gonna say set up right here instead
+of try again and what you're going to do is you're going to copy the global site
+tag to your clipboard and put it in the funnel settings of your landing page software
+in this case for high level you're just going to put in the settings and the header tag and then
+just like last time just like in other videos this is all you're going to put in the head
+tracking section and then what you're going to do is click skip and set up later because it's you
+can try again once you put it there and save it it's going to make sure it's installed correctly
+but if you put it there it's installed correctly so you can just hit skip and set up later for now
+and then from here what we're going to
+do is hit from here what you're going to do is click on submit lead form if you're doing something
+else you can but we're going to use do here is click setup and then what we're going to do is
+click create a codeless event so this is for the thank you page method where you just say page
+load with the url contains and then thank you right just like we usually do if you want to
+create an event snippet method you would do create a manual event and i'll give you that code to place
+on the thank you page so make sure to watch those other videos if you haven't already on how to do
+that it's essentially the same thing this is just how to get to that so again we're going to create
+a codeless event url contains thank you we're going to click that and then it says whenever
+somebody visits a page that contains thank you for your wherever your global site tag is and
+wherever the url is at that's how this is all going to work then once we click on settings
+what we're going to do is make sure it's a primary action all the original conversion action settings
+so we're going to do do not use one and then last click now here again you're going to get the other
+settings for your conversion action like setting up your google tag again if you haven't done that
+please do and then that's pretty much it we're going to turn off enhanced conversions for now
+and in the future we may put that on but as of right now we're just turning that off and then
+we're going to click finish and then here you'll see your conversion action just like you used to
+i know the interface is a little more confusing now but we're going to
+go ahead and shoot another video for the other methods so if you have any questions please let us
+know

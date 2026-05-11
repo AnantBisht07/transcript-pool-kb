@@ -1,0 +1,211 @@
+# language=zh
+# probability=0.9839
+
+好 这一课我们会讲一些Command Line
+什么是Command Line呢
+其实很久以前我们的电脑是没有这些界面的
+要怎样跟电脑沟通呢
+唯一的方法就是打一些Command
+现在我们已经很少
+一般的人都很少会用Command Line
+因为已经有一个很漂亮的界面去用
+但是如果我们是做Web Development
+或者做任何的Programming
+很多时候都会直接去跟伺服器沟通
+或者跟一些电脑去沟通
+有些电脑 例如Linux
+甚至是可能一些
+某一些Framework
+它是没有一个界面的
+其实我们唯一可以做到的东西
+就是用Command去给它一些指令去做
+我们今天会学一些基本的Command
+Command就没有什么
+不是说很多 很难的
+Mac机和Window机有点不同
+所以我分了两个
+Mac和Linux的Command是差不多的
+起码我今天教的都是一模一样的
+但Window有点不同
+只有一个Command是不同的
+但其他都是一样的
+我就示范一下
+在Mac机的Command Line怎么开呢
+其实就可以
+这个Search Bar打Terminal
+就去到Command Line
+这个就是打一些Command Line
+如果Window机怎么开呢
+Window机的Command Line叫CMD
+或者我们叫Command Prompt
+如果大家是用Window的朋友
+你去开始
+之后你可以有一个Search Bar
+可以自己打一些东西
+你打CMD或者Command Prompt
+找这个黑色的框框
+一按 按出来它就会弹出这样的东西
+这样就对了
+我这次的演示就是用Mac来做
+但用Window其实是一样的
+好吗
+第一个Command我们会学的
+就是叫Ping
+Ping这个是什么来的呢
+通常就是Ping一个网址
+例如我们在CMD打Ping
+这个Command Line
+我弄大一点
+好了
+我们可以Ping一个网址
+例如Yahoo.com
+我们PingYahoo.com
+按Enter
+它会翻回IP
+原来Ping呢
+Ping你记住不要打HTTP
+是要直接打一个网址
+不需要HTTP
+Ping的意思其实就是敲门
+对不对
+其实我们常用Ping的时候
+就是找一个网址的IP
+这个网址的server IP就是72.30.35
+这个我们会检查一下
+这个网址的IP是什么
+就用这个方法
+当然有些网站可能用了一些Firewall
+就不能Ping
+如果你想停了它
+你直接按Ctrl C就可以了
+就停了它了
+Ctrl C
+好了
+第二个我们要学的是什么呢
+就是我们其实
+我们先学这个
+LS先学这个
+在Terminal我们就是叫LS
+我们试一下
+在Mac就是叫LS
+在Linux也是用LS
+Window就是DIR
+DIR
+这个
+它的做法就是List现在你的Folder
+有些什么
+其实现在我们都在一个位置
+在现在
+我们应该在Jet MacBook Pro这个电脑
+在这里里面有些什么Folder
+你一按LS就看到现在有些什么Folder
+这个就是看现在有些什么Folder
+我看到有个Folder
+例如我看到Documents
+哪个Folder想进去
+那我们可以怎样
+我们可以Open Folder
+Open Folder
+就是叫CD的
+对不对
+叫CD的
+例如CD Documents
+对不对
+那我就进去了这个Folder
+见不见左手边
+你会看到它是进了这个Folder
+那你又可以LS
+就看到现在在Documents这个Folder里面
+有些什么
+对不对
+如果我想回到上一层
+就是CD加格点点斜
+对不对
+点点斜就是回到上一层
+那你见我回到Teach里
+就是看现在就是在这里
+那CD这个就是所有什么Window
+Ludix都是叫CD的
+对不对
+如果开一个Folder
+好了
+接着之后呢
+Make
+DIR
+就是什么
+就是这个就是Make一个Folder
+那如果我想在这里做一个Folder
+叫New Folder
+那Folder就按Enter
+对不对
+然后我再按LS
+你会看到多了一个新的Folder
+叫New Folder
+我可以CD New Folder
+这样呢
+又进去了
+New Folder在这里
+那现在LS就是空的
+没什么的
+对不对
+那这个又是Terminal
+就是Mac机LudixWindow都一样
+但有时候我们打的Command
+会加多一句叫Sudo
+如果Mac机
+那为什么呢
+因为Sudo
+或者Ludix有时候都会
+就是用最高的权限行这一句Command
+有时候这些Command
+是你不够权限行的
+可能你那部机
+大家有时候有些同学
+打这些Command
+它有些error是出了出来
+你就试下前面加个Sudo下去
+那就是用最高的权限行这个Command
+那就很多时候都可以了
+对不对
+好那这里这四个讲完
+最后一个叫Nano
+那Nano我就不试给它
+Nano其实就是什么呢
+就是如果你有一个File
+你Nano这个File
+就是例如Nano123.test
+那就会开了这个File
+对不对
+那这个什么时候用呢
+其实如果大家用Bitnami
+去弄Server
+应该很好初阶那时候学的
+那你会用这个去教那个
+就是Server的一些设定的
+那但是我这个
+我实际真的用到那时候
+我再跟你去讲
+那这个其实少用一点点的
+但都会有时候有用
+那如果有时候有些机
+不知道为什么没有了Nano
+就可能未必有Nano这个Software
+那如果它说没有Nano
+就要安装Nano才行
+那这个又是我们去到
+就是真的会用到的时候再用
+那其实最主要呢
+我想你都是看这几个Command
+Ping
+LS或者Data
+Mac就是LS
+Linux就是LS
+Window就是Data
+Middle就是整一个新的Folder
+和CD
+CD进去一个Folder
+那最多我们有时就是如何
+CD点点斜
+翻回去上一个Folder
+都会经常用
+那这一部分就去到这里了

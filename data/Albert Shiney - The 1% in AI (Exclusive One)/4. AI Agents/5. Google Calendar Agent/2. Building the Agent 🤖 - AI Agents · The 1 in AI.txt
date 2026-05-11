@@ -1,0 +1,285 @@
+# language=en
+# probability=0.9956
+
+Disclaimer, this build is a bit advanced when it comes to setting it up.
+There's a bunch of different moving parts and there are multiple steps in this setup.
+It is a bit advanced.
+If you're brand new to AI automation, I would recommend taking the three day challenge first
+to understand how things work.
+And a much easier approach is to use booking links instead of like this native calendar
+where it checks through everything and it's easier to integrate with the client as well.
+You can either use calendar links or you can follow this guide.
+Sometimes you might have to slow it down and rewatch things.
+Because it's such an extensive build, I don't want it to take too long.
+This is just fully advanced and it's for the people inside of the group that really wanted
+this.
+Now you're warned.
+Let's get into the build.
+All this is based on is a Google Calendar.
+So it's important that we start inside of the Google Calendar.
+The first thing you want to do is that you want to set the time zone.
+You do that by going into settings and it's probably also already going to be at what
+you're on.
+But if your client is in some other time zone, then of course you would change this.
+Then I set the availability hours to 9 a.m. and I just call this blocked.
+And then what I then go do is that I edit it and I go into repeat and I set it custom
+and I set it to repeat every single day of the week.
+And I click save.
+You see now it's recurring.
+Awesome.
+Then I do the same.
+Let's say that they close at 5 p.m.
+So I do the exact same thing.
+Click blocked.
+Click save.
+And then edit it.
+And inside of custom, I set it to the open days and then I set it to all days and then
+I click done.
+Save.
+And now I can see now we have the availability hours.
+This is fine that it does this.
+It's just because it's double blocked up here.
+That doesn't matter.
+If I then also want to, let's say, block the weekend, I would just make a new block that
+I call blocked again.
+And.
+And.
+And then I set it to recurring and custom, I would only choose Sunday and Saturday.
+I click save.
+Blocked.
+Like this.
+So now I can see Sunday and Saturday is completely blocked off.
+That's the first step we want to do.
+And right now I'm doing this inside of a main calendar.
+You can also add another calendar if you wanted for this.
+Cool.
+Next thing you do is that we build the agent inside of build my agent.
+So inside of build my agent, if you go to the build tab, we just create a build.
+And this doesn't really matter.
+We give it a name.
+I just call it main industry, solar, English, but I will give you a prompt afterwards that
+includes all of this.
+So it doesn't really matter what you insert in here.
+And the same with this.
+So I'm just going to write in some information here and I click next.
+We're just going to create a quick AI and the prompt doesn't matter at all.
+Cool.
+Now the build is created.
+And we have our main agent right here.
+The first thing I want to do is that I want to set.
+I'm going to set the main agent right here.
+What I want to do is that I want to set the model to 4.1 and the temperatures to 0.3.
+That's fine.
+And then I want to delete this entire prompt.
+So I'm just going to mark it all.
+I'm going to delete it and I'll drop this prompt right below this video.
+And I just paste it in like that.
+In this prompt, we are describing the question flow.
+And this is what's instructing the AI into knowing when it should use its calendar tool.
+So after I've done this.
+After I've set the model and inserted the prompt that is below this video, I click save
+changes.
+Cool.
+And I just click this X right here.
+Now we'll add a worker agent.
+So I'm going to click on this plus and I'm going to click the worker agent.
+I'm going to call it calendar tool and just create a new agent and click continue.
+I'm going to copy this prompt right here and insert it and I'll drop the prompt to you
+below as well, of course.
+Just like that.
+I then also go in here.
+And I choose the model and I pick 4.1 again and I click save changes.
+Now we need to add the two tools.
+And to do that, we head into make first.
+Just click the login and then I click create a new scenario.
+I call it calendar checker.
+And below this video, I'll make a drive, which includes these two JSON files.
+You just click more, you click import blueprint and you choose the first file, which is called
+make one.
+And you import that, you click save and this should show this flow right here.
+Then you click on the webhook step right here, you click add, you save the webhook, you copy
+it.
+And then you go inside of the agent, you click this plus right here and you click webhook.
+We call it find available slots.
+And I paste in this webhook from the first make flow, but the description I write finds
+data and here it's very important that we have received data on.
+And the data field right here is just find time and the description is insert yes to
+run tool.
+So just copy my exact settings to make sure that it works.
+And I just click save webhook.
+Now we're given access to the first tool.
+We also want the AI to be able to book appointments, so we're going to add a second tool.
+And the way we do that is that we open a new make tab.
+And then I create a new scenario once again.
+And here.
+You import the other flow that's right below this video inside of the drive.
+So you just click import blueprint, you choose the file and you choose the make tool.
+And you just click save, which is going to look like this.
+So this is the flow that actually books the appointment.
+And just like before, you click on the webhook step, you click add, click save, like this,
+you copy this that it gives you right here, you click save, make sure it's copied and
+go back into build my agent.
+Click plus and click this webhook right here.
+This is the second step.
+We call this book appointment.
+And we insert the webhook URL for the description, it books an appointment into calendar.
+And here we don't need to click receive data because we're just sending the appointment.
+We just wanted to add it to a calendar.
+We don't need any information back.
+We insert year and year of the appointment.
+We insert date and time of the appointment.
+And we write EG tomorrow at 12 to 13.
+Then we click this plus right here and add another fill.
+And here we add name, name of user, and we click this plus again, phone, phone of user,
+just like this.
+And then I click save webhook.
+So you can see, now we have every part of this set up.
+We have the main agent and the main agent can call this agent right here.
+We want to make sure that it recognizes this agent.
+So we click this agent.
+We go inside of integration.
+And we call it calendar tool like this.
+And then this integration connects to a worker agent for specialized calendar tasks.
+We don't need to change anything more.
+We just click save integration.
+What we then need to do is that we need to connect it to our Google calendar inside of
+make.
+So we need to make sure that the make works.
+If I go inside of the make one workflow right here, we can see we have the webhook.
+This will work.
+And then we have the Google calendar and mine is already connected to a Google calendar,
+but yours probably won't be.
+So you click add, and then you add the connection.
+You call it your client name, Kena, for example, and click sign in with Google.
+And then you sign in with your Google account that the calendar that you have created those
+block steps on is on and you click continue, click continue.
+And now you have a new Google calendar connection.
+Just like that.
+You don't have to change this minimum time.
+You don't have to change.
+You don't have to change maximum time.
+What you need to change is this calendar ID right here.
+The way you find that is that you go inside of the Google calendar that you have these
+block slots on.
+You click these three dots, you click settings and sharing, and if you scroll all the way
+down, you can see the under under integrate calendar.
+That's where you can find the calendar ID.
+So you just copy this and you go back and you insert the calendar ID right here where
+it says calendar ID and you click save.
+And it's very important.
+And it's very important that you then click save down here as well to save the flow.
+What you then need to do is that you need to click this OpenAI step right here.
+This will have the entire prompt.
+Everything will be set up.
+You need to integrate your own OpenAI account.
+The way you do that is that you click add right here and then you call it when you call
+it the OpenAI account and then you need the API key.
+To get the API key, you go inside of platform, go to this URL platform.openai.com.
+You might need to log in like I do.
+Okay.
+You get an API key.
+So you go to dashboard top right corner to click on API key and you create a new API
+key that you can call something like make API key and you create it.
+Then you take this API key, you go back into make and you insert the API key where it says
+API key.
+For the organization ID, you go back into platform.openai, you go to settings and this
+is going to show you the organization ID.
+So you insert that.
+Then you click save.
+There we go.
+Now you have connected your OpenAI, your own OpenAI account and you have the exact same
+prompt.
+You don't need to change anything in this prompt other than one thing, which is the
+time zone.
+So right here, you can say first you'll transform all of the dates into this time zone, Stockholm,
+Sweden.
+So you need to take your time zone in this format where it says the city and then the
+country like this, and then you need to insert this instead of here.
+Okay.
+I'm just going to keep it Stockholm, Sweden, but you need to change this to your own time
+zone.
+And after you've done that, you click save again.
+Now you have connected your own Google calendar account and your own OpenAI account.
+And all of this, you just keep the same.
+Make sure it's saved and then turn it on like this.
+Just have it says immediately and just click save like that.
+Just save a couple more times for good practice.
+Now our first make flow is completely set up.
+Now we need to set up the second make flow.
+So it's very similar.
+You just go inside the Google calendar step right here.
+So the one that you added just before, you can choose that again.
+And then you just keep these exact settings.
+You might need to choose the calendar ID.
+Here it's a bit easier.
+You just have a dropdown.
+So you click on this and you choose the calendar ID that you want.
+You just click save and then just like before, you make sure to save it a bunch of times
+and then you turn it on immediately and click save.
+Cool.
+I know it's a lot.
+Just take it step by step.
+Watch the video back.
+And then it will be fine.
+So our main agent is connected to the calendar agent that has access to these two tools.
+And these two tools are these make flows that we have in here.
+So why ask it?
+Hi, how's it going?
+I'm good.
+Thanks for asking.
+We just go through the flow.
+Saving on the bill.
+Nice.
+Saving money is always a win.
+What morning and afternoon usually work best?
+Say mornings.
+It uses the calendar tool, which uses the find available slots.
+Which uses our make one.
+Which uses this one right here.
+Return the available slots, return that to the calendar tool, and then return that to
+the main agent.
+You can see it says Friday 9 am to 12 pm, Monday 9 am to 12 pm, Tuesday 9 am to 12
+pm.
+And if we check our Google calendar, if you remember, we set it to 9 am.
+So yeah, it's giving all of these slots right here, which is perfect.
+If I then say sure.
+I'm going to go back to my calendar.
+I'm going to go back to my calendar.
+Okay.
+Book me in for Friday.
+We'll then again ask for the name and phone number.
+Just like before.
+Right over.
+Write in a random phone number.
+And you'll then use the second flow, the second that we've set up, the second make
+automation that we've set up right here to book in the appointment.
+Cool.
+It works.
+Some things that you should customize for your own agent since out of the main agent,
+just like normally all of these things, like receptionist was Soellar Company.
+You can change this to what your agent is.
+And especially with the Q&A, we have had one of our clients right here just inputted a website
+and to show you what a Q&A could look like.
+But of course, update this Q&A, use this format, but change it to your own information.
+For the question flow, you can change question one.
+You can also add like question two, three or four if you want to.
+But the things that book them in as an appointment is this, that's marked right here.
+So I wouldn't change that too much.
+Another thing you can update is inside of this calendar tool right here.
+You can update how long you want the appointment to be.
+So always have the appointment be one hour, for example.
+You can change this to two hours.
+You can change this to 30 minutes.
+That's up to you.
+And of course, the time zone you should also set, as I mentioned in the start,
+make sure to set the time zone inside of Google Calendar to your own time zone.
+And make sure to set the time zone inside of this agent you have inside of this make flow.
+Make sure to set the time zone.
+The correct time zone inside of this prompt.
+Cool.
+If you have any questions, then make sure to just create a school post.
+We always answer those.
+And the next step will be to connecting this agent to the real world.
+And to do that, we will use go high level.
+And I'll show you how to do it via SMS, Instagram, Messenger.
+Let's get to it.

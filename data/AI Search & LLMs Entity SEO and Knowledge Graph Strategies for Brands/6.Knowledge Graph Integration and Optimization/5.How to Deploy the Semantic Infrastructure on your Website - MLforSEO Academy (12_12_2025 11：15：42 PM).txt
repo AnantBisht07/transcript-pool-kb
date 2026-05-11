@@ -1,0 +1,32 @@
+# language=en
+# probability=0.9985
+
+How do we deploy the graph once we have all the JSON-LD in place for our main entities?
+Once it's implemented, the critical principle to understand is that content and entities,
+of course, have to be aligned. We don't want to publish any inconsistent data.
+So what works for your content works the same for the structured data and the data contained
+in the graph. How to maintain consistency? We can check the four dimensions illustrated here.
+So consistency of names. We have stressed this also in the past lessons. Use one canonical name
+everywhere. For example, Dr. Emma Chan on all pages and not Emma Chan PhD or E. Chan on different
+pages of the site. Consistency is also key for the data in the graph. Identical properties. Use the
+same format for dates and addresses and URIs everywhere. It must be the same everywhere.
+Directional links. If entities
+A links to entity B, then of course the entity B must link back to entity A. Because if a person
+works for an organization, then the organization must list that person as an employee. This is
+also something that you can check before deployment and in the maintenance phase.
+There is one single source of truth. So gather everything in a configuration file or a database,
+like the blueprint of the framework that we used in the beginning. All the information
+shall be gathered somewhere for you to go back and check what is the right format, what is the
+right way of spelling or writing a specific attribute. Here is an example of what happens
+if consistency is not maintained versus what happens when consistency is maintained. So in
+the example before, your homepage says Dr. Emma Chan. Funding date 2018-01-15. About the page,
+it says Emma Chan PhD, with another format for the date. And the blog says a different thing,
+like Yi Chen, with even another date format. So LLMs will see three potentially different people.
+This gives a feeling of low confidence, fragmented authority, and the citations wouldn't be
+consistent. What we want to do is creating a single entity JSON file with Dr. Emma Chan and the
+date written in the right ISO format. And all pages should reference this. So LLMs in this case
+will see one unified expert. This gives a feeling of high confidence, unified authority, and
+citations will be consistent across all AI platforms. This also gives you more control over
+the information that you are publishing on your site, both in the content and in the structured
+data.
+Thank you.

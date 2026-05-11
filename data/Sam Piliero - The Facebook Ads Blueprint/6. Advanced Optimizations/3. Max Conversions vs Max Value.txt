@@ -1,0 +1,80 @@
+# language=en
+# probability=1.0000
+
+In this video, I'm going to be breaking down the differences between maximized conversions
+and maximized value of conversions. This is a very important topic, especially for people
+who have a variety of different products at different price points. So what we're going
+to go through is a full example of the differences here in an actual ad account. I'm going to show
+you two super, super important differences. And I think it's really obvious. And I like how this
+is actually something that I'm playing with right now. So this is results from the last 25 or so
+days for a huge AB test we ran against this. And then I'm also going to explain why and when you
+should use one or the other. So keeping this as straightforward as possible. So first things
+first, we need to actually understand what the heck am I even talking about? So when we go into
+any of our existing campaigns, and we go to our performance goal, when we're actually setting up
+our ad set,
+we're going to always have the option to choose maximize number of conversions or maximize value
+of conversions. Okay. If you choose maximize number of conversions, Facebook is focused on
+just driving as many conversions as possible. They do not care the value. They don't care
+about the revenue of those conversions. Meaning if you sell something for $5 and something for
+a thousand dollars, they don't care. It's equal by Facebook standard. If they sell the $5,000
+item or the thousand dollar item, maximize value of conversions.
+It's focused on showing ads to most likely people who are going to generate higher value,
+meaning more revenue for the business. Now, everyone probably sees this and they say,
+oh man, I got to go value of conversions. Of course I got to go value of conversions.
+The problem comes into play is that Facebook is much better at driving the number of conversions
+than they are at value of conversions, because it's just a simple formula on their side.
+If you think about Facebook's algorithm, their job is to look at every single element of every
+single page of every single product, et cetera. And if you think about Facebook's algorithm,
+you give it more elements, it means it needs to do more on its backend. So if Facebook just sees
+product costs, we're going to call product cost X, and they know your cost per purchase average is
+$40, let's say, then your CPA that they are going for is $40, right? Really simple,
+really simple formula. All they need to do is get this input, which is going to be product
+and your cost per acquisition. It's really simple. I don't know if this is going to be
+good, but it's very, very simple. They're only going for one single variable. Literally all they
+care about is the single purchase. However, when you're going for a value play, or let me explain
+this a little bit better. All they're going for is a single purchase. So if you have a bunch of
+different ad units, let's say these are all the ad units, it's just trying to find the best route
+to this single purchase. But now if Facebook is going for value, now there's another variable,
+right? So there's an X and a Y.
+Facebook has all these ad units right here. They have ad number one, ad number two,
+ad number three, ad number four. It not only needs to look at the purchase, but then it also needs
+to look at the value of that purchase. So then these ad units might work to drive the purchase,
+but this ad unit actually drives the purchase and the high value. So there's another play
+involved, basically. There's another variable involved that makes it a little bit harder.
+So if you have less signals, you're always better off with maximized number of conversions.
+And if you have less signals, you're always better off with maximized number of conversions.
+This is very important. If all of your products are basically the same price and you don't have
+massive differences in average order value, then generally speaking, maximized number of
+conversions is better for you. That said, I'm going to show you an example where maximized
+value of conversions is significantly better for a brand that we've been testing. So
+in this case right here, underneath all my drafts are two campaigns that we were testing.
+Very rigorously for this. And these are both doing the exact thing that they're supposed to be
+doing. These are all incremental attribution. So this is going to be around 95% new customer
+attribution. We're not counting seven day click. We're not counting any view through. This is pure
+incremental. It's the worst attribution model possible. So this is as aggressive or as
+conservative as we can possibly get. Okay. Both of these campaigns spent $28,000. The bottom
+is a maximized conversions campaign. It drove a $36 cost per acquisition or cost per purchase.
+The top, which is a ROAS campaign or a maximized value. I just call it ROAS campaign.
+Maximized value campaign drove a $20 worse cost per purchase. That is a massive difference. That's
+not, that is almost double, like massive difference. But the return on ad spend here is 1.2 and the
+return on ad spend here is 1.2. So that's a massive difference. That's not, that is almost
+is 0.8, which is also a massive difference. So what's actually happening? What's happening
+is Facebook has identified that it's able to drive significantly higher average order values
+on the ROAS campaign. So for example, if we actually just plug in our AOV column here,
+okay, go to the right, you're going to very quickly see one is 70 or $68, the other is $29.
+This here is making up for the delta. The ROAS campaign or the max value campaign
+is making up for the delta in cost per purchase. So what I always recommend here is if you have
+that big change in cost per purchase or average order value, depending on what product is being
+shown, make sure you try and test value-based campaigns. In this example right here,
+this brand has some products that are literally $10 and other products that are $100.
+Now, they like those purchases for the $10 purchases, those $20 purchases,
+but they really like those $100 purchases, which is why we care way more about the
+return on ad spend here. And that's why in the last just seven days, we've started to make a
+major swing to then favor the incremental ROAS purchase. Don't worry about the ROAS here. This
+is going to get much better. It's probably heavily delayed because we're on incremental
+attribution. So looking at the ROAS campaign, we're going to see that the ROAS campaign is
+to push more into value-based based on this specific brand. So I hope that breakdown really
+helps. As I mentioned here, it's super important to use maximize conversions if your AOV is steady
+and if you don't have a lot of signal, but if you have a lot of signal and your AOV is
+variating and fluctuating, then go ahead and test maximize value. And I would test it just
+like I am right now, which is just running two different campaigns at the same time.

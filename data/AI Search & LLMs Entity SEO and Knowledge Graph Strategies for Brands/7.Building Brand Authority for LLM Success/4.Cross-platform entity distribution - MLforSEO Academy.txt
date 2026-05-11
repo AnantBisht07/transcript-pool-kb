@@ -1,0 +1,61 @@
+# language=en
+# probability=0.9980
+
+We've covered how to create sedition-worthy content.
+Now let's talk about redistributing entities across platforms.
+LLMs trust the entities that they see in multiple authoritative sources.
+Website alone won't be enough.
+I like to start with LinkedIn because this is absolutely
+critical for personal entities.
+Here's a list of necessary LinkedIn optimization.
+And again, I will do this as a first step because LinkedIn is one of the most
+authoritative sources for professional identity and LLMs weighted heavily.
+What is the connection to the graph?
+You can add the LinkedIn URL to the same as property in your person entity schema.
+We also mentioned it last time, but this is very important.
+We have to make sure that every key person in the organization has an
+optimized LinkedIn profile with the URL added to their entity schema.
+Secondly is Wikidata.
+And you should create Wikidata entries for your organization.
+So it's a full.
+portal and it's a collaborative knowledge base.
+And of course, in order to be able to add yourself to Wikidata, there
+should be a notable system that you should follow, but you can still apply.
+The beauty of Wikidata is that many other systems pull data from it, including
+LLMs, because it's one of the most trusted structured data sources on the web.
+And you can also add the URL and the URI of Wikidata to the same as
+property in your organization schema.
+Thirdly.
+Point industry publications as guest content.
+This also very powerful way to build authority for your person entities.
+And it requires some efforts because this can be automated.
+It matters because when LLMs see that John Smith is writing content on a third party
+publication, then this boosts the perception that it is really an expert in the industry.
+It's kind of social proof through publication.
+Quality over quantity.
+One article in a respected publication is worth more than multiple articles in
+low quality content farms or only on your website.
+Fourth point is Google business profile.
+This is very critical for organization entities.
+It's important because it directly feeds Google's knowledge graph.
+Your Google business profile.
+It's a direct input to Google's knowledge graph.
+One of the most authority signals that we can provide about an organization.
+When Google systems see consistent.
+Information between the business profile, the website schema,
+other external resources and your content on your website.
+It helps creating a strong entity recognition.
+Google business profile doesn't have to be only for local business.
+Even if you're a fully remote software company, you should have a business
+profile because it helps establishing your organization as a real and verified entity.
+Make sure that your business profile contains the exact information that
+matches the data in your knowledge.
+Graph, of course, it has to be consistent name, website and description.
+When other lands are seeing your CEO name, John Smith mentioned on the site and
+on external industry listings or LinkedIn guest articles, then they see
+signals of expertize not coming from one single source.
+This is a fundamental principle, right?
+Multiple sources equals higher trust, which means more sedation.
+LMS are fundamentally probabilistic systems, so they are making confident
+judgments about entities based on how often they see consistent patterns across
+authoritative sources.

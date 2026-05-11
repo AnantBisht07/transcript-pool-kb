@@ -1,0 +1,130 @@
+# language=en
+# probability=0.9985
+
+Now let's start implementing the knowledge graph.
+You have three main approaches.
+The right one depends on your technical resources and platform and how much
+effort you want to make for creating a graph.
+This approach is actually buying a plugin or a SaaS.
+This is the best way to go for if your website runs on WordPress or
+Shopify or other popular CMS.
+This requires a fast deployment, like one or two weeks.
+There's no development necessary.
+The setup is pretty straightforward and fast, like a couple hours with entity
+creation guided through a visual interface usually.
+So we have the visual interface, the automatic schema generation,
+built-in validation, quick deployment.
+But then of course the concert that it's a platform specific, it has
+usually monthly costs, is less customizable.
+It also depends on the vendors, right?
+Example here are WordLift, SchemaApp or Yoast SEO.
+But this is the best way to go to deploy fast and have control of what
+you want to do.
+If you want to do it hands-on.
+The approach two is custom code.
+This is best for any CMS or custom platform, especially if you have a team
+with developers who need full control over an implementation.
+The setup is also quite fast, requiring up to a couple of weeks for the
+framework, and then there's of course time to manual entity coding.
+Of course, the pros are that it's completely flexible.
+There are no ongoing costs.
+It's just the cost of implementation.
+If you're implementing it in the first place, it's platform independent, and you
+can build your custom workflows with code.
+But then of course it requires the development skills.
+So you have to build the Jasons yourself and have someone implement them for you on the side.
+It has a longer setup.
+It requires manual validation, and there's also maintenance costs.
+As I said, this approach involves the manual JSON-LD in the templates and
+custom integration with the CMS.
+The third approach.
+This is the hybrid API.
+This is best if you lead a bigger enterprise organization.
+If you have complex workflows that need a centralized entity management.
+The setup requires quite some time, and there's also extra time for API integration.
+Of course you are highly in control.
+It is highly scalable, but setup is quite complex.
+It requires knowledge of how APIs work.
+And of course, also in terms of pricing, it requires a higher initial investment, both
+monetary and in terms of effort.
+Really, the setup depends on the platform and approach you decide to adopt, but we can
+have a look at the universal initial steps to take within this process.
+So let's continue diving in.
+Regardless of your approach, here are the universal setup steps.
+So first we have to configure the base setting.
+Of course, setting the site URL, defining the URI patterns, which are the IDs for every entity.
+Usually the structure is your own.
+It's your domain slash entity name slash type slash ID.
+And you can also choose your vocabulary.
+I would suggest that you use schema.org.
+Step two is connecting the external services.
+So linking Google Search Console to validate the structured data, connecting
+data for entity reconciliation, and then of course, also adding the analytics.
+Step three, mapping the entity types.
+So your defined entities have to be mapped to the schema.org vocabulary.
+And there are configuration required, and there are the optional fields to fill in.
+The last step is to test.
+So creating test entities, verifying what type of output we have in terms of JSON-LD.
+And you can validate this JSON-LD both in Google rich results test or on the schema.org
+validator and check that everything in place works.
+Before even creating your first entity, there are some critical settings to configure.
+As I said,
+you have to prioritize structure, defining the pattern.
+It has to be lowercase with hyphens.
+And this shall never be changed after launching the knowledge graph.
+Definition of the vocabulary.
+Again, here I suggest going with schema.org.
+It enables, of course, all the core types,
+the organization, person, product that we already mentioned.
+Validation.
+There's the option to have a real time validation, but you can also go and
+check in and validating every JSON-LD, but you should decide beforehand.
+And how you want to tackle the validation phase.
+I will suggest that after every change or every deployment, getting the JSON-LD
+and pasting it into the Google rich result test or in the schema.org validator,
+they retrieve all the eventual errors from your JSON that you can go fix and then
+validate again. Automation.
+You can have systems that automatically link person to order of articles or
+automatically add your organization as
+a publisher.
+So this is default for many SaaS acts.
+And you can check with your vendor if this is possible.
+And of course, there's the output format again, JSON-LD and the performance.
+There will be there might be cache entity data, lazy load relationship.
+All of these have to be monitored.
+So you have to balance the real time versus the eventual batch updates.
+The performance of the graph is something that can be defined beforehand.
+There are several ways to populate the graph.
+And it depends on your scale and on your resources.
+You can, of course, check this out with the provider.
+There are three main ways to populate a graph.
+We have the manual creation.
+This is good when starting out to get your hands dirty and understand how it works,
+especially if you start small with a small number of entities.
+This, of course, ensures a higher accuracy and helps you learn the system.
+You can import via spreadsheet.
+This works well for a medium
+sized projects because you can have your list of entities inside the CSV files
+that later you can upload onto your CMS and then you can set up an automated
+extraction of entities. This is ideal for a large scale because you can use AI
+to identify all the relationship between the entities and directly add entities
+from your content. Of course, these are also a layer of data curation afterwards.
+But if you're working with a big website or a big amount of data, this might be the
+way to go.
+Before going live, there's a validation checklist that I have provided you with.
+So things to always check the syntax, the URI format, the links.
+Every entity has to have bidirectional relationship.
+They require properties.
+Some entity types require some properties in order for them to be valid.
+Same as links.
+Always add external links to your entities and the live verification.
+So the JSON-LD should be visible inside the HTML.
+If you have passed all
+the six tests you can deploy, if not, you should fix before going live any
+of the six points. Usually Google rich result tests or the schema validator
+helps you out in finding out if any of these six points is not met.
+And that is the single source of truth when deploying structured data on a site.
+I have collated a complete guide with detailed scripts and examples of JSON-LD files
+where you can exercise yourself,
+writing the JSON-LD for any of the main entity types.
+It's in resources and also you can click on the link.

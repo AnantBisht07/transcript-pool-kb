@@ -1,0 +1,79 @@
+# language=en
+# probability=1.0000
+
+Hello everyone and welcome to this lesson on entity extraction and semantic analysis.
+In this lesson we are going to focus on what is entity extraction or otherwise known as
+named entity recognition. We're also going to talk about semantic analysis in general
+which includes things like entity extraction, sentiment analysis and also combining these
+two approaches analyzing the sentiment of entities. These I think are underutilized
+projects in SEO and digital marketing but they are quite important to how machine learning models
+and systems process text and understand text. For us as marketers it's important to also know
+how these models work, incorporate them in our analysis so that we can build better deliverables
+and understand text at scale the same way that machines understand text at scale. Without further
+ado let's get into this lesson. Named entity recognition is also called entity chunking or
+entity extraction.
+And it is a component of natural language processing that identifies predefined categories
+of text from a body of text. This process essentially takes a string of text that is
+created for human readability like a sentence, a paragraph or even an entire document or a web
+page or pdf or whatever it is and it identifies and classifies key pieces of this text or otherwise
+it can be categorized into categories. And as you can see from the image on the screen these
+categories can be things like people, locations, organizations, events, dates and so on which are
+the main categories used for most of the named entity recognition algorithms. But you can also
+custom train your algorithm to show custom categories if you're working in a very niche or
+specialized domain which requires your algorithm to identify very customized entities and very
+customized categories as well. The entity extraction process adds structure and semantic
+information to previously unstructured text and this can be very important as a pre-processing step
+for natural language processing tasks and that includes also the tasks that large language models
+and generative AI models are performing in the background before they actually return a response.
+So just to kind of summarize entity extraction or named entity recognition is a technique that is
+aimed at extracting and classifying text. So it's a technique that is aimed at extracting and
+classifying key information that named entities within text data. It falls under supervised
+machine learning and it is prediction based meaning that the algorithm has been trained
+on labeled examples first before it is released to be used on unseen data. And it makes predictions
+on whether the entities that it identifies in the text are in fact the same entities that it has
+looked in its knowledge graph. And those predictions are often made with consideration of other factors
+like the context surrounding the entity, the related text, other entities mentioned in a sentence
+and so on depending on the model's architecture. It involves the analysis and labeling of words or
+phrases into predefined categories such as people's names, organizations, location, dates and other
+important entity categories. And it can be applied to various types of data and that includes things
+like different types of text like social media posts, legal documents, scientific publications
+and so on. And it can be applied to various types of data and that includes things like
+but it can also be different formats of text like short form versus long form text.
+So where does named entity recognition fall into the world of machine learning? The goal of this
+exercise is to take a high level language like the human language, put it through a computer system
+and transform it to a low level language to something that machines can read, understand
+and navigate through more easily. That system is often referred to as a compiler. Entity analysis
+falls into one of the phases of the machine learning process. And that's when the machine learning
+process begins. And that's when the machine learning process begins. And that's when the machine learning
+of compiler design, which is a subset of software engineering. The phase in which entity analysis
+falls into is called semantic analysis. Within this phase, you're also going to find things like
+topic modeling and sentiment analysis as well. This phase is concerned with understanding the
+meaning of a statement that is found within the text. If you're interested in learning a little
+bit more about any of the other five phases of compiler design, I highly recommend you
+watch this presentation on the five phases of NLP, which includes not only the theory behind what
+these phases actually mean, what they do from a machine learning standpoint, but also practical
+ways to get started with different tasks related to each of the phases, and also what those five
+phases of compiler design mean in the context of search marketing as well. So just to summarize,
+semantic analysis is focused on uncovering the definitions of words, phrases and sentences,
+and identifying the meaning of the sentence. And in this case, we're going to look at the
+whether the way that the words are organized in a sentence makes sense semantically. And that's why
+we are doing things like identifying the key entities, seeing what is the sentiment related
+to those entities, seeing what the sentiment of the overall sentence is, and also uncovering
+context through things like topical modeling. Semantic analysis is also performed by mapping
+the syntactic structure and checking for logic in the presented relationships between all of the
+words, the phrases and the sentences within the text. As you can see from the image here, there is
+quite a lot of things happening in the background, the first one being a syntactic parser, which is
+the first step of compiler design, then checking for logic and then checking for semantic coherence.
+Something to note is that most of the pre-trained APIs for named entity recognition, one of which
+being Google Cloud's API, which we are going to have a practical lesson on, they're also trained
+to do a lot of semantic analysis tasks. Google Cloud's API, for instance, has different models
+on syntax analysis, content moderation, sentiment analysis, entity extraction, and text classification.
+This makes the API extremely versatile. This kind of characteristic is something that we're
+also going to see with the APIs from other big companies like Amazon, for instance.
+What this means in practice is that besides a simple list of entities, you're also getting
+other metrics and data points, things like entity sentiment, metadata, whether the entity is
+included in the knowledge graph, what are the entity attributes, how many times it has been
+mentioned, and what are the different mention phrasings that have been used in the text for
+that particular entity. And all of this is extremely useful information whenever you're
+incorporating entity analysis within your work as a search marketer.
+Thank you very much for your time, and I'll see you in the next video.

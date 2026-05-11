@@ -1,0 +1,62 @@
+# language=en
+# probability=0.9995
+
+Okay, I wanted to give you this very quick lesson on how to really like hone in your knowledge docs and your knowledge base inside of your custom GPTs with markdown files instead of PDFs or regular like DOCX type files.
+So I recently heard about this and I wanted to share it with you because it's something that I'm working on right now for all of my custom GPTs.
+And that is creating the documents that we upload into the knowledge documents.
+And this can be in chat GPT.
+This can be in any third party tool where you use knowledge documents as a knowledge base.
+You now want to make sure that they are updated and uploaded as .md or markdown files.
+Okay, so let me just show you what this looks like in practical terms.
+When you are inside of the AI powered offers curriculum, you will see down here that there is a lesson called build and test.
+And when you click on this, understand the types of formatting.
+If you've already watched this or if you haven't watched this yet,
+I encourage you to do it.
+As soon as you can.
+There is this lesson here that talks about the types of formatting that we need to use when we're building our custom GPTs.
+And it may sound complicated because I'm saying XML and I'm using the word markdown, but it's really super, super simple.
+And basically what it comes down to is in this lesson that you'll watch here is that when we are creating our custom GPTs, we are going to use a little bit of what's called markdown language to help the GPT read through our instructions, parse the information so that it can create the best responses possible.
+And when you add.
+Some very simple markdown instructions using hashtags and asterisks, you are going to give it a better hierarchical way to parse and look at the information so that it knows what to do.
+This is going to make it faster for the GPT or for any AI bot to do its work.
+So what I just found out is that you can actually export documents from Google as markdown.
+Now I'll tell you, they don't look, they're not readable to the human person, but they're very readable to our GPTs and to our AI bots.
+So I just wanted to show you this very quickly.
+I uploaded two different files into a conversation.
+The blue one is a document that's in Google drive.
+I downloaded it or exported it as a dot MD, a markdown.
+And the other version is the exact same document, but I exported as a dot D O C X, like a Microsoft document.
+And then I said, which one can you read better?
+And it said that the markdown version is easier and faster for it to parse and process because of the clear formatting and the heading structures.
+So much like you've already learned how to structure the headings with those hashtags.
+In your custom GPTs, we want to take this one step further, and this is super easy.
+And that is anytime you're creating a document for a knowledge base, instead of simply downloading it as a D O C X, a Microsoft document, you want to download it as a dot MD.
+And the reason is because when you upload it now, just like ChatGPT told us, it's easier for it to parse and process.
+And if you notice here, this document itself has markdown in it and the markdown that the Google doc is reading.
+You can see here that I highlighted this.
+It says it's an H1 and it's showing up in a hierarchy over here in the table of contents.
+This right here is an H2, for instance.
+So if this whole document was just normal text like this, it would be harder for it to read.
+But because I've already structured the document with H1 tags and H2s and given it a hierarchy when I export it, which is super easy to do again, download MD, right?
+And then I import it as one of the documents in a custom GPT that it needs to reference.
+It's going to be so much quicker.
+So let me show you what that looks like.
+I'm going to head over to this.
+This is my Copywriter Pro, and I've already started the process of switching some of them out.
+So if you go in to the instructions, you can see here that some of my documents are still read and they say document and some of them are PDFs, but now I have these new ones that are blue and they just say file.
+And those are the dot MDs or the markdown.
+So I'm going through all of my custom GPTs, both the ones that I use like this one and the ones that I share with my clients and customers.
+And I am switching out the documents as MD files and re-opening them.
+And then I'm going through all of my custom GPTs and re-uploading and saving the custom GPTs again, and that way, between what you're learning here to help organize and structure your custom GPTs and that RISE framework with these hashtags and the knowledge docs, you are going to be creating so much stronger custom GPTs that process quicker and that follow directions stronger.
+This is also going to be hugely helpful when you go from building and chat GPT or custom GPTs into potentially building in a third party tool where the data is going back and forth through an API.
+Because if you've noticed, sometimes when the data goes through an API, if you're using pickaxe or you're using red genius, you will find that sometimes the responses aren't as great.
+So we're going to do our best to help it really create the best responses possible.
+And one of those things is you can also switch out any documents in the knowledge bases that you have in those third party tools for markdown files.
+And then you're just giving your GPTs and your AI bots the chance to really be as strong and produce the best results and responses possible.
+Okay.
+So your homework here is go.
+Go back through some of your most used, start with your most used custom GPTs, look and see what's in the knowledge bases, especially if you've built a copywriter pro, especially if you have some GPTs that your clients use quite a bit and replace any of those by just re outputting them as .md file.
+So remove the old knowledge docs, put in the updated ones, and you are going to be off to the races, my friends.
+Okay.
+Let me know if you have any questions.
+I hope you have a great day.

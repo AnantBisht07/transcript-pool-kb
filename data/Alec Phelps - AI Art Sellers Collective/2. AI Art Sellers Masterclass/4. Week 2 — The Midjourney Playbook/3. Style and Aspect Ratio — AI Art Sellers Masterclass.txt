@@ -1,0 +1,81 @@
+# language=en
+# probability=1.0000
+
+Midjourney and other AI image tools have made it easy enough that a hedgehog can do it.
+Just type slash imagine, have him run over the keyboard keys to write a prompt, and hit enter,
+and our premium quality art gets built right in front of us.
+However, there are two key features that separate us as AI art legends from a hedgehog.
+Yes, we can write any given prompt with Midjourney to generate some high quality art,
+but there are two levers we can pull as advanced Midjourney experts to give us
+drastically different generations, even with the exact same prompt.
+Those two levers are the stylize command and the aspect ratio command.
+Let's break it down, starting with the world of stylize.
+The stylize command is also known as the dash dash s command we put at the end of our Midjourney
+prompts. This is an integer value that can be anywhere from 0 to 1000.
+Seems simple enough, but the range that this command can access within our art generations
+is anything but simple. For example, check out this chart of a
+child's art generation.
+This is a child's drawing of a cat, going all the way from S0 to S750.
+See the difference? Each of these is entirely different,
+and if we go into something more advanced, it becomes even more mind-blowing.
+Let's make our own custom example, an oil painting of a landscape with rolling hills
+and wildflowers. I made five different style levels of this same prompt,
+so we can break it apart piece by piece, going from style level 0 all the way up to style level
+1000. Starting with level 0,
+we can see that this is a pretty nice oil painting print. Even at level 0,
+there's still some really great detail. In fact, some of these might even make some great prints
+to list for sale on Etsy. Now, let's check out style level 100. Just in that little jump,
+these prints look an order of magnitude more detailed. The flowers are all very well crafted,
+the bushes and trees in the background are much more clear, and the hills and clouds
+just have a lot more to them. This is what Midjourney considers style level medium.
+Now, let's jump to style level 200.
+Or style level high. Even more of a difference. In fact, we're starting to get to a point where
+it seems wild that these paintings all came from the same prompt. The hills are way more detailed,
+the flowers seem to go on forever, each of these have much more intricate clouds,
+and that one at the top right even decided to include some birds. This is super cool to see,
+but we still have two more to go. Next is style level 500. As we can immediately see,
+these are looking less like a vintage oil painting,
+and more like a high fidelity frame out of a movie. Which could be a good thing or a bad thing,
+depending on what you're going for. One thing's for sure though, some of the colors are somehow
+even more vibrant, and some of the details in the foreground towards the stems of these flowers
+are hard to wrap your eye around. Now, let's move to the very max level of style that we can
+achieve with Midjourney here in 2024. Style level 1000. Let's see what we got. With level 1000,
+it added detail in the places I think it's going to be used for the next couple of years.
+I think it needed it most, which was that deep background. I mean, just look at this top right
+one here. It added a whole little village in a tiny part of the overall image. If I'm being
+honest here, I might upscale all four of these and use them as prints in my shop. They all turned
+out great. Let's quickly flip through all five of these style levels again. I hope you can see why
+I thought this concept was important enough to merit its own video. There is probably nothing
+more powerful within Midjourney that can alter the exact same prompt just as deeply as the stylized
+command. One final note I'll add on this is that which style level looks best is very heavily
+dependent on two factors. The first of which is pretty obvious, and that's the subject as a whole.
+A detailed landscape like this wildflower field is one thing, but if you're doing a minimalist
+sketch of a flower, for example, level 1000 might be huge overkill, whereas style level 0
+might make it turn out perfect. Just something to keep in mind.
+The second factor is the overall size of the image, and that leads us right into the next
+video that I would consider just as important as the style level, albeit a little more
+straightforward, and that is the aspect ratio command. This is the dash dash AR command that
+we add to the end of our prompts to control the orientation and the size of the resulting images.
+By default, Midjourney always outputs a 1 to 1 ratio, so a square. However, it can do about
+every ratio under the sun. We can have the art generate in landscape orientation at 3 by 2,
+or maybe a little thicker landscape at 5 by 4,
+or maybe we want to make TV art or a desktop wallpaper, and we do an AR of 16 by 9. Midjourney
+can handle this without a sweat. Additionally, we can have the AI give us portrait output as well
+by simply flipping the numbers. So dash dash AR 2 by 3 gives us a thinner portrait, and dash dash
+AR 4 by 5 gives us a nice thicker portrait. And portrait TV art isn't as common, so we'll skip
+that. This is extremely powerful and extremely important. In my Etsy walkthrough,
+all my prints end up with one of three ratios. 4 by 5 for vertical prints, 5 by 4 for horizontal
+prints, and 16 by 9 for TV art designs. So those are the aspect ratios that I would recommend
+for generating prints. However, we end up cropping these into many more ratios, like
+5 by 7, 2 by 3, 3 by 4, and 11 by 14, just to name a few. We'll go over those ratios
+in a lot more detail when we get to the videos on creating and posting listings.
+But if you're planning to go crazy before then and start cranking out prints, I would recommend
+you stick with the three ratios I mentioned. For example, when we get to automation, I've
+specifically created scripts to work with the ratios of 4 by 5, 5 by 4, and 16 by 9,
+where we can queue up hundreds or even thousands of midjourney images and turn them into five
+cropped frame-ready aspect ratios each with just the click of a single button.
+Thank you for watching, and please consider liking if you got any value from this video.
+And consider subscribing if you want to stay tuned on future guides. But of course you don't
+have to. We'll be covering much more advanced midjourney commands in the following video
+on general advanced tips and tricks, but feel free to reference this video here in the future
+if you need a refresher on style or aspect ratios. Otherwise, I'll see you in the next one.

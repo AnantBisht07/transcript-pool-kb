@@ -1,0 +1,83 @@
+# language=en
+# probability=0.9995
+
+Hey what's going on everyone so welcome to the meta ads bulk uploader so i had several requests
+for a custom tool that is basically trying to mimic some of these other tools out there like
+ads uploader which is bulk uploading ads to your account and so you know consider this
+our tool here kind of a v version one of this tool that of course you can make better and improve
+on your own with replet if you choose so but anyway this is kind of the walkthrough video
+on how this works so the first thing that you're going to need to do and this will be covered in
+the setup video so i'm not going to go over too much detail is you're going to need to paste in
+your meta access token in the settings page right you can see i'm connected to my ad account right
+here i'm connected to my facebook page as well now let me show you how the tool works so it's
+very very straightforward so the first thing you want to do is
+give your batch a new name okay so i'm just going to say scale test now how it works is you just
+drop in your creatives here and these can be images or they can be videos i will say videos
+obviously take longer to upload so let me test it here with some images all right so i've got
+some static ads here saved on my desktop right so let's say i've got these i don't know five or six
+static images that i want to bulk upload so i'm going to go ahead and do that and i'm going to
+drag them onto the canvas here so you can see i've got my six files selected i can x out of these if
+i want but i'm going to go to upload six files and what this is going to do is take me to this
+next part of the screen here where i can number one i can rename these if i want right here and
+here is where i can enter a primary text headline description destination and call to action and i
+can enter variations right so i can say primary text one if i wanted to do a second one i'm just
+going to click add variation and then i can do primary text two and same idea here with headline
+so i can say headline one add variation headline two okay so same thing you're going to want to
+fill these out obviously and then we have a website url which is required and then a call
+to action so i'll paste in my website url we could do call to action right we've got some
+options here okay so now i've got these settings done the ad copy in url then i'm going to go to
+next which is to select the campaign right so you need an existing campaign to launch these ads
+into so if i go into my own ads manager here you can see right now i have a single campaign
+okay the school retargeting in here i have a single ad set and right now i have two ads one
+of which is turned off now when i go back i'm going to go to my ads manager and i'm going to
+go back to the bulk uploader i need to again select a campaign to launch these ads into so if
+it's going to be a brand new campaign you'll want to create that first then we have our ad set mode
+okay we've got single ad set where all ads are in one ad set and then we've got per creative
+this is one ad set per creative okay so each is going to get its own budget and supports multiple
+text variation and so this one is one ad set per creative and when you toggle these
+back and forth you can see below that the ad set options are going to change as well now if i
+select single ad set right all ads in one ad set then when i go down to the ad set settings what i
+can do is create a new ad set by copying the targeting in budget from an existing ad set so
+in this drop down i'm going to select this ad set right which is the school about page visitors and
+again what this is going to do is it's going to create a new ad set copying the settings from the
+existing ad set so now i need to give this new ad set a new ad set and i'm going to go to the
+name so let's call it school demo and i'm going to click create ad set now what this is going to do
+is now create a new ad set inside my ads manager right you can see it's paused and here you have
+the launch options where you can launch these ads being paused and i would recommend keeping that
+toggled on and now we go down to the summary here and so again it's going to be these six
+creatives going inside a new single ad set we've got our variations we've got our cta we've got
+this pause now i'm going to click on launch six ads all right that was very quick that took about 30
+seconds so you can see we have launch complete six ads created now if i go back to my ads manager
+let's refresh here so here's the campaign which is school retargeting now if we click in here you
+can see we have our brand new ad set right this is the school demo that the bulk ad creator just
+created you can see it's duplicating the budget as well eleven dollars a day let's click into the
+school demo you may have to refresh a couple of times but here we can see we have those six ads
+all right so these are the ad images that i uploaded when i first started so let's click
+one of these open all right we've got our ad name we've got the facebook page which is tied
+to my facebook page here we've got the website which there's my website we've got our primary
+text our headline our description and our call to action and there is the image all right so that
+one worked perfectly and when we go down over here we can see these are all six
+ads that we uploaded all right let's go back and do another batch with a different setting so let's
+do scale test two so again give your batch a name let's drag in the images over here again you can do
+video the videos just take a little bit longer to upload so let's get these uploaded let me fill
+this in real quick all right so you can see i've got one primary text one headline and one
+description i've got my url and my call to action let's go to select campaign now for this one let's
+test the per creative setting make sure to select the per creative setting and then we're going to
+select your campaign and now for the ad set again same idea we need to select a source to copy the
+targeting in budget now you'll see my new one is in here this school demo i'm going to select that
+same about page visitors and now for the base ad set name again since this is creating one ad set
+per creative you want to give it a base ad set name right so if your base ad set name is school demo
+it should name the ad sets like this school demo and then whatever the name of that image is so
+i'll leave that as school demo i'm going to launch it as paused here and one little thing i just
+noticed if this green button was kind of grayed out like it was for me just toggle this copy
+settings from kind of back and forth and it should go back to green like that i just noticed that but
+anyway we're at per creative we're copying the settings from my about page ad set and we're
+making a new ad set for every single creative so i'm going to click on launch you can see that
+those just uploaded as well
+so let me go back into my ads manager let me refresh here all right and you can see all of
+those new ad sets come in so we've got those six new ad sets again all these school demo ones
+pulling in the budget as well so let me click into one of the ads here all right by body care
+let's look at the image all right there is that ad okay so that's the mode where it launches each
+one of the ad sets it's pretty straightforward again if you want to try to expand on this add
+some other features the replit agent should be able to help you out with that but I think as a
+v1 hopefully you guys find it pretty useful

@@ -1,0 +1,68 @@
+# language=en
+# probability=0.9985
+
+implementation is not optional so let's look at how to actually build the schema markup to improve
+your content visibility most content strategies stop at the topic clusters so they have the
+pillars and a bunch of supporting articles but llms do not think in topics they think in entities
+the people products concepts organization and the relationships between them that we mentioned
+multiple times now so you really need to transform clusters into entity networks so let's
+take a topic like this cyber security for small businesses within this we have to identify the
+product entities like password managers and endpoint protection tools then we have to
+identify the people t consultants or security researchers who knows about cyber security and
+then we have to identify organization entities then we can create explicit relationships using
+these relationships and create explicit relationships using these relationships
+The adequate properties like is part of, is related to, knows about, certified by, these
+properties create links.
+And this transforms a flat content structure into a rich, interconnected, knowledge graph-like
+structure.
+So let's get practical.
+How do we build the needed schema markup?
+First and most important schema, what I want to start from is the company schema, because
+this tells AI systems who you are.
+So we can start with a simple and accurate structure.
+Do not overcomplicate in the beginning.
+We can always add more attributes at a later stage.
+But what has to be there is, of course, the organization type, the exact name of your
+company, website URL, logo, clear description of your company, full address included in
+the postal address, and it has to be complete.
+So we give it everything accurate and simple for these next steps of schema.
+Then add the social media profiles and not only social media profiles, also the an external
+resource or a meaningful aggregator that you are mentioned on, because these sites really
+help AI to verify that your company is real and legitimate.
+So they really help.
+You can add the same as property with an array that contain all the URLs for these
+profiles.
+Remember to only list profiles that you can actually control and LinkedIn is, of course, the
+most important one to include.
+By adding the same as, what are we doing?
+We are telling that all these profiles are the same company.
+And this helps AI to understand your company better, preventing confusion with other similar
+names.
+So if there are multiple companies named TechCorp, your social profile connection will
+help AI disambiguate with other TechCorp companies that it might find.
+And then we want to add the person schema, information about the key people in your company.
+Always start with the CEO or the founder, founders.
+So person entity type with name, job title, works for property that can reference back to your
+organization and inside works for, you can use the organization with the company name and all the
+attributes that we just saw for the organization.
+Works for properties is important because it's what again, connects the person to the company.
+And this is how we start to create the graph.
+And I won't stress enough how critical the ID system is.
+It's the most important technical element.
+It's the most important technical element.
+Of the architecture.
+Again, without an ID, you are just mentioning TechCorp on your homepage, about page, team page.
+And AI make think that these are three different companies.
+So give your company a unique ID code, reference the ID everywhere instead of repeating the information.
+So on your homepage, you can define your company once with a context schema.org type organization with the ID and the name.
+And then on the other pages, you can just reference the ID.
+So when creating a person entity.
+For works for, you can use your ID.
+So we are telling AI that every time you are seeing this ID, we're talking about this same entity.
+This unified recognition is incredibly powerful and useful for AI systems.
+This is how the structure looks like.
+Company information with context schema, type organization, ID, full company details, founder property, ID linking to the CEO person entity.
+And then we have the CEO information.
+So these reciprocal connections can create.
+These are what create a graph.
+A graph structure that again, search engines and the AI systems can traverse and read.

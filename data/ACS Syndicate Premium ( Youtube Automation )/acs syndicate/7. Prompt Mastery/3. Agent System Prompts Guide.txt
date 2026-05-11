@@ -1,0 +1,75 @@
+# language=en
+# probability=0.9990
+
+Welcome to the agent system prompts guide. So in this guide, we're going to walk through
+how I kind of build the system prompts for the agents depending on the workflow.
+So for this example, we're going to go through the VO3 long form, how I built that system prompt
+for the Bigfoot videos. Alright, so I'm here in the workflow. If you want this workflow,
+you can find it in the long form section on the school. So let's go in here. So here's the system
+message. Let's just have a look at it. So this right here, the only output is in the following
+JSON, like, obviously, you don't have to use JSON a bunch of like output parsers and all this stuff.
+This was just for this specific workflow. However, the way this was written, it's usually all the
+same. Okay, so it was made in chat GPT. And then I added like a little bit like of human
+intervention, and a lot of testing to make sure that the output worked.
+Properly. Okay. Normally, I'd use Claude, but Claude has this weird, like, limit, it gets like
+overloaded, and then it doesn't work. So I don't know, that GPT has a bigger, it just can handle
+more. So if we look at this here, as you can see, we've got scene style requirements, each scene
+must be written in this style. And with time of day, audio background, if we go to Google flow
+here,
+pardon me.
+Here is
+our successful prompt for a video that we like. As you can see, it ends in time of day, you got the
+audio, the background. So how did I do this? Exactly? This is what we're gonna do. We're gonna
+try one right now. We copy this. Go to chat GPT. And we say, let's keep it simple. Let's keep it
+just like for not an eight part story, which that workflow is, we'll make it just a one single
+prompt system message. Okay. Right? Make me
+a system prompt message for my NNN AI agent. The output is for an AI video generator. And you need
+to follow the example provided here. You need to follow the structure of the example provided provided
+here in great detail.
+So I'm going to make an example.
+is below
+sample
+paste. Okay, we have make me a system prompt message for my NNN AI agent. The output is for an AI video
+generator. And you need to follow the exact blah, blah, blah.
+The agent should know that it can produce randomized stories. Meeting alien, building a log cabin, and
+anything else interesting so let's just send that off this is all off the top of my head let's just
+send it off and see what we get back okay so as you can see it didn't work immediately because
+it didn't understand exactly what we were saying so that's the thing with prompting is it's a lot
+of testing and testing it's for my ai agent node it needs to be trained on it it's the system
+message it reads it before creating the stories i don't need a story from you just tell it you
+can just talk with it right there you go now you got what you need you're an ai video concept
+generator your role is to produce highly visual story driven prompts cool cool cool
+yep now we didn't specify it was just for bigfoot it was just like randomized story
+you could specify i only want it to be bigfoot videos
+right you are an ai video concept generator and as you can see it's ending with time of day audio
+background camera which are all things from here another thing you could add is keep the
+initial sentence the same if you wanted to get to just make bigfoot videos
+but then all you would do copy that paste it in here and there you go there's your system message
+giving you the exact output that you want a few things i would add if this were me as i would say
+keep it under 500 characters or whatever things like that depending on what you want but this is
+how i make my system messages it's a lot of just back and forth testing testing testing
+I'll put it into the story agent and I'll actually make a new node right now
+so that we can test the result of this okay so I've got my agent here with the
+chat model so let's just put in our system message delete that paste that in
+there go to expression so we can open it up now we'll just say write me a prompt
+that's what we asked of it give that a shot
+there we go now if we go to
+I'm not sure why it's in this
+why is it in that specific let's try something hold on data transformation edit fields
+bring this in
+so as you can see let's say we didn't want this right it's it's in a bunch of different
+um it's not one single prompt so what I would do is I would go in and I would say keep
+keep the entire format
+following this example and then again I would take that successful example
+based on what I want and put it in here
+it should maintain this structure
+in one paragraph
+now let's try again
+see there you go that's exactly what we need
+so now we can actually use this more as a prompt for vo3 and it's in the structure that
+we actually need for vo3 to work so it's a lot of just back and forth right testing
+things making sure it works and just
+critiquing it until it's exactly what you need and let's say you've made a few like human changes
+like this you can copy this paste it back into chat gpt and say add this or fix this and then
+it's just back and forth until you get the output that you want so that is how to use
+reverse engineering to get system prompts for your AI agents

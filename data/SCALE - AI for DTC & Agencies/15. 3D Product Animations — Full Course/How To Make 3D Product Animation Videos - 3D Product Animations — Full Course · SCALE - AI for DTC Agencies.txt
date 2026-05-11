@@ -1,0 +1,196 @@
+# language=en
+# probability=0.9995
+
+Hey, so in this video, I want to walk you through step-by-step, how you can create these 3d product
+animation videos. So first let me play you an example.
+All right. So there is an example I made with a Ridge wallet here. It took me maybe 20 minutes
+end to end. So we're going to be using Higgs field to generate the images and the video.
+It's all right. If you don't have Higgs field, you can actually accomplish this
+just with Gemini. And then, as you can see, I have a couple of clips that I generated
+and pulled into CapCut. And then for this final version, I just use two of these clips.
+Now, in terms of use cases, I can think of two off the top of my head. Number one,
+you could potentially,
+test this in an ad on Facebook to see how it performs. And then number two, I would experiment
+putting these little animations on your Shopify store on the product pages itself. So again,
+I'm going to do this tutorial using Higgs field, and I'm not sponsored by Higgs field. One of the
+few people who does not take money to promote Higgs field, but I do have a paid account.
+I have a paid annual account. So I'm going to make use of that account. But again,
+you can do this in an ad on Facebook to see how it performs. And then number two,
+you can recreate this just in Gemini because we're using only Google tools. We're going to use
+Nano Banana Pro, and we're going to use Google VO3. Now, what you want to get started is a high
+quality image of one of your products that you want to test this out on. So as you saw in my
+example, I used this Ridge wallet, right? And so this is the image that I'm going to use when we're
+generating video. So I'm going to use this image, and I'm going to use this image, and I'm going to
+create these three variations of these images in Nano banana. So the first step is we're going to
+create kind of the, the hero base image. So we're going to convert that Shopify image of the Ridge
+wallet into kind of a high end commercial studio shot. And so what this is going to do, it's going
+to establish the lighting and the texture that must remain consistent throughout the animation
+video. So inside of Higgs field, what I'm going to do is I'm going to go to image. And just as an
+aside, I'm going to go to image and I'm going to go to image. And I'm going to go to image and I'm
+What I do like about Higgs field is that we have access to all models, all image models, all video models inside of one account.
+But anyway, I'm going to go to nano banana pro, and you can see some of the images that I was generating when I was filming this video.
+Now I'm going to clear out everything in here.
+Now I'm going to go back to Shopify and the Ridge website, and this is again, my raw image.
+So I'm going to copy this image to my clipboard.
+I'm going to come back to Higgs field and paste my image in, right?
+So this is my reference image.
+Now I'm going to take a prompt and I'm going to paste it in the box here and I'll read the prompt.
+And by the way, I will include an SOP below this video that includes the prompts.
+And so if I were just to zoom in for a second, what I'm saying here is a premium commercial closeup of a matte yellow Ridge wall.
+So you want to actually describe your product there.
+It is resting on a dark carbon fiber table.
+Use sharp studio lighting to catch the edges of the black screws.
+And the powder coated texture 8k resolution photo realistic.
+So this is my prompt, obviously for this product, yours is going to have to be more specific to your product.
+So if you're getting stuck on the details, you could always take this prompt, plug it into an LLM, attach the image of your product and say, Hey, please adjust this prompt for my product.
+But what I'm going to do in Higgs field is just click on generate.
+And again, another reason that I do like Higgs field is because this will generate for me four images at a time.
+So I'm quickly able to look through different variations of the output to find one that I like.
+And I can also keep generating, right?
+If I wanted to generate four more while these are still going, I could generate four more.
+All right.
+So you can see the results from nano banana and these top four images right here.
+And I have to say, these look really good.
+I'm going to pick.
+One of these, I think the second one is probably the best in terms of what I'm looking for.
+It's lay flat.
+It's zoomed in a little bit better than this third and fourth image.
+And I just kind of like this one overall.
+So your goal here is to kind of pick the best image in terms of how it looks.
+And again, you can keep generating more images if you want.
+So what I'm going to do is open this up and I'm going to copy this.
+To my.
+Clipboard because this is going to be my new reference image for the second step.
+All right.
+So I'm still in Higgs field.
+I'm still in nano banana.
+I need to create the second and last image.
+So this is going to be the end image in Google VO three.
+So I can X out of that original reference image from the website.
+I don't want that.
+I don't want that white background.
+I can clear the prompts here as well.
+So what I'm going to do is paste in.
+That new.
+Image.
+All right.
+So that image is now loaded in as the reference image in nano banana.
+So I'm going to paste in a new prompt here.
+And again, let me zoom in a little bit so you can definitely see it.
+So it's a technical exploded view of the wallet.
+The metal face plate is hovering above the chassis and the screws are floating in mid air at glowing blue,
+holographic lines around the parts to give it a high tech anti-gravity look again, with.
+Your product.
+Obviously you're going to have to customize this prompt again.
+I would just take this as the template, upload your image, ask an LLM to recreate the prompt for you, but we have our prompt loaded in.
+I'm going to click on generate.
+And again, Higgs field is going to give me four variations.
+All right.
+So you can see the results that we have up here.
+We have our blue lines.
+Now we have to pick again, kind of the best one.
+And this is always in the eye of the beholder.
+I kind of like the.
+Second one and the third one.
+I probably like the third one, the best.
+So what I'm going to do is download this to my desktop and I've already downloaded this one as well.
+So this image right here is going to be the end frame in Google VO three.
+So now up to this point, we have our starting reference image and we have our ending reference image.
+So now we're going to hop into Google VO three and generate the video.
+All right.
+So inside of Higgs field, I'm going to hover over video.
+And then again, all of these models that you have at your fingertips, I'm going to go to Google VO 3.1.
+At the time of this recording, you can see I've tested this, uh, with the Ridge wallet.
+I was trying it out with some shoes.
+I was trying it out with a, a pan and a Jones road pencil here.
+So I've been testing this quite a bit, but anyway, the Google VO three UI is actually in this left-hand corner.
+So again, I'm going to clear out my previous generations by X-ing out of those.
+Images and I'm just going to add my new start frame and end frames.
+The ones that we generated in this video.
+So while those images are uploading, I'm going to add my prompt here and it's going to say the wallet components mechanically separate and float upwards.
+The motion is smooth and linear.
+The camera slowly pulls back to reveal the floating parts.
+Now in Higgs field there, you have some options here in terms of the.
+Prompts that you can't really tell that it's even here, but you can ask his Higgs field to enhance your prompt and we can test this with two different variations.
+One with the enhancement on one with it off, and then you've got the quality settings, the, the aspect ratio and the duration.
+I'm going to leave these as is.
+You can play with those if you want to.
+So I'm going to generate one video with the, the prompt enhancement off, and then just to test it.
+To be.
+Honest, let's just do another one.
+So let's generate two variations here.
+Again, these are the ones that I was doing earlier, but let's see how these two come out when they finish.
+All right.
+I actually ended up generating a third one here.
+So we've got these three are the ones that we just did.
+We can take a look at these.
+I think that one's pretty good.
+Let's look at the second one.
+So this was the enhanced prompt.
+And then the third one, let's look at this one.
+All right, that one's actually pretty good too.
+And then the third one, let's look at this one.
+Pretty good.
+Uh, of course we could keep iterating.
+We could iterate on the prompt.
+We could iterate on the image.
+We could try to have it kind of do different things, but for the purposes of this video, I think this is pretty good.
+So what I did to finish mine up is I brought it into CapCut or your favorite video editor, so we can do that step as well.
+And I'll just show you how I put it together.
+All right.
+So I'm inside a CapCut and I've got those two first clips.
+Now you could do this with one clip.
+You could combine two clips.
+The video that I showed was two clips combined.
+It was sped up in one of them was actually in reverse speed.
+So let me show you.
+So let me show you what I mean by that.
+So let's just drag the first one onto the canvas.
+And the first thing that I like to do is cut out any dead motion or maybe not dead motion, but dead video, right?
+So VO three, sometimes you'll get like nothing at the beginning or nothing at the end.
+So right, like that right there.
+And the sound is just starting.
+So this is kind of like dead.
+So I'm just going to cut that out and then let's just see if there's anything at the end.
+It's kind of like.
+Dead.
+No, that's good.
+Right?
+So that one's good.
+And then if we want to combine the second one, again, what I would do is drag that on.
+And what I did in my demo, just to kind of play around with this is I did reverse the speed.
+So instead of CapCut, and by the way, I'm not a video editing expert by any stretch of the imagination, there is this option right over here.
+I don't even know what this icon is, but if you hover over it, make sure that your clip.
+Is selected.
+So I'm going to select the second clip.
+And again, what it's going to do is play it in reverse.
+It kind of has this cool effect.
+So I've got that clip selected.
+I'm going to go back here and click on reverse and you can see the CapCut is going to reverse the clip, right?
+It's going to play it backwards.
+So let's take a look at what that looks like.
+And again, delete or remove any kind of dead space in the video.
+So now it's, it's moving right from the start.
+So we'll leave that in.
+Now there's definitely dead space at the end.
+So let's catch that like that.
+So we can cut out that kind of one second right there.
+So I clipped that.
+And then the next thing I did, you know, just for, I don't know, making it a little bit more dynamic is I sped up the video.
+So this is at one speed.
+I think it's a little slow, so I'm going to just select both clips here, come up the speed.
+And I went at 1.5 X in this speed box.
+Here.
+So I'm going to type in 1.5 and return, and you can see it's going to speed up the video from 15 seconds to about nine seconds.
+So now if we play this and by the way, I didn't mention this, like the Ridge on there looks amazing.
+That little textured part of the wallet looks amazing as well.
+So let's see what this looks like.
+All right.
+I think that's pretty cool.
+I think this is kind of like a base level skillset that you guys can learn and then take it and run from here.
+I do wish maybe we had prompted the wallet to kind of turn a little bit from left to right or right to left.
+Cause it's kind of just in that same position.
+But again, I wanted this to be an efficient tutorial just to show you the workflow, right?
+The process itself.
+And then you can take the prompts and.
+And have it do whatever you're trying to do.

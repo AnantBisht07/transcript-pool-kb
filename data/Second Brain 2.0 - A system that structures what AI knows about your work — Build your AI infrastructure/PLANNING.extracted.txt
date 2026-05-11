@@ -1,0 +1,44 @@
+# processor=native_text
+# source_kind=document
+
+# Your Name's Second Brain — Architecture & Planning
+
+## Overview
+
+This repository is a personal AI-powered productivity system built on Claude Code. It uses context engineering principles to make AI assistance compound over time.
+
+## Architecture
+
+```
+CLAUDE.md (entry point)
+├── .claude/skills/    → Slash skills for repeatable workflows
+├── .claude/agents/    → Specialized AI agents with scoped tools
+├── .claude/hooks/     → Safety guardrails (branch protection, tracking)
+├── .claude/rules/     → Auto-loaded context rules by file pattern
+├── .claude/docs/      → Deep dive documentation
+├── memory/            → Persistent knowledge (profiles, workflows, style)
+├── experiences/       → Past work examples and learnings
+├── brain-health/      → Growth metrics and tracking
+└── plans/             → Task and project planning templates
+```
+
+## Design Principles
+
+1. **Memory-first** — Always check existing knowledge before creating new content
+2. **Progressive disclosure** — CLAUDE.md links to deeper docs, not everything inline
+3. **Compound learning** — Each completed task teaches the system something new
+4. **Guardrails over trust** — Hooks enforce safety; don't rely on AI judgment alone
+5. **Least privilege** — Agents only get the tools they need
+
+## Growth Path
+
+| Phase | Focus | Timeline |
+|-------|-------|----------|
+| Week 1 | Run `/overview`, try primary workflow, save first patterns | Days 1-7 |
+| Week 2-4 | Build memory depth, establish daily rhythm | Days 8-30 |
+| Month 2-3 | Refine skills, add custom agents, optimize workflows | Days 31-90 |
+| Month 4+ | Compound returns — system anticipates needs | Day 91+ |
+
+## Current Goals
+
+See `CLAUDE.md` → Vision & Goals section for active objectives.

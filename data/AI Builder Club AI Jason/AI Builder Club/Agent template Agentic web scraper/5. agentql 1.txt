@@ -1,0 +1,110 @@
+# language=en
+# probability=0.9990
+
+So to get started, we can open a project folder in Cursor,
+and then in Terminal, we can do pip install agentql
+to install their Python SDK.
+And after that, we can do agentql initiate.
+So this will set up the agentql project in this folder
+and allow you to put in the agentql API key.
+So to get the API key, you can go to agentql
+and create a new API and just copy this over and paste in.
+And you can just click Enter.
+And the first time, it will ask you whether you want to download an example script.
+And I'm going to give a yes and give a demo
+because it is a pretty cool example, actually.
+So you can see an example script has been downloaded.
+Let's try to run this to get a feel about how does this package work,
+and then we'll dive into code later.
+So I will do python example script.py.
+So you can see it automatically opened a browser
+and goes to a URL called scriptme.liveshop,
+which has a bunch of other kinds.
+It's not a product like normal e-commerce.
+And on the top right corner, you can see it automatically typing the search query,
+which is phish, return the result.
+And below that, you can see it return all the elements that it found
+and then dive into a specific product detail page.
+And the script result will be displaying here at the bottom.
+So this is the agentql demo.
+It basically allows you to build some browser automation
+that is able to simulate the interaction with the browser to script data.
+So what agentql really provides is a way to accurately,
+get the DOM element that we should be interact with.
+So in the demo earlier, it will be able to identify where is the search box for the product.
+It also be able to identify all the UI elements on the webpage
+that represent product information.
+And traditionally, the actual interaction with browser,
+we already have a package like playwright or selenium,
+which are initially designed for QA that is able to simulate real human interaction with the browser.
+But the hard part is always allocate the DOM element to interact with accurately
+because each website structure is different.
+You might have a lot of data.
+You might have a lot of data.
+You might have some web page that has really messy code or have multiple different search box.
+Each one of them looks similar, but it's for different purpose.
+And agentql is basically the framework that going to solve that part of problem,
+which accurately locate the right element.
+So if I go back to the example code, you can see that firstly, we're
+define the URL that we want to script, which is this simple e-commerce website.
+Then you can define different search query.
+And this is syntax that agentql allow you to define.
+So we want to firstly find the search box so you can just create
+one thing called search box and then create a JSON string typing the name of the item called
+search product box with this prompt agentql is able to return the most likely search box for the
+products.
+And then you can also define a product data query.
+This basically means we want to find all the product data and you can see the structure here
+looks something like this.
+It will have the currency of the product they're selling, which in this case looks like the Europe.
+You can also define an array by putting this array symbol to represent that we want to get a list of
+products and for each product we want to get, we want to get a name and price.
+So those are some ways that you can prompt agentql to gather right DOM element.
+On the other hand, they also support natural language as well.
+You can just pass in a text button to display quillfish page.
+This is really interesting because now we can have an agent that is smart enough to break down into different
+search query based on the webpage and then prompt agentql to gather right elements back step by step.
+But most likely you can also build a very determined.
+Yeah.
+Stick workflow.
+So in here we'll create a play right session.
+We'll firstly get the browser to go to a specific URL that we defined earlier.
+Then we will run this function to extract the product data.
+If we go to this specific function, you can see that it will firstly try to gather elements of search box.
+Then it will try to simulate the browser interaction response.
+The search product box will basically be the UI element of a search box that it returned and then type search
+keyword and wait for 200 milliseconds.
+And after that, we're going to simulate.
+A keyboard interaction of press enter to go to a search query.
+And this is what we saw at the beginning where it will go to this URL and allocate the search box at top right corner,
+typing the keyword and goes to search page.
+After it goes to the actual product list page, it will return data, which is a list of DOM elements that represent
+the product data information.
+After we get a part of data information, it will also run this function called add quillfish to cart, which is something
+defined here.
+And again, it's very similar.
+You have.
+A quillfish page button by doing page dot get by prompt using the natural language prompt that we defined above here.
+If this button exists, then we will click on that.
+You can set some weight interactions so that the browser will load the full content.
+You can continue to build this out by adding, let's say a add to cart button.
+So we can basically add this add to cart button page dot get by prompt button to add product to the cart.
+Uh, and then if this button does exist, then we're going to simulate the click interaction.
+Uh, and wait for some time so that we can see the result.
+So now it goes to the product page and it's going to click on the quillfish and there is a add basket to see if it does click on that.
+Cool.
+So now it does add the product to the basket and complete the workflow.
+So this is how the agent QL works.
+And as you can see, it is going to be super powerful for you to build a scripting job or web browser automation.
+So now let's dive into the agent QL kind of syntax.
+The most basic one.
+You can just create.
+A JSON string like this type, give it a name of the UI elements you want to get on the other hand, you can add this array symbol to communicate that this element is going to be an array.
+You can wrap things together as well to get, let's say product information.
+You can combine them together as well for some bookseller website.
+You might want to get author data burst as well as list of book titles that this also have ever created.
+And on the other hand, you can also nesting multiple different structure together to communicate more clearly, which specific part.
+Of the information you want to get.
+For example, if you just put social media link in one website might have multiple different social media link, but what we want to get is let's say official social media link, which normally position at either footer or header.
+Then you can wrap things together like this on the other hand, you can also add a description to be more explicit by wrapping it under this parenthesis.
+This is everything you need to know about agent QS.

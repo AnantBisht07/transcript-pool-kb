@@ -1,0 +1,56 @@
+# language=en
+# probability=0.9990
+
+All right, so this is going to be a basic LLM chain node.
+This is something that you'll find in N8N, and it's very similar to something like Message
+a Model, where you're basically just reaching out to a large language model and essentially
+asking for a completion based on some AI model that you're using, like ChatGPT, for example,
+which is what I have it hooked up to right here.
+These nodes are not inherently very useful, but they're useful when there's specific use
+cases.
+And I know that might not make sense.
+Let me explain kind of what I mean by that.
+And essentially, I've kind of built this little example workflow right here.
+And this is using a basic LLM chain node.
+As you can see, I've renamed it to be Summarize Articles.
+And then if you look inside of here, we have a user prompt that it's using because we switched
+it from Connected Chat Trigger Node down to just Define Below.
+And then we gave it a very simple prompt for it to follow, where it pulls JSON articles
+based on this HTTP request.
+And those JSON articles are from real news articles that it's basically giving me a summary
+of each of them and kind of telling me what I need to know about them and what's important.
+And now, the reason you would use this instead of, let's just say, a Message a Model, right?
+Because if we wanted to, realistically, I could show you guys right here, we could just
+pull out a quick little Message a Model, and it essentially looks the same, you would
+think.
+But the actual function...
+The functionality of this is going to be much, much different.
+And there's a couple of reasons for that.
+Inside of these basic LLM chain nodes, one of the things that they can do is that they
+have the ability to retain memory, which is a big deal, considering the fact that
+a basic Message Model request can't actually do that.
+It can't really retain context.
+It can't really remember things that you talked about in the previous parts.
+And basically, what that does or what that means is that this makes the workflow much
+more intelligent and much more...
+I guess, high-quality, for lack of a better term.
+It gives the ability for people to, let's say, as we run this automation, right?
+Because it's basically doing a summarization of news articles.
+Essentially, what it does is that it gives the ability for us to remember previous news
+article summarizations that we've done.
+And in this example, we have this, as you can see, daily workflow trigger.
+We're at 9 a.m. every day.
+This will trigger and send us specifically the summarization of the news article.
+these articles and it will do new articles every day and by having a basic llm chain instead of
+just the message of the model this will make sure that it doesn't repeat articles it doesn't give
+old info that it's already given to us before it will intelligently look for news that's been
+posted within a day or two so that way we are getting fresh news and uh you know pulling from
+older context source or pulling from older articles that we don't care about anymore
+in a nutshell is really what a basic llm chain node is that you can get really creative with
+these and really come up with all kinds of ways to implement this into your workflows i would love to
+hear what you guys are doing inside of the community with these and also we have a ton of
+these in various workflows that we built before so now that you kind of watch this video hopefully
+it makes a little bit more sense for the reason we would want to use a basic llm chain node versus
+just a
+message model node once again if you guys have any questions post them in the community or dm me
+personally

@@ -1,0 +1,408 @@
+# language=zh
+# probability=0.9438
+
+好,我们做到chatbox的frontend之后
+我们之前用frontend
+在frontend叫API
+我们试了一个backend的版本
+就是没有layout的
+是纯粹在backend做的
+我们前几个影片
+应该给了一些旧的影片给你们看
+就是如何在这部电脑里安装Node.js
+和什么是Node.js
+其实就是一个backend的language
+可以在你的电脑或伺服器上运行
+应该看完那段影片
+你已经安装了Node.js了
+我们的电脑就直接可以运行Node.js了
+今天我们想你开一个新的folder
+可能我叫chatapp-b
+就是chatapp
+但是一个backend的版本
+我们打开project
+然后我们就可以选择
+选择我们这个folder
+接下来我们打开
+打开之后
+我们可以看看我们今天的probe
+这个probe就是说
+做一个Node.js的script
+就是这些backend用Node.js写
+最简单就是叫它做一个Node.js script
+这个file名其实是会.js的
+一会儿你就会看到
+标题是chat with AI
+它是一个简单的chatbox
+用OpenRouter API
+用这个model
+Document是attach了给你
+API of the OpenRouter
+是store in environmental variable
+这个很重要
+我们之前就说
+我们frontend写的那个是不安全
+因为那个直接就将API的key
+就摆在一个program那里
+而且那个frontend的program
+其实是user会看到的
+所以那些人就变相看到你的密码
+在backend里
+其实那些program就不会被人看到的
+那些backend的program是在你的server里行
+它就不会被user看到的
+但是呢
+如果我们直接将OpenRouter的key
+摆在我们那段program里
+其实都不是说非常安全
+为什么呢
+因为可能你那段software
+是由很多不同的programmer去管理
+有时候那些programmer
+会看到你的password
+或者是
+就是万一不小心你这段code
+泄漏了出去
+那些人就知道是password
+所以其实一个安全的做法
+我们原来会在backend那里
+做一个叫environmental variable
+通常是.env的file
+这个file就安装了整个software的密码
+就是你可能
+这个software用不同的API
+那些密码就摆在这里
+那我们一会就会看到
+这个做法
+这个就是你写backend script
+如果你写大一点的software
+都会经常都会看到的
+写一些很简单的script
+其实没什么所谓
+你自己用的话
+但是我们都用回
+这个良好的practice
+那些user呢
+就是可以在console里打一个program
+然后它会展示一个response
+如果是最简单的new js的script
+其实所有的script
+行出来的东西
+都是在console里行的
+如果mac机就是terminal
+如果window机就是cmd command line
+那就没有界面
+就这样在cmd line里
+落cmd就行
+那如果你是做一些简单的script
+或者可能
+我们迟些有些project
+这个course有些project
+都是automate
+就是自动化你的工作流程
+那些不是很需要界面
+只是需要它的算力和智力的话
+这些script就非常之好
+好了
+那我们就是这样
+那做这个之前呢
+又是
+其实我要将
+一开始这个document这个folder
+就是上一个project
+frontend check
+我先把这个document
+放下来先
+因为它都是用open router写的
+那我放下来之后
+你见到
+这个画面左手边
+这里就可以有
+这个document这个file了
+OK
+那我就可以add了它
+下来
+就是我叫它
+用这个document这个file
+有时load不到呢
+你按它一下
+就load到了
+跟着之后呢
+就将这段prome放下来
+是
+就直接叫它做得了
+写一个新的script
+行不行
+那我们用
+送net3.7
+agent mode
+send
+好
+那写完之后
+我们就应该
+这段script没问题
+我们就做一个environmental variable
+这个.js就是它主要的一个script
+然后呢
+就有一个file叫package.json的
+对了
+这个呢
+我转头说是什么来的
+然后readme呢
+这个是
+其实没什么所谓的要不要都
+就是呢
+它做一个这一个段code的介绍
+我一下accept了
+对了
+那我们看一看它的script
+都是
+都是这个script来的
+写的script来的
+environmental variable
+那这里呢
+就放我的API key
+是吧
+那我就找回我的API key了
+那
+摆出一条API key之后呢
+我们save了它
+save完之后呢
+就我讲一下这一堆东西
+有些什么先
+对了
+这个package.json是什么来的呢
+那原来我们用这些backend语言写
+尤其是用newjs
+那它可能会用到很多的
+library或者dependency
+它可能需要你
+某一些的
+就是可能以前有些人写过某些东西
+它要用它的东西
+那它就会写得快一点
+例如
+例如呢
+其实它如果要用environmental variable
+就要用一个dependency
+叫.env
+那如果它要
+就是做一些API call
+它可以用一个asus的dependency
+那其实你知道有一个这样的file
+就可以了
+package.json
+ok
+那它会list了
+那些dependency
+那这些是一个json的file来的
+是的
+就是java script object
+就是如果你之前听到的high level concept
+那就是通常一些string object
+那这个就是dependency
+这个就是其实那个version来的
+这个dependency的version
+那用这些java script呢
+怎么用的呢
+就是怎么run这些script呢
+那其实呢
+run之前呢
+还有一个东西
+就是你要安装所有dependency
+那怎么安装呢
+那有两个方法
+那我们讲了最原始的方法先
+那其实呢
+最原始的方法呢
+就是开了你们的terminal
+那如果是mac机就按terminal
+如果用window机呢
+就是按cmd
+那你应该
+我们之前有一课
+就是学了一些简单的terminal指令
+cmd指令
+那应该一样的
+那我就要找回我们现在的file在哪
+那可以ls
+显示了全部的folder或者file
+那我们cd进去openfolder
+进去
+那我们进了openfolder
+进了这个document的folder之后呢
+我们又ls看一下
+那我也是进回我们现在的project而已
+好了
+进去之后呢
+我们因为这个app呢
+没第一次用
+什么都没安装的
+其实要安装所有dependency的
+那所以我们每一次
+就是如果只行一次就可以了
+就是如果这个app是新写的
+那我们呢
+或者有些新的dependency
+安装了进去
+我们会怎样呢
+我们会行npm install
+跟着这个package.json
+安装所有dependency先
+那安装完这个npm install
+你会见到
+这里会多了一个nootmodels的file
+那这个file就不用理
+这个好多东西
+就是如果你
+按进去你的folder
+你会见到nootmodels这个folder
+就是其实它安装所有dependency
+那就不用理
+那然后呢
+我们怎样呢
+我们可以试一下
+run这个script
+那我怎样行这个script呢
+在nootjs我们就写noot
+然后打个file名
+chat with ai.js
+那它就叫你打一个问题
+我就打hi
+ai is thinking
+它说hello
+how can i assist you today
+我试下叫它
+plan me 3 days trip in thailand
+按enter
+成功的行不行
+那其实它就call到这个API
+然后就教到你
+就是你问了一个问题
+它就response你行不行
+那这个很好
+我们现在都懂得做backend了
+backend就是其实
+用nootjs
+那如果有新的package
+就行npm install
+那其实呢
+你写的时候它都会教你
+它就行npm install
+在environmental variable
+转回那个API key
+接着呢
+行npm start
+其实呢
+这个可以行这个
+或者好像我这样行
+noot
+接着这个file
+即是例如我要run
+用nootjs run这个file
+就noot chat with ai.js
+那这个npm start
+只不过它是一个快捷键
+其实呢
+你去package.json
+你见到script
+start
+就noot chat with ai.js
+其实它就整了一个快捷键
+叫npm
+start
+就会行这一句
+其实和我那句一样
+行不行
+那这里想说多一点点
+就是呢
+其实这个terminal
+你之前
+如果你完了
+你完了
+我就是想关掉它
+我们可以按ctrl c
+就跳出来
+跳出来这个folder
+那除了可以直接在
+这个terminal
+做那些command的指令之外
+我们还可以怎样呢
+我们可以在cursor里
+按terminal
+new terminal
+那这里呢
+其实它就直接
+open folder
+进去了你这个folder里
+是吧
+那你在这里直接走
+noot chat with ai.js
+都可以的
+行不行
+一样而已
+然后你又按ctrl c
+关掉它
+在这里走呢
+就怎样呢
+你就不用直接开多个这个
+之后呢
+就再要不断cd cd
+进去
+那这里走
+还有一个好处就是
+它
+你写program写agent mode
+其实它可以直接看到
+你这个terminal的output的
+所以它可以帮你check
+有没有bug
+然后有bug就自动fix
+那就很舒服的
+所以我们之后呢
+就可能会在这里走的
+很多东西
+那这里走
+唯一一个不好处就是呢
+就是这个位置
+那个mon太低了
+那有时候
+你如果很多东西的
+你开个大screen
+就是look得舒服点
+还有可以copy and paste
+copy得舒服点
+但是呢
+我们有时候会在这里直接走
+或者在这个terminal直接走
+行不行
+那其实就很简单
+我呢
+我就是想给你feel一下
+用backend写的方法
+那就是这段code
+现在因为你部机
+装了node js
+这个的program language
+那其实这一段script
+就是在你部电脑的node js
+那如果你是做一些server
+其实node js可以做server
+可以写一些很复杂的logic
+那这一段东西呢
+这一段东西呢
+这一件东西呢
+整个就是deploy了
+在你的server里面走
+是吧
+那些user就看不到
+里面的program
+行不行
+那这个就是
+其实最主要就是backend
+和frontend的分别
+frontend就是那个layout
+然后真正的logic
+我们呢
+全部就在backend里面做
+行不行

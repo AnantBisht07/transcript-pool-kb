@@ -1,0 +1,35 @@
+# processor=native_text
+# source_kind=document
+# content_mode=structured
+
+line 001: # Your Name's Second Brain — Architecture & Planning
+line 003: ## Overview
+line 005: This repository is a personal AI-powered productivity system built on Claude Code. It uses context engineering principles to make AI assistance compound over time.
+line 007: ## Architecture
+line 009: ```
+line 010: CLAUDE.md (entry point)
+line 011: ├── .claude/skills/    → Slash skills for repeatable workflows
+line 012: ├── .claude/agents/    → Specialized AI agents with scoped tools
+line 013: ├── .claude/hooks/     → Safety guardrails (branch protection, tracking)
+line 014: ├── .claude/rules/     → Auto-loaded context rules by file pattern
+line 015: ├── .claude/docs/      → Deep dive documentation
+line 016: ├── memory/            → Persistent knowledge (profiles, workflows, style)
+line 017: ├── experiences/       → Past work examples and learnings
+line 018: ├── brain-health/      → Growth metrics and tracking
+line 019: └── plans/             → Task and project planning templates
+line 020: ```
+line 022: ## Design Principles
+line 024: 1. **Memory-first** — Always check existing knowledge before creating new content
+line 025: 2. **Progressive disclosure** — CLAUDE.md links to deeper docs, not everything inline
+line 026: 3. **Compound learning** — Each completed task teaches the system something new
+line 027: 4. **Guardrails over trust** — Hooks enforce safety; don't rely on AI judgment alone
+line 028: 5. **Least privilege** — Agents only get the tools they need
+line 030: ## Growth Path
+line 032: | Phase | Focus | Timeline |
+line 033: |-------|-------|----------|
+line 034: | Week 1 | Run `/overview`, try primary workflow, save first patterns | Days 1-7 |
+line 035: | Week 2-4 | Build memory depth, establish daily rhythm | Days 8-30 |
+line 036: | Month 2-3 | Refine skills, add custom agents, optimize workflows | Days 31-90 |
+line 037: | Month 4+ | Compound returns — system anticipates needs | Day 91+ |
+line 039: ## Current Goals
+line 041: See `CLAUDE.md` → Vision & Goals section for active objectives.

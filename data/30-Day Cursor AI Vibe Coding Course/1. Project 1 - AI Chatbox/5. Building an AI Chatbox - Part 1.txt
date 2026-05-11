@@ -1,0 +1,291 @@
+# language=zh
+# probability=0.9897
+
+好了,事不宜迟,我们开始整理我们的第一个app
+我想你随便在desktop也好,在document也好,随便开一个folder
+就是这个folder,我暂时叫view demo,你可以叫什么都可以
+进去是空的,这个folder就会安装我们今次这个课程全部做的所有东西
+我们开了这个view folder,我们今天就整第一个项目叫simple check app
+我就整一个新的folder,就叫simple check app
+OK,因为简单点,我尽量不打那么多空格,因为我们这个cursor要load出来
+我们开了这个cursor,我们这里按open project一开始
+然后你就选择你的folder,例如我现在的folder是view demo
+的check app这里
+我们打开这个folder,我们就大致上你会看到有一个这样的画面
+这个可以counter了,这个是AI check box
+这个位置其实代表你开了这个folder,如果我在里面加一些新的档案
+例如我在这里write new file新增档案,我可以加一个file叫index.html
+可能你不知道什么是html
+我们不要紧,总之我们现在就是在这个folder里面加一个新的档案,index.html
+OK,好了,那加了,那我们迟些会讲什么是html,其实是一种编程语言而已
+那我们呢,加了一个新的档案,我们就试一下一起按command加L或者control加L
+那这里呢,command加L或者control加L
+就会弹出一个AI check box出来,那这里呢,你就可以和AI去谈论
+那这次呢,我们就用我们第一个Poem,第一个Poem呢,我就给了你,就是有一堆Poem list的
+那就copy第一个Poem,那我们很快看一下这个Poem
+那我们做一个很简单的一页的html,用view 3 framework
+那这些你看不明白的,try to win CSS,看不明白不要紧,不要理着
+总之我现在做一个一页的东西,它的title是check with AI
+它是一个check box来的,那我们会用open router API
+用其中一个model,就是这个,那用一个long streaming mode
+那什么是streaming mode和long streaming mode呢
+那其实就是呢,你见你的check box,有时你去check gpt
+打一些问题,它返回来的时候,它是逐只字这样弹出来的嘛
+那些就是streaming mode了
+不需要那么fancy,long streaming mode都可以了
+那那个documentation open router is attached
+那API呢,就是hardcode in a variable
+那我给一个很清晰的指示它,做一个check box出来
+那这里呢,我们要做到一样东西,就是什么呢
+就是我们要去open router这里
+那首先呢,我们就open router这里,我们就去model这里
+那我想将这个Poem pricing,调到它不用钱的
+因为呢,我们想不用钱做着先
+那你见不用钱做呢,有不同的model可以用啦
+那通常都是一些open source的model来的
+那就未必是最厉害的model
+那我们今次呢,其实我们如果简单的话呢
+我们可以用V3这个model,Deep Seat V3
+其实这个刚刚新出的,3月24日新出,它不用钱
+那我们试一下它啦,用这个model做啦,是吧?
+那我们就叫open router用这个model做
+那我们可以copy这个open router啦
+那Poem呢,我都做一转先
+我们不用,不用这个啦,我们用这个,是吧
+用这个的model,是吧
+那纯粹,为什么用这个呢?
+因为是open source,不用钱,个performance最好的model
+我们一会儿会讲不同model的performance啦
+其实呢,如果你不喜欢Deep Seat的话呢
+你可以用其他的,你可以用Meta啦
+就是一样的,就是Lama 3.5,但是就差一点啦
+因为它很久没更新啦
+那还有一样东西就是呢,因为AI呢,其实呢
+是未必会写的,未必会写open router的东西的
+因为呢,你知道AI呢,其实他们的training days是cut off了的
+那我们迟点会讲AI这个model是怎样去做训练回来的啦
+因为AI的训练呢,它会有一个阶段叫做pre-training啦
+就是拿网上的data去训练,那个是有一个cut off day的
+就是可能我是去到20,不知道,2014年11月,这样就完了
+所以呢,一些新的documentation呢,我们,它未必会看
+通常我们整个documentation,扔给AI的,是吧
+所以呢,我们如果按open router,按documentation,就是document啦
+然后呢,就按,它都预了你给LM friendly看的啦
+那你按full documentation,那就见到有一堆这样的东西,行不行
+那我们把这堆东西copy,我们按command a或者control a,select了它啦
+按command c或者control c copy,或者right click它copy
+是啦,那我们在那个folder里,我们right click,新增一个file
+就是doc document
+把刚才那堆东西都粘了进去
+把刚才那堆东西都粘了进去,接着呢
+这一个软件怎样用呢,最重要是看这个圆圈,有圆圈就是未save
+要save怎样,我们要么就按file,save,或者按快捷键
+command s或者control的s,是啦
+mac机就是command,window就是control,是啦
+mac机就是command的s,window就是control的s
+我们save了它,这里呢,未save,不用save,save了这里,是啦,都是这样
+我们呢,其实呢
+就在这个file里按,按command加l,弹了这句东西
+那这里呢,我们要把相应的document都放进去的,是啦
+那这个add呢,接着按files and folder
+那我们打docs,是啦,就应该找到这个document了,行不行
+是啦,我这两个file都要给它看的,虽然第一个是空的,那给它写嘛
+第二个就是那个documentation了,行不行
+那这个mode呢,这里呢,我们可以选asian mode啦
+那asian mode呢,就是它自己可以
+可以做很多东西啦
+其实我觉得asian mode和edit mode
+也差不多的,只不过,按多几个按钮
+那ask这个mode呢,就,你问话的时候就用啦
+那其实这些它,它经常转的,所以都不需要加坏
+model这里呢
+我就看你在有什么model,那如果你,没有的
+只有3.5,用3.5,call是最厉害的model,写programs的,最有用的
+最有用,如果你想最厉害的话,当然是用Quad 3.7,3.7是最好用的,还要Thinking,Thinking写得很漂亮的,我选Quad 3.7,如果你没有3.7这个option,你用3.5都可以的,3.7会厉害一点的,我就说,我们就send了,我们就整一个一页,用一堆,这堆东西我们还未明白是什么,我们等一下会再跟你说是什么来的,
+然后用这个OpenRouter的API,然后这个LongStreamMode,这个Documentation给了你了,API你和我固定在Variable里面就可以了,因为其实就不应该这样做的,正常的,只不过我很简单做一个实验示范,我按Send,因为ThinkingMode它会想很多东西的,所以就给它,刚才看那个就是那个ThoughtProcess,就是它想的东西,
+那我们就等一等,
+好了,那它搞定了,按Accept,那它都说to use这个application,你要replace回那个API key的,所以我们的API key就应该滑下来一点,你会看到,其实这个就是API key了,
+那这里我们看到第一个,我们看到写Program,
+第二个就是,如果你看到这些这样的引号,引号包住,中间这个就是我们叫String,我们叫String,行不行,就是字串,那这些字串就可以replace,行不行,
+然后这里你看到它灰了这些斜斜,在这个情况,在这个语言是Java script,我们等一下会说,这些就是其实是comment,就是它的提示,就是不会真的run这些Program,
+只不过是我写完这些Program,都加句comment,
+只不过是我写完这些Program,都加句comment,
+只不过是我写完这些Program,都加句comment,
+只不过是我写完这些Program,都加句comment,
+你就会有很多人说,诶,这个Program应该是怎样做,replace with your actual API key,
+好了,那我就试下了,我刚刚申请了API key,我把它粘上去,
+那这个Account我没有进钱,所以给你看也没所谓,
+正常这些资料不应该让人看到,因为是密码,
+那我们放进去,Cmd加s,因为原形还没save,save了,
+然后我们开回,
+我们放进去,Cmd加s,一个圆形,没save了,save了,然后我们开回,
+是否增加了index.html
+我们右击Open with Chrome
+用chrome来开
+我们一个project就做了一个checkbox出来
+我们试试会不会有
+我试试hi
+看它会不会有
+可能会load得慢一点
+因为我们是用一个免费的API
+这个它终于load到了
+然后我就说
+load得很慢
+我不知道是不是因为
+这个model实在太多人用
+为什么呢
+因为这个model是刚刚出的
+昨天出的
+还要是deep-seek
+官方都没有
+3月24
+就是刚刚昨天出的
+还要650b
+是有效的
+但是我可能太慢了
+我试试转一个简单的model
+我转它基本的v3model
+我这里search deep-seek
+这个R1
+R1是thinking model
+都可以用的
+我们用最基本这个
+我copy回这个
+copy回到我们的Poem里
+其实我们可以直接改的
+其实这里是deep-seek
+其实我们等下会和你很快
+go through deep-seek
+但是如果你load了一点
+的话
+你看到它选这个model
+就是用这个
+又是两个引号框着
+我把两个引号框着的位置
+删了它
+贴上去
+deep-seek
+3
+save了它
+昨晚的save了它
+这些小小的东西
+你要自己懂得改的
+因为虽然我们不是很会写program
+但是这些这么简单的东西
+你叫AI改都可以
+但是就很笨拙
+这么简单的东西
+自己小小的东西改
+改完之后
+我们可以回到
+我们这里refresh它
+refresh就一是按这个按钮
+一是按command加LR
+一是按control加LR
+我试一下行不行
+就有个bug
+我按嗨它就没什么出的
+我叫AI fix
+change the model to
+when I say hi
+the chat box
+show mp reply
+其实我就把我的bug写出来
+是
+这个我就mark回来
+在follow up里
+你们呢
+都可以跟到
+但是其实就
+好了
+它现在就给了一堆东西
+我按accept
+我按accept
+它又给回v3这个model
+什么呀
+它就说
+又change回头
+我跟它说
+I want to use
+就是我说
+I want to use这个model
+就是它又没听话
+用回这个就应该OK
+它用的
+加了debutting code的先
+我按accept
+accept完之后呢
+我们refresh一次
+试一试它
+是不是OK
+OK了
+How are you
+它就说I receive
+我呢
+现在都有些问题
+那我就将这些问题
+就这样贴下去了
+copy贴下去
+等它去fix
+OK了
+它fix到的
+这些小问题来的
+好了
+那我又accept它
+accept它就自己save了
+那我们呢
+来多一次
+How are you
+对了
+那我OK了
+好像
+Can you pay me Bangkok
+3 days trip
+OK的
+是load得慢一点
+那没办法了
+那所以呢
+就算
+你见
+我第一次做呢
+其实我第一次再做到的
+但我转了free之后
+都遇到有些问题
+那呢
+我就是遇到些什么问题
+就跟AI说
+叫它fix
+fix几次
+通常都fix到
+行不行
+我都fix了
+两三次
+那
+那
+就做到了
+那其实呢
+还不是很好
+现在呢
+就是呢
+你见到它
+这个
+那些
+出来的
+那些东西
+有些synthes
+这个叫什么
+这个叫markdownsynthes
+那其实呢
+就是我们其实
+拿来写
+写
+写block
+因为你写block
+有些标题
+有些副标题那些东西
+那我们
+很常用的
+就是叫markdownsynthes
+所以呢
+那我就叫它
+整理一下

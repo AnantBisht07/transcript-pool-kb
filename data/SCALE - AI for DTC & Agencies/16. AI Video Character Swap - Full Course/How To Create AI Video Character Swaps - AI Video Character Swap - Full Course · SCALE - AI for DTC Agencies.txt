@@ -1,0 +1,340 @@
+# language=en
+# probability=0.9995
+
+Hey what's up everyone welcome to this training on how to do an AI character swap or even an AI
+background swap. So first let me just play this video and then I'll explain kind of what we're
+doing in this video and the potential use cases for this workflow. All right so the video on the
+left is a real human AI UGC creator and it's a quick clip so let me just play this clip.
+Thanks Danielle I'm a full-time UGC creator I have been for a year I consistently make five
+figure buns just by making videos for brands so I'm going to show you exactly step by step what
+I did. All right so great video there great hook great first 12 seconds. Now I'm going to play the
+video on the right which is AI generated. Thanks Danielle I'm a full-time UGC creator I have been
+for a year I consistently make five figure buns just by making videos for
+brands so I'm going to show you exactly step by step what I did. All right so that is an AI character
+swap so you'll notice that the motion the movement like every way that she kind of moved about
+the camera even her voice inflection was very very eerily similar but instead of using you know
+this creator we have an AI swap right so we're taking a hook we're taking maybe the first 10
+seconds of the video and we're going to swap that with the second 10 seconds of the video.
+Now instead of you know refilming this with a different creator we can potentially use AI to
+create multiple variations of the beginning of this video. All right so that's probably the main
+use case we'll also talk about swapping out maybe the background for so keeping the original creator
+but putting her in a in a different environment. Okay that's what we're doing in this video
+those are the use cases so what I want to do
+is step by step show you how I created this video on the right which again is all AI. Now in order
+to get started let me just tell you what we're going to do and what we need. So number one
+you obviously need an original video or the base video that you want to swap so you guys have your
+own media collection of videos. For this one I did find a video on TikTok. To be clear I'm obviously
+not going to publish the AI version of this video. This is obviously just a video that I'm going to
+use for demo purposes. But what I did is I put this in a TikTok video downloader and I downloaded
+the the raw video without any of the captions on the top and I also clipped the first I think it
+was 12 seconds. All right because this does tend to work better and I'll show you the tool that
+we're going to use. It works better with somewhat shorter videos right. I wouldn't do this for a
+three minute video or a 10 minute video. It's better for hooks. It's better for the viewbased video.
+first 12 to 15 seconds. So anyway, I have my base video. I downloaded this. There were no captions
+on the raw video and I clipped the first 12 seconds. Now, the second thing that you're going
+to need, and I'll show you how to do this. Not only that, I'm going to give you a really cool
+Gemini gem that's going to help you with the prompt. But right, we need an AI character,
+an AI image strictly of your new creator or your new face. Okay. So you need an AI image. I'm
+going to show you how to generate these very realistic ones with a custom gem. So you can
+see I was playing around in Higgs field. By the way, you can do this in really any tool. If you
+do use Gemini, you're going to get the watermark, which is one of the reasons why I like tools like
+Higgs field or foul AI. But either way, you need an AI image of your new creator. And again,
+I'll show you how to do that. And finally, you need your foul AI account. We are going to be
+using foul AI to generate the video and then also upscale the video. So that's what you need to get
+started. All right. Again, I already have my original video. It's downloaded to my desktop.
+It's clipped to 12 seconds. So step two is what are we going to, what are we going to replace
+her with or what AI image are we going to replace her with? So I've created this custom Gemini gem,
+which is really cool. I'll show you how this works. This is going to help you come up with a prompt
+AI image or AI character. That's going to look really realistic. Now, what you want to provide
+here, and this will be linked below. Now, obviously if you want to do your own prompt, that's totally
+fine. What you want to provide here is a general description of the character, right? Like, is it a
+woman? Is it a man? How old, what race are they? And maybe where are they right? Are they in a
+bathroom? Are they in the kitchen? Are they on the beach? Okay. So let me give you an example of
+how this works, right? So I might say,
+a 35 year old Hispanic woman with long black hair, and she's standing in a modern kitchen
+by the kitchen Island. All right. So just some context again, what does the person look like?
+How old are they? What race are they? What does their hair look like? Is it a male or a female?
+Where are they right? Context on, on what you want it to be. Now, when you hit enter,
+this is going to automatically generate,
+a copy and pasteable prompt that you can plug into nano banana to get a really good,
+high quality, realistic UGC style image from nano banana. So you're not starting from scratch.
+Now, one thing I will say is that it generates this kind of like side to side.
+If you want to review this, you can copy that. You could just paste it here below.
+You could paste it into a doc wherever, but here we can see the full prompt.
+Now, the one thing to call out here,
+is this generally will default to a selfie.
+So it'll kind of have that look. If you don't want it strictly to be a selfie,
+you can change this to photo. Okay. Now again,
+you could literally run this right now in nano banana.
+You can turn on the create image tool. You'll get an image, but it will have that watermark.
+We probably don't want the watermark in the video. So I'm going to use Higgs field.
+You could use Val AI as well. So I'm going to go into Higgs field.
+You can see again,
+the generations I was doing before with all these UGC characters and look how
+realistic these images look.
+So what I'm going to do is I've got nano banana pro selected.
+I've got nine by 16 selected. This is in 2k quality.
+You could go up to 4k if you want to,
+and I'm going to generate four images at a time. That's totally up to you.
+And then I'm going to paste in my prompts. Again,
+I've changed selfie to photo. That's kind of the one called out here.
+And honestly,
+this prompt on its own is going to be really good.
+We're going to get really good quality images.
+And if you want to generate multiple variations,
+this is another reason that I like Higgs field, right?
+I can generate eight generations are really unlimited at once.
+Whereas in Gemini, you're doing one output at a time.
+So let's let these images generate and then we'll pick the best one. All right.
+So we've got some generations coming in and I even tweaked the prompt a little
+bit to remove kind of references to her,
+holding a phone. Cause I didn't want it to be full selfie,
+even though it's, you can see it's kind of trying to make it a selfie.
+So I do think a lot of these look good. They're very close up. And again,
+you can always reprompt if you want to kind of push her back.
+I do think this one looks pretty good.
+So what we're going to do now is we could upscale this by the way,
+if you wanted to, I'm not going to do that for this video.
+Let's just download it to my desktop. And now,
+you know, part two is complete.
+We've got, you know, part two is complete. We've got, you know, part two is complete. We've got, you know, part two is complete. We've got, you know, part two is complete. We've got, you know, part two is complete. We've got,
+we've got our original video and we have our AI image of our new character.
+All right. Part three.
+And this is kind of where the magic happens inside of foul AI.
+So you do need your foul account. All right.
+So once you're logged in, I'm going to show you the model.
+It's a very specific model that we want. Now for me,
+it's under my recently used and it's this one right here.
+Let me just try to zoom in a little bit. It's one 2.2 animate replace.
+So in the search,
+bar up here,
+if you just type in one 2.2 it's this first one,
+right? Animate,
+not move,
+but replace.
+So this is the specific model that you want to select.
+So let's select that model.
+Now you're going to be taking to a screen that looks like this,
+and we have to do a couple of steps here.
+So the first thing we need is the video,
+right? The video file,
+it says video URL,
+but it's really the file.
+So again,
+this is our original video that you want to change.
+So for me,
+I'm going to upload that original Tik TOK video that I trimmed and downloaded
+to my computer,
+right? So you do that by choosing and then uploading that file.
+And so you can see when I upload that it's selected over here,
+right? So this is that 12 second MP4 video file.
+That's what we want to change.
+Now the second setting that we need to do is the image file.
+Right? The,
+the AI image that I just downloaded from Higgs field.
+So same idea.
+I'm going to click choose,
+and I'm going to upload that photo of the new creator.
+Okay. So you can see she's checked with that purple box.
+She's checked with that purple box as well.
+Now there are some settings down here.
+The only one you really want to pay attention to is the resolution.
+You know,
+you probably don't want to for her 80 P video,
+but you can do that.
+I'm going to choose seven 20 and leave everything else the same.
+The only call out on this.
+And by the way,
+it's not even that expensive.
+That's not going to be my call out.
+So you can see it's 8 cents per second for seven 20 P,
+which frankly is not a lot.
+So I'm fine choosing seven 20 P the call out.
+I want to give you is it's going to take,
+I don't know,
+at least five minutes to generate.
+It does take a little while because it's literally replacing the entire video
+with a new character and putting her in that video.
+So a fair call out there,
+but once we're happy with our settings,
+I'm going to click on run.
+And now again,
+we'll come back in about five minutes.
+All right.
+So that video came in.
+I think I said five minutes.
+Uh,
+that was probably closer to 10,
+just,
+just a heads up there,
+but the video is in,
+so we can play it.
+There's a little distortion when she moves her arm,
+but otherwise let's take a look.
+I'm UGC creator.
+I have been for a year.
+Okay.
+I consistently make five figure bonds just by making videos for her
+brand.
+So I'm going to show you exactly step-by-step what I did.
+I'm seeing y'all.
+I'm a full-time.
+All right.
+So you can see we have,
+there's our reference image for the AI character in it,
+you know,
+completely nailed that.
+And then in terms of matching the video,
+the original video did the exact perfect script.
+Did all of the motions.
+The only,
+again,
+distortion we have is when she kind of moves her left,
+arm into view there.
+It kind of distorts happen for a year.
+I consistently make five figure bonds just by making videos for her brand.
+So I'm going to show you exactly step-by-step what I did.
+All right.
+So other than that little distortion,
+which we could probably edit out that came out really well.
+And then from here,
+if you want,
+obviously you can come in here and you can download this video and now it's
+on your desktop.
+Okay.
+So that's how we can swap.
+Swap characters.
+And now a second use case is we can also swap the background of the user,
+right?
+So right here,
+she is in,
+it looks like her bedroom.
+So let's,
+you know,
+maybe we'll put her somewhere else,
+maybe in her car.
+Okay.
+So what we can do is we want to take a snapshot of the original video.
+Now she's got these captions over her,
+which I don't really want.
+So let me grab the version without the captions.
+All right.
+So what I have pulled up in the middle of my screen is this is the version
+that I'd clipped.
+It doesn't have captions.
+So what I want to do is,
+is take a screenshot of this because we're going to pump this back into nano
+banana.
+So I'm going to use a screenshot tool that I have,
+and I don't want the play button on here.
+So let me try to grab this.
+All right.
+So again,
+we're going to take,
+take a screen grab of frame.
+I'm going to copy that.
+Now we're going to go back into Higgs field.
+We're still in nano banana.
+Let me clear this prompt.
+Now let me paste that image in here.
+Now,
+again,
+we want to put her in different scenes.
+I don't know how a car is going to look.
+I don't know how it's going to maybe put the angle of the
+image in there.
+Let me just try to prompt it,
+place the woman.
+In her car in a UGC style type framing of the video.
+I don't know if that's going to work.
+We can hit generate and we can think of a couple of more ideas.
+Place the woman in a modern bathroom.
+All right.
+So we'll just start ripping these.
+And again,
+this is another reason why I do like Higgs field.
+Let's do one more place.
+The woman on sitting on her couch in a modern living room.
+All right.
+So let's generate these.
+And again,
+the idea is we're trying to keep the woman and change the
+setting.
+All right.
+So the car one actually looks pretty good.
+The first one over here.
+And when we come up to the bathroom,
+I do like this first one as well.
+Now,
+when I took that screenshot,
+I didn't check very closely,
+but I wonder if it did actually catch the play button.
+That's my mistake.
+So you can see these three images have the play button in there.
+Just be careful when you're taking your screenshot,
+but let's,
+let's go.
+The car one.
+I think this first car one looks good.
+So let me download this to my desktop.
+And now we're going to follow a very similar process inside of one,
+right?
+So we're going to have the same video.
+Okay.
+So it's actually the same creator.
+We're just putting her in a different scene.
+So we're going to keep the video URL the same,
+and we're going to change the image URL.
+And now we're going to upload that picture of her in her bathroom or in her
+car.
+All right.
+So we've got that uploaded over here.
+I'm going to keep a resolution at seven 20,
+even though it takes longer,
+but let's see how this one comes out again.
+We want to swap her to say the same script,
+but instead of her speaking in her,
+wherever she is in her bedroom,
+let's do it in her car.
+So let's hit run and wait to see how this one comes out too.
+All right.
+So that video came in.
+Finally,
+that did take a while.
+This model does take a while again,
+fair heads up,
+but we can see we had the original photo of the
+real creator.
+And again,
+I think she was in her bedroom or her kitchen or somewhere,
+and now we put her in the car.
+So let's turn the volume up and play the video.
+I'm a full-time UGC creator.
+I have been for a year.
+I consistently make five figure blends just by making videos for her
+brands.
+So I'm going to show you exactly step-by-step what I did.
+All right.
+So we have that same issue with the motion,
+with the left hand.
+And so maybe choosing an original clip where there's not,
+as much motion might help.
+Just one thing that we've noticed when doing this,
+but other than that,
+I think it's doing a really good job.
+It's definitely the same character.
+It's the same voice.
+It's the same scripts.
+And now instead of doing this hook in her bedroom,
+she's doing it in her car.
+So we've effectively changed out the background and the setting of where
+she is.
+So again,
+I think this is an interesting use case for folks who maybe want to
+test out different hooks to change up the,
+for the first five seconds of the video,
+maybe even the first 10 to 12 seconds of the video.
+But anyway,
+that's how you can do this inside of foul AI.
+Again,
+with the one version 2.2 animate replace model.

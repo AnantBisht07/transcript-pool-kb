@@ -1,0 +1,114 @@
+# language=en
+# probability=0.9995
+
+all right so i'll teach you how to set up this template in the fastest way possible so if you go
+to our lesson page you would have the template here which you can just go ahead and download
+and here you can see i have a completely fresh instance of n8n so i can show you how it would
+work from scratch so if you just click create workflow here you can import the file in this
+section and if you select that file you downloaded that would load all of the nodes that you would
+need into your workspace now to set this up we'll just go node by node these ones and these ones are
+pretty much set up so this section here is just for you to edit if you wish but you can also leave
+this be so that we can test it in turn you can just click on execute step here and that would
+basically load all of your inputs in this specific run now the next node to set up is this google
+sheets so what you want to do there is to connect your n8n account to google sheets and with this
+it's quite easy there's a single sign on with google so once you do this you will
+be able to continue and n8n will be able to access your google sheets so that's pretty easy
+now what we want to do next is to create that google sheet template that we can connect here
+if you go back to our resource page you can just click on this gsheet template link and once you
+are here you can just click on file make a copy and what that will do is it will create a copy of
+that google sheet into your google drive and just rename this with whatever that you want so now if
+we go back to our google sheet all you really need to do here is to
+find that sheet that you had and then just set this up like before choose sheet one and then for
+the filter here you just want to set it as the status which if we open that google sheet that
+is basically this column and we just want it to look for the ones where it is set as for production
+so that if you have a job to do you just need to set this as for production and it will look for
+the topmost row for this specific run and then n8n resets this for some reason but just make
+sure to add in the option of returning only the first
+matching row now before we execute this step you can see that there is a missing piece here
+so what you need to do is to put in a google drive link there so if we head to google drive you can
+just create a folder to make it easy I'll rename mine r37 and what you want to do is if you click
+on share you can change the access level to anyone with the link and that way even n8n would be able
+to view all the logos that you will be putting in here so what you can do is just upload any logo
+that you want so here I upload
+the logo of the UDI which is an Australian brand you can just click on share and copy this link
+and then place it here now you can check if this link is ready if you just copy it and you paste
+it in any incognito tab and that should allow you to view it still which means that access
+rights are all set up so if we go back to the workflow that we are setting up this Google
+sheet can now be executed and when it's successful you can see that it just fetched that logo for us
+so that is looking good now the next node here is still in red because
+we don't have our credential with open AI connected yet so what we can do is just create a new
+credential here and then you can see it's going to ask for an API key which you can just get through
+this link again in our course page if you just log in here you'll be able to create your new
+secret key by clicking on this link and just giving it any name and here you can copy it and
+paste that there and click on save so now your credential is connected so before you hit execute
+step if you go back to our course page just make sure that you have some credits loaded into your
+so if you click this that will take you straight to your billing page where you can just add a
+credit balance for starters just load in five dollars that is more than enough for most use
+cases but once that is done all you really need to do here is to just click execute step and this
+node should now run and it'll be able to analyze your image for you so you can see that the schema
+says that this logo we uploaded is the UDI and the color scheme is such and such so that is looking
+a couple of things we need to set up here the actual agent should be all okay because they have
+the user prompt and system prompt already pre-loaded there so the only thing really that you need to do
+is to click on this GPT and then connect your credential to open AI here which since you've
+already set that up then that should be all good so if you click away that should now turn into
+gray instead of red and we can click play here so that it executes and it's now creating your
+prompts for you for your very first run so once that's done you can preview it
+and see what it just created you see it provides you with the aspect ratio the video model and most
+importantly the full video prompt which if you want to preview that what you can do is to open
+up this HTTP request and you'll be able to see here under body if you click on this bottom right
+icon that will expand everything if we just zoom in a bit you'll see that in here it's much easier
+to read on what the final prompt is the vo3 that your agent is planning to send to create that
+script but in order to send this what you just need to do is to set up your credential with the
+service called key AI and to do that is quite simple just click on create new credential here
+in header auth and under name you need to type this out exactly that would be authorization and
+under value I advise you to click on expression so that you can see what you are typing and type
+in bearer space so the capitalizations plus the space here is important and the lack of spaces
+here in the capitalization of a here in authorization is also important now what you'll
+do here is to add in your API key your application programming interface key and to do that you just
+need to head to key AI where here you can sign up and then if we go to our dashboard here all
+you need to do is to go to API key and create a new key here if you haven't yet but if you do
+you can just copy that and replace it and paste it here so it will look similar to this and just
+click on save so this bearer and authorization we got that straight from key AI's documentation
+that's basically their syntax of what they allow for us in order to call on their tools and by the
+way you just want to also rename this to something memorable like key AI credential so that you know
+what it is for so once that is saved your key AI credential should now be set up and now if
+we execute this step if it's successful it should return a code of 200 if you got an error it may be
+possible that you are out of credits so if you go to billing the great thing about key AI unlike
+Google flow or crea
+is they actually don't require you to sign up to a monthly subscription so you can just pay as
+low as five dollars for you to get started so I suggest starting with that if you are new to this
+space but now that it is successful you can actually go to the logs here and go to vo3 and
+you'll see that we are currently running that in the background so while we're waiting for that
+let's set up the other nodes so if I click on the weight node here so this is set as 250 seconds so
+we'll turn that back to 250 in a bit but for now so that we can continue testing out this workflow
+for you
+just click on one second and that should just let us continue to the next node which is this get vo3
+step which if you open that I believe that is now all set up because your key AI credential you just
+set that up so if you click away that should now already be gray instead of red now if we execute
+this step I think it will be successful but it doesn't have a response yet which basically means
+that it is still running so in reality when this workflow runs in the background it would have
+waited for that whole 250 seconds
+so for now let's just wait for a bit so that we can get our first generation out of this workflow
+all right so now we can see that that latest generation is a success so if we go back to
+our get vo3 step and re-execute that what that has now done is it's successful has a
+success flag of one which means that we now have the video which is available here so
+you can actually already preview this if you go to any browser tab and paste that link there
+that's actually looking really good now as a final step you just need to store that into your
+Google Sheets so to set that up just open this one and then your Google Sheets account is already
+set up there now we just need to find that sheet we're working with and click on tutorial this will
+unfortunately remove the setup there so we just need to redo that by finding the ID to match and
+what that means basically is we're going to instruct n8n which particular row to update
+which is this one right so if we go back to our first Google Sheet node here just drag in that ID
+there and what that will tell n8n is we are updating the row where the ID is one which is
+this one and what do we need to update we want to update the status to done to change this for
+production status into done and then finally we of course want the output to be stored in our Google
+Sheet for tracking so if you go back to your latest get vo3 step scroll down you will be
+able to find
+the final url which is this result url and you just drag it there so now if we execute this step
+that should update your google sheet for you and also store your output logo and there you are done
+so just remember if you are running this workflow again set this to something like 250 seconds if
+in case you find that that is failing you can just set it to something longer and then click on save
+so there you go now when you have a logo to animate you just store that in google drive
+and and put into google sheets and you can use this n8n sort of mini app in order to animate
+the logos much faster by offloading a lot of the prompt engineering to this agent
+and of course generating the videos using vo3

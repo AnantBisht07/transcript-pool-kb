@@ -1,0 +1,56 @@
+# language=en
+# probability=0.9995
+
+All right, you guys, in this video, we're going to talk about Google Ads form submission conversion tracking using URLs.
+Now, whatever software you're using to host your clients landing pages, whether it be high level like we have here or Instapage or Unbounce, WordPress, Elementor, whatever it is, you're always going to have a thank you page.
+Right. So what I need you to do is grab your client's URL, whatever that is, www.clientname.com.
+And you're going to go ahead and grab that. And then we're going to you're also going to note down your thank you page, whatever it is.
+It should be like slash thank dash you, whatever that is. And you're going to head to your client's Google Ads account.
+Bam, inside of my client's Google Ads account, I'm going to go to goals. Just click on it and you'll land on this screen.
+You're going to click.
+Create conversion action. And what you're going to do is click website.
+Now, here you're going to put your client's name. So here you're going to put your client's domain name just by itself.
+So www.clientname.com, for example. And you're going to click scan.
+And here you're going to click save and continue once this is done.
+So let me go ahead and show you this. So.
+Since this is a fake.
+URL, I'm just going to use this one right here, but you shouldn't see this because it is not an actual because yours would be an actual domain.
+So I'm going to click apply.
+Now, here, what you're going to do is click conversion goal.
+So you're going to hit submit lead form and it's going to be page load.
+And then here you're going to type in think dash you or whatever your thank you page URL is.
+If you have multiple clients, it should always be think dash you or.
+Some.
+Thing along these lines.
+So go ahead and do that and then click see more settings.
+Here, you're going to make sure it's a primary action and then for the event where you're going to do is click URL starts with and change that to URL contains and then thank you.
+And then we're going to click don't use a value one and then we're going to do last click and then we're going to done and then all you have to do from here is hit save and continue.
+Once that's done, all you have to do is click done.
+Find it.
+So we're right here.
+You're going to tag set up and you're going to go ahead and scroll down and you're going to copy this code to your clipboard right here.
+And then we're going to hop back to your landing page software.
+In this case, we use high level.
+So wherever your funnels that there should be a settings or a place to put code in the header.
+So so here at high level, if I click on settings on this funnel, I can just paste that code here in the head tracking code and then click save down here and then that is it.
+Basically now, every time somebody submits that form, they get taken to the thank you page step and that URL says thank you.
+It contains thank you and then that's it.
+You are pretty much done.
+It's that easy.
+Just whatever landing page software you use, whatever landing page software you use.
+Just make.
+Sure.
+The form that is on the main landing pages that is on the main landing page goes to your thank you page step and then that URL matches whatever you put in your conversion action.
+That is how you're going to fire and trigger that conversion action.
+Now, if you ever want to test this now, if you ever if you ever want to test this, what you're going to do is go to back to your conversion actions.
+You're going to go to troubleshoot because it's going to say inactive and you're going to hit troubleshoot.
+You're going to continue.
+It's going to open up a new tag and all you're going to do here is put the thank you page URL from your slainy page software.
+You're going to connect it or paste it here, click connect and then at the bottom right of that window that it opens up, it should say success or finished or good job.
+Your conversion action is firing.
+That is how you're going to know if this works.
+If it doesn't, you did something wrong.
+You did not put the global site tag in the header.
+Or your URLs are wrong or something like that.
+So if you have any questions, please let us know.
+But that is how you set up Google ads form submission tracking using thank you page URLs.

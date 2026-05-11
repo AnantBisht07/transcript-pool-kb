@@ -1,0 +1,121 @@
+# language=en
+# probability=0.9985
+
+Let's dive into a case study, a real use case of an MTD-based approach.
+We are a company producing project management tools that wants to rank for the best project
+management tool for remote teams, quite a competitive query in the SaaS space.
+First, we have to understand what are the core product entities, what are our entities
+amongst the other entities that are already existing.
+And then we have to identify the context entities.
+These provide the semantic framing, so remote teams, time zones, synchronous communication,
+team collaboration.
+These context entities help the engines understand the specific use case that we want to address.
+And the content architecture that we want to implement is our three tier structures.
+We have pillar content, then we have the clusters, the supporting topics, and the FAQ.
+The pillar page serves as the central hub for that specific query, right?
+So best PM tools for remote team.
+There are some rules, how many words, what is the coverage, comprehensive analysis of
+the product entities, and what FAQs we want to include.
+The goal of this page is to establish topical authority and provide LLMs with comprehensive
+entity information in a single location.
+And then we have the clusters.
+The pillar content, so creating supporting spoke articles, divided into four categories.
+So we have the comparison, the feature article, the pricing article, and the use case article.
+So it's like a 50-50 split between company-focused and competitor-focused content.
+And then, of course, you have the FAQ coverage all over the pillar and clusters.
+It has to appear at both hub and cluster levels.
+And it has to contain.
+Very strategic FAQ.
+The FAQ distribution captures the conversational search patterns and provide question-answer
+pairs that LLMs often prefer for sedation.
+How do we decide what is our core?
+How do we decide the pillars?
+When we talk about core, it always reminds me of the concept of ontological core coined
+by Tony Seale.
+We're talking about defining the deepest and most essential concepts that represent who
+you are as an organization.
+The center of the core is the ontology.
+They are the fundamental entities and definitions that never change.
+On top of that is the link data, the knowledge graph, and then we have the concept and values
+that matter the most to your audience.
+And then there's the layer that interacts with the external facing LLMs.
+So the stronger and clearer the core is, the better machines can understand and trust your
+organization information.
+To make our fictional Acme PM tool stand out, we need to define the entity attributes that
+clearly differentiate it from other bigger players.
+We have to think about it.
+And this is as much a business decision as a content editor decision.
+But defining the unique attributes that differentiate your product from established competitor is
+the core.
+The core of the strategy is what makes you stand out against your competitors.
+And understanding this also helps creating entity reach and comparison-driven content
+that can highlight these distinctions.
+Another content strategy part is to target the sub-questions.
+And we saw before, this is part of the pillar cluster FAQ framework.
+To grow visibility, we have to understand what people are.
+Commonly asking regarding project management tools, and we have the comparisons pricing
+feature integration.
+This requires an analysis of both what's already out there, what competitors are covering and
+what we are not.
+It requires a gap analysis, but covering these sub-questions comprehensively, we can start
+building the entity presence and make our products, our organization more discoverable across
+all the related searches.
+Not only the ones that are more inherent to what we do.
+How do we build the spoke pages?
+How do we organize the content?
+We have 14 high value pages balance between organization focused content and broader category
+content.
+So it's a half and half, but by covering both company focused and comparison pricing features
+and use cases, we are able to create a complete ecosystem.
+Of content that helps strengthening both the entity recognition and trust across the
+entire category.
+And let's remember that this is focused on emerging for one single query, which is the best
+project management tool.
+In order to cover all there's to cover about that specific query, we have to be able to
+create a lot of content.
+But we have.
+The means to create content at scale today.
+This is an example of what a strong comparison page looks like.
+So we have the main entities named immediately in the first two sentences.
+We are highlighting our company's fictional ACMEs differentiation points upfront.
+We are including specific and verifiable facts like the pricing comparison.
+We are outlining every concrete detail, and this is what helps both.
+Use.
+And AI understanding the difference and trusting our content, LLMs and search engines are processing
+entity based on explicit texture references.
+We have to have information about the full entity.
+And this is how we can divide the FAQs on the hub page.
+Each FAQ must mention multiple entities with exact names, and it must include explicit facts.
+For example, how.
+Much do project management tool calls.
+And then we want to add all the different specification for all the plans that we have.
+And maybe also compare them to other pricing for other PM tools.
+This answer mentioned five product entities with specific and verifiable pressing data.
+So it provides exactly what an LLM would need to site and then each spoke page should include its own
+set of targeted.
+So each one targeted to the different aim of the page.
+So we have comparison pages.
+I think you should focus on differences, migration steps, specific use cases.
+Feature pages should answer how our tool works, what's included in the plan, what can be
+customized pricing pages should address trials, free plans, discounts, use case pages should
+answer workflow specific questions.
+Like.
+Does this integrate with GitHub and so on.
+By structuring FAQs in this way, every page becomes more complete and semantically read and more likely,
+of course, to be understood by AI.
+But there's a technical foundation everywhere.
+On every page that we aim and that we want to create, we have to add proper schema.org mark.
+Again, we will dive into how to build a schema markup later on during this module.
+But.
+In a nutshell, let's say that for the biller page, we can implement article schema and we can add the property that connect other concept entities so we can have the article schema, the about property pointing to other concept entities like remote work, PM software, team collaboration tool, and then the FAQ page schema with the question answer pair marked up using the question schema.
+And then doing the same for the cluster pages, the product pages, and the pages about the team with the person entities, and then on the homepage to have an organization entity type.
+Structured data doesn't just help search engines, but also provides LLMs and search engines with machine readable information.
+We will definitely dive into this later on during this module.
+This is a quick test.
+To see if your content will get cited, if a paragraph is citation ready, if it can be considered content chunk.
+So if it clearly identifies the product, answers one question fully, is fact checkable and includes specific, verifiable details, then AI can confidently cite it.
+Here are the tools and resources that I use to, to illustrate and do all the analysis of this specific lesson.
+Or the.
+Lift agent, DLP API, Schema.org and chat, GPT and cloud.
+If you are curious on understanding better how I've used each and how you can do that by yourself.
+I will be more than happy to guide you through the process of analysis.

@@ -1,0 +1,41 @@
+# language=en
+# probability=0.9990
+
+Just wanted to do a quick little video here on webhooks.
+This is going to be a very easy way to set up what are known as AI infrastructures,
+which are basically end-to-end workflows hooked up to a user interface or a dashboard
+or some kind of user front-end thing that the in-person or the client or the customer
+or just anybody can basically interface with and use this automation in an easier, more accessible way.
+And essentially, this is a trigger.
+So this is how you'll execute the workflow.
+You'll basically hit this Execute Workflow button.
+And just to give you an example here, I have this little site that I built on Lovable.
+It took me a couple of minutes just to kind of make this up, and it wasn't really too, too hard.
+And then I just fed it this prompt right here where I basically had it update,
+so that way it's listening for this webhook trigger URL that we have posted right here,
+and then it will feed into this in just a moment.
+Oh, I'm going to give you an example of that really quick here.
+I'm going to just upload an example photo here.
+Here of a traffic cone, test, test, hit the Submit button.
+Oops, we need to actually do a real email address.
+Hit the Submit button, and then just like that, thank you for submitting your AI UGC ad.
+And what's easy about this is that when we go over to N8N, look at this, it worked.
+It gave us that image that we just put in and also gave us details on specifically what email we put in
+and what kind of, let's see here.
+Yeah, there's the email, and then we also have the description,
+which is going to be the product description.
+That we have for this website.
+That is specifically how you can start your AI infrastructures.
+Basically using webhook is like the ability to use third-party outside sources,
+outside of N8N to execute your workflow.
+This is how you can build those user interfaces, you know, in lovable chat GBT.
+I think it has the ability to do that too.
+And I think I want to say Google Gemini also has that ability as well.
+But those are really easy to set up.
+You just set it up.
+To the post HTTP or HTTP method, you set it to post and then change the path here to make it really easy.
+You can change it to something really simple.
+You go ahead and copy this URL right here and then paste it inside of here.
+Tell it how to hook it up and what to do, and it will work for you pretty flawlessly, pretty easily.
+And that's how webhooks work.
+If you guys have questions, DM me personally or post them in the community.

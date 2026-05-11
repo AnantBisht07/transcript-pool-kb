@@ -1,0 +1,89 @@
+# language=en
+# probability=0.9995
+
+In this video, I'm going to show you how to use cling motion control.
+But in this tutorial, what we're going to do is use the same dance we used in the previous
+video, the rat dance, and apply that exact same dance to different characters in the
+same room where the original character was dancing.
+So basically what we're doing here is keeping the same motion in the same location, but
+swapping different characters into that scene.
+Alright, so if you look here, this guy is dancing.
+And in the next clip, I'm using a different character dancing in the exact same room.
+Then another character.
+Then the skeleton.
+Then this guy.
+Same dance, same room, different characters.
+That's exactly what we're trying to achieve.
+And I'll show you how to do it step by step.
+So first, we already have the images, which I shared in the previous video.
+We have pictures of all the characters, and we also have the sample video of the original
+dancer.
+Now what we want to do is create videos where all of these characters are dancing in the
+same room, instead of different environments.
+And the process for this is pretty straightforward.
+First, I go to Nano Banana Pro.
+I open Hex Field.
+Go to Images.
+Then select Nano Banana.
+Then I go to Nano Banana Pro.
+After clicking Art, I generate the images.
+So what prompt did I give to Nano Banana Pro?
+I added two images.
+One is the image of this guy.
+You can get this image directly from CapCut.
+Just open the video.
+Make sure the frame is visible.
+Click the three dots and export a still frame.
+Export it in 4K.
+And that's how you get the image.
+Once I have that image, I upload it to Nano Banana Pro.
+Then I use a prompt to replace the guy in the room.
+So I give two images, one of the original person and one of Shrek, and Nano Banana Pro
+automatically replaces the character.
+The environment stays the same.
+The only difference is that Shrek is now placed in the exact same location where the
+original guy was dancing.
+That's what we want.
+Now we repeat this same process for the other characters as well.
+One thing you might notice is one of the characters is a cartoon character.
+The placement isn't perfect at first.
+He should be further back.
+So to fix that, we re-generate the image multiple times.
+In the prompt, I make sure to say keep the position, perspective, and lighting the same.
+That's very important, because we want the character to match the original scene exactly.
+Sometimes Nano Banana Pro struggles when mixing cartoon characters with realistic scenes,
+so it may take a few generations.
+But eventually, you'll get a result that looks right.
+Here, you can see, this one is better.
+This one is closer.
+This one is fine.
+And this one is perfect.
+So I favorite that image and use it for the video.
+Once we have all seven images, we go back to Kling, just like before.
+On the right side, I add the character image.
+On the left side, I add the original sample video that I want to mimic.
+I go to Kling 2.6 Motion Control, upload the sample dance video, then upload the character
+I want to replace it with.
+That's it.
+I don't add any prompt at all.
+I use the same setup for all the images.
+Once the videos are generated, I download all seven clips.
+Then I open CapCut.
+I place the original video first, and then stack the other videos in the same order as
+before.
+The top layer is always the visible one.
+As we move forward in time, the next video becomes visible, then the next, and finally,
+Shrek appears.
+The reason the motion stays perfectly in sync is because the camera is moving in sync with
+the video.
+It's because all videos share the same frame size and motion data, we're just cutting
+to different layers at different points.
+This tutorial shows how to use Kling Motion Control with the same location, but different
+characters.
+We simply take character images, first match them to the original location using NanoBanana
+Pro, then generate videos using Kling, and finally, edit everything together in CapCut.
+You can do this with dancing, dialogue, or any kind of motion.
+The creation of the video is very simple.
+The creative possibilities are endless.
+I hope you found this helpful.
+Thanks for watching, and I'll see you in the next video.

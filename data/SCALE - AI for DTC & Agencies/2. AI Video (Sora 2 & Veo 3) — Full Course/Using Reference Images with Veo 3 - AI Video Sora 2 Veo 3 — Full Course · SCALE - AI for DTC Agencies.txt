@@ -1,0 +1,119 @@
+# language=en
+# probability=0.9995
+
+All right. In this video, I want to do a different workflow using Google VO3. And what we're going to
+do here is we're going to generate an image first of our character holding a product with Nano
+Banana. Then we're going to use that image of the character as a reference image in VO3 to generate
+the video based off of the character. Because when you're prompting VO3, even with a really
+good prompt without a reference image, you don't get the best results, right? So this is the
+plastic-y result that we got in the last video. So let's see if we can get better output from
+Google VO3 using a different workflow. All right. So to do this, we're going to use the
+JSON prompt generator. And so what you do here is you upload an image of a person, and then this
+gem is going to give you a prompt. So what we have
+is a
+we'll still use this same video. So I'm just going to take a screenshot of this creator and make sure
+it's a good shot of her looking at the camera. Her face is clear. So I'm going to take a screenshot.
+I'm going to copy this. I'm going to go back to my gem and just paste in the image. And so I'm
+going to send that off, just the image. It should give me a prompt. And so we're going to take that
+prompt and then create our character or avatar first in Nano Banana.
+All right. So you can see the Gemini gem is coming back with a very, very detailed prompt. So I'm
+just going to copy this to my clipboard. I'm going to go back to Higgs Field. I'm going to go to
+image Nano Banana Pro. Let me clear out the prompt here. I'm just going to paste in that prompt as
+is, make sure we're on nine by 16 4K output. And let's generate an image of our character first. And then after this, we're going to go on the
+on 9 by 16 4k output and let's generate an image of our character first and then after this we're
+going to generate an image of our character holding our product right so in this example
+the groom's gummy that's going to be step two but first let's just get an image of our character
+all right so you can see the images starting to come in and you know these look pretty good so
+let's take one of these as the basis of our character i think i like the third one the best
+so what i'm going to do is just click into this character and then it's probably behind my camera
+and my face but in the bottom right hand corner in hicksfield i can click on edit and what's that
+what that's going to do is bring the image of her into the prompt box all right so i have her in
+here now i want to just upload that image of the groom's gummies all right so that
+image is coming in and now i just need a very simple prompt where she is holding the
+bag of groom's gummies keep everything else exactly the same so a very simple prompt like
+that again what i want to get back is her holding the gummies then we'll see if feeding that image
+into vo3 will help with the output all right so we can see those images are starting to come in
+and there she is
+holding the bag of gummies so let's just pick one of these for our video i'm going to go with the
+second one here so i'm going to just download this to my computer and now we have our base image
+okay so we can actually feed this into google vo3 so let's go back in hicksfield to the video tab
+let's select google vo 3.1 and now what we're going to do is use the frames feature here so
+i'm going to delete the image of those gummies and now i'm going to delete the image of the
+image of those gummies and i'm going to choose that new image as the start frame all right so
+now we have a higher quality image a more realistic image for the ugc creator to act as a base for vo3
+now we're probably still going to run into the issue that they may reject my prompt if they do
+that we can test this in foul ai but let's test it out let's send this off and in the meantime i'm
+going to do the same thing inside of foul ai so back in foul ai i already have the prompt in the
+Now I need to remove this reference image.
+So let's upload again,
+the image that we created in nano banana of the creator.
+All right.
+So we're using her as the starting image here.
+We'll do eight seconds,
+10 ADP generate audio.
+So let's run this at the same time as Higgs field.
+And hopefully one of these models will not reject the prompt here.
+And you know what?
+While those are running,
+let's test the native Gemini app.
+So we'll probably come with the watermark,
+but in terms of testing,
+I think that's fine.
+So same prompt,
+same image.
+I've got video selected here as the option.
+Let's fire this off and let's see what happens.
+All right.
+So much to my surprise and delight,
+we did not get it rejected in Higgs field.
+So I gotta be honest.
+I'm not sure what the issue was earlier,
+but I do want to show you the quality of this video.
+All right.
+So here's the creator that we created.
+Now let me play the video.
+Groons has made my life significantly easier.
+It comes in this little snack pack with all these little greens gummies that
+tastes delicious.
+Groon.
+All right.
+So she did still do the same thing where she talked when she was eating and
+we could address that in the prompt for sure.
+But I want you to focus on the quality and the realism of this video,
+especially compared to the one that we generated without that reference
+image.
+And just to show you,
+it did generate natively inside of Gemini.
+We do have the watermark,
+but let me just play.
+It Groons has made my life significantly easier because it has all the things that I want in my routine packed into one.
+It comes in this little snack pack with all these little green.
+So very good quality.
+Same issue there.
+Just a tip in your prompting.
+Maybe don't have your,
+your UGC creators eating while they're talking,
+but in terms of the quality,
+very good.
+Let's go to file.
+AI did not get rejected either.
+Let's just check this out.
+So Groons,
+Groons has made my life significantly easier because it has all the things that I want in my routine packed into one.
+All right.
+So we've got the disappearing bag there,
+but again,
+in terms of the quality,
+very,
+very good result there.
+Let's go back and just compare it to what it looked like when we did not use that reference image.
+All right.
+Just pulling this up side by side.
+The preview here on the right was that one of course,
+that did not use the reference character.
+Whereas the one on the left did the difference in terms of realism is night and day.
+So that is interesting where we are in the state of the AI model.
+Right now we're Sora two doesn't really need and doesn't accept a reference image of a person,
+but it can still nail the quality in terms of the realism where VO three definitely requires the reference image of the person.
+So when you're generating your videos,
+just keep that in mind.

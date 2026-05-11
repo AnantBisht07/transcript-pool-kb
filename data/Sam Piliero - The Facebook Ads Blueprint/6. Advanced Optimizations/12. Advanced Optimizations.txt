@@ -1,0 +1,174 @@
+# language=en
+# probability=1.0000
+
+I have talked about audience segments a lot throughout this entire program.
+In this video, I'm going to show you just a few examples of actually how they work in practice,
+and then how to actually set them up because I'm doing it right now for an account that
+has never had them set up before. So it's easy for you guys to see.
+First things first, we're just going to hop into a different ad account. And while I get into that
+ad account, I'm going to show you why these breakdowns are so, so critical. Okay, so as
+you can see on my screen right here, I'm going to look at really the last 30 days of performance
+for this brand. And in the last 30 days, we've spent $57,000 and we've returned at a 4.68.
+Now that sounds great. It actually is great. But the thing that needs to be understood here is
+what percentage of this of this total spend is going to existing customers versus engaged
+customers versus completely net new customers who've never heard of us before. The way that
+we can identify that is by clicking breakdown and audience segments. Now I know I've gone
+through this before.
+But I just want to make sure that you guys are aware of this. So I'm going to go ahead and
+I just want to explain the significance of this. The key part here is that we're now able to see
+that of the 57,000, we spent 6,000 on existing customers. We've only hit our existing customers
+on average, or excuse me, not an average, we've only hit our existing customers with $6,000 of the
+57k total spend. So that's around 10%. Over a 30 day period, we hit our existing customers 21 times
+a little high, but not that bad. And then more important than that, we are spending the majority
+of our cash on existing customers. So we've only hit our existing customers on average, but not that
+bad. And then more important than that, we are spending the majority of our cash on existing
+new audiences, engaged audiences, new audiences, which we're going to define in a second are going
+to be net new, never interacted with us before engaged audiences are going to be people who
+visited our website or add it to cart or engage with us on Instagram and Facebook, depending on
+your category if you're allowed. Now, the key of all of this is very simply that we know where the
+cash is going. We now know our targets per cohort, we know that new audiences returning at a four,
+at a four is bonkers we know that's so so good we also know that existing at a six is very solid
+but it probably could be better for this brand the other piece of this is that as you build out
+the proper m3 structure with exclusions in place what will wind up happening over time
+is you'll have campaigns for example this is their prospecting cbo now you might look around here and
+i know you guys can't see the campaign names but you might look around here you might see
+there's a mix between engaged and existing and stuff you're always going to have a little bit
+of overlap you're always going to have that's why they're called swim lanes right they're called
+swim lanes because technically the audiences could fall in to different places we're not
+strict excluding everywhere but generally you're going to have a little bit of crossover
+most of the time you will be spending in the right place for example in this prospecting campaign
+we hit our engaged with 268 dollars are existing with a hundred dollars
+and our new net new audience is at 4,300, right?
+So it's very clearly aimed to net new audiences.
+In our remarketing campaign on the flip side,
+even though this is remarketing,
+which is in this case,
+it's actually a retargeting campaign.
+We've hit majority on new audiences
+and engaged audiences
+because we're hitting people who got to the add to cart,
+but didn't purchase.
+The only reason we hit existing in this case,
+which we're completely comfortable with here,
+only reason we hit existing with this
+is because this is people who purchased before,
+but then came back a second time,
+added to cart and then left, right?
+So we're still hitting them again
+because they've stuff in their second purchase journey
+that we need to touch them on.
+So I don't want to overcomplicate here.
+I just want to show how important it is
+for you to know where the cash is going
+and how you could check every single campaign
+to make sure like, yeah,
+this makes sense why we're spending X dollars in this spot.
+I basically always have this breakdown
+on what I'm analyzing.
+I don't want to overcomplicate it.
+I want to make sure that it's a good idea.
+I want to make sure that it's a good idea.
+I want to make sure that it's a good idea.
+So if we go over to our blank account here,
+it's a brand new account, as I said,
+and we go to our engaged audience.
+Here's what, how,
+here's exactly how we're going to set this up.
+It's very simple.
+We're going to website next,
+make sure our correct pixel is in place.
+And we're going to set up this in a few different ways.
+Now, technically speaking,
+I could just use website visitors
+because this kind of accounts for everyone,
+but I don't want to get really expansive
+on website visitors
+because I don't want to get really expensive on website visitors.
+I think someone who visited my site more than 30 days ago
+is no longer actually engaged
+and I don't want to accidentally retarget them.
+So all I'm going to do in this case,
+I'm going to call this visitors 30 days.
+We're going to create that audience
+and it's automatically going to push it right into here.
+The next piece that we're going to create
+is going to go back to website.
+We're going to change this from visitors
+and we're going to use the add to cart event
+and we're going to change this to 90 days.
+Now, 90 days adding to cart is still a really long time.
+Do you remember a product
+that you added to your cart
+on a different website 90 days ago?
+Probably not,
+but it's a high engagement point enough
+that I feel confident in calling that person engaged
+if they come back again.
+So we're going to do add to cart 90
+and then this is just for extra coverage at this point.
+To be honest, you really don't need to do this,
+but we're going to do initiate checkout 90.
+Okay, I call this IC 90.
+Really, really simple.
+Cool.
+So now in our,
+our engaged segment here,
+we have add to cart 90,
+initiate checkout 90 and visitors 90.
+The next part is our existing customers
+and then we're going to go back
+into our engaged customers here in a second.
+Existing customers here,
+we're going to go website next
+and we're going to get purchasers in here
+and we're going to do everyone.
+180 days is the maximum we can go
+and we're just going to call this purchase 180.
+Straight up.
+Very, very, very simple.
+Okay.
+Now the beautiful part about this is the way that this works
+is existing customers takes priority.
+Engaged customers takes the next priority
+and anyone who's not either categorized as existing
+or engaged automatically goes into the new category.
+The next thing that you're going to want to do here
+is you're going to want to take your CRM
+and plug in your customer data here.
+So in most cases,
+the really great part about this is that in most cases,
+you're going to be able to find your existing audiences in here.
+So instead of creating,
+you're going to be able to search for your existing audience
+and you'll be able to search based on the Klaviyo audiences
+that we have in the advanced operations tutorial.
+You'll be able to see your Klaviyo purchasers in here as well.
+So I should be,
+oops, that's actually supposed to go,
+excuse me,
+in the existing customers for all time purchasers.
+Okay.
+What I would encourage everyone to do
+is create the same add to cart,
+initiate checkout visitors 30.
+I'd encourage everyone to create this same thing
+for your Klaviyo audiences as well.
+So create in Klaviyo,
+your add to cart 180 or your add to cart 90,
+your initiate checkout 90,
+your visitors 30 days.
+That is just doubling down to make sure
+in case the pixel missed it,
+Klaviyo is sending those profiles also here
+to just double down on the clarity of the data.
+Once you're done with that,
+you can click confirm.
+Now it'll show you the date you last updated these,
+which as you can see in this case is today.
+If you go into your ads manager,
+it's not going to retroactively pull the information,
+but what it will do is today moving forward,
+it's going to track these audiences
+as you've updated them on this date.
+That's just about it.
+Critically important.

@@ -1,0 +1,72 @@
+# language=en
+# probability=0.9639
+
+Now let's get our website published so people can actually find it on the
+internet. The way we do that is that we need a domain. You might already have one
+from a different provider. I'll show you how to buy one from scratch. We usually
+use Namecheap because this is usually where it's cheapest and then you can
+search for whatever domain that you want. Roofbuds.com. My guess is that it's
+not available. Let's see. Roofbuds.com is not available. I can see
+Roofbuds.ai is though for 77 euros a year. And again it really doesn't
+matter if you have a .com or .ai domain. You just need something. You just need
+to get it out there. I can see this Roofbuds.dev for example is available
+for 6 euros a year. So I'll start with that and then when I start to make money
+I can upgrade to this domain for example Roofbuds.ai. So if I take
+Roofbuds.dev, I click on it.
+Click add to cart. Now you can see it has 6 euros in my cart. I'm gonna check
+check out. Domain privacy. Just enable that on because that's free. And domain
+registration. We just buy it for a year from now. And then you can click confirm
+order. And this gives us this domain for a year. Thank you for your purchase. Now
+we can click manage and now we have this domain Roofbuds.dev. So let's add
+it to our website. And I'll show you the best way to do this via something that's
+called Cloudflare. And if you already have your domain on
+something like GoDaddy or any other domain website, then the process is the
+same. You want to change the name service. I'll show you how to do it on Namecheap.
+If you have any other domain website, you should just go to chat.gpt and ask it to
+help you out or find a guide on how to do it online. But for Namecheap, we go down
+here and we click custom DNS and this is what we'll be using. I can then search for
+cloudflare.com and I'm gonna log in now. If you don't have it already, you can create a
+user completely for free. There we go. And here I can see all of the domains that I have. I can
+click on board a domain right here. You can see I can write in the domain. So I click Roofbuds.dev
+and it will quickly scan for the DNS records and we just click continue. And here you can see the
+plans and free is very, very good for now. We don't need anything else. So I just select this
+free plan right here. It quickly scans for the DNS records and we just click continue to activation.
+And now it will ask us to insert the name servers. So you can see these two name servers we have
+right here. We copy those and we insert them where it says name server one and two. And again,
+if you're using GoDaddy or anything else, the process is the same. You just click save right
+here. And now we have added the name servers and this can take a bit of time to update. It says 48
+hours here. It rarely takes that long. It usually takes maybe 10 to 15 minutes. So what you do now
+is that you wait something like five minutes.
+Before you click this continue button, I'll go down and I'll make a coffee. And then when I'm
+back, it's probably good. We're back. There we go. Got the coffee going. Let's see if I click continue
+here that it can find the name servers. So if I click check name servers now, hopefully it can
+find them from Namecheap. The reason we do this is because we are hosting our website on GoHighLevel.
+We bought the domain on Namecheap and we can actually host it completely free on Cloudflare.
+So it makes it really easy.
+We're actually hosting at GoHighLevel, but it's really easy to manage DNS on Cloudflare.
+You can add rules and forwarding very easily. So we can run it through Cloudflare and then
+on GoHighLevel. Let's see if I refresh here that I can say that we have the name servers
+installed. It says here it takes up to 24 hours, but I've never had to take this long. It usually
+takes like five minutes. There you go. Now it says active. Great news. Cloudflare is now protecting
+your site. If I then head over to the left side right here, you can see our DNS settings.
+And this is basically the settings for the domain. But Cloudflare just makes it so easy to
+integrate with HighLevel. Let me show you how. If you go back into HighLevel and then settings,
+then you'll find the domains, domain and URL redirects. Enable domain purchases. Now we don't
+want to do that. You can either purchase a domain directly through HighLevel. I wouldn't recommend
+that because then you can't use it for anything else. Or just click connect the domain. And here
+you can see how you can connect it from a website. We want to choose a website, so I click connect.
+You can say the website, which is roofbots.dev. Continue. Also add this one. We keep it on. Then
+we click continue. And then it's going to find the provider for our DNS. And that's why Cloudflare is
+so easy because we can literally just with one click connect it. You can see Cloudflare. Find
+out what records. Please remove all AAA records. I'm not sure why we have an AAA records. This is
+probably this one. So I'll take this one. I'll delete this roofbots.dev record like this. And
+then I'll go back and I'll get it to test it again.
+Let's see if that worked. There we go. Now I can click authorize domain. Literally one click. Then
+it'll open Cloudflare where we literally just click authorize. It updates this to the new DNS settings.
+Then you want to write roofbots.dev just to update it. And now it's that easy. We have added our
+domain to HighLevel. I really wish I had someone to show me this back in the day because I literally
+spent like multiple days trying to figure this out. So you're welcome. DNS settings is something
+that you usually update and then you can take some time to actually update everywhere. So you
+should expect it to take like five minutes every time you update something. There we go. Now it
+has accepted it. I can then link it already now to our website by clicking website right here,
+choosing main website, choosing the main page and click proceed to finish.

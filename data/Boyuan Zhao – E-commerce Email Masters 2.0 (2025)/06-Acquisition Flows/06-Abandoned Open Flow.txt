@@ -1,0 +1,25 @@
+# language=en
+# probability=0.9985
+
+So another flow that is kind of like a follow-up, I'll be honest, to the Abandoned Click series, right, is the Abandoned Opens.
+Now, the Abandoned Opens is very interesting because it's pretty much the same thing as Abandoned Click,
+except it's only sent to people who have opened a ridiculous amount of emails from you guys,
+but they have not placed an order yet, right?
+So I'll show you how to create this in, I mean, right now, right?
+So in terms of segmentation, it will just be an open flow segment,
+and the filter would be open, sorry, the definition would be open emails is greater than whatever number of times you have, right?
+So it could be five or even 10.
+Not entirely sure where you want to place that, but typically the range that we do it would be,
+between five emails to 10 emails.
+And then also the next metric, it would be an and condition, by the way.
+It would be a placed order, right?
+Zero times overall time.
+So basically, if they've been opening a bunch of your emails and have placed zero orders across all time,
+this is when you're going to be wanting to send them the flow.
+And it's basically just...
+You know, it joins the same segment, exactly the same flow filters,
+similar messaging in terms of like a well-timed, well-timed flash sale, basically, right?
+So, yeah, this is how you do that flow, relatively self-explanatory, very easy.
+That's why I kept it really short.
+Content wise, it's pretty much easier, the exact same.
+So, yeah, also smart sending, again, turned on.

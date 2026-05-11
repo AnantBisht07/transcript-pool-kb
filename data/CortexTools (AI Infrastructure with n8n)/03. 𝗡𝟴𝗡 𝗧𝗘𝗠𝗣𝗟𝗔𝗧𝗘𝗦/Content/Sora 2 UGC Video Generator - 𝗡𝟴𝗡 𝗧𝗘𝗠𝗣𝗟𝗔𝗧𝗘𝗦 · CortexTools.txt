@@ -1,0 +1,258 @@
+# language=en
+# probability=0.9932
+
+I want to show you guys this N8N automation that I just built that basically lets me make UGC style ad content just like this one on the left side of the screen.
+And I can make these types of videos every single day, like 20 to 30, 40 plus different videos just like this one.
+Just take a look at this.
+That is unbelievably uncanny.
+Like, it looks real.
+It has that kind of mobile UGC feel to it.
+This is just mind-blowing what you can do with OpenAI Sora 2.
+And inside of this video, that's really what we're going to talk about is how to use that new video generation model inside of N8N and how you can make UGC style ad content like this basically on a daily basis.
+These types of videos are extremely easy to make with this system.
+And inside of this video, what I'm going to do.
+Is I'm going to go over exactly how to build this automation step-by-step.
+That way you have the complete idea on how to do this yourself so you can start making content like this for your business, for your personal projects, whatever it might be.
+You can make videos just like the one I just showed you.
+Also, if this looks too complicated, and trust me, it does get a little bit dicey in here.
+You're going to have to do things like write JSON.
+There's some coding involved.
+There's some advanced omting for LLMs that you're going to have to do.
+There's just a bunch of complicated stuff.
+If you're not familiar with this kind of stuff, it could get a little dicey.
+So what I would highly recommend if you don't want to deal with all that, if you don't want to try to follow me and make mistakes along the way and get stuck for hours watching this tutorial video, I highly recommend joining our school community and basically just downloading this template for yourself.
+We have this little download file at the bottom here.
+We'll go ahead and download that.
+And just like that, you'll be ready to go.
+And you can start using this AI automation for yourself, whatever you want to use it for.
+And.
+Other than that, let's get into how to build this automation.
+So first things first, let's zoom in a little bit here so we can kind of see what we're working with.
+The very first thing you're going to want to work on is this UGC prompt and image upload feature, which is going to be an on-form submission.
+As you can see, I'll hit this plus button over here.
+I'll run over to the triggers, which I think I have to pull up manually here.
+Might not show immediately, or we can just search up on-form submission or form.
+There we go.
+And they then form basically, this is going to be the first part of your automation.
+This is how you're going to set this whole automation up and execute the workflow.
+I'm going to double click in here so I can show you how this works.
+Essentially, what you're going to do is you're going to set up a couple of important fields down here.
+First of these is going to be this one, which is going to be the first form element.
+And it's basically saying, what do you want to generate?
+Um, that's what I wrote here, right?
+Describe what you want to generate.
+And the element type here is text.
+Uh, this is a required field.
+So I toggle that on and basically people inside of that field will describe what they want to generate.
+Next up, we have the upload product image, and this is going to be a file upload.
+I turned off multiple files.
+You only want to really upload one file.
+And then next up here, again, required field, make sure that people of course have to upload that in order to actually use this.
+And then last but not least is the video aspect ratio.
+This part's really important.
+Uh, I just use this as a dropdown and the dropdown.
+And the options are either vertical or horizontal, depending on the type of video you want.
+I chose vertical for that first one.
+So then it gets that iPhone kind of framing that you saw.
+Um, you can choose horizontal if you want more of a traditional style, YouTube style, whatever you want to call it.
+Um, but basically that's what we did for this first one.
+I'll hit execute step, just to show you how this works.
+Um, I might have to pull up a different tab here.
+We might have to do a little refresh inside of the automation.
+So that way it actually pulls up for us.
+Let's do a little refresh here.
+Uh, and then we.
+We'll click on this one and hit execute step again.
+And then, as you can see, it pops up this little form right here, where we describe what we want to generate.
+We upload our product image, and then we add a video aspect ratio.
+We choose from that dropdown that we made, and then we hit that submit button.
+Now, once we've done that, we'll then move to the next step here, which is going to be uploading our product image to Google drive.
+And this is how we're going to be able to upload this to things like chat GPT and add that real looking.
+Product image inside of the video.
+So we can actually make UGC content with it.
+Uh, first thing you want to do, click in here and you're going to sync up your Google drive.
+This is really, really easy for authorization.
+You hit this little pencil button and then just basically sign into your Google account.
+And then just like that, you're pretty much ready to go.
+Next thing is going to be your resource.
+You're going to want to change that to five.
+And then for the operation, you're going to want to make that upload.
+Once you fit that in this part, you're going to have the previous node data here.
+I didn't pin it.
+Um, but in this case, it's going to be this exact thing, upload product image with these underscores, because basically what it's doing is it's taking everything from the input section, which is going to have that data there and then pulling it into this input data field.
+And just to make this a little bit clearer for you guys, I'm actually going to go ahead and do this step for you.
+So you guys can see, I'll just type in a bunch of random stuff.
+I'll say, ha ha ha ha person laughing or whatever, just to give you guys a, it's actually spelled laughing correctly.
+Then I'll choose just any file here.
+I'll just choose that original AG one that I had.
+And then I'll say it's vertical.
+We'll hit the submit button here.
+Form will be submitted.
+That'll submit our data.
+And then you get this little upload product image.
+Then we go into Google drive and then you can see what we're working with here and go to schema.
+And then basically what I'm doing for this input data field here, I'm essentially taking this guy and dragging that into there and dropping it right there.
+That's essentially all I'm doing for that one.
+Uh, next up here for the file name, I'm not changing anything.
+I'm letting it name the files.
+Didn't matter.
+And then these two parts are important.
+I change it to my drive and then change the parent folder to the images URL folder, which is a folder I created in Google drive, uh, where I upload these photos to in the first place.
+That's just kind of all I have to do with that.
+Uh, once that's all good, I can execute this step and then it will upload that image that I did, and it will upload it into my Google drive and it will output all of this info on the right side here.
+Now we can move on to the next step, which is actually looking at this photo and getting a.
+Distinct analysis on, uh, what the photo is and how we can put it inside of our, uh, UGC, which is basically going to be using this chat to BT analyze image, uh, node that we have right here, I'm going to click into this again.
+You're going to set up or authorization here for your open AI API account.
+Uh, very, very easy to do.
+You just go to open AI.com.
+Look for your API keys and into your account, and you just basically copy and paste it.
+You have this little pencil button.
+And then this is.
+Where you put in your API key, super easy to set up.
+Uh, next up here is the resource, which is going to be image operation, analyze image, and then we're going to just do a chat to BT for, oh, it doesn't really matter too much.
+One bottle you end up going with.
+Most of them are pretty good.
+And then we have our text input, uh, which is basically going to be a really big, uh, image of Ellis's prompt that we're essentially going to use to analyze the image and figure out what it is, what it looks like, the dimensions, the color, things of
+that nature.
+So we can translate that into the sore video.
+Um, I just cooked up a little prompt here.
+You can cook up your own.
+We have this exact prompt inside the school community where you can just copy and paste it.
+Um, if you want to save yourself in time, uh, input type is image URLs.
+And then for this very last one here, what I did is inside of the schema, I took the Jason web content link, because that's going to be the link to the actual picture, uh, inside of the Google drive folder that we have.
+Basically, I took that.
+And dropped it into this URL section right here, uh, where it then can take that info and then kind of take it and do what it will with it.
+Um, that once that's all good, you'll hit this execute step button, which will then go ahead and analyze the image.
+This actually goes pretty quick.
+Chachi BT has a really good, uh, API kind of structure.
+So these requests usually go by really fast.
+As you can see, it has given us a complete breakdown of what that would be.
+I think I can make this actually a little clearer here, but it'll be on the next step, but that's it for describe image.
+Next.
+Up is going to be the AI agent.
+This is an AI agent node that's hooked up to a chat GPT, uh, AI model with a structured output parser, just to kind of keep things clean.
+This is the little prompt that I did inside of the output parser.
+Um, and then inside of the actual agent itself, there's two important prompts.
+You're going to put in the first one is going to be basically the actual video, uh, prompt creation requests.
+Cause this isn't creating the video yet.
+This is basically just making the video prompt that will.
+Make the video, if that makes sense.
+Um, and then we have the system message down here, uh, again, inside of this one, uh, basically just a very, very simple kind of directory where I took some of the specific schema Jason over here, drop those in on our user description and reference images.
+Um, and then down here in the system message, we have a massive prompt.
+Uh, once again, every single one of these are going to be available to copy and paste inside the school community.
+So you guys don't have to worry about, you know, getting.
+Stuck inside of this tutorial video for hours and hours, and then you can basically just copy and paste those and it'll be a lot easier on your part.
+Uh, but that's basically how you set this up again, system messages, make sure to toggle on for required specific output here.
+Also make sure to change this cause it's going to start as connected chat trigger.
+I would recommend changing this to define below, just going to be a little bit easier.
+And that's how you're going to get access to this little prompt box right here that you can put stuff into once that's all taken care of, that's pretty much going to be your video prompt generator, which actually.
+I'll go ahead and run that so I can show you guys how that works.
+We'll execute that step.
+It's going to execute.
+Might take just a couple seconds here to contact you at GBT to actually run this node.
+And then as you can see video prompt, and then it gives us a full video prompt that we can use to make this video, which is pretty cool.
+Now, once that's all good, we'll head to the right here and go to the actual generation part where we're actually going to generate the video.
+Um, and this is going to be the sort to video.
+So I'm going to click into here.
+This is one of the most important parts of this automation.
+So make sure you pay close attention.
+If you mess this up, it can mess up the entire automation and you won't actually get the video.
+So just make sure to kind of really pay attention here.
+First things first, this is an HTTP request.
+Uh, that's the name of the node.
+So if you're unfamiliar with that, it ends this little guy right here.
+Basically, once you, uh, add that note in there, first thing you want to do is change the method to post, uh, which is going to be this right there.
+Then you're going to type this URL in four APR K I E dot eight I.
+Uh, in their API infrastructure, um, which is this website right here.
+Let's pull up there and I can delete blur right now.
+Lovely.
+Um, but anyways, inside of this, you're basically going to make an account with K I or Chi or however you pronounce it, uh, API, it's free to make an account.
+You don't have to spend any money, um, to make these videos.
+You might have to charge like five or 10 bucks into your API credits, but it's very, very cheap.
+And as you can see, it makes really, really good looking videos that don't have a watermark.
+Which is the craziest part of this whole entire process is that they don't have a watermark.
+That's really, uh, one of the main reasons why I really favor using this just because of that specific part.
+And it really kind of makes you enjoy the video a little bit more and really feel there.
+Um, anyways, basically, you know, you're going to sign up for this, um, we'll have a link down in the description.
+And then once you do all of that, uh, basically you'll be moving into getting your API key, which I believe all we have to do to do that.
+Uh,
+is go back into the AI and then click on this section right here.
+And this is where you can copy or API key, uh, to paste it inside.
+And we'll show you how to do it in just a second.
+So first things first URL right here, this is the URL I typed in, which if you're wondering where I got that URL from, uh, basically you go inside of the documentation.
+So you're going to go into, oops, enough documents.
+Sorry.
+We're going to go into the API usage models and markets, and then we're going to go to sort.
+Two.
+Pro down here, hit the try button, which will take you into their documentation.
+Here you go.
+Uh, we're going to choose the text of video, cause that's what we're doing.
+And then we're going to go to the API section.
+And then basically this is for the post command that we're doing.
+You just hit that little copy button right there and then paste that right into there.
+Um, then for authentication, we're going to do general.
+We're going to do Rick off type header off, and then we're going to do, uh, this K I or K K I E.
+I got to just start saying.
+And that, uh, I authorization, you're going to hit this little pencil button to make a new API key.
+If you don't already have this, by the way, you just do create new credential right there.
+Um, but once you do that, you hit that pencil button here to type in authorization.
+And then for this value part, this might get a little tricky, uh, what you're going to need to do.
+And we have this listed out in the school community.
+So let's pull it up just to make it really, really obvious here.
+You're going to type in this exact thing and then your API key.
+So it'll be that little space right there between the word bearer and you paste your.
+API key, which I believe we have that page up here.
+Where was that page?
+Uh, we had it a second ago.
+Uh, and then you're going to basically hit this copy button and paste your API key after bear into this little value part in these little dots down here.
+Once you do all of that should be set up.
+You can turn off, send query, send headers.
+You don't need to do any of that.
+You can toggle those off.
+Uh, you're going to want to toggle on somebody cause we're going to be sending Jason and then using Jason for the specific body there.
+This Jason, um, was.
+Really, really difficult to set up, uh, for whatever reason, there was just a ton of issues.
+I had to, like, go back and forth with, like, chat to BT and events, internal documents and everything.
+Um, if you just copy and paste this, it should work.
+Um, if it doesn't, uh, then you might have to do what I did and spend, like, 2 hours trying to kind of foot and angle it and make it work with the proper formatting and everything.
+Um, if you have questions, you can always ask me in school and I'll see what I can do to help you.
+But basically that's what you're gonna do for that.
+And then, uh, also just last, I don't know, batching, uh, items for.
+Uh, batch one batch interval, about a thousand.
+And that's what we do for that one that is fully set up to generate that for a video.
+Then we just have our final little bits here for efficiency.
+I have a little weight note here set at about 30 seconds.
+I have the video status.
+So instead of a post, we're doing a get this time.
+Um, and then for this one, we're doing the task ID.
+Um, as you can see right there, let's see if I make it a little bigger to see you guys can see we're doing the task ID.
+This is basically how we're going to tell if it's still.
+Like.
+Producing a video and we, we don't just sit here and wonder, oh, I wonder what's happening.
+Cause it's not very like obvious through these nodes.
+What's happening.
+So this node gives us a little bit more insight into what's being built.
+Then we have the, if node, um, this just basically loops that process until it's complete.
+Uh, and then once it's complete, it'll output into this output rather into this final HTTP request as a get.
+And then we can just pull that link and then basically download the video.
+And then we get.
+Uh, that.
+Final video, which I believe was right here.
+And then we get this little, little.
+Yeah, right here.
+And it's this like perfectly looking like finalized the video that looks really realistic, like scarily realistic.
+Um, and the product looks clean, crisp.
+It just, it's just insane guys, what this can do.
+So this is a, a really, really cool thing.
+Once again, if you don't want to go through that whole process, or if you're stuck in any part of this video, I'd.
+Highly.
+Recommend just joining our school community.
+Guys, we have a full tutorial posted in this, this video will also be broken down even further.
+So you guys can get a better idea.
+Plus you can just ask me questions if you're struggling with any part of setting this video up and we'll answer those inside the school community.
+I would highly recommend joining sooner rather than later though, or planning on raising the price soon as we just did a full revamp to the entire classroom, um, classroom 4.0 is coming out soon.
+And we're so excited to give it to you guys.
+So once again, check those links down in the description to get started with.
+This, um, if you're already in the school community, hi, how's it going?
+Welcome.
+And that's pretty much it.

@@ -1,0 +1,64 @@
+# language=en
+# probability=0.9995
+
+All right, so we've got the lyrics down, but how do we achieve that classic karaoke effect
+that highlights the text as you sing along? We don't want no booty karaoke video. Unfortunately,
+there's no free preset effect to help us out here, so we're going to have to get a little creative.
+Let's go back up to the top where we created our legacy title, but instead, let's click on color
+matte. This is going to create a solid background color graphic. Another way you can do this is by
+going to the project panel and clicking on that little page icon, new item, and selecting color
+matte. A little window comes up, press okay, and then now let's select a color we want our text
+fill to be. I mean, I already know the hex code of the exact color I want, so I'm going to paste that
+in here.
+But you know what? Feel free to do you and pick any color you want. Hit okay, and then another
+window will come up for the name. Let's just keep it as color matte and hit okay again. And if
+you're working with a bunch of different color mattes, it's a pretty good habit to name them
+by hex code just so you're not searching and clicking for different color mattes in your
+project panel. Neat tip, but it's all good for now since we're really only using this one.
+There it is in our assets folder. Nice. Beautiful. Let's drag it into our
+timeline.
+In the track just above our subtitle, and then trim it back so that it's the same duration as
+well. All right, sweet. Make sure the color matte is selected and head over to the effect controls
+panel. Right now, you might be thinking, what the heck is going on? All we can see is purple.
+Well, we're going to use an effect called blend to help us out. So let's type blend, B-L-E-N-D,
+in the subheadings.
+Add the effect to the box that's in our effects panel.
+Go to the search bar of our effects panel. That is drag it into our effects control panel or double
+click. And now we can see that we have a bunch of parameters
+we can work with. The first thing we can change is which layer or track to blend with our color
+matte. So I'm gonna select video track three, since that's where our subtitle is located.
+No change yet, but hang on just a second for mode. You have a few options here.
+select darken only and now here's where the magic is going to happen under blend with original
+let's bring that down to zero yes there we go and then the last option we can just leave it as is
+now the entire text is filled in with this color we've selected which isn't exactly what we want
+either but it's a process and we're getting there okay let's go back to our effects panel
+and search for another effect that you're probably going to be using a ton crop just like
+crop crop top now most of us probably know what cropping is but just to clarify the crop effect
+makes an image smaller by trimming away edges this is different from the scale effect which
+you can see on the right hand side of the image you can see that the image is smaller by trimming away edges this is different from the scale effect which
+doesn't trim anything it just shrinks the resolution of the video or image so let's grab
+this and drag it into our effect controls panel and now we're going to get into some next level
+pro key framing i love key framing key framings are the start and end points for animated effects
+so this mini timeline in the effect controls panel is synchronized with our main timeline and is meant
+to be used for key framing let's keyframe or animate our color matte layers so that the
+subtitles will be filled as they are sung make sure your playhead is at the beginning of the clip
+note how the playhead in our mini timeline also moved
+and then under crop see where it says left top right bottom these refer to the edges of our clip
+and just to the left of these values is a little timer icon called toggle animation effects
+and premiere have toggles which allow you to add keyframes let's click the toggle beside left
+you notice how a little diamond shaped dot appeared here on our mini timeline oh that's a keyframe
+so we can move the keyframe by clicking and dragging it and we can keep adding new ones
+by moving the playhead and then adjusting the value of it see right here another keyframe appeared
+just by changing the value so now whenever you change the value of this left edge it's going to
+add another keyframe unless of course you already have one selected in which case it would just
+adjust that particular keyframe let's keep changing the value so that it crops to the lyrics
+that are sung we're animating the crop so that it matches up with the words just like it does in a
+real karaoke video
+you see keep moving that playhead along and adjusting the left edge to add keyframes
+that's right it's good to add quite a few so that we can match it up really really precisely
+and it can get a bit tricky but we can always adjust them and move them around to get a nice
+smooth animation okay there we go yes just a few more let's play this to see how it looks
+spacebar oh my god that actually looks really good
+if you don't need to adjust it you can click and drag your keyframes
+along the timeline to slow down or speed up certain parts of the animation
+yo this is looking like a real karaoke video now you know what i'm saying

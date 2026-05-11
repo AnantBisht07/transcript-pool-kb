@@ -1,0 +1,37 @@
+# language=en
+# probability=0.9985
+
+so this is how you handle deliverability if the brand has not sent a campaign in a long time
+long time being two months or more if you've done it like i don't know like one and a half months
+almost two months yeah follow this protocol as well so regardless let's uh let's jump into it
+right so very simple decision making framework if your list size is over 10 000 subscribers okay
+then you uh so so sorry if your list size is under 10 000 subscribers yes then you can send
+to the whole list so if you're like 9 700 or whatever right then you can send to the whole
+list uh no if your uh list size is significantly over i don't mean like one two thousand kind of
+over right i mean like ten thousand over minimum right so if you're over that number what you want
+to do is you're going to send to the whole list and then you're going to send to the whole list
+you want to send the same campaign but drip it out over every uh 10 000 segment so for example
+if you have a 55 000 list right you want to split it into four 10 000 segments and one 5k segment
+right and how you would do this is you would create a uh the you would create a segment in
+klaviyo define as unsuppressed that will cover everyone who is not already suppressed in your
+list right so you would create a segment in klaviyo and then you would create a segment in
+klaviyo you're going to export that into a csv file split it into five different segments one
+being 10k 10k 10k 10k 5k okay and then you want to send the campaign to the 5k segment first
+wait two days send to another 10k segment wait two days send to another 10k segment etc
+so if you have a big list after you hit the whole list check engagements right if the open rate is
+25 or more on most of the campaigns then you want to do the same but send to a 20k segment
+list uh for the second campaign so create another campaign split it down into 20k 20k 5k uh sorry 20k
+20k 15k right and then you want to send another campaign check the open rates do this for three
+campaigns so another one after this right and then start using your traditional highly engaged
+segments so that would be in open email clicked email last 90 days for example right so if your
+you know i don't know 15 000 for example right then you want to send to the whole list straight
+away you want to check engagements uh you want to send three more campaigns like this so four total
+right to your 10k or less list right and then start using the highly engaged now really important
+if you see your open rates suck ass and i'm talking about you know under 25 obviously if
+it's like 23 24 it's fine but if you're really under the kind of like 18 you're getting into
+like low demand you're getting into like low demand you're getting into like low demand
+deliverability territory in which case after two more campaign after the first two campaigns start
+using your highly engaged list and then suppress the remaining list right anyone who's not in your
+highly engaged just get them suppressed unless they've bought from you in the past so this is
+a protocol to follow if you have not sent a campaign in a long time um should be fairly
+straightforward let me know if you have any questions

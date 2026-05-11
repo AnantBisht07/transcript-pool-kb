@@ -1,0 +1,63 @@
+# language=en
+# probability=0.9976
+
+Now, let's talk about the next problem with indexing excluded by noindex tag.
+So what's the noindex tag?
+Usually it's an instruction in HTML that tells Google, hey, Google don't index this page
+and Google accepted this instruction.
+So Google finds a noindex tag, then the page is deleted from Google and you can see that
+in Google Search Console.
+So where to check for pages excluded by noindex tag?
+As with any other problems with indexing, you click on indexing pages and then you select
+excluded by noindex tag and then you can review a sample of affected pages.
+And the question is how to deal with excluded by noindex tag?
+So usually when you say, okay, I don't want to get this page indexed, usually it's fine.
+But sometimes you make a mistake and you just need to ensure that there are no noindex
+tag implemented by mistake.
+Also if there are a lot of pages classified as a noindex tag, you need to review crawl
+budget issues.
+And I have a separate module on that.
+So yeah, we will do that step by step.
+There is a warning that Google ignores JavaScript links on the noindexed pages.
+And that's because when Google sees that there is noindex.
+Okay.
+Then it doesn't execute JavaScript.
+So it won't see any JavaScript links on this page.
+So this is something important when you care about JavaScript websites.
+And this is very tricky.
+And sometimes Google search console may be the only way to detect noindex issues.
+So now let me discuss very interesting case of Angular IO.
+This is the official website of Angular framework, which is by the way, quite.
+Popular.
+So Angular IO uses JavaScript to put a noindex tag on the page.
+And what's tricky, any SEO crawler wouldn't detect that problem except for Google search
+console.
+And this shows the importance of checking things in Google search console.
+We may have a lot of tools, different ones, like sometimes very powerful ones, but Google
+search console is the number one tool.
+That you need to check when you care about SEO.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.

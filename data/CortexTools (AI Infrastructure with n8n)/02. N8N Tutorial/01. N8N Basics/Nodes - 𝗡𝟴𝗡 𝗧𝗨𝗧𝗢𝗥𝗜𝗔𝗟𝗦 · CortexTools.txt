@@ -1,0 +1,385 @@
+# language=en
+# probability=0.9980
+
+All right so inside of this module we're going to be covering what a node is and how it works
+how they are kind of like the building blocks of every single AI automation you'll ever build
+this is essentially what you're going to be using and just kind of covering how to use them and
+basically what they are and how they work. Now these ones that you're seeing on the screen
+right here these are examples of a couple different types of nodes that you could see inside of
+various AI automations and who knows you might even use some of these yourself to build different
+AI automations that you're going to be confronted with or thinking about building inside of your
+agency or inside of whatever it is you're trying to build and we're just going to go step by step
+go through each of these show you kind of how they work and even how to set some of them up too
+just to give you an idea of the overall workflow of how to build these nodes and how to kind of
+set them up in the first place. Now when you get into N8n you're going to see this little
+plus sign and you're going to see this little plus sign and you're going to see this little
+button up here this is how you're going to open what's called the nodes panel this is basically
+where you're going to pull all of your nodes from and be able to start setting them up for different
+actions and different things that you can do inside of the automation and that's kind of how
+i got all these notes here is i just hit this plus button whoops zoom out a little bit there
+i just hit that plus button and then i start adding nodes to my overall canvas and workflow
+now what we'll do is we'll go to the left here and we'll start with this guy which is a trigger
+node we're going to have a whole entire thing on trigger notes and how they work but just to give
+you a very brief overview this is how most ai automations are going to start they're going to
+start with what's known as a trigger node which basically as the name implies triggers the
+automation to work right it executes the workflow which is this little button right here and there's
+a couple of different types of triggers which again we'll do a separate video on that because
+it's very there's quite a few that you can choose from but basically when you hit execute workflow
+it will do just like that execute the workflow one of the things you notice too is that when the
+workflow is executed these nodes turn green like this and they get a little check box in the little
+right hand corner which means that it's successfully executed and that node successfully
+worked now that is just the very very basics let's show you what happens when i click on this node
+this is what you know pops up this might be something that you'll see depending on what kind
+of thing you're doing so i've gone into a little bit more detail here but you can see that
+this node is currently working as a controller right now so this is what it's doing right now
+it's not going to work right now you can see there's really not much to edit here
+these two specific things settings and parameters are really what you're going to be focusing on
+and this is how you can kind of fine-tune and tweak all different variations in how these nodes
+perform and how they execute if you want to make changes so just as an example one of the things we
+have right here is always output data execute once retry if the workflow fails and so on and so forth
+to make it have kind of a different performance
+and basically do things a little bit differently
+than what the default state of it would be otherwise.
+Now, if I move over to the right here,
+we have a couple of other options.
+We have something called schema, table, and JSON.
+This is basically what outputs,
+if there is any data that comes out of this,
+it will appear on this side right here,
+and that'll be in the form of a JSON or a table or schema,
+and you can change the view
+and how that looks just by clicking on those.
+Then we have this little edit button here.
+If you want to edit any of that data yourself,
+you can just click that pencil button,
+and then there's this guy, which is the pin data button.
+This can be really, really helpful,
+and I highly recommend using the pin data button
+if you have a workflow that you're testing,
+because what that does is it essentially saves
+the data for you,
+so that way you can constantly refer back to it,
+and you don't have to start the entire automation over
+from the very beginning.
+You don't have to re-put in,
+let's say, you have a,
+like a form,
+and you're putting in info and doing all this stuff.
+You don't have to keep re-doing that.
+You can simply hit this pin data button.
+It'll pin that data that flows through the node,
+so you can then continue testing the workflow
+at the later stages without having to start completely over
+every time you want to test it,
+which is a huge, huge benefit.
+But that is kind of the basics
+of what you might see inside of a node.
+We're gonna get into a little bit more complicated nodes
+here in a second here,
+but that is basically what you would see
+in just a very basic execute workflow trigger
+in a node.
+Now, up next, I will go into the AI agent,
+and I will go into these AI nodes,
+but these ones are a little bit more complicated,
+so we'll start simple.
+Next thing I wanna cover is this guy right here,
+which is gonna be upload file to Google Drive.
+This is a Google Drive native node,
+so that means it's native to N8n, right?
+We're not using what's known as an HTTP request,
+which sometimes will be used
+if there's not a native application inside of it,
+and then we'll use something,
+like an HTTP request,
+but this one is native.
+That means it's inside of N8n.
+It has infrastructure.
+It's really well-tested,
+and it just works.
+That is what we're using right here,
+and this specific node,
+what it basically does is it uploads a file to Google Drive,
+and it just depends on what you're uploading,
+but again, let's say you have a form submission
+where you have the option to upload a file.
+That will, once you execute the workflow,
+and you can see here,
+this is another part I didn't mention,
+if you want to connect these nodes,
+if you want to have a connection between these two nodes
+so they float into each other,
+we simply take this little circle part right here
+and drag it by clicking and holding
+and dragging that into this next node right here,
+which is the upload file.
+As you can see, we have a secure connection here,
+and those two nodes are officially connected,
+and they'll kind of move around depending on what you do.
+Let's click out of that.
+Now, let's click into the Google upload file node,
+and this is what you're going to see.
+There's a couple of options
+that we can make changes to here,
+and this is going to be important
+because this is one of the things
+that I think most of the questions that I get about
+on how to use that made in,
+or I don't know what I'm doing,
+or I think I'm doing something wrong.
+Most of the time, you're going to find issues
+inside of this part that I'm about to show you,
+which is basically setting up what's known as authorization.
+I'm not going to lie.
+Some nodes are, all nodes are not created equal.
+Some nodes are a little bit easier to set up,
+while other nodes are very hard to set up,
+depending on how much support they have,
+and the authorization, and things of that nature.
+The reason I'm showing this Google one here
+is it's super easy to set up, guys.
+So, first things first,
+you see this little credential to connect with?
+This is what you're going to do to set up that connection
+between your Google Drive account and this node,
+that way they can talk to each other,
+and you can make changes to that Google Drive account
+through this N8n node.
+As you can see, I have it hooked up
+to my Google Drive account.
+If you don't have this already set up,
+you can hit this little Create New Credential button,
+which will then take you into the authentication setup screen.
+Now, there's a couple of things you can do here.
+You can enter in your client ID,
+your client secret, or your OAuth redirect,
+and things of that nature.
+Many times, what Google will do,
+if you hit this little edit button right here,
+you can just sign in with Google right here.
+Once you sign in with Google right there,
+that's all you really have to do.
+It automatically connects to their infrastructure,
+and you don't have to worry about making any changes,
+or finding your client secret,
+or doing all these other really complicated steps.
+It's just a whole lot easier.
+We're gonna make a whole video on authorizations
+and authentications, and how to do that,
+and how to make it as easy as possible for you,
+so don't worry if that seems a little complicated.
+This is just a really simple example of that.
+Now, for the resource part here,
+this is basically what type of thing you're uploading.
+Because this is an upload file node,
+there's a couple of different things we can upload.
+We can upload a file,
+or a folder.
+We can upload a file or a folder.
+We can upload just a folder by itself,
+and then so on and so forth.
+There's shared drives, custom API calls,
+and things of that nature.
+We have the actual operation,
+which is basically what this node does.
+As you can see here,
+we have a ton of different options to choose from.
+Once again, we have that upload option,
+but if we wanted to change this,
+we can easily just change this operation
+to anything that's kind of presented right here.
+So copy,
+create from text,
+delete,
+download,
+and pretty much anything else you can find.
+Now, up next here is gonna be the input data field name.
+And with any different types of nodes,
+you might see things like this
+where you can take info from the very first part here.
+If you can see,
+this is what's called the input.
+This is typically when you connect it to a previous node,
+you're gonna see a whole bunch of data input
+in this whole section right here.
+This is important because what you can do with this,
+is you can take the schema that appears,
+which are these kind of little icons or tokens right here.
+And you can essentially take them
+and go ahead and drag and drop them inside of these fields.
+If you want it to intelligently say,
+okay, let's say you have an input
+where you execute a workflow
+and the type of data that you want that to be contingent on
+is let's say the time of day or the day that it happens on.
+So we'll look at today, right?
+Or we'll look at an hour,
+whatever the time you wanna use this,
+we can take that, drop it right into there.
+And that gives us this little JSON expression,
+which basically will make it so that way in this node,
+when it uploads a file,
+it will only do so depending on the time, right?
+Which is kind of what's represented there.
+And then you can do that with any kind of part
+of this schema and you can get really creative here
+with the types of things you can do.
+As you can imagine,
+there are just endless combinations
+and possibilities you can do with these
+that become very, very useful.
+File name, this is going to be something
+that I usually just leave blank.
+You let the AI name it for you
+or let the file name just remain,
+whatever it is you upload.
+This one doesn't matter too much.
+Now, this next part here is a little bit more important.
+We have the parent drive and the parent folder.
+This is just gonna be the connection
+to which Google Drive account you're gonna be connected to.
+And then the next one is gonna be the actual folder
+that you wanna put it into.
+I have a ton of different folders that I can connect it to.
+And these will only appear after you actually connect
+to your Google Drive credentials.
+So make sure you do that.
+Once that's all set, you can execute the step.
+We'll see if it even works.
+I don't have anything set up here,
+so that didn't surprise me.
+But basically, once that's all said and done,
+it'll upload into this output.
+And that is basically kind of the basic setup of that node.
+Now, these other two nodes over here,
+before we get into the AI stuff,
+these two nodes are very similar.
+Once again, you'll click into them and you'll see,
+a bunch of options here to set these up.
+We'll make entire separate videos for these
+because HTTP requests can get really,
+really complicated really quickly.
+And I don't wanna overwhelm you guys
+with too much info right now.
+Then there's also the convert to file one.
+Again, most of the time that you're spending
+inside of your nodes, you're worried about the input,
+the actual settings and parameters, and then your output.
+And that's most of what you're gonna be
+concerning yourself with.
+Almost all of these nodes operate
+with that exact infrastructure.
+So it's really, really important.
+It's really not too complicated.
+All right, now let's do the fun stuff.
+Let's get into the AI agent
+and the message model AI nodes that we have right here.
+So again, these have the same structure, right?
+We have that input, we have the parameters and settings,
+and then we have the output.
+But one of the main differences for this one
+is we have this little button right here,
+which basically shows us, you know,
+instances of when we run this agent,
+what outputs and what, you know,
+what was it at?
+What time and when did that happen?
+Which is kind of helpful depending on if you're using
+something that's really like time sensitive or time-based.
+But that's really only the main difference here.
+The central part of these AI agents are important
+because this is how you can kind of really start
+playing around with getting these things
+to do things you wanna do.
+So inside of the AI agent, for example,
+this is what it would look like default.
+What most of the time you're gonna end up wanting to do
+is do define below where you can basically feed it
+like chat GPT prompts.
+Like, you are a agent that says hello to me,
+or something like that.
+And I'll just basically have that,
+and then I'll execute step.
+Well, I can't do it because it's actually not hooked up
+to an output or a chat box,
+which is what you would have to do.
+But basically this is how you feed it
+those kind of prompts that you want it to do,
+where it will be a lot more of a customizable type thing
+that you can make changes to.
+And that's pretty much it.
+These ones, again, they're not ultra complicated.
+I have it hooked up already to this open eye chat model,
+which is basically through my open eye account,
+which once again, that's authorization
+that I'll show you guys how to do in a future video,
+just cause it gets a little complicated,
+but still very, very easy to do.
+So don't get freaked out or overwhelmed by that.
+But that's basically how you make these things think.
+You have to actually connect it to a chat.
+Well, I'm gonna go ahead and delete this
+just to show you how to do that.
+There's a couple of different end points on here.
+One that if you don't have it,
+like if you don't have a chat model hooked up to this,
+it will not run.
+So I highly recommend that you hook something up
+so it actually works.
+As you can see here, when I,
+just to give you a really, really easy,
+make it really easy for you guys to see,
+I click this plus button here,
+which opens up a bunch of different large language bottles
+that I can choose from.
+I'm gonna type in open eye chat model,
+which will be this one right here.
+I'm gonna click on it.
+And then once I click on it,
+it'll set up my little credentials and everything.
+And then just like that,
+we have this AI agent ready to go.
+The biggest thing is we would just have to like connect it
+to something like that.
+Then we would have basically the beginnings
+of an AI agent automation,
+which is what most people wanna build these days anyways.
+The same goes for message.
+This one's less complicated
+cause you don't have the memory and tool parts here.
+Those once again, we'll make a future video on
+just because of the complications and everything,
+but the same thing, this one.
+And you don't actually,
+what's interesting about the message,
+this is the open eye chat model thing.
+Oops, accidentally activated it there.
+You actually can connect this to just about anything
+you can think of.
+It's not necessarily just the open eye chat model.
+Like we have the agent,
+this is already hooked up to chat GBT.
+You can hook up different types of things here.
+So like an MCP server and HTTP requests to memory callback
+and things of that nature that just make this a lot more
+intelligent inside of the actual workflow.
+That is pretty much it for nodes though.
+Those are the just very,
+very basic overview on how nodes work,
+how they look and what you can kind of expect to do
+inside of them.
+You're gonna get really, really comfortable with this.
+I promise if this seems like a ton of info,
+it's very complicated if you're a first time user of NNN,
+but I very much will promise you that this gets easier,
+especially as you get more act as building these types
+of automations,
+eventually you'll be able to do this like blindfolded
+in your sleep.
+I promise you it gets so, so much easier.
+You just gotta wait and see and be patient.
+But that's pretty much it.
+If you guys have questions,
+do not be afraid to message me personally or post them
+in the school community and I'll answer as many questions
+as I can as quickly as possible.

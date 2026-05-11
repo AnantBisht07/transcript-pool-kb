@@ -1,0 +1,556 @@
+# language=en
+# probability=0.9980
+
+Shout out to Squarespace for sponsoring this video.
+What's up, everyone?
+My name is Sara Dietschy, rhymes with peachy.
+And today, we are talking about virtual production.
+So some of you guys might have seen the behind the scenes
+of Mandalorian when it came out three years ago.
+That was a huge, big volume virtual production stage.
+And so we're going to talk about how that actually works.
+But also, I'm not in my office right now.
+I'm actually here on a virtual production stage
+with Sony at NAB.
+Where I can do things like this.
+So we are talking all things NAB.
+But more importantly, virtual production.
+So you're going to see a lot of different types of these LED
+walls.
+And I'm excited for it.
+So let's get into it.
+So NAB.
+Yes, I know it was over a month ago.
+Apologies, this video is a little bit behind.
+I realize that when you go to conferences,
+you just shoot a lot of random stuff.
+Maddie, how's the NAB been so far?
+It's fun.
+Hey, look, it's Gerald and Dunn.
+Wait, who's filming this?
+Am I?
+Why am I holding your camera?
+I employed Gerald.
+He's going to be my new filmer.
+So let's go and check out NAB.
+Wait, we'll get some action shots.
+And YouTube does not want random stuff.
+YouTube wants you talking about one subject.
+So it just took me a minute to put this together.
+But one thing that I noticed is virtual production
+was everywhere.
+Every single booth it seemed like, it just
+had something to do with virtual production.
+It was so cool.
+To be on Sony's virtual production stage.
+Do you want me to stand on a box?
+I tried Vu's virtual production set up on the motorcycle.
+OK, this is exciting.
+It's so awkward.
+Hopefully, I did OK.
+It felt stupid.
+And turns out, it looked stupid.
+I wish they actually sent out the full horizontal video.
+They were shooting with such a fancy camera.
+But of course, everything now is to just share
+vertical and social.
+So that was a little bit of a bummer.
+But because the motorcycle wasn't moving
+and the camera actually wasn't tracking with the background
+and the fact that it was a super digitally background
+is what led it to make a cool Instagram story
+but not the best actual example of virtual production.
+And we're going to get into that in this video.
+What makes virtual production cool versus maybe some things
+that just fall flat.
+And speaking of falling flat, when
+I was researching for this video,
+virtual production obviously has a lot of positivity around it.
+Because it is a cool, futuristic,
+technology that, well, has been around in Hollywood.
+But it hasn't really been perfected.
+And I started to learn shows like Mandalorian
+that really put virtual production on the map in 2020
+didn't have the easiest time with it.
+It really isn't just, oh, you just figure out everything
+in pre-production.
+And then you don't have to do anything to it after.
+I found all of these breadcrumbs across the internet
+about Mandalorian not even using the backgrounds that they shot.
+Whoops, OK.
+Fix it in post, right?
+We know how to do that.
+I don't know, man.
+Is it all a cover up?
+But some of you guys might be like, Sarah, what the heck
+is virtual production?
+In short, it's just a bunch of LED panels
+that stack together and make a bigger LED panel.
+And it can be the size of a very large wall.
+Or it can be curved to create a ginormous volume.
+And on that screen, you could have a multitude of things.
+You can have a 2D background and then put physical props
+in front of it.
+So that's what I did to film the intro of this video.
+With the FX6, I shot a blank plate of my office
+without my desk or chair.
+And then we inserted the desk and chair at NAB.
+And so if you want to take a step further,
+you can have a fancier looking 3D background.
+This plate at NAB was shot, of course,
+with a fancy Sony Venice cinema camera.
+As you can see, the video is super crisp.
+They shot it with a lot of resolution.
+And because it's a town, you have
+the leading lines of the road.
+And it just looks more realistic
+when you put that subject in front of the background.
+And then the next step is where we get really fancy.
+And this is where a lot of virtual production happens.
+OK, so you guys have seen now two examples of me
+with 2D backgrounds.
+But where it gets super cool is when the camera moves,
+also the background can move.
+This is where you have something called the thrust up.
+This is when you start introducing live camera
+tracking.
+So there's a sensor on top of your camera.
+And then there's a ton of cameras up above shooting
+the environment.
+And that information is then
+relayed to the background.
+So what you're putting on the LED wall behind you
+is a complete virtual environment that
+was built in Unreal Engine.
+So all of that information from the camera
+you're shooting your subject with to the cameras
+that are shooting the environment
+gets sent to your LED wall.
+And as you move the camera to the left, your frustum changes.
+So this camera tracking allows for this proper parallax effect.
+Think about it.
+I'm looking at my camera right now.
+My eyeballs are a cinema camera.
+When I move to the left, I start to see more
+of the right side of my camera, right?
+Because I'm moving in a 3D environment.
+And so that's what's happening with live camera tracking.
+So your frustum is actually changing
+as the camera is moving.
+It is so cool.
+And so that's why it can look kind of fake and not good
+at all when you stick a subject right in front of just
+a flat screen.
+If the camera is moving, but the environment
+is staying static behind you, well, that's not real life.
+Right?
+That's just going to look fake.
+Oh, you're shooting in front of a screen.
+Mandalorian combined all of it to make it look so cool
+because they had physical props.
+They built these entire physical environments
+in front of these huge volumes.
+And so they combine both practical things
+and the virtual production wall behind them
+to get a really cool end result.
+So a lot of the work that visual effects artists would
+do in post-production with a green screen
+has actually moved to pre-production.
+Making all of these digital assets.
+You can design an entire world in Unreal Engine
+from the ground up or buy 3D assets from different 3D model
+stores, right?
+And then stick a subject in front of it
+and then explore that world with the camera
+in your real life subject.
+It's pretty crazy when it's done right.
+At Sony's booth at NAB, I actually
+got to chat with a DP and focus puller who
+have been on these sets.
+What I think is really interesting is, for example,
+the plates we shot here, we shot them in Montana
+in the snow.
+And somewhere that might be hard for the production
+to get to, especially if it's just for a couple of days.
+And to bring that into this environment
+where we have control, there's a lot of freedom there.
+So there are a ton of positives with virtual production.
+You have infinite golden hour, right?
+So instead of only having 30 minutes
+to shoot that perfect scene, right?
+You now have full control to shoot that scene
+however many times that you need to in order
+to get it perfect because you control
+100% of the lighting and the environment, everything.
+You're able to really quickly transition
+in between different sets and different scenes.
+Reflections on costumes and objects
+reflect the actual environment.
+So that saves a ton of time in post-production.
+I don't even want to know how long it takes the Marvel people
+to clean up all of the green spill from the green and blue
+screens.
+Another point was how much money you
+save from not having to scout all of these locations
+and traveling to the locations.
+However, I feel like that's just substituted
+for the pre-production time visual artists have to spend
+actually making these.
+So I don't think you're saving time there.
+You're showing up on set knowing exactly what the weather is,
+what the colors are going to be.
+The only variables you have to worry about is actors acting.
+And speaking of actors and well, everyone on set,
+they are just so much more immersed into the actual story
+because they feel like they're in it.
+Yeah, there's definitely times where you're in the in the moment
+and in the shot, like either point focus or operating
+and you kind of peek your head out and really forget
+where you are for a moment.
+I mean, it's pretty funny.
+You can be you're really in the shot and then all of a
+sudden you look around like, oh, yeah, this isn't real.
+So the line is really blurring in between mediums, right?
+Unreal Engine is usually used to build video games.
+The crossover into film is actually pretty cool.
+I mean, think about it.
+You could potentially port over the same environments
+that you made for the movie straight into the video game
+that then users can then explore for themselves, right?
+There's many possibilities just beyond just shooting
+a TV show or movie.
+But there are problems.
+It's not perfect.
+Does it?
+Does it actually save time when it seems like a lot
+of these productions are still having to spend a ton of time
+in post-production fixing things because, well,
+taking a camera and shooting it at a LED wall has some issues.
+Take your phone camera and just shoot it at your TV.
+You're going to get some worry.
+You're going to get some some weirdness, right?
+And that comes up.
+And what's so interesting, as I research this more,
+I found all of these breadcrumbs across the internet
+about Mandalorian not even using the backgrounds that
+they shot with this wall.
+Apparently, they still did a ton of rotoscoping
+in post-production.
+If you don't know what rotoscoping is,
+it's basically just masking your subjects out
+from the background and inserting another background,
+which is not something you would think
+you would have to do with virtual production
+because that's kind of the point, right?
+So you still get some of the benefits, right?
+The actors were right in the action.
+The reflections that were happening off
+of the very reflective armor of the Mandalorian
+were still accurate to the actual environment.
+You just couldn't have a costume like that if you were shooting.
+Green screen.
+But it's just kind of interesting that Mandalorian
+led the charge with this virtual production thing
+and still had to spend all the time in post-production
+fixing a lot of it when that really is the biggest selling
+point.
+I don't know, man.
+Is it all a cover up?
+Is it big virtual production?
+And it really just started from someone's comment at NAB saying,
+oh, yeah, you know, Mandalorian, they had a rotoscope out almost
+all of the backgrounds and put in high res versions
+of the backgrounds of blah, blah, blah.
+And that led me to Googling and then, you know,
+I would see a tweet here or a YouTube comment there.
+But I could not find any official news articles
+or interviews talking about it.
+Just redacted Reddit comments and little threads here and there.
+It's interesting.
+It's very interesting.
+So my hypothesis is, yeah, the first season of Mandalorian,
+they tried out new tech and it didn't work out the way
+they thought it was going to.
+But all of their newer Star Wars productions
+are still using the same technology.
+So my guess is ILM, who did all of the virtual production
+from Mandalorian.
+Was like, whoops, OK, fix it in post, right?
+We know how to do that.
+And they see this technology as something
+worth investing in and learning along the way.
+And I guess it might just be very, very messy up front
+because it takes a lot of money.
+That Mandalorian screen was like a $30 million wall.
+How do visual effects artists feel?
+Well, they have a huge part of it.
+Like, we can't do this without them a lot of the time.
+They have to help build these worlds.
+They have to clean up the edges.
+I think it's a hand in glove.
+Yeah.
+It's a glove thing with visual effects.
+I don't think they're antagonistic at all.
+And so VFX artists, don't worry.
+You still have a job.
+The tools might be changing.
+But all I've learned in my research for this video
+is, wow, it still takes a village.
+Disney has another Star Wars project coming up
+that is using this tech.
+And you know, it looks super cool.
+I mean, sometimes I feel like everything is just
+getting a little too crisp.
+And so sometimes that makes it look a little fake.
+But nonetheless, looks better than this.
+So going back to the issues, what specifically
+are those issues that led to all of that rotoscoping?
+Number one, moiré.
+So this happens when you have clashing patterns
+in between a screen and a camera.
+Moiré is the main issue why Mandalorian
+had to redo a lot of the backgrounds.
+This is why a lot of virtual productions
+have to have a very large space to shoot
+because you don't want the camera
+to get too close to the screen.
+So the distance in between the screen and camera
+can affect moiré,
+but also something called the pixel pitch distance.
+The smaller the pixel pitch means
+that the pixels are closer together.
+The closer the pixels, the better the image is
+and the less moiré that you're gonna get.
+So the closer to the wall, you can actually shoot,
+which then means, well, maybe you don't need
+as big of a wall because you don't have to shoot
+so far out.
+This is actually a part of the big bet that Sony is making.
+So my name is Masaki.
+I'm in charge of Sony's larger production studio.
+It's called Sony Innovation Studios.
+As a stage-wise, I'd say we are not the biggest stage
+in the world, but resolution-wise,
+most likely one of the highest resolution we have.
+Essentially, we want to change the perception
+that some people think that virtual production,
+you cannot shoot the background,
+and that may be a combination of the asset quality
+or the display quality.
+We want to change the perception.
+Even if virtual production,
+you can focus on the background
+because you have high-resolution panel,
+and that's something we have been trying our best to solve.
+They're making walls with much smaller pixel pitches
+than the industry standard.
+The standard is above two millimeters,
+and while they're new walls,
+have a pixel pitch of only 1.5 millimeters.
+Another issue is color,
+and something that you have to correct and fix in post.
+A lot of the times, the color of the LED wall
+is not gonna match perfectly with the color
+that the camera is shooting.
+And then another issue,
+if you're shooting with real backgrounds,
+is actually having cameras that shoot high enough resolution
+for the plate.
+So think about it.
+If you have these huge LED walls,
+well, you then have to have cameras that shoot
+super high resolution to fill up those walls.
+Of course, that's not something that you have to worry about
+if you're building a virtual environment in Unreal Engine,
+but if you're going for a real environment,
+you need a lot of resolution to make it look real.
+And then last but not least, cost,
+which I don't see this problem being solved anytime soon,
+but those virtual production studios
+are charging day rates of anywhere from like 40,000
+to $100,000 a day.
+Because not only do you need the wall,
+but you also need the equipment that can utilize it.
+In the past three years, a ton of companies have popped up.
+So maybe competition will bring the cost down, maybe?
+I think the companies entering the arena
+are kind of playing with an all or nothing mentality.
+They're like, no, we need to develop
+our own proprietary technology that makes us the best.
+So we are one of only three or four production studios
+that then gets acquired by a Disney or a Sony, et cetera.
+And I imagine these will be kind of like their own technology
+that they're going to use to make the most out of it.
+So I think that's a huge challenge for us,
+and I think this is a huge challenge for us as well.
+And I think that's why Sony is really paying attention
+to this space, because they have the money to invest,
+they have the money to invest in the music studios,
+and this really isn't going to democratize filmmaking,
+at least for the next 10 years,
+because in order to make this look good,
+you need the money, the money and the talent
+and the expertise.
+Bringing it back to Sony, I think this is why Sony
+is so focused on this at NAB,
+not just because they have their new LED walls
+with the minimal pixel pitch,
+but they also released something new
+called their Virtual Production Toolset.
+So this includes a virtual Venice camera,
+a display plugin, and a color calibration tool
+that works directly with the virtual production toolset.
+So this is a really big deal for Sony,
+and I think that's why Sony is so focused on this at NAB.
+And I think that's why Sony is so focused on this at NAB,
+because they have the money to invest in this technology.
+They have the money to invest directly within Unreal Engine.
+So the display plugin allows virtual art departments
+to have access to the Venice's color pipeline.
+Remember Venice, that's like the fancy cinema camera, right?
+So they have access to the Venice color pipeline
+during pre-production to create all of those assets
+that you need before you show up to shoot.
+This plugin also creates an alert system,
+both in pre-production and while you're shooting
+when it detects mooring,
+because oftentimes you're not gonna see that in real life.
+And then with their color calibration toolset,
+the colors on the wall and the colors in camera
+will also match up perfectly,
+so you don't have to fix that in post.
+So all of those tools seem like a great step
+to get virtual production one step closer
+to what everyone thought it was
+when all of those Mandalorian behind the scenes videos
+were coming out, you know,
+truly capturing everything in camera.
+I don't think it's gonna trickle down
+to us normals for a while,
+but I did see a little bit of that at NAB.
+It was actually pretty cool before I send you off
+with that clip.
+Squarespace, thank you so much for sponsoring this video.
+Squarespace is the all-in-one platform
+if you are a artist who wants to show off their portfolio
+to the world to get more clients
+if you run an e-commerce store.
+If you have a physical location
+where you need to book appointments,
+they have all of the tools that you could possibly need.
+Squarespace is always adding so many features,
+and guys, the end of last year was a huge update.
+They introduced the fluid engine and it changes everything.
+You can use one of their beautiful templates
+to start it on your website,
+or you can go with the fluid engine,
+which is essentially a drag and drop website builder
+where you can put photos, different blocks,
+email newsletter blurbs, anything,
+wherever you want on the website.
+So building a website on Squarespace
+is now 100% customizable,
+and you can adjust things on how it'll look
+based on if someone's viewing your website on a desktop,
+a phone, a tablet, the sky is the limit now.
+And Squarespace has always had amazing third-party extensions
+that help take your website to the next level,
+if you're selling physical goods, digital goods,
+anything under the sun.
+I just opened up a Printful store
+that integrates into my Squarespace website for March.
+It's just, there's so many things.
+And now I'm finding so many more fun things,
+like there's this plugin
+that changes the cursor to a peach emoji.
+I don't know if you guys can tell,
+but I'm very excited for the SaraDici.com 2.0,
+all on Squarespace.
+So whether you need to do scheduling for a space rental,
+or maybe you're a creative
+and you wanna show off your portfolio to clients,
+or you wanna start kind of a Patreon-like community,
+but on your website, sell physical goods,
+sell digital products,
+you can do it all with Squarespace.
+It is time to build your beautiful Squarespace website.
+If you wanna check it out,
+go to Squarespace.com for a free trial,
+or go to Squarespace.com slash SaraDici,
+that's me, for 10% off of your first purchase
+of a domain or website.
+Okay, so if you're sitting at home and you're like,
+well, how does this affect me?
+I watch the content, I consume the content,
+it doesn't matter if it's green screen,
+it doesn't matter if it's digital production, who cares?
+Well, this concept of shooting something in front of a screen
+isn't just for the big guys.
+I've actually shot B-roll of technology
+in front of my Samsung QLED 8K TV,
+and you know, it turned out pretty good.
+Now, that TV being 65 inches doesn't make it the best
+for that, you know, usually you want
+a little bit more space,
+but this is really not a foreign concept,
+and I love seeing what Potato Jet did with his new studio.
+He essentially just got, I think, like, three times,
+I think, like, three times,
+three TVs, put some curtains over it,
+you know, using physical props in front of a screen,
+and then he can change his background in his videos
+to whatever he wants,
+and it literally looks like it's a real background,
+and you're just looking through a window.
+It is so cool.
+There were a lot of really cool
+virtual production demos at NAB,
+but this one was definitely one of the coolest,
+and I feel like something that you guys
+could probably use, like, right now.
+We have the Axun Simo Pro here,
+which has an SDI and HDMI input,
+so we're taking the video signal from the camera
+out into this device.
+This converts it into a stream
+that then goes to an iPhone or an iPad or iOS device,
+and what we're feeding here is an iPad Pro
+running a beta Chromalink app,
+and then we have these tracking points here
+that are tracking the colors in the shot.
+This one's tracking up here.
+This one's down here,
+and they're controlling two pro-like light,
+up here, so the color of the lighting
+is following the color of what we're shooting,
+and it's kind of a poor man's virtual production.
+It's just a TV.
+That's all it is,
+but a lot of people are doing this now
+because you can do car shots.
+You can do all sorts of really clever shots
+just with a large TV,
+and when you have the ability then
+to track the color of the lights,
+so if it was a car shot, process shot,
+as the car goes under the trees and things like that,
+the light would change,
+and that's one of the things
+that really makes virtual production much more convenient.
+One thing is when the foreground lighting
+matches the background lighting.
+Okay, these videos always, always turn out
+to be longer than I think.
+Did you enjoy it?
+I know it was kind of out of left field,
+but I found it interesting,
+so even if only 12 people are watching this video,
+hello, hi, how are you?
+Again, Sarah Peachy.
+Like that like button.
+Hit the subscribe button down below
+for new videos every single week,
+and until next time, everyone,
+stay peachy.
+Okay, bye.
+Bye.

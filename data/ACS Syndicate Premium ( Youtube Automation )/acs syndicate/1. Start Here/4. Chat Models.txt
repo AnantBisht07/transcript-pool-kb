@@ -1,0 +1,34 @@
+# language=en
+# probability=0.9995
+
+So next, we have the chat models. So this is basically the brain of your AI agent.
+You can use anthropic, which is Claude, or you can use chat GPT. So if we just delete this,
+and we click here for plus on the chat model, and we search open AI, click here. And now we have our
+open AI chat model credential connected. So it's basically like chat GPT. So I go through this in
+the beginner guide on my channel, but you can come here to this link to get your API key for
+open AI. Once you're logged on, and you can, once you've added a little bit of money to your billing
+isn't on this section, actually, you can come to your API key, click create new secret key,
+name it, click create key, and then it will give you your key, you can come back into Anaden,
+open your thing up, click here, create new credential, and you just paste it in there,
+and you're good to go.
+Let me see if I can find the billing section. So let me try click this settings up here.
+Billing right here. As you can see here, this is where you add a balance to be used inside of
+Anaden. So these are the different chat models. I like to use anthropic for like stories, scripts,
+things like that. And I like to use chat GPT for just generalized anything else.
+You can also use let's see what else we have. Right? You have Gemini. What's the other one? Yeah,
+grok groks. Pretty good. I mean, I haven't used them, but they're always kind of racing each other
+to the top. So they sometimes one's better than another. And that is essentially chat models,
+right for the AI agent. And you can also there's also a node like if we come up here, hit AI, open
+AI.
+Click message a model. The open AI has its own little message a model mode, or node, sorry,
+that you can connect. And then you have your prompt. And this just keeps things kind of
+simpler. If you just want to use that, but I like to use the AI agent just because I know how to use
+it. And I like using it because you can also add, by the way, down here, see memory. If you want it
+to remember, you can click here, and then click on simple memory. We won't get into these different
+types of memory, but you can click simple memory. And that way, it will remember the past
+conversations that it had, and it can use that as context. And there's also a tool for the AI agent,
+which we won't get into right now. But this lets it actually access different things. Or to get
+different information for its output. Right. But depending on the workflow, I can explain this, but
+in most of my workflows,
+um, because they're mainly content based, I don't really use tools.
+A whole lot. But that is chat models.

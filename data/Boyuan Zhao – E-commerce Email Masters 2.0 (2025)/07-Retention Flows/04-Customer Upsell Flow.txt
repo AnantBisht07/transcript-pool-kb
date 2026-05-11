@@ -1,0 +1,64 @@
+# language=en
+# probability=0.9995
+
+guys so today i'm going to show you how to build out the customer upsell flow so the goal here is
+to get existing customers to buy from you again as soon as possible obviously this is desirable
+for the brand because just imagine if you can shorten the buying cycle from 90 days into like
+a week right massive value is created because you know it's gonna allow the brand to spend a
+lot more aggressively on customer acquisition because the lifetime value of that customer
+is going to be realized a bit earlier so the trigger here is fulfilled order right so once
+an order has been shipped they're going to be entered into this flow the reason why you want
+to do this instead of the is because like if you use placed order it's going to be post-purchase
+upsell and that could clash with the customer thank you flow right and also the contents of
+this is going to be slightly different compared to the upsells in the customer thank you which
+is like a direct post-purchase upsell right
+this is also a post-purchase upsell except with a slightly longer delay so filters wise we need
+four filters placed order fulfilled order refunded order cancelled order or zero times in starting
+this flow obviously if they placed another order then you probably don't want to run through them
+run them through this flow again right and also if they've refunded or cancelled the order
+they probably don't want to be upsold onto something else that is like
+a complimentary good right so let's dive into it email one the overall angle
+is something along the lines of based on what you bought bought here's what you might need so
+for example if they bought um i always go back to skincare it's just like such an easy way to
+explain everything but if they bought a cleanser right then they probably want some sort of
+moisturizer at some point right in which case that would be upselling them onto a complimentary good
+alternatively you can upsell them onto bundles right you can also upsell them onto the more
+of the same thing right so if you're buying a cleanser and you're buying a cleanser and you're
+buying a cleanser and you're buying a cleanser and you're buying a cleanser and you're buying a cleanser
+so for example if you uh if you sell some sort of consumable good like skincare like
+supplements like food like drinks right you could just sell them more of the exact same thing
+like literally that is the magic right you can sell them the same thing at a discount
+so the overall angle could should be you know if you are a single product
+consumable good then it will just be the case of hey buy again right now and get this exclusive
+deal on a massive bundle right alternatively if you're a multi-skew store and have complimentary
+goods you can say based on what you bought here's what you might need right and this would often be
+triggered by like the leading product because most stores honestly they get 80 percent of their
+revenue from 20 percent of the products right Pareto uh Pareto Pareto principle applies
+so you would just have a separate conditional split uh on inside the actual flow itself
+right where you're splitting it based on what order has been fulfilled right if order fulfilled
+order contains this item then and that would be like your main seller right you would upsell them
+onto complementary items now in terms of email too I don't like to have like a super long upsell
+series right you can introduce your own upsell series and you can introduce your own upsell series
+you might want to introduce it in uh email one as well but basically it's just like you know
+talking about why you actually might need the products that you're being upsold to
+and then also introducing some sort of special offer element to encourage people to purchase
+again because obviously you know they just spent money with you and they need some sort of incentive
+here to just like rebuy because a lot of the times you know some not a lot of the time sometimes like
+the the product wouldn't have actually arrived before
+um this series is triggered in terms of the delays I like to have a decently long delay
+because I like to have this uh type of upsell beach be sent after they've actually received
+the product right so I normally like to time this between 5 to 14 days depending on like the
+nature of the store right and then also by default I believe in Klaviyo this is enabled which is
+like um delayed until a specific time of day this is pretty much
+the only flow where I actually recommend this and the reason why I recommend this is because
+you know the fulfillment centers might fulfill at any time of day right so you want to be optimizing
+for roughly around the same times that you know people would be most receptive to opening emails
+right in which case it could either be early morning afternoon or evening so this is kind
+of like account dependent and this is something that you're going to probably know based on the
+account that you're working on right now so uh ignore like these time stamps
+in in terms of um 7 p.m and 7 p.m feel free to use whatever kind of like suits you I would
+differentiate it however a little bit from campaign timing since because for example if
+you always send 3 p.m uh EST or like local time or whatever you're gonna want to you know stagger
+it by at least a few hours since you know you don't want to send out two emails at the same
+time in quick succession pretty much so that's kind of like how this works uh I hope you found
+it helpful I'll see you in the next one

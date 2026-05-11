@@ -1,0 +1,234 @@
+# language=zh
+# probability=0.8325
+
+好了,我現在上composeemail.js的script
+instead of用hardcode的web url
+我會在index.js和extract.js的spare sheet中取
+Read the url column
+我們檢查一下excel sheet是否有個url的column
+對,有個url的column
+這個url的column就有所有的link
+Read the url column
+Loop all the websites there
+and use the company name column for company name
+我們看看這裡
+company name column
+這個做company name,這個就是url
+Write a sales email
+After writing a sales email
+it should put back to the spare sheet immediately
+before writing, before extracting, during the next url
+If
+If
+If it fails
+We try for a few times
+If it still fails
+Then skip it
+其實我也是想它懂得在我的spare sheet中取URL和company name
+然後就做一個叫email的行
+Write a sales email
+這樣呢
+我就希望做到
+其實好像也有很多事情需要做
+我們開一個新的checkbox
+我們給compose.js
+我們把所有的file都給它
+給environmental
+給index.js
+然後給compose.js
+這些全部都是重要的file
+不是extract.js
+給所有的file去看
+然後send
+搞這堆東西
+做
+對了
+我留給sheets.js
+不過不要緊
+讓它自己都找到
+好了
+它寫完了
+寫完了
+它說試一下行不行
+我試一下one command
+看看它行不行
+它現在在讀websiting
+generating
+generating完了
+add email header tospare sheet
+哇
+那我看看它有沒有真的
+搞到先
+有喔
+寫了三封了
+對了
+哇
+對呀
+好爽呀
+它呢
+但是為什麼全部high了我的company呢
+那我cancel了它
+對呀
+我接受了它了
+接受了它
+先stop了它
+對呀
+它轉了太多東西了
+對呀
+這個reject了它
+對呀
+我要跟它說
+就
+it look good
+but now
+it look good
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+but now
+all the openly
+name
+in the
+email is
+your company
+然後我給那個例子
+for example
+對了
+不知為什麼它呢
+全部呢
+它
+噢...它...它...
+不能选择
+为什么不能选择呢?
+不要紧,让它修正一下
+这样呢...
+呃...
+哇...一发不可收拾
+先把这些它写的东西删掉
+好了,我试了一次
+它就叫我再试一次
+这样行不行呢?
+诶,这次行啦
+但它就说还要修正一下
+哎,让它修正一下
+它写了很多东西
+我也看不前
+它说要我确认所有的变化
+我就让它确认一下
+对了,它写完一大堆
+哇,它还用了GPD-4O这个模型
+就是呢,不知为什么
+它跟我搅搅用了GPD-4O
+试弹吧
+不要紧,它可能觉得GPD-4O好
+但Open Router呢
+我这个API不知有没有入钱的
+没有入钱也能用到GPD-4O的吗?
+能用到就行了
+那我们就试一下
+我们由头来一次
+Send Nude Composed Email
+那我们就试一下
+将...
+这...
+这么多的Email一次就写完了
+对了,就写了第一个
+对了,很爽啊,看着它写
+对了
+所以呢,就...
+其实就搞定了
+整个过程
+对了,我最后push到Github就可以了
+只不过呢,我就是想...
+其实这个项目算多东西写
+因为其实这个真是我们内部的商务过程
+那就可以...
+用一个...
+用一个script去optimize
+对了,大部分的程序啦
+就是东岸可能有少少东西需要fine tune
+就是这些contact email
+未必是...
+找得对了,对了
+那...
+这些可以再整理得好一点
+对了,这样...
+但是呢,其实你会见到呢
+其实很多的business process
+你用...
+这些什么AI model呢
+是可以帮你自动化做啦
+你又可以用...
+用cursor
+帮你写一个script
+做到很多东西
+那...
+最常用的Excel
+你都...
+刚刚这个project就把它征服了
+虽然中间都有...
+就是如果你们看回我们的...
+record
+都有些位是需要fine tune的
+就是有时候会写错
+fine tune了几次
+但是呢
+是很值得做的
+因为呢
+如果你做到...
+做到之后呢
+你就之后...
+之后这个process就可以
+不断用电脑做的
+不需要人手做
+所以是非常的强
+行不行
+这样呢
+那...
+就这样了
+那我最后呢
+当然啦
+放回到Git hub里
+Git add
+Git commit
+-m
+final
+搞定
+Git push
+origin link
+对了
+这几句东西打到呢
+什么盲路识背呀
+那就push了一下东西下去
+那你看到呢
+我们就完成
+这个AI auto worker
+行不行
+那你可以跟回你自己需要
+去做你自己...
+automate你自己的business process
+对吗
+看一下
+还有没有
+之后说
+你看到这个
+最后数据
+给一个个顺彨点
+这个数据
+移 Talking points
+这些 CANwhere
+也是积极的
+你只 dissipate
+这个顺滑 Trim

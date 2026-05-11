@@ -1,0 +1,21 @@
+# language=en
+# probability=0.9990
+
+Google Search Console gives you information about the number of pages that are indexed and the
+number of pages that aren't. Then you can calculate the percentage of pages that are indexed and it
+seems that it's like 33% because when you divide that number by total number of pages then you will
+get around 33% but when you go to status page when you go to the reasons why these pages are not
+indexed you will see a lot of pages that you don't want to get indexed because you put a NoIndex tag
+or because you just put a canonical tag on them. So as you can see this way of calculating the
+percentage of pages that are not indexed is not proper. In this case I prepared a special
+spreadsheet that you can use to calculate the percentage of pages that are not indexed.
+can use to calculate it in a proper way so there is a google calculator this is my spreadsheet
+you just click file and then you should make a copy so the first step is the number of indexed
+pages so it's 428 yeah so i already paste that and then you need to copy the table why pages
+are not indexed so we go back to our data and then we just select and copy going back to our
+calculation and the result is ninety eight percent of pages are indexed in google and i do believe
+that this is the best way of calculations so we exclude all the reasons like pages redirected
+because we assume that this page shouldn't be indexed we exclude no index pages because if
+you put no index then that's not wrong so we have a very good reason for why there is a Pages and Pages here
+so we exclude all the reasons like Pages redirected because we assume that this page shouldn't be indexed we exclude No indexed pages because if you put no Index then That may come. I dont stuck but
+a clear indication that you don't want to index these pages. So this is how it should be calculated.

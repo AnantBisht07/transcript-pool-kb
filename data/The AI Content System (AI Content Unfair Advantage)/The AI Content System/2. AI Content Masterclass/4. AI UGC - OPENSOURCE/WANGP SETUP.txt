@@ -1,0 +1,31 @@
+# language=en
+# probability=0.9990
+
+All right, so I'm going to be breaking down the full RunPod tutorial, how to actually get set up
+with RunPod and begin using open source models on Win2GP. So just go head over to the link I put in
+the text guide and you'll get a registration to sign up for RunPod. Once you signed up,
+you want to deposit at least $10 to begin with and at least try to test it with $10 first.
+Once you're in here, there's gonna be a lot going on. Just head over to pause on the left.
+And then when you're here, you want to select from one of the GPUs. For this example, I'll be
+using an RTX 5090, but you can select from a GPU that's cheaper or more expensive depending on your
+budget per hour. Models are charged per the hour. So you want to make sure that when you're done
+using them, you turn them off. So I'll show you how to do that now. So I'm going to pick the 5090.
+I'm going to change the template to the Win2GP template.
+Yeah, so once you're here, just press the one that says Win2GP latest. That'll be the second
+one. This makes sure you have the most updated version of Win2GP. When you're here, you can
+also just press spot or on demand. All right, then you just press deploy on demand.
+And you're going to want to let this load.
+While that's loading, I like to edit the pod and I like to give it at least 250 GBs of container disk.
+And then like 150 of volume disk. This just ensures that since we're generating a lot of AI videos
+and we're downloading models that are quite large, we want to make sure that we don't get interrupted
+while we're downloading these models, since these models can take up over 200 gigabytes of
+storage. So yeah, we just do 250 to be safe. Just press save and then let the model load up and then
+we'll open it shortly. All right, so once Win2GP is done downloading, you'll see that your
+pod will be green and live. Just press it. Press open web terminal.
+Head over to open web terminal right here. And then just paste this command.
+Enter.
+Okay, so yeah, you just pasted the command. You just waited a bit and now it's downloading. So
+I'll give you this one link right here. It's a public URL that runs on Gradio.
+Just click it over here and then it'll open up Win2GP for you to actually begin using.
+That's the full setup guide. And in the next video, we'll be going over how to
+actually use Win2GP.

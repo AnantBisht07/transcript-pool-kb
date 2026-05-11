@@ -1,0 +1,196 @@
+# language=en
+# probability=0.9995
+
+All right, for our next platform, we have Imagine Art.
+If InVideo was kind of stressful to you
+and Higgs field was overwhelming to you,
+you might really like Imagine Art
+because this is the one that when I look at it,
+when I open it up,
+this is the one that has made the most sense to me.
+You've got all of the easeability of navigation
+that you have with Higgs field.
+And then you also have the simplicity of UI
+that you have with InVideo
+and makes it a much more cohesive experience,
+something that you can actually,
+if you're wanting to create,
+you don't have to dig around through a whole bunch of menus
+to try to figure out where something was.
+It's very linear.
+It's very organized.
+And so far, again,
+because we're using the same models
+as the other two platforms,
+so far when I've used it,
+I've had really good luck
+just being able to like create
+without having to think about it
+or getting frustrated with the platform,
+which is not something I can necessarily say
+about the other two.
+So without going in depth too much,
+you've got your image video
+your edit.
+This is very similar to the way
+that Higgs field organized things.
+But with nice, clean, simple text,
+you don't have a bunch of moving videos
+all overwhelming your eyeballs
+with all this different stuff.
+It just makes it nice and clean
+and not as overwhelming.
+So if I go down here,
+the one thing that I want to highlight
+about Imagine Art
+that is not in the other two,
+there's a little bit of it in InVideo,
+but it's kind of clunky.
+It's not totally like,
+it's not fully fleshed out yet,
+is this idea of a workflow.
+Now we're going to click on the workflows.
+What this allows you to do
+is can control a repeatable process
+and create kind of your own effects
+by doing multiple prompts
+and doing this kind of stuff.
+So when we've talked about,
+when we'll talk about this in future lessons
+about how you have to go from images sometimes to video,
+and then you have to edit some certain stuff
+and you all have to do multiple generations of stuff.
+Workflows
+is a way for you to actually program that
+all to happen instantaneously.
+And what's really, really nice about it
+is if you want to continue to do that for multiple shots
+or multiple,
+if say you want to create multiple videos
+that all use the same effect,
+or you created this process
+for doing this one specific effect,
+but in order to get to that,
+you had to do like 30 different steps.
+This is a way to automate that.
+So let's look into here.
+They have a couple of featured workflows,
+and I'm going to start by explaining to you,
+start by explaining that and looking at that.
+So you can kind of understand the power of this, right?
+So we're going to go to this transform 2D to 3D,
+which is a pretty cool effect.
+And then you're immediately in this workflow template.
+Now, if you've used something like Poppy AI,
+which is another way to like have an LLM
+plugged into multiple things,
+and you can source different information
+and all that kind of stuff.
+This kind of works like that.
+If you're using DaVinci,
+which if you're in this group,
+chances are you are using DaVinci.
+The node structure, the organization,
+the procedure, the steps that you're doing,
+this is going to make a lot of sense
+because essentially we're just giving a bunch of nodes,
+right?
+But instead of being in a video editing,
+we're just in the AI machine learning area.
+So first thing that we have here is our import.
+So they've gone ahead and imported an image,
+and then I take that file over here,
+and they want to affect that image with this prompt.
+So they have this prompt,
+2D digital illustration, sharp, detailed pupils,
+clear gaze, expressive eyes, crisp eyelashes,
+flat vector style.
+But what you can see here is that this prompt
+is affecting this image.
+So it's taking this prompt,
+and now it's turned this just normal picture
+and turned it into like a 2D image.
+Let's see what it says, 2D digital illustration.
+And then a couple of descriptors added on.
+Now, what it does is it takes that image
+and it goes,
+stylized 3D CGI render, toy-like character,
+aesthetic, soft PBR materials, rounded form.
+Like, you know, it's giving it
+more stylistic characteristics.
+So rather than using the initial picture,
+because if you take the initial picture
+and you apply that prompt to it,
+you're going to end up with a different result.
+But here it's simplified the process.
+And then now it's turned that 2D image
+back into this like toy 3D image.
+And you can even see how the background
+kind of falls back to 2D almost.
+And then you can take that,
+and take that image and now convert it to video, right?
+So you see how we've imported one image,
+we've made some changes to it before we then go in
+and change it to a video.
+And so we can click play on this.
+And this is something that if you just wanted
+to go straight to this from the original image,
+you might've eventually gotten it,
+but you might've had to go like refine your prompt
+multiple times and done a whole bunch of stuff.
+And then you start running into these issues
+with tokenization, and you have these random things,
+random outputs and all of this stuff
+where we can just negate all of that by doing this workflow,
+by building up this workflow.
+And so that's, what's really cool about this.
+That is what's so cool about this.
+And you can get very, very complicated.
+So I looked at this one earlier and you can see here,
+like there is so much going on here.
+It's taking one image essentially and creating one, two,
+three, four, five, six, seven, eight, nine, 10,
+11 different camera angles based off of the one image.
+And like, how cool is that?
+If you want to just take that image
+and then use a bunch of different camera angles
+and like cut them together.
+And like, none of them have to be particularly that great.
+Even if you have some bad generation in there,
+if you're doing quick cuts, that can look really cool.
+You could do like bullet time type stuff
+where you can do any kind, any number of stuff.
+And there's just tons and tons of stuff
+that you can do with this.
+This is the most convincing thing
+out of all of the platforms.
+This has been the biggest feature.
+You know, Hicksfield has that great enhanced prompt feature.
+And I think that's really useful,
+especially when you're getting started
+because you have no idea what ways
+that you can enhance your prompts.
+But this one with having your workflows
+and being able to customize,
+I think this is where I think high quality stuff lives.
+If you want to go through and customize your workflow
+and be able to repeat it.
+And because this is real estate, right?
+We're talking about this
+from the real estate media perspective.
+We're going to have to repeat a lot of stuff,
+especially when agents come to us like,
+hey, I really liked this video.
+Can you do the same thing for me?
+Boom.
+You've got a workflow.
+You've already got it figured out how to do that.
+And you just plop the stuff in there,
+take your screenshots, use your source footage,
+all of this stuff.
+And it's just easy.
+It's just there for you, ready to go.
+So that is the biggest selling feature
+that I can see for Imagine Artists.
+This is my favorite.
+So take that as you will.

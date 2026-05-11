@@ -1,0 +1,364 @@
+# language=en
+# probability=0.9878
+
+We can definitely help with that. I can get you in contact with someone that knows way more than me.
+Would you like to book an appointment to discuss this further?
+Yeah, yeah, maybe. I'm a bit afraid though because I have some trees and I'm a bit scared they're giving shade.
+That's a great question and it's definitely something we can help address.
+Our team can assess your property and determine how the trees might impact your solar setup.
+Would you like to book an appointment to discuss this in detail?
+The first video will be the voice receptionist, which will be inside of High Level.
+I'll drop the link below, which is this groups link that gives everyone completely free High Level.
+You've probably heard of that already.
+High Level has this, unlike AI employees, you can either pay unlimited AI usage for $97 a month, but you can also just pay on usage.
+I'll also drop this link below where you can see the usage.
+You can see $0.13 per minute right here.
+But if you pay the $97 a month per sub account.
+Then you have unlimited usage, which if you are working with a huge company can be really, really worth it.
+First step is that we want to create a knowledge base.
+You go to your sub account that you created using the link below.
+You might be asked to add some credits, which you can do under billing.
+The way you do that is that you go into our settings and then you choose billing.
+Here you can add some credits.
+And after you've done that, then under settings, you have access to the voice agents.
+So if I click on that, that shows you a dashboard of how it's going with your voice agents.
+And it also shows you the agents.
+So you can see the agent lists of the voice agents that you have access to right now.
+And where many go wrong is that they start creating an agent.
+But what we actually want to create first is the knowledge base.
+And the knowledge base is what the AI knows about the company.
+So if a user asks about a specific thing, we need to have that inside of the knowledge base for it to be able to answer it.
+So when you sign a new client, you set up that sub account for them, and then you click create knowledge base.
+And then you call it a company name, and then just knowledge base.
+In this video, I'll be setting up an AI voice agent for Nectar, which is a client of ours.
+So I just write Nectar knowledge base, and I click create.
+Awesome.
+And here we have three different things that we can add.
+Tables, they haven't released yet, but that's going to be pretty cool.
+That will allow you to add a bunch of Shopify products, for example, that will know the price of them.
+But the ones that we're using will be the web crawler and the FAQs.
+So let me show you how that works.
+So if I click on web crawler and click add source and web crawler, then I can just paste in a link.
+So I can do this, copy the link of the website.
+And what will happen is that this crawler will go to this website and extract all of the information on all the pages.
+So our AI, all of a sudden, very quickly becomes really fucking smart.
+While this is loading, I can also click add source, and I can click add FAQ.
+And this basically allows you to write in a question and then write in an answer.
+And the way this will work is that I've already...
+I've already prepped something that just makes it way easier for you, which is how you should structure your FAQ.
+So you can actually give this to ChatGPT and make it create the FAQ for you.
+And the red is what you probably want to change, because this is what is industry specific.
+And the things marked with black is what you could paste in directly.
+And here's something smart that you can do.
+You can just copy this first page into ChatGPT.
+And where it says industry, that's where you just change it for, let's say, plumbing.
+And I hit enter.
+And then ChatGPT will go through these things, copy the format, and then give it a plumbing-relevant FAQ that we can then use.
+And you can check that these works with your clients.
+And then you can just copy these, and instead of these, then insert the ones that ChatGPT have made.
+But, and unfortunately, there's no faster way of doing this, but you have to take every single thing like this.
+If the user wants a battery, and then copy this in.
+Like that.
+And you have to do this with every single FAQ that you want to add to it.
+And that's fine, because this web crawler will still take some time.
+Because you're still fetching pages.
+So while it's doing that, spend this time adding all of these questions in the FAQ.
+I've now added them all.
+You can see we have one web crawler link and 27 FAQs.
+I just limited to the one link, but of course, you could add as many links as you want.
+And you can see all of the FAQs that I've now added.
+This is the knowledge base.
+Okay.
+This is the knowledge base of the agent.
+This is the information it has access to.
+What I then do is that I go back, and I choose the voice agent.
+Because now we can actually create our voice agent.
+And the way we do that is that we click create agent.
+And that's going to take you to this page right here.
+And here, it's very important, you want to click advanced settings.
+You want to set a call time limit, which is basically how long do you want the call to maximally take.
+And I usually set to this to maybe like eight minutes.
+And this is basically just so no one is like abusing your credits.
+Because you are paying per minute that this is going on.
+Then when it comes to response speed, I usually set it to fast.
+And idle time, I usually set it to something like four seconds.
+And I click confirm.
+Now we write in our agent name.
+This can be David.
+And the business name is Nectar.
+It's spelled like this, but just to make it easy for the agent to actually understand, I'm just going to write it like this.
+And I'm just going to call it Nectar Energy.
+For the voice, I want to show you a trick.
+But for now, we're going to pick Mark.
+And for the language, we choose English.
+And we choose the right time zone.
+And here we just say it's David.
+And again, we write it like this just to make it easy for the AI to pronounce it.
+And then we click next.
+Here you want to click switch to advanced mode because here we can insert our old prompt.
+Of course, we want to insert our knowledge base.
+That's the one that we just created and gave a name, Nectar Knowledge Base.
+And we just keep it this as is.
+And here for the prompt, that's where you go to this second document that I'll also leave right below this.
+Which includes the prompt that you can use.
+So you just copy that and you paste it in right here.
+And then you change out all the values.
+So the name is the name of the AI.
+That will be David.
+The company is Nectar.
+Just like that.
+When it comes to setting up your actions, you click new action and then you click book appointment.
+This will allow the agent to make an appointment inside of the high level calendar.
+For these, I usually just keep the free, free, free.
+But this, of course, depends on your client.
+And then we choose the calendar.
+The calendar that we want to book the appointment into.
+And then I click save.
+Like that, the AI is now instructed in getting the appointment.
+And you can also enable it actually sending a notification like to a custom email or to all users inside of Workflow.
+For now, I'm going to leave that off.
+And then I click next.
+Awesome.
+For the number pool, I just choose one of the Twilio numbers I have.
+You can also buy a new number.
+The cool thing about this is that you don't need an A2P.
+And here you can enable AI agent as a backup to the phone.
+And this is really smart because this means, let's say, that you're working with a plumber.
+You can set this setting on so that it forwards the call to him.
+If he doesn't pick up the phone, that's when the agent becomes active.
+This is only something additional.
+And this makes it really easy to solve.
+So I usually, I would recommend enabling this on and then clicking save.
+And now on the agent list, you can see the one that's called David that we just created.
+And here's a trick that is brand new.
+This is something not that many people know about.
+And I just wanted to show you.
+How to set up the agent the regular way.
+But you can actually click upgrade to new voice AI right here.
+And click upgrade.
+Because what this will do is that, because this will give better and more realistic voice.
+And better tone and clarity.
+Not that many people know about this, that this is available yet.
+But for some reason, it also resets all of the settings.
+At least a lot of them.
+Like the voice is now set to Jessica.
+We need to change that to Jerry B.
+Trust me, Jerry B is so realistic.
+So I choose that to Jerry B.
+I can also click play right here to listen to the voice.
+This voice model is perfect for capturing the essence of a hyper real conversational feel.
+And I just click save.
+Then inside of agent goals, it also has reset my prompt for some reason.
+I don't know why it does this, but luckily we still have our prompt right here.
+So I can insert this again.
+And just like before, I can insert all of these names.
+David from Nectar.
+A solar company making.
+Solar for a solar company for Nectar's reputation.
+Ask about solar.
+I actually forgot something.
+You of course want to add the knowledge base.
+And from the knowledge base, we also add the one that we had before.
+And click save.
+I wanted to show you why we actually upgraded it.
+Now I can test with my own phone number.
+If I write in my phone number and I click call me.
+It will now call my phone.
+You can see I'm receiving a call.
+So if I pick up the phone.
+You're speaking with David from Nectar Energy.
+How can I assist you today?
+Yeah, I was looking at your website.
+And I was looking at maybe getting a battery.
+We can definitely help with that.
+I can get you in contact with someone that knows way more than me.
+Would you like to book an appointment to discuss this further?
+Yeah, yeah, maybe.
+I'm a bit afraid though, because I have some trees.
+And I'm...
+I'm a bit scared they're giving shade.
+That's a great question.
+And it's definitely something we can help address.
+Our team can assess your property.
+And determine how the trees might impact your solar setup.
+Would you like to book an appointment to discuss this in detail?
+I can check for available times for you.
+Yeah, yeah, sure.
+Sure.
+Great.
+I'll check for available appointment slots for you.
+One moment, please.
+Here are the available slots for an appointment.
+On Saturday, July 19th.
+11 a.m.
+2 p.m.
+And 5 p.m.
+On Monday, July 21st.
+11 a.m.
+And 4 p.m.
+On Tuesday, July 22nd.
+11 a.m.
+2 p.m.
+And 5 p.m.
+Do any of these times work for you?
+Maybe like something like Monday at 11.
+Was that available?
+Perfect.
+Monday, July 21st at 11 a.m. works.
+I hear we have your email at albert.b.
+Elkosia at gmail.com.
+Is that correct?
+Yeah, yeah.
+Can you send me an invite on that?
+Your appointment has been booked successfully for Monday,
+July 21st, 2025 at 11 a.m.
+We will send you a confirmation email shortly.
+Is there anything else I can assist you with today?
+No, I think that's all for now.
+Thanks.
+Thank you for reaching out to Nectar Energy.
+Have a wonderful day.
+Thank you.
+Oh, pretty cool.
+Pretty cool.
+And then I can go in and tune if I feel like it should sound a bit different.
+But I have made this prompt so that it gives you a really, really good base.
+And you could use this prompt.
+Directly, just fill in your own information and then start selling it today.
+And here comes something that's really cool because you can really customize this.
+And let me know if it's something you feel like I should do further.
+If you want me to add anything, anything cool features that you want me to add.
+But you can click new action.
+I've just showed you how to do the book appointment.
+But you can also get it to send a text message.
+You can also get it to transfer a call.
+You would have it as like a screening process that if someone calls,
+it screens them, makes sure they're qualified,
+and then transfer them to someone.
+That's more qualified to talk to them.
+Or you can actually trigger a workflow.
+And this is, in my opinion, the most cool one,
+because this means that you could basically do anything.
+You could send an email, you can send an SMS message,
+you can do whatever you want.
+GoHighLevel's workflows are really good, in my opinion.
+So being able to trigger that from a call is a total game changer.
+If you have any ideas to something I should add, then for sure let me know.
+Inside of the classroom tab, we'll have all of these agents that you can just go in,
+see how it's set up.
+Oliver will also be able to help you out.
+He'll also give a quick walkthrough of how to actually sell these agents.
+So you get both.
+That's the important thing about this, right?
+It's that you both get how to set it up, but also how to sell it.
+And arguably selling it is probably the hardest part.
+So over to Oliver for how to sell it.
+To get a phone number, all you do is you have to head over to the settings inside of phone numbers.
+The great thing about voice receptionist is that you actually don't need an A2P registration.
+All you do is you just click add number, add phone number like this.
+And here you can choose the country that you want it from.
+And here you can choose what.
+And then you can choose, for example, a US number like this one.
+And you just proceed to buy it.
+After you have bought a number, then you just head inside of the voice AI agent settings.
+Inside of the agent list, you update the one that you want to update.
+And inside of phone and availability, you set the phone number that you want to pick up the phone.
+And this can both be US numbers, Australian numbers, UK numbers.
+You can see I have both in here.
+So I just choose one.
+And I save it by the right corner, just like that.
+And now if anyone calls this phone number, the AI agent will pick up.
+The truth is, if you have clients that are missing their phone calls and then missing out on money, you're also losing money.
+But what you need to realize is businesses, they miss a ton of calls.
+After hours, during hours, while they're busy, while they're working, it doesn't matter.
+They actually lose money and calls all the time.
+So the best solution to this is having a.
+Voice agent that answers phone calls for them.
+So it will be answering calls 24 seven.
+It would be handling every objection because it knows everything about the business.
+And then because it's available all the time and it knows everything about the business, it would be able to book in appointments.
+And then on the other hand, it would allow your clients to just focus on the tasks at hand, how you actually get these clients.
+And I'll show you exactly how to pick a niche, how to do outreach to that niche, and then how you actually land that client.
+So what are the best niches?
+And we see that the best niches are.
+The SMB market.
+So the small to medium businesses, because there are a mix of business owners that are doing the jobs themselves and a mix of business owners where they are still scaling their teams.
+So sometimes the receptionist won't be able to pick up the phone and of course they won't be available after business hours.
+There is a lot of service based companies like car detailers, plumbers, roofers with these service based companies.
+It is super common that the business owner, him or herself, picks up the phone while they are doing the job.
+So what if you could implement an agent that actually books in the cause and allows them to focus on their work?
+So you need to find these clients where you're actively providing value because they are losing money every day.
+And then the way it would go about outreach is still using LinkedIn, Instagram, Facebook content, communities, paid ads.
+And then cold calling is an essential one for this one because you get to actually pitch them the idea of something that picks up the phone while they're wasting time on the phone away from work away from.
+Important.
+tasks with you and the best cold calling script would be going into 3.7 cold calling under the
+classroom clicking on the cold calling script and then using the script and then use the first
+script and then all you need to do is take these four lines and slightly change them to fit
+perfectly with what you are offering and what industry you're going into and then for cold dms
+and outreach on social media i've cooked up a small script that you can use that actually just
+goes in and pitches the idea of a voice agent and here we have the sales call framework and you
+should always start by asking the question what made you hop on the call or what made you book
+the call if they booked it themselves because this reveals exactly why they're interested and exactly
+what they want from you and now we need to go in and we need to understand their sales process that
+way we can perfectly bridge the gap between the sales process they have right now and then what
+sales process they ideally could be having and the way we make them realize exactly what they
+could be doing and what they're doing and what they're doing and what they're doing and what
+could be having is by asking these next questions, such as what happens when no one picks up the
+phone in your business. This makes them realize that they are actually losing money every single
+day. The same thing goes for this question is how many calls do you get outside of business hours
+or when you or your team is busy? Again, this just highlights the cost of them not taking action
+and not having something that could help them while they are busy. This is also a good time to
+dive into how many calls and how much volume they're getting in general so that you can
+understand better how to precision your pricing. And now you just ask them, would it help if
+someone could answer every call instantly and book jobs without you needing to train or manage
+them? This goes into a lot of different aspects of running the business because the next step for a
+lot of businesses is just hiring someone or hiring more people because this really just paints out
+the ideal future for them. Their business could blow up and the AI could be taking as many calls
+as they need. It makes the whole process of scaling so hands-off and so much more consistent
+and that is exactly what your client will want. Then once you have a very clear yes, that is when
+you proceed over to the demo.
+But even further bridges this gap between their current problem and how AI could be helping solve that problem.
+And now we have the offer and what you want to be doing is selling a retainer and you
+want to collect payment upfront. And the way that we do that is, of course, understanding
+where the business owner is at. If it's a super small business, there is not a lot of
+volume coming in. You're still solving a huge pain point, but there's just not a lot of
+volume to go for. That would usually be with like a car detailer that gets a few calls
+a day, but just wants to be focused.
+On scaling his business and doing the jobs instead of taking phone calls. And then you have the
+2500 a month, which is basically businesses pouring money into ads and just wanting to make sure that
+all of their calls are handled and they're not missing out on any deals or any bookings or any
+leads. But the proof of concept offer that will make your offer irresistible is after you've shown
+them the demo, you need to make it very clear to them that the demo you just showed them, even
+though it was super cool, it is just a simple version of what you will be creating.
+And to really make sure that this AI can book in every single person, it needs to know the common
+objections, the frequently asked questions, all of the packages, all the terms, everything about
+their business. You need to break that down to them. And they need to understand that you need
+to sit down, spend a lot of hours on creating the perfect AI for their business. And it needs to
+know everything. And usually it would be something that they would need to do every single time they
+hire a new person. And at the same time, it would take 10 times as long to actually train a person
+to train the AI. And now that they understand that you need to tell them that you want to be
+making them a proof of concept. And what this means is this is the first version of their AI
+that you will be deploying for them. Then you need to tell them that you will be making them
+a proof of concept of the AI that you will be launching for their business. And if they're
+genuinely not blown away, when you show it to them, they don't pay anything. So what that means
+is that you collect the initial retainer upfront right now, and then they send you their business
+information and you create the proof of concept for them. And then you just need to make it very
+clear that if they don't like it, then you're not going to be able to do it. And then you need to
+make it very clear that if they don't like the AI that you will be presenting to them in a few days
+or in a week or however long you need, they will get all of their money back. And now you might ask
+what happens if they don't want the AI. The thing is they've already invested so much time and done
+so much commitment. So if there's actually something that they don't like 99% of times,
+you'll be able to just tell them, yeah, that's actually an easy fix. And I'll go in and I'll do
+it before we launch. And me and Albert, we have never closed a client on the proof of concept
+offer and then created the proof of concept. And then them saying, no, it has never, ever happened
+to us. Yes.
+Yeah.
+We definitely needed to make improvements after the proof of concept meeting, but we've never had
+a rejection or having to send the money back. Then I just wanted to briefly show you what you
+should be doing when you have an active customer. You should be taking the numbers, adding them to
+case studies, expand and use these case studies to sell to more businesses in the same vertical.
+And then if things are working really well, I would add SMS follow-ups, rebooking of failed
+calls, appointment reminders, everything that makes sure that your client is more successful
+and that you implement yourself more and more into their sales process.
+And that way you can also just increase
+the retainers by an additional 200 to 1500 bucks a month by providing more value.

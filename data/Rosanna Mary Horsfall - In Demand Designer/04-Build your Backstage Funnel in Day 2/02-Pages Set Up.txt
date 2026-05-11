@@ -1,0 +1,89 @@
+# language=en
+# probability=0.9937
+
+Okay, so now we want to set up our different pages that we need for this process and our
+signup forms as well. And obviously you want to have your taster offers document open with all
+of the content that you've written for the page. So if we set up your personal touch taster offer
+page first, this is an example of what it could look like. Now, obviously I'm using the Shopify
+designer example. This isn't actually about me, but there's images of me. So just bear with,
+but this is an example of how you could lay out this page, literally using the exact same content
+that we've gone through here in the template. So just having a bit of an introduction here,
+making it really appealing that this is free and it's a full like one-to-one thing that you
+actually get delivered from you, or obviously it could be low priced as well, not having to be free,
+but we've got the kind of reaching out to who this is actually for, like this area here and
+what the main benefits are, what the main takeaways are. This button just links people to scroll down
+to the form here, but then this next session is kind of the why you, why should someone listen
+to you and want to have your website audited by you? And then we've got the full deliverables
+and the like limitations here as well.
+As the form for someone to apply, which of course I've given you some examples here
+in this template too. So that's the first page that you're going to want to create. It can be
+really super simple like this. It doesn't have to take a long time. So go ahead and set that up.
+And then the next thing we want to do is if we just skip the opt-in form for now,
+because the first thing we actually need to make here is the thank you page for the opt-in form,
+because the opt-in form is going to be linking to the thank you page. So again, take the content
+from here, and this is an example of how it could look. Again, you've got that kind of thank you
+when to expect their freebie, plus a little kind of PS, would you also want this free offer from me
+and giving a bit of an overview here. And then I've actually just copied this content across
+and the form straight here as well, so that people don't have to click on anything, but
+depending on how easy that is for you, you could just add a button here that says, click here to
+go to the audit page and it just takes them to this page. So completely up to you how you do that,
+but having a thank you page set up, it's really important before we then create the forms in your
+email provider, which we'll do next. One thing that you do want to make sure of with your thank
+you page, and how you do this will depend on your website platform. But if we go into the settings
+of the thank you page, you just want to make sure that on the SEO tab, or wherever the SEO settings
+are for your page, you switch this to be hidden from search results. So we don't want Google to
+be picking up this random thank you page on your website, because this is really only for people who
+have signed up for your work, your workbook or your freebie. And so we don't want that to be
+showing up in Google, which is why we toggle that to be hidden. Normally, it would look like this,
+and you can edit the way that it looks in in search engines, but we want to switch that off.
+So that's just something to note. So go ahead and set that up as a first step. Once that's set up,
+then we can create the opt in form. So again, using the content here, and depending on which email
+provider you're going to be using, you can just go into create a new form, there's lots of
+templates available. And most of these email tools, we're just going to go with an inline option. So
+if you get the option to create a signup form that is inline or embedded, that's the one that we want
+to go for, because that then allows us to embed it onto blog posts and pages on your website, kind
+of, this is the vibe that we're trying to create.
+I'm going to go for here. So this is a blog post. And then midway through the blog post, I've got this
+kind of signup form here, a freebie offering for people. So it's nice if it can include an image as
+well. So just want to customize that. And then in the previous lesson, where we were talking about
+organizing your subscribers and making sure that you have a segment for each of your freebies, you
+would obviously choose the segment here that relates to your lead magnet or free offer for our
+example, and we can use this. And then you can go ahead and customize this, obviously customize it
+to your branding,
+and make sure that you edit the text so that it is reflecting all of this and including a disclaimer as
+well. If the form template doesn't let you include a disclaimer within it, you can always just add that as
+text underneath the form when you embed it onto a web page. But just make sure that that is always
+definitely there. And once you've edited it, depending on what service provider you're using for your
+emails, they should have an option where you not only get to design the form, but also what happens as
+a thank you step.
+And this might be in the form settings,
+or it might be
+in a little step like this. So by default, it's just displaying a message saying thank you for subscribing. But what we want to do is
+redirect to a URL, and then we're going to be pasting in the URL to our thank you page that we've created. So just copy this. So this is the
+thank you page, and paste that in here. So automatically, when someone fills out that form, rather than seeing a message, they will then
+get redirected to this page automatically. So then all we need to do is embed this form. And again, depending on your service
+provider, this might work differently. But typically, there's two pieces of code that you might need to add to your web page.
+The first is header code, which typically you only ever need to add once to your website. And then for any other forms that you want to add to your
+website, you don't have to add this again, you only need to add it once to connect your website with your email tool. So in this case, let's just copy
+this, and then we want to be pasting it before the head tag in your website. And this is usually found in the header and footer code injection
+space in your website builder. So in Squarespace, you can find this in pages and then the custom code section and then code injection. And then you would
+just want to paste it in this header.
+area, you can just do it above any of the other codes that you might have in there, paste it in and click Save. For WordPress, you can get
+plugins that help you add header and footer code. But I'll leave some resources below this video as well to help you with that. So that's kind of the
+hard part, but you only ever have to do that once. And then the inline code is the code that you paste where you actually want the form to go. So for
+example, in Squarespace, you would just go into a blog post or web page and add a code block. And then if we go into edit the code block, you would just
+paste in that code there. And it might not load while you're in edit mode. But when you click Save and Exit, it will then load the signup form so that it
+looks like that on the page. And then if you do make any edits to the form in Flowdesk, that will also automatically update the form with any in any
+pages where it is embedded onto as well. So that's how you can embed forms into different pages, blog posts on your website. The other thing that you
+might want to do if you have time and you're able to set this up easily is set up a whole dedicated landing page for your opt ins. So basically, you'd take
+this information that we've filled out here for your opt-in form and maybe just zhuzh it up a bit
+and add a little bit more information including a little bit of a blurb about you this is an
+example of that where I've basically got the name of the freebie making it really appealing and
+explaining what they get the sign up form but also there's just more information on this page so I've
+used some of my bold statements from my personal brand blueprint document included screenshots of
+what they get and again more bold messaging about why this freebie is really important and the
+outcome that they're going to get and then a bit of a blurb about me as well and having landing
+pages like this specifically for your freebies can be really useful if you just want to link
+people straight to the freebie for example from your social posts or something like that you don't
+want them to have to scroll down your home page or a blog post in order to see one of your embedded
+forms having an actual landing page for this can be a really good

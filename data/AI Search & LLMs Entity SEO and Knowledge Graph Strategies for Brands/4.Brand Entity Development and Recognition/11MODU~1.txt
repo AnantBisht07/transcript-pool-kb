@@ -1,0 +1,64 @@
+# language=en
+# probability=0.9946
+
+Let's analyze some common pitfalls.
+There are five categories of common failures.
+Of course, the first one is always the data quality consistency issues.
+Again, inconsistent naming across platforms, generic description,
+VAG description, validation error can cause 40 to 60% authority loss.
+So the entity style guide framework is what can help you here.
+Implementation and architecture problems.
+Page only schema, no ID references, over complexity can lead the system to collapse.
+Again, you can reduce your coverage and sequentially add entities.
+And also here you can get help from a technical person that can
+help you out with the coding.
+Entity relationships or network failures.
+When we have the isolated entities, it means that there's no authority transfer.
+So not network effect.
+It's just.
+Linear growth.
+In this case, we can implement like a core pattern where we have the entities tied and
+related to each other.
+The works for about brand is part of other chain that we saw.
+Governance and maintenance.
+So this is really not set and forget work.
+We have to keep maintaining the graph, updating the graph.
+It's like, it's a living thing.
+And no update process can really cause data decay over time, making it like
+completely unuseful.
+And then there's the performance measurement blindness.
+So when we are not tracking and measuring the impact and we are just flying blind, it means
+that we can optimize or prove any ROI.
+And basically the project becomes a waste of resources we have to track.
+So we can track again, monthly metrics, let's say the sedation rate, the number of
+relationships, the knowledge graph presence of our core entities and the NLP confidence scores.
+So these are some of the good performance metrics that we can track.
+So I think these five pitfall categories, and I'm pretty sure that you will be ahead of the majority of
+organizations that are attempting entity development.
+Here's a list of recommended tools and resources that I've used to build up this lesson.
+There are links.
+And of course, as always, you can contact me in case you need any information or more
+specific.
+Information about anything contained in the slides.
+So let's conclude the lesson, what we learned.
+Don't try to do everything.
+Let's start with the most important things and do them exceptionally well.
+I guess that this is really the fundamental.
+The main takeaways here are structured data is non-negotiable for LLM recognition.
+So without structured data, you're almost invisible, but this is not necessarily because LLM consumed
+data.
+This is because structured data builds a skeleton that's readable by the systems.
+So they get an idea faster and easier of who you are, what you're selling, what your content is about.
+Connected networks create exponential authority.
+The five core relationship pattern, person to organization to works for, the about property, content to concept, the brand.
+attribute they're part of and the author it's what makes the structured data alive and
+hyper-connected. The bridge framework provides systematic execution. So you can follow the steps
+blueprint, create relationship, implement, distribute, grow, and evaluate. All of the steps
+are fundamental and very important to the whole process. Monitor the five key metrics that we
+just saw. No errors, presence in the graph of Google, what is your citation rate on LLMs, brand search
+volume, what is the confidence score from the NLP APIs. These type of tasks usually require
+quite a few months so you have to measure the trends and not the daily fluctuations. And again
+the most important one is to start small, do everything perfectly well, and scale sustainably
+with what you can do.
+And the amount of effort that you can give to building and maintaining your graph. Thank you
+for tuning in and contact me if you want to know more about any of the steps.

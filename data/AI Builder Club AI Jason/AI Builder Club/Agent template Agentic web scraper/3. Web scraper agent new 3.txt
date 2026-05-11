@@ -1,0 +1,96 @@
+# language=en
+# probability=0.9995
+
+Before we dive into the code, it will be useful for you to get some background understanding
+of some core packages that we're going to use. If you're already pretty familiar with
+this package, you can skip this to the next part. The three main packages I want to explain
+is Pandantic, Instructor, and LamaParse. So Pandantic
+is a very, very popular Python library that allows you
+to define and validate the data type. One of the best things about Python
+is that you don't really need to define the type, so it's really easy to use.
+I can even change the type of variable. At the beginning, it can be string and later swap
+to number. So it's extremely flexible. But this also
+leads to a problem. When you start developing more and more features and complex
+functionalities, it became not very clear what kind of inputs does this function
+actually expect. And this can lead to many different errors. And this
+is where the Pandantic model comes in. It allows you to define
+the data structure of a specific entity. So I can define a user where
+the name and email should be string and account.
+Account ID should be the integer. So that when I create an entity like that, they would
+know if the data is correct. And it also allows us to add some further
+description as well. So for account ID, I can add a description
+to be, should be four digits. And your model can actually look at the description and
+extract information accordingly. It also allows you to kind of nesting
+different models together. So I can have a user, but I can also create another
+model called team and define the team should be an array of
+different users. So then the larger
+model can generate pretty complex data structure based on that. And I
+can also limit the number of options. So I can have new key team
+number that only three options available one or two or three. Then
+when we generate data, making sure the team number available options,
+it will also prevent large model from generating the wrong data type.
+If you try to generate a string one, two, three, four, instead of
+integer one, two, three, four, it will risk alert. And if you need,
+you can actually build pretty sophisticated kind of validation.
+You can even build a function to validate a certain data type like account ID.
+You can say it has to be positive. If it's less than zero, then raise the arrow.
+So this is a pedantic model. And there are a few other like simple example
+of including the documentation here, but in our specific case, um, I'm trying
+to get the restaurant data. I can define three different pedantic model.
+There could be one called price.
+One menu item can maybe have different type of price for different serving.
+So one price, which is.
+A floating number and description is price of item.
+And there are also a serving, which can be either string or integer of flow.
+Serving can be a bit more flexible.
+Some people might use kilogram or some people might use number of serves.
+And I can also add description to prompt it further.
+And then I can create another pedantic model called menu item.
+And each menu item can have the name of the ingredients, which is an array of
+ingredients, the price, which is array of the price model that we define here.
+And a section course.
+And in the end, I can define the data points, which is restaurant names and
+location, the content number, opening hours, and the full menu.
+So once we define the data structure like this, we can enforce large
+large model to actually extract structured data using the prime
+using libraries like instructor.
+So what is instructor instructor?
+You can pretty much consider as an alternative to open AI structured outputs.
+And if you're not familiar with open AI structure output, I have a
+whole section kind of reserved for that for different type of examples.
+But it's basically a feature that introduced by open AI earlier this year, where it
+will allow you to define again, the pedantic model and pass on to GPT.
+Then it will force GPT to generate very structured data.
+Instructor is pretty similar.
+Now the question you might have is since we already have a structured data function
+from open AI, why do we still use instructor?
+Well, the key benefits of using instructor, you can apply this for all sorts of
+different open source models.
+Instead of just open AI and the way to use that is straightforward.
+We will need to define the pedantic model.
+So here is a quick example of how can you use instructor to
+extract information from receipt.
+So we can define a item and then a receipt, which has a list of different
+items as well as the total number of costs.
+We can even define some kind of special validator, as we mentioned before, that
+has to be the sum of each item price calculated and if they didn't match then
+raise the arrow.
+So you see this validator can be pretty powerful.
+And in the end, we're basically do similar to what you would normally do open
+AI API, except open AI, the instructor, open AI, and then pass a response model
+to be the pedantic model that will create above.
+And you can try it out with some example, using instructor as a
+library to do the data extraction.
+And in the end, we're also going to use Lama parse and file crawl.
+So Lama parse is, as I mentioned before, the PDF there, I have seen.
+On the market.
+And even though their API is not as easy to use because it kind of
+takes time to extract information.
+So you need to download the PDF file somewhere, create a job on the Lama
+cloud to try to parse this PDF.
+And after you finish, you will need to get a content back.
+So that way we're basically the status after we create a task.
+If it's completed, then we'll try to get a content.
+So those are the few packages that we're going to use to build this research agent.
+Now we can go to the code breakdown.
+So to start.

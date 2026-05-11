@@ -1,0 +1,74 @@
+# language=en
+# probability=1.0000
+
+So when you first start getting into AI and AI generation with video and images and all this
+kind of like creative stuff, you're going to want to choose a platform. And a lot of times what you
+end up starting with is Higgs field. And let me tell you, the first time that I opened up Higgs
+field, man, was I overwhelmed. I had no idea what the heck I was looking at. There's constantly a
+whole bunch of stuff just all trying to hit you in the face. And if you want to just make something,
+you don't really know where to start. So let's, let's kind of dive into this a little bit. So in
+the explore page, which is where you typically land, you're just going to have a bunch of
+examples, some ideas, some stuff that you can use just as inspiration for something that you want to
+make. But then when you go on past that, you've got a couple other tabs, you've got image, video,
+edit, character, assist, apps, community and paint all this, all this crazy stuff. What I'm
+going to focus on is the image and video, because when you click on image,
+now you're going to see all of these different options and all of these different models. And
+you click on video, you've got all these different options, all the different models,
+it's really hard to know where to start. But to make it simple, you can go through here,
+you can have a bunch of different options for where you want to, like, so if you want to do
+an image, right, you can choose what type of image you want to do. Are you referencing something? Are
+you trying to start from scratch? Are you just trying to upscale an image, right? So you've got
+a bunch of different options for doing that, right? So create image, this is just your typical
+generate an AI image, create storyboard, this is if you want to kind of create multiple images to
+kind of like play out a scene. So ID character. Now this is has to do with like character
+generation, you create a character and you want to reuse this character in multiple different
+places. And then you have here in paint, this is new, we haven't really played around with it a
+whole lot. So I don't have too much information that I can give on to you. But if you want to
+try it out, just go ahead and click on it and just go see what you can do. Image upscale, this
+is pretty straightforward. If you've got a low res image, and you just want to make it more high res,
+nice and easy face swap, character swap, draw to edit, you can draw sketches onto a picture,
+and it'll kind of try to figure out what it is that you want to do from there. Just there's just
+tons of different options. But notice that all of them have different models, right? You can all
+choose a different model for doing different stuff. So let's go ahead and create an image.
+First thing here, and what's going to load up, you can see some of the other stuff that we've been
+playing around with here. But you'll see an image right here, you can go ahead and load in,
+load in an image, and then you can use something else to reference it, right? You can because you
+can load in multiple images. And then right here, you can actually select which model you're going
+to use to be able to do that. Now, if we go into different models, you'll notice that there's
+different buttons, we also have images loaded from the last time that we use that model. Every
+one that you click on, you've got different options that are going to be available to you
+depending on what that model is capable of. So you want to kind of familiarize yourself with the
+different models and what they can do. Because especially when we go to the other platforms,
+you're going to notice that a lot of those same models are still there. And so that it's something
+that you're going to need to know. You've got things like your aspect ratio, you've got your
+resolution. And then what's really cool about this is you've got batch size, which means if you want
+to, you know, come up with a bunch of ideas and be intentionally vague,
+just to see where the AI goes, you can create a larger batch size, so it's going to generate
+multiple images in that first go. So we're going to go to video and create video. And what you end
+up with is a couple of different things. At the top, you've got what effect that you're trying
+to do. And then you've got an option to upload images, then you can put in a prompt, then you
+have this enhance button, which we'll get into in a second. And then you can choose your model and
+all your settings and all that kind of stuff. So usually, if you're using Higgs field, what
+Higgs field is great at is having those presets that you can use. So let's go ahead and change
+this. So we're going to click on change. And then you've got a couple of different stuff at the top
+here. What these are, are different effects tuned for different models. So if you know that, oh,
+yeah, I want to use cling 01 for this, you can use you can click on that it looks like they only
+have the general right here. But if we go to Higgs field, you can see that we've got a bunch of
+different stuff. If I click around here, yeah, it looks like when 2.5, you have a couple different
+effects. But here, we'll stick with Higgs field. And then you can see that we've got a bunch of
+the Higgs field model itself. And you've got a couple different options. And you can scroll down
+through here, you can look at some different stuff, you can go into like effects, if you're
+looking for more of effects things, or if you're wanting to do some sort of like camera control,
+some crazy camera control stuff, you can look at it in here. These are all really useful for if you
+have a very narrow set of parameters that you want to do. If you know that you have a clip,
+we use the FPV drone.
+We took a picture from a concert venue, and had the FPV drone like fly around in the concert venue as like a transition from one shot to another. So you can do a lot of cool stuff with that. And then like whip pan, if you wanted to have a start frame and an end frame, that'd be pretty good. You can do both of those in there. But really, when you're going through and you're trying to pick a, an effect, this is kind of like where you can start to get some creative ideas for what you're trying to do. Now, the second thing you're going to do is you're going to go to the
+second thing you're going to choose your frames, choose your reference images, that's going to give the AI a starting point. If you have the ability to do a start frame and an end frame, you're going to have a lot less issues with the AI. And especially with the Higgs field model, it works, it's really, really stable when you have both to start and end frame. It's one that we end up using a lot of times when we're doing stuff. And it's really good for making those those seamless transitions in your timelines. Next thing down, like we talked about the prompt. Again, you need to still remember all of this stuff about tokenization.
+And helping AI understand what it is exactly that you want. And then beneath that you have this enhance button. Now what the enhance does is it takes your prompt, it takes your image, and then it kind of creates this extra story, a more descriptive prompt, without you having to do a lot of the work. Now, this is really useful to get high quality results. However, just know if you leave enhance on, there's a second step in the AI like interpreting what you want. And so this is where a lot of weird things can happen. So you have the ability to turn enhance on,
+if you're going to take the time and write a good prompt yourself, go ahead and turn it off. But if you don't know what kind of prompts are going to help out, what you should do is you can do a test prompt, run it and then see what all of the enhanced features because you'll notice on the right side, it'll have a list of all of the enhanced text. So if I go to history here, you can say you can see right here on the right side, it's got an enhanced version of the prompt that it was given. And it's just
+adding in a bunch of words. And that's going to help the video generation to be more detailed in its final output. So play around with that. Like I said, if you're going to write a detailed prompt, leave enhance off, you have the ability to do multiple generations, and you're not really in a crunch or anything like that. Go ahead and leave it on it. I have found that it's pretty helpful. Next, here's where you choose your model, what model you want to do. And what you can see is so if I hover over these, you can see a little bit here. Some of the different features, right. So if we're
+looking at Google VO, we've got peak time, we've got our 720 to 1080p, depending on the quality that you choose. It also includes audio and you can do clips up to eight seconds. Higgs fields right here, right? It's all 720p. You've got multiple steps that you can add in. And it's three seconds, five seconds. So you can see a little bit of what you're able to do that. You can see a little bit about the model before you actually choose it. So if I go here, and I go to Higgs field, and I go to Higgs video,
+Higgs field, standard, I like standard turbo just goes faster. And sometimes it seems like it's it isn't as high quality. But what you'll be able to do is you'll see the difference between some of the different stuff. So Higgs field, because you have steps, you've got multiple, you can do your start and end frame, right? So for when when 2.2 is the only one that has steps in it, the rest of them don't. And so you can start to see a little bit about the difference of what you're able to do with the different models. And then finally, right here, you have some of your settings, this is where you're going to choose what duration. So if they have a range,
+of what you're able to do, you can choose the duration, you can choose the speed, some of them, if they have multiple output resolutions, you choose the resolution here as well. How many steps you're going to give the AI. So this is basically how many frames is it going to generate just the image of and then seamlessly put the stuff in between. So that's pretty, that's pretty useful. You can do specific seeds. Now, I won't get into that too much. But it's a way to be able to replicate the same thing. If you found one that
+works, for what you're trying to do, you can kind of, you can kind of narrow down the output that the AI model is going to give you by continuing to use the same seed. One thing that I will say about duration, the shorter, the better, it means that you're going to have less weird things happen, the longer you try to make the clip, the more stuff it just kind of has to make up. A lot of times in real estate, we're not having that long of a clip. So just keep those short, and you're going to get better results. But those are some of the basics of Higgs field, I will say Higgs field
+is on the pricier side, but it is very user friendly. It's very intuitive to use. You'll notice in some of the other ones, when we talk about that, there are some kind of like, clunky stuff that you have to like work around to figure out how to get to different stuff. This pretty much puts everything right in front of you. It's just a matter of just like getting overwhelmed with all the sheer number of options. So if you're new to AI, you're new to doing these kind of stuff, I highly recommend that you start with Higgs field, at least so you can start to understand the tools. And yeah, do that.

@@ -1,0 +1,39 @@
+# language=en
+# probability=0.9995
+
+to the right of it we have the video tab this one is really really important okay if you want to get
+really specific with the settings of your export and go beyond relying on premiere's presets
+this is the tab you're going to want to pay attention to this first drop down menu here is
+basic video settings which is where you can adjust the height and width of your video the frame rate
+which we know is the number of frames per second during playback the field order this should also
+remain progressive since i can highly predict you won't need to be exporting with interlace
+scanning remember that aka analog television um without bandwidth not ideal for the internet
+and aspect which will always remain square pixels 1.0 unless you have a very very unique
+export situation that requires non-square pixels if you want to do some wild out there resolution
+that isn't in the presets you can simply adjust the settings here and don't forget to select that
+little link icon if you want to lock that aspect ratio whenever you make changes to any of these
+settings you'll notice that the preset bar will change to custom and this is just letting you
+know that you've made changes but all of the other settings bit rate frame rate
+will remain the same as the original preset you chose we've got a few check boxes
+let's find out what the heck they mean all right render at maximum depth
+what is that well let me tell you so this function renders content at 32-bit color depth
+and very few output formats actually even support 32-bit color but processing at this
+depth can actually produce some better quality for compositing but but it increases your exporting
+time so really only use this when it's completely necessary actually i got some rules for you
+number one only use this if your source media has a higher bit depth than the format you are
+outputting to number two only use this if your sequence contains really heavy compositing
+or lots of layered effects particularly 32-bit color effects like this or three only use this
+if your sequence contains a very high contrast or very low contrast images for example like a very
+subtle gradient lucky for you this is not necessary for this project but the more you know
+the more you know use maximum render quality this one's a little bit more complicated than the other
+a little complicated. On first thought, you're thinking, maximum render quality, yes please,
+yes do it all. Ramp it up, ramp it up. Hey, hold on there, bucko. First of all, this actually refers
+to a high quality resize operation that should be used when outputting to a different frame size
+from your sequence. Render alpha channel only. Not a super common need, usually for people who
+are doing a lot of compositing with After Effects. Don't worry about that one. Leave that unchecked.
+Okay, sweet. Now we have this little drop down bar that says time interpolation. Sounds awesome,
+like something from Star Trek, I know. But you know what? This is basically only used when you're
+changing the frame rate of the video. It allows you to get smooth speed, motion, and frame rate
+changes by interpolating missing frames. In most cases, you can do this by interpolating
+I wouldn't recommend changing the frame rate because it can result in a lower quality video.
+So always make sure your frame rate matches the source files. Okay.

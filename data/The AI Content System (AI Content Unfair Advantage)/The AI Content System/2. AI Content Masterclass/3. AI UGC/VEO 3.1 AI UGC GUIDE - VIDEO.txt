@@ -1,0 +1,123 @@
+# language=en
+# probability=0.9956
+
+oh my god yerba magic has completely changed my gut health okay so i've been drinking this
+yerba magic every morning and honestly the peach mango flavor is so good plus i actually feel
+these goalie gummies are so good you need to try them okay so those videos you just saw were made
+with vo3 and vo3 is a very well-known model used for cinematic films a lot of the more cinematic
+things but it's also a great model for ai ugc however when it comes to preferring vo3 or
+sora 2 it's important to understand the key differences between the two models so sora 2
+is much more realistic when it comes to the actual ai ugc and when it comes to the scripts when it
+comes to the tone of voice when it comes to acting sora 2 is honestly much better in that
+aspect of things
+however vo3 does beat sora 2 in terms of reliability and speed with vo3 you can test
+concepts faster you can kind of iterate on what works quicker and get things out there faster
+however you will be sacrificing quality and sora 2 does have better quality when you know how to
+prompt it right so in the past workflows you made sure that you really know how to prompt sora 2
+which allows you to get the best quality ai ugc but i want to record this model to show anyone
+that wants to use vo3.1 or use it for quick ugc clips or for quick product showcases
+or for quick product showcases or for quick product showcases
+or just for quick really really quick videos that you just want to make quickly and iterate on fast
+whether that means you're working with clients or working with your brand and you want to just get
+content out there quickly vo3.1 can be a great great tool to use so i'll be walking you through
+fully how to create ai ugc videos with vo3.1 that look like this so before getting into the
+vo3 flow platform we want to make sure we actually understand how to prompt vo3 so we can get the
+best possible results when it comes to ai ugc so this is a github created by someone named snub brute
+It's basically a meta prompt for VO3. It breaks down every single detail about prompting VO3.
+The best way to get VO3 prompts is by basically injecting this full framework into Cloud and then
+attaching your start image for what you want your UC video to look like, explaining how you want it
+to look like, and then Cloud will give you a full prompt that you can attach your image with
+to get your desired video. This guide, you can read through it as well. I'll also attach it.
+Basically, it explains what are the meta prompts for VO3, what are the best possible
+ways to prompt VO3, and how do you get the best results? It gives all the cognitive layers,
+the identity layer, knowledge layer, analysis layer, generation layer, quality layer, and output.
+It gives a whole bunch of other stuff as well, such as consistency rates, what works,
+what doesn't work, effective dialogue techniques, advanced movement and physics control,
+things like that. It's very, very detailed guide. What I do is I just copy control A control
+OC and I inject this into the LLM. So I'll be walking you through exactly how I do this.
+All right. So basically one of your first steps is going to be opening up a cloud project. And then
+once you create this project, you can just name it VO3 Snubbrew, create high quality VO3 prompts.
+And then in your instructions, you can just write your goal is your role is to create me high
+quality AI UGC VO3 prompts. Save that instruction in the file. It's attached. Just paste the full
+thing you got right here. It's everything that we got from that file. You can also just download
+the GitHub PDF. Both seem to work perfectly fine for me. VO3 prompting guide. Right. You have this
+in your project file. So now you guys already know how to create images with NanoBanana Pro
+for your products. So once you have your image created, I've created an image here of the person
+holding the coldie gummy. You just get this image and you put it into cloud. And then you just type
+the vision you have in your head. Say create me.
+And then eight second VO3 prompts for my AI for my UGC video of my goldie gummies.
+Just send that and it already has the full context on how to prompt the AI. And it already
+has the full context on how to prompt VO3. So it will create your perfectly formatted prompts.
+As you can see, it has a subject, the action, the scene, the style,
+the dialogue, and the sounds. And it makes it very easy for you to use this because
+it already did everything for you. You know, you don't have to know the tool like that. You can
+just upload the context of it and it does everything for you when it comes to the actual
+process of creating the prompts, which is the most important thing. So, and then once you're
+back into VO3, you want to attach the image you have and then put your full prompts just like
+that. Right. And send it. I'm on a VO3 ultra. You get about like 25 or like 28,
+8,000 credits. I'm pretty sure you can also use VO3 on pro. You can use it for free and you can use
+it with the ultra plan. I recommend the pro plan to begin with because you get access to a lot of
+Google's tools and they have a really good ecosystem when it comes to image generation
+and video generation. So I recommend at bare minimum getting Google AI pro.
+Once your prompt is ready, you just send it on the January two.
+And yeah, also one more difference to note is the difference between VO3.1, 0.3.1 fast lower priority
+is VO3.1 quality.
+So you don't want to use anything VO2 only use VO3.1 fast and VO3.1 quality. These are your best
+ones you want to use. I personally, from my experience have not noticed a big difference
+between VO3.1 fast and VO3.1 quality. Quality does use more credits. So if you're on the pro
+plan, you do want to save your credits as much as you can. And I've seen that VO3.1 fast gives
+me the best results for it for less amount of credits. So I'd actually just recommend just
+using VO3.1 fast for the best results.
+All right, perfect. The videos are then generating and now let's watch how it came out.
+These goalie gummies have completely transformed my morning routine and they taste amazing. And
+I actually look forward to taking them every single day. So these goalie gummies.
+Perfect. So as you can see there, VO3 generations only generate up to eight seconds of audio at a
+time. So it's so it's also very important.
+Your dialogue to be within the eight second timeframe, or else if it's too long, it may talk
+too fast, or just want to avoid your dialogue being too long for the video. Because it can
+cause things like fast talking. And it can also cause things like the video cutting out too early.
+But as you've seen here, since we use a VO3 meta prompting guide, it actually created a
+perfect dialogue that was a perfect length for it to say the full thing that fit perfectly in
+the eight second video. That's why I really recommend using the VO3.1 prompting guide,
+when creating your VO3 videos as a baseline for it to follow.
+So in VO3, you're going to see four different things here. And this platform I'm using right
+now is called flow.google. It's basically a filming and video generation platform that supports
+all of Google's creative tools, like VO and nano banana. So text to video frames to video and
+ingredients to video.
+To be honest, the only one you want to be using for AI UGC is frames to video. Because frames to
+video allows you to upload your own image that you created using nano banana pro, and then turning
+that image into a video. This gives you the best consistency and it gives you the most control over
+your output. If you use text to video, it can be very unpredictable what you get. So I don't
+recommend using this at all. If you use ingredients to video, it can also be unpredictable what you're
+getting. But ingredients to video works best for things like unboxing, where they don't necessarily
+have your products.
+In the start frame, because if you're unboxing something, for example, even if you upload a
+starting image of someone with a box in front of them, it wouldn't know what to pull out of the
+box. So I'll show you an example of using ingredients to video for something like unboxing.
+So you just want to attach your ingredient. In this example, I have Yoruba Magic. And then I'm
+going to say, just for example purposes, a use case that ingredients to video can be used for
+is like unboxing, right? So create me.
+Alright, so I'm going to say.
+I'm going to say, just for example, I want to say this is a product made for a video unboxing video.
+Someone pulling this product out of a box. And this is great for things like B roll or things that
+you just need in between clips. Because you don't necessarily have to do a whole 1510 seconds or two
+prompts with this although you can, but VO is good for fast iterations and getting things quickly.
+Alright, so the video is done generating. This is a good use case of ingredients to video.
+A scenario where you can't necessarily incorporate your product in the start frame,
+but you still want your product to be consistent in whatever point the product does show up in the clip.
+So this is an example of someone unboxing a box, and then they pull out your product.
+This is only possible with ingredients to video.
+Alright, let's open this up and see what we've got.
+Oh, nice. Yerba Magic Peach Mango. Looks delicious.
+Alright, let's open this up.
+There you go. And yeah, that's pretty much the main features of VO3.
+You can also create images in flow as well using Nanobanana Pro.
+So this is also another platform you can use.
+Alright, so that's it for creating UGC videos with VO3.
+Basically, to summarize, you upload the SnubRoot prompting guide into your cloud projects.
+You fill out the instructions to tell cloud what to do with it.
+Then you create your starting frames with Nanobanana.
+You upload that starting frame into cloud with a description of what you want in your video.
+You can also attach your own scripts as well.
+And then it will create you a full detailed VO3.1 prompt that you can enter into flow,
+and it will generate you a perfectly formatted video.

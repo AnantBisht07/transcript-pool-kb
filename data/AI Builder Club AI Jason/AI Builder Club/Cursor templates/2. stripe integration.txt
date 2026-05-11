@@ -1,0 +1,329 @@
+# language=en
+# probability=0.9980
+
+So in the last video, we showcased the workflow of how can you build a user authentication feature into your application.
+Now let's talk about how can you integrate Stripe payment into your app so that you can start charging people.
+At a high level, the user flow that you need to implement is something like this.
+When a user tries to access your app, it will go through middleware.
+And if you remember from the last video, middleware.ts is where we're going to store the logic of which type of user can access what page.
+So in middleware.ts, we will have logic where it will check the user profile data that's stored in Superbase to see the pricing tier value.
+So in your Superbase, you should already have a profile data table where it will store every single user that you have for email and also pricing tier, as well as Stripe customer ID and Stripe subscription ID.
+So in this case, middleware basically checks the user's profile.
+If this user is already on ProPlan, then it can continue to use the application.
+But if they are on FreePlan, then...
+Then they should be redirected to the pricing page, and the pricing page will generate a Stripe payment link when they click on the upgrade button.
+And then your app will basically just wait for the user to complete the Stripe payment process.
+After the user finishes the payment process, then Stripe will call an API endpoint that we will build in our application, where it will contain the logic based on the result of payment, which could be either checkout session completed, subscription updated, or subscription deleted.
+This API endpoint that we built is going to update the Superbase data.
+To update.
+The user's tier information.
+So then we can redirect user to the right place that they actually have access.
+That's pretty much the high level process.
+So the actual step we need to build this Stripe integration is three.
+Firstly, we need to create a Stripe account, then create different products that you want to sell to customer and its pricing, so that Stripe can generate dynamic payment link for each product.
+If you're building a simple SaaS, it can just be one product, which is like Pro tier plan with $19 per month, for example.
+The second step is we will need to create a pricing page that take users to see what kind of pricing.
+Options they have and then check what is a pricing tier of this user, whether it's free or pro and redirect a free user to the upgrade page.
+And in the end, we're going to create the API endpoint.
+One is that we're going to dynamically generate the payment link, which is checkout session based on which plan users select.
+And the second is that we're going to create a webhook API endpoint that will be triggered when user finish the payment or cancel the subscription so that we can sync those data to Superbase user profile.
+That's pretty much it.
+Let's get it started.
+Firstly, let's create a Stripe account and set up the products for generating payment links.
+So after you create an account, you can set up a new project and here I can call it a Stripe test.
+And firstly, let's create some products.
+So I will go to product catalog and then click on create new product.
+So here is where you were putting the product details.
+So in my case, I want to create a pro plan for my SaaS.
+I can just give a name pro and then set up recurring and every month, let's say it's $19 and click add product.
+So now.
+You have this product created successfully.
+On the other hand, you might also want to introduce a annual plan so I can click the plus button here and then give $100 for billing yearly and this will create a monthly plan.
+So that's pretty much it.
+We created these two products that we can use and each one of them should already have a payment link that you can just send to people for purchase payments.
+But what are we going to do is that for each product here, you will have price ID here on the top right corner, and then we're going to copy the price ID.
+And this is what we're going to use to actually generate the checkout sessions.
+So now let's start building the pricing page and connect to Stripe.
+So when you click on upgrade button, it will take user to the upgrade page.
+So we're going to integrate a Stripe payment feature into this text to video generator app that we built before.
+And just a quick recap, this app can take a prompt from a user and it will call it text to video model, which will return around a three seconds short video.
+And we have already built the auth feature and every user who sign up will create a records.
+In the profiles table in our super base and the profile table looks something like this.
+It has a user ID, email, the tier, which at default will be free, the Stripe customer ID and Stripe subscription ID.
+So we're firstly going to create pricing pages where free user will be redirected and then change the logic in middleware to making sure to check the user's tier from super base first.
+If it's free user, then redirect the pricing page, but if it's pro user, then they can continue to use the application.
+And we're going to also implement the checkout flow as well as the web hook handler.
+So that when users successfully complete the payment, we can update their tier to be pro in super base.
+And now we can go back to WinServe or Cursor to start implement this feature.
+I also prepared a requirement doc for the payment integration where we can use as a prompt for the WinServe.
+So firstly, we will need to put the Stripe secret key, Stripe publisher key and Stripe webhook secret as well as this next public app URL into the .env.local file.
+For the first two, you can go back to Stripe and click on the developers button.
+On the bottom left corner, and you can go to API key, and this is where you will get your publishable key and secret key.
+And as for the webhook secret, you can go to webhook and click on create new event listener.
+Endpoint URL is where you will put your hosted web applications, and then you will select the events.
+So there are three key ones that we're going to use.
+One is subscription deleted.
+Another is subscription updated as well as checkout session completed.
+So these three events are the ones that you will have to have, and they can click on add endpoint to get webhook secret.
+And for the next public app URL, you can just put your host, which likely to be the same endpoint URL you're going to have here.
+But on the other hand, you can also test locally.
+So you can follow this instruction in the doc here to install Stripe command line tool.
+So you can just do this boot install stripe slash Stripe CLI slash Stripe.
+Then you can do this Stripe login.
+So I'll go back to terminal, start a new one, Stripe login, click on allow access.
+Now, if you go back to WinServe, you can see that it has been asked on your local computer.
+Then you can do the Stripe listen forward to.
+So this is going to be the URL that you are running locally.
+So we can copy this and we're going to change this to be 3000.
+This is basically a URL that should point to the app that running on your local machine.
+I'm going to change this to be localhost 3000 slash API slash webhooks slash Stripe, because that's probably where we're going to put the Stripe webhook handler.
+So this basically will simulate the Stripe server, but set up on your local machine for you to test easier.
+And with that one, you can basically.
+Okay.
+Open a new terminal and simulate any sort of action like Stripe payment success.
+So that's pretty much set up for all the credentials.
+And at this point, you probably already create database schema.
+And this is a list of product that we just create on Stripe.
+Next is that we want to create a Stripe.ts to store the list of pricing tiers that we have and also pass on the price ID so that we can use this price ID to generate the checkout sessions dynamically.
+And also use this value to push the tier information in Superbase.
+So I'm going to prompt it.
+I've built a Next.js app already.
+In my app folder now, help me build a Stripe payment feature based on the payment.md.
+I've done the initial setup already.
+Now let's do the 2.2 Stripe configuration.
+WinServe at default will try to read through the instruction we give and also see whether this Stripe.ts already exists.
+And since it didn't exist, it started creating this Stripe.ts file.
+It also tried to install Stripe.
+So accept.
+Great.
+You can see that it created a file here.
+And also instead of adding the price ID directly in Stripe.ts, it also asked me to put in the price.
+ID into .env.local, which is probably a better option.
+So I'm going to add in two new fields here.
+And to get this price ID, I will go to products, the yearly plan, copy the price ID here, and next, the monthly plan.
+All right.
+So step one should be done.
+Now we can move to step three.
+And since we already set up the product in Stripe already, we can go to 3.2.
+Find an implementation.
+I've set up the product in Stripe.
+Now let's do 3.2.1, which is pricing page.
+So now you can see add a pricing page here.
+I will click accept.
+Now let's try to visit the pricing page.
+So I'll do localhost slash pricing.
+You can see the pricing page is implemented here with a toggle between the annual and monthly.
+But if you click on that, nothing will happen now.
+And we're going to implement this next.
+But also there's some UI bugs.
+The popular seem to be somehow at top right corner.
+So I'm going to go back and prompt this UI bug.
+The popular tag is somehow at the top right corner of the screen and cut off.
+Help me fix it.
+Okay.
+Cool.
+So it is showing up in the right position now.
+And next thing, what we want to do is that at the moment, even though we have this pricing page, the user can still access the app, even though the pricing tier is free.
+We're going to implement a feature that if the tier is free, then it should be redirected to the pricing page.
+And people can only access the page if they are paid user.
+So I'm going to go back and then say, great.
+Now let's do a 3.2.2, the middleware.
+So you can see it first, they create a helper function that will call Superbase and try to fetch user's tier.
+And here you can see it.
+It put the user tier to be either free or pro.
+But in our case, we probably have three different tiers, either free, pro-monthly or pro-yearly.
+So I'm going to ask it to update.
+There should be three possible tiers, free, pro-monthly and pro-yearly.
+Okay.
+So another thing you will notice is that if we check some middleware, very likely we'll use auth middleware, which is an outdated version that we shouldn't be using.
+And I will prompt it in the middleware.ts, you are using an older version of Clark syntax.
+Auth middleware is deprecated.
+You have to use Clark middleware and at default, all pages are public.
+So use is protect route instead.
+Um, also looks like we have two arrows here.
+I couldn't find next public Superbase URL and next public Superbase and no key.
+If I go back to the .env.local, we're actually using Superbase public URL and service key instead.
+So I'm going to ask it to update.
+We are using this and this instead update the code.
+Okay.
+Now, if we go back to app and let's try.
+Okay.
+So this redirect didn't look like it's working.
+Okay.
+Cause this user, uh, is free, but it can still access app.
+So I'm going to prompt it.
+I logged in as a user who's tier in Superbase is free.
+However, it didn't redirect me to pricing page.
+Help me add the logs and debug what is the issue.
+So my common step is that I will always ask to try to add logs so that we can identify at which step did it fail.
+Then agent can start updating code accordingly.
+So now I'm going to go back and refresh page again.
+Okay.
+In the log here, you can see the problem is that it didn't actually
+get a user ID in the middleware.ts, which means it didn't really get the right user profile back.
+So when I look into this, I think the problem is because it, again, it is using a old message from Clark.
+I think a new message is no longer using this all star user ID.
+If we go to Clark and try to find the latest stuff for re users and session data, uh, you can see on the server side, which is what middleware.ts is.
+We should be using us to get user ID.
+So I will copy this and go to.
+Win serve paste in, we probably don't need the current user and then add this to get user ID.
+We can also pass on here.
+So now let's try to refresh page again, and we can see that it does get user ID properly this time.
+If I go to super base and change the tier information to pro monthly instead and refresh page again, but it didn't set a protect route properly.
+So I will prompt it.
+Now I have updated the right syntax in middleware to get user ID.
+However, the issue is that homepage slash should be a protect route and free users should not access it.
+Instead.
+It should be read direct to pricing page to upgrade.
+Help me fix this.
+So I'll go back to the page and then refresh.
+Okay.
+We got some arrows here.
+Uh, it looks like syntax for create route matcher isn't correct.
+So I'm going to go to the, again, Clark latest doc and give an example.
+You can see the main reason is because the syntax here is slightly different from what a wind serve pointing here.
+So I'm going to prompt it.
+I got arrow for create route matcher below is a rising tax from their doc.
+Help me update.
+The code.
+Okay, cool.
+So you can see if I try to access a normal page, it'll always redirect me to this pricing page.
+So now I can change the tier to pro monthly and let's try again.
+Okay.
+For some reason, it is still taking me to the pricing page and let's take a look at law.
+It does retrieve that it is a pro tier.
+However, in super base for some reason, it just changed back to free again.
+And this is kind of weird.
+Um, let me try to figure out why.
+So I'm going to prompt it.
+There's a weird behavior.
+Outer.
+Fashion, the profile from super base.
+The user tier info is auto update to free in super base.
+Help me debug this.
+Okay.
+It looks like the reason is because in the sync profile API, we actually hard code to be free.
+That's why it always changed to free instead.
+So I'm going to save this and change this to be pro monthly again and try to access a bright page.
+Okay.
+It's still taking me to this pricing page and let's take a look at log.
+We can see that it retrieved the information from super base properly.
+However, even though.
+It is per monthly is pro is false and it says a free user attempting to access per router.
+Okay.
+So that's must be the issue.
+So I'm going to give a prompt.
+There's an issue, even though it is a pro monthly is pro still false, which caused the issue.
+Help me fix this.
+All right.
+So let's try again.
+Great.
+This time as a pro user, I can access to his page.
+And if I go back and change to free, I will be read out to the pricing page.
+Awesome.
+Uh, this works.
+You can see a lot of issue that we are encounter here is because larger than.
+Model we are using has old knowledge of those package specifically for Clark, because for Clark, some of the old methods has been deprecated.
+So this is a part that you will have a lot of issue.
+And when this type of situation happened, I would really recommend you to go check the documentation of those latest service that you're using to see if the issue is because larger than your model is using some old package.
+And as a habit, let's just do a quick.
+Get commit.
+So we don't lose the progress.
+Uh, so here we will say the pricing page and.
+Middleware set up.
+So the next thing is that we want to start implementing the backend functionality.
+The first is that we want to have an API route that will create a checkout session.
+So currently in the pricing page, nothing will happen after I click upgrade pro.
+And this is a part that we want to change.
+It should take them to the right strap payment page or say, help me implement 3.3.1 API routes for create checkout session based on the payment.
+Okay.
+So here you can see that I somehow forget that we already create stripe.ts and it tried to.
+Create another one to document those things.
+So I'm going to probably, we already have stripe.ts documenting the pricing tiers.
+We don't need stripe plan.ts update the code.
+And it will try to run this terminal command to remove that file for some reason.
+Nothing happened after I click on upgrade to pro.
+And if I go back, I can see that this on arrows.
+Uh, so checkout session, creative felt.
+I'm going to copy this arrow and paste in here.
+So again, the issue is that we in the server is using the old Clark documentations.
+So.
+Based on our previous experience, you can't really rely on large learning model to fix this issue now, because it just don't have the right knowledge.
+What are we going to do is go to Clark and see the right syntax.
+This is a one page read session and the user data in your next JS app.
+And since I'm going to paste in and then tell you are using the old and deprecated Clark syntax version above is right way to get a user ID.
+Upload the code and you have to remember this new syntax for the new feature you're building.
+Okay.
+So you can see update now.
+Uh, and.
+Also.
+Again, there's some kind of weird stuff.
+Uh, it's still using Stripe plans, so I'm going to also pump it.
+I can see it's still reference Stripe plan in the route dot TS.
+We should store everything in just Stripe dot TS update it.
+Okay.
+Now, if I go back to our app and I click on upgrade to pro, it will take us to the Stripe payment link.
+And if I switch to annual plan, it will take me to a different payment link with different amount.
+So this is great.
+The only other thing is that I noticed that.
+There's a no loading state, uh, after I click on this button.
+So I'm going to add this in pricing page, add a loading state after clicking upgrade to pro.
+Nice.
+Now you can see there's a process button after I click on this.
+So this is great.
+We only have one last step left, which is implement a webhook event handler.
+So now let's add the last step webhook event to handle based on the payment.
+I'm.
+Can have a test, uh, with Stripe.
+You can use this four, two, four, two, four, two, four, two, four, two, four, two as a.
+Testing card and rest.
+You can just add some random stuff.
+Okay.
+For some reason, got some arrow.
+Uh, one thing I think I forgot to do is that when you run locally, there will also be a webhook signing secret.
+So you can copy this, go to dot EMV dot local and update Stripe webhook secret here.
+And then we can try to make a payment and succeed.
+Uh, okay.
+Firstly, we actually do need to add a success page.
+However, another problem is that the tier information in super base is not updated and this is probably the first.
+Probably we want to solve.
+So I'm going to prompt it after I finish payment and checkout successfully tier information is not updating super base.
+Help me add more log to understand why.
+So as always, if you have those issues, always try to add more logs.
+Both you and the win serve can understand what is the root cause.
+Now we can see that if fail to update the super base because of message, you couldn't find the subscription status column or profiles.
+So I think if I go to webhook route, it probably try to push to.
+The wrong column.
+So I'm going to copy paste this arrow in, and then I will say I got arrow above and below is a right schema in my profile table in super base where I will paste in the right schema.
+Help me update the code to fix issue with the schema above.
+All right, let me try again.
+I'll go to local host and try to do the payment again.
+Exceed.
+Uh, and let me check a log.
+Cool.
+It says that it has update the super base successfully.
+And if I go to my.
+Super base table.
+Great.
+So this user has been updated to pro monthly successfully.
+So the last thing I need to do is that I also need to implement the final page after payment succeed.
+So I'm going to say, great.
+Last thing to change after payment succeed.
+Currently it is redirect to this specific URL, which didn't exist.
+Uh, instead I should direct user to the homepage so that they can start using the application.
+Let me try again.
+I will go back to super base.
+Change this to be.
+Free.
+Free user again.
+And then I'm going to go to pricing page upgrade.
+Okay, great.
+So now you can see that after I pay successfully, it will take me right to the app so that I can start using the application.
+So this example, how can you build the Stripe payment solution?
+And at this point you are still using the testing data.
+What do you need to do next is that you will need to host app on Polyverse and they have the proper web hook secret and complete profile to take this out of the testing mode.
+I will include.
+The code example in the content below, so you can click on that to get more context.
+If you have any question, feel free to leave a comment.
+Thank you.
+And I'll see you next time.

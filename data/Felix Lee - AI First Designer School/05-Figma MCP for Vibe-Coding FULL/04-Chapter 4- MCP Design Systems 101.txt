@@ -1,0 +1,217 @@
+# language=en
+# probability=0.9990
+
+Hi, welcome back to chapter four, where I'll be showing you how to build design systems that can allow you to collaborate with developers using Figma MCP.
+Now, as you all know, design systems is going to be more important than ever before in the AI era,
+where design is put at the center and vibe coding is simply a tool that leverages on your existing systems and principles to help you build new things faster.
+And so for that reason, of course, design system is going to take off starting in 2026 onwards, right?
+It is a big topic discussed among designers.
+So today we're going to talk about how we can build design systems using Figma MCP.
+Now, one of the big benefits of design systems is that it's not just a tool.
+One of the big benefits of design systems, first of all, is that first, there will be less back and forth sort of collaboration and discussion with developers, right?
+Instead of writing long specs, screenshots of how certain things would work,
+you basically just share design tokens and variable names that the AI and the MCP bridge can help to fill up these gaps and show it to your developers directly, right?
+So before we even dive into a demo of this MCP and design systems,
+we must talk a little bit about, you know,
+how,
+how the design system simply works, right?
+Now, one of the things that you must have before starting this is a Figma design file that has both the design tokens and variables.
+Now, in this chapter, we'll be using the default design system by the Figma team just for demo purposes.
+But before we dive in, of course, I want to go through the two terms.
+And one of the terms is variables and the other is design tokens for those who are very new.
+Now, I'm going to use the,
+I'm going to use the analogy of a label break, right?
+Of how we can describe variables and design tokens and components, right?
+Number one is variables are the names of your building pieces inside the Figma.
+So, for example, maybe there is a particular color that you want to use,
+the particular padding,
+all these are variables that are actually inside this particular Figma file that is,
+you know, super niche in specification, right?
+Just think of them as specification.
+Now, design tokens is a shared list of all these variables,
+the names, the values, and everything that is in this Figma file as well,
+that, you know, it collaborates with the developers and developers use design tokens as a source of truth.
+And finally, the components are the things that you build using the variables and the design tokens combined together.
+And that will be your components.
+So, if I,
+if I put it in the chart,
+it's something like that, right?
+So, design tokens,
+your shared names,
+values for color,
+space,
+et cetera,
+it goes into becoming variables.
+And so, it uses this value inside of a design.
+It becomes variables.
+And last but not least,
+it becomes components based on these variables.
+So, design token is really the sort of fundamental thing,
+which is the source of truth,
+and that you can use all these things to design your variables.
+And then variables will be used to design your components.
+So, if I,
+now,
+if it's new,
+of course,
+you can watch YouTube video more,
+more about design systems.
+You know,
+I'm not going to claim that I'm a big design system expert,
+but I know the basics and these are really,
+really just the basics.
+And if you still do not understand,
+I really wrote this thing out to put it really simple.
+Tokens are the recipe cuts,
+right?
+So this is like how to do certain things.
+Variables are the ingredients,
+right?
+For example,
+heads,
+padding,
+colors,
+whatever,
+back to one token.
+And you put it in the book.
+And the components are the things that come out of the oven, right?
+So they are the cookies that come out of the oven.
+So basically, you combine the tokens, which is the recipe, how do you do something, and
+the variables of like different colors, buttons, whatever, and you put it together, combine
+it, and you have your components, okay?
+So that you must have this before we start this chapter or before you even think about
+doing a design system.
+Now, next, let's directly go into Cloud Code and Cursor to allow Cloud Code and Cursor to
+study first our design token and variables, right?
+So what I'm going to do is I'm going to go to Cursor, I'm going to open a project, okay?
+Under here, I'm going to name it as like System Demo, right?
+I'm going to create it, open it, and as usual, I'm going to close the chat here.
+I'm going to just close this site.
+And I'm going to activate my Cursor and Cloud Code.
+And what we're going to do is we're going to go back to Figma.
+And as you can see, I'm actually at the design system made by the Figma team.
+And this is a demo file, by the way, and you can find it on the Figma community.
+So there is, as you can see, typography, color, you know, icons.
+We even have other things like buttons as well.
+You have cards, so many different things.
+So.
+What I can do is that, you know, if you go to design mode, you can see the variables, right?
+All of these things are here.
+These are all the different variables.
+Now, remember, we talk about variables, right?
+Variables are really just the minor ingredients like the colors, the size, the font, and everything.
+So these are the variables, and we want to kind of create design tokens out of it.
+So what we're going to do is let's go back to our FigJam board, and I say, let's review the Figma variable structure inside Figma.
+The following Figma file, please generate a summary of the design token structure in a .md file.
+Now, I'm going to say do not, you know, execute anything, right?
+So let's go back here, and I'm going to just remove this first, copy this prompt, go back to cursor, and let's come here, and we will now look at this file.
+We're going to copy link.
+All right.
+So we have so many different things here, and we're just going to go to cursor and just put it in.
+So now, basically, Cloud Code is going to study the entire file using the Figma MCP.
+As you can see, it's asking for permissions, and you can see, right?
+So this is the tool that it's using.
+So yes, yes.
+Okay.
+So now it has generated the markdown file with the design token structure.
+So let's take a look, right?
+So it has colors, all the variants that we're looking at, very, very specific, right, including the icons, the spacing, padding.
+So this is really a very comprehensive, you know, design token file in the markdown format.
+Now, what I want to do is that I want to check the structure.
+And now what we want to do is that we want to tell that we will be creating React components using the designs from Figma.
+But first.
+You know, make sure the design tokens follow our variable structure using what you've really learned about our tokens.
+So we wanted to generate the proper design token, but not yet create any components, right?
+So what this means is that, you know, if we kind of take the reference back, is that we wanted to now generate the recipe cuts, right?
+So we have all these variables, right?
+Basically, the padding, the colors, whatever.
+So now we wanted to generate the recipe cuts, which is the source of truth.
+So I'm going to take this, right, and I'm going to go up here.
+So as usual, we're going to clear context, right?
+We're going to clear context, and we're going to say this, and we're going to copy this markdown file, put it right here, and let's run it.
+So now while it is running, I want to come back to the design system here and kind of show you all what the variable looks like, right?
+If you come here.
+You can see all the variables that are already designed by the Figma team.
+So the brand, there's different color and values here that they name it like this.
+Just many different types of blue as well.
+Sizes, responsiveness, typography.
+So you have a lot of collections on this.
+You can even view.
+Now, if you work in a company, of course, you do want to have such a comprehensive design system as well.
+But if you're a startup, this is frankly quite negligible, in my opinion, just a lot of work.
+You probably need a big team to maintain it, but it is fundamentally important for many big companies or companies that are just growing pretty rapidly to make sure that things are consistent.
+So if you go by the cursor, as you can see, it is still asking for a lot of design context, right?
+So we will actually be.
+Yeah, we actually be sort of converting them to react syntax target library.
+So that we're able to mute the components later on as the final step.
+Perfect.
+So after a lot of prompting and just a lot of context window being used, the design tokens file is now being has been generated.
+The color tokens, the size, the effects, everything has now been generated.
+So if we take a look at this.
+Yeah, we can see all of these are inside.
+So.
+If.
+Back to.
+Our.
+Figma and the last step, as we can see, is to create the design system component library, right?
+So the prompt here that I'm using is now that we understand the design token set up.
+So everything like the colors, padding, whatever you have, let's start building our design system components in react and test them on local host.
+So using this Figma link and we will be using this inputs one and the buttons one.
+Okay.
+This is what we're going to build today.
+So I'm going to clear context.
+When.
+I am going to say this.
+Now that we have the design token using this Figma link, so we're going to put in our buttons file copy link and so you can also use the death mode, right?
+So it's the same thing you can actually use the death mode and you can just click on very particular things like this, but I prefer to just copy.
+The link directly here.
+And do it.
+Okay.
+It has now generated all the components by using the code, the token systems as well as the variables system files that we have generated.
+So as you can see, it has generated the buttons, the text inputs, tape, date inputs, selection, layout, and many more by using the token CSS that we have earlier asked it to generate and understand.
+The structure.
+Now, if there's one thing that I would tell you and really advise to kind of do it is to do it frame by frame, right?
+So for example, let's say we were to do the buttons.
+You know, you, what you want to do is to press on this and copy example prompt and just really put it directly on to a cursor or cloud code instead of the entire file because it did take me a very long time for all of this to be generated.
+And it might start hallucinating because it uses a very big context window.
+So what I would do is to say, do this, you know, by, by, by components, right?
+Don't try to put everything all at once.
+Like what I just did.
+Okay.
+So that's, that's that.
+This is really, really important to note.
+So if we go back here, we're going to say he's going to see everything is now generated and is now running on our local host.
+So if you open it up.
+Open the local host here.
+Oh, you see everything, right?
+You see the buttons, the input segment, right?
+Everything checkbox.
+So yeah, it seems like everything is working very, very well.
+And this is the kind of design system that you can actually really put it for your engineers to see as well.
+Let's see, right?
+If we were to make some changes and say.
+Let's say that the buttons should have real effects when I engage with them, right?
+So we want to make it a little bit more interactive so that the developers will actually know exactly what we're talking about.
+So we're just going to describe it a little bit more.
+And of course, if you have context already in your design Figma file, it should actually all be proper.
+As you can see, even if you hover over, it has all these little things.
+And if you want, you can even just directly, you know, really put sort of like the state and comment on it and say, hey, I want to just edit this particular button directly on cloud code.
+Right.
+So it's actually now editing it for me and we'll come back to it in just a bit.
+Okay.
+Now he has generated the really working one.
+So we are able to type things like hello world, label.
+As you can see, it is disabled.
+So it's showing the icon that is disabled, like very, very specific things.
+Test, you know, all this goes a very, very long way.
+Of course, even the date picker is inside, right?
+So that label default.
+Oh, this is amazing.
+Check, uncheck, toggle immediate.
+Okay.
+This is, this is really nice, right?
+So we got everything we want.
+And this is a full sort of design system set up that you can create your own components now as a designer.
+How cool is that?
+So thank you all for listening in to this chapter of how to use Figma MCP to create your design components, to create your entire design system.
+Thank you.

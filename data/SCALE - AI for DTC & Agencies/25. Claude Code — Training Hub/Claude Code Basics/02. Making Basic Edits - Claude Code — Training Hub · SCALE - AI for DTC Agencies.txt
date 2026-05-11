@@ -1,0 +1,234 @@
+# language=en
+# probability=0.9995
+
+Hey, welcome back to the second video in the Claude Code course.
+Now, I am back inside of my Claude desktop app.
+It's the next day. I've closed out the app. I've closed out the conversation.
+Now, if I go back to this Claude Code tab, what you'll notice, right now at least,
+is that that conversation is not here, right?
+So all of that work that I did previously is not in my interface right now.
+At least that's what it appears right now.
+But I can come up here, I can click on this sidebar,
+and I can find my projects that I've been doing earlier.
+So we can see the one from the last video is right here.
+So this is how you access your previous conversations.
+It's just in that sidebar in case you kind of get lost.
+And now we're back to where we were in the previous video.
+And again, I can click on this preview button,
+and now we have our webpage up here,
+and now we're back to where we left off.
+Now, in this video,
+I want to just talk about kind of vibe coding with Claude and making changes.
+And really, it is sometimes as simple when we're dealing with very straightforward pages
+like this kind of one-page website that we can just literally tell Claude what we want.
+So let's say that we want to make this headline a little bit different, right?
+So I'm going to put a prompt in the box that says,
+hey, the headline's too small.
+Make it bigger and bolder.
+Add a sub-headline that mentions a limited-time sale for July 7th, okay?
+And I've got auto-accept edits on.
+So I'm just going to send that off to Claude.
+And since this is just a simple HTML file,
+it should be able to quite easily make those changes.
+All right, so we can see right away that the headline changed.
+The headline got bigger and bolder.
+And now we can see we have a sub-headline there.
+So again, not a perfect design by any means,
+but in terms of...
+Just going back with Claude Code and making a request,
+it really is as simple as prompting in natural language.
+Notice we're not in any terminal.
+We're not looking at any code.
+We're talking to Claude on one side,
+and we're seeing the results come in on the other side.
+Now, let's keep going and try to iterate on this page just a little bit more.
+So I can say something like,
+hey, add a countdown timer that counts down to July 7th.
+Put it right below the headline.
+And I might say,
+today's date...
+Today's date is February 26th,
+just to give it that context.
+And so let's try to make a change that is not just simple text,
+but an actual timer and see Claude get to work here.
+And so again, we can see Claude up here.
+If you ever want to kind of just check out what it's doing,
+is we can open up these arrows.
+It's going to tell us exactly the file that it's editing.
+It's going to preview the result for itself, right?
+So it's confirming, all right, here is the countdown timer.
+I believe,
+I believe those days are correct, right?
+So the countdown timer is live.
+It's showing the amount of time until July 7th,
+and the seconds are ticking down in real time.
+Here's what we added.
+Okay, so we're now quickly iterating on this page and making it better.
+And so let's keep going.
+And now you'll notice I'm simply doing text-based prompts.
+If I wanted to,
+I could certainly attach an image as a reference image.
+So Claude can have a visual idea of what I want,
+but we'll just keep going with the text, right?
+So I'm saying,
+hey,
+can we add a graph?
+Can we add a grid of three product cards below the email?
+Each card should have a product image placeholder,
+a product name,
+a short description,
+the original price crossed out and the sales price.
+And let's keep it consistent with the existing design.
+So Claude is not just a coder in the sense that it can build apps for us,
+but it's also a designer,
+right?
+So whether you're building landing pages or advertorial pages,
+or maybe even images for your ads,
+Claude can also handle that.
+So you can say,
+you can see,
+it's going to say,
+I'll add the product card,
+CSS and HTML with three different edits.
+Claude is going to tell us the files that it's changing.
+And again,
+there's really nothing for us to do,
+but wait,
+sit back and look at the changes.
+Tell Claude if we like them,
+if not,
+we can request another change.
+All right.
+So we can see those products come in.
+They are below the email form.
+They are below these icons,
+which I didn't really specify,
+but you can see,
+we have shop the sale,
+our best seller,
+we've got those three product boxes with a placeholder for each of the images.
+We've got a description.
+We've got the original price crossed out and we've got the sales price.
+All right,
+let's just make one more addition to the page again,
+just to show you that we can just kind of chat with Claude here.
+So if I say,
+Hey,
+can we add a customer testimonial section below the product cards show three testimonials with a quote customer name and a star rating,
+keep the same clean style.
+So again,
+this is a huge benefit.
+Uh,
+we're going to be talking about doing this all in the Claude desktop app.
+There is no need to look at any code,
+any terminal,
+any kind of scary user interface.
+So if you are non-technical,
+which most of my audience is,
+this really is the most user-friendly way to use Claude code.
+Cause the only thing we really have to look at is the chat itself,
+right?
+If we wanted to,
+we could certainly open this up,
+right?
+So there is a little bit of code that it's working on right now.
+At least,
+that's the file and the code inside there.
+And again,
+at any time you can just click open these arrows and see the changes that it's making.
+But Claude by default hides that behind the chat,
+which is really helpful for a beginner.
+So you can see those customer testimonials come in.
+I am not a designer myself,
+so I'm not the best one to design a page here,
+but again,
+just showing you how it's really simple to add what we want just with a simple,
+text prompt and just a couple of other neat features that I want to show you in this preview pane here.
+Number one is we can toggle this to mobile.
+So if you want to preview a page that you're building and how it looks in mobile,
+you can simply do that by hitting this toggle up here.
+The other is this select element.
+So if I click on this,
+what it's going to do is when I hover over this page,
+it's going to allow me to select very specific parts.
+Of the page.
+So let's say,
+for example,
+this text here,
+this no spam unsubscribe any time.
+If we look at that,
+that's obviously way too close to the email form,
+right? It's directly below it with no space.
+So what we could do is select this,
+right? So I just clicked on it and you can see it's adding that specific element to the chat.
+And so I can say,
+Hey, can you add some space?
+Or margin or padding below the email opt-in form and above the text that says no spam ever.
+And so now this allows us to be much more precise with Claude code,
+especially if you're dealing with apps or pages that have a lot going on and you just want to really narrow in on one part in this example of the page.
+There's that element feature.
+Again,
+you can kind of come in and select any part of the page,
+right?
+So while it's good,
+that we can vibe code and kind of chat with Claude,
+if we are dealing again with a page with a lot of the things on it,
+sometimes we just want to be able to point and click.
+And so that's what this element button is for.
+So here's an example where it did not,
+at least to my eyes,
+it did not do what I asked it to do.
+So it said,
+Hey, I bumped the space above the text,
+but when I look at this,
+it looks the same to me.
+So here is where another tip is.
+We can kind of just take a,
+a screenshot of what we're trying to tell Claude.
+So I use this tool called,
+I think it's called clean shot.
+So it allows me to just grab a part of my screen.
+So I'm going to select this,
+then I'm going to copy it to my clipboard.
+Then I'm going to come in and paste that as a reference image and say,
+actually,
+I don't think those changes took place.
+It still looks exactly the same to me.
+Please see the attached image.
+Again,
+I'm trying to add some padding,
+or room between the email opt-in and the text directly below it.
+And we'll send that off.
+So that's another way.
+If you're trying to show Claude specific parts of your app or specific parts of your page that you want to change,
+I'm constantly using the screenshot tool on my Mac.
+And then I just paste the screenshot right in the chat.
+So Claude has that full context because of course,
+Claude has vision access.
+It can see images,
+right?
+And this works especially well if you're trying to show Claude an example of something that you want done right from another app or another landing page,
+right?
+As a reference.
+All right.
+So that did work that time.
+It's saying the original change was very subtle.
+Let me add more noticeable spacing.
+All right.
+So we can see,
+we have that room right there.
+It looks significantly better.
+And if we want to change,
+again,
+any parts,
+any elements of this page,
+the screenshot tool is a great way.
+Yeah.
+Yeah.
+To do that.
+But anyway,
+that's how you iterate and kind of vibe code at the most basic level with Claude code,
+no terminal,
+no looking at code,
+just explaining what you want,
+attaching images if you want and getting the results that you want.

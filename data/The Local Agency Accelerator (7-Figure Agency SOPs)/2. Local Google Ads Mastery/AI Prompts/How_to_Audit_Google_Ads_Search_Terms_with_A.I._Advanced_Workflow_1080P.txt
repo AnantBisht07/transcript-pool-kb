@@ -1,0 +1,36 @@
+# language=en
+# probability=0.9971
+
+All right, in today's video, I'm going to show you how to use Gemini to filter your search terms,
+to get negative keywords to add to your campaign level. Okay, so I have a kitchen remodel campaign
+example for you today. What I did is I downloaded these CSV files from search terms. Okay, we got
+the entire year pretty much here in thousands of rows of search terms, some converted, some not.
+I don't care if there's no clicks on them. I want to prevent any unnecessary clicks from happening
+to our clients. So that's why I'm going to show you how to use Gemini here. I also went to the
+negative keywords tab under keywords dashboard, where I downloaded this CSV as well. Over the
+span of this campaign, we've added multiple exact match negatives, multiple phrase match negative
+keywords, and we've also applied exclusion lists or negative keyword lists to this campaign. So we
+do a bit of both.
+I downloaded each and every CSV file that we just went over, and I gave it to Gemini. It's crawling
+right now. I gave it a prompt, and let's go ahead and see what it says. It's been a few minutes so
+far. All right, so here's the results. I did the negative keyword analysis, how I prompted it,
+which is I wanted a column for negative phrase match keywords, and then the associated search
+term in the second column, and in the third column, the reason.
+Why this was added or not added, right? So it gives me those keywords. This is what it says.
+I have generated a CSV file containing all 258 recommended negative keywords,
+including the associated search terms. Okay, so I was having some trouble downloading this.
+Sometimes, you know, no AI is perfect. So I basically went back and forth with Gemini. I'm
+not sure what happened exactly, so I switched over to ChatGPT, and it helped me get this file
+eventually. It said, hey, just copy this into an Excel file spreadsheet, and you should be good
+to go. That's not exactly how it worked, so I went over to ChatGPT and copied this. Hopefully,
+you won't have to do that, and your Gemini doesn't act up like mine did, but just in case.
+Anyway, here's the entire list right here, and you could see that most of these patterns found
+in the existing negatives already, so I don't have to add any of these, the ones that I'm highlighting,
+to my existing campaign.
+I'm going to add these right here, and you can do this via Google Ads Editor, or you can do this
+in the Google Ads dashboard. Probably going to do it in the Google Ads dashboard. You should already
+know how to do this, but if you don't, do make sure to check out our Google Ads training. It's
+in our school community. Get access to it there, along with my AI Google Ads prompts that we use
+at our agency each and every day, including the one you saw on this video. Put that out of the
+way. If you like this video, go ahead and give us a like. Subscribe if you're new, and if you have
+questions, do make sure to ask.

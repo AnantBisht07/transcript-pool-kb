@@ -1,0 +1,49 @@
+# language=en
+# probability=0.9995
+
+Hey what's going on guys so here's a quick walkthrough of this little tool that I built here
+not going to be relevant to everyone but maybe it will be for some folks and I plan on building
+on top of this to make it more relevant to products and brands but this is that food decay
+video creator with those animated food items so what this does is you kind of give it a story
+or a concept and what it's going to do is generate these little food characters it's
+going to generate four different scenes and four different videos and then splice or combine all
+of those clips into one longer video right so it's very easy to use you just enter the story
+or the the concept right so foods you should never leave in the fridge and then you just click on
+generate script so this works in a couple of stages you enter the concepts and then it's
+going to immediately generate this script
+for you okay and you can change so what this is doing is it's generating four different scenes
+right and so you can see we've got the tomato the onion the potato and the bread and then for each
+one we have an image prompt right so you can see right here and you can edit this if you want
+here we have the motion prompt so this is telling google vo3 how to behave like how the tomato
+should motion and then we've got the dialogue okay
+so all of these are customizable for each version of these four different food items i'm going to
+leave mine alone but you can change them if you want then you just click on generation and this
+page handles both steps here so first it's going to generate the image which is the img
+running so you can see these four images are running so we're going to generate these four
+images first in nano banana after those are done we're going to animate those images into video
+and then after that is done we're going to combine all of the videos together automatically so you can
+see the potato has come in so this is going to be kind of the starting image of the potato
+here is the bread here is that tomato here is that onion so you can see now the images are done
+the videos are running in the background so i tested this extensively to kind of iron out any
+bugs if you have any scenarios where maybe the video doesn't run or one of the video has an
+error feel free to just check it out and i'll see you in the next video
+chat with the replit agent send a screenshot of the error again in my testing replit was able to
+iron out any bugs or any errors if you run into them so it is going to take a minute or two to
+generate all the videos so again we're generating or creating four different videos
+one at a time so it will take a few minutes for it to finish up all right so all four videos have
+finished that took probably about two minutes so you'll see the videos below the images right so
+here's the video of the tomato here's the video of the onion
+tomato and the bread and you can play each of these and by the way you can see that it's now
+assembling the final video so it's automatically going to combine these four clips into one you'll
+still want to edit it in cap cut or a video editor but we will combine it for you but you
+can preview the video in line here i am growing so many arms but i cannot move them all right so
+those are the videos again you can play them in line here and now we're going to combine them all
+you can see your video is ready so let's play the final video i feel so mushy and soft my juicy
+days are definitely over these sprouts are tickling me from the inside i am not supposed
+to be a plant i am growing so many arms all right so you can see all the clips come together
+there is a pause of a second or two before each of the new videos start which is why the final
+video is 38 seconds when all of the clips are 32 seconds and you can see that pause in there but
+from here you can download the video by clicking that so that'll download the video to your
+computer and then when you're done you can just click on start over it'll take you to the page
+over here and when you go back to the home page you can see all of your videos here and you can
+start a new script from scratch

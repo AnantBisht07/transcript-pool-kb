@@ -1,0 +1,72 @@
+# language=en
+# probability=0.9980
+
+problem that you need to worry about, which is how do you monitor and alert the large
+large model usage and whether or not you optimize the cost structure there can really
+make a difference of whether your business succeed or not. I'll give you one example. A few months ago
+I launched an AI girlfriend and back then I offered a 60 seconds
+free trial chat for every single user. Lots of people sign up, but somehow I just
+never make money from it. So I manually implement a bunch of trackings to understand
+the cost structure there. And later I realized for the 60 seconds free trial, if I
+have 1% conversion of all the users, I will need to charge at least $13
+from each user to break even. So it's really a balance between the performance
+cost and speed. And the same case for this Reddit analytics platform.
+We kind of need to understand what is the cost of every single large learning model call to get
+those categories and how many posts do we normally have under one separate address.
+That's why I normally would set up integration to large learning model observability
+platform like Helicon. So if you haven't heard about Helicon before, Helicon
+is an open source platform for logging
+monitoring and debugging large learning model applications, where they give
+us ability to see exactly how people are interacting with our
+large learning model application, track the cost, errors, and latencies
+so that we can optimize for the performance. And I can also do a bunch of very
+advanced and interesting things like automatic caching the response if
+the prompt is same, to save the cost and improve speed, send custom properties so
+that I can segment different type of requests, and many more. And the best part is
+it is extremely easy to set up.
+So if you are calling an open AI model like me, all we need to do is just adding this base
+URL and additional headers from our open AI clients. And that's pretty much it.
+I can just copy this over and go back to the cursor, open the reddit.ts, which is where
+we make the open AI call, and paste this in and add this environment variable, Helicon.
+That is pretty much it. So now if I go to the Reddit platform and open a subreddit, after I get
+this response, it will automatically track that we made 200 large learning model requests for
+that specific subreddit.
+That means we processed around 200 posts, and those requests are from the same user
+based in Australia, which is me, and in total cost around one cent.
+So that now I know the cost to onboard a fairly popular new subreddit is around one
+cent using the GPT-4-0 model.
+And I can go to requests to see the detail of every single request, as well as the actual
+prompt that we sent to open AI, and immediately I can spot the problems in my prompt.
+For example, the structure now is actually not very clear.
+What are the actual post content?
+Because some of the content looks like part of the prompt, and this might confuse the
+large learning model.
+So I can immediately improve the performance by updating the prompt here, and save.
+But on the other side, they also have a UI that allows me to experiment with different
+prompts directly, and also switch between different models.
+And for each data while I'm reviewing that, I can add this to a data set called Bad Sessions.
+And this allows me to create a data set that I can use to either evaluate the new model
+or pipeline, or fine tune the model.
+So I highly recommend that you set up your large learning model up-to-date.
+Also, if you want to see how to do this, check out my video where I show you how to do
+it.
+And as always, thanks for watching.
+I'll see you guys in the next video.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.
+Bye.

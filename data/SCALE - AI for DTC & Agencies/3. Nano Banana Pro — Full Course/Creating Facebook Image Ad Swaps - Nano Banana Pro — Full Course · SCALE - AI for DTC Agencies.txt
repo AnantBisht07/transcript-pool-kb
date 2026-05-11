@@ -1,0 +1,108 @@
+# language=en
+# probability=1.0000
+
+Hey, in this video, I want to show you two use cases for Facebook ads or meta ads that we can do
+with nano banana pro. So the first one is we're going to take a competitor ad. Okay. So maybe
+you spot a cool image ad in your competitors, Facebook ad library, and you want to kind of
+recreate the ad, but in your brand. So what I have pulled up here, I was in the ad library of
+pet lab co I was filtering on just image ads. And you can see the running these type of image ads
+down here. And so I zeroed in on this one, right? So here is the image ad from pet lab co. So next,
+what I did is I pulled up, I'm going to be honest, a random
+pet or dog probiotic, I just googled this, this was one of the first ones that came up. Okay. So
+in this example, I'm pretending, you know, this is my brand zesty paws. And I want to get my brand
+in this ad, and maybe test the ad with my brand and see how it performs, right? So how do we
+get that result? So here is kind of the finished product. And again, here's the original.
+Here's my brand. Here's the new ad, right? So the dog looks exactly the same, the hand looks
+exactly the same. And what we've done here is we've swapped the container, right? So we've
+swapped the container, and we've swapped the logo or the text logo to get this probiotic from
+zesty paws in the ad instead. So how do we do that in nano banana? Luckily, it's quite,
+it's quite easy, right? So again, I'm going to do this in Higgs field, I originated this one
+initially in Gemini, and you can tell by the watermark, and it's also not 4k. But let's go
+back into Higgs field, let's clear out my previous prompts. And again, what we want to do is upload
+the reference image. So let me copy the Facebook ad image, the original. And I also want to copy
+my brand, right? So this is an image of my dog probiotic. I'm going to add that as a second
+reference image into Higgs field. And we'll let that upload and then we'll paste in the prompt.
+Alright, so I'm going to paste in my prompt. And again, I got this prompt from Gemini. So I'm not
+going to read the whole thing. But it says based on the reference image, one, recreate the
+entire image with maximum fidelity, but perform two specific product swaps. So number one is the
+product container. So I'm saying to replace the blue PetLab code jar on the counter with the
+orange zesty paws, probiotic bites jar from reference image two, then I'm asking it to
+replace the logo. So in the bottom right corner, replace the white PetLab code text logo with the
+white zesty paws logo. And then Gemini gave me this part critical elements to maintain,
+keep the hand feeding the dog, the dog's expression, the background environment,
+etc. So we want to maintain the original elements of the ad, especially the white text bubbles,
+we just want to swap the image of the container and also the logo in the bottom right hand
+corner. So I've got nano banana,
+pro selected in Higgs field, let's make this a one by one static ad, we'll keep 4k, I'll do four
+generations. And let's click on generate and see what nano banana comes up with. Alright, so we
+can see those images are starting to come in and we're getting really great results. So what I like
+about the four results here is that we're getting the text bubbles on different areas of the image
+in kind of different.
+Sizes, which is great, because right, we can kind of experiment with this, I wish I'd started giving him this dog
+probiotic sooner, we've got the text logo perfectly in the bottom right hand corner, the fidelity on the
+product image, I mean, it's really, really good in 4k. And the rest of that image looks fantastic as
+well. So let's look at a couple of other results. So again, I like that it kind of gave us different options
+for the text bubbles, product looks great logo looks great as well. This third one, you know, it really does pop in 4k. And
+again, the benefit of doing it in Higgs field, there is no watermark, and we get four results. This one ox also looks
+great. I mean, the text bubbles here are just fantastic, right. And depending on your strategy for generating image ads, I
+mean, you could definitely run this.
+As an ad. Now, the only thing that I didn't consider, because, you know, I don't own zesty paws, obviously, one thing I want to consider is what your product actually looks like. But for the purposes of this video, you can see how easy it is, frankly, to be able to kind of swap out products, your product into a competitor Facebook ad that you see in their Facebook library, just using
+this kind of thing.
+My first use case for a product is this brand, I think it's called a banana. And it's a banana. And you can see it's a banana banana pro. All right, now a second use case for static ads is let's say you have you're running ads that are doing well. So this one I found I think it was from a g one, right. And so they're running this 25% off for first responders, and they've got an image of this woman in the background. Now, what if we wanted to do kind of an avatar swap here, or change out kind of the target audience, or at least the world audience? I think that would be a great way to kind of get your product into the background. So let's get rid of the
+woman in the image while keeping the rest of the ad so we can do that obviously pretty easily in
+nano banana one thing that i'll mention before i even generate this i would pick a better image
+here that obviously does not have this extremely insanely small text pretend the text isn't there
+but i wanted to run with this as an example so again what we can do is i'm just going to copy
+this image i'm going to go back to hicks field let's clear this out i wish there was an easier
+way to just clear this out by the way so first again i'm going to paste in my reference image
+and then i'm going to use a prompt again from gemini right so i basically asked gemini hey i
+want to swap out the woman with xyz who do you want it to be do you want it to be a hispanic
+woman do you want it to be a middle-aged white guy right
+right
+i'm going to use a salt acrylic hacer and i'm going to paste in the reference image
+here on the previous image see i can get one so let me get this out as well sorry guys
+Who's the new avatar that you want to target?
+And so let me just paste in this prompt that I got from Gemini.
+All right.
+So again, the prompt is going to say, based on the reference image, the AG1 ad, recreate
+the entire image with maximum fidelity, making only one specific change to the human subject,
+right?
+And so here we're doing the avatar swap.
+So replace the blonde woman with a Hispanic woman with dark black hair pulled back in
+a similar practical style.
+So we're just swapping the avatar here, but we're saying basically the rest of the image,
+the rest of the ad should be the same.
+So the same uniform and the belt, the same pose, the same AG1 container, the same glass
+bottle, and the 25% off banner.
+Now I'm going to experiment with this, removing the small white legal text.
+Again, I should have picked a better image.
+You got the idea.
+I don't know if Nano Banana is going to adhere specifically to that prompt.
+But we can test it out.
+And that's really the full prompt, right?
+So again, I've got Nano Banana Pro selected in Higgs field.
+We've got the one by one aspect ratio.
+We're doing 4K and four images.
+So let's generate and see what it comes back with.
+All right.
+So we can see those images are starting to come in.
+It did remove the legal text on the bottom, at least in this first one.
+And it's doing a really good job here.
+So we've got now kind of our Hispanic woman.
+With black hair versus let's go back to the original.
+All right.
+So here is the original.
+Again, this is the blonde hair woman.
+Let me make one of these bigger, right?
+So it's this, and let's just open this in a new tab as well.
+So here's our new image.
+Here's the original image.
+I would argue this one even looks a little bit better.
+It's much more clear.
+I mean, Nano Banana with text fidelity right now is just absolutely insane.
+We've got our AG1 water bottle.
+We've got our AG1.
+I'm not sure what this is.
+Kind of the mix here and we've done a perfect character swap.
+So presumably this was an image that they paid for or a photo shoot that they did with AI.
+We can swap out and quickly iterate with different characters targeting different target audiences with Nano Banana Pro in just a matter of minutes.

@@ -1,0 +1,83 @@
+# language=en
+# probability=0.9688
+
+Okay, now let's discuss the second most important report in Google Search Console.
+The indexing report.
+To get to this indexing report you need to click on indexing pages.
+And then at the top we can see the general statistics 460 pages indexed versus 4000 pages
+not indexed.
+Then when we scroll down we can see the general trend we can toggle and see only indexed pages
+only not indexed pages.
+Then we can see more or less if indexing problems had negative impact on impressions on the
+number of times that your website appeared in the search results.
+Then we can scroll down to see exact reasons why specific pages are not indexed.
+As you can see.
+It's not sorted by the number of affected pages.
+We can do that by clicking this.
+Now it's sorted.
+And then we can click on specific reason.
+And then we see a list of affected pages up to 1000 URLs.
+Then rows per page is just 10 but we can easily make it up to 500.
+If you want you can export the results.
+But it won't bypass the limits.
+Bypass the limit of 1000.
+Then going back to main page indexing report.
+Page with redirect is not the only indexing problem.
+We have also other problems.
+And one very important thing that you need to know about these reports.
+Let's say you opened not found 404.
+So what I want you to know about the sample of affected pages not only about this report
+but also about the others.
+Is that.
+These reports may show you outdated information.
+So it can report some URLs here which are now indexed in Google.
+If you want to double check if the URL is still problematic you can hover over this
+and click inspect URL.
+In this case this page is really not indexed but it's often not the case.
+Now I want to show you.
+An interesting case from Jess Rosenfield.
+So she reported that she had a large number of pages categorized as scrolled currently
+not indexed.
+But the most of the examples were false positives.
+It happens quite frequently that the coverage report will show you some outdated information.
+But.
+If you click on the inspect like we did before then it shows you the actual data which is
+contradictory.
+But any time you need to decide which report you need to trust whether URL inspection which
+shows you specific information about a specific URL versus page indexing then you need to
+trust the URL inspection because it shows you the most recent data.
+So.
+Going back to our main indexing report.
+We can see that over 4000 URLs are classified as not indexed.
+Then when we scroll back again and let's say blocked by robots.txt.
+Then we see that there are lots of you know trash URLs like filter by no AMP etc.
+So.
+This is reporting lots of old URLs from the old structure.
+We don't care about this.
+So what we can do is to go back to page indexing and then we can filter only to submitted pages.
+So we can filter to only URLs that are in sitemaps.
+And then we can see that just 15 pages are not indexed.
+So why is there a huge difference.
+Okay.
+So usually the sitemap is the list of URLs that you created that usually you want to
+be indexed.
+But other indexing reports like showing all known pages will show you lots of trash URLs.
+URLs that were created by mistake.
+Of course when you do a full audit I strongly recommend you to look at the all known pages.
+But.
+If you do when you perform a very quick audit and you just want to see what's the problem
+with pages that you want to get indexed but there aren't.
+Then I recommend you to switch only to submitted pages.
+And then when we scroll down you can see page with redirect.
+So probably this is like the redirect that you created on your own.
+Then there are five pages classified as crawled currently not indexed meaning that Google
+visited the page.
+But for some reason decided that it's not worth including in the index.
+And discovered currently not indexed.
+Basically it's the crawl queue.
+And URLs in the crawl queue may be or may not be crawled and indexed in the future.
+So starting from crawled currently not indexed we can see probably this page is not the
+page that we want to get indexed.
+Google decided not to index a page about overcoming hangover.
+But most of the pages here sounds like high quality.
+And in the next part we'll discuss how to fix these specific issues.

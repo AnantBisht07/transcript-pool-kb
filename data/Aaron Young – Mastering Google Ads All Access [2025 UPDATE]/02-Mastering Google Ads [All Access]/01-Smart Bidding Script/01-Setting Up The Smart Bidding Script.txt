@@ -1,0 +1,406 @@
+# language=en
+# probability=1.0000
+
+Hey there, what I want to do in this video
+is I want to take you through how to set up the integration
+to access the Smart Bidding prompt.
+Now this is a collaboration that I've done
+with Mike Rhodes from Build The Agent.
+We've just released at the start
+a maximized Smart Bidding one,
+which really will allow you to streamline the process
+of reviewing the Smart Bidding in your account.
+So what I'm going to do is I'm going to show you
+how to set up this integration.
+Then we're going to run through, set up an account
+and actually show you how to run the prompt
+so that you can get that data in from there.
+So where you need to go to,
+you need to go into the 8020agent.com
+and then go through and click sign in.
+It'll bring you up to this screen in here.
+What you need to do is then take this option of sign up,
+add in your email, add in your password details.
+Obviously, I don't need to show you how to do all of that.
+Once you have set up an account,
+you will then come to it on a screen like this
+and you need to go
+to the settings bar.
+So this is the little gear icon
+and you will need to set up a Gemini
+or open a ChatGPT link.
+I've used these two.
+You've got a link of ChatGPT in through here.
+I'm not going to show you through the process of that
+because once you set it up,
+it is a bit of a straightforward process
+and they prompt you through that.
+But I do want to make a note in here
+is that you do need to have a funded account.
+So
+you do need to make sure that you've got a funded account.
+Start somewhere at about $5 for ChatGPT.
+And that's because obviously the processing does cost money.
+So once you set up a funded ChatGPT account,
+you can use your open AI API key in here.
+You paste that key in there
+and that will allow the functionality to happen.
+So once you've set that up,
+what you then need to do is go through and in this,
+this section in here, as you can see,
+I've already added in the membership is active.
+You'll have a prompt to add in your code
+and that's where you add in the ARIN, sorry.
+And that's where you add in the ARIN MGA code.
+And just to show you what that looks like.
+So that's where you would add in the ARIN MGA.
+So you can see it is case sensitive.
+So capital A, R-O-N, and then the capital MGA.
+That is your code to get access
+to this prompt.
+So once you've gone through
+and added in your ARIN MGA code to get the access
+and also added in your API keys,
+this is when we can then go through the process
+of setting up this integration.
+And so once you've got that code entered
+and you've got your ChatGPT account,
+open AI funded account linked in with an API key,
+you can then go down and go through to this,
+add a new account button.
+And this is the step-by-step process
+that we need to go through
+because what's happening here is that we need to connect
+your Google Ads account,
+the data in your Google Ads can to a Google sheet
+so that this prompt can actively work on your current data.
+And that's the, I guess, the,
+the beauty of this is that this is not a generic prompt.
+This is a prompt which is using your real account data.
+So the way that you go through this is
+you go through and create a copy of the template.
+So press this button in through here and then you can,
+see here that this is a Modular David famous site.
+And it is on your Google Marketing website or wherever
+and then all of these templates that we're talking about
+is located below this, you can go through here.
+And this is a sleeping space.
+then you need to paste your sheet URL here,
+but just make sure that you're setting it up
+so that anyone can edit the link.
+And I'm going to show you how to do this.
+So this will take you through to Google Sheets.
+I go through and select make a copy.
+I'm going to give you a real time running of this,
+so my apologies if sometimes it takes
+a little bit of time to load.
+What you do through here is that I generally
+just rename this sheet so I know what it's called.
+And this is the name of the account
+that we're going to be adding in through here.
+What you do need to do is when you go to the share button,
+you need to change this to anyone with the link.
+And then you also need to change it to editor.
+So that then allows this to go through.
+If you don't make that change, it won't work.
+You then copy the link, go back into this account
+and copy it.
+Copy your details there, then press continue.
+The next thing that we need to do is we need to actually
+now add a script into your Google Ads account.
+So the way that you do this is that you then go through
+and copy the script.
+You then go into your Google Ads account.
+When you're in Google Ads, where you want to go in through
+here is you want to go into the tools setting.
+Or if you want to, in this search bar,
+I just like to type in script.
+I'll start to type in script
+and we're going to add a new script.
+Once again, my apologies for this taking some time to load,
+but at least you know that, you know,
+sometimes we all are having to wait
+as we set these things up.
+Now, what you do from here is that you delete
+what you can see in through here.
+Here, you then copy.
+So you then paste that script that we've copied across.
+I like to name this something like the 80 20.
+80 20 script, or you can name it whatever you like.
+This is only going to be an internal thing.
+And then what you want to do is that you want to go through
+and press run the script.
+Now, as this is loading,
+I'll let you know that this isn't going to make any changes
+in your account.
+It was, it's going to do is it's just going to pull the data
+and you may see this warning pop up here,
+which is that you need to authorize.
+So you go through and click the authorization.
+And once you've gone through and authorized your account,
+you then need to come through and select run.
+And we can run that without a preview.
+Now, depending on this does take a couple of minutes
+to run through, but you just give it it's time
+and it'll start to go through and run through.
+Then generally what I do is that I just go through
+over to the script page.
+We can see that this is the new script that is running.
+And what you need to do,
+is you need to change the frequency to hourly.
+Because we want this to be as accurate as possible.
+So what this will then do,
+is that this is going to run through
+every single hour on your account.
+Now, you know when this is how it has gone through and run
+is if you go the back into the Google Sheet
+and refresh this, we can start to see that
+all of this data has started to feed into this account,
+into this Google Sheet.
+and if we just go through and refresh the screen,
+we can see that this is now run.
+So what we've done now is we've now connected the sheet into Google Ads.
+Make sure that you've changed that frequency to hourly,
+and then you just come back to here and we go through.
+I'll close that down, go through and click continue.
+Now this is the step-by-step process of what we need to do,
+and you'll see all of these steps one by one.
+So I'm going to run through it, but you don't need to stress
+because on your own screen, you'll be starting to see this.
+So what you need to do is you need to open up the Google Ads sheet,
+click extensions, and then apps script.
+So that's in this Google sheet that we had set up.
+You want to go to extensions, apps script,
+and then come back and you need to click deploy and select new deployment.
+So the way that we go through and do this,
+select deploy,
+and then,
+select new deployment.
+And then I come back and just check the next step.
+So set execute to your account.
+The main thing here,
+0.7 under who has access,
+select anyone and then click deploy.
+So the way that we do that,
+we select anyone.
+So we're checking.
+Now, if we want to write,
+we can just once again,
+write the 80-20 script.
+Once again,
+you can write whatever you like there,
+but it's just so that you kind of know what's happening in there.
+But making sure the most important thing is that anyone has access and then click deploy.
+So then what you need to do is you need to copy the app URL provided,
+not the ID and then paste it in through here.
+Sometimes as you go through this process,
+you're going to have to go through and just re-sign into your Google Ads account.
+Unfortunately,
+that's a Google site of just a security.
+I've now authorised that account,
+re-entered my Google login details.
+That's why I had to pause the screen for a little bit.
+And then what you need to make sure is you're copying the web app URL.
+So not the ID.
+You'll see two things in here.
+So it's not the ID.
+It's the web app URL.
+Select copy,
+then come back into the 80-20 and click paste.
+And then you go through and complete the setup.
+And
+now we've gone through.
+And if we go down into this account,
+which is this one in here,
+you can do a couple of things.
+If you want to,
+what you can do is you can set choose to set this up as either an e-commerce or a lead gen.
+This is the one in through here.
+And this is the account that we're looking at in through here.
+This is the new one that we've gone through and set up.
+If you want to,
+you can choose to see whether this is going to be a,
+you can choose as to whether this is a,
+lead gen or an e-commerce.
+And what you can do with the e-commerce,
+you can either select a cost of goods sold if you wanted to add that in,
+or if it's a lead gen,
+you can put in your target CPA.
+That's not the most important thing.
+It's just like just a bit of a general rule,
+but also too,
+you can select the currency that you're running and then you are now ready to go through and run this script.
+Once again,
+you need to make sure that you've added in that ARIN MGA code because if you haven't done that,
+done that this next part won't work.
+You then go into insights and you can then see here the smart bidding analysis prompt.
+Now you may be seeing a different screen because you may not get access to all of these.
+You may just get access to the smart bidding.
+If you can't see it,
+just go to bidding.
+And then what you want to do is you want to make sure you've got the right account set up through here.
+You want to go through and select use prompt.
+And then what you do from here is that you,
+then go through we're selecting it on open AI.
+You can,
+if you've also got Gemini or Anthropocene,
+sorry,
+it's morning for me.
+If you've got the other models in there,
+you can choose them,
+but we're just going to go with open AI and then we're going to go through and click exit execute prompt.
+Before we do that,
+you can either do cheaper or better.
+It just depends on the model of analysis.
+To be honest with you,
+we've been just using this cheaper option and it is giving us the best amount of data that we can,
+we need to make the,
+the,
+the results.
+So what you go through here is then go through and click execute prompt.
+I'm going to show this in real time to show you how long it takes and it's not long at all.
+And as you can see from there,
+you have then got the analysis that we need to go through and use for our account.
+Let me explain what has happened here and what,
+how we can interpret and how we can use this data.
+Now,
+you may remember,
+in module 10 of this course,
+which was the mastering smart bidding,
+we went through this,
+this process.
+We also go through this process in the lead gen and e-commerce playbooks.
+Well,
+we basically went through this process of how I go through and review mastering smart bidding.
+And it's really looking at going through this yes,
+no level of questioning.
+So have you got 30 questions at 30 conversions in the past month?
+Have your conversions been stable?
+On a weekly basis over the past four weeks,
+no more than 20% variance.
+Have you changed your target CPA?
+Have you changed your budget?
+And then it gives you a benefit of whether you can start smart bidding or whether you need to go over,
+whether you need to adjust your target CPA or your target ROAS.
+You saw that the process that I go through and do that,
+it takes generally about a good 15 to 20,
+sometimes even 30 minutes to really make this decision.
+You saw how quickly this script has run.
+It's what it's done is it's pulled out all of the campaigns from this account.
+Remembering that this is live data.
+So that's the,
+that's the benefit of making sure that you're getting this data hourly.
+It's picked up all of our recent smart bidding changes.
+It's picked up our budget changes.
+It's picked up the conversion.
+My apologies,
+picked up the conversion results and all of that data has just run into this prompt.
+And so what we can see,
+this has broken it down.
+We've got six different campaigns in this account.
+We can go through it.
+We can go through them one by one.
+So what it's starting to look at is it's starting to go that conversions.
+Yes,
+we have had 145 conversions.
+So it's over that 30 30 conversion max weekly variance.
+Yep.
+We've got a stable account,
+but because we actually went through and changed the bidding on this last week,
+that's why it's telling us to wait.
+So it's basically giving us a stop and a go option as to whether our account is
+ready to go through and make that change.
+Then it goes through recently as well.
+So this next one conversions is okay.
+Variance is okay,
+but it's telling us to wait.
+And why is that?
+Because we're currently changing the budget.
+So the great thing about this is that it's giving you a quick yes,
+no checklist as to whether you should go through and make this change or not.
+And what I've just done now is I've just gone through and run this same prompt,
+the smart bidding prompt on another account.
+Cause I want to show you in through here,
+some different results.
+So in this one,
+we've got another six accounts,
+uh, sorry,
+six campaigns.
+And you can see once again,
+it's going through and it's giving us the reasons as to why we,
+for this accounts,
+we need to wait due to instability in conversions.
+Uh,
+this one,
+we need to wait once again because it's not stable.
+But if we go into this one,
+you can see here that we've actually been given the decision to proceed.
+So what it's gone through is it's gone through all those checks.
+And then it's also giving us the current.
+So the current CPA targets at 150 and it's saying that we,
+we can bring that down to between 60 to $70 because we are allowing it to you due to the previous results.
+And you can see here,
+it's slightly above the current volume to a layer of growth.
+So I've also,
+when we've been building the script out,
+we've given included that variance there so that you're not limiting the results of the account.
+Now,
+the way that I go through and check this is that if this prompt gives you a negative,
+so if it's saying that you need to wait,
+um,
+where I've got a hundred percent,
+certainty that that is correct.
+If it's saying to proceed,
+we're saying that that is a correct.
+But what I would also just say is that when it comes to the target or the CPA roles is that I would still go through and just do a really,
+really quick check just to make sure you're happy with the recommendation just because you may know some knowledge like you may have had a sale,
+which may be artificially inflating your results.
+You may know that you're wanting to increase your budget.
+So you want to hold off on any increases.
+So I guess what I'm really,
+really saying there is that to use this tool to really,
+really speed up your process of bid optimizations.
+Now,
+um,
+w the great thing I love about this is that I can go through when I'm reviewing my bidding and my smart bidding analysis,
+um,
+my smart bidding analysis that we need to do.
+And rather than taking,
+you know,
+an hour to go through multiple accounts is that,
+you know,
+I'm pressing that prompt and across the six campaigns in four or five seconds,
+you know,
+10 seconds,
+maybe I'm getting a quick,
+yes or no answer.
+So remember if we're getting the no answer that saying that it's not ready to add in that smart bidding,
+we're taking that as a hundred percent certainty.
+If we're getting the yes answer,
+we're then going back into the Google ads account and just doing a quick check just to make sure that you're happy with that recommendation.
+So really,
+really use it as a really,
+really good and quick,
+smart process to really speed up the process of your account.
+Uh,
+the great thing is I've added five,
+five accounts in here.
+It's accounts got about six,
+six different,
+cam same campaign.
+So,
+you know,
+I'm able to analyze 25 to 30,
+uh,
+campaigns on smart bidding,
+you know,
+within a couple of seconds.
+And that's the beauty of this prompt.
+So,
+um,
+let's go through,
+start using the prompt,
+uh,
+have a play around with it.
+And I know it's going to be a great time saver for you and your business.
+Enjoy and have a great day.

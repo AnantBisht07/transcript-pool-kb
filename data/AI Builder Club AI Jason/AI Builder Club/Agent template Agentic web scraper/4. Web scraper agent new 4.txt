@@ -1,0 +1,125 @@
+# language=en
+# probability=0.9985
+
+Our building this agent will break down
+into a few different steps.
+First, we want to build a function
+that can use large range model
+to extract structured data using Instructor.
+As we mentioned before, we define the pandemic model
+that match your expectation of the data structure.
+Some functions to turn this model into a JSON data points.
+The reason I did this is because for some scripting job,
+it can has a huge amount of data
+and it'll be a lot harder if we just rely on agent's memory
+to remember all those things that it extracted
+while continuously research across different data source.
+I found it much more effective
+if we actually save the data point
+whenever it found something.
+That's why we'll turn the data point
+that we want to capture into an empty JSON file
+where it has key of every single data,
+but all the value is empty.
+And whenever it found some information,
+it will push this data to this JSON.
+And we will create a function called create filtered model
+to taking the data that we have already collected
+and compare against the data structure
+that we do expect to capture eventually,
+return a new pandemic model with only the fields
+that we don't have information yet.
+This pandemic model is dynamically updating.
+Then we can use this extract data from content function
+passing on the raw content we got
+as well as data points that we have so far
+to the large range model to extract data.
+Create a filter model first to capture the keys
+that we don't have yet.
+And then using Instructor to extract useful information
+that we don't have yet from the raw content.
+And we'll also have a helper function here
+called filter empty fields.
+This is basically a helper function that we created
+to remove situation when the agent returned none or null.
+It basically means agent couldn't find some information
+and want to filter those things out
+and only return the ones that have the real value
+that we newly capture and push to data JSON.
+So every time when we script a website or PDF
+or internet search, the new information will be pushed
+to this global variable data points.
+So we don't need to rely on agent to memorize everything.
+So this is basically the first part.
+With this one, you can already try to run
+this extract data from content function
+just passing on a raw data.
+You manually copy paste from website or PDF
+and it should be able to return information
+based on the data structure or data point you define.
+Next, we want to build out the core script per agent tools.
+And firstly, we want to create a Lama parse tool.
+As we mentioned before, we need a function
+to download the files from the URL
+and then we'll need to create it.
+And then we'll need to create it.
+And then we'll need to create a parse job on Lama Cloud.
+And we'll also need a function to be able to get content
+from Lama Cloud after the task has been finished
+as well as a function to continuously check status
+until the parse job has been finished.
+And in the end, we're going to bring everything together
+to a function called Lama parser.
+And this will be a tool that we're going to give to the agent.
+So this pretty much for Lama parse.
+And after that, we will also need to create two more function.
+One is for the web scraping using the file crawl.
+Another is the web internet search, again using the file crawl.
+And it is pretty easy to use.
+You can just create a file crawl app and then call the API.
+And every time we get a content, we'll try to, again,
+push the data to the data points by calling a function called
+update data, which is something we define here.
+The agent needs to be able to complete the scraper and research job.
+And next thing is that we want to start creating agent out of it.
+So I will firstly create a function to do the chat completion.
+I'll also create a function.
+To optimize the memory, even though the language model context window became bigger
+and bigger, some of scraper job can has huge amount of data returned from website.
+So I want to have some kind of optimization of the memory as well,
+to making sure it didn't exceed the context window.
+Then I'll create an agent here.
+So this is where agent is basically a function calling agent.
+It will continuously call different functions.
+For example, you might want to add a new data source like Amazon, Facebook, or LinkedIn.
+You can add it to the tool list.
+And then add a new function in the agent runtime here.
+And you'll notice that we didn't really use a framework like land chain.
+But instead we built the kind of framework of self because I think this is actually better.
+It's a lot more controllable and not hard to as well.
+Once you finish this, the agent is basically ready.
+You can just try to call this agent and pass it on the system prompt tools.
+We also have a plan variable.
+So if you put plan true, we will try to get agent to make a plan first before it makes action.
+This might be a good idea.
+It might improve the reasoning a little bit.
+And the last thing to do is that I want to also break down into two different steps for this agentic workflow.
+Firstly, I wanted to do the research of entity website first because website data is firsthand as the most trustworthy data.
+If we didn't get information after website search, then we want agent to do the internet search.
+And if you open this, it's basically kind of two different agents that we created with different tools that it was given.
+For the first website search,
+you just have a script.
+You have a pin and PDF reader tool.
+It didn't have access to internet search.
+But step two, it has internet search tool as well.
+And in the end, I will run this function called run research where we can do website search first and then internet search.
+But if you want, you can also just turn off internet search.
+And in the end, we will save the data to a JSON file.
+So that's pretty much the main agent.
+If you have any question about how to use this template, feel free to leave a comment in this community post and we'll answer.
+Add a few more sections about this.
+Thank you.
+This is a script for agent.
+I hope you enjoy this video.
+Please let me know if you have any feedback of how to make this more useful.
+Thank you and I'll see you next time.

@@ -1,0 +1,687 @@
+# language=en
+# probability=0.9038
+
+Oh, yeah, so if I just don't like bringing that I just like let's do without him
+Okay, let's show you how to build it out. Yeah, so what's your idea? Ah, so it was basically to go
+This is how we'll start
+So the first thing we do is gonna build the project I'll include okay, so I'm gonna get to a new chair
+And then we're gonna be using a tool called whisper flow, which I've just shown you before. Yeah, so let's go chance new child
+And we can do actually are you clear on your idea? Yeah. Yeah pretty clear. Yeah. Okay, let's just confiscate
+We're gonna use voice mode on chat GPT first just sir, you know outline your idea to it
+Just so we can confiscate a little bit conversate
+and figure out
+some features and stuff
+So build me a software that can scrape through the websites
+Oh
+Publishers and media companies
+to find the amount of newsletters they have and
+Give me an idea of how many active users are coming to that website each day
+To gauge the size of their audience and get an understanding of how many people might be subscribed to the newsletter
+put an emphasis on finding
+All right
+So what you're looking for is basically a tool that can scan media company websites
+Identify how many newsletters they offer and then roughly estimate their audience size based on web traffic
+We can also get a ballpark figure of newsletter subscribers
+So essentially the tool would involve a few components first. It would be a web scraper that crawls these publishers sites
+Looks for newsletter to sign up pages and tallies them up
+Then we'd integrate some kind of traffic estimation tool
+Maybe pulling data from something like similar web or a similar api to guest daily visitors
+visitors from there we can make an educated guess about newslets and subscriber numbers based on
+industry averages and sure we can put an emphasis on finding some specific publishers or media
+companies if you have them in mind but that's the gist of how we build it okay so would this be
+better to build in some for example nan build an agent that does this and then we can also build
+the app interface um on claude code or something like what do you think do you think we should do
+both yeah that's actually a pretty solid combo if you're comfortable with nan you could absolutely
+build the scraping agent there nan is great for chaining together those web scraping steps
+maybe adding a traffic checking api node and then outputting all the data in a structured way
+and then for the front end or the app interface yeah using something like claude code would let
+you spin up a simple dashboard where you can visualize all this data okay thank you so what
+you're going to do is you're going to give me a
+developer brief for an nan agent that does this and i'm going to drop this as a prompt into a
+custom project on claude i have and it's going to build the agent for me and i also want you to give
+me the developer brief to build the app um and the interface so he's good we're going to tell
+you what you want the interface to look like so what style what to copy go for it absolutely let's
+break it one second describe what app you want like what you want it to look like whether you
+want it to look like apple or
+oh yeah give me an apple ios app that will essentially take all the metrics we're looking
+for with newsletter count subscribers uh daily visitors and have it be displayed in dashboards
+and then have each of the results and lists that can be categorized by a number of newsletters
+size of company number of daily traffic and any other fields you might find helpful for organizing
+that data and also give us it in a sleek apple like feature that we can use to organize that data
+so i'm going to give you a brief to give us a brief to build that and the nain brief
+got it that makes sense so let me give you both briefs nan agent developer brief build an nan
+workflow that scrapes publisher and media company websites together newsletter and audience data
+the workflow should include the following steps one input and targeting
+allow input of a list of target websites urls for media companies in the chat
+absolutely
+so what we're going to do is give us a prompt now so an app like this needs something on the
+backend which is what we're going to build but we're going to use ai to build it so it's an
+agent so this is what you've seen me build on instagram and youtube so these are
+um essentially any the agents so they can just automate tasks imagine this is just like
+automating a workflow yeah um so for example this insider trading one what it does is whenever i
+every hour scans um like you know sec websites yeah you know financial data finds if there's
+any insider transactions going on then filters them using a little bit of code and then gives me
+a telegram message you'll basically say you know uh you know musk has just sold 600 million pounds
+worth of stock this could be a potential insider trading activity so this is what we'll do with
+yours it's going to be simple it basically just all so this is the vibe coding you're speaking of
+so this is one part of it so this is to build the agents and then what we'll do first is we'll
+build the actual app so that's the back end for it yeah i mean so it's given us a prompt there
+let's grab this
+to build the actual app now i'm going to let you do it so if you want to go to lovable
+just command v
+yep copy it in press enter now this will build the entire app for you simple as that
+and now we're also going to test it on a different platform so we're going to test
+four different ones don't you want to test also the 44 one um no no then i'm not worth it we don't
+like base 44 this is much better so this is an app that so
+this is called cursor and basically we can install an app called code code which we run
+inside cursor so cursor is just somewhere where we can look at all the files in one place so we're
+going to do open project what do you want to call it um newspaper scouter newspaper scouter yeah
+and basically you just make a folder on your mark called newspaper scouter and now everything to do
+with this app will be saved into that folder um like that yeah create a folder and then you can
+create a folder and then we open it up in this app so anything we create in this app now will be
+shown in the folder here which represents the inside of the folder and then we just go to
+terminal we can use this so we can just speak to ai and get it to build it but this is the best way
+to build it we open called code inside cursor called code it's just like chat gpt inside cursor
+but it's run by Claude so we trust that folder and then we just give it this prompt so we go
+find the prompt that chat gpt give us
+or we can even you know where the state is that one
+we can we can test it with um yeah we use this one create like lightweight dashboard
+we then just go to cursor paste the prompt in bang let it run it should build it out for us so
+this is comparable to um lovable yeah yeah but this is a more technical version okay so we'd love
+with this it looks a bit more I know it looks more um there's more backend looking within the code yeah
+looks it but it's actually exactly the same process you just tightly so you can just chat gpt but if you
+want to get better results you want to use cursor because we can use court code inside cursor where
+it's lovable just basically uses like chat gpt which is not as good you know what I mean yeah so
+it's building the app now and we're just going to press allow so when you're building apps just all
+you have to do is just press allow wow and let it run same with this so this might ask us for
+permission for something and what would you like me to do we're just going to press build dashboard
+now just keep pressing enter
+database you want to use just let it pick it's going to say you pick just like enter enter let
+it do its thing yeah it's smart enough to do it yeah you don't need to even question it
+so we're just waiting now so we can even while we're waiting we're building up on another
+platform it's even easier so this one's called manis so this is just a general ai agent this
+is more like imagine it's like chat gpt but it can do tasks for you okay you can do it with
+chat gpt now but this was like before chat gpt so he's logging and we just take the same prompt
+and chat gpt again and we're going to see what this thing builds to a test some again you shouldn't
+see which one you like the most they build we use whisper flower actually we got whisper
+oh no just put her out yeah so we just say build this
+it's out let that run in the background
+so
+you
+got lovable building up minus building up and cursor building up that we just need to keep
+pressing enter for this one so we've got three different apps on the go jeez and now we're going
+to build the back end so the back end was going to be on the on this one yeah and then one of
+these so what we do is go to workflow personal now this is overkill so what we've built already
+is enough this is just because specifically you want to scrape websites yeah you would
+need something else on the back end now the act of claude or
+lovable can do this on their own but to get the best result you pick the more complicated things
+so we're going to use an adn agent but um usually that's enough so usually you can just drop your
+prompt in here and that's done that's it apps up and running but while we are i'll show you this
+but then on the on the one on nan that's more what they block so you're using to build each
+step yeah we'll see now yeah but we're not even going to do that so we're going to take the
+developer brief that chat gpt give us and we're going to give it to claude and say i want you
+to build this
+or we can give it if this isn't under 5 000 characters which it is we can just go directly
+into build with ai inside n8n this is absolutely people this is crack people aren't onto this
+this is cracking if they have the the ability to put the brief prompt into the more technical one
+with the buttons people don't even know about this feature like this is the best feature on
+there because back in the day you would have to build this thing from scratch but now we can just
+go ai build and let that run and we'll check on the other apps let's check in cursor in case i need
+permission so this keeps asking for permission so just press yes don't ask again
+but this by far gives you the best result it just looks a nice okay so it's built your app already
+lovable this is so there you go um ready to go let's have a look on mobile
+tablet media newsletter dashboard
+tech crunch
+and then newsletters
+so it's a scrape all these websites for you and then we just wanted to publish this we just press
+publish and we can make changes to it here as well so i look like how do i know that like this is
+this is getting every single website that has more than like 10 like how do i how can i like
+we can just ask it really yeah so but just to show you your app is not live on the internet
+what the just like that
+it probably doesn't work yet but so tech rent i know about the verge morning brew the hustle and
+what axios they call them sanctuary so they're showing 10 kinds of companies how come how they're
+not more is this like only limited to one geographic region so let's ask it so you're
+going to speak to it again so let's use whisper flow so have you guys done all whisper flow is
+this is the voice that's the best voice yeah yeah yeah so i'll open this it just needs to
+be open on the mark um and then once it's active you'll see this little bar at the bottom and then
+press what's the fn key you have a little is it world symbol yeah and let's just check okay so
+because cursor requires us to keep confirming change that it's making but yeah so we're going
+to use you're going to hold down this okay and just describe the point you want it to add that
+what you wanted to change is 10. spitball it's fine actually i think about one last first
+told me
+seven
+seven
+how are you finding these
+how are you finding these
+websites and how can you be sure that you are getting all of the companies in the world that
+have more than 10 newsletters many of these seem local to the united states or north america are
+you using websites across the country or around the world
+and i'll i'll add to that as well so that's dictated and say if you're not
+build this functionality straight away and add it to the app there you go so
+let that run
+let's check on minus see if this ability's in
+um
+understood lightweight let's see the switch it's asking us to switch model
+okay maybe he's just trying to get us to upgrade
+we have ourselves think about it right outside because there's something up
+okay so we can do it with the lower model um let's check on cursor i'm just going to
+need confirming again there is a mode where you can run on cursor it just confirms all that it's all
+automatically what what kind of like is it a cursor yeah it's just like a cheat code you type in
+like in this bar and it'll accept them all i should set all set all except yeah i can find
+actually what it's called i think it's called like dangerous mode so we don't put plexi which
+is a lot this is for like live searching news this is an ai that's designed for that i mean
+chat gpt can do it now but um what's the cursor command for
+what's the cursor command for clawed code that or runs it in dangerous mode so it just
+accepts edits automatically give me the exact command
+you see them crazy search results it's like why were chinese people gay
+you see them crazy search results it's like why were chinese people gay
+um so yeah so you just
+dangerously skip permissions i think it's almost done anyway but we'll just put it anyway to let
+that run in the background see if minus has made anything so you can see it's building the code for
+the app and this is the one we told them no there's no way to hold them this is the one
+so you're absolutely right i only create the dashboard ui with mock data let me build the
+actual one it's asking us to build an actual database for it whoa
+i hope this should work
+um let's see cursor should be done fairly soon
+but is that simple you got any questions so far um so i use chat gpt to plan it yeah and then you
+just drop to get the developer brief yeah and then developer brief on lovable and the developer
+brief on what's it with madness madness yeah we're just over killing it i'm just showing you
+different platform no no i get them i'm like i'm like i'm like putting like the logical steps into
+each plane at each place so basically you take the developer brief and then you get the developer brief
+and then you have the ability to type in that prompt yeah and then it'll build it and then once
+it's done you got the publish so it's just so unlovable and non-madness do they have some sort
+of ability to be able to publish it to the way yeah yeah so unlovable madness whereas with cursor
+this one a little bit more complicated first of all we've got to save it to google drive github
+for code yeah and then we publish it to a domain okay yeah and is that because the one on the
+because the last one on is that any
+the one that we just came from was uh they slid to the left phone they go by this one this is this
+is so we're using claude code inside an app called cursor cursor yeah so cursor you can use multiple
+ai models inside so you can pick so like chat you could use yeah like we can use gemini if we
+wanted or gpt5 or but i'm choosing claude code because this is the smartest model does that make
+sense yeah yeah yeah and those are all those all those versions of the claw the gemini
+the gpt those are the the name of those are gpt's right um so only open ai's are called gpt yeah so
+all the rest of them would just be called like this a claw code or grok which is you got sonic
+4.5 which is called code and presumably those are the ones that you've added there are more
+these are preset i've got the one we're using down here i've added you would you go to the
+website and you take the what like the yeah they just type in code code into download the file yeah
+that's free that we use within the media publishers where you just take the back end code and just put
+it into that exactly exactly you're onto it yeah um so let's see if minus is done it seems
+i'll say how long make it work like a slave
+um and then it seems that the back end's actually built so it's actually built as an ai agent that
+can so this is the wow yeah so manual trigger let's test it but so we need to make it easier but
+so when we what this means is when we press this trigger yeah it sets off it will set off this one
+is going to tech crunch and diverge and wired it then split like cleanses that you're up it
+then those are through new letter scraper agent which is just built which it's the instructions
+for it are you're a newsletter discovery agent your task is to analyze the website and then
+the url to go there extract the information about newsletters use and then it basically gives you
+instructions on how to use the tools so return the object and then it works so i have one together
+here it's related to my КПР's case number and we're going to go there and see what gives it to
+use and over time we'll see how the code works and then we'll get us we're going to see how this
+works and over time the user unsere language of course and then we're going to go to our
+return the object newsletter account newsletter names newsletter urls and topics and then it'll
+report that um and then it will search another website calculate the subscriber estimates and
+upload it in a google sheet for you automatically
+and it's as simple as that so on on on da or da date what's it nam
+on nan um it won't necessarily have the means to publish to a unique url on the internet but
+it'll just go to like a google file yeah it's a good very good question so nan what you would do
+with this is if we were connecting it to a website yeah you wouldn't use this manual trigger because
+that means we'd have to come in and do it on a website yeah and then it'll just go to a google
+and manually press this to trigger this automation so we would change this to something called a web
+hook so what we can do and this is i'm so glad you asked this question a really good question
+so this connects it to the website so we had a web hook as a trigger meaning
+we take this url that it gives us here that's you drawing the wires you're talking about
+the wires i'm saying but yeah so you literally wire it up um but we'd add a web web hook as
+a trigger yeah we take this url from the web hook we go to lovable and we
+see that it's a trigger and we take this url from the web hook we go to lovable and we see that
+we say um whenever say a user puts a request in trigger this okay and it runs a workflow and
+then returns it to the website so essentially it's opening up the the website or clicking the
+button yeah clicking a button we trigger it yeah does that make sense yeah so i'd say
+when user searches name trigger this web hook now this is pretty technical we don't need to do this
+because it should actually build the functionality to scrape it in itself
+and what we'd be able to see is asking for an api key you say so an api key is how we can we would
+sign up to websites in tech crunch they would give us an api key and that means we can plug
+that into our app sure so you can scrape that website so what this doesn't mean my next question
+is it seems like it's taking um it's creating a database of companies from tech crunch from
+wire whatever the other one was yeah so the
+yeah how do
+how do we make it just like like like is there a way where they can just take every single media
+company that has like the keywords in the url or something yeah does it open up the pool of like
+for the database yeah because those companies will probably only cover so many that are
+north america related yeah and are like well known enough to potentially have
+i guess if that makes that makes sense if they're well known enough but basically
+it'll just take companies that are well known enough to have the 10 newsletters but like i there could
+be like some random publisher in like but Minnesota that has like 25 newsletters that like
+doesn't get picked up on my tech crunch but i want to get those as well yeah okay so basically some
+options here so what the website has asked from us to make it work is this it said give me a fire
+crawl api key so this is fire crawl it's given us a website link for it and basically so this can
+grab news articles from multiple sources okay so as you can see here it says right now we're going to
+do this we're going to do this we're going to do this we're going to do this we're going to do this we're going to do this we're going to do this we're
+web crawling scraping search api for ai delivers the entire internet oh that's that that's
+living out of the cap realm i mean that's yeah that's what we're going for i want
+the entire internet yeah so basically all we do is just sign up to this website we can sign up
+and then it's going to give us an api key and this will make this whole website work
+so we're going to copy this api key all google and everyone give you api key it's just a way of
+you communicating with them the two sides yeah yeah it's like a bridge of data so basically
+you're averaging the data from the application region to build this which was which was on
+lovable or honest whatever and then now basically now this is going to build the database of the
+website yes and then just transmit the information back yeah it's going to grab information from the
+internet and put it into our app if it lets us what's it waiting for scroll to the bottom there
+you need to stay on the yes on the grass down the grave and then we're gonna grab this API key
+here I'm gonna go back to the app we don't so for now we've already built this we don't need
+to do anything with this now so
+we get rid of this that's the back end of your app done simple as that that's overkill you know
+this can build inside here we're gonna give it and say here's our so it's asked us here it said
+for the fire cry yeah here's my fire crawl API key and I am going to change this API key afterwards
+so anyone tries to steal it so yeah that'll build it was lovable expecting
+and
+API key from fire crawl in particular as far as the default one but that's just the one it gave
+us it suggested that so it's it's small enough to know what would be the best for this scenario so
+it said go to fire crawl and it's asking us to input it like that let's just submit and then
+they should almost instantly work let's check on cursor as well so let's see if this is going up
+that's not dangerous anymore yeah it's I was asking me to accept that dangerous come out
+so let that run a bit longer let's check on my next while I was doing that so this
+is the interface at man is made looks pretty cool in the up well hold on
+so this hasn't used the new database yet from
+firecrawl right so this is a different platform right right i'm looking i'm looking at the
+the ux and also just like the company's lenny's newsletters they have two that make sense
+wired i know about protocol morning brew statuary info xos so yeah these are the ones like these
+are the ones that like i'm able to what i just do there they go back it's fine
+yeah those are the ones that i like because like i feel like there's a way of like
+chat gbt can almost pull that information with like the ones it's found yeah but you need to go
+into the uh firecrawl yeah to just open it up and then in one of the one of the pieces of code
+the the jurisdiction language that the prompt is using to find the newsletters was exactly right
+it was like subscriber pages emails like things that talk about things that were surrounding or
+related to the newsletter yeah so that had the right idea i forgot which one that that was on
+but it's
+seems like you've now added so we've now given the api so we can now work with live data right
+now oh fuck yeah so what did you actually want did you want it to work where you would search
+the company or it just grabs popular so i don't want to have to search the companies i want to be
+able to tell me all the websites that are in you know the world to say the fucking world okay um
+and just to have one have news on them okay um because you might need to be more specific
+so
+more than more than more than 10 so what type like just give it like where you where you want
+them from like what industry or um general news media and journalism okay so yeah that's yeah
+it's gone off i know it's on so yeah you're gonna say this to lovable what exactly what you
+just speak to it exactly what you wanted to do so find me the company i pressed that first that
+matter yeah yeah no it's fine find me the companies that have over 10 newsletters in the media and
+i'm not gonna lie i'm not gonna lie i'm not gonna lie i'm not gonna lie i'm not gonna lie i'm not gonna lie
+and look for companies that especially have a large volume of web traffic that would signify
+that would signal having a large subscriber base as well
+oh shit and build this in as the home page automatically yeah
+yeah
+yeah so let's send that
+and let's see what curse has built so this we should be the best i'm going to say open up
+should be the best looking out of all them at least and it would definitely have the best back end
+i'm gonna see what it comes up with
+so
+which one do you like the look of them
+so far um
+you've got that one madness looks okay that's pretty good that's pretty cool
+the one on lovable lovable
+it looks clean i think because it's like the light background yeah that's on mobile and
+then we've got the sequel code's version so there it is
+so this is more straight endpoint that's pretty good too though yeah this is the one that was made on uh
+more technical one on yeah cursor yeah yeah so yeah there you go yeah um which is the one that's
+going to have access to all the the ones with all the different countries and all like the
+so let's try with this one yeah yeah
+basically i think you just need to be you know what more specific exactly what you want it to
+do but it's saying here when you first visit also i think you find global media companies
+with templates letters across all seven continents pre-loaded with 20 major publishers bloomberg
+obviously guardian pbc um with verified newsletter accounts from global coverage
+is that good enough yeah but see this is still like the ones that we know about we when you i
+need to get like a layer deeper than this okay yeah so how how do i get it more specific because
+it says here it says like a pre-existing database of 20 companies 20 new publishers how do i get
+that number to 2000.
+tell it yeah yeah it's a whole dollar instead of using a database pre-loaded with 20 major
+publishers i want you to find the thousand of the biggest publishers in the world across all
+seven continents and use that as your list as well instead and then build it into the home page
+oh let me not click the text instead of using the 20 major pre-loaded publishers
+i want you to
+use a thousand of the largest publishers that fit that criteria across all seven
+continents and then use that as the existing database and have it appear on the home page
+boom
+so it's still loading we're still making a thing we can send that in but we can drop this into
+claude as well while waiting and then we can so just tell it exactly what you want to do in course
+let's do a fresh one yeah because this has just built the so has this built the database yet for
+me or does that have an idea what's going to use it it can do okay so oh yeah it's built a day now
+i'll take the global approach with a thousand publishers with the 10 newsletters or whatever
+yeah let's take it from the top and say it again yeah just be specific this is what you
+specific is exactly what you want yeah go for it a database of the thousand largest publishers across the world that have the client...
+You use a database of the thousand largest publishers across the world for the entire continent.
+that have 10 or more newsletters and then use that as the database and have it appear on the
+home screen and make sure that the newsletters are accessible and that the companies have high
+counts of web traffic
+what do you want what metrics you wanted to show you uh number of new
+show me the metrics of numbers of newsletters and then if possible number of subscribers
+and frequency of send whether if it's daily weekly monthly or on occasion and then as well
+web traffic count estimates
+boom done and then i put into bullets as well yeah damn it's good to switch the flow tool
+um so yeah we'll
+send it to you
+we'll send it to you
+and this unlovable now the way you're going to look at it as cursor is you want to be a bit more
+technical yeah that result still the same this one is like dumbed down so from the man it's just
+another tool overcome from what i've described like with what i'm articulating yeah how would
+you be more specific how could you be um i mean when you've done it now when you're saying like
+what metrics you're looking for so i want this app to show me these metrics i want it to grab
+from these publishers or be
+completely global so just you know what you want it to do exactly
+this is probably also prospect as far as like find me the people that get involved with the
+decision making like scrape linkedin or whatever yeah easily do that yeah if you if you want to do
+something scraping yeah n-a-n is very good at that okay so you can just build an agent that
+will scrape every few hours or whenever you click it and give you an instant report the google
+sheet without building that but if you want to interface with something that looks nice that
+you want to do something that looks nice that you want to do something that looks nice that you
+would go down the output you know what i mean that would be on like the lowborn yeah magnus or
+madness exactly um i'm just thinking to myself all the time i used to spend manually going through
+websites scraping myself oh really oh my god you have no idea that was the biggest gripe of
+everyone in my job and like we're all just such fucking gorillas that none of us take the time to
+sit down and learn any of this that would that would do your entire thing for you and that if
+um if you've got a scraper job you can build an agent and i'm sure you could also so basically
+what we'd be doing was we'd be doing a lot of things and we'd be doing a lot of things and
+looking for people that aren't signed up for our product yet yeah so we would just have the scraper
+pull the names of the agents on the listings and have it scrape or have it run against like our
+list of like pro users yeah and it would just tell you all the ones that have been you know
+uh so you are using them now then huh are you using like automated scrapers no no no i'm just
+saying like if we had half a brain this is what we would oh this is not what we were doing we
+were doing all this manually if you describe that now exactly i can build it right now if you yeah
+but we're not gonna build it i don't work for that company
+anymore and they can keep doing it manually
+that's so funny oh my you have no idea this was like all all the sales people this is our biggest
+gripe was that like we would have to spend hours i kid you not i mean fucking hours
+clicking through pages of uh of listings yeah and then looking at the listing partner
+listing agent and if the listing agent wasn't named we'd have to like cross reference like
+the phone number and email available in the description and then we have to go through
+our sales force and find out whether or not they've been pro
+and then if they weren't we have to find out like all like the you know um all of the history on
+them like have they been reached out to before yeah no have they told us to follow up in a few
+months so they you know so there's all that you basically would just be the live kind of scraper
+taking in all these listings and then adding into an excel document all the prospects and then
+whether or not they were pro and if they weren't like you know like we wouldn't add the ones that
+were already paying because obviously you don't need them but you'd add the ones that aren't and
+know it's like never been contacted told us no six months ago like all that and basically you
+would have to build a list every week of like if you want to have like enough work and the ability
+to make money like 60 to 80 people yeah the more the merrier and like to build a list of 60 80
+people with like that amount of like information and also that you know where fits i kid you not
+it's like three to four hours you can literally automate every single aspect of what i i i fucking
+like a hundred x the work that you could do like say for example you could only scrape 60 websites
+in an hour or whatever this could be like a thousand ones i i couldn't scrape 60 sites in a
+day myself manually because you would go through you'd be clicking through and also there are only
+so many listing pages or law there are only so many marketplaces that had commercial listings
+that wouldn't make sense to get onto our marketplace so you'd only be scraping really
+three websites yeah you'd have to get really fucking creative with how you find them
+yeah but even with the two um even with the two it's still taking enough time because you have
+to go ahead and cross-reference all this stuff and unless you've been covering that geographic
+region for a long period of time and knew the people from the top of your head every time you
+come across a listing and you don't recognize the broker or for whatever reason like you think that
+they may or may not be on it yeah go into salesforce type it in if there's duplicates
+yeah on the person's name or whatever or if the person's name is like michael rogers or whatever
+yeah you guys like if you look for mike rogers you look for like you know the iteration of the
+names i had so many times where i would call people and their names would be like you know
+like donald like jefferson or whatever and then it's like it's a marion pro it's like and i put
+don jefferson and sure enough he's been fucking paying us for like six years you know what i mean
+so i was like shit like that it makes you want to just fucking like you know bang your head
+against the fucking desk because you're just like oh my god like this is fucking this is
+brainless work i'm barely doing any work right now i'm just like kind of doing like yeah what
+would you even call the doing this manual
+this is like it's crazy i'm like how much could be automated and people don't even know about it
+you know what i mean like the amount of companies that are still working so manually and that
+workers could be so much more productive if they have tools like this exactly if this could just
+pull me a list of 100 people every day and 100 companies to reach out to and then obviously
+with like the prospecting with like the decision makers and the people that would be the most
+relevant to reach out to and then help me craft that list or help me essentially you know link
+that list to my
+esp or to my like apollo which is like our like workflow like our yeah apollo yeah yeah it handles
+our calls and our emails and whatever and then it would basically just put all the people into
+sequences and then you're then instead of going through like adding 30 to 40 new prospects a day
+into sequences you're adding like 400 yeah and you're just so it seems to build the app okay let's
+do this it's asking to do one more thing so just give us an updated list does this look more like
+what you're looking for el paris yeah oh my god
+it's crazy le mans we've already we're literally like le mans damn le mans huge
+so we're i've we met with le mans uh like a month ago yeah and also but if boat south china morning
+post fuck yeah the daily beast japan japan time oh japan times would be fucking sick to work with
+bloomberg i met the cto or one of the ctos at this last conference in san francisco and he owes me
+a fucking intro to the newsletter
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+yeah
+but that's the one but that's the one that we've we're uh i've met with one of the guys from this
+company that's like pretty high up and wow something this is this is pulling the right people yeah
+washington post we're speaking to huffing post we're in a doing wow we're talking to like the right
+people right now this is really encouraging to see this business inside showing 38 to 43 yards so
+where's this where's the next pay how do i see the route yeah let me press allow um so is it
+going to have more companies yeah i think so
+so it's grabbed that data from the firebase i'm liking the lovable one the most honestly it's the
+easiest it's the easiest it's also doing like i feel like i mean granted i've there i mean like
+nikkei i've never seen four there's spiegel and by east yeah i know politico vox so a lot of these
+yeah no a lot of these i mean fucking this this is this is that's the profile of person we want
+to talk to yeah because that's when our solution is the most effective if you only have like one
+newsletter it's like you just you can fucking send it with like you know a slingshot yeah but
+when you have like this big of a list and if you're not you know cleaning that list or segmenting it
+into like specific kind of like preset audiences you're just firing it's you know such a wide
+range of people and you don't know how you don't know how your metrics are performing you know
+because you're just sending at random and you're sending a guy that cares about like conservative
+news shit about like the lgbtq with your company as well like it's so is it specific
+email marketing you help them with yeah it's email marketing and then the creation of the
+newsletter and also the newsletter the product itself gets sent out like the the the channel
+is on the email so we're not necessarily sending out email lists like if you have a if you're
+someone that has like oh i have a i have an email i get sent every month we would just say you know
+create a newsletter yeah because it's essentially just like a designed email yeah with like more i
+guess you know content and can have more of like a product versus just like an html text yeah so
+and what we can see here as well what it's actually grabbed from firebase so it's used the
+api it's gone and scammed the new york times washington post obviously all these websites
+we can see here it's grabbed the yeah it's gone on the websites and scrape them for us
+could i speak to the uh the lovable yeah and can i get an understanding of like if it's running
+into any like blocks when scraping the web for more accounts because i want to almost get an
+understanding of like what it's being used for and what it's being used for and what it's being
+able to find and then seeing like okay like what's like not included in that or what's not allowing
+you like what information are you missing to go yeah more okay good question yeah i mean i've not
+used this chat function but i wonder if this gives us a two-way chat if not it might just be
+a way of like dictating what we've been doing with the whisper flow tool but yeah chat without
+making edits oh there we go okay more go just hit allow yeah i mean it's you can speak to it now
+do i say what i just told you yeah oh fuck i'm like i'm like so wait let me stop it a sec
+yeah i was about to say i'm so fixated on all the new companies yeah so basically oh so basically
+it's just it's dictating so we can just use the whisper flow tool yeah whisper so with my
+thinking let me just change this to ask rather than so we're going to chat with it so we just
+want to ask a question now so we switch it to just chat rather than build you know what i mean
+so yeah hold down ask it when you're going to ask it
+can you explain to me if there are any challenges or missing information and data
+that you don't have when looking at finding more publishers that fit the metrics i have provided
+i'd like to understand what your approach is so i could add any information to help you find more
+results i'm going to send that i'm going to also press allow
+okay so yeah
+oh wow and when the one when the thing tells you great question yeah and let's check on
+oh that's the wrong thing
+press command i'm gonna check on what curse is built
+so this is giving it okay so it's done it straight away it's great without even
+commerce st louis now i heard of that yeah there we go so this is built i think
+arguably curse is always going to be the best in some way
+wait go back this is by subscribers so bbc wow bbc has the biggest dane doyle that's my guy from the
+bbc that runs all the newsletters yeah um shout out to all you also yeah they all own meetings man
+i'm giving them like hats and like all the free gear at these things and they will take a meeting
+i'm like
+it's not you're allowed to give out swag at conferences it's part of the gig
+rome garden network never heard of that shanghai travel network oh i'm gonna i'm gonna be so
+productive i'm gonna be so productive tomorrow oh my god i'm probably gonna do more work tomorrow
+than i've done in the last like it shouldn't be saying something to everybody
+we'll cut that bit yeah we're fucking i'm gonna be on fire tomorrow let's put it that way
+the berlin herald okay we like the sign of that soul side these are these are like yeah oh my god
+and that's your own app this is your app this we can call this a thomas better now
+but look at what he fucking this is the amount of data so this is the one that we have we
+connected through a fire no this is cursed did this all also
+but didn't a curse we have to integrate the api or was that on a different yeah it's a lovable
+required it but cursor seems to have done it without an api so it's just manually scraped
+the website it's just it's just gone through the internet yeah faster we can give it an api if we
+want we should probably improve it even better but i mean this is crack
+is am i i'm scrolling down i need to go up oh my god this is like
+so i think you've got quite a lot to look at there i think this is literally this this wins
+just literally cursor wins yeah you can like you can just kind of like you can tell it's more
+intelligent can't you it's like it gets it so this is so can you actually go back to the metrics
+i was just reading the metric on cursor uh let's go curse where do we open it it's a different tab
+is it yeah and there it is thousand companies 21 179 in the newsletter so if you were to divide
+the companies by that 21 oh my god 70 is that so that's saying the average company is 21 newsletters
+of the thousands pulled yeah so that's a lot of companies that are pulled yeah so that's a lot of
+that's a thousand companies that are like in our icp wow that's a lot of newsletters isn't it 21 so
+21 separate yeah wow yeah so that like those are the companies that we go for because they have ones
+on like they'll have regional they'll have like local they'll have like regional sports all like
+local sports of national sports and then they'll have the same kind of like you know five or
+whatever three or four random niches in a different kind of space so beyond fashion or on food or on
+business or on travel or on whatever maybe
+yeah and then they'll have like sub ones because then they'll have like let's say like an editor
+like one of the big editors at the company has like their own newsletter and then that's a
+separate vertical so then once you have all those different newsletters that you manage and send
+and if you want to like provide like branding across them all if you want them to have like
+the same sort of like ads that you have like native ads if you wanted to have like the general
+access and control across all of these newsletters that's when the software like ours becomes much
+more useful because if you're using like the likes of like a cordial or an interval
+or an active campaign or blue in or any of these other ones the interface from what we've been told and from what our founders have experienced since they were publishers as well is this like it's you have to do so much more manual workflows and you don't have to get not even the autonomy but just like the ease of use yeah and kind of like the ability to do simple things that otherwise you wouldn't have the chance to do yeah that makes sense but dude this is a thousand like how do i just like save this for tomorrow
+um so we'll show you the next step now if you want you want to see how to publish your
+own live apps sorry i got this fix on the camera yeah um so yeah so this is the one you want to go with
+yeah yeah okay so how we do this is what you would do when you got home if you would sign up to
+something called github github maybe on his google drive for code that's how you need to look
+at you would create a new repository what we're going to call this up uh newspaper scouter
+newspaper scraper news let's think of something more give it a brand name
+okay um i want to have a brand name that's like kind of like related to news letters but then
+also with the idea of like hunter let's ask chat to be t ask chat to be t for like okay yeah
+yeah give me a name recommendation for a software brand that finds
+newsletters online
+and has a hunter approach
+absolutely how about calling it something like newsletter hunter or news hunter it's direct and
+gives that sense of actively seeking out newsletters across the web it also has the
+hunter vibe you're going for letter hunter letter hunter i like letter hunter because my company's
+called letterhead okay so you have letterhead they have letter hunter so okay so we call the
+user and we give it a name we have the user ID we give it a system name and then we give it a
+name like that so we could create repository leave everything as it is it then gives us this url so
+all we do is just copy this url we drop it into cursor and say save to this like save everything
+so the way you the terminology we've used is push this to github so we got so we take push this up
+to this github and then drop the url that's gonna let it do its thing and then the next step to get
+of this we've picked the winner curse is the winner yeah yeah this was these are pretty basic
+i mean lovable did actually get the job in the end but it took a bit of it and that's manis um
+lovable has given us some more you can see but it's fuck i just want to have both now but um
+curses seem to be that i personally say you picked the right cursor yeah yeah okay
+manis done pretty well they only got a few but we didn't really prompt the most with this one
+so let's get rid of manis let's give it a fire call we don't need that um this is the old one
+that's the old one now yeah we'll get rid of any um that's the back end that we on any end that we
+just didn't need anymore or yeah we don't need that so it's already so on cursor you don't need
+the back end it builds it for you well these can all build the back end for you but why i was
+showing you any end is because that would be the best you know the most accurate you know i mean
+yeah um if we use any end but with this it's still good you'd almost just you you would use
+any end when you're building a bit more of a complex yeah exactly because then you could
+really properly build the back end well when this one is just really just like a
+few simple functions you don't need to yeah spot on exactly that um so let's go so we've just made
+the github cursor is now it's going to ask us to i don't know why i didn't get the dangerous command
+where it was meant to just accept all edits it's not the stars yeah i mean it's just it should
+accept all edits after i give it that command but it's not work so we're just going to press yes
+it's going to push to this github so everything we've just made will be saved inside a folder
+on github so then how you would get it to the domain is you go to and i'll do this in a private
+you can see what the options would be if you're signing up for this website for the first time
+okay so you go to new incognito and then it's going to sound like a godaddy yeah basically but
+for apps and it's going to ask you to sign up with github this is what we want to do sign up
+with github because then they're automatically connected already we don't need to do anything
+so once this has once cursor has pushed everything to github we just go into the cell and press
+deploy and it does it automatically just like that so we get rid of this tab we don't need this tab
+um get rid of these get rid of love what love boy you've done as well but you weren't the best
+yeah i mean i shouldn't say that because i'm doing a talk for lovable
+clips yeah i mentioned showing people to build an app 4 000 people with lovable
+we just have to clip that so clip this bit that was so funny um okay so it's acting as the
+preceding i'll send you to link this and you can tell everyone you've got it out yeah there you go
+i'm gonna give you another idea tomorrow but something that that's like not related to like
+my job so yeah i want like you know oh that's good and after this we'll go for a drink yeah
+the fact that you can build an app and do it across four platforms and then
+still have time that's insane okay so it's ready successfully push the github
+everything's good to go so let's go to my cell now imagine you've signed up you get
+up the cold yeah so they're connected but i'm just gonna go to my actual github account
+and i'll go back to new chrome with the new window
+normal window go to the cell and because we just deployed it to github we go into our account we
+go to create a project here and then it should show up here because it's in github letterhunter
+here it is so we're going to press import deploy and we should have this app live on the internet
+in about 20 seconds what the and how would you get like if you wanted to get something the
+app store like how you do is there a different process yeah yeah deploy for something or something
+different yeah so like let's say you want to be like an apple and say i want to buy this thing
+so you open up the app store and say let's say this app was approved by apple yeah yeah
+um but in terms of actually using this thing but then this would be it's like this would be like
+a private application like other people couldn't go and download it could they or they get the only
+access to you they can act it through url right now but if you want to download it we can upload
+it to play store or apple store or whatever just like that easily the one thing we'd have to do we'd have to
+Okay, and now Thomas's new website is now live on the internet.
+Letter, hyphen, is that hyphen?
+Yeah, that's hyphen.
+Or is it M-dash?
+Hunter.
+Go out and sell that app.
+Check his app out.
+There you go.
+Let me send you a link.
+This is your app now.
+We need to change the name, which still says Newspaper Skelter, but...
+You can do it on the back of it, right?
+Yeah, we can just call it...
+Call the app...
+Newsletter Hunter.
+Or Letter Hunter.
+Letter Hunter.
+Instead, and push changes to GitHub.
+And just like that, you've got your first app tonight.
+That's...
+How do you feel?
+I feel like I'm excited to go to work tomorrow.
+Yeah.
+Talk of the town.
+I mean, I'm just going to fucking...
+Do you want me to send you the link?
+Yeah, yeah, yeah.
+Oh my God, I'm going to be...
+Glad I didn't spend any time prospecting the last four days,
+because I would have just been off for nothing.
+I've just been doing output,
+and outreach.
+Yeah.
+But now I'm going to have a very nice list of new prospects
+in my Apollo sequences,
+and for phone calls,
+and what have you,
+and...
+Nice.
+Just going to be able to find more business
+if the numbers give at this point.
+So, I'm going to end the video there.
+Hope you guys have enjoyed.
+You've watched us build an app from scratch
+with my friend Tom.
+See you guys in the next one.
+That's mad.
+So...
+It's a good piece of content right there.
+I just realized,
+you were doing like an extra...

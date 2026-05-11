@@ -1,0 +1,43 @@
+# language=en
+# probability=0.9995
+
+Hey so in this video I'm going to show you how to set up your Google API key and importantly
+link it to a billing account. So you're going to need your Google API key when we're doing
+several of our N8n automations and so this is something you're going to set up once you're
+going to have your API key you're going to save that API key somewhere and then you can never
+worry about this again but this is an important step. All right so you want to start in their AI
+studio so if you see my URL here it's aistudio.google.com and then you're just going to click
+down here to get API key so click over there and you can see I already have several API keys set up
+and they're all attached to a billing account and by the way you can tell if you're if you have an
+API key already.
+You can tell if it's linked to a billing account by this quota tier so you can see all of mine are
+on a tier if you're on a free tier that means you're not connected to billing but what we want
+to do again if you're doing this from scratch for the first time you actually want to go to
+projects over here and then click on create a new project so I'm just going to call mine
+and you can name yours whatever you want I'm going to call mine school for this one and I'm
+going to click on create.
+Project all right so you can see right here it says we're on the free tier and you can get a little
+mileage out of the free tier but your automations will eventually break because you will get rate
+limited by Google if you remain on this free tier so what you want to do next is click on this set
+up billing link it's going to open up a new browser and Google makes this slightly confusing
+and you're it's going to send you to Google Cloud Console.
+Now depending.
+On your Google account and by the way make sure that your Google AI Studio you can see it's this
+email right here make sure your AI Studio email is the same email that you're using for Google
+Cloud okay it has to be the same account but you can see I'm inside of Google Cloud Console over
+here depending maybe on your settings you're going to get one or two of these options which is
+to link it to a billing account if you already have a billing account or you need to set up a billing account from scratch so I'll show you what both of those look like depending on your situation I already have a billing account set up in Google Cloud so it's giving me an option here to link to a billing account and so you can see on the dropdown here I have a billing account here so what I can do is select that and then I can click set account and that'll link it to your billing account.
+I'm not going to do that this second now you may have a separate option here which is to manage billing accounts or set up a billing account so I'm going to click on manage billing account and you can see I have one already so again your configuration is going to look slightly different but what you want to do if you don't have one is create an account in here right you want to create a new billing account you're gonna have to go through all these steps I'm not going to do it right now.
+It's going to ask you some information you're going to have to put a credit card down but the point is you need to go through the process of setting up a billing account inside of Google and so I'm just going to come back to this page and I'm going to just link to an existing billing account because I already have one so I'm going to come down here to the dropdown okay so now I'm linking the API to my billing account right obviously this allows Google to do that.
+It allows Google to bill us every time we use the API and you can see that page is going to refresh up here and now when I go back to Google AI studio right so this is my project that I just made and hopefully if I refresh all right so now you can see I'm on tier one right so that means I've got billing linked up to this project so that's step one but we still need to generate our a our API key.
+So you can see under the keys column it says zero keys so I'm going to click into that and now I'm in that project and what I can do in the top right is click create API key and you can see I have a dropdown here because I have multiple projects but your project name should be in this dropdown right over here and you can give your API key a name if you want so I could call this school and.
+What I'm going to do is click on create key and now this is going to generate your API now the good thing about Google AI studio is you can always come back here and copy your API key it's not like air table where it only shows it to you one time so it's a good idea to bookmark this Google AI studio website and then now that you have your API key set up which by the way is this one right here and the way that you grab it is you just.
+Click this copy button right so that's your Google API key you can grab it by copying it to your clipboard and again when we're in an eight and when we're using some of the Gemini nodes you're going to want to set up your Google account in an eight and for the first time.
+And you'll be able to do it with this API key which I can show you next all right so we have our API key which is great now we need to.
+Set up our account in an eight and right we need to give an eight and access to our Google account with our API key so I'm in a new workflow I just have a manual trigger over here and so what you can do is just hit the plus button and search for Gemini and you can pick any action here doesn't really matter analyze an image so you can see I'm already connected with one credential if you don't have it yet click that drop down and you want to click this create.
+New credential.
+All right and this is where you're going to be able to paste in your API key so you can give this name so I can call this Gemini scale right and remember going back to the AI studio you can copy your API key come back to an eight and.
+Paste it in like that hit save and now your connection is tested.
+Successfully and you can see now my Google accounts my Google API key is connected in an eight and right so anytime that we're doing an automation where I'm using Gemini in my workflow and I'm giving you that template.
+And you need to go in and change the connection you now will be able to do it right you will have a drop down in here which is now connected to your Google API.
+And you need to go in and change the connection you now will be able to do it right you will have a drop down in here which is now connected to your Google API.

@@ -1,0 +1,204 @@
+# language=en
+# probability=0.9976
+
+This topic is quite technical yet it's very important especially for large and
+huge websites. So what is crawl budget? So crawl budget is the number of URLs that
+Googlebot want and can crawl. The problem is that many websites have a very
+limited crawl budget. As a result Google is not visiting most of their pages. And
+now let's talk about the consequences of low crawl budget. So first of all we will
+have to skip visiting some pages so they won't get indexed. And if they don't get
+indexed they won't get any revenue. And then we won't be able to see your SEO
+changes quickly. So even if you perfectly optimize
+on page SEO, Google won't be able to see these changes quickly.
+The question is, do you need to care about crawl budget?
+So now let's talk about when you should care about crawl budget.
+So first of all, when it takes ages for Google to index your content.
+The red flag is when a huge number of pages are classified as discovered, currently not
+indexed.
+And then when you have a large website by a large website, I mean over 100,000 of URLs.
+And then you need to care about crawl budget when your content is rapidly changing.
+And also you need to care about crawl budget when Google has problems with indexing your
+JavaScript content.
+And here is an example with a huge number of pages that are classified as discovered,
+currently not indexed.
+Over.
+4 million of pages.
+And this is strictly crawl budget issue.
+Then I want to show you four steps to audit crawl budget.
+The first step is that you need to check if you have enough crawl budget.
+Then the second, you need to check if your website can handle Googlebot requests.
+And it's quite common that it's not the case.
+In the case of many websites, the server slows down when Google tries to crawl more.
+So Google is like, okay, I won't be crawling that website that much.
+Also you need to ensure that Google is not wasting its crawl budget.
+And also you need to ensure that you don't have index bloat because it can heavily affect
+crawl budget in a negative way.
+So the first step you need to ensure that you have enough crawl budget.
+You can do that by estimating the time needed for Googlebot to visit all the pages classified
+as discovered.
+Currently not indexed.
+Now let's talk about the very specific and interesting case.
+90% out of 1.1 million of URLs are classified as discovered.
+Currently not indexed.
+So yeah, Google will have to visit all the URLs, assuming that they're equally important.
+And the question is how long it will take for Google to visit all of them.
+So the first step you can calculate daily.
+How many URL visits.
+So you can do that in crawl statistics.
+So you click on settings, crawl stats, and then you select crawl request HTML.
+And then you can divide this number 672,000 of Googlebot requests divided by 90 days.
+And the result is over 7,000 URLs per day.
+But you need to calculate.
+How many of these visits are for newly discovered URL.
+For the URLs classified as discovered, currently not indexed.
+So in crawl statistics, you've got information about crawl purpose.
+So you can see that 65 of all the requests are coming to refresh and the just 35% for
+discovery.
+And then you can easily calculate out of 7,400.
+60.
+Just 35% are for discovery.
+So that means that Google will visit just 2,600 newly discovered URLs per day with over
+1 million of the URLs in the queue.
+So now we can do the math.
+1 million of URLs to be crawled.
+And then discovered URLs crawled per day over 2,000.
+And then time required to crawl the whole website is 300.
+382 days.
+Assuming the same pace, that's over one year.
+So the verdict is clear.
+Crawl budget is not enough.
+Then we can go to the next step of crawl budget analysis.
+So as the next step, you need to check if a slow server kills your crawl budget.
+It's quite important note that the website speed heavily affect crawl budget.
+Here is a quote from Google.
+So if the website slows down or responds with server errors, the limit goes down and
+Googlebot crawls less.
+So it's quite common pattern that the slower the website, the less Googlebot visits.
+So how to check if slow server kills your crawl budget?
+In Google Search Console, you need to click settings and then you can analyze the crawl
+statistics.
+So here you need to tick two options.
+The first one is the crawl statistics.
+The second one is the crawl statistics.
+The third one is the total crawl requests.
+And the second one is the average response time.
+So once you enabled two options, then you can analyze the chart.
+As you can see over here, for example, when the average response time goes up, then the
+number of total crawl requests goes down.
+This is the first case.
+Yeah, this is another great example.
+When average response time goes at almost 350.
+Then the number of requests goes down.
+And then we can see that many other points like this, like here and this here, but we
+can see that the average response time goes up.
+And then the blue line goes down with total number of crawl requests.
+And this is quite interesting example.
+So yeah, as you can see in the first case, one goes up, second goes down.
+And again, it's all the time like this.
+Yeah.
+When the average response time goes down, crawl requests and average response time
+in this case are very dependent on each other.
+Another case.
+So the orange, the red line goes down like the average response time goes down.
+And that means that the total crawl requests went up and the opposite is true.
+So here the average response time went up and that caused a decline in the total crawl
+requests.
+Another example.
+You can see these four points one, two, three, and four, but sometimes it's not that apparent.
+So as you can see, like here, the whole chart, it's like, you cannot see the pattern, but
+when you look closely at the chart, you will see four interesting spots, one, two, three,
+and four.
+This is the exact time when crawl budget became dependent on response time.
+So it seems that it's the time when the server cannot handle enough requests.
+And then Googlebot is facing a specific threshold that they see, okay, we don't want to crawl
+that much because when we crawl that much, then the server cannot handle our request.
+So they just slows down.
+As I presented a few slides before.
+You know, another case.
+It's just one.
+One point.
+So as you can see, starting from now, the average response time went down and that caused
+a rising number of total requests.
+And the first step of crawl budget analysis, you need to ensure that Google is not wasting
+its crawl budget.
+So first you need to check for status codes.
+And the ideal situation is when the vast majority of requests comes to either 200, okay.
+Or not modified 304.
+As you can see here, 98% of Googlebot requests comes to 200, okay.
+So everything is fine.
+Even with that, you can see that there is another problem that it's not related to crawl
+budget at this moment.
+Robots text not available.
+So if you see that some chart like this and you see, okay, everything is fine because
+98% of requests are for 200.
+Okay.
+No, you should look at the other problems as well, because as you can see, the page
+not reached, robots text not available.
+This is something that went wrong with your server.
+It can negatively affect your crawl budget.
+So this is something that you need to care about.
+In terms of status code distribution, everything is fine because most, the vast majority of
+requests.
+200.
+Okay.
+And a huge number of pages that are not found may indicate a faulty server migration.
+Also a spike in 301s and 404s may indicate the same problem faulty server configuration.
+Also you need to ensure that Googlebot is not crawling your staging.
+As you can see in the settings, crawl statistics under the host table.
+You can see the staging over here.
+So yeah, that's weird that almost 25% of Googlebot requests comes to staging.
+And that can lead to a lot of problems in the future.
+So the staging can rank in Google, then there could be a cannibalization and many other
+SEO problems.
+So it's not only about crawl budget and the step number four of the crawl budget analysis,
+you need to ensure that you don't have a problem.
+So it's not only about crawl budget and the step number four of the crawl budget analysis, you need to ensure that you don't have a problem.
+You don't have to have index.blog on your website.
+So how to detect index.blog?
+For those who are not familiar with index.blog, index.blog happens when Google indexes too
+many low quality URLs.
+Low quality content on some parts of the website can impact the whole website ranking.
+Another warning is that when Google spends too much time crawling URLs that aren't appropriate
+For the index, Google may decide that it's not worth to visit the rest of the website.
+So that clearly indicates that indexing low-quality content may lead to problems with crawl budget.
+And then if you have problems with crawl budget, Google may not index all your content.
+And then your content is not ranking for many queries.
+So we already know that Google judges a website based on indexed pages.
+Then there are some common causes of index bloat.
+The first, low-quality pages.
+I think it's obvious.
+Second, internal search pages.
+Then face navigation, hacked content.
+Then how to check for index bloat.
+First you need to check a sample of indexed pages.
+You can do that in Google Search Console when you go to the page indexing report.
+And then you can click view data about indexed pages.
+And then you can scroll down to see the list of indexed pages.
+And then you can see some weird pages indexed.
+As you can see there are some URLs with parameters, URLs with some internal JavaScript functions.
+That's an odd URL.
+And this is something that you need to look into.
+The next step is to compare indexing between sitemaps and the entire website.
+So here I assume that whatever is in the sitemap is worth indexing.
+And what's not included in the sitemap, I assume that it's not worth indexing.
+So here in this example, all submitted pages, submitted means placed in the sitemaps.
+It's 5,000 URLs that are indexed.
+And for the whole website, it's 13 million.
+So this is a huge difference that may indicate a huge index bloat.
+And the step number three, you need to check for low quality pages.
+In Google, you can do that by using the site command.
+So first you need to identify some sentences on your website that may indicate low quality
+pages or empty pages.
+So one example could be zero.
+Results not found.
+No product found.
+Things like this.
+You get the idea.
+So imagine that one of these sentences for your website is zero results found.
+Then you can put that into Google, followed by the site command.
+And then you can see how many results are returned.
+If you want more about crawl budget, you can read my ebook, theseoplaybook.com.
+As a final word.
+You need to make sure that.
+You analyze your whole budget regularly because it's very important, especially for huge
+and large websites.

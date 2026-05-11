@@ -1,0 +1,129 @@
+# language=en
+# probability=0.9995
+
+Hey, in this video, I'm going to show you how to set up the Facebook or meta ad scraper inside your
+NAN account and your Airtable account. So I am on the walkthrough video page. And as usual,
+two resources to point out. So number one is the NAN template and that file is below. We'll get to
+that second. The second thing is the Airtable base. Okay. And you can find a link to that base
+right here. And we'll do that in just a second, but just a couple of prerequisites. Obviously you
+need NAN. Obviously you need Airtable. You also need your Appify account and API key and your
+Gemini account. And just a heads up, if you have not set up any of this stuff yet, meaning you're
+kind of API keys in the classroom, the very first course are the setup guides. And I have videos on
+setting up the API keys. And I have videos on setting up the API keys. And I have videos on
+setting up the API keys. And I have videos on setting up the API keys. And I have videos on
+Gemini and Airtable and Appify and all of these other keys. In case you don't have that set up
+yet, make sure to check out those videos. All right. The first step is getting the Airtable
+database into your account. So what I want you to do is where it says Airtable base,
+click on this link. It's going to open up that and a new tab. And what this is a read only copy
+of my Airtable. What you need to do is get it into your account. Now, the way
+to do that is up by the title here, click on that little drop down. And then in these three dots,
+click on duplicate base. And now you want to rename this. So I'm going to call this my version
+of the meta video ad scraper, you can call yours whatever you want, keep on duplicate records,
+and you can turn off duplicate comments. And then down here, you can choose if you have multiple
+Airtable workspaces, like I do, you can choose from here, you can choose from here, you can choose
+the specific workspace that you want it in by clicking that change button. Otherwise, click on
+duplicate base. And now it's going to tell you that it's been duplicated successfully. And now
+you want to click on open base. And now what it's going to do is open up your version in your
+browser. So you can see I have Mike's version up here. All right, so we're definitely going to
+come back to Airtable. But let's figure out an eight and next. So again, back inside of school
+at the very bottom, under resources, you will find the n eight and
+file.
+So if you click this link, and then click on download, it's going to download this file to
+your desktop. So make sure you download and now inside of your n eight n, I want you to go to
+create workflow and then click on the three dots at the top right, then click on import from file
+that's going to open up your the downloads on your computer, select that n eight n file. And
+now it's going to import the workflow into your n eight n account. All right, so at a high level,
+there are three accounts that you're going to need to
+configure. So number one are all of these Airtable nodes. Number two is this single Gemini
+node here on the bottom. And then number three is this HTTP request node, which is the
+appify node. All right, so let's do Gemini first, since it's very quick. So again, you need to make
+sure your Gemini credential is already set up. And again, there's a video here that shows you how to
+do that. So all you have to do is click into that Gemini node. And then honestly, it should
+automatically map to your account. If not, just make sure that you're going to be able to do that.
+So let's go ahead and do that. So let's go ahead and do that. And then honestly, it should automatically map to your account. If not, just
+make sure for the credential to connect with that you select your Gemini account. That's it for
+Gemini. Now let's do appify next same idea, make sure you have your appify credential set up already
+double click into the appify node here or the HTTP request node rather. And now yours may look
+a little bit different than mine. The authentication you want to select if it's not already chosen is
+generic credential type. And then in the generic auth type, if that's not selected yet, you want
+to select header auth. And then under header auth,
+this is where you can select your appify credential, right? So you can see I've had mine
+selected right here. So once that is set, you're done with appify. All right. And then the last
+thing that you need to configure are all of these air table nodes. Again, make sure your air table
+credential is already set up inside of NNN. What you want to do is click into the air table node,
+make sure the credential is mapped to your air table account. And then importantly,
+you need to change the base name from the name of
+my table, because you don't have access to this base to whatever you named yours, right? So mine is
+Mike version meta video ad scraper. Now, before I change this base name, I always like to call this
+out. This is my biggest annoyance. I don't know if it's an NNN thing or an air table. Sometimes,
+sometimes when you change the base, NNN will clear out this information right here. It'll clear out
+the table and it will clear out this, whatever information is below it. And in this example,
+it's a formula. So what I like to recommend when you're updating this is potentially take a
+screenshot of this part of the node, just in case it clears it out. If it does clear it out and you
+don't take a screenshot, it's fine. You could just re-upload this file in a new NNN workflow
+and you'll get these settings back, but just a fair heads up. So from the base, what you want
+to do is select the dropdown and then search for whatever you named your base. So you can see
+I searched for Mike version meta, and now I'm going to select my base. Now in,
+that example, it left the formula at least right now, but it removed the table. This is what I was
+talking about. And so again, if that happens, you can literally just re-upload that NNN file to a
+new workbook and you'll be able to come in here and see what that table was and what the formula
+was. So now we can see the table was add fetch job. So going back to the new NNN one, I can
+choose from the table, add fetch jobs. Now, before I do that,
+be smart just in case to copy this formula to my clipboard. So for the table, add fetch jobs.
+All right, the formula stayed. So that's how you update the Airtable nodes. You have to do it for
+all seven. And again, just keep an eye on the table in the values to update. Sometimes it gets
+cleared out. Other times it doesn't just a fair heads up there, but you do need to update all of
+the Airtable nodes. All right, now we need to go back to Airtable and update the Airtable
+automations. So I am in my data view. And by the way, if you ever need to go back and forth
+between the interface and the data. So right now I'm in the data, meaning I'm looking at the
+spreadsheet. If I click launch, this takes me to the actual app, the actual interface.
+If I want to go back to the data, I just click in the top left and click view data. But anyway,
+I want to go into the automations now. So I'm going to click on automations and there's,
+you can see two automations here in the left side that we need to,
+configure. So number one, Airtable turns these off by default. So you want to turn them on. I'm
+going to click into the first one that I'm going to click on. You should see that toggle on. Then
+I'm going to click into the second one and then in the top left here, click on. And now the second
+one is on. Now for each of these, we need to change one line in this script. So I'm just going
+to go back to the very first one, which is the analyzed ad script. Then I'm going to click in
+the middle, run a script, and then probably behind my head,
+there is something that says script. And then it says edit code. So you want to click on that edit
+code button. And we're just going to change one line in here. Okay. I want you to scroll down.
+And for me, it's on line 28 and it's this web hook URL. I'm going to highlight it for you right
+now. It's between the two quotes. So it says mikefutia.app.nn, blah, blah, blah, blah, blah.
+You need to delete that and replace it with your web hook for this part of the workflow. So I'm
+going to delete it right now. Okay. So I've, my,
+my cursor is still between those two quotation marks. Now I'm going to go back to N8N. What I
+can see is this actually this second web hook here, the web hook that says ad analysis, double
+click into that, click into production URL. You'll see this URL pop up, click into that.
+It's going to copy it to your clipboard. And then you should go back into air table. My cursor is
+still in those two quotations. I'm going to paste in that web hook URL. So it looks exactly like
+that.
+Then I'm going to click finish editing. Air table is going to prompt me to update this. So I'm going
+to click on update. All right. So that was for the analyze ad web hook. Now we have to do the
+same thing for the next air table automation with the second web hook URL and N8N. So I'm going to
+click into this run ad fetch job web hook. Same idea. Click into run a script, click on edit code,
+find my web hook.
+This web hook will be in your air table. It's line 21 right here. Highlight the URL between the
+quotes, delete it, go back into N8N. And this one is actually the first web hook at the top. So this
+web hook ad fetch jobs, double click, click production URL, copy the URL to your clipboard,
+go back to air table, paste in the web hook URL like that. Click finish editing,
+click on edit code. So that's the end of this web hook. If you enjoyed this video, please subscribe
+to the channel and hit the bell notification bell, and I'll see you in the next video.
+Take care.
+on update and now the webhooks should be mapped and ready to go all right last thing before you
+test is you want to make sure that your n8n workflow is now saved and turned on or published
+now nnn may give me an error because i think i'm duplicating these nodes but let's try it click on
+save all right so it's saved but now in nnn you actually need to publish these so click on publish
+i'm going to try to publish mine all right so that actually worked i thought it might error
+out because of the webhook so you can see it's turned green it's published and it's saved your
+air table automations are configured and turned on so now you are ready to test but you do need
+to add that one step that we talked about in the first video remember in data in brands right now
+i left this one in here for you so you can see how it's configured we have the ag1 brand but that's
+the only brand that's going to be available when you go into the
+app and click on brand so if you want to add your own competitors again you go back to view data
+in the brands table for brand name just give it a brand name and then importantly the facebook
+page url from the ad library so i just noticed that does say facebook page url what i actually
+mean is the facebook ad library url that's why i have the example in here but anyway make sure to
+add the brand once the brand's in there you'll be able to select it from the ad library url and then
+from the drop down and then you can run a test i would just test it out with maybe one or two
+results just to see if it works if it's not working feel free to tag me inside the community

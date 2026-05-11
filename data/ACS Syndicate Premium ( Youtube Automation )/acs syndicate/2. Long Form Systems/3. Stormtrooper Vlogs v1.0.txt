@@ -1,0 +1,68 @@
+# language=en
+# probability=0.9980
+
+Hey guys, this is the Stormtrooper Vlogs setup guide.
+So, there will be a YouTube video released right here as well that you can watch to kind
+of walk through it if you're unsure, but this will help you set it up quickly.
+So before you start anything, this is very similar to the Bigfoot Vlog workflow.
+The only thing I changed was obviously the prompt, so the outputs are different, and
+the autopost feature because it's using Blotato's new integrated nodes, so it's simpler.
+And I got rid of the spreadsheet because I found that annoying.
+And just another step, not really needed.
+So, on the left over here, the first thing we need to do to get these nodes to work is
+you're going to need to go to onNNN, once you're signed in, you're going to need to
+go to Admin Panel, click Manage at the top.
+Turn this on, Verified Community Nodes, and then save the changes.
+Save changes down here, and then once it's done, you can click Open Instance, and that
+will bring you back into NNN with the new update.
+Now, only once you've done that, come down here to the workflow, you can click here to
+download it.
+Once you've downloaded it, all you have to do, come up here, click Import from File.
+And then wherever you downloaded it on your computer, just find it, and then you can import
+it from your computer.
+Then it should look something like this.
+So this is how we're going to set this up.
+So this, all these first three sections right here, this will take a long time to explain,
+but it's already explained in this one.
+So look for YouTube Bigfoot Vlogs, and you can watch this video.
+And that will help you set those credentials up.
+So we're not going to go over those.
+Those are in this video right here, okay, on the school.
+The only thing is, at the end, it's different with the new Blotato nodes.
+So these are actually easier.
+Once you're on Blotato, you're going to want to log in with YouTube right here.
+So once you've signed into YouTube on your browser, on the account that you want, you
+can click Login with YouTube.
+That will walk you through the steps to have your YouTube channel connected.
+Then, once your YouTube channel is connected, again, this is in Settings on Blotato, on
+the bottom left, down here.
+You have the API right here at the top.
+If you don't have an API key yet, you just click Generate API Key, and then copy the
+API key.
+So you will need the subscription for the API key to work.
+Then you can copy the API key from right there, into NNN, double-click on Blotato, click
+here, create new credential, paste it in there, hit Save.
+And you're done.
+Do the same thing for the other node right here, credentials to connect with.
+Just select the one that you saved, it'll be there.
+And then that will authenticate both of the nodes to work.
+Then, from there, all you have to do is come in here.
+This is going to be on YouTube by default.
+Account, click this.
+See how that loads like that?
+It's checking for the accounts that are connected in Blotato.
+So all you'll have to do is click on the account that you connected.
+And you are completely connected.
+You're good to go.
+You can come up here, turn this to active, top right up here.
+And then in the schedule trigger, it's set to once per day.
+And again, make sure you have enough credits on EAI.
+So, add-in panel, enable the community nodes, go over the credential setup in the YouTube
+Bigfoot vlogs here.
+And then it is the Blotato authentication with the API key.
+And once you activate that, you should be good to go.
+And that's it.
+And feel free to message me on school if you have any questions about that.
+And happy posting or happy setting up the AI because we don't have to do that around
+here.
+So yeah, that's how you do it.

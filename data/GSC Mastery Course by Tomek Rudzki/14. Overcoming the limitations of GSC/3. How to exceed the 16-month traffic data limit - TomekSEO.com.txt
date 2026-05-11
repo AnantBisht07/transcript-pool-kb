@@ -1,0 +1,27 @@
+# language=en
+# probability=0.9805
+
+Another challenge for us is that the traffic data is limited to the last 16 months.
+So when you try to pick the date range, you're limited to 16 months.
+And sometimes you want to have more data, like one year-over-year comparison.
+In such a case, you can use tools that utilize data from Google Search Console.
+And one of these examples is the RightSearch success module.
+So how it works is that they get data from Google Search Console, I guess, every day.
+And then they store that data forever if you've got your account active.
+And this way you can store data for more than 16 months.
+So just after exporting,
+you've got 16 months of data.
+And after one month, you've got 17.
+Then, again, after one year, you've got 28 months of data.
+In the traditional approach in Google Search Console, you will always have just 16 months of data.
+Another option is to bulk data exports into BigQuery.
+You can do that in Google Search Console.
+When you go to Settings, then you click Bulk Data Export.
+So you can do that in Google Search Console.
+So you can do that in Google Search Console.
+So you can do that in Google Search Console.
+So basically, I have a separate video on exporting to BigQuery, so I don't want to go into details now.
+Yeah, but it's one of the ways on how you can bypass this limit.
+But the problem with exporting to BigQuery is that the data is not retrospective.
+So basically, if you start exporting today, you don't have data from yesterday.
+So if you want to use that, then you need to start collecting data as soon as possible.

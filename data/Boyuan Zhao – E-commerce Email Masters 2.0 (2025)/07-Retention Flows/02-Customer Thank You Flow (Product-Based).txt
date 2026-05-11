@@ -1,0 +1,102 @@
+# language=en
+# probability=0.9976
+
+Okay, so welcome back, guys, right?
+When it comes to the non-linear customer thank you series,
+it's divided based on product, right?
+So what I mean by this is,
+if we go back to the whiteboard for a second,
+normal customer thank you, someone places an order, right?
+It's branches off based on the fact
+if they're a first-time buyer
+or if they're a repeat customer,
+and then it merges back to one path,
+which is like a continuation
+of the customer thank you series, right?
+This is the linear method of doing it.
+What we're trying to do is,
+we're trying to make it product-specific, right?
+And I'll show you the various use cases in a second.
+So again, we're thanking them based on
+if they're a first-time buyer or a repeat customer,
+but instead of joining together here,
+well, they do join together,
+but then they split off again.
+It's like, what products or what collections
+do they actually buy from, right?
+So it would be another,
+another split like this, right?
+Where there's a bit of conditional logic here.
+So I'll just put that as like a little arrow.
+There's like a bit of conditional logic here,
+and then it splits off into two branches again, right?
+So how does this work and why does this work?
+Well, it works incredibly well
+if there is actual adjacent things to be upselling too.
+So for example,
+let's say you're an office furniture brand, right?
+And you sell standing desks.
+Well, if someone purchases a standing desk,
+they might want to like a Herman Miller quality style of chair
+to go along with the desk that they bought, right?
+In which case, in your post-purchase customer thank you,
+you know, the filter would be has, you know,
+person has or has not done,
+and it's placed order where ordered item contains the table, right?
+In which case, you're going to try to upsell them the chair, right?
+Whereas if they bought the chair, but not the table,
+then the other branch might be trying to upsell them the chair.
+Obviously, the logic is slightly, probably a bit more complicated than this,
+which is why you want to do it based on collections, right?
+So that's one use case where you have your upselling complimentary items, right?
+Secondary use cases, if you're like, let's say a supplement brand
+or something that requires the user to actually use, right?
+And there's like an instructional and educational element around it.
+Right? And there's like an instructional and educational element around it.
+Right? And there's like an instructional and educational element around your product.
+So then you would create this flow to educate your customer on how to actually use the product that they purchase.
+So for example, if someone bought a,
+I'm trying to think off the top of my head,
+but like a gut health kind of supplement, right?
+Gut health supplements tend to take a long time to work, right?
+So you might want to provide some instructions in terms of,
+hey, you want to take it before dinner.
+You want to take at least 30 days.
+And these are the changes that you want to take.
+These are the things that you're going to be noticing, right?
+This kind of instructional email is really, really helpful to decrease return rates,
+but also introduce placebo, right?
+To make your products even more effective.
+Another type thing might be like some products that require assembly, right?
+Then you might want to email them the instructions over.
+Things along those lines, right?
+So that's the kind of situation where you're going to be needing the non-linear and like product specific,
+So that's the kind of situation where you're going to be needing the non-linear and like product specific,
+customer thank you series, right?
+And how do you actually go about implementing this within the flows?
+Well, first of all, you would keep the delay the same.
+So this delay might be shortened to, I don't know, anywhere from like two to kind of like six days or whatever, right?
+And the conditional split would essentially be, you click into here, select condition,
+what someone has or has not done, ordered,
+ordered product in the last,
+well i mean the the purchase was made i guess like however many this day plus this day is so
+let's say you have like a two-day delay here then and this is like one day obviously then you're
+gonna want to put like placed order in the last four days right so someone has or has not done
+placed order in the last four days at least once in the last four days where order oh sorry uh
+ordered product at least once in the four days where product order you can either do it by product
+name or product id or variant name right whatever's really and collection even whatever is really kind
+of like convenient for you guys depends on how uh how the products are tagged in shopify basically
+the reason why you don't want to do let's say uh this delay is like
+is like two days right the reason why you don't want to configure this to be three days
+is because you want to
+be on the conservative side right because it's going to be based on 72 hours and i don't i'm not
+actually sure if the logic includes 72 hours specifically on the dot or if it's like i don't
+know yeah you you get the picture right so it's basically at least once uh in the last and whatever
+number of days this plus this is you want to plus an extra day onto it so it would be four days
+instead of three right and then in terms of filter where let's
+say i don't know like product name equals and then you select the whatever products that it is so
+this is basically how you would do the um the conditional splits so if they have bought this
+product they would go down this path if they haven't then you can either send them down a
+generic path or have another product filter to be specific right so this is how you would actually
+spice up the customer thank you journey for uh post-purchase and uh yeah works incredibly
+well for upsell you can use this for revenue generation also

@@ -1,0 +1,18 @@
+# language=en
+# probability=0.9961
+
+So now let's discuss page indexed without content.
+But first of all, you need to know that it's extremely rare.
+I've seen just one or two examples when it was a problem.
+So what's page indexed without content?
+So Google visited the page, indexed the page, but for some reason couldn't read the content.
+So when you go to URL inspection tool, you will see that there is nothing in more info.
+So there is no HTTP response, no content type, like it's empty.
+And where to check for pages indexed without content.
+So you need to click index in pages and then select page indexed without content.
+So how to deal with page indexed without content?
+So first of all, you need to analyze a sample of affected pages.
+And then if these pages are important.
+Then you need to check them using the URL inspection tool or mobile friendly test to
+see what's the problem.
+If it's only Google bots, who is getting the problem or it's general issue.

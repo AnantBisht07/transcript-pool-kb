@@ -1,0 +1,175 @@
+# language=en
+# probability=1.0000
+
+Hey, guys, and welcome to our Meta Ads creative analytics tool.
+I'm really excited for this build and to get it into your hands.
+So the big idea behind this app that I vibe coded completely inside of Claude
+Code is it's going to help you sync your Meta Ads data, analyze your creative
+performance, and then generate weekly insights and reports, right?
+So the big thing with Meta Ads Manager is it gives you the data, but it doesn't
+tell you why.
+So that's the problem we're trying to solve with this tool.
+And in this video, I want to give you a breakdown of what I built and how you
+can use this tool inside your business.
+Hey, Mike here.
+So in the video that follows is a demonstration of this Meta Ads creative
+analytics tool that I vibe coded in Claude Code, and I'm making available to
+all of my students inside of my scale AI community where we have a bunch of
+analytics.
+AI system, automations, and tools for DTC brands, creative agencies, and
+really anyone running a bunch of Meta, TikTok, and Google ads.
+We have trainings on how to use different AI tools.
+And again, the main focus here is building AI systems and custom AI tools to
+help you scale your ads.
+And this tool will be made available in there.
+You'll be able to upload it into your own Repl.it account and run it
+internally with your team.
+Now, I'm going to start on the settings page.
+This is covered in a separate video on how to actually get this set up.
+By getting your Meta access token, by getting your Gemini API key, right?
+So after you've created your Meta access token and saved it in your settings,
+what I can do is click on add account.
+So this is an actual ad account of mine.
+I'm going to click into that.
+And when I add that, it's going to automatically pull in my data from
+Meta ads manager the last 90 days.
+So you can see now my account is in here.
+I've got two creatives, which I do.
+And when I click on that, it's going to automatically pull in my data from
+Meta ads manager the last 90 days.
+So what I can do is actually go into the creatives table now.
+And I'm just going to quickly filter on just my account just to show you.
+This is my actual data.
+I don't run a lot of Meta ads.
+I don't know if you guys want to help me out with that.
+So it's pulling in all of the information from Meta that you would expect.
+And like Meta ads, you can come in here and you can set your columns and you
+can resort your columns and you can filter over here by all ads, by ads that
+had delivery.
+And by active ads.
+And so we have some really cool grouping features here.
+And what this is doing is if I click into one of these ads, what you can see is
+that AI has analyzed this in terms of the asset type, the visual format, the
+messaging angle, the hook tactic, the offer type.
+I have no offer in that ad and the funnel stage, right?
+So this is AI watching this video and analyzing this ad.
+And applying these labels to it.
+And so when we come back here, if I want to group by messaging angle, for
+example, I can do that, right?
+So both of these have been tagged as authority slash expert.
+If I want to group by asset type, I can do that.
+Well, I've got one static image.
+I've got one screen recording.
+If I want to group by funnel stage, we have that as well.
+We've got a middle funnel ad and we've got top of funnel ad here, right?
+So there's lots of different groupings that you can do based.
+On that AI analysis.
+And then we've got other filtering here for video and image AI status, whether
+it's been analyzed or whether it's failed asset types.
+So what type of assets are they?
+Are they UGC?
+Are they static images?
+Are they a screen recording?
+So you can filter on there.
+You can filter on specific angles, right?
+So if I click back in here, we can see the messaging angle is authority or
+expert.
+So I can come in and filter on those authority expert ads.
+If I filter on something, I can filter on something else.
+If I filter on something that I don't have, obviously it's going to be
+blank.
+So there's tons of different ways to parse the data, right?
+And again, let me come in here and click in just to show you what's going
+on in this view.
+So this is an ad that I actually ran.
+I was mostly experimenting, but it pulls in all of my metrics, like the
+spend, the ROAS, CTR, hook rate, and hold rate.
+Here is the AI analysis, which you can filter on.
+We've got an AI summary over here.
+And as we keep scrolling, we're going to be able to filter on that.
+So we're going to be able to filter on that.
+And as we keep scrolling, we're going to be able to filter on that.
+And as we keep scrolling, we're going to be able to filter on that.
+And as we keep scrolling, we've got these iteration recommendations.
+So it's taking a look at the ad.
+It's taking a look at the metrics.
+It's giving you the strengths.
+It's giving you the areas to improve.
+And then further down, it's even giving you recommended iterations, right?
+So you can see this is correctly identifying that that video ad that I
+posted, which is just a quick screen recording, there is no call to action
+at the end of the video.
+So this is saying, hey, edit the last five seconds of the video to
+include a text overlay and a voiceover that clearly states the offer to
+take action.
+Okay.
+So each ad is going to have these recommended iterations and there's
+different ways to view this.
+This is a list view.
+This is kind of a more grid view.
+So you can change that option over here.
+And again, at the top, you can choose all accounts.
+So if I choose all accounts, right, I've got a lot more information here
+that I can also filter on, right?
+So the account level is up here.
+So that's the.
+Creatives tab, and then at the top, we can move into the analytics tab.
+So there's a couple of things going on up here.
+So number one is we have this win rate analysis, right?
+And so this is where the winner threshold, which by the way, you can
+set inside of your settings is where the row as is more than one.
+And you can see with these two ads that are actually in my account, I have
+zero winners, but if I go into some of the dummy data over here, right?
+So for example, this might be a little bit better because there's more data
+to play with, right?
+So there's 154 ads, 118 of them are winners.
+So it's a 76.6% win rate.
+And again, it gives us a nice breakdown here by different
+ways of parsing the ads, right?
+So we've got our asset type over here.
+So we can see, we've got 28 UGC ads and 21% of those are winners
+along with the spend in the row ads.
+We can also look at the messaging angles, right?
+So how are our ads.
+Yeah.
+Broke.
+And up across our accounts in terms of messaging, the different
+messaging in all of the raw data, same thing with hook tactic, visual
+format, funnel stage, and ad type.
+So again, in your settings, if I go back in here where it says,
+what counts as a winning ad?
+And so this is used for bottom of funnel conversion ads.
+And this is where you can set the row as threshold, right?
+So I can save this to 2.0, go back into my analytics and you can see my win rate
+has dropped from 77% to 54%, right?
+And you can see the row as 2.0 has taken effect there.
+So that's how you can alter that setting.
+Now, if we keep going, we kind of have this kill scale recommendations
+section that breaks it down by top of funnel ads, middle of funnel
+ads, and bottom of funnel ads.
+And then for each stage of awareness, it gives you recommendations for
+scaling the ads, watching the ads and killing the ads.
+So we can see for this top of funnel ad right here, we have a hook rate of 15%.
+Right.
+point seven a hold rate of three point six and because of that it's telling me to kill off this
+ad hook rate and ctr are both well below average and for each stage of the funnel it's telling you
+how it's being scored right so for top of funnel it's hook rate and ctr for middle of funnel it's
+ctr and roas and then for bottom of funnel it's roas and cpa and again for each stage of the
+for all of the ads it will give you recommendations and then for the iteration priority section what
+this is basically looking at is ads that have meaningful spend that are also underperforming
+your account average right so you can see this is prioritizing these specific ads and you can
+see when i open this up it's going to immediately jump to the iteration recommendations it's got
+poor retention most viewers drop off quickly negative row as not profitable could benefit
+from stronger social proof elements and then it's going to give you three ai recommended
+iterations based on the ai analysis and the data from your account all right and then finally we
+have a reporting section as well so this allows you to generate reports based on a data window
+so you can see we have this data window that's defaulting to 30 days so i just generated a
+report you can see right here from my actual ad account
+and what this is going to do is take a snapshot of those last 30 days and the second time that
+you run a report hopefully it will also generate a comparison from the previous period this is the
+first time that i'm generating this so there's no previous snapshot but it's going to give you
+your best performing categories your top performers your bottom performers and an ai report of insights
+and recommendations based on the data okay so that is the reporting feature all right so that
+is the meta ads creative analytics tool again it's designed not just to give you what your data is but
+to help you understand why certain ads are performing and others are underperforming
+with an ai analysis and recommendation for next steps

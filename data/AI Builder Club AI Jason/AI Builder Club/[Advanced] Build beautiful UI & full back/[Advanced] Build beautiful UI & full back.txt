@@ -1,0 +1,526 @@
+# language=en
+# probability=0.9961
+
+Hi guys, my name is Garrett. I built this web app using Next.js, Superbase, Resend, and Python.
+And by the end of this video, you'll know how to build it yourself and deploy it.
+And so first, I want to walk you through how it works, and then we'll build it together from scratch.
+And so you'll start off by inputting your handle.
+Then you'll input your notification email that you want to be notified at.
+You will set your threshold. I'll set it to 10.
+And then we'll select a time.
+Click Setup Notifications, and then this looks good. We'll confirm it.
+And so now I'm all set up.
+So basically what's going to happen is every day, behind the scenes, there's going to be a script that runs
+that will check my current activity against my desired activity,
+and it will send me a notification via email if I'm ever below the threshold.
+And so in a second, I will show you what the email looks like.
+All right, so I received the email here on the right side,
+and it's letting me know a confirmation of my handle,
+the time that I'll be notified,
+if I buy in my threshold.
+And I can also click to update my settings or also unsubscribe as well.
+And so now let's jump into the code and rebuild it.
+So I'm going to start by cloning a repository on my GitHub that I use as a boilerplate for projects that have Supabase.
+And I'll leave this link below the video.
+So I'm going to call this School Alerts Tutorial.
+And then we'll CD into that.
+And then we'll open it in Cursor.
+Okay, now that we have it open in Cursor, we'll open up the terminal.
+And we'll need to run a few commands.
+So first we need to run rm-rf.get,
+which will disconnect this get repository from the one we just cloned.
+And then npm i to install the packages.
+And then npm run dev.
+Open it up on localhost.
+So now we have our server up and running.
+So since we're working with Cursor, an important file is going to be this .cursor-rules file,
+which is something that I carry over from project to project.
+And so what you want to do is you want to explain the project instructions that you have and overview of the app.
+And then in this file, we're explaining the tech stack, the file structure.
+And this is all going to be important context to give Cursor as we start having it write code for us.
+Something else I wanted to show you guys is how I'm using v0-themes.
+And so if you go to...
+v0.dev forward slash themes, you can set up your own theme.
+And so I've kind of recreated a school-like theme here.
+And so then once you have all the colors set, you can come in here and copy the CSS.
+If you go to the CSS file, we can just replace all the contents with clipboard.
+And then the same for fonts.
+This is in the layout file.
+Now for this one, we only want the font.
+So I'm going to paste in what we have up top.
+So we just want this.
+We just want this font section.
+And then we're going to replace our fonts here.
+You have to add a weight to each font to get rid of these errors.
+And then let's grab the last one, which is the config, tail end config.
+So we've got a tail end and replace all of that with this content.
+And now we're good to go.
+So something else that we're going to have to set up is a new super base project.
+And so if we go to superbase.com and we sign in or sign up, we go here to create a new project.
+And so I'm going to go to school alerts.
+And you'll need to set a password.
+And then while this project is being created, we'll move on to the next step.
+So we'll need to create an env file, .env.local.
+And you can just store that password in here for now.
+So now what we're going to do is we're going to.
+Start building the UI inside of v0.
+So I'm going to say build me a mobile first designed form that asks the user for their handle, email address, activity threshold between 0 and 100.
+Have there be a dropdown that asks the user to input or to select a UTC time.
+And make sure that those hours increase by two.
+Okay.
+And you can also use the button to submit the form.
+And lastly, do not use tailwind colors.
+Just rely on chat CM themes for colors.
+Okay.
+So this looks good.
+So now what we're going to do is we're going to install this into our code base.
+And we're going to go ahead and install this.
+And we're going to go ahead and install this.
+And we're going to go ahead and install this.
+Let's go to our page.
+Let's go to our page.
+Make sure this is running.
+Make sure this is running.
+Make sure this is running.
+Oh, we have an error.
+We were defined a Roboto twice that.
+Cool.
+So now as you can see, we've completed our component.
+we've done our component.
+So now as you can see, we've done our component.
+Yeah.
+see the theme that comes through is the theme that we selected earlier which is the school theme
+all right so this looks good good starting point
+so after we have our form built we now we need to work on building out the server action and
+having a schema that will write to the database and so let me go into my schema folder now
+can you help me write a schema that will accept values from this form submission something special
+to note is that i would like the handle to be the primary key and generate a user id
+randomly at the time of the row being created
+you can click on this name here to create the form
+file then we can apply the content
+so this looks good
+so we want to remove this profile schema since this was included in the boilerplate we don't
+need that in this project can you also include an is subscribed boolean that defaults to true
+so this looks good
+oh now let's say
+can you also help me create a new query
+for this alert schema and let's create one for creating a new alert
+so the format that i follow is you create the schema first
+and then you create the query and then once you have both of these you can go create the server
+action so once again we can click here to create the schema so now all of us have these options
+create the file that we don't have yet. And then apply the code. Okay, so now we want
+to create a server action. So what I'm going to say is, I'm going to add that form, global
+form. Can you help me create a server action that will run when this form is submitted?
+All right, let's add the server action types. I know this is, okay, cursor corrected itself.
+And it's also giving us the code that we can update within the form as well.
+So something I forgot to mention is that anytime we make changes to the schema, we have to
+run these two commands, db generate and db submit. And then we're going to have to run
+db generate and db migrate, which were included inside of the border plate. And so let's run
+those now. npm run db generate and npm run db migrate. Okay, so now we should be good
+to go. So let's try submitting this form again. And it looks like the post request went through.
+Let's check super base and see if it came through as well. Okay, we see we have the
+alert stable now. And it looks like we have the alert stable. And it looks like we have
+the alert stable now. And it looks like we have the alert stable now. And it looks like
+we have the entry added also. So that looks good. Okay, so now that the form is working,
+let's add a confirmation pop up and a success message for the user to see. So we'll say
+after the user clicks submit, show them a pop up that is a confirmation that shows them
+the information they just entered. And if they click confirm, it will submit the form with a
+loading state. And if successful, then it will change the contents of that pop up to be a
+success message. All right, so let's apply this code and test it out. Should work. Success. All
+right. So
+we can change the wording and how all this looks in a second. But now we have the functionality
+down. All right, so the next thing that we're going to do is we're going to revamp a little
+bit of the UI here. Something that I like to do with it when it comes to UI is I will
+basically say something along these lines. So I'll say, can you revamp this UI for me
+think step by step, what would Shadzian do?
+All right, you can
+I'm going to say it.
+Alright, so let's apply this and see what it looks like.
+We want to change the verbiage around this percentage, though. I'm going to say.
+Can we update the slider for the activity threshold?
+It should be between one and 100,
+this percentage approach that exists currently.
+Remember when my activity drops below, I'm just going to say the number.
+And then we can't see this bar here, so let's fix this.
+In order to change the coloring on the slider here, we can change the secondary color to
+be background, it's a little darker.
+Something else we could do is inside the dropdown on the time, we could have it display the
+current time in the user's local time zone, so let's add that as well.
+And you make it so that for the dropdown on the UTC time, it displays the user's local
+time in their time zone in parentheses.
+All right, so that's working.
+So now what I'd like to do is I'd like to add a character.
+I'm going to call it confetti when this message pops up.
+In order to add the confetti, we're going to be using this canvas confetti package,
+so we'll install this.
+And you also need to run this command to fix the TypeScript errors.
+And so now what we'll do is we'll say on the success message for the popup, can you
+show confetti as the success message appears?
+And then also have a button that says more confetti, and every time the user presses
+the button, more confetti appears.
+Confetti appears on the screen.
+Oh, I need to specify, use MPMI canvas confetti package.
+All right, so we'll sign up again.
+OK, so a small UI shift, I just want to move this button down.
+So we'll say, can you move the more confetti down to be next to the close button?
+And have it be about the same size as the close button, so it's not full width.
+Cool.
+Cool.
+So now I want to try to add in that cat from school.
+So what we can do is we can drag and drop this cat into my downloads folder.
+And then from here, I can store it in my public folder in the project.
+And then the next step is to create a public folder.
+And then I can drag and drop that cat into my public folder.
+And we'll just call this cat.
+And so now I can say this.
+Can you set forward slash cat.gif to be at the top of the success pop-up when the success
+message is showing?
+And I want it to appear as if the image is resting on top of the pop-up.
+And make sure to use the image component from Next.js.
+All right, let's see what this looks like.
+There we go.
+Now the next thing I'd like to add is a little grid up here.
+And I'm just going to take a screenshot.
+And so we're going to take this image.
+We're going to add it to v0.
+And I'm going to say.
+Please.
+Please remake this UI into a banner that I can use.
+And make sure that all the squares are green with only one square being gray.
+And make sure that they are seven rows tall.
+So now I'll take this component, add it to my code base.
+And we can say at activity banner, we can say, can you implement this activity banner
+to be a banner for my card?
+All right, there we go.
+All right.
+Let's go into the banner.
+All right, background.
+Let's remove the background.
+I'm going to start over with what we had initially.
+All right, so we're going to go with this.
+Could you move the activity grid to be above the title so it's the first thing you see on the card?
+All right, then what I want to do is just remove the background.
+Okay, maybe remove the padding as well.
+And then we'll just add some spacing between this spacer.
+Oops, spacer.
+So that's looking a lot better.
+So the next thing we want to do is we want to be able to let the user unsubscribe and update their information.
+So let's build out the unsubscribe feature now.
+So we'll say, if the URL is unsubscribed,
+if the Google parameters include a user ID and show unsubscribe is true,
+then have a pop-up appear that asks the user if they want to unsubscribe.
+All right.
+So we have an error now.
+I'm going to just paste this in and see what we should do about it.
+So we'll say user ID is equal to one, two, three.
+Show unsubscribe to go true.
+I'm not seeing anything.
+Hmm.
+So it's showing up down below, which we don't want.
+So I'm going to say, can we use a dialog from ShadCN for the unsubscribe options?
+OK.
+So there's our yes and no.
+Do you want to unsubscribe?
+And then from here, what we can do is we need to create an action.
+Actually, before we create an action, we need to go create a query.
+And so we'll go to our queries.
+Let's see.
+Database.
+And we need to create a query to unsubscribe by user ID.
+Set is subscribed to false.
+Now we want to go to our actions and say, can you create for me an action that handles
+the unsubscribing function?
+And then we'll create our action with the unsubscribing of this user ID by setting the
+is subscribed to false.
+Now I'm just going to add the query.
+Okay, so we've lost our previous action though, so let's just copy this, undo everything,
+paste that in.
+Now let's attach this action to the dialogue.
+Can you attach the unsubscribe action to this dialogue and then if the unsubscription action
+is successful then display that to the user?
+Then we'll just tag the server action.
+All right, so we'll apply that and then let's test this out.
+So let's unsubscribe, yes, and it looks like it did not.
+So it did unsubscribe in the database but it didn't say anything to the user.
+So we'll say, once the unsubscribe action is successful, we'll paste that into the dialogue.
+Okay.
+So once the unsubscribe action is successful, could you show a toast to the user that lets
+them know that they successfully unsubscribed?
+Okay, so it's going to try to use React hot toast.
+We'll say use the at use toast hook.
+Okay.
+So I'm going to update my database value back to be true and we're going to try this
+again and see if we can unsubscribe and see a toast.
+Message, when it's successful, there we go.
+So that worked.
+It updated the value to be false, we saw the toast and now we're able to successfully
+unsubscribe.
+Now we need to add functionality so that a user can edit their settings.
+So what we'll do is if the user ID is present in the parameters, then the form submission
+is going to be treated as an update instead of a new alert.
+Create a function that will take in a user ID and it will update the user.
+The user's alert by that user ID.
+We also want to make sure that is subscribed is always going to be set to true in this
+case.
+Then what's going to happen is on the server actions.
+We want to make sure that isSubscribed is always going to be set to true.
+In this case.
+Then what's going to happen is on the server actions.
+We want to be able to set a an update action as well.
+So can you create a server action to update an alert by user ID and then we'll add the
+query and then on the form.
+Currently we have the create action.
+Server action.
+What we want to do is we want it to trigger the update action whenever the user ID is
+present in the form.
+So we captured the user ID at the page level, which means that we'll have to send that through
+now.
+So user ID is equal to user ID.
+Can you update the submit function on this form?
+Yes.
+Okay.
+Later.
+Someone sent me a valid link, like there was a custom pause so I can create a newer
+page.
+We've added a new file soybean, but something that is changed, though.
+So that's why.
+Okay.
+So I'm going to add some things in here quiting.
+For Proof ofMSD.
+All right, all right.
+So let me kind of go back to WhatsApp code.
+Let's see if that goes into the
+browser.
+Okay.
+Now let's try to update this user.
+So let's say the handle is 12, where to send alerts, let's update the email address.
+So previously the alerts were being sent to 1 at email.com.
+Let's update it so that it gets sent to 2 at email.com.
+So now our alerts are configured.
+As you can see in the database, 2 at email.com is now the update.
+So now we're able to update users and unsubscribe users and create new alerts.
+All right.
+So the next thing that we'll need to do is work on sending the emails.
+And so you're going to need to create an account at resend.com.
+And you'll need to create an API key.
+So you might set mine as onboarding and you'll want to copy that API key and then you're
+going to want to set that as a resend API key.
+And then after you set that into your environmental variables, you want it.
+Also NPM install resend.
+So now I pasted in some sample code from resend on how to send an email with node JS.
+And so what we're going to do is we're going to ask cursor to help us create an email template
+that we can send when a user signs up.
+Use the above documentation code to help me create a server action that sends an email
+to a user that just signed up for school alerts.
+And I want to show them.
+Their handle, their activity threshold, and the UTC time that they will receive alerts
+by.
+So I'm going to add this in.
+Something else that we want to include in the email is also a button for them to update
+their settings and unsubscribe.
+And so in order to do that, we'll have to create a public domain.
+So create a next public domain, which right now is going to be localhost.
+We're going to update this once we've hosted it on Vercel, but for now just use localhost.
+So we also want to add two buttons to the email that the user can click on to either
+subscribe or update their settings.
+And so we want to be able to pull from this domain.
+So for update, we're going to use this domain forward slash, we're going to send the parameter
+of the user ID.
+And then for unsubscribe, we're going to use that same domain user ID.
+And save.
+So we're going to go ahead and do that.
+Okay.
+Let's see, what do we call it?
+Show unsubscribe.
+Can you add two buttons to this email?
+One for update my settings and the other for unsubscribe.
+And I've listed above the hrefs that each one should lead to.
+And so that also means that the server action should receive in the user ID as well.
+Okay.
+So now we can call the send welcome email after we create an alert.
+like this now let's test it out so because my resend account is not linked to a domain I'm
+limited to who I can send an email to so I will send it to myself and see what this email looks
+like so something else I forgot to mention is that when you're testing it has to come from
+onboarding at resend.dev when you're doing these tests and then you'll want to make sure that you
+update this once you have set up a domain in your resend account now I'm going to sign up with my
+own information and see if I receive the email so one update I had to make was I had to remove
+these symbols from the start and end of this email address and then it will then the welcome email
+will send and so this is what the welcome email looks like so update settings unsubscribe see if
+this works pulls in the user id as it's supposed to unsubscribe shows the unsubscribe mobile as
+it's supposed to and so you can keep adjusting the way that this email looks by chatting with
+Kurt
+but the functionality is working so the next thing that we want to do is push this up to
+github and get this hosted on Vercel so I'm going to create this new repository to be
+private and then we want to take this code here and copy this to the clipboard paste it
+in here and then we will go and commit this as the first commit so the next thing you want to
+do is create a new project in Vercel so when you add a new project you'll see this github
+repo that you can import so we'll import this school it's video and then when it comes down to
+the environmental variables what you can do is in just copy the whole thing and paste it into this
+first line and it will populate the whole form and we're gonna actually leave off next public
+domain right now because we don't have that yet so let's deploy this okay so we ran into an error
+let's see what this is
+so I'm gonna just copy this entire error here and paste it into cursor at our page level
+apply this and then you will create a new file looks like it's having us do home client
+something wrong with the path here
+all right so let's just make sure this still works
+so now we have another error which I'm going to also paste in
+okay so now we're back all right so I'm gonna upload this as build fix one
+then this should
+deploy on Vercel if I can work this time
+here it is and we also have our domain so now we're going to go into the environmental variables
+and set our domain now that we have this and that we also can update our layout our metadata
+on the layout this can also be updated as well so within the project settings we select the
+environmental variables tab now we can now add this project to the project and we can now add this
+public domain
+set our domain save it and then we want to go to deployments and redeploy
+now we're going to move over to the python portion of the project to create the scheduled
+tasks that runs every hour and checks the activity level for all the users in our database
+that have signed up through this form
+okay so now what I'm going to do is I'm in my projects folder and I'm going to create
+a new directory for the python script so make their python school alerts video and then we'll cd into it
+then we'll create a main file main.py and then let's open this inside of cursor
+we'll open up the terminal
+the first thing we want to do is create the environment virtual environment
+and then we'll want to activate that as well
+this is kind of the outline that we're going to use we're going to need the ability to get
+users for a specific utc time that are subscribed we also want to activate the virtual environment
+we're going to need the ability to get users for a specific utc time that are subscribed
+we're going to need the ability to get users for a specific utc time that are subscribed
+we want to have the ability to send a low activity alert to a specific user
+we need a way to get the activity level for a specific user on school
+which school doesn't have an api and so we're going to have to figure out another way to do that
+oh and also some of the packages that we're going to I know that we're going to need for this
+is python.inv beautifulsoup superbase and resend and so let's pip install those right now as well
+so now what we have here is some documentation on how to connect to superbase
+and I pasted in my schema from the next js project so that it's aware of what the schema is
+and now I'm going to ask it to create a function for me
+create a python function that takes in a utc value and returns all the users where
+the utc value matches and that they must have is subscribed is equal to true
+do not have superbase installed we need to import that
+except which means we also need to create a .env file as well over here
+we need to set superbase url and superbase
+key so super base url into a base key so now we need to go get these values from super base
+how you get these values is you go to your project settings and then you go to api
+and this is the url up here and then this is the public key
+so paste those values in
+we also need a way to load these in so the cursor already knows
+we'll load the .env
+and then let's run this and see if we can get it to work so we'll say users
+let me find a utc value that does exist in my in my database
+see if this works and we'll just print it
+and it does work now that we have the ability to query subscribed users by a utc hour
+the next thing we need to do is send them an email
+based off their activity level okay so i've pasted in a little bit of boilerplate from
+resend on how to send a python email and then i also pasted in the html from the next js project
+and now what i'm going to do is prompt cursor to build out a function for me use the documentation
+code above and the html from a previous email to create a function that will take in a user
+object and it will send an email to that user following the same styling above and let them let
+them know that their activity level is low so you want to show them what their current activity is
+and you want to show them what their threshold activity level is so that would mean that the
+function needs to take in what their current activity level is and then make sure that the
+buttons also exist in this email as they do in the in the example email above
+so we'll apply this
+accept it
+let's try this out
+try it on the first user
+but we didn't add our our resend api key so we have to add that as well
+so i think in the example up here it shows you have to import resend you have to create the resend
+as well we have to add our api key for recent as well
+which you can pull from your next js project
+okay now that we have the api key added let's try this again we have to set our base url
+okay so this is where we have to set onboarding as the from address because we don't have a
+verified domain right now
+and then we can set our base url to be
+the public domain that we set it from our next js project
+and then we also need to update our update and unsubscribe url
+since we have a different format
+it's going to be user id is equal to and then this is going to be user
+that's going to be secret
+show unsubscribe is true. Okay, so now let's test this now that I'm able to
+query my own user. I'm going to try to send this email to myself. Email sent
+successfully to Garrett. Email just came through and this is what it looks like.
+So this is working. So the last thing that we need is the ability to get the
+user's activity level from school using just their handle. And so ideally we
+would have a function that you pass in the handle and then returns back what
+their activity level is for the day. And then it can make a comparison on if that
+number is below their threshold and it sends the email. And so the first thing
+that I did to figure this out was I went to the profile page where the activity
+levels are shown. And so I inspected the page source and I looked for keywords
+around activity.
+Activity. And so there's this value here called
+data. And so I'm going to go ahead and type in data. And then I'm going to go ahead and
+type in data. And then I'm going to go ahead and type in data. And then inside of
+daily activities, there's a count array. And now it's just a matter of can we get this
+in Python? So the first thing I did was I copied this entire row. And now we're going
+to go to cursor and see if we can have cursor help us with this. So I'm going to paste that
+entire row into cursor. I'm going to say make a function that can take in this HTML and
+extract the JSON data.
+I'm going to color this with
+color. But so now I uh, let's let's run it. Alright. So now we're going toois.
+Test this out. So we're going to first I'm going to uncover it or I'm going to comment out this.
+These functions above.
+I need to import request.
+This is the URL that we want.
+We're going to make that request.
+We're going to get the HTML content and then we're going to, we're
+going to grab the JSON data.
+And then I am really curious to see what this structure looks like.
+And so what we'll do is we're going to save this to a dot JSON.
+So we'll run this.
+So now we have this data dot JSON and I have this formatter extension
+that I can run that formats the code.
+So now this is what the JSON object looks like.
+So let's search for activity.
+All right.
+Daily activities.
+So this is, we're getting closer.
+Okay.
+So daily activities inside of this counts value.
+This is what we're looking for.
+And so this last number is going to be their current days activity level.
+Open up chat again.
+We're going to add the data dot JSON.
+Make a function that takes in this data object and returns the last value
+in the counts array for that user.
+And let's call it get user activity.
+All right, so now let's test this out.
+Say user activity is equal to get user activity.
+And then let's see if we can print that out.
+So let's run this again.
+See what we get.
+And zero is correct.
+I'm just going to go like a comment on school really quick and see if.
+This will update.
+Okay.
+So I just like to comment on school.
+So the next time we run this, the activity should be one instead of zero.
+And yes, it is working.
+So now we just need to combine it all together.
+Can you create a schedule that runs every hour and it will take the current UTC
+hour and it will query my database for all of the users that have the current
+UTC hour as well.
+And then for each user in that.
+List, it's going to check what their current activity level is on school.
+And then it's going to compare that to the threshold they have in the database.
+And if their current activity level is below the threshold, then you need to send them an alert email and make sure that you add logging and print statements throughout.
+Alright.
+So let's apply this or we have to import schedule.
+Let's try this again.
+So
+it currently is 0 UTC.
+So that's right.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+Yeah.
+now this is running so every hour this will run and it will go collect the next set of users that
+have this you know the next hour will be will be one so anybody that has utc of one in the database
+it will grab them and it will do the comparison it will grab their current activity level and
+then it will compare it to the threshold and if they need to receive an email then it will email
+them so from here the only other thing that really needs to be done is you just need to make sure
+that your resend domain is set up which they have step-by-step instructions on how to set that
+up and then when you send your emails it'll come from your from your domain and that's pretty much
+the whole process thanks for watching

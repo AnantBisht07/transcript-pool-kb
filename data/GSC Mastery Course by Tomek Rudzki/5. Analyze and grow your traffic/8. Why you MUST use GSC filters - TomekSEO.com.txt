@@ -1,0 +1,51 @@
+# language=en
+# probability=0.9902
+
+As I already mentioned, performance is one of the most important reports in Google Search
+Console.
+That's because it shows not only general statistics on how many users are visiting your website,
+but also queries, pages bringing new traffic.
+But it's also valuable to diagnose ranking drop, to diagnose visibility drops.
+As you can see over there, that website had a huge drop after December 19th.
+And in such a case, when you see just general data, you cannot be sure if it's related to
+holiday season and Christmas, or it's a problem related to website.
+So how to deal with that?
+There is a very powerful feature called Physiognomy.
+You can filter by query, page, country, device.
+What I recommend doing is to identify some sections of the website and then check each
+of the sections separately.
+This way you can check blog post pages, you can check product pages, product listing pages,
+whatever section you want to check.
+And this way you will be able to understand the problem in a deeper way.
+Because you no longer look at the bird's eye view like here, but you look at the detailed
+data.
+So let me show you some example.
+I want to check some product pages.
+So I click on new, page, and then new URLs containing products.
+Then I click on apply.
+The drop happened a little later.
+So I click on apply.
+It's a little bit earlier than the previous one in December 19th.
+That drop happened before that in November 28th.
+So this is like clear indication that something went wrong with product pages.
+And that shows you how filtering is a powerful feature because here you can check product,
+you can check blog post pages, whatever section you want to check.
+I know that filtering can be a bit difficult for you because, you know, you have to identify
+sections, sometimes you have to use regex, I mean regular expressions for those who
+are not familiar with the term.
+The reason why I prepared some handy spreadsheet where you can find some useful examples.
+So I prepared some examples on how to classify some kinds of pages in the case of Amazon,
+Walmart, Shopify.
+Those are just examples, but we'll give you some ideas on what you can use and basically
+how to use filters.
+Because it's pretty powerful tool and I hope you will be using that more and more often
+to not only diagnose some traffic drop, but also diagnose sections of your website that
+needs attention.
+Yeah.
+And also there are some examples of regex.
+You can also take a look at some interesting, useful regex that will show you informational
+queries, brand terms, keyword having commercial intent, keyword having transaction intent,
+keyword having transaction intent.
+Yeah.
+I'm going to add some more examples in the future and get the link to this Google spreadsheet
+and then you will be able to work with the filters.

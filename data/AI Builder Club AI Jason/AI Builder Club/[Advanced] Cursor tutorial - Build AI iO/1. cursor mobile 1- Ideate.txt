@@ -1,0 +1,53 @@
+# language=en
+# probability=0.9995
+
+So firstly, let's figure out what exactly do we build?
+There are many different data sources you can go to get startup ideas.
+But since we want to build a mobile application, we can go to places like
+Sensor Tower, which is app store data analytics.
+It can show you what are the trending apps on different
+markets in different countries.
+And one thing I often do is look through what are the top or
+trending apps in different regions.
+And then you will realize some application or use case are really
+popular in one country, but not in the other, then you can dive into Y and
+see whether it is a good opportunity to build some country specific application.
+And on the other side, there might be application that is trending,
+serving a very niche use case, but the app implementation is not as good.
+So you can build something into the market.
+So in our case, I'm really actually interested in what kind of AI
+applications people are actually using a lot.
+So in US market, top one is like ChatGPT, but if I scroll down a little
+further, the next one relate to AI or has AI in the keywords is this app
+called GUS, which is AI Styling.
+So this is actually quite interesting and surprising because it's a bit
+hard to imagine that top app is actually related to study or maybe
+targeting a K-12 education.
+And you can see this application has more than 1 million downloads last
+month, ranked number one in education category and has more than 200K
+revenue in past 30 days.
+And if I just take a look at a screenshot to understand functionality, you
+basically take a screenshot of any exam questions and then get AI to answer
+that, which I imagine would be using a larger model and there are also additional
+tools like K-12.
+So this is a calculator and summarization of reading, but I don't think it is the
+crux of the use case is the main real use flow is this one that allows students
+to take a photo of the exam question and spit out answer and explanations.
+This will be really interesting because two things, one is OpenAI just released
+the O1 model, which is supposed to be really good at logical reasoning questions.
+Secondly, my guess is this type of app, you can actually easily build a country
+specific application because each country's education material is different eventually.
+I believe you need to accumulate a huge amount of training data for that specific
+subject in that specific country.
+To prove my validation, I can go to the top charts and switch country to Australia where I'm based.
+If I look through the top charts, I can see this kind of AI question answer application
+didn't really exist here.
+There's an app called Doody AI recommended by my community member in AI Builder Club.
+They seem to get really popular with year 12 students in Australia, specifically for English.
+And if I go to the website and it is basically targeting HSC English students,
+which is really good.
+So I think it is quite an interesting opportunity to build this AI study companion for different countries.
+Developers can focus on getting exclusive data sets to train the model.
+This is just one example of how you can look for interesting opportunity to build application for.
+And there are many different categories you can get ideas.
+Now, since we decided to build this mobile app, before we jump in.
